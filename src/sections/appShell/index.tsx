@@ -144,21 +144,22 @@ export default function AppShell({ children }: PropsWithChildren) {
           children
         )}
       </Box>
-      {/* Statusleiste (iOS „black-translucent“): im hellen Modus dunkel hinterlegen */}
-      {mode === "light" && (
-        <Box
-          aria-hidden
-          sx={{
-            position: "fixed",
-            top: 0,
-            left: 0,
-            right: 0,
-            height: "env(safe-area-inset-top)",
-            backgroundColor: "#2b2a27",
-            zIndex: 1300,
-          }}
-        />
-      )}
+      {/* Statusleiste (iOS „black-translucent“): deckend hinterlegen, damit beim
+          Scrollen nichts unter Uhrzeit/Akku durchläuft */}
+      <Box
+        aria-hidden
+        data-testid="status-bar-cover"
+        sx={{
+          position: "fixed",
+          top: 0,
+          left: 0,
+          right: 0,
+          height: "env(safe-area-inset-top)",
+          backgroundColor: mode === "light" ? "#2b2a27" : COLORS.bg,
+          zIndex: 1400,
+          pointerEvents: "none",
+        }}
+      />
       {offline && <OfflineBanner />}
       {user && <AchievementWatcher />}
       {showNav && <BottomNav />}

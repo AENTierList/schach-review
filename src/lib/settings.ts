@@ -41,7 +41,7 @@ export const BOARD_THEMES = {
   blau: { label: "Eis", light: "#dee3e6", dark: "#8ca2ad" },
   lila: { label: "Lila", light: "#e9e1f4", dark: "#9478b5" },
   marmor: { label: "Marmor", light: "#e8e6e1", dark: "#7c7a76" },
-  koralle: { label: "Koralle", light: "#f4e1d2", dark: "#d18b6c" },
+  niki: { label: "Niki", light: "#f3eef1", dark: "#eb93a3" },
 } as const;
 export type BoardThemeKey = keyof typeof BOARD_THEMES;
 export const boardThemeAtom = atomWithStorage<BoardThemeKey>(

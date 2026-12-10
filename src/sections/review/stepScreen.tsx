@@ -7,13 +7,21 @@ import { MoveClassification as C } from "@/types/enums";
 import { Icon } from "@iconify/react";
 import { Box, Button, ButtonBase, IconButton, Typography } from "@mui/material";
 import { Chess, Color } from "chess.js";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import { Arrow } from "react-chessboard/dist/chessboard/types";
 import EvalBar from "./evalBar";
 import ExploreDialog, { ExploreMode } from "./exploreDialog";
 import { MOTIF_NAME } from "@/lib/review/motifs";
 import { formatSeconds } from "@/lib/review/clock";
 import EvalGraph from "./evalGraph";
+import { useElementHeight } from "./useElementHeight";
 import {
   MoveEffect,
   nextEffectVariant,
@@ -213,12 +221,42 @@ export default function StepScreen({
   const containerWidth = useElementWidth(containerRef);
   // Brett so groß wie möglich, aber Spieler, Kommentar und Knöpfe müssen mit auf den
   // Bildschirm passen (sonst müsste man zum „Weiter“-Knopf scrollen).
+  // Festes App-Layout: die Ansicht füllt genau den Bildschirm. Brett, Spielerleisten
+  // und der untere Bereich (Eröffnung, Graph, Zugleiste, Knöpfe) haben feste Höhen,
+  // nur der Kommentar dazwischen wächst/scrollt – so springt „Weiter“ nie.
   const viewportHeight = useViewportHeight();
-  const RESERVED = 336; // Kopf, Spielerleisten, Kommentar (Mindesthöhe), Knöpfe, Abstände
+  const rootRef = useRef<HTMLDivElement>(null);
+  const topStripRef = useRef<HTMLDivElement>(null);
+  const bottomStripRef = useRef<HTMLDivElement>(null);
+  const bottomAreaRef = useRef<HTMLDivElement>(null);
+  const safeProbeRef = useRef<HTMLDivElement>(null);
+  const topStripH = useElementHeight(topStripRef);
+  const bottomStripH = useElementHeight(bottomStripRef);
+  const bottomAreaH = useElementHeight(bottomAreaRef);
+  const safeBottom = useElementHeight(safeProbeRef);
+  const [rootTop, setRootTop] = useState(56);
+  useLayoutEffect(() => {
+    const el = rootRef.current;
+    if (el)
+      setRootTop(Math.round(el.getBoundingClientRect().top + window.scrollY));
+  }, [viewportHeight]);
+  const rootHeight = Math.max(480, viewportHeight - rootTop - safeBottom);
+  const COMMENT_MIN = 96;
   const boardWidth = Math.max(
-    220,
-    Math.min(containerWidth - 22, viewportHeight - RESERVED)
+    200,
+    Math.min(
+      containerWidth - 22,
+      rootHeight - topStripH - bottomStripH - bottomAreaH - COMMENT_MIN - 12
+    )
   );
+
+  // Eröffnung bis zum aktuellen Zug (am Start: die der ganzen Partie)
+  let currentOpening: string | null =
+    ply === 0 ? (review.opening ?? null) : null;
+  for (const m of moves) {
+    if (m.ply > ply) break;
+    if (m.opening) currentOpening = m.opening;
+  }
 
   let fen = review.startFen;
   let lastMove: { from: string; to: string } | undefined;
@@ -325,47 +363,67 @@ export default function StepScreen({
       move.classification === C.Miss);
 
   return (
-    <Box px={1.5} pb="calc(16px + env(safe-area-inset-bottom))">
-      <PlayerStrip
-        name={player(top).name}
-        rating={player(top).rating}
-        color={top}
-        avatar={avatars[top]}
-        isUser={top === userColor}
-        right={
-          <Box display="flex">
-            <IconButton
-              size="small"
-              aria-label={sound ? "Ton aus" : "Ton an"}
-              onClick={toggleSound}
-            >
-              <Icon
-                icon={sound ? "mdi:volume-high" : "mdi:volume-off"}
-                width={20}
-              />
-            </IconButton>
-            <IconButton
-              size="small"
-              aria-label="Stellung erkunden"
-              onClick={() => setExplore("explore")}
-            >
-              <Icon icon="mdi:compass-outline" width={20} />
-            </IconButton>
-            <IconButton
-              size="small"
-              aria-label="Brett drehen"
-              onClick={() =>
-                setOrientation((o) => (o === "white" ? "black" : "white"))
-              }
-            >
-              <Icon icon="mdi:rotate-3d-variant" width={20} />
-            </IconButton>
-          </Box>
-        }
+    <Box
+      ref={rootRef}
+      px={1.5}
+      display="flex"
+      flexDirection="column"
+      sx={{ height: rootHeight, overflow: "hidden" }}
+    >
+      <Box
+        ref={safeProbeRef}
+        aria-hidden
+        sx={{
+          position: "fixed",
+          left: 0,
+          width: 0,
+          visibility: "hidden",
+          height: "env(safe-area-inset-bottom)",
+        }}
       />
+      <Box ref={topStripRef} flexShrink={0}>
+        <PlayerStrip
+          name={player(top).name}
+          rating={player(top).rating}
+          color={top}
+          avatar={avatars[top]}
+          isUser={top === userColor}
+          right={
+            <Box display="flex">
+              <IconButton
+                size="small"
+                aria-label={sound ? "Ton aus" : "Ton an"}
+                onClick={toggleSound}
+              >
+                <Icon
+                  icon={sound ? "mdi:volume-high" : "mdi:volume-off"}
+                  width={20}
+                />
+              </IconButton>
+              <IconButton
+                size="small"
+                aria-label="Stellung erkunden"
+                onClick={() => setExplore("explore")}
+              >
+                <Icon icon="mdi:compass-outline" width={20} />
+              </IconButton>
+              <IconButton
+                size="small"
+                aria-label="Brett drehen"
+                onClick={() =>
+                  setOrientation((o) => (o === "white" ? "black" : "white"))
+                }
+              >
+                <Icon icon="mdi:rotate-3d-variant" width={20} />
+              </IconButton>
+            </Box>
+          }
+        />
+      </Box>
 
       <Box
         ref={containerRef}
+        flexShrink={0}
         data-testid="review-board-area"
         display="flex"
         justifyContent="center"
@@ -417,13 +475,15 @@ export default function StepScreen({
         </Box>
       </Box>
 
-      <PlayerStrip
-        name={player(bottom).name}
-        rating={player(bottom).rating}
-        color={bottom}
-        avatar={avatars[bottom]}
-        isUser={bottom === userColor}
-      />
+      <Box ref={bottomStripRef} flexShrink={0}>
+        <PlayerStrip
+          name={player(bottom).name}
+          rating={player(bottom).rating}
+          color={bottom}
+          avatar={avatars[bottom]}
+          isUser={bottom === userColor}
+        />
+      </Box>
 
       {/* Kommentar */}
       <Box
@@ -434,7 +494,10 @@ export default function StepScreen({
           borderRadius: 2.5,
           backgroundColor: COLORS.surface,
           borderLeft: `4px solid ${coachColor}`,
-          minHeight: 112,
+          flex: "1 1 0",
+          minHeight: 0,
+          overflowY: "auto",
+          overscrollBehavior: "contain",
           animation: reducedMotion
             ? undefined
             : "coachIn .35s cubic-bezier(.2,1.2,.4,1)",
@@ -627,146 +690,150 @@ export default function StepScreen({
         )}
       </Box>
 
-      {/* Steuerung – klebt unten, damit „Weiter“ ohne Scrollen erreichbar ist */}
-      <Box
-        display="flex"
-        gap={1}
-        mt={1.25}
-        data-testid="review-controls"
-        sx={{
-          position: "sticky",
-          bottom: 0,
-          zIndex: 10,
-          mx: -1.5,
-          px: 1.5,
-          pt: 1,
-          pb: "calc(10px + env(safe-area-inset-bottom))",
-          background: `linear-gradient(to bottom, transparent 0, ${COLORS.bg} 10px)`,
-        }}
-      >
-        <Button
-          variant="contained"
-          color="secondary"
-          onClick={prev}
-          disabled={ply === 0 && !bestLine}
-          aria-label="Zurück"
-          sx={{ minWidth: 56, height: 52 }}
+      <Box ref={bottomAreaRef} flexShrink={0} data-testid="review-bottom">
+        {/* Eröffnung (klein) */}
+        <Typography
+          data-testid="opening-name"
+          fontSize={12}
+          color="text.secondary"
+          noWrap
+          mt={0.75}
+          sx={{ minHeight: 18 }}
         >
-          <Icon icon="mdi:chevron-left" width={30} />
-        </Button>
-        {move &&
-          !move.isBestPlayed &&
-          move.bestLineUci.length > 0 &&
-          move.classification !== C.Book &&
-          move.classification !== C.Forced && (
-            <Button
-              variant="contained"
-              color="secondary"
-              onClick={() =>
-                bestLine ? setBestLine(null) : setBestLine({ step: 0 })
-              }
-              sx={{
-                height: 52,
-                px: 1.5,
-                fontWeight: 700,
-                whiteSpace: "nowrap",
-              }}
-              startIcon={
-                <Icon
-                  icon={bestLine ? "mdi:undo" : "mdi:star-four-points"}
-                  width={18}
-                />
-              }
-            >
-              {bestLine ? "Zur Partie" : "Bester Zug"}
-            </Button>
-          )}
-        <Button
-          variant="contained"
-          onClick={next}
-          sx={{ flex: 1, height: 52, fontSize: 18, fontWeight: 800 }}
-          endIcon={
-            <Icon
-              icon={atEnd ? "mdi:flag-checkered" : "mdi:chevron-right"}
-              width={26}
-            />
-          }
+          {currentOpening ? `📖 ${currentOpening}` : "\u00a0"}
+        </Typography>
+        {/* Bewertungsverlauf */}
+        <Box mt={0.5}>
+          <EvalGraph
+            winCurve={review.winCurve}
+            moves={moves}
+            height={48}
+            current={ply}
+            onSelect={(p) => goTo(p, p === ply + 1)}
+          />
+        </Box>
+
+        {/* Zugleiste */}
+        <Box
+          ref={stripRef}
+          data-testid="move-strip"
+          mt={1}
+          position="relative"
+          display="flex"
+          gap={0.5}
+          sx={{
+            overflowX: "auto",
+            scrollbarWidth: "none",
+            "&::-webkit-scrollbar": { display: "none" },
+            py: 0.5,
+          }}
         >
-          {ply === 0 ? "Start" : atEnd ? "Fertig" : "Weiter"}
-        </Button>
-      </Box>
-
-      {/* Bewertungsverlauf */}
-      <Box mt={1.5}>
-        <EvalGraph
-          winCurve={review.winCurve}
-          moves={moves}
-          height={48}
-          current={ply}
-          onSelect={(p) => goTo(p, p === ply + 1)}
-        />
-      </Box>
-
-      {/* Zugleiste */}
-      <Box
-        ref={stripRef}
-        data-testid="move-strip"
-        mt={1}
-        position="relative"
-        display="flex"
-        gap={0.5}
-        sx={{
-          overflowX: "auto",
-          scrollbarWidth: "none",
-          "&::-webkit-scrollbar": { display: "none" },
-          py: 0.5,
-        }}
-      >
-        {moves.map((m) => (
-          <Box key={m.ply} display="flex" alignItems="center" flexShrink={0}>
-            {m.color === "w" && (
-              <Typography
-                fontSize={13}
-                color="text.secondary"
-                mr={0.5}
-                ml={m.ply > 1 ? 0.75 : 0}
-              >
-                {m.moveNumber}.
-              </Typography>
-            )}
-            <ButtonBase
-              data-ply={m.ply}
-              onClick={() => goTo(m.ply, true)}
-              sx={{
-                px: 0.75,
-                py: 0.5,
-                borderRadius: 1,
-                gap: 0.4,
-                fontFamily: "inherit",
-                fontSize: 14,
-                fontWeight: m.ply === ply ? 800 : 500,
-                backgroundColor:
-                  m.ply === ply ? COLORS.surfaceRaised : "transparent",
-                outline: m.ply === ply ? `1px solid ${COLORS.border}` : "none",
-                color:
-                  m.classification && STRIP_ICON.has(m.classification)
-                    ? CLASSIFICATION_COLORS[m.classification]
-                    : "text.primary",
-              }}
-            >
-              {m.classification && STRIP_ICON.has(m.classification) && (
-                <Box
-                  component="img"
-                  src={`/icons/classification/${m.classification}.png`}
-                  alt=""
-                  width={16}
-                  height={16}
-                />
+          {moves.map((m) => (
+            <Box key={m.ply} display="flex" alignItems="center" flexShrink={0}>
+              {m.color === "w" && (
+                <Typography
+                  fontSize={13}
+                  color="text.secondary"
+                  mr={0.5}
+                  ml={m.ply > 1 ? 0.75 : 0}
+                >
+                  {m.moveNumber}.
+                </Typography>
               )}
-              {m.sanDe}
-            </ButtonBase>
-          </Box>
-        ))}
+              <ButtonBase
+                data-ply={m.ply}
+                onClick={() => goTo(m.ply, true)}
+                sx={{
+                  px: 0.75,
+                  py: 0.5,
+                  borderRadius: 1,
+                  gap: 0.4,
+                  fontFamily: "inherit",
+                  fontSize: 14,
+                  fontWeight: m.ply === ply ? 800 : 500,
+                  backgroundColor:
+                    m.ply === ply ? COLORS.surfaceRaised : "transparent",
+                  outline:
+                    m.ply === ply ? `1px solid ${COLORS.border}` : "none",
+                  color:
+                    m.classification && STRIP_ICON.has(m.classification)
+                      ? CLASSIFICATION_COLORS[m.classification]
+                      : "text.primary",
+                }}
+              >
+                {m.classification && STRIP_ICON.has(m.classification) && (
+                  <Box
+                    component="img"
+                    src={`/icons/classification/${m.classification}.png`}
+                    alt=""
+                    width={16}
+                    height={16}
+                  />
+                )}
+                {m.sanDe}
+              </ButtonBase>
+            </Box>
+          ))}
+        </Box>
+        {/* Steuerung – klebt unten, damit „Weiter“ ohne Scrollen erreichbar ist */}
+        <Box
+          display="flex"
+          gap={1}
+          mt={0.75}
+          data-testid="review-controls"
+          sx={{ pb: 1 }}
+        >
+          <Button
+            variant="contained"
+            color="secondary"
+            onClick={prev}
+            disabled={ply === 0 && !bestLine}
+            aria-label="Zurück"
+            sx={{ minWidth: 56, height: 52 }}
+          >
+            <Icon icon="mdi:chevron-left" width={30} />
+          </Button>
+          {move &&
+            !move.isBestPlayed &&
+            move.bestLineUci.length > 0 &&
+            move.classification !== C.Book &&
+            move.classification !== C.Forced && (
+              <Button
+                variant="contained"
+                color="secondary"
+                onClick={() =>
+                  bestLine ? setBestLine(null) : setBestLine({ step: 0 })
+                }
+                sx={{
+                  height: 52,
+                  px: 1.5,
+                  fontWeight: 700,
+                  whiteSpace: "nowrap",
+                }}
+                startIcon={
+                  <Icon
+                    icon={bestLine ? "mdi:undo" : "mdi:star-four-points"}
+                    width={18}
+                  />
+                }
+              >
+                {bestLine ? "Zur Partie" : "Bester Zug"}
+              </Button>
+            )}
+          <Button
+            variant="contained"
+            onClick={next}
+            sx={{ flex: 1, height: 52, fontSize: 18, fontWeight: 800 }}
+            endIcon={
+              <Icon
+                icon={atEnd ? "mdi:flag-checkered" : "mdi:chevron-right"}
+                width={26}
+              />
+            }
+          >
+            {ply === 0 ? "Start" : atEnd ? "Fertig" : "Weiter"}
+          </Button>
+        </Box>
       </Box>
       <ExploreDialog
         open={!!explore}

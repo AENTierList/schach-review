@@ -64,6 +64,28 @@ test("Review: Zeit-Auswertung, Spielstärke, Bilanz, Motive, Export, Erkunden", 
   await page.screenshot({ path: shot("erkunden", info.project.name) });
   await dialog.getByRole("button", { name: "Zur Partie" }).click();
   await expect(dialog).toBeHidden();
+
+  // Eröffnung klein sichtbar; „Weiter“ springt nicht, Graph unten nie abgeschnitten
+  await page.locator('[data-ply="6"]').click();
+  await expect(page.getByTestId("opening-name")).toContainText("Philidor");
+  const weiter = page.getByRole("button", { name: "Weiter" });
+  const vh = page.viewportSize()!.height;
+  const ys: number[] = [];
+  for (let i = 0; i < 6; i++) {
+    const box = (await weiter.boundingBox())!;
+    ys.push(Math.round(box.y));
+    expect(box.y + box.height).toBeLessThanOrEqual(vh);
+    const bottom = (await page.getByTestId("review-bottom").boundingBox())!;
+    expect(bottom.y + bottom.height).toBeLessThanOrEqual(vh + 1);
+    await weiter.click();
+    await page.waitForTimeout(150);
+  }
+  expect(new Set(ys).size).toBe(1);
+  const scroll = await page.evaluate(
+    () => document.documentElement.scrollHeight - window.innerHeight
+  );
+  expect(scroll).toBeLessThanOrEqual(1);
+  await page.screenshot({ path: shot("layout-fest", info.project.name) });
 });
 
 test("Review: Selbst probieren nach einem Patzer", async ({ page }, info) => {
@@ -233,7 +255,7 @@ test("Einstellungen: heller Modus, Brett, Engine-Stufe", async ({
       page.evaluate(() => getComputedStyle(document.body).backgroundColor)
     )
     .toBe("rgb(243, 241, 236)");
-  await page.getByRole("button", { name: "Brett Turnier" }).click();
+  await page.getByRole("button", { name: "Brett Niki" }).click();
   await page.getByRole("button", { name: "Gründlich" }).click();
   await expect(page.getByText("Tiefe 20 – am besten im WLAN")).toBeVisible();
   await noHorizontalScroll(page);
@@ -248,7 +270,7 @@ test("Einstellungen: heller Modus, Brett, Engine-Stufe", async ({
   await page.screenshot({ path: shot("start-hell", info.project.name) });
   // Einstellungen bleiben gespeichert
   expect(await page.evaluate(() => localStorage.getItem("boardTheme"))).toBe(
-    '"gruen"'
+    '"niki"'
   );
 });
 

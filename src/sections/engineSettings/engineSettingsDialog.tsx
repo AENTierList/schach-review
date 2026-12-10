@@ -13,8 +13,6 @@ import {
   DialogActions,
   Typography,
   Grid2 as Grid,
-  Box,
-  useTheme,
 } from "@mui/material";
 import {
   engineNameAtom,
@@ -27,14 +25,8 @@ import { useAtomLocalStorage } from "@/hooks/useAtomLocalStorage";
 import { useEffect } from "react";
 import { isEngineSupported } from "@/lib/engine/shared";
 import { useAtom } from "jotai";
-import { boardHueAtom, pieceSetAtom } from "@/components/board/states";
-import Image from "next/image";
-import {
-  DEFAULT_ENGINE,
-  ENGINE_LABELS,
-  PIECE_SETS,
-  STRONGEST_ENGINE,
-} from "@/constants";
+import { boardHueAtom } from "@/components/board/states";
+import { DEFAULT_ENGINE, ENGINE_LABELS, STRONGEST_ENGINE } from "@/constants";
 import { getRecommendedWorkersNb } from "@/lib/engine/worker";
 
 interface Props {
@@ -56,11 +48,7 @@ export default function EngineSettingsDialog({ open, onClose }: Props) {
     engineNameAtom
   );
   const [boardHue, setBoardHue] = useAtom(boardHueAtom);
-  const [pieceSet, setPieceSet] = useAtom(pieceSetAtom);
   const [engineWorkersNb, setEngineWorkersNb] = useAtom(engineWorkersNbAtom);
-
-  const theme = useTheme();
-  const isDarkMode = theme.palette.mode === "dark";
 
   useEffect(() => {
     if (!isEngineSupported(engineName)) {
@@ -160,43 +148,6 @@ export default function EngineSettingsDialog({ open, onClose }: Props) {
               min={0}
               max={360}
             />
-          </Grid>
-
-          <Grid
-            container
-            justifyContent="center"
-            alignItems="center"
-            size={{ xs: 12, sm: 4, md: 3 }}
-          >
-            <FormControl variant="outlined">
-              <InputLabel id="dialog-select-label">Piece set</InputLabel>
-              <Select
-                labelId="dialog-select-label"
-                id="dialog-select"
-                displayEmpty
-                input={<OutlinedInput label="Piece set" />}
-                value={pieceSet}
-                onChange={(e) =>
-                  setPieceSet(e.target.value as (typeof PIECE_SETS)[number])
-                }
-                sx={{ width: 200, maxWidth: "100%" }}
-              >
-                {PIECE_SETS.map((name) => (
-                  <MenuItem key={name} value={name}>
-                    <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
-                      <Image
-                        loading="lazy"
-                        src={`/piece/${name}/${isDarkMode ? "w" : "b"}N.svg`}
-                        alt={`${name} knight`}
-                        width={24}
-                        height={24}
-                      />
-                      {name}
-                    </Box>
-                  </MenuItem>
-                ))}
-              </Select>
-            </FormControl>
           </Grid>
 
           <Grid

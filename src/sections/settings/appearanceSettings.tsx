@@ -1,6 +1,4 @@
 /** Einstellungen: Analyse-Stufe, Auto-Analyse, Benachrichtigungen, Design und Brett. */
-import { pieceSetAtom } from "@/components/board/states";
-import { PIECE_SETS } from "@/constants";
 import {
   notificationsSupported,
   requestNotificationPermission,
@@ -153,9 +151,6 @@ export function AnalysisSettings() {
 export function AppearanceSettings() {
   const [mode, setMode] = useAtom(themeModeAtom);
   const [board, setBoard] = useAtom(boardThemeAtom);
-  const [pieces, setPieces] = useAtom(pieceSetAtom);
-  const [allPieces, setAllPieces] = useState(false);
-  const shownPieces = allPieces ? PIECE_SETS : PIECE_SETS.slice(0, 8);
 
   return (
     <>
@@ -224,59 +219,6 @@ export function AppearanceSettings() {
             );
           })}
         </Box>
-      </Block>
-      <Block title="Figuren">
-        <Box display="grid" gridTemplateColumns="repeat(4, 1fr)" gap={1}>
-          {shownPieces.map((set) => (
-            <ButtonBase
-              key={set}
-              onClick={() => setPieces(set)}
-              aria-label={`Figuren ${set}`}
-              aria-pressed={pieces === set}
-              sx={{
-                flexDirection: "column",
-                p: 0.5,
-                borderRadius: 2,
-                border: `2px solid ${pieces === set ? COLORS.green : "transparent"}`,
-                backgroundColor: BOARD_THEMES[board]?.light ?? "#f0d9b5",
-              }}
-            >
-              <Box display="flex">
-                <Box
-                  component="img"
-                  src={`/piece/${set}/wN.svg`}
-                  alt=""
-                  width={30}
-                  height={30}
-                />
-                <Box
-                  component="img"
-                  src={`/piece/${set}/bQ.svg`}
-                  alt=""
-                  width={30}
-                  height={30}
-                />
-              </Box>
-              <Typography
-                fontSize={10.5}
-                fontWeight={700}
-                color="#262421"
-                noWrap
-                maxWidth="100%"
-              >
-                {set === "eigen" ? "Eigene" : set}
-              </Typography>
-            </ButtonBase>
-          ))}
-        </Box>
-        {!allPieces && PIECE_SETS.length > 8 && (
-          <ButtonBase
-            onClick={() => setAllPieces(true)}
-            sx={{ mt: 1, color: COLORS.green, fontWeight: 700, fontSize: 14 }}
-          >
-            Alle {PIECE_SETS.length} Figurensets zeigen
-          </ButtonBase>
-        )}
       </Block>
     </>
   );
