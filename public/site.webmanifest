@@ -1,32 +1,43 @@
 {
+  "id": "/",
   "name": "drachiianalysis",
   "short_name": "drachiianalysis",
-  "description": "Kostenlose Partieanalyse für deine chess.com-Partien – direkt auf dem Handy.",
+  "description": "Kostenlose Partieanalyse für deine chess.com- und Lichess-Partien – direkt auf dem Handy.",
   "lang": "de",
-  "start_url": "/",
+  "dir": "ltr",
+  "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
   "theme_color": "#21201d",
   "background_color": "#302e2b",
+  "categories": ["games", "education", "sports"],
+  "prefer_related_applications": false,
   "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/maskable-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
     {
-      "src": "/android-chrome-192x192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "name": "Training",
+      "short_name": "Training",
+      "description": "Eigene Fehler nachspielen",
+      "url": "/training?source=shortcut",
+      "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }]
     },
     {
-      "src": "/android-chrome-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
+      "name": "Profil",
+      "short_name": "Profil",
+      "url": "/profile?source=shortcut",
+      "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }]
     },
     {
-      "src": "/maskable-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
+      "name": "PGN importieren",
+      "short_name": "Import",
+      "url": "/import?source=shortcut",
+      "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }]
     }
   ]
 }

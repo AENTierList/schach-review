@@ -8,6 +8,10 @@ import ChesscomLinker from "@/sections/auth/chesscomLinker";
 import LichessLinker from "@/sections/auth/lichessLinker";
 import EngineSettingsDialog from "@/sections/engineSettings/engineSettingsDialog";
 import {
+  AnalysisSettings,
+  AppearanceSettings,
+} from "@/sections/settings/appearanceSettings";
+import {
   Alert,
   Box,
   Button,
@@ -181,15 +185,30 @@ export default function SettingsPage() {
         )}
       </Section>
 
-      <Section title="Analyse & Brett">
+      <Section title="Analyse">
+        <AnalysisSettings />
         <Row
-          icon="mdi:chess-board"
-          label="Engine, Brett und Figuren"
+          icon="mdi:tune-variant"
+          label="Weitere Engine-Einstellungen"
           onClick={() => setEngineOpen(true)}
         />
       </Section>
 
+      <Section title="Aussehen">
+        <AppearanceSettings />
+      </Section>
+
       <Section title="Weitere Werkzeuge">
+        <Row
+          icon="mdi:file-import-outline"
+          label="PGN importieren"
+          onClick={() => router.push("/import")}
+        />
+        <Row
+          icon="mdi:target"
+          label="Training: Fehler nachspielen"
+          onClick={() => router.push("/training")}
+        />
         <Row
           icon="mdi:robot"
           label="Gegen Stockfish spielen"

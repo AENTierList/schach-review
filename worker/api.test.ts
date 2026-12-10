@@ -109,7 +109,7 @@ describe("Profil und Analysen", () => {
     await call("PUT", "/api/analyses/li-abcd1234", { accuracy: { white: 88, black: 70 } });
     const summary = { v: 1, color: "w", accuracy: 88, counts: { brilliant: 1 } };
     expect((await call("PUT", "/api/analyses/li-abcd1234/summary", summary)).status).toBe(200);
-    expect((await call("PUT", "/api/analyses/li-abcd1234/summary", "x".repeat(5000))).status).toBe(413);
+    expect((await call("PUT", "/api/analyses/li-abcd1234/summary", "x".repeat(30000))).status).toBe(413);
     const stats = await call("GET", "/api/stats");
     expect(stats.body.analyses).toHaveLength(1);
     expect(stats.body.analyses[0]).toMatchObject({ gameId: "li-abcd1234", accuracyWhite: 88, summary });
@@ -128,5 +128,51 @@ describe("Profil und Analysen", () => {
     await call("PUT", "/api/analyses/g1", { accuracy: { white: 1, black: 2 } });
     expect((await call("DELETE", "/api/me")).status).toBe(200);
     expect((await call("POST", "/api/auth/login", { username: "Drachi", password: "geheim123" })).status).toBe(401);
+  });
+});
+
+describe("Freunde", () => {
+  it("Anfrage, Annahme, Statistik und Feed", async () => {
+    const a = setup();
+    const env2 = a; // gleiche DB über zwei Sitzungen: zweiten Nutzer im selben setup anlegen
+    await a.call("POST", "/api/auth/register", { username: "Anna", password: "geheim123" });
+    const annaId = (await a.call("GET", "/api/me")).body.user.id;
+    await a.call("PUT", "/api/analyses/g1", { accuracy: { white: 91, black: 70 } });
+    await a.call("PUT", "/api/analyses/g1/summary", {
+      v: 1, accuracy: 91, endTime: 5, counts: { brilliant: 1 },
+      ext: { pgn: "1. e4 *", mistakes: [{ fen: "x" }], phases: {} },
+    });
+    expect((await a.call("GET", "/api/analyses/g1/summary")).body.ext.pgn).toBe("1. e4 *");
+    a.clearCookie();
+    await env2.call("POST", "/api/auth/register", { username: "Bert", password: "geheim123" });
+
+    expect((await env2.call("POST", "/api/friends", { username: "Niemand" })).status).toBe(404);
+    expect((await env2.call("POST", "/api/friends", { username: "Bert" })).body.error).toBe("friend_self");
+    expect((await env2.call("POST", "/api/friends", { username: "anna" })).status).toBe(201);
+    let list = (await env2.call("GET", "/api/friends")).body;
+    expect(list.outgoing[0].username).toBe("Anna");
+    // vor der Annahme keine Statistik
+    expect((await env2.call("GET", `/api/friends/${annaId}/stats`)).status).toBe(404);
+
+    // Anna nimmt an
+    a.clearCookie();
+    await a.call("POST", "/api/auth/login", { username: "Anna", password: "geheim123" });
+    list = (await a.call("GET", "/api/friends")).body;
+    expect(list.incoming[0].username).toBe("Bert");
+    const bertId = list.incoming[0].id;
+    expect((await a.call("POST", `/api/friends/${bertId}/accept`, {})).status).toBe(200);
+
+    a.clearCookie();
+    await env2.call("POST", "/api/auth/login", { username: "Bert", password: "geheim123" });
+    list = (await env2.call("GET", "/api/friends")).body;
+    expect(list.friends.map((f: { username: string }) => f.username)).toEqual(["Anna"]);
+    const stats = (await env2.call("GET", `/api/friends/${annaId}/stats`)).body;
+    expect(stats.analyses[0].summary.accuracy).toBe(91);
+    expect(stats.analyses[0].summary.ext.pgn).toBeUndefined();
+    const feed = (await env2.call("GET", "/api/friends/feed")).body.feed;
+    expect(feed[0].username).toBe("Anna");
+
+    expect((await env2.call("DELETE", `/api/friends/${annaId}`)).status).toBe(200);
+    expect((await env2.call("GET", "/api/friends")).body.friends).toEqual([]);
   });
 });

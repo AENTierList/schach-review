@@ -151,6 +151,7 @@ export const lichessApi = {
       max: String(LICHESS_PAGE_SIZE),
       pgnInJson: "true",
       opening: "true",
+      clocks: "true",
       sort: "dateDesc",
       perfType: "ultraBullet,bullet,blitz,rapid,classical,correspondence",
     });

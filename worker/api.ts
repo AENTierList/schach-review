@@ -21,7 +21,8 @@ const SESSION_DAYS = 90;
 const MAX_FAILURES = 5;
 const LOCK_MINUTES = 5;
 const MAX_ANALYSIS_BYTES = 1_500_000;
-const MAX_SUMMARY_BYTES = 4_000;
+const MAX_SUMMARY_BYTES = 24_000;
+const MAX_FRIENDS = 100;
 
 const USERNAME_RE = /^[A-Za-z0-9_-]{3,24}$/;
 const CHESSCOM_RE = /^[A-Za-z0-9_-]{3,25}$/;
@@ -321,6 +322,9 @@ const deleteAccount = async (env: ApiEnv, request: Request) => {
   const { user } = await requireUser(env, request);
   await env.DB.batch([
     env.DB.prepare("DELETE FROM analyses WHERE user_id = ?").bind(user.id),
+    env.DB.prepare(
+      "DELETE FROM friendships WHERE requester_id = ? OR addressee_id = ?"
+    ).bind(user.id, user.id),
     env.DB.prepare("DELETE FROM sessions WHERE user_id = ?").bind(user.id),
     env.DB.prepare("DELETE FROM users WHERE id = ?").bind(user.id),
   ]);
@@ -393,6 +397,196 @@ const putAnalysis = async (env: ApiEnv, request: Request, gameId: string) => {
   return json({ ok: true });
 };
 
+
+const getSummary = async (env: ApiEnv, request: Request, gameId: string) => {
+  const { user } = await requireUser(env, request);
+  const row = await env.DB.prepare(
+    "SELECT summary FROM analyses WHERE user_id = ? AND game_id = ?"
+  )
+    .bind(user.id, gameId)
+    .first<{ summary: string | null }>();
+  if (!row?.summary) throw new HttpError(404, "not_found");
+  return new Response(row.summary, {
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+  });
+};
+
+// ---------- Freunde ----------
+
+interface FriendRow {
+  id: string;
+  username: string;
+  chesscom_username: string | null;
+  lichess_username: string | null;
+  status: "pending" | "accepted";
+  requester_id: string;
+  created_at: number;
+}
+
+const friendRows = async (env: ApiEnv, userId: string) =>
+  (
+    await env.DB.prepare(
+      `SELECT u.id, u.username, u.chesscom_username, u.lichess_username,
+              f.status, f.requester_id, f.created_at
+       FROM friendships f
+       JOIN users u ON u.id = CASE WHEN f.requester_id = ?1 THEN f.addressee_id ELSE f.requester_id END
+       WHERE f.requester_id = ?1 OR f.addressee_id = ?1
+       ORDER BY u.username COLLATE NOCASE`
+    )
+      .bind(userId)
+      .all<FriendRow>()
+  ).results;
+
+const friendView = (r: FriendRow) => ({
+  id: r.id,
+  username: r.username,
+  chesscomUsername: r.chesscom_username,
+  lichessUsername: r.lichess_username,
+  since: r.created_at,
+});
+
+const listFriends = async (env: ApiEnv, request: Request) => {
+  const { user } = await requireUser(env, request);
+  const rows = await friendRows(env, user.id);
+  return json({
+    friends: rows.filter((r) => r.status === "accepted").map(friendView),
+    incoming: rows
+      .filter((r) => r.status === "pending" && r.requester_id !== user.id)
+      .map(friendView),
+    outgoing: rows
+      .filter((r) => r.status === "pending" && r.requester_id === user.id)
+      .map(friendView),
+  });
+};
+
+const requestFriend = async (env: ApiEnv, request: Request) => {
+  const { user } = await requireUser(env, request);
+  const body = await readJson<{ username?: unknown }>(request);
+  const name = typeof body.username === "string" ? body.username.trim() : "";
+  if (!USERNAME_RE.test(name)) throw new HttpError(400, "invalid_username");
+  const other = await env.DB.prepare("SELECT id FROM users WHERE username = ?")
+    .bind(name)
+    .first<{ id: string }>();
+  if (!other) throw new HttpError(404, "user_not_found");
+  if (other.id === user.id) throw new HttpError(400, "friend_self");
+  const rows = await friendRows(env, user.id);
+  if (rows.length >= MAX_FRIENDS) throw new HttpError(400, "too_many_friends");
+  const existing = rows.find((r) => r.id === other.id);
+  if (existing?.status === "accepted") throw new HttpError(409, "already_friends");
+  if (existing && existing.requester_id === other.id) {
+    // Gegenseitige Anfrage → direkt befreundet
+    await env.DB.prepare(
+      "UPDATE friendships SET status = 'accepted' WHERE requester_id = ? AND addressee_id = ?"
+    )
+      .bind(other.id, user.id)
+      .run();
+    return json({ status: "accepted" });
+  }
+  if (!existing) {
+    await env.DB.prepare(
+      "INSERT INTO friendships (requester_id, addressee_id, status, created_at) VALUES (?, ?, 'pending', ?)"
+    )
+      .bind(user.id, other.id, now())
+      .run();
+  }
+  return json({ status: "pending" }, 201);
+};
+
+const acceptFriend = async (env: ApiEnv, request: Request, otherId: string) => {
+  const { user } = await requireUser(env, request);
+  const result = await env.DB.prepare(
+    "UPDATE friendships SET status = 'accepted' WHERE requester_id = ? AND addressee_id = ? AND status = 'pending'"
+  )
+    .bind(otherId, user.id)
+    .run();
+  if ((result as { meta?: { changes?: number } }).meta?.changes === 0)
+    throw new HttpError(404, "not_found");
+  return json({ ok: true });
+};
+
+const removeFriend = async (env: ApiEnv, request: Request, otherId: string) => {
+  const { user } = await requireUser(env, request);
+  await env.DB.prepare(
+    `DELETE FROM friendships WHERE (requester_id = ?1 AND addressee_id = ?2)
+       OR (requester_id = ?2 AND addressee_id = ?1)`
+  )
+    .bind(user.id, otherId)
+    .run();
+  return json({ ok: true });
+};
+
+const requireFriend = async (env: ApiEnv, userId: string, otherId: string) => {
+  const row = await env.DB.prepare(
+    `SELECT 1 AS ok FROM friendships WHERE status = 'accepted' AND
+       ((requester_id = ?1 AND addressee_id = ?2) OR (requester_id = ?2 AND addressee_id = ?1))`
+  )
+    .bind(userId, otherId)
+    .first<{ ok: number }>();
+  if (!row) throw new HttpError(404, "not_found");
+};
+
+/** Zusammenfassung ohne PGN und Übungsstellungen (nur Zahlen für Freunde). */
+const publicSummary = (raw: string | null) => {
+  if (!raw) return null;
+  try {
+    const s = JSON.parse(raw);
+    if (s?.ext) {
+      delete s.ext.pgn;
+      delete s.ext.mistakes;
+    }
+    return s;
+  } catch {
+    return null;
+  }
+};
+
+const friendStats = async (env: ApiEnv, request: Request, otherId: string) => {
+  const { user } = await requireUser(env, request);
+  await requireFriend(env, user.id, otherId);
+  const { results } = await env.DB.prepare(
+    `SELECT game_id, summary, created_at FROM analyses
+     WHERE user_id = ? AND summary IS NOT NULL ORDER BY created_at DESC LIMIT 500`
+  )
+    .bind(otherId)
+    .all<{ game_id: string; summary: string | null; created_at: number }>();
+  return json({
+    analyses: results.map((r) => ({
+      gameId: r.game_id,
+      accuracyWhite: null,
+      accuracyBlack: null,
+      analyzedAt: r.created_at,
+      summary: publicSummary(r.summary),
+    })),
+  });
+};
+
+/** Höhepunkte der Freunde: Partien mit brillanten Zügen oder ≥ 90 % Genauigkeit. */
+const friendFeed = async (env: ApiEnv, request: Request) => {
+  const { user } = await requireUser(env, request);
+  const { results } = await env.DB.prepare(
+    `SELECT u.id AS friend_id, u.username, a.game_id, a.summary, a.created_at
+     FROM friendships f
+     JOIN users u ON u.id = CASE WHEN f.requester_id = ?1 THEN f.addressee_id ELSE f.requester_id END
+     JOIN analyses a ON a.user_id = u.id
+     WHERE f.status = 'accepted' AND (f.requester_id = ?1 OR f.addressee_id = ?1)
+       AND a.summary IS NOT NULL
+       AND (json_extract(a.summary, '$.counts.brilliant') > 0
+            OR json_extract(a.summary, '$.accuracy') >= 90)
+     ORDER BY json_extract(a.summary, '$.endTime') DESC
+     LIMIT 40`
+  )
+    .bind(user.id)
+    .all<{ friend_id: string; username: string; game_id: string; summary: string; created_at: number }>();
+  return json({
+    feed: results.map((r) => ({
+      friendId: r.friend_id,
+      username: r.username,
+      gameId: r.game_id,
+      summary: publicSummary(r.summary),
+    })),
+  });
+};
+
 export const handleApi = async (request: Request, env: ApiEnv): Promise<Response> => {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, "");
@@ -416,7 +610,19 @@ export const handleApi = async (request: Request, env: ApiEnv): Promise<Response
     if (path === "/api/stats" && method === "GET") return await listStats(env, request);
 
     if (path === "/api/analyses" && method === "GET") return await listAnalyses(env, request, url);
+    if (path === "/api/friends" && method === "GET") return await listFriends(env, request);
+    if (path === "/api/friends" && method === "POST") return await requestFriend(env, request);
+    if (path === "/api/friends/feed" && method === "GET") return await friendFeed(env, request);
+    const friendMatch = path.match(/^\/api\/friends\/([0-9a-f-]{8,64})(\/accept|\/stats)?$/);
+    if (friendMatch) {
+      const [, otherId, action] = friendMatch;
+      if (action === "/accept" && method === "POST") return await acceptFriend(env, request, otherId);
+      if (action === "/stats" && method === "GET") return await friendStats(env, request, otherId);
+      if (!action && method === "DELETE") return await removeFriend(env, request, otherId);
+    }
     const summaryMatch = path.match(/^\/api\/analyses\/([^/]+)\/summary$/);
+    if (summaryMatch && method === "GET" && GAME_ID_RE.test(summaryMatch[1]))
+      return await getSummary(env, request, summaryMatch[1]);
     if (summaryMatch && method === "PUT") {
       const gameId = decodeURIComponent(summaryMatch[1]);
       if (!GAME_ID_RE.test(gameId)) throw new HttpError(400, "invalid_game_id");

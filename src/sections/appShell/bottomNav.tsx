@@ -7,8 +7,10 @@ export const BOTTOM_NAV_HEIGHT = 64;
 
 const TABS = [
   { label: "Start", href: "/", icon: "mdi:home-variant" },
+  { label: "Training", href: "/training", icon: "mdi:target" },
+  { label: "Freunde", href: "/friends", icon: "mdi:account-group" },
   { label: "Analyse", href: "/analysis", icon: "mdi:magnify-scan" },
-  { label: "Einstellungen", href: "/settings", icon: "mdi:cog" },
+  { label: "Optionen", href: "/settings", icon: "mdi:cog" },
 ];
 
 export default function BottomNav() {
@@ -46,7 +48,17 @@ export default function BottomNav() {
             key={t.href}
             label={t.label}
             icon={<Icon icon={t.icon} width={26} />}
-            sx={{ minWidth: 0, "&.Mui-selected": { color: COLORS.green } }}
+            aria-label={t.label === "Optionen" ? "Einstellungen" : t.label}
+            sx={{
+              minWidth: 0,
+              px: 0.5,
+              color: COLORS.textMuted,
+              "& .MuiBottomNavigationAction-label": { fontSize: 11, mt: 0.25 },
+              "& .MuiBottomNavigationAction-label.Mui-selected": {
+                fontSize: 11.5,
+              },
+              "&.Mui-selected": { color: COLORS.green },
+            }}
           />
         ))}
       </BottomNavigation>

@@ -7,6 +7,8 @@ import { Avatar, Box, Button, Typography } from "@mui/material";
 import { Color } from "chess.js";
 import { useEffect, useState } from "react";
 import EvalGraph from "./evalGraph";
+import SummaryExtras from "./summaryExtras";
+import { OpenGamePayload } from "@/lib/analysisStore";
 
 const ROWS: C[] = [
   C.Brilliant,
@@ -165,8 +167,12 @@ interface Props {
   review: ReviewData;
   userColor: Color;
   avatars: Partial<Record<Color, string>>;
-  onStart: () => void;
+  onStart: (ply?: number) => void;
   onBack: () => void;
+  meta?: OpenGamePayload;
+  pgn: string;
+  analyzedDepth: number | null;
+  onReanalyze: (depth: number) => void;
 }
 
 export default function SummaryScreen({
@@ -174,6 +180,10 @@ export default function SummaryScreen({
   userColor,
   avatars,
   onStart,
+  meta,
+  pgn,
+  analyzedDepth,
+  onReanalyze,
 }: Props) {
   const text = summaryText(review, userColor);
   const { white, black } = review;
@@ -401,6 +411,16 @@ export default function SummaryScreen({
         </Box>
       </Box>
 
+      <SummaryExtras
+        review={review}
+        userColor={userColor}
+        meta={meta}
+        pgn={pgn}
+        analyzedDepth={analyzedDepth}
+        onReanalyze={onReanalyze}
+        onJump={(ply) => onStart(ply)}
+      />
+
       {/* Start-Knopf */}
       <Box
         sx={{
@@ -421,7 +441,7 @@ export default function SummaryScreen({
           variant="contained"
           size="large"
           fullWidth
-          onClick={onStart}
+          onClick={() => onStart()}
           sx={{
             maxWidth: 448,
             height: 56,

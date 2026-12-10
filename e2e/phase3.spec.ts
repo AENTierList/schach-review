@@ -69,7 +69,7 @@ test("Profil: Wertungen, Verlauf, Puzzles, eigene Analysen", async ({
   await expect(page).toHaveURL(/\/profile/);
 
   await expect(page.getByTestId("profile-rating-blitz")).toContainText("1534");
-  await expect(page.getByText("Ø Genauigkeit")).toBeVisible();
+  await expect(page.getByText("Ø Genauigkeit", { exact: true })).toBeVisible();
   await expect(page.getByText("76.5")).toBeVisible(); // (91.7 + 74.2 + 63.5) / 3
   await expect(page.getByTestId("best-accuracy")).toContainText("91.7");
   await expect(page.getByTestId("best-accuracy")).toContainText("Gegner3");

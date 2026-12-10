@@ -1,8 +1,5 @@
-import {
-  loadAnalysis,
-  OpenGamePayload,
-  saveStatSummary,
-} from "@/lib/analysisStore";
+import { loadAnalysis, saveStatSummary } from "@/lib/analysisStore";
+import { gamePayload } from "@/lib/gamePayload";
 import { GameSummary } from "@/lib/chesscom/games";
 import { buildReview } from "@/lib/review/buildReview";
 import { toStatSummary } from "@/lib/review/statSummary";
@@ -12,7 +9,7 @@ import { useEffect, useRef } from "react";
 const MAX_PER_VISIT = 25;
 
 /**
- * Ältere Analysen (vor dem Profil-Update gespeichert) haben noch keine Zusammenfassung.
+ * Ältere Analysen haben noch keine (oder eine veraltete) Zusammenfassung.
  * Ist die Partie in der geladenen Liste, wird sie aus der Analyse nachberechnet.
  */
 export const useStatsBackfill = (missing: string[], games: GameSummary[]) => {
@@ -33,15 +30,7 @@ export const useStatsBackfill = (missing: string[], games: GameSummary[]) => {
         const g = byId.get(id)!;
         const saved = await loadAnalysis(id);
         if (!saved) continue;
-        const meta: OpenGamePayload = {
-          id,
-          pgn: g.pgn,
-          userColor: g.userColor,
-          source: g.source,
-          timeClass: g.timeClass,
-          endTime: g.endTime,
-          outcome: g.outcome,
-        };
+        const meta = gamePayload(g, games);
         try {
           const review = buildReview({
             pgn: g.pgn,

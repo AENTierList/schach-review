@@ -5,7 +5,7 @@
 export const APP_NAME = "drachiianalysis";
 export const APP_SHORT_NAME = "drachiianalysis";
 export const APP_DESCRIPTION =
-  "Kostenlose Partieanalyse für deine chess.com-Partien – direkt auf dem Handy.";
+  "Kostenlose Partieanalyse für deine chess.com- und Lichess-Partien – direkt auf dem Handy.";
 
 /** Quellcode dieses Projekts (AGPL-3.0 verlangt einen Link in der App). */
 export const SOURCE_URL = "https://github.com/AENTierList/schach-review";

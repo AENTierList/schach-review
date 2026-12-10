@@ -1,11 +1,16 @@
 import { useEngine } from "@/hooks/useEngine";
 import {
+  deleteLocalAnalysis,
   loadAnalysis,
   OpenGamePayload,
   readStashedGame,
   saveAnalysis,
   saveStatSummary,
+  stashGameForAnalysis,
 } from "@/lib/analysisStore";
+import { api, StatsEntry } from "@/lib/api";
+import { ANALYSIS_LEVELS, analysisLevelAtom } from "@/lib/settings";
+import { openingFamily } from "@/lib/review/timeNotes";
 import { toStatSummary } from "@/lib/review/statSummary";
 import { getEvaluateGameParams, getGameFromPgn } from "@/lib/chess";
 import {
@@ -15,7 +20,6 @@ import {
 import { buildReview } from "@/lib/review/buildReview";
 import { ReviewData } from "@/lib/review/types";
 import {
-  engineDepthAtom,
   engineMultiPvAtom,
   engineNameAtom,
   engineWorkersNbAtom,
@@ -23,7 +27,7 @@ import {
 import { useQueryClient } from "@tanstack/react-query";
 import { Color } from "chess.js";
 import { useAtomValue } from "jotai";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 export type ReviewStage = "loading" | "analyzing" | "ready" | "error";
 
@@ -31,9 +35,17 @@ export interface ReviewGame {
   id: string;
   pgn: string;
   userColor: Color;
-  source: "chesscom" | "lichess";
+  source: "chesscom" | "lichess" | "pgn";
   meta: OpenGamePayload;
 }
+
+const toGame = (id: string, p: OpenGamePayload): ReviewGame => ({
+  id,
+  pgn: p.pgn,
+  userColor: p.userColor === "white" ? "w" : "b",
+  source: p.source ?? "chesscom",
+  meta: p,
+});
 
 /**
  * Lädt eine chess.com-Partie (aus der Partieliste übergeben), nimmt eine vorhandene
@@ -42,7 +54,9 @@ export interface ReviewGame {
 export const useGameReview = (gameId: string | undefined) => {
   const queryClient = useQueryClient();
   const engineName = useAtomValue(engineNameAtom);
-  const depth = useAtomValue(engineDepthAtom);
+  const level = useAtomValue(analysisLevelAtom);
+  const [depthOverride, setDepthOverride] = useState<number | null>(null);
+  const depth = depthOverride ?? ANALYSIS_LEVELS[level].depth;
   const multiPv = useAtomValue(engineMultiPvAtom);
   const workersNb = useAtomValue(engineWorkersNbAtom);
 
@@ -53,24 +67,62 @@ export const useGameReview = (gameId: string | undefined) => {
   const [review, setReview] = useState<ReviewData | null>(null);
   const [needsEngine, setNeedsEngine] = useState(false);
   const started = useRef(false);
+  const [analyzedDepth, setAnalyzedDepth] = useState<number | null>(null);
 
-  const game: ReviewGame | null = useMemo(() => {
+  const stashedGame: ReviewGame | null = useMemo(() => {
     if (!gameId) return null;
     const stashed = readStashedGame(gameId);
-    return stashed
-      ? {
-          id: gameId,
-          pgn: stashed.pgn,
-          userColor: stashed.userColor === "white" ? "w" : "b",
-          source: stashed.source ?? "chesscom",
-          meta: stashed,
-        }
-      : null;
+    return stashed ? toGame(gameId, stashed) : null;
   }, [gameId]);
+  // Ohne Übergabe aus der Liste (z. B. aus Training/Profil): PGN aus dem Konto holen
+  const [fetchedGame, setFetchedGame] = useState<ReviewGame | null>(null);
+  const [lookupDone, setLookupDone] = useState(false);
+  useEffect(() => {
+    if (!gameId || stashedGame) return;
+    let cancelled = false;
+    api
+      .getSummary(gameId)
+      .then((s) => {
+        if (cancelled || !s.ext?.pgn) return;
+        const payload: OpenGamePayload = {
+          id: gameId,
+          pgn: s.ext.pgn,
+          userColor: s.color === "w" ? "white" : "black",
+          source: s.source,
+          timeClass: s.timeClass,
+          endTime: s.endTime,
+          outcome: s.outcome,
+          url: s.ext.url,
+          timeControl: s.ext.timeControl,
+        };
+        stashGameForAnalysis(payload);
+        setFetchedGame(toGame(gameId, payload));
+      })
+      .catch(() => undefined)
+      .finally(() => !cancelled && setLookupDone(true));
+    return () => {
+      cancelled = true;
+    };
+  }, [gameId, stashedGame]);
+  const game = stashedGame ?? fetchedGame;
+
+  // Wie oft wurde eine Eröffnung schon gespielt (für Zeit-Hinweise im Buch)?
+  const openingCount = useCallback(
+    (family: string) => {
+      const stats = queryClient.getQueryData<StatsEntry[]>(["stats"]) ?? [];
+      return stats.filter(
+        (e) =>
+          e.gameId !== gameId &&
+          openingFamily(e.summary?.ext?.opening) === family
+      ).length;
+    },
+    [queryClient, gameId]
+  );
 
   // 1. gespeicherte Analyse?
   useEffect(() => {
     if (!gameId) return;
+    if (!game && !lookupDone) return;
     if (!game) {
       setError(
         "Diese Partie ist nicht mehr geladen. Öffne sie bitte erneut aus deiner Partieliste."
@@ -82,11 +134,13 @@ export const useGameReview = (gameId: string | undefined) => {
     loadAnalysis(game.id).then((saved) => {
       if (cancelled) return;
       if (saved) {
+        setAnalyzedDepth(saved.settings?.depth ?? null);
         try {
           const built = buildReview({
             pgn: game.pgn,
             gameEval: saved,
             userColor: game.userColor,
+            openingCount,
           });
           setReview(built);
           setStage("ready");
@@ -108,7 +162,7 @@ export const useGameReview = (gameId: string | undefined) => {
     return () => {
       cancelled = true;
     };
-  }, [gameId, game, queryClient]);
+  }, [gameId, game, lookupDone, queryClient, openingCount]);
 
   // 2. Engine nur laden, wenn wirklich analysiert werden muss
   const engine = useEngine(needsEngine ? engineName : undefined);
@@ -137,12 +191,14 @@ export const useGameReview = (gameId: string | undefined) => {
       })
       .then(async (gameEval) => {
         setProgress(100);
+        setAnalyzedDepth(depth);
         const { remote } = await saveAnalysis(game.id, gameEval);
         queryClient.invalidateQueries({ queryKey: ["summaries"] });
         const built = buildReview({
           pgn: game.pgn,
           gameEval,
           userColor: game.userColor,
+          openingCount,
         });
         setReview(built);
         setStage("ready");
@@ -159,7 +215,7 @@ export const useGameReview = (gameId: string | undefined) => {
         );
         setStage("error");
       });
-  }, [engine, game, depth, multiPv, workersNb, queryClient]);
+  }, [engine, game, depth, multiPv, workersNb, queryClient, openingCount]);
 
   // Engine beim Verlassen / nach der Analyse freigeben (Speicher!)
   useEffect(() => () => engine?.shutdown(), [engine]);
@@ -178,7 +234,24 @@ export const useGameReview = (gameId: string | undefined) => {
     return () => clearTimeout(t);
   }, [needsEngine, engine]);
 
+  /** Partie mit anderer Tiefe neu analysieren (lokale Analyse wird ersetzt) */
+  const reanalyze = useCallback(
+    async (newDepth: number) => {
+      if (!game) return;
+      await deleteLocalAnalysis(game.id);
+      started.current = false;
+      setDepthOverride(newDepth);
+      setReview(null);
+      setProgress(0);
+      setNeedsEngine(true);
+      setStage("analyzing");
+    },
+    [game]
+  );
+
   return {
+    reanalyze,
+    analyzedDepth,
     game,
     stage,
     error,

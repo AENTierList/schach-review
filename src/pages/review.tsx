@@ -38,9 +38,19 @@ export default function ReviewPage() {
   const router = useRouter();
   const gameId =
     typeof router.query.cc === "string" ? router.query.cc : undefined;
-  const { game, stage, error, progress, download, review, engineReady } =
-    useGameReview(router.isReady ? gameId : undefined);
+  const {
+    game,
+    stage,
+    error,
+    progress,
+    download,
+    review,
+    engineReady,
+    analyzedDepth,
+    reanalyze,
+  } = useGameReview(router.isReady ? gameId : undefined);
   const [view, setView] = useState<"summary" | "steps">("summary");
+  const [startPly, setStartPly] = useState(0);
 
   const names = useMemo(() => {
     if (!game) return null;
@@ -48,7 +58,7 @@ export default function ReviewPage() {
     return { w: h.White, b: h.Black };
   }, [game]);
   // Avatare gibt es nur bei chess.com (Lichess hat keine Profilbilder)
-  const isChesscom = game?.source !== "lichess";
+  const isChesscom = game?.source === "chesscom";
   const avatars = {
     w: useAvatar(isChesscom ? names?.w : undefined),
     b: useAvatar(isChesscom ? names?.b : undefined),
@@ -141,14 +151,25 @@ export default function ReviewPage() {
           review={review}
           userColor={game.userColor}
           avatars={avatars}
-          onStart={() => setView("steps")}
+          onStart={(ply) => {
+            setStartPly(ply ?? 0);
+            setView("steps");
+          }}
           onBack={back}
+          meta={game.meta}
+          pgn={game.pgn}
+          analyzedDepth={analyzedDepth}
+          onReanalyze={(d) => {
+            setView("summary");
+            reanalyze(d);
+          }}
         />
       ) : (
         <StepScreen
           review={review}
           userColor={game.userColor}
           avatars={avatars}
+          startPly={startPly}
           onFinish={() => setView("summary")}
         />
       )}

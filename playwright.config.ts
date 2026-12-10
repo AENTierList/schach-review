@@ -14,6 +14,8 @@ export default defineConfig({
   use: {
     baseURL: BASE_URL ?? `http://127.0.0.1:${PORT}`,
     colorScheme: "dark",
+    // API-Mocks (page.route) sehen keine Anfragen, die der Service Worker abfängt
+    serviceWorkers: "block",
   },
   projects: [
     {

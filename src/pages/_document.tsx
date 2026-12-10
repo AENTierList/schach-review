@@ -34,6 +34,9 @@ export default function Document() {
           content="black-translucent"
         />
         <meta name="description" content={APP_DESCRIPTION} />
+        <meta name="format-detection" content="telephone=no" />
+        <meta name="color-scheme" content="dark light" />
+        <link rel="apple-touch-startup-image" href="/logo.png" />
       </Head>
       <body>
         <Main />

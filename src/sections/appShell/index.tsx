@@ -7,9 +7,14 @@ import {
   Typography,
   Button,
 } from "@mui/material";
-import { PropsWithChildren, useEffect } from "react";
+import { PropsWithChildren, useEffect, useState } from "react";
 import { useRouter } from "next/router";
-import { appTheme, COLORS } from "./theme";
+import { useAtomValue } from "jotai";
+import { appThemeFor, COLORS, cssVars, PALETTES } from "./theme";
+import { themeModeAtom } from "@/lib/settings";
+import { usePwa } from "./usePwa";
+import OfflineBanner from "./offlineBanner";
+import AchievementWatcher from "@/sections/profile/achievementWatcher";
 import BottomNav, { BOTTOM_NAV_HEIGHT } from "./bottomNav";
 import { useAuth } from "@/hooks/useAuth";
 import { APP_NAME } from "@/config/app";
@@ -18,7 +23,21 @@ import Image from "next/image";
 /** Seiten ohne Anmeldung */
 const PUBLIC_ROUTES = new Set(["/login", "/info"]);
 /** Seiten ohne Tab-Leiste */
-const NO_NAV_ROUTES = new Set(["/login", "/onboarding", "/review"]);
+const NO_NAV_ROUTES = new Set(["/login", "/onboarding", "/review", "/import"]);
+
+/** „system“ → hell/dunkel je nach Geräteeinstellung */
+const useResolvedMode = () => {
+  const mode = useAtomValue(themeModeAtom);
+  const [systemDark, setSystemDark] = useState(true);
+  useEffect(() => {
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    setSystemDark(mq.matches);
+    const onChange = (e: MediaQueryListEvent) => setSystemDark(e.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
+  return mode === "system" ? (systemDark ? "dark" : "light") : mode;
+};
 
 export default function AppShell({ children }: PropsWithChildren) {
   const router = useRouter();
@@ -48,18 +67,43 @@ export default function AppShell({ children }: PropsWithChildren) {
       (!user && !isError) ||
       (user && !user.chesscomUsername && route !== "/onboarding"));
   const showNav = !NO_NAV_ROUTES.has(route) && !!user;
+  const mode = useResolvedMode();
+  const { offline } = usePwa();
+
+  // Statusleisten-Farbe an den Modus anpassen
+  useEffect(() => {
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute("content", PALETTES[mode].nav);
+    document.documentElement.style.colorScheme = mode;
+  }, [mode]);
 
   return (
-    <ThemeProvider theme={appTheme}>
+    <ThemeProvider theme={appThemeFor(mode)}>
       <CssBaseline />
       <GlobalStyles
         styles={{
+          ":root": cssVars(mode),
           html: { backgroundColor: COLORS.bg },
           body: {
             backgroundColor: COLORS.bg,
-            overscrollBehaviorY: "contain",
+            color: COLORS.text,
+            overscrollBehaviorY: "none",
             WebkitTapHighlightColor: "transparent",
             touchAction: "manipulation",
+            // App-Gefühl: kein Text-Markieren/Lupe auf Bedienelementen
+            WebkitTouchCallout: "none",
+            userSelect: "none",
+            WebkitUserSelect: "none",
+            WebkitTextSizeAdjust: "100%",
+          },
+          "input, textarea, [contenteditable], .selectable": {
+            userSelect: "text",
+            WebkitUserSelect: "text",
+          },
+          "img, svg": { WebkitUserDrag: "none" } as Record<string, string>,
+          "@media (display-mode: standalone)": {
+            body: { overscrollBehaviorY: "none" },
           },
           "@keyframes logoPulse": {
             "0%, 100%": { transform: "scale(1)", opacity: 1 },
@@ -100,6 +144,23 @@ export default function AppShell({ children }: PropsWithChildren) {
           children
         )}
       </Box>
+      {/* Statusleiste (iOS „black-translucent“): im hellen Modus dunkel hinterlegen */}
+      {mode === "light" && (
+        <Box
+          aria-hidden
+          sx={{
+            position: "fixed",
+            top: 0,
+            left: 0,
+            right: 0,
+            height: "env(safe-area-inset-top)",
+            backgroundColor: "#2b2a27",
+            zIndex: 1300,
+          }}
+        />
+      )}
+      {offline && <OfflineBanner />}
+      {user && <AchievementWatcher />}
       {showNav && <BottomNav />}
     </ThemeProvider>
   );

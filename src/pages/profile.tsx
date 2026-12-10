@@ -6,6 +6,18 @@ import { useChesscomGames } from "@/hooks/useChesscomGames";
 import { useLichessGames } from "@/hooks/useLichessGames";
 import { api } from "@/lib/api";
 import { stashGameForAnalysis } from "@/lib/analysisStore";
+import { gamePayload } from "@/lib/gamePayload";
+import { SUMMARY_EXT_VERSION } from "@/lib/review/statSummary";
+import { useChesscomRatingHistory } from "@/hooks/useChesscomRatingHistory";
+import {
+  AchievementSection,
+  MotifSection,
+  OpeningSection,
+  PhaseSection,
+  ShareButton,
+  TimeSection,
+  WeeklySection,
+} from "@/sections/profile/profileExtras";
 import { ccModeStats, chesscomApi } from "@/lib/chesscom/api";
 import { GameSource, relativeDate, TimeClass } from "@/lib/chesscom/games";
 import { lichessApi, lichessPerfFor } from "@/lib/lichessUser";
@@ -14,6 +26,7 @@ import {
   AnalyzedGame,
   flagEmoji,
   ratingSeriesFromGames,
+  toAnalyzedGames,
 } from "@/lib/profileStats";
 import { COLORS } from "@/sections/appShell/theme";
 import { CARD_CLASSES, TIME_CLASSES } from "@/sections/home/ratingCards";
@@ -247,7 +260,23 @@ export default function ProfilePage() {
     () => aggregateProfile(stats.data ?? []),
     [stats.data]
   );
-  useStatsBackfill(profile.missing, allGames);
+  const analyzed = useMemo(
+    () => toAnalyzedGames(stats.data ?? []),
+    [stats.data]
+  );
+  // fehlende oder veraltete Zusammenfassungen nachberechnen
+  const toRefresh = useMemo(
+    () => [
+      ...profile.missing,
+      ...(stats.data ?? [])
+        .filter((e) => e.summary && e.summary.extV !== SUMMARY_EXT_VERSION)
+        .map((e) => e.gameId),
+    ],
+    [profile.missing, stats.data]
+  );
+  useStatsBackfill(toRefresh, allGames);
+  const ccHistory = useChesscomRatingHistory(ccName, src === "chesscom");
+  const [range, setRange] = useState<"3m" | "1y" | "all">("1y");
 
   // Verlauf: Modus wählen (Standard: der mit den meisten Partien)
   const modes = CARD_CLASSES[src];
@@ -266,11 +295,23 @@ export default function ProfilePage() {
   const mode = chartMode && modes.includes(chartMode) ? chartMode : defaultMode;
 
   const series = useMemo(() => {
-    if (src === "chesscom")
-      return ratingSeriesFromGames(cc.games, mode).map((p) => ({
+    const since =
+      range === "all"
+        ? 0
+        : Date.now() - (range === "3m" ? 92 : 366) * 86400_000;
+    if (src === "chesscom") {
+      const recent = ratingSeriesFromGames(cc.games, mode).map((p) => ({
         t: p.t,
         v: p.rating,
       }));
+      const older = (ccHistory.data ?? [])
+        .filter(([, tc]) => tc === mode)
+        .map(([t, , v]) => ({ t, v }));
+      const seen = new Set(recent.map((p) => p.t));
+      return [...older.filter((p) => !seen.has(p.t)), ...recent]
+        .sort((a, b) => a.t - b.t)
+        .filter((p) => p.t >= since);
+    }
     const name = {
       bullet: "Bullet",
       blitz: "Blitz",
@@ -279,25 +320,16 @@ export default function ProfilePage() {
       daily: "Correspondence",
     }[mode];
     const h = liHistory.data?.find((x) => x.name === name);
-    const since = Date.now() - 365 * 86400_000;
     return (h?.points ?? [])
       .map(([y, m, d, r]) => ({ t: Date.UTC(y, m, d), v: r }))
       .filter((p) => p.t >= since);
-  }, [src, mode, cc.games, liHistory.data]);
+  }, [src, mode, cc.games, liHistory.data, ccHistory.data, range]);
 
   const openAnalyzed = (g: AnalyzedGame) => {
     const game = allGames.find((x) => x.id === g.gameId);
-    if (!game) return;
-    stashGameForAnalysis({
-      id: game.id,
-      pgn: game.pgn,
-      userColor: game.userColor,
-      source: game.source,
-      timeClass: game.timeClass,
-      endTime: game.endTime,
-      outcome: game.outcome,
-    });
-    router.push(`/review?cc=${encodeURIComponent(game.id)}`);
+    // Nicht (mehr) in der Liste: Review lädt die Partie aus dem Konto
+    if (game) stashGameForAnalysis(gamePayload(game, allGames));
+    router.push(`/review?cc=${encodeURIComponent(g.gameId)}`);
   };
 
   const p = ccPlayer.data;
@@ -500,7 +532,7 @@ export default function ProfilePage() {
                       >
                         <Typography fontSize={12} color="text.secondary">
                           Beste:{" "}
-                          <b style={{ color: "#fff" }}>
+                          <b style={{ color: "inherit" }}>
                             {entry.best?.rating ?? "–"}
                           </b>
                           {entry.best?.date
@@ -559,13 +591,31 @@ export default function ProfilePage() {
                   flexShrink: 0,
                   backgroundColor:
                     m === mode ? COLORS.green : COLORS.surfaceRaised,
-                  color: "#fff",
+                  color: m === mode ? "#fff" : COLORS.text,
                 }}
               />
             ))}
           </Box>
+          <Box display="flex" gap={0.5} mb={1}>
+            {(
+              [
+                ["3m", "3 Monate"],
+                ["1y", "1 Jahr"],
+                ["all", "Alles"],
+              ] as const
+            ).map(([k, label]) => (
+              <Chip
+                key={k}
+                size="small"
+                label={label}
+                onClick={() => setRange(k)}
+                variant={range === k ? "filled" : "outlined"}
+                sx={{ fontWeight: 700 }}
+              />
+            ))}
+          </Box>
           <LineChart
-            key={`${src}-${mode}`}
+            key={`${src}-${mode}-${range}`}
             points={series}
             color={TIME_CLASSES.find((t) => t.key === mode)?.color}
             testId="rating-chart"
@@ -577,8 +627,9 @@ export default function ProfilePage() {
           />
           {src === "chesscom" && (
             <Typography fontSize={11} color="text.secondary" mt={0.75}>
-              Aus deinen geladenen chess.com-Partien (aktueller und letzter
-              Monat).
+              {ccHistory.isFetching
+                ? "Ältere Monate werden geladen …"
+                : `Aus deinen chess.com-Partien der letzten ${Math.min(24, Math.max(1, Math.round((Date.now() - (series[0]?.t ?? Date.now())) / (30 * 86400_000))))} Monate.`}
             </Typography>
           )}
         </Section>
@@ -948,6 +999,29 @@ export default function ProfilePage() {
             </>
           )}
         </Section>
+
+        <PhaseSection games={analyzed} />
+        <OpeningSection games={analyzed} onOpen={openAnalyzed} />
+        <MotifSection games={analyzed} />
+        <TimeSection games={analyzed} />
+        <WeeklySection games={allGames} analyzed={analyzed} />
+        <AchievementSection />
+        {profile.count > 0 && (
+          <ShareButton
+            name={displayName}
+            profile={profile}
+            analyzed={analyzed}
+            ratings={modes
+              .map((m) => ({
+                timeClass: m,
+                value:
+                  (src === "lichess"
+                    ? lichessPerfFor(liUser.data, m)?.rating
+                    : ccModeStats(ccStats.data, m)?.last?.rating) ?? 0,
+              }))
+              .filter((r) => r.value > 0)}
+          />
+        )}
       </Box>
     </Box>
   );

@@ -10,6 +10,9 @@ import { Chess, Color } from "chess.js";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Arrow } from "react-chessboard/dist/chessboard/types";
 import EvalBar from "./evalBar";
+import ExploreDialog, { ExploreMode } from "./exploreDialog";
+import { MOTIF_NAME } from "@/lib/review/motifs";
+import { formatSeconds } from "@/lib/review/clock";
 import EvalGraph from "./evalGraph";
 import {
   MoveEffect,
@@ -39,6 +42,8 @@ interface Props {
   userColor: Color;
   avatars: Partial<Record<Color, string>>;
   onFinish: () => void;
+  /** direkt zu diesem Halbzug springen */
+  startPly?: number;
 }
 
 const reducedMotionQuery = () =>
@@ -63,9 +68,10 @@ export default function StepScreen({
   userColor,
   avatars,
   onFinish,
+  startPly = 0,
 }: Props) {
   const { moves } = review;
-  const [ply, setPly] = useState(0);
+  const [ply, setPly] = useState(startPly);
   const [effectKey, setEffectKey] = useState(0);
   const [showEffect, setShowEffect] = useState(false);
   const [variant, setVariant] = useState(0);
@@ -75,6 +81,7 @@ export default function StepScreen({
     userColor === "w" ? "white" : "black"
   );
   const reducedMotion = useMemo(reducedMotionQuery, []);
+  const [explore, setExplore] = useState<ExploreMode | null>(null);
 
   // Aus der (langen) Zusammenfassung kommend: oben anfangen, damit das Brett ganz zu sehen ist
   useEffect(() => {
@@ -307,6 +314,15 @@ export default function StepScreen({
       ? CLASSIFICATION_COLORS[classification]
       : COLORS.green;
   const atEnd = ply >= moves.length;
+  const canRetry =
+    !!move &&
+    !bestLine &&
+    move.color === userColor &&
+    !!move.bestUci &&
+    (move.classification === C.Inaccuracy ||
+      move.classification === C.Mistake ||
+      move.classification === C.Blunder ||
+      move.classification === C.Miss);
 
   return (
     <Box px={1.5} pb="calc(16px + env(safe-area-inset-bottom))">
@@ -327,6 +343,13 @@ export default function StepScreen({
                 icon={sound ? "mdi:volume-high" : "mdi:volume-off"}
                 width={20}
               />
+            </IconButton>
+            <IconButton
+              size="small"
+              aria-label="Stellung erkunden"
+              onClick={() => setExplore("explore")}
+            >
+              <Icon icon="mdi:compass-outline" width={20} />
             </IconButton>
             <IconButton
               size="small"
@@ -500,6 +523,86 @@ export default function StepScreen({
             <Typography mt={1} fontSize={15} lineHeight={1.5}>
               {move.comment.text}
             </Typography>
+            {move.timeNote && (
+              <Box
+                mt={0.75}
+                display="flex"
+                gap={0.75}
+                alignItems="flex-start"
+                data-testid="time-note"
+              >
+                <Icon
+                  icon="mdi:timer-outline"
+                  width={17}
+                  color={COLORS.textMuted}
+                  style={{ marginTop: 2, flexShrink: 0 }}
+                />
+                <Typography
+                  fontSize={13.5}
+                  lineHeight={1.45}
+                  color="text.secondary"
+                >
+                  {move.timeNote}
+                </Typography>
+              </Box>
+            )}
+            {(move.motifs.length > 0 ||
+              move.missedMotifs.length > 0 ||
+              move.timeSpent !== undefined ||
+              canRetry) && (
+              <Box
+                mt={1}
+                display="flex"
+                gap={0.75}
+                flexWrap="wrap"
+                alignItems="center"
+              >
+                {move.motifs
+                  .filter((m) => m !== "mate")
+                  .map((m) => (
+                    <Tag
+                      key={m}
+                      icon="mdi:lightning-bolt"
+                      text={MOTIF_NAME[m]}
+                      color={COLORS.green}
+                    />
+                  ))}
+                {move.missedMotifs
+                  .filter((m) => m !== "mate")
+                  .map((m) => (
+                    <Tag
+                      key={`x${m}`}
+                      icon="mdi:eye-off-outline"
+                      text={`Verpasst: ${MOTIF_NAME[m]}`}
+                      color="#e6912c"
+                    />
+                  ))}
+                {move.timeSpent !== undefined && (
+                  <Tag
+                    icon="mdi:clock-outline"
+                    text={formatSeconds(move.timeSpent)}
+                    color={COLORS.textMuted}
+                  />
+                )}
+                {canRetry && (
+                  <Button
+                    size="small"
+                    variant="outlined"
+                    onClick={() => setExplore("retry")}
+                    startIcon={<Icon icon="mdi:target-arrow" width={16} />}
+                    sx={{
+                      ml: "auto",
+                      minHeight: 32,
+                      py: 0.25,
+                      borderRadius: 99,
+                      fontSize: 13,
+                    }}
+                  >
+                    Selbst probieren
+                  </Button>
+                )}
+              </Box>
+            )}
           </>
         ) : (
           <>
@@ -538,7 +641,7 @@ export default function StepScreen({
           px: 1.5,
           pt: 1,
           pb: "calc(10px + env(safe-area-inset-bottom))",
-          background: `linear-gradient(to bottom, rgba(48,46,43,0) 0, ${COLORS.bg} 10px)`,
+          background: `linear-gradient(to bottom, transparent 0, ${COLORS.bg} 10px)`,
         }}
       >
         <Button
@@ -665,6 +768,49 @@ export default function StepScreen({
           </Box>
         ))}
       </Box>
+      <ExploreDialog
+        open={!!explore}
+        mode={explore ?? "explore"}
+        onClose={() => setExplore(null)}
+        startFen={
+          explore === "retry" && move
+            ? move.fenBefore
+            : bestLine && move
+              ? (bestLineFens[bestLine.step - 1]?.fen ?? move.fenBefore)
+              : fen
+        }
+        orientation={orientation}
+        move={move}
+      />
     </Box>
   );
 }
+
+const Tag = ({
+  icon,
+  text,
+  color,
+}: {
+  icon: string;
+  text: string;
+  color: string;
+}) => (
+  <Box
+    display="inline-flex"
+    alignItems="center"
+    gap={0.4}
+    sx={{
+      px: 0.9,
+      py: 0.3,
+      borderRadius: 99,
+      fontSize: 12,
+      fontWeight: 700,
+      color,
+      border: `1px solid ${color}`,
+      lineHeight: 1.2,
+    }}
+  >
+    <Icon icon={icon} width={13} />
+    {text}
+  </Box>
+);

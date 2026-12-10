@@ -1,3 +1,5 @@
+> **Stand 10.12.2026:** Alle Ideen umgesetzt – außer „Schlüsselmomente“ (bewusst weggelassen). Push-Benachrichtigungen sind lokal (nach Hintergrund-Analyse auf dem Gerät), kein Server-Push.
+
 # Feature-Ideen für drachiianalysis
 
 Sortiert nach Nutzen. Aufwand: S = ein Abend, M = ein paar Abende, L = größeres Projekt.

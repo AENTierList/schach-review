@@ -1,5 +1,6 @@
 import { MoveClassification } from "@/types/enums";
 import { Color, PieceSymbol, Square } from "chess.js";
+import { Motif } from "./motifs";
 
 export interface MoveComment {
   /** z. B. „Lxf7+ ist brillant!!“ */
@@ -46,6 +47,41 @@ export interface ReviewMove {
   isBestPlayed: boolean;
   opening?: string;
   comment: MoveComment;
+  /** Genauigkeit dieses einen Zugs (0–100) */
+  moveAccuracy?: number;
+  /** Züge, die fast so gut wie der beste sind (UCI, inkl. bestem Zug) */
+  goodUcis: string[];
+  /** Taktische Motive des gespielten Zugs */
+  motifs: Motif[];
+  /** Motive des besseren Zugs, die verpasst wurden (bei Fehlern) */
+  missedMotifs: Motif[];
+  /** Motive der besten Antwort des Gegners, die der Zug erlaubt hat */
+  allowedMotifs: Motif[];
+  /** Bedenkzeit in Sekunden (aus der PGN-Uhr) */
+  timeSpent?: number;
+  /** Restzeit nach dem Zug in Sekunden */
+  clockAfter?: number;
+  /** Zusatz zum Kommentar aus der Zeit-Auswertung */
+  timeNote?: string;
+  timeTag?: "rushed" | "trouble" | "invested" | "slowBook";
+}
+
+export interface PlayerTime {
+  total: number;
+  median: number;
+  avg: number;
+  longest: { ply: number; seconds: number } | null;
+  /** Fehler nach sehr kurzem Nachdenken */
+  rushedErrors: number;
+  /** Fehler in Zeitnot */
+  troubleErrors: number;
+  /** Ø Genauigkeit nach Bedenkzeit (schnell / normal / lange) */
+  accuracyBySpeed: {
+    fast: number | null;
+    normal: number | null;
+    slow: number | null;
+  };
+  endClock: number | null;
 }
 
 export type ClassificationCounts = Record<MoveClassification, number>;
@@ -63,6 +99,7 @@ export interface ReviewPlayer {
   estimatedElo?: number;
   counts: ClassificationCounts;
   phases: PhaseAccuracy;
+  time?: PlayerTime;
 }
 
 export interface ReviewData {
@@ -73,4 +110,9 @@ export interface ReviewData {
   result: string;
   /** Gewinnchance für Weiß je Halbzug, Index 0 = Startstellung */
   winCurve: number[];
+  /** Zeitkontrolle (null ohne Uhrdaten) */
+  clock: { base: number; inc: number } | null;
+  opening?: string;
+  /** Letzter Halbzug, der noch im Eröffnungsbuch war */
+  lastBookPly: number;
 }

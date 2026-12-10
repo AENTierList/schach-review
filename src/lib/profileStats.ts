@@ -27,11 +27,14 @@ export interface ProfileStats {
 const mean = (xs: number[]) =>
   xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
 
-export const aggregateProfile = (entries: StatsEntry[]): ProfileStats => {
-  const games: AnalyzedGame[] = entries
+export const toAnalyzedGames = (entries: StatsEntry[]): AnalyzedGame[] =>
+  entries
     .filter((e) => e.summary?.v === 1)
     .map((e) => ({ ...(e.summary as GameStatSummary), gameId: e.gameId }))
     .filter((g) => Number.isFinite(g.accuracy));
+
+export const aggregateProfile = (entries: StatsEntry[]): ProfileStats => {
+  const games = toAnalyzedGames(entries);
 
   const totals = Object.fromEntries(
     Object.values(MoveClassification).map((c) => [c, 0])

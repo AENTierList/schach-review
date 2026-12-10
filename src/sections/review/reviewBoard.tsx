@@ -1,10 +1,12 @@
 import { CLASSIFICATION_COLORS } from "@/constants";
-import { boardHueAtom, pieceSetAtom } from "@/components/board/states";
+import { pieceSetAtom } from "@/components/board/states";
+import { BOARD_THEMES, boardThemeAtom } from "@/lib/settings";
 import { PIECE_CODES } from "@/components/board";
 import { MoveClassification } from "@/types/enums";
 import { Box } from "@mui/material";
 import { useAtomValue } from "jotai";
-import { CSSProperties, ReactNode, useMemo } from "react";
+import { CSSProperties, ReactNode, useEffect, useMemo, useState } from "react";
+import { Chess, Square as ChessSquare } from "chess.js";
 import { Chessboard } from "react-chessboard";
 import {
   Arrow,
@@ -25,6 +27,9 @@ export interface ReviewBoardProps {
   /** zusätzliche Ebene über dem Brett (Effekte) */
   overlay?: ReactNode;
   showIcon?: boolean;
+  /** Figuren ziehbar (Erkunden / Selbst probieren) */
+  draggable?: boolean;
+  onMove?: (from: string, to: string, promotion?: string) => boolean;
 }
 
 /** Pixel-Mittelpunkt eines Feldes auf dem Brett. */
@@ -52,9 +57,12 @@ export default function ReviewBoard({
   animationMs = 220,
   overlay,
   showIcon = true,
+  draggable = false,
+  onMove,
 }: ReviewBoardProps) {
   const pieceSet = useAtomValue(pieceSetAtom);
-  const boardHue = useAtomValue(boardHueAtom);
+  const boardTheme =
+    BOARD_THEMES[useAtomValue(boardThemeAtom)] ?? BOARD_THEMES.braun;
 
   const customPieces = useMemo(
     () =>
@@ -74,17 +82,61 @@ export default function ReviewBoard({
     [pieceSet]
   );
 
+  // Tippen statt Ziehen: Figur wählen, dann Zielfeld
+  const [selected, setSelected] = useState<string | null>(null);
+  useEffect(() => setSelected(null), [fen]);
+  const targets = useMemo(() => {
+    if (!selected || !draggable) return [];
+    try {
+      return new Chess(fen)
+        .moves({ square: selected as ChessSquare, verbose: true })
+        .map((m) => m.to as string);
+    } catch {
+      return [];
+    }
+  }, [selected, fen, draggable]);
+
+  const onSquareClick = (square: string) => {
+    if (!draggable || !onMove) return;
+    if (selected && targets.includes(square)) {
+      const piece = new Chess(fen).get(selected as ChessSquare);
+      const promo =
+        piece?.type === "p" && (square[1] === "8" || square[1] === "1")
+          ? "q"
+          : undefined;
+      onMove(selected, square, promo);
+      setSelected(null);
+      return;
+    }
+    try {
+      const board = new Chess(fen);
+      const piece = board.get(square as ChessSquare);
+      setSelected(piece && piece.color === board.turn() ? square : null);
+    } catch {
+      setSelected(null);
+    }
+  };
+
   const squareStyles = useMemo(() => {
-    if (!lastMove) return {};
+    const extra: Record<string, CSSProperties> = {};
+    if (selected)
+      extra[selected] = { backgroundColor: "rgba(255, 235, 59, 0.55)" };
+    for (const t of targets)
+      extra[t] = {
+        background:
+          "radial-gradient(circle, rgba(0,0,0,0.28) 22%, transparent 24%)",
+      };
+    if (!lastMove) return extra;
     const color = classification
       ? CLASSIFICATION_COLORS[classification]
       : "#f6f669";
     const style: CSSProperties = { backgroundColor: `${color}80` };
-    return { [lastMove.from]: style, [lastMove.to]: style } as Record<
-      string,
-      CSSProperties
-    >;
-  }, [lastMove, classification]);
+    return {
+      [lastMove.from]: style,
+      [lastMove.to]: style,
+      ...extra,
+    } as Record<string, CSSProperties>;
+  }, [lastMove, classification, selected, targets]);
 
   const icon =
     lastMove && classification && showIcon
@@ -97,14 +149,13 @@ export default function ReviewBoard({
       position="relative"
       width={width}
       height={width}
-      sx={{ touchAction: "pan-y" }}
+      sx={{ touchAction: draggable ? "none" : "pan-y" }}
     >
       <Box
         sx={{
           borderRadius: "6px",
           overflow: "hidden",
           boxShadow: "0 6px 24px rgba(0,0,0,0.45)",
-          filter: boardHue ? `hue-rotate(${boardHue}deg)` : undefined,
         }}
       >
         <Chessboard
@@ -112,7 +163,22 @@ export default function ReviewBoard({
           position={fen}
           boardWidth={width}
           boardOrientation={orientation}
-          arePiecesDraggable={false}
+          arePiecesDraggable={draggable}
+          onPieceDrop={(from, to, piece) =>
+            onMove
+              ? onMove(
+                  from,
+                  to,
+                  piece[1] === "P" && (to[1] === "8" || to[1] === "1")
+                    ? "q"
+                    : undefined
+                )
+              : false
+          }
+          autoPromoteToQueen
+          onSquareClick={(sq) => onSquareClick(sq)}
+          customDarkSquareStyle={{ backgroundColor: boardTheme.dark }}
+          customLightSquareStyle={{ backgroundColor: boardTheme.light }}
           animationDuration={animationMs}
           customPieces={customPieces}
           customSquareStyles={squareStyles}

@@ -15,9 +15,56 @@ export interface AnalysisSummary {
 }
 
 /** Kurzform einer Analyse aus Sicht des Nutzers – Grundlage der Profil-Statistik */
+/** Stellung zum Nachspielen (eigener Fehler aus einer analysierten Partie) */
+export interface TrainingItem {
+  /** gameId:ply */
+  id: string;
+  gameId: string;
+  ply: number;
+  fen: string;
+  color: "w" | "b";
+  played: string;
+  playedSan: string;
+  best: string;
+  bestSan: string;
+  /** alle Züge, die als richtig zählen (UCI) */
+  good: string[];
+  cls: string;
+  missed: string[];
+}
+
+export interface SummaryExt {
+  phases: {
+    opening: number | null;
+    middlegame: number | null;
+    endgame: number | null;
+  };
+  opening?: string;
+  lastBookPly: number;
+  motifs: {
+    played: Record<string, number>;
+    missed: Record<string, number>;
+    allowed: Record<string, number>;
+  };
+  time: {
+    avg: number;
+    median: number;
+    rushedErrors: number;
+    troubleErrors: number;
+    fast: number | null;
+    normal: number | null;
+    slow: number | null;
+  } | null;
+  mistakes: TrainingItem[];
+  brilliants: { ply: number; san: string }[];
+  pgn?: string;
+  url?: string;
+  timeControl?: string;
+}
+
 export interface GameStatSummary {
   v: 1;
-  source: "chesscom" | "lichess";
+  source: "chesscom" | "lichess" | "pgn";
   color: "w" | "b";
   timeClass: string;
   endTime: number;
@@ -30,6 +77,24 @@ export interface GameStatSummary {
   estimatedElo?: number;
   moves: number;
   counts: Record<string, number>;
+  /** Zusatzdaten ab Version 2 der Auswertung */
+  ext?: SummaryExt;
+  extV?: number;
+}
+
+export interface Friend {
+  id: string;
+  username: string;
+  chesscomUsername: string | null;
+  lichessUsername: string | null;
+  since: number;
+}
+
+export interface FriendFeedItem {
+  friendId: string;
+  username: string;
+  gameId: string;
+  summary: GameStatSummary | null;
 }
 
 export interface StatsEntry {
@@ -99,6 +164,31 @@ export const api = {
       method: "PUT",
       json: summary,
     }),
+  getSummary: (gameId: string) =>
+    request<GameStatSummary>(
+      `/api/analyses/${encodeURIComponent(gameId)}/summary`
+    ),
+  friends: () =>
+    request<{ friends: Friend[]; incoming: Friend[]; outgoing: Friend[] }>(
+      "/api/friends"
+    ),
+  addFriend: (username: string) =>
+    request<{ status: "pending" | "accepted" }>("/api/friends", {
+      method: "POST",
+      json: { username },
+    }),
+  acceptFriend: (id: string) =>
+    request(`/api/friends/${id}/accept`, { method: "POST", json: {} }),
+  removeFriend: (id: string) =>
+    request(`/api/friends/${id}`, { method: "DELETE", json: {} }),
+  friendStats: (id: string) =>
+    request<{ analyses: StatsEntry[] }>(`/api/friends/${id}/stats`).then(
+      (d) => d.analyses
+    ),
+  friendFeed: () =>
+    request<{ feed: FriendFeedItem[] }>("/api/friends/feed").then(
+      (d) => d.feed
+    ),
   analysisSummaries: (ids: string[]) =>
     ids.length
       ? request<{ analyses: AnalysisSummary[] }>(
@@ -124,6 +214,10 @@ const ERROR_TEXTS: Record<string, string> = {
     "Zu viele Fehlversuche. Bitte warte 5 Minuten und versuche es erneut.",
   invalid_chesscom_username: "Ungültiger chess.com-Benutzername.",
   invalid_lichess_username: "Ungültiger Lichess-Benutzername.",
+  user_not_found: "Diesen Benutzer gibt es bei drachiianalysis nicht.",
+  friend_self: "Du kannst dich nicht selbst hinzufügen.",
+  already_friends: "Ihr seid schon befreundet.",
+  too_many_friends: "Du hast die maximale Anzahl an Freunden erreicht.",
 };
 
 export const errorText = (error: unknown): string => {

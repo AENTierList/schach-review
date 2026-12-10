@@ -5,6 +5,11 @@ import { useChesscomGames } from "@/hooks/useChesscomGames";
 import { useLichessGames } from "@/hooks/useLichessGames";
 import { lichessApi, lichessErrorText } from "@/lib/lichessUser";
 import { loadSummaries, stashGameForAnalysis } from "@/lib/analysisStore";
+import { gamePayload } from "@/lib/gamePayload";
+import { useAutoAnalysis } from "@/hooks/useAutoAnalysis";
+import AutoAnalysisBanner from "@/sections/home/autoAnalysisBanner";
+import WeeklyCard from "@/sections/home/weeklyCard";
+import InstallCard from "@/sections/appShell/installCard";
 import { chesscomApi, chesscomErrorText } from "@/lib/chesscom/api";
 import {
   GameSource,
@@ -155,6 +160,8 @@ export default function HomePage() {
     staleTime: 30_000,
   });
 
+  const auto = useAutoAnalysis(games, summaries.data, summaries.isSuccess);
+
   const { pull, refreshing } = usePullToRefresh(async () => {
     await Promise.all([
       refresh(),
@@ -180,15 +187,7 @@ export default function HomePage() {
   }, [hasOlder, isFetchingOlder, fetchOlder]);
 
   const openGame = (g: GameSummary) => {
-    stashGameForAnalysis({
-      id: g.id,
-      pgn: g.pgn,
-      userColor: g.userColor,
-      source: g.source,
-      timeClass: g.timeClass,
-      endTime: g.endTime,
-      outcome: g.outcome,
-    });
+    stashGameForAnalysis(gamePayload(g, games));
     router.push(`/review?cc=${encodeURIComponent(g.id)}`);
   };
 
@@ -202,7 +201,7 @@ export default function HomePage() {
         height: 36,
         fontWeight: 700,
         backgroundColor: active ? COLORS.green : COLORS.surfaceRaised,
-        color: "#fff",
+        color: active ? "#fff" : COLORS.text,
         "&:hover": { backgroundColor: active ? COLORS.green : COLORS.border },
       }}
     />
@@ -294,12 +293,24 @@ export default function HomePage() {
             {lichessErrorText(lichessUser.error)}
           </Alert>
         )}
+        <InstallCard />
+        <AutoAnalysisBanner state={auto} onOpen={openGame} />
+        <WeeklyCard games={games} />
         <FormCard games={games} />
       </Box>
 
-      <Typography variant="h6" px={2} pt={3} pb={1}>
-        Partien
-      </Typography>
+      <Box display="flex" alignItems="center" px={2} pt={3} pb={1}>
+        <Typography variant="h6" flex={1}>
+          Partien
+        </Typography>
+        <Button
+          size="small"
+          onClick={() => router.push("/import")}
+          startIcon={<Icon icon="mdi:file-import-outline" width={18} />}
+        >
+          PGN importieren
+        </Button>
+      </Box>
       <Box
         display="flex"
         gap={1}

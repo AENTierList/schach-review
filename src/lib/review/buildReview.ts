@@ -1,10 +1,16 @@
 import { getMovesClassification } from "@/lib/engine/helpers/moveClassification";
-import { getPositionWinPercentage } from "@/lib/engine/helpers/winPercentage";
+import {
+  getLineWinPercentage,
+  getPositionWinPercentage,
+} from "@/lib/engine/helpers/winPercentage";
 import { MoveClassification } from "@/types/enums";
 import { GameEval } from "@/types/eval";
 import { Chess, Color } from "chess.js";
 import { nonPawnMaterial, toGermanSan, uciLineToSan } from "./chessText";
 import { buildComment } from "./comments";
+import { extractClocks } from "./clock";
+import { detectMotifs } from "./motifs";
+import { applyTimeNotes } from "./timeNotes";
 import {
   ClassificationCounts,
   PhaseAccuracy,
@@ -41,12 +47,15 @@ export interface BuildReviewInput {
   pgn: string;
   gameEval: GameEval;
   userColor?: Color;
+  /** Wie oft der Nutzer eine Eröffnung schon gespielt hat (für Zeit-Hinweise) */
+  openingCount?: (opening: string) => number;
 }
 
 export const buildReview = ({
   pgn,
   gameEval,
   userColor,
+  openingCount,
 }: BuildReviewInput): ReviewData => {
   const game = new Chess();
   game.loadPgn(pgn);
@@ -74,6 +83,8 @@ export const buildReview = ({
     b: headers.Black || "Schwarz",
   };
 
+  const clock = extractClocks(pgn, history.length, headers.TimeControl);
+
   const bare: Omit<ReviewMove, "comment">[] = history.map((m, i) => {
     const before = positions[i];
     const after = positions[i + 1];
@@ -86,6 +97,19 @@ export const buildReview = ({
     const uci = m.from + m.to + (m.promotion ?? "");
     const line = after.lines[0] ?? { cp: 0 };
     const evalAfter = { cp: line.cp, mate: line.mate };
+    const cls = after.moveClassification;
+    const toMover = (w: number) => (m.color === "w" ? w : 100 - w);
+    const bestWin = toMover(winCurve[i]);
+    const goodUcis = before.lines
+      .filter((l) => l.pv[0])
+      .filter((l) => bestWin - toMover(getLineWinPercentage(l)) < 3)
+      .map((l) => l.pv[0]);
+    const isBad =
+      cls === MoveClassification.Blunder ||
+      cls === MoveClassification.Mistake ||
+      cls === MoveClassification.Miss ||
+      cls === MoveClassification.Inaccuracy;
+    const replyUci = after.lines[0]?.pv[0];
     return {
       ply: i + 1,
       moveNumber: Math.floor(i / 2) + 1,
@@ -115,6 +139,24 @@ export const buildReview = ({
       bestLineUci,
       isBestPlayed: !!bestUci && bestUci === uci,
       opening: after.opening,
+      moveAccuracy: moveAccuracy(
+        toMover(winCurve[i]),
+        toMover(winCurve[i + 1])
+      ),
+      goodUcis: goodUcis.length ? goodUcis : bestUci ? [bestUci] : [],
+      motifs: detectMotifs(m.before, uci),
+      missedMotifs:
+        isBad && bestUci && bestUci !== uci
+          ? detectMotifs(m.before, bestUci)
+          : [],
+      allowedMotifs:
+        (cls === MoveClassification.Blunder ||
+          cls === MoveClassification.Mistake) &&
+        replyUci
+          ? detectMotifs(m.after, replyUci)
+          : [],
+      timeSpent: clock?.spent[i] ?? undefined,
+      clockAfter: clock?.remaining[i] ?? undefined,
     };
   });
 
@@ -132,6 +174,10 @@ export const buildReview = ({
       }),
     };
   });
+
+  const time = clock
+    ? applyTimeNotes(moves, clock, { userColor, names, openingCount })
+    : null;
 
   // Zählung je Farbe
   const counts: Record<Color, ClassificationCounts> = {
@@ -181,6 +227,10 @@ export const buildReview = ({
     startFen: history[0]?.before ?? new Chess().fen(),
     result: headers.Result ?? "*",
     winCurve,
+    clock: clock?.base ? { base: clock.base, inc: clock.inc } : null,
+    opening:
+      [...moves].reverse().find((m) => m.opening)?.opening ?? headers.Opening,
+    lastBookPly: lastBook,
     white: {
       name: names.w,
       rating: rating(headers.WhiteElo),
@@ -188,6 +238,7 @@ export const buildReview = ({
       estimatedElo: gameEval.estimatedElo?.white,
       counts: counts.w,
       phases: phases("w"),
+      time: time?.w,
     },
     black: {
       name: names.b,
@@ -196,6 +247,7 @@ export const buildReview = ({
       estimatedElo: gameEval.estimatedElo?.black,
       counts: counts.b,
       phases: phases("b"),
+      time: time?.b,
     },
   };
 };

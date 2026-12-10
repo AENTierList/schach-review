@@ -1,0 +1,291 @@
+import { expect, Locator, Page, test } from "@playwright/test";
+import { mockApis } from "./mocks";
+
+const shot = (name: string, project: string) =>
+  `docs/screenshots/phase4-${name}-${project}.png`;
+
+const noHorizontalScroll = async (page: Page) => {
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - window.innerWidth
+  );
+  expect(overflow).toBeLessThanOrEqual(1);
+};
+
+/** Feld anklicken (Tippen-statt-Ziehen) */
+const tap = (scope: Page | Locator, square: string) =>
+  scope.locator(`[data-square="${square}"]`).first().click();
+
+test("Review: Zeit-Auswertung, Spielstärke, Bilanz, Motive, Export, Erkunden", async ({
+  page,
+}, info) => {
+  test.setTimeout(260_000);
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/");
+  await page.getByRole("button", { name: /gegen Gegner1$/ }).click();
+  await expect(
+    page.getByRole("button", { name: "Analyse starten" })
+  ).toBeVisible({
+    timeout: 220_000,
+  });
+
+  await expect(page.getByTestId("strength-card")).toBeVisible();
+  const time = page.getByTestId("time-card");
+  await expect(time).toBeVisible();
+  await expect(time.getByText("Längstes Nachdenken")).toBeVisible();
+  await expect(time.getByText("41 s")).toBeVisible();
+  await expect(page.getByTestId("h2h-card")).toContainText(
+    "Bilanz gegen Gegner1"
+  );
+  await noHorizontalScroll(page);
+  await time.scrollIntoViewIfNeeded();
+  await page.screenshot({ path: shot("zeit", info.project.name) });
+
+  // PGN-Export (Download, da kein Teilen-Dialog im Test)
+  const download = page.waitForEvent("download");
+  await page.getByRole("button", { name: "PGN", exact: true }).click();
+  const file = await download;
+  expect(file.suggestedFilename()).toMatch(/\.pgn$/);
+  const text = await (await file.createReadStream()).toArray();
+  const pgn = Buffer.concat(text).toString("utf8");
+  expect(pgn).toContain('[Annotator "drachiianalysis');
+  expect(pgn).toContain("Qb8+");
+
+  // Längstes Nachdenken antippen → springt zu Db8+
+  await time.getByText(/bei 16\. Db8\+/).click();
+  await expect(page.getByText(/Db8\+ ist/)).toBeVisible();
+  await expect(page.getByText("41 s").first()).toBeVisible();
+  await page.screenshot({ path: shot("zug-zeit", info.project.name) });
+
+  // Erkunden
+  await page.getByRole("button", { name: "Stellung erkunden" }).click();
+  const dialog = page.getByTestId("explore-dialog");
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByText(/Bewertung/)).toBeVisible({ timeout: 60_000 });
+  await page.screenshot({ path: shot("erkunden", info.project.name) });
+  await dialog.getByRole("button", { name: "Zur Partie" }).click();
+  await expect(dialog).toBeHidden();
+});
+
+test("Review: Selbst probieren nach einem Patzer", async ({ page }, info) => {
+  test.skip(info.project.name !== "iphone-390", "einmal reicht (Engine)");
+  test.setTimeout(200_000);
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/");
+  // Partie 4: du spielst Weiß 1. f3 e5 2. g4?? Dh4#
+  await page.getByRole("button", { name: /gegen Gegner5$/ }).click();
+  await expect(
+    page.getByRole("button", { name: "Analyse starten" })
+  ).toBeVisible({
+    timeout: 150_000,
+  });
+  await page.getByRole("button", { name: "Analyse starten" }).click();
+  await page.locator('[data-ply="3"]').click();
+  await expect(page.getByText(/g4 ist/)).toBeVisible();
+  await page.getByRole("button", { name: "Selbst probieren" }).click();
+  const dialog = page.getByTestId("explore-dialog");
+  await expect(dialog).toBeVisible();
+  await tap(dialog, "e2");
+  await tap(dialog, "e4");
+  await expect(dialog.getByTestId("retry-verdict")).toBeVisible({
+    timeout: 60_000,
+  });
+  await page.screenshot({ path: shot("selbst-probieren", info.project.name) });
+  await dialog.getByRole("button", { name: "Erkunden" }).click();
+  await expect(
+    dialog.getByText(/Beste Fortsetzung|Bewertung/).first()
+  ).toBeVisible();
+});
+
+test("Training: Fehler nachspielen mit Tipp, richtig und falsch", async ({
+  page,
+}, info) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/training");
+  await expect(page.getByTestId("training-Fällig")).toHaveText("2");
+  await page.screenshot({ path: shot("training", info.project.name) });
+  await page.getByRole("button", { name: /Training starten/ }).click();
+  await expect(
+    page.getByText("Weiß am Zug – finde den besseren Zug")
+  ).toBeVisible();
+  // 1. Aufgabe (Matt): richtig lösen
+  await tap(page, "h5");
+  await tap(page, "f7");
+  await expect(page.getByTestId("training-feedback")).toContainText("Richtig!");
+  await page.screenshot({ path: shot("training-richtig", info.project.name) });
+  await page.getByRole("button", { name: "Weiter" }).click();
+  // 2. Aufgabe (Gabel): Tipp, dann falsch
+  await page.getByRole("button", { name: "Tipp" }).click();
+  await expect(page.getByTestId("training-feedback")).toContainText("Gabel");
+  await tap(page, "e1");
+  await tap(page, "e2");
+  await expect(page.getByTestId("training-feedback")).toContainText(
+    "Besser war Sf7"
+  );
+  await page.getByRole("button", { name: "Weiter" }).click();
+  await expect(page.getByTestId("training-done")).toContainText(
+    "1 von 2 richtig"
+  );
+  await noHorizontalScroll(page);
+});
+
+test("Freunde: Anfrage annehmen, Statistik vergleichen, Highlights", async ({
+  page,
+}, info) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/friends");
+  await expect(page.getByText("Anfragen an dich")).toBeVisible();
+  await page.getByRole("button", { name: "Annehmen" }).click();
+  await expect(page.getByText("Deine Freunde (2)")).toBeVisible();
+  await page.getByRole("button", { name: /Anna/ }).click();
+  await expect(page.getByTestId("friend-stats-Anna")).toContainText(
+    "Ø Genauigkeit"
+  );
+  await expect(page.getByTestId("feed-item")).toContainText("Anna");
+  await page.getByLabel("drachiianalysis-Benutzername").fill("Niemand");
+  await page.getByRole("button", { name: "Hinzufügen" }).click();
+  await expect(
+    page.getByText(/gibt es bei drachiianalysis nicht/)
+  ).toBeVisible();
+  await noHorizontalScroll(page);
+  await page.screenshot({
+    path: shot("freunde", info.project.name),
+    fullPage: true,
+  });
+});
+
+test("PGN-Import → Review", async ({ page }) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/");
+  await page.getByRole("button", { name: "PGN importieren" }).click();
+  await expect(page).toHaveURL(/\/import/);
+  await page
+    .getByTestId("pgn-input")
+    .fill(
+      '[White "Turnier A"]\n[Black "TestSpieler"]\n[Result "0-1"]\n\n1. f3 e5 2. g4 Qh4# 0-1'
+    );
+  await expect(page.getByTestId("pgn-preview")).toContainText(
+    "Turnier A – TestSpieler"
+  );
+  // Seite automatisch erkannt (Schwarz = eigener chess.com-Name)
+  await expect(
+    page.getByRole("button", { name: /TestSpieler/ })
+  ).toHaveAttribute("aria-pressed", "true");
+  await page.getByRole("button", { name: "Analysieren" }).click();
+  await expect(page).toHaveURL(/\/review\?cc=pgn-/);
+  await expect(
+    page
+      .getByText(/Partie wird analysiert|Engine wird geladen|Analyse starten/)
+      .first()
+  ).toBeVisible({ timeout: 60_000 });
+});
+
+test("Profil: Phasen, Eröffnungen, Motive, Zeit, Wochenrückblick, Erfolge, Teilen", async ({
+  page,
+}, info) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/profile");
+  await expect(page.getByTestId("phase-section")).toContainText("Endspiel");
+  await expect(page.getByTestId("opening-section")).toContainText(
+    "Italian Game"
+  );
+  await expect(page.getByTestId("motif-section")).toContainText(
+    "Du übersiehst oft Gabeln"
+  );
+  await expect(page.getByTestId("time-section")).toBeVisible();
+  await expect(page.getByTestId("weekly-section")).toBeVisible();
+  await expect(page.getByTestId("achievement-section")).toBeVisible();
+  await expect(page.getByTestId("achievement-first_brilliant")).toHaveAttribute(
+    "data-unlocked",
+    "true"
+  );
+  await expect(page.getByTestId("share-profile")).toBeVisible();
+  await noHorizontalScroll(page);
+  await page.getByTestId("phase-section").scrollIntoViewIfNeeded();
+  await page.screenshot({
+    path: shot("profil-neu", info.project.name),
+    fullPage: true,
+  });
+});
+
+test("Erfolg freigeschaltet: Dialog mit Animation", async ({ page }, info) => {
+  await mockApis(page, { loggedIn: true, linked: true, achievements: true });
+  await page.goto("/");
+  const dialog = page.getByTestId("achievement-dialog");
+  await expect(dialog).toBeVisible();
+  await expect(dialog).toContainText("ERFOLG FREIGESCHALTET");
+  await page.waitForTimeout(700);
+  await page.screenshot({ path: shot("erfolg", info.project.name) });
+  await dialog.getByRole("button", { name: /Super/ }).click();
+  await expect(dialog).toBeHidden();
+  await page.reload();
+  await page.waitForTimeout(800);
+  await expect(page.getByTestId("achievement-dialog")).toBeHidden();
+});
+
+test("Einstellungen: heller Modus, Brett, Engine-Stufe", async ({
+  page,
+}, info) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/settings");
+  await page.getByRole("button", { name: "Hell" }).click();
+  await expect
+    .poll(() =>
+      page.evaluate(() => getComputedStyle(document.body).backgroundColor)
+    )
+    .toBe("rgb(243, 241, 236)");
+  await page.getByRole("button", { name: "Brett Turnier" }).click();
+  await page.getByRole("button", { name: "Gründlich" }).click();
+  await expect(page.getByText("Tiefe 20 – am besten im WLAN")).toBeVisible();
+  await noHorizontalScroll(page);
+  await page.screenshot({
+    path: shot("einstellungen-hell", info.project.name),
+    fullPage: true,
+  });
+  await page.goto("/");
+  await expect(
+    page.getByRole("button", { name: /gegen Gegner1$/ })
+  ).toBeVisible();
+  await page.screenshot({ path: shot("start-hell", info.project.name) });
+  // Einstellungen bleiben gespeichert
+  expect(await page.evaluate(() => localStorage.getItem("boardTheme"))).toBe(
+    '"gruen"'
+  );
+});
+
+test("Auto-Analyse neuer Partien auf der Startseite", async ({
+  page,
+}, info) => {
+  test.skip(info.project.name !== "iphone-390", "einmal reicht (Engine)");
+  test.setTimeout(240_000);
+  await mockApis(page, { loggedIn: true, linked: true, autoAnalyze: true });
+  const saved = page.waitForRequest(
+    (r) => /\/api\/analyses\/uuid-\d+$/.test(r.url()) && r.method() === "PUT",
+    { timeout: 220_000 }
+  );
+  await page.goto("/");
+  await expect(page.getByTestId("auto-analysis")).toBeVisible({
+    timeout: 30_000,
+  });
+  await page.screenshot({ path: shot("auto-analyse", info.project.name) });
+  await saved;
+  await expect(page.getByTestId("auto-analysis-done")).toBeVisible({
+    timeout: 30_000,
+  });
+});
+
+test("Offline-Hinweis und Navigation", async ({ page, context }) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/");
+  await expect(
+    page.getByRole("button", { name: /gegen Gegner1$/ })
+  ).toBeVisible();
+  await context.setOffline(true);
+  await expect(page.getByTestId("offline-banner")).toBeVisible();
+  await context.setOffline(false);
+  await expect(page.getByTestId("offline-banner")).toBeHidden();
+  // neue Tabs in der Navigation
+  for (const tab of ["Training", "Freunde"]) {
+    await page.getByRole("button", { name: tab, exact: true }).click();
+    await expect(page.getByRole("heading", { name: tab })).toBeVisible();
+  }
+});

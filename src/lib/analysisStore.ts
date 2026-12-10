@@ -90,6 +90,15 @@ export const loadSummaries = async (
   return result;
 };
 
+/** Lokale Analyse löschen (z. B. um gründlicher neu zu analysieren). */
+export const deleteLocalAnalysis = async (gameId: string) => {
+  await (await db()).delete("analyses", gameId);
+};
+
+/** Liegt die Analyse schon lokal vor? */
+export const hasLocalAnalysis = async (gameId: string) =>
+  !!(await (await db()).getKey("analyses", gameId).catch(() => undefined));
+
 export const clearLocalAnalyses = async () => {
   await (await db()).clear("analyses");
 };
@@ -99,10 +108,28 @@ export interface OpenGamePayload {
   id: string;
   pgn: string;
   userColor: "white" | "black";
-  source?: "chesscom" | "lichess";
+  source?: "chesscom" | "lichess" | "pgn";
   timeClass?: string;
   endTime?: number;
   outcome?: "win" | "loss" | "draw";
+  url?: string;
+  timeControl?: string;
+  /** Bilanz gegen diesen Gegner (aus der Partieliste) */
+  h2h?: HeadToHead;
+}
+
+export interface HeadToHead {
+  opponent: string;
+  win: number;
+  draw: number;
+  loss: number;
+  /** frühere Partien (neueste zuerst) */
+  recent: {
+    id: string;
+    endTime: number;
+    outcome: "win" | "loss" | "draw";
+    timeClass: string;
+  }[];
 }
 
 export const stashGameForAnalysis = (payload: OpenGamePayload) => {

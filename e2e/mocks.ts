@@ -9,6 +9,33 @@ const PGNS = [
 
 const USER = "testspieler";
 
+/** Uhrzeiten in die Zugfolge einfügen ([%clk]); spent(ply, san) = Bedenkzeit */
+const withClocks = (
+  moves: string,
+  base: number,
+  inc: number,
+  spent: (ply: number, san: string) => number
+) => {
+  const left = [base, base];
+  let ply = 0;
+  return moves
+    .split(" ")
+    .map((tok) => {
+      if (/^\d+\.$/.test(tok) || /^(1-0|0-1|1\/2-1\/2|\*)$/.test(tok))
+        return tok;
+      const side = ply % 2;
+      ply++;
+      left[side] = Math.max(
+        1,
+        left[side] - spent(ply, tok) + (ply > 2 ? inc : 0)
+      );
+      const t = left[side];
+      const clk = `${Math.floor(t / 3600)}:${String(Math.floor((t % 3600) / 60)).padStart(2, "0")}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
+      return `${tok} {[%clk ${clk}]}`;
+    })
+    .join(" ");
+};
+
 export const makeGames = (now = Date.now()) => {
   const classes = [
     { time_class: "blitz", time_control: "180+2" },
@@ -26,10 +53,16 @@ export const makeGames = (now = Date.now()) => {
     const white = userWhite ? me : opp;
     const black = userWhite ? opp : me;
     const result = PGNS[kind].split(" ").pop();
+    // Partie 0 (Opera): mit Uhr – Db8+ lange überlegt
+    const moves =
+      i === 0
+        ? withClocks(PGNS[0], 180, 2, (_, san) => (san === "Qb8+" ? 41 : 4))
+        : PGNS[kind];
+    const tcHeader = classes[i % 4].time_control;
     return {
       url: `https://www.chess.com/game/live/${1000 + i}`,
       uuid: `uuid-${i}`,
-      pgn: `[Event "Live Chess"]\n[White "${white.username}"]\n[Black "${black.username}"]\n[WhiteElo "${white.rating}"]\n[BlackElo "${black.rating}"]\n[Result "${result}"]\n\n${PGNS[kind]}`,
+      pgn: `[Event "Live Chess"]\n[White "${white.username}"]\n[Black "${black.username}"]\n[WhiteElo "${white.rating}"]\n[BlackElo "${black.rating}"]\n[Result "${result}"]\n[TimeControl "${tcHeader}"]\n\n${moves}`,
       ...classes[i % 4],
       rules: "chess",
       rated: true,
@@ -131,6 +164,64 @@ const STAT_SUMMARIES = [
     opponentAccuracy: 70,
     estimatedElo: 1500 + i * 40,
     moves: 30,
+    extV: 2,
+    ext: {
+      phases: {
+        opening: 92 - i * 3,
+        middlegame: 80 - i * 6,
+        endgame: i === 1 ? null : 70 - i * 4,
+      },
+      opening: i === 2 ? "Sicilian Defense" : "Italian Game",
+      lastBookPly: 8 + i * 2,
+      motifs: {
+        played: { fork: 1 + i, pin: i },
+        missed: { fork: i, skewer: 1 },
+        allowed: { fork: 1, backrank: i },
+      },
+      time: {
+        avg: 6.5,
+        median: 5,
+        rushedErrors: i,
+        troubleErrors: i === 2 ? 1 : 0,
+        fast: 71 - i,
+        normal: 84,
+        slow: 90,
+      },
+      mistakes:
+        i === 0
+          ? [
+              {
+                id: "uuid-2:7",
+                gameId: "uuid-2",
+                ply: 7,
+                fen: "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+                color: "w",
+                played: "d2d3",
+                playedSan: "d3",
+                best: "h5f7",
+                bestSan: "Dxf7#",
+                good: [],
+                cls: "miss",
+                missed: ["mate"],
+              },
+              {
+                id: "uuid-2:21",
+                gameId: "uuid-2",
+                ply: 21,
+                fen: "r2qk3/8/8/6N1/8/8/8/4K3 w q - 0 1",
+                color: "w",
+                played: "e1e2",
+                playedSan: "Ke2",
+                best: "g5f7",
+                bestSan: "Sf7",
+                good: [],
+                cls: "mistake",
+                missed: ["fork"],
+              },
+            ]
+          : [],
+      brilliants: x.br ? [{ ply: 25, san: "Lxf7+" }] : [],
+    },
     counts: {
       brilliant: x.br,
       great: 1,
@@ -149,7 +240,13 @@ const STAT_SUMMARIES = [
 
 export const mockApis = async (
   page: Page,
-  opts: { loggedIn?: boolean; linked?: boolean; lichess?: boolean } = {}
+  opts: {
+    loggedIn?: boolean;
+    linked?: boolean;
+    lichess?: boolean;
+    autoAnalyze?: boolean;
+    achievements?: boolean;
+  } = {}
 ) => {
   let user: {
     id: string;
@@ -166,6 +263,77 @@ export const mockApis = async (
     : null;
   const analyses: Record<string, unknown> = {};
   const summaries: Record<string, unknown> = {};
+  type F = {
+    id: string;
+    username: string;
+    chesscomUsername: string | null;
+    lichessUsername: string | null;
+    since: number;
+  };
+  const friends: { friends: F[]; incoming: F[]; outgoing: F[] } = {
+    friends: [
+      {
+        id: "f1",
+        username: "Anna",
+        chesscomUsername: "anna_cc",
+        lichessUsername: null,
+        since: Date.now(),
+      },
+    ],
+    incoming: [
+      {
+        id: "f2",
+        username: "Bert",
+        chesscomUsername: null,
+        lichessUsername: null,
+        since: Date.now(),
+      },
+    ],
+    outgoing: [],
+  };
+
+  // Standard für Tests: keine Hintergrund-Analyse, keine Erfolgs-Dialoge, kein Installieren-Hinweis
+  await page.addInitScript(
+    ({ auto, achievements }) => {
+      if (sessionStorage.getItem("__init")) return;
+      sessionStorage.setItem("__init", "1");
+      if (!auto)
+        localStorage.setItem(
+          "autoAnalyze",
+          JSON.stringify({ enabled: false, ratedOnly: true, maxPerSession: 5 })
+        );
+      else {
+        localStorage.setItem(
+          "autoAnalyze",
+          JSON.stringify({ enabled: true, ratedOnly: true, maxPerSession: 1 })
+        );
+        localStorage.setItem("analysisLevel", JSON.stringify("fast"));
+      }
+      if (!achievements)
+        localStorage.setItem(
+          "achievementsSeen",
+          JSON.stringify([
+            "first_brilliant",
+            "brilliant_10",
+            "great_10",
+            "acc_90",
+            "acc_95",
+            "clean_10",
+            "flawless",
+            "upset",
+            "streak_5",
+            "endgame",
+            "analyst_10",
+            "analyst_100",
+            "training_25",
+            "both",
+            "friend",
+          ])
+        );
+      localStorage.setItem("installDismissed", String(Date.now()));
+    },
+    { auto: !!opts.autoAnalyze, achievements: !!opts.achievements }
+  );
 
   await page.route("**/api/**", async (route) => {
     const req = route.request();
@@ -210,7 +378,57 @@ export const mockApis = async (
           })),
         ],
       });
+    if (p === "/api/friends" && req.method() === "GET") return json(friends);
+    if (p === "/api/friends" && req.method() === "POST") {
+      const { username } = req.postDataJSON();
+      if (username.toLowerCase() === "niemand")
+        return json({ error: "user_not_found" }, 404);
+      friends.outgoing.push({
+        id: "f9",
+        username,
+        chesscomUsername: null,
+        lichessUsername: null,
+        since: Date.now(),
+      });
+      return json({ status: "pending" }, 201);
+    }
+    if (p === "/api/friends/feed")
+      return json({
+        feed: [
+          {
+            friendId: "f1",
+            username: "Anna",
+            gameId: "a1",
+            summary: { ...STAT_SUMMARIES[0].summary, opponent: "Zora" },
+          },
+        ],
+      });
+    const fm = p.match(/^\/api\/friends\/([^/]+)(\/accept|\/stats)?$/);
+    if (fm) {
+      if (fm[2] === "/stats")
+        return json({
+          analyses: STAT_SUMMARIES.slice(1).map((e) => ({
+            ...e,
+            summary: { ...e.summary, accuracy: e.summary.accuracy + 5 },
+          })),
+        });
+      if (fm[2] === "/accept") {
+        const f = friends.incoming.find((x) => x.id === fm[1]);
+        friends.incoming = friends.incoming.filter((x) => x.id !== fm[1]);
+        if (f) friends.friends.push(f);
+        return json({ ok: true });
+      }
+      friends.friends = friends.friends.filter((x) => x.id !== fm[1]);
+      friends.incoming = friends.incoming.filter((x) => x.id !== fm[1]);
+      return json({ ok: true });
+    }
     const sm = p.match(/^\/api\/analyses\/(.+)\/summary$/);
+    if (sm && req.method() === "GET") {
+      const known =
+        STAT_SUMMARIES.find((e) => e.gameId === sm[1])?.summary ??
+        summaries[sm[1]];
+      return known ? json(known) : json({ error: "not_found" }, 404);
+    }
     if (sm) {
       if (!analyses[sm[1]]) return json({ error: "not_found" }, 404);
       summaries[sm[1]] = req.postDataJSON();
