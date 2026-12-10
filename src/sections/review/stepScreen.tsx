@@ -161,6 +161,17 @@ export default function StepScreen({
     return () => window.removeEventListener("keydown", onKey);
   }, [next, prev]);
 
+  // Wackel-Animation neu starten, ohne das Brett neu aufzubauen (ein wechselnder
+  // React-key hat das Brett nach jedem Zug und beim Ausblenden flackern lassen)
+  const shakeRef = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const el = shakeRef.current;
+    if (!el || !showEffect) return;
+    el.style.animation = "none";
+    void el.offsetHeight;
+    el.style.animation = "";
+  }, [effectKey, showEffect]);
+
   // Effekt nach Ablauf ausblenden
   useEffect(() => {
     if (!showEffect) return;
@@ -437,7 +448,7 @@ export default function StepScreen({
           orientation={orientation}
         />
         <Box
-          key={showEffect ? `shake-${effectKey}` : "still"}
+          ref={shakeRef}
           sx={
             showEffect
               ? shakeSx(classification, reducedMotion, variant)

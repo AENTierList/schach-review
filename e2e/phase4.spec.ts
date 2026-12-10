@@ -90,6 +90,20 @@ test("Review: Zeit-Auswertung, Spielstärke, Bilanz, Motive, Export, Erkunden", 
     await page.waitForTimeout(150);
   }
   expect(new Set(ys).size).toBe(1);
+
+  // Brett wird beim Weiterklicken und nach Ende der Animation nicht neu aufgebaut (kein Flackern)
+  const square = await page
+    .getByTestId("review-board-area")
+    .locator('[data-square="a1"]')
+    .first()
+    .elementHandle();
+  await page
+    .getByTestId("review-controls")
+    .getByRole("button", { name: "Zurück" })
+    .click();
+  await weiter.click();
+  await page.waitForTimeout(2300);
+  expect(await square!.evaluate((el) => el.isConnected)).toBe(true);
   const scroll = await page.evaluate(
     () => document.documentElement.scrollHeight - window.innerHeight
   );
