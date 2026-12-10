@@ -129,7 +129,7 @@ export default function HomePage() {
 
   const openGame = (g: GameSummary) => {
     stashGameForAnalysis({ id: g.id, pgn: g.pgn, userColor: g.userColor });
-    router.push(`/analysis?cc=${encodeURIComponent(g.id)}`);
+    router.push(`/review?cc=${encodeURIComponent(g.id)}`);
   };
 
   const chip = (label: string, active: boolean, onClick: () => void) => (

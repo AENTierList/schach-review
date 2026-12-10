@@ -2,9 +2,9 @@ import { Page } from "@playwright/test";
 
 /** Nachgebildete eigene API (zustandsbehaftet) und chess.com-API mit erfundenen Daten. */
 const PGNS = [
-  '[Event "Live Chess"]\n[Result "1-0"]\n\n1. e4 {[%clk 0:09:58]} 1... e5 {[%clk 0:09:57]} 2. Qh5 Nc6 3. Bc4 Nf6 4. Qxf7# 1-0',
-  '[Event "Live Chess"]\n[Result "0-1"]\n\n1. f3 e5 2. g4 Qh4# 0-1',
-  '[Event "Live Chess"]\n[Result "1/2-1/2"]\n\n1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 1/2-1/2',
+  "1. e4 e5 2. Nf3 d6 3. d4 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6 7. Qb3 Qe7 8. Nc3 c6 9. Bg5 b5 10. Nxb5 cxb5 11. Bxb5+ Nbd7 12. O-O-O Rd8 13. Rxd7 Rxd7 14. Rd1 Qe6 15. Bxd7+ Nxd7 16. Qb8+ Nxb8 17. Rd8# 1-0",
+  "1. f3 e5 2. g4 Qh4# 0-1",
+  "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 1/2-1/2",
 ];
 
 const USER = "testspieler";
@@ -23,10 +23,13 @@ export const makeGames = (now = Date.now()) => {
     const opp = { username: `Gegner${i + 1}`, rating: 1480 + i * 5 };
     const myResult = kind === 0 ? "win" : kind === 1 ? "checkmated" : "agreed";
     const oppResult = kind === 0 ? "resigned" : kind === 1 ? "win" : "agreed";
+    const white = userWhite ? me : opp;
+    const black = userWhite ? opp : me;
+    const result = PGNS[kind].split(" ").pop();
     return {
       url: `https://www.chess.com/game/live/${1000 + i}`,
       uuid: `uuid-${i}`,
-      pgn: PGNS[kind],
+      pgn: `[Event "Live Chess"]\n[White "${white.username}"]\n[Black "${black.username}"]\n[WhiteElo "${white.rating}"]\n[BlackElo "${black.rating}"]\n[Result "${result}"]\n\n${PGNS[kind]}`,
       ...classes[i % 4],
       rules: "chess",
       rated: true,

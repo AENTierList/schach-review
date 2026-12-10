@@ -1,0 +1,192 @@
+import { getPositionWinPercentage } from "@/lib/engine/helpers/winPercentage";
+import { MoveClassification } from "@/types/enums";
+import { GameEval } from "@/types/eval";
+import { Chess, Color } from "chess.js";
+import { nonPawnMaterial, toGermanSan, uciLineToSan } from "./chessText";
+import { buildComment } from "./comments";
+import {
+  ClassificationCounts,
+  PhaseAccuracy,
+  ReviewData,
+  ReviewMove,
+} from "./types";
+
+export const emptyCounts = (): ClassificationCounts =>
+  Object.fromEntries(
+    Object.values(MoveClassification).map((c) => [c, 0])
+  ) as ClassificationCounts;
+
+const evalLabel = (e: { cp?: number; mate?: number }): string => {
+  if (e.mate !== undefined)
+    return e.mate === 0 ? "0" : `${e.mate > 0 ? "+" : "-"}M${Math.abs(e.mate)}`;
+  const cp = e.cp ?? 0;
+  const v = cp / 100;
+  return `${v > 0 ? "+" : v < 0 ? "-" : ""}${Math.abs(v).toFixed(Math.abs(v) >= 10 ? 0 : 1)}`;
+};
+
+/** Genauigkeit eines Zugs nach Lichess aus dem Verlust an Gewinnchance (Sicht des Ziehenden). */
+const moveAccuracy = (winBeforeMover: number, winAfterMover: number) => {
+  const loss = Math.max(0, winBeforeMover - winAfterMover);
+  return Math.max(
+    0,
+    Math.min(100, 103.1668 * Math.exp(-0.04354 * loss) - 3.1669)
+  );
+};
+
+const mean = (xs: number[]) =>
+  xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
+
+export interface BuildReviewInput {
+  pgn: string;
+  gameEval: GameEval;
+  userColor?: Color;
+}
+
+export const buildReview = ({
+  pgn,
+  gameEval,
+  userColor,
+}: BuildReviewInput): ReviewData => {
+  const game = new Chess();
+  game.loadPgn(pgn);
+  const headers = game.getHeaders();
+  const history = game.history({ verbose: true });
+  const { positions } = gameEval;
+
+  if (positions.length !== history.length + 1) {
+    throw new Error(
+      `Analyse passt nicht zur Partie (${positions.length} Stellungen, ${history.length} Züge)`
+    );
+  }
+
+  const winCurve = positions.map((p) => getPositionWinPercentage(p));
+  const names: Record<Color, string> = {
+    w: headers.White || "Weiß",
+    b: headers.Black || "Schwarz",
+  };
+
+  const bare: Omit<ReviewMove, "comment">[] = history.map((m, i) => {
+    const before = positions[i];
+    const after = positions[i + 1];
+    const best = before.lines[0];
+    const bestUci = before.bestMove ?? best?.pv[0];
+    const bestLineUci = best?.pv ?? [];
+    const bestSan = bestUci
+      ? uciLineToSan(m.before, [bestUci], 1)[0]
+      : undefined;
+    const uci = m.from + m.to + (m.promotion ?? "");
+    const line = after.lines[0] ?? { cp: 0 };
+    const evalAfter = { cp: line.cp, mate: line.mate };
+    return {
+      ply: i + 1,
+      moveNumber: Math.floor(i / 2) + 1,
+      color: m.color,
+      san: m.san,
+      sanDe: toGermanSan(m.san),
+      uci,
+      from: m.from,
+      to: m.to,
+      piece: m.piece,
+      captured: m.captured,
+      promotion: m.promotion,
+      isCheck: m.san.includes("+") || m.san.includes("#"),
+      isMate: m.san.includes("#"),
+      isCastle: m.isKingsideCastle() || m.isQueensideCastle(),
+      fenBefore: m.before,
+      fenAfter: m.after,
+      classification: after.moveClassification,
+      winBefore: winCurve[i],
+      winAfter: winCurve[i + 1],
+      evalAfter,
+      evalLabel: evalLabel(evalAfter),
+      evalLabelBefore: evalLabel({ cp: best?.cp, mate: best?.mate }),
+      bestUci,
+      bestSan,
+      bestSanDe: bestSan ? toGermanSan(bestSan) : undefined,
+      bestLineUci,
+      isBestPlayed: !!bestUci && bestUci === uci,
+      opening: after.opening,
+    };
+  });
+
+  const moves: ReviewMove[] = bare.map((move, i) => {
+    const before = positions[i].lines[0] ?? {};
+    return {
+      ...move,
+      comment: buildComment({
+        move,
+        previous: bare[i - 1],
+        replyUci: positions[i + 1].lines[0]?.pv[0],
+        evalBefore: { cp: before.cp, mate: before.mate },
+        userColor,
+        names,
+      }),
+    };
+  });
+
+  // Zählung je Farbe
+  const counts: Record<Color, ClassificationCounts> = {
+    w: emptyCounts(),
+    b: emptyCounts(),
+  };
+  for (const m of moves)
+    if (m.classification) counts[m.color][m.classification]++;
+
+  // Phasen: Eröffnung bis zum letzten Buchzug (mind. 8, max. 24 Halbzüge),
+  // Endspiel ab wenig Figurenmaterial (≤ 13 Punkte ohne Bauern, beide Seiten zusammen)
+  const lastBook = moves.reduce(
+    (acc, m) => (m.classification === MoveClassification.Book ? m.ply : acc),
+    0
+  );
+  const openingEnd = Math.min(Math.max(lastBook, 8), 24);
+  const endgameStart =
+    moves.find((m) => m.ply > openingEnd && nonPawnMaterial(m.fenBefore) <= 13)
+      ?.ply ?? Infinity;
+  const phaseOf = (ply: number): keyof PhaseAccuracy =>
+    ply <= openingEnd
+      ? "opening"
+      : ply >= endgameStart
+        ? "endgame"
+        : "middlegame";
+
+  const phaseAcc: Record<Color, Record<keyof PhaseAccuracy, number[]>> = {
+    w: { opening: [], middlegame: [], endgame: [] },
+    b: { opening: [], middlegame: [], endgame: [] },
+  };
+  for (const m of moves) {
+    const toMover = (w: number) => (m.color === "w" ? w : 100 - w);
+    phaseAcc[m.color][phaseOf(m.ply)].push(
+      moveAccuracy(toMover(m.winBefore), toMover(m.winAfter))
+    );
+  }
+  const phases = (c: Color): PhaseAccuracy => ({
+    opening: mean(phaseAcc[c].opening),
+    middlegame: mean(phaseAcc[c].middlegame),
+    endgame: mean(phaseAcc[c].endgame),
+  });
+
+  const rating = (v?: string) => (v && /^\d+$/.test(v) ? Number(v) : undefined);
+
+  return {
+    moves,
+    startFen: history[0]?.before ?? new Chess().fen(),
+    result: headers.Result ?? "*",
+    winCurve,
+    white: {
+      name: names.w,
+      rating: rating(headers.WhiteElo),
+      accuracy: gameEval.accuracy.white,
+      estimatedElo: gameEval.estimatedElo?.white,
+      counts: counts.w,
+      phases: phases("w"),
+    },
+    black: {
+      name: names.b,
+      rating: rating(headers.BlackElo),
+      accuracy: gameEval.accuracy.black,
+      estimatedElo: gameEval.estimatedElo?.black,
+      counts: counts.b,
+      phases: phases("b"),
+    },
+  };
+};

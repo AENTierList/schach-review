@@ -115,8 +115,51 @@ export const getMovesClassification = (
     };
   });
 
-  return positions;
+  return markMisses(positions, positionsWinPercentage, fens);
 };
+
+const PUNISHABLE = new Set([
+  MoveClassification.Mistake,
+  MoveClassification.Blunder,
+]);
+
+/**
+ * „Verpasst“: Der Gegner hat gerade einen Fehler/Patzer gemacht (oder es gab ein Matt),
+ * der eigene Zug lässt die Chance aber liegen – ohne dabei selbst in eine verlorene
+ * Stellung zu geraten (das bliebe ein Fehler/Patzer).
+ */
+export const markMisses = (
+  positions: PositionEval[],
+  winPercentages: number[],
+  fens: string[]
+): PositionEval[] =>
+  positions.map((position, index) => {
+    if (index < 1 || !position.moveClassification) return position;
+    if (!PUNISHABLE.has(position.moveClassification)) return position;
+
+    const isWhiteMove = fens[index - 1].split(" ")[1] === "w";
+    const toMover = (w: number) => (isWhiteMove ? w : 100 - w);
+    const before = toMover(winPercentages[index - 1]);
+    const after = toMover(winPercentages[index]);
+
+    const prevClassification = positions[index - 1]?.moveClassification;
+    const opponentErred =
+      !!prevClassification &&
+      (PUNISHABLE.has(prevClassification) ||
+        prevClassification === MoveClassification.Miss);
+
+    const bestLine = positions[index - 1].lines[0];
+    const hadMate =
+      bestLine?.mate !== undefined &&
+      (isWhiteMove ? bestLine.mate > 0 : bestLine.mate < 0);
+
+    if ((opponentErred && before >= 60) || hadMate) {
+      if (after >= 40) {
+        return { ...position, moveClassification: MoveClassification.Miss };
+      }
+    }
+    return position;
+  });
 
 const getMoveBasicClassification = (
   lastPositionWinPercentage: number,

@@ -54,11 +54,11 @@ export default function LoginPage() {
       <PageTitle title={`${APP_NAME} – Anmelden`} />
       <Stack alignItems="center" gap={1.5} mb={4}>
         <Image
-          src="/android-chrome-192x192.png"
+          src="/logo.png"
           alt=""
           width={84}
           height={84}
-          style={{ borderRadius: 20 }}
+          style={{ filter: "drop-shadow(0 6px 18px rgba(229,36,43,0.35))" }}
           priority
         />
         <Typography variant="h5" component="h1">

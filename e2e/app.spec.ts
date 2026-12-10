@@ -78,17 +78,81 @@ test("Einstellungen mit Chesskit-Link unten", async ({ page }, info) => {
   });
 });
 
-test("Partie antippen öffnet die Analyse", async ({ page }, info) => {
-  test.setTimeout(120_000);
+test("Partie-Review: Warte-Screen → Zusammenfassung → Zug für Zug", async ({
+  page,
+}, info) => {
+  test.setTimeout(240_000);
   await mockApis(page, { loggedIn: true, linked: true });
   await page.goto("/");
-  await page.getByRole("button", { name: /gegen Gegner1$/ }).click();
-  await expect(page).toHaveURL(/\/analysis\?cc=uuid-0/);
-  // Analyse startet automatisch und speichert das Ergebnis
   const saved = page.waitForRequest(
     (r) => r.url().includes("/api/analyses/uuid-0") && r.method() === "PUT",
-    { timeout: 100_000 }
+    { timeout: 200_000 }
   );
-  await page.screenshot({ path: shot("analyse", info.project.name) });
+  await page.getByRole("button", { name: /gegen Gegner1$/ }).click();
+  await expect(page).toHaveURL(/\/review\?cc=uuid-0/);
+  await expect(
+    page.getByText(/Partie wird analysiert|Engine wird geladen/)
+  ).toBeVisible();
+  await page.waitForTimeout(1500);
+  await page.screenshot({ path: shot("warten", info.project.name) });
+  await noHorizontalScroll(page);
+
   await saved;
+  await expect(
+    page.getByRole("button", { name: "Analyse starten" })
+  ).toBeVisible({ timeout: 30_000 });
+  await expect(page.getByText("Genauigkeit", { exact: true })).toBeVisible();
+  await expect(page.getByText("Brillant", { exact: true })).toBeVisible();
+  await page.waitForTimeout(1600);
+  await noHorizontalScroll(page);
+  await page.screenshot({
+    path: shot("zusammenfassung", info.project.name),
+    fullPage: true,
+  });
+
+  await page.getByRole("button", { name: "Analyse starten" }).click();
+  await expect(page.getByText("Los geht's!")).toBeVisible();
+  await page.getByRole("button", { name: "Start" }).click();
+  await expect(page.getByText(/e4 ist ein Buchzug/)).toBeVisible();
+  await page.screenshot({ path: shot("zug", info.project.name) });
+
+  // zum brillanten Zug springen (Db8+) – Effekt mitten in der Animation festhalten
+  await page.locator('[data-ply="30"]').click();
+  await page.getByRole("button", { name: "Weiter" }).click();
+  await expect(
+    page.getByText(/Db8\+ ist (brillant|ein großartiger Zug|der beste Zug)/)
+  ).toBeVisible();
+  await page.waitForTimeout(450);
+  await page.screenshot({ path: shot("brillant", info.project.name) });
+  await page.waitForTimeout(1800);
+  await page.screenshot({ path: shot("brillant-danach", info.project.name) });
+
+  // ein schlechter Zug mit bestem Zug + Fortsetzung
+  await page.locator('[data-ply="18"]').click();
+  await expect(page.getByText(/b5 ist/)).toBeVisible();
+  await page.waitForTimeout(900);
+  await page.screenshot({ path: shot("fehler", info.project.name) });
+  const bestBtn = page.getByRole("button", { name: "Bester Zug" });
+  if (await bestBtn.isVisible()) {
+    await bestBtn.click();
+    await page.waitForTimeout(2600);
+    await expect(page.getByText("Beste Fortsetzung")).toBeVisible();
+    await page.screenshot({
+      path: shot("beste-fortsetzung", info.project.name),
+    });
+  }
+
+  // letzter Zug: Matt
+  await page.locator('[data-ply="33"]').click();
+  await expect(page.getByText(/Schachmatt/).first()).toBeVisible();
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: shot("matt", info.project.name) });
+  await noHorizontalScroll(page);
+
+  // gespeicherte Analyse: erneutes Öffnen springt direkt zur Zusammenfassung
+  await page.goto("/");
+  await page.getByRole("button", { name: /gegen Gegner1$/ }).click();
+  await expect(
+    page.getByRole("button", { name: "Analyse starten" })
+  ).toBeVisible({ timeout: 10_000 });
 });

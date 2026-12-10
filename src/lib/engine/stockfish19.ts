@@ -24,15 +24,56 @@ interface EngineManifest {
 
 let fullWasmUrlPromise: Promise<string> | null = null;
 
-const fetchPart = async (url: string, cache: Cache | null): Promise<Blob> => {
+export interface EngineDownloadProgress {
+  loaded: number;
+  total: number;
+  done: boolean;
+}
+type DownloadListener = (progress: EngineDownloadProgress) => void;
+const downloadListeners = new Set<DownloadListener>();
+let lastProgress: EngineDownloadProgress | null = null;
+
+/** Fortschritt des (einmaligen) Engine-Downloads beobachten. Gibt die Abmeldung zurück. */
+export const subscribeEngineDownload = (listener: DownloadListener) => {
+  downloadListeners.add(listener);
+  if (lastProgress) listener(lastProgress);
+  return () => {
+    downloadListeners.delete(listener);
+  };
+};
+
+const emitProgress = (progress: EngineDownloadProgress) => {
+  lastProgress = progress;
+  downloadListeners.forEach((l) => l(progress));
+};
+
+const fetchPart = async (
+  url: string,
+  cache: Cache | null,
+  onBytes: (bytes: number) => void
+): Promise<Blob> => {
   const cached = await cache?.match(url);
-  if (cached) return cached.blob();
+  if (cached) {
+    const blob = await cached.blob();
+    onBytes(blob.size);
+    return blob;
+  }
 
   const res = await fetch(url);
-  if (!res.ok)
+  if (!res.ok || !res.body)
     throw new Error(`Engine-Teil ${url} nicht ladbar (${res.status})`);
-  if (cache) await cache.put(url, res.clone());
-  return res.blob();
+
+  const reader = res.body.getReader();
+  const chunks: BlobPart[] = [];
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    chunks.push(value);
+    onBytes(value.byteLength);
+  }
+  const blob = new Blob(chunks);
+  if (cache) await cache.put(url, new Response(blob)).catch(() => undefined);
+  return blob;
 };
 
 const loadFullWasmUrl = async (): Promise<string> => {
@@ -45,9 +86,17 @@ const loadFullWasmUrl = async (): Promise<string> => {
       ? await caches.open(CACHE_NAME).catch(() => null)
       : null;
 
+  let loaded = 0;
+  const onBytes = (bytes: number) => {
+    loaded += bytes;
+    emitProgress({ loaded, total: manifest.size, done: false });
+  };
   const blobs = await Promise.all(
-    manifest.parts.map((part) => fetchPart(`${ENGINE_DIR}/${part.name}`, cache))
+    manifest.parts.map((part) =>
+      fetchPart(`${ENGINE_DIR}/${part.name}`, cache, onBytes)
+    )
   );
+  emitProgress({ loaded: manifest.size, total: manifest.size, done: true });
   const blob = new Blob(blobs, { type: "application/wasm" });
 
   if (blob.size !== manifest.size) {

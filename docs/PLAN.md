@@ -92,3 +92,19 @@ Eine Domain, ein Deployment, kein OpenNext nötig.
   `scripts/build-classification-icons.py`), Kategorien wie im Ziel (inkl. Verpasst/Buchzug/Erzwungen).
 - Neues dunkles UI mit Tab-Leiste (Start, Analyse, Einstellungen); Spielen/Datenbank unter Einstellungen.
 - Hinweis zu den Icons: Sie stammen vom Nutzer und ähneln chess.com-Grafiken; austauschbar über die Quelldateien.
+
+## Stand 10.12.2026 (abends) – Partie-Review
+
+- Logo: Brilliant-Symbol in Rot auf Schwarz (`scripts/build-app-icons.py`, auch `public/logo.png`).
+- Neue Seite `/review?cc=<id>` (aus der Partieliste):
+  1. Warte-Screen: Partie im Schnelldurchlauf mit Scan-Effekt, Engine-Download-Fortschritt, Analyse-Fortschritt.
+  2. Zusammenfassung: Fazit-Text, Bewertungskurve, Genauigkeit, Zählung je Kategorie für beide Seiten,
+     Partie-Rating, Phasen (Eröffnung/Mittelspiel/Endspiel), Knopf „Analyse starten“.
+  3. Zug für Zug: Brett mit Bewertungsleiste, Icon am Zielfeld, Pfeil zum besten Zug, Kommentar zu jedem Zug,
+     „Bester Zug“ spielt die beste Fortsetzung ab, Bewertungskurve und Zugleiste zum Springen, Wischen/Pfeiltasten.
+  4. Effekte: Brillant (Partikel, Schockwelle, Banner, Klang, Vibration), Großartig, Patzer (Wackeln, roter Rand),
+     Matt (Konfetti bzw. gedämpft, wenn man selbst mattgesetzt wird). „Bewegung reduzieren“ wird beachtet.
+- Kommentare: `src/lib/review/comments.ts` – regelbasiert, nur durch Engine-Daten gestützte Aussagen
+  (Gabel, hängende Figur, Konsequenz der besten Antwort, besserer Zug, verpasstes Matt, Lage danach …).
+- Neue Kategorie „Verpasst“ (`markMisses` in `moveClassification.ts`).
+- Tests mit echten Stockfish-19-Analysen: `scripts/make-review-fixtures.mjs` → `src/lib/review/__fixtures__/games.json`.

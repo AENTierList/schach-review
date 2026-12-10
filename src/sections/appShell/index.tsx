@@ -18,7 +18,7 @@ import Image from "next/image";
 /** Seiten ohne Anmeldung */
 const PUBLIC_ROUTES = new Set(["/login", "/info"]);
 /** Seiten ohne Tab-Leiste */
-const NO_NAV_ROUTES = new Set(["/login", "/onboarding"]);
+const NO_NAV_ROUTES = new Set(["/login", "/onboarding", "/review"]);
 
 export default function AppShell({ children }: PropsWithChildren) {
   const router = useRouter();
@@ -60,6 +60,10 @@ export default function AppShell({ children }: PropsWithChildren) {
             overscrollBehaviorY: "contain",
             WebkitTapHighlightColor: "transparent",
             touchAction: "manipulation",
+          },
+          "@keyframes logoPulse": {
+            "0%, 100%": { transform: "scale(1)", opacity: 1 },
+            "50%": { transform: "scale(0.92)", opacity: 0.75 },
           },
         }}
       />
@@ -108,11 +112,11 @@ const Splash = ({ children }: PropsWithChildren) => (
     minHeight="80dvh"
   >
     <Image
-      src="/android-chrome-192x192.png"
+      src="/logo.png"
       alt={APP_NAME}
       width={72}
       height={72}
-      style={{ borderRadius: 16 }}
+      style={{ animation: "logoPulse 1.4s ease-in-out infinite" }}
     />
     {children}
   </Box>
