@@ -1,3 +1,4 @@
+import { toDisplaySan } from "@/lib/review/chessText";
 /** Freunde: Anfragen, Statistik-Vergleich und Feed mit brillanten Zügen. */
 import { PageTitle } from "@/components/pageTitle";
 import { APP_NAME } from "@/config/app";
@@ -402,7 +403,7 @@ export default function FriendsPage() {
                   <Typography fontSize={14} lineHeight={1.3}>
                     <b>{item.username}</b>{" "}
                     {bril
-                      ? `spielte ${bril === 1 ? "einen brillanten Zug" : `${bril} brillante Züge`}${s.ext?.brilliants?.[0] ? ` (${s.ext.brilliants[0].san})` : ""}`
+                      ? `spielte ${bril === 1 ? "einen brillanten Zug" : `${bril} brillante Züge`}${s.ext?.brilliants?.[0] ? ` (${toDisplaySan(s.ext.brilliants[0].san)})` : ""}`
                       : `spielte mit ${pct(s.accuracy)} Genauigkeit`}{" "}
                     gegen {s.opponent}
                   </Typography>

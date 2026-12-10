@@ -42,6 +42,7 @@ export const TIME_CLASSES: TimeClassInfo[] = [
 
 /** Welche Modi je Plattform als Karte erscheinen */
 export const CARD_CLASSES: Record<GameSource, TimeClass[]> = {
+  pgn: [],
   chesscom: ["bullet", "blitz", "rapid", "daily"],
   lichess: ["bullet", "blitz", "rapid", "classical"],
 };

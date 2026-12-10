@@ -135,7 +135,7 @@ export default function GameRow({ game, analysis, isNew, onOpen }: Props) {
               Neu
             </Box>
           )}
-          {game.source === "lichess" && (
+          {(game.source === "lichess" || game.source === "pgn") && (
             <Box
               component="span"
               sx={{
@@ -147,7 +147,7 @@ export default function GameRow({ game, analysis, isNew, onOpen }: Props) {
                 fontWeight: 700,
               }}
             >
-              Lichess
+              {game.source === "pgn" ? "PGN" : "Lichess"}
             </Box>
           )}
           {game.moves} Züge · {relativeDate(game.endTime)}

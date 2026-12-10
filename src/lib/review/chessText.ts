@@ -42,12 +42,13 @@ export const PIECE_NAME: Record<PieceSymbol, string> = {
 
 export const COLOR_NAME: Record<Color, string> = { w: "Weiß", b: "Schwarz" };
 
-/** SAN mit deutschen Figurenbuchstaben: Nf3 → Sf3, exd8=Q → exd8=D */
-export const toGermanSan = (san: string): string =>
-  san.replace(
-    /[NBRQK]/g,
-    (c) => ({ N: "S", B: "L", R: "T", Q: "D", K: "K" })[c]!
-  );
+/**
+ * SAN in englischer Notation anzeigen (N, B, R, Q, K). Ältere gespeicherte Züge
+ * mit deutschen Buchstaben (S, L, T, D) werden dabei zurückübersetzt – Linien
+ * sind immer Kleinbuchstaben, daher eindeutig.
+ */
+export const toDisplaySan = (san: string): string =>
+  san.replace(/[SLTD]/g, (c) => ({ S: "N", L: "B", T: "R", D: "Q" })[c]!);
 
 export const opposite = (c: Color): Color => (c === "w" ? "b" : "w");
 

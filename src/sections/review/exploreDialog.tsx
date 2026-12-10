@@ -6,7 +6,7 @@ import { CLASSIFICATION_COLORS, CLASSIFICATION_LABELS } from "@/constants";
 import { useEngine } from "@/hooks/useEngine";
 import { classifyByLoss } from "@/lib/engine/helpers/moveClassification";
 import { getPositionWinPercentage } from "@/lib/engine/helpers/winPercentage";
-import { toGermanSan, uciLineToSan } from "@/lib/review/chessText";
+import { toDisplaySan, uciLineToSan } from "@/lib/review/chessText";
 import { detectMotifs, MOTIF_NAME } from "@/lib/review/motifs";
 import { ReviewMove } from "@/lib/review/types";
 import { COLORS } from "@/sections/appShell/theme";
@@ -118,7 +118,7 @@ export default function ExploreDialog({
     async (uci: string, san: string, afterFen: string) => {
       if (!move) return;
       const moverWin = (w: number) => (move.color === "w" ? w : 100 - w);
-      const sanDe = toGermanSan(san);
+      const sanDe = toDisplaySan(san);
       if (uci === move.uci) {
         setVerdict({
           cls: move.classification ?? C.Good,
@@ -210,7 +210,7 @@ export default function ExploreDialog({
   const win = live ? getPositionWinPercentage(live) : 50;
   const bestLine =
     mode === "explore" && live?.lines[0]
-      ? uciLineToSan(fen, live.lines[0].pv, 6).map(toGermanSan)
+      ? uciLineToSan(fen, live.lines[0].pv, 6).map(toDisplaySan)
       : [];
 
   return (
@@ -362,7 +362,7 @@ export default function ExploreDialog({
                   backgroundColor: COLORS.surfaceRaised,
                 }}
               >
-                {toGermanSan(h.san)}
+                {toDisplaySan(h.san)}
               </Typography>
             ))}
           </Box>

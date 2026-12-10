@@ -176,3 +176,32 @@ describe("Freunde", () => {
     expect((await env2.call("GET", "/api/friends")).body.friends).toEqual([]);
   });
 });
+
+describe("Importierte Partien", () => {
+  it("speichert PGN-Partien pro Nutzer, ohne Duplikate, und löscht sie", async () => {
+    const a = setup();
+    expect((await a.call("GET", "/api/imported")).status).toBe(401);
+    await a.call("POST", "/api/auth/register", { username: "Imp", password: "geheim123" });
+    const g = (id: string, t: number) => ({
+      id,
+      pgn: `[White "A"]\n[Black "B"]\n\n1. e4 e5 *`,
+      userColor: "white",
+      endTime: t,
+    });
+    let r = await a.call("POST", "/api/imported", { games: [g("pgn-aa11", 1), g("pgn-bb22", 2)] });
+    expect(r.status).toBe(201);
+    expect(r.body.added).toBe(2);
+    r = await a.call("POST", "/api/imported", { games: [g("pgn-aa11", 1)] });
+    expect(r.body.added).toBe(0);
+    const list = (await a.call("GET", "/api/imported")).body.games;
+    expect(list.map((x: { id: string }) => x.id)).toEqual(["pgn-bb22", "pgn-aa11"]);
+    expect(
+      (await a.call("POST", "/api/imported", { games: [{ ...g("bad id", 1) }] })).status
+    ).toBe(400);
+    expect(
+      (await a.call("POST", "/api/imported", { games: [{ ...g("pgn-cc33", 1), pgn: "x".repeat(25_000) }] })).status
+    ).toBe(400);
+    expect((await a.call("DELETE", "/api/imported/pgn-aa11", {})).status).toBe(200);
+    expect((await a.call("GET", "/api/imported")).body.games).toHaveLength(1);
+  });
+});

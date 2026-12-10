@@ -99,7 +99,7 @@ test("Profil: Wertungen, Verlauf, Puzzles, eigene Analysen", async ({
   await expect(page).toHaveURL(/\/review\?cc=uuid-2/);
 });
 
-test("Animationen: vier Brillant-Varianten und vier Patzer-Varianten", async ({
+test("Animationen: sieben Brillant-Varianten und vier Patzer-Varianten", async ({
   page,
 }, info) => {
   test.skip(
@@ -114,23 +114,33 @@ test("Animationen: vier Brillant-Varianten und vier Patzer-Varianten", async ({
     localStorage.setItem("fxVariant:blunder", "-1");
   });
 
-  // Opera-Partie: 16. Db8+ ist brillant
+  // Opera-Partie: 16. Qb8+ ist brillant
   await page.getByRole("button", { name: /gegen Gegner1$/ }).click();
   await page
     .getByRole("button", { name: "Analyse starten" })
     .click({ timeout: 200_000 });
   await page.getByRole("button", { name: "Start" }).click();
   await page.locator('[data-ply="30"]').click();
-  for (let v = 0; v < 4; v++) {
+  // alle 7 Varianten (4 allgemeine + Turm, Springer, Läufer) fotografieren
+  for (let v = 0; v < 7; v++) {
+    await page.evaluate(
+      (n) => localStorage.setItem("fxForceBrilliant", String(n)),
+      v
+    );
     await page.getByRole("button", { name: "Weiter" }).click();
-    await expect(page.getByText(/Db8\+ ist brillant/)).toBeVisible();
-    await page.waitForTimeout(v === 3 ? 700 : 420);
+    await expect(page.getByText(/Qb8\+ ist brillant/)).toBeVisible();
+    await page.waitForTimeout(
+      v === 3 ? 700 : v === 5 ? 560 : [4, 6].includes(v) ? 620 : 420
+    );
+    if (v === 4) await expect(page.getByText("The Rook!!")).toBeVisible();
+    if (v === 6) await expect(page.getByText("Brilliant!!")).toBeVisible();
     await page.screenshot({
       path: shot(`brillant-${v + 1}`, info.project.name),
     });
     await page.waitForTimeout(1600);
     await page.getByRole("button", { name: "Zurück" }).nth(1).click();
   }
+  await page.evaluate(() => localStorage.removeItem("fxForceBrilliant"));
 
   // Narrenmatt: 2. g4 ist ein Patzer
   await page.goto("/");

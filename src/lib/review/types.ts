@@ -15,7 +15,7 @@ export interface ReviewMove {
   moveNumber: number;
   color: Color;
   san: string;
-  /** SAN mit deutschen Figurenbuchstaben */
+  /** SAN in englischer Notation (N, B, R, Q, K) */
   sanDe: string;
   uci: string;
   from: Square;

@@ -1,5 +1,5 @@
 import { CLASSIFICATION_COLORS } from "@/constants";
-import { toGermanSan, uciLineToSan } from "@/lib/review/chessText";
+import { toDisplaySan, uciLineToSan } from "@/lib/review/chessText";
 import { ReviewData, ReviewMove } from "@/lib/review/types";
 import { playSoundFromMove } from "@/lib/sounds";
 import { COLORS } from "@/sections/appShell/theme";
@@ -27,6 +27,7 @@ import {
   nextEffectVariant,
   playClassificationSound,
   shakeSx,
+  specialBrilliantVariant,
   vibrateFor,
 } from "./effects";
 import PlayerStrip from "./playerStrip";
@@ -69,6 +70,16 @@ const useViewportHeight = () => {
     return () => (vv ?? window).removeEventListener("resize", update);
   }, []);
   return h;
+};
+
+/** Nur für Tests/Vorschau: feste Brillant-Variante (localStorage „fxForceBrilliant“). */
+const forcedBrilliantVariant = (): number | null => {
+  try {
+    const v = localStorage.getItem("fxForceBrilliant");
+    return v === null ? null : Number(v);
+  } catch {
+    return null;
+  }
 };
 
 export default function StepScreen({
@@ -118,7 +129,9 @@ export default function StepScreen({
       if (!m) return;
       const v =
         withEffect && m.classification === C.Brilliant
-          ? nextEffectVariant("brilliant")
+          ? (forcedBrilliantVariant() ??
+            specialBrilliantVariant(m) ??
+            nextEffectVariant("brilliant"))
           : withEffect && m.classification === C.Blunder
             ? nextEffectVariant("blunder")
             : 0;
@@ -552,7 +565,7 @@ export default function StepScreen({
                       transition: "color .3s",
                     }}
                   >
-                    {toGermanSan(san)}
+                    {toDisplaySan(san)}
                   </Box>
                 ))}
               </Typography>

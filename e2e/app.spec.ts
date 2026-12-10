@@ -116,11 +116,11 @@ test("Partie-Review: Warte-Screen → Zusammenfassung → Zug für Zug", async (
   await expect(page.getByText(/e4 ist ein Buchzug/)).toBeVisible();
   await page.screenshot({ path: shot("zug", info.project.name) });
 
-  // zum brillanten Zug springen (Db8+) – Effekt mitten in der Animation festhalten
+  // zum brillanten Zug springen (Qb8+) – Effekt mitten in der Animation festhalten
   await page.locator('[data-ply="30"]').click();
   await page.getByRole("button", { name: "Weiter" }).click();
   await expect(
-    page.getByText(/Db8\+ ist (brillant|ein großartiger Zug|der beste Zug)/)
+    page.getByText(/Qb8\+ ist (brillant|ein großartiger Zug|der beste Zug)/)
   ).toBeVisible();
   await page.waitForTimeout(450);
   await page.screenshot({ path: shot("brillant", info.project.name) });

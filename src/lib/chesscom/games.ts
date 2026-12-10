@@ -2,7 +2,7 @@
 import { ChessComRawGame } from "./api";
 
 export type TimeClass = "bullet" | "blitz" | "rapid" | "classical" | "daily";
-export type GameSource = "chesscom" | "lichess";
+export type GameSource = "chesscom" | "lichess" | "pgn";
 export type Outcome = "win" | "loss" | "draw";
 
 export interface GamePlayer {

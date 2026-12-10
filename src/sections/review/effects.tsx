@@ -6,7 +6,7 @@
  */
 import { MoveClassification as C } from "@/types/enums";
 import { Box, Typography } from "@mui/material";
-import { memo, ReactNode, useMemo } from "react";
+import { memo, ReactNode, useEffect, useMemo, useState } from "react";
 
 const TEAL = "#1baca6";
 
@@ -845,6 +845,156 @@ const Siren = ({ color }: { color: string }) => (
   />
 );
 
+/** Springer springt im Bogen aufs Feld und hinterlässt eine Lichtspur */
+const KnightLeap = ({
+  x,
+  y,
+  squareSize,
+  color,
+}: {
+  x: number;
+  y: number;
+  squareSize: number;
+  color: string;
+}) => {
+  const sx0 = -2 * squareSize;
+  const sy0 = 1 * squareSize;
+  const trail = [0.15, 0.3, 0.45, 0.6, 0.75];
+  return (
+    <>
+      {trail.map((t, i) => {
+        // Punkte auf der Bogenbahn (quadratische Bézierkurve)
+        const cx = sx0 / 2;
+        const cy = -2.2 * squareSize;
+        const px = (1 - t) * (1 - t) * sx0 + 2 * (1 - t) * t * cx;
+        const py = (1 - t) * (1 - t) * sy0 + 2 * (1 - t) * t * cy;
+        return (
+          <Box
+            key={i}
+            sx={{
+              position: "absolute",
+              left: x + px,
+              top: y + py,
+              width: squareSize * 0.22,
+              height: squareSize * 0.22,
+              borderRadius: "50%",
+              background: color,
+              boxShadow: `0 0 12px ${color}`,
+              opacity: 0,
+              transform: "translate(-50%,-50%)",
+              animation: `trailDot .7s ease-out ${t * 0.45}s forwards`,
+              "@keyframes trailDot": {
+                "0%": {
+                  opacity: 0.95,
+                  transform: "translate(-50%,-50%) scale(1)",
+                },
+                "100%": {
+                  opacity: 0,
+                  transform: "translate(-50%,-50%) scale(0.2)",
+                },
+              },
+            }}
+          />
+        );
+      })}
+      <Box
+        sx={{
+          position: "absolute",
+          left: x,
+          top: y,
+          fontSize: squareSize * 0.95,
+          lineHeight: 1,
+          color: "#ffffff",
+          textShadow: `0 0 16px ${color}, 0 0 4px ${color}`,
+          opacity: 0,
+          pointerEvents: "none",
+          animation: "knightLeap 1.15s cubic-bezier(.3,.7,.4,1) forwards",
+          "@keyframes knightLeap": {
+            "0%": {
+              opacity: 0,
+              transform: `translate(calc(-50% + ${sx0}px), calc(-50% + ${sy0}px)) scale(0.6) rotate(-25deg)`,
+            },
+            "15%": { opacity: 1 },
+            "40%": {
+              transform: `translate(calc(-50% + ${sx0 / 2}px), calc(-50% - ${1.3 * squareSize}px)) scale(1.35) rotate(10deg)`,
+            },
+            "62%": {
+              opacity: 1,
+              transform: "translate(-50%,-50%) scale(1.05) rotate(0)",
+            },
+            "100%": {
+              opacity: 0,
+              transform: "translate(-50%,-50%) scale(1.9)",
+            },
+          },
+        }}
+      >
+        ♞
+      </Box>
+    </>
+  );
+};
+
+/** Kinder erst nach `ms` einblenden (damit ihre Animationen beim Aufprall starten) */
+const Delayed = ({ ms, children }: { ms: number; children: ReactNode }) => {
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    const t = setTimeout(() => setShow(true), ms);
+    return () => clearTimeout(t);
+  }, [ms]);
+  return show ? <>{children}</> : null;
+};
+
+/** Figur kracht aus der Luft aufs Feld (Turm senkrecht, Läufer diagonal) */
+const Slam = ({
+  x,
+  y,
+  squareSize,
+  glyph,
+  diagonal,
+}: {
+  x: number;
+  y: number;
+  squareSize: number;
+  glyph: string;
+  diagonal?: boolean;
+}) => {
+  const fromX = diagonal ? -squareSize * 3 : 0;
+  const fromY = -squareSize * 4;
+  return (
+    <Box
+      sx={{
+        position: "absolute",
+        left: x,
+        top: y,
+        fontSize: squareSize * 1.15,
+        lineHeight: 1,
+        color: "#ffffff",
+        textShadow: "0 0 14px rgba(38,224,216,0.9), 0 6px 6px rgba(0,0,0,0.6)",
+        opacity: 0,
+        pointerEvents: "none",
+        animation: "slam 1.3s cubic-bezier(.55,0,1,.45) forwards",
+        "@keyframes slam": {
+          "0%": {
+            opacity: 1,
+            transform: `translate(calc(-50% + ${fromX}px), calc(-50% + ${fromY}px)) scale(1.8) rotate(${diagonal ? -35 : 0}deg)`,
+          },
+          "26%": {
+            opacity: 1,
+            transform: "translate(-50%,-50%) scale(1.25, 0.8)",
+          },
+          "34%": { transform: "translate(-50%,-56%) scale(0.95, 1.08)" },
+          "42%": { transform: "translate(-50%,-50%) scale(1)" },
+          "80%": { opacity: 1, transform: "translate(-50%,-50%) scale(1)" },
+          "100%": { opacity: 0, transform: "translate(-50%,-50%) scale(1.25)" },
+        },
+      }}
+    >
+      {glyph}
+    </Box>
+  );
+};
+
 export interface MoveEffectProps {
   classification?: C;
   isMate?: boolean;
@@ -863,10 +1013,24 @@ export interface MoveEffectProps {
 
 export const EFFECT_VARIANTS = { brilliant: 4, blunder: 4 } as const;
 
-/** Nächste Variante (reihum, gemerkt auf dem Gerät) – damit es abwechslungsreich bleibt. */
-export const nextEffectVariant = (
-  kind: keyof typeof EFFECT_VARIANTS
-): number => {
+/** Zug-/figurenspezifische Brillant-Animationen (zusätzlich zu den 4 allgemeinen) */
+/** Figurenspezifische Brillant-Animationen (zusätzlich zu den 4 allgemeinen) */
+export const BRILLIANT_SPECIAL = { rook: 4, knight: 5, bishop: 6 } as const;
+
+/** Passende Spezial-Animation für einen brillanten Zug, sonst null (→ allgemein). */
+export const specialBrilliantVariant = (m: { piece: string }): number | null =>
+  m.piece === "r"
+    ? BRILLIANT_SPECIAL.rook
+    : m.piece === "n"
+      ? BRILLIANT_SPECIAL.knight
+      : m.piece === "b"
+        ? BRILLIANT_SPECIAL.bishop
+        : null;
+
+export const nextEffectVariant = (kind: keyof typeof EFFECT_VARIANTS): number =>
+  nextEffectVariantOf(kind, EFFECT_VARIANTS[kind]);
+
+function nextEffectVariantOf(kind: string, count: number): number {
   const key = `fxVariant:${kind}`;
   let n = 0;
   try {
@@ -875,8 +1039,8 @@ export const nextEffectVariant = (
   } catch {
     n = Math.floor(Math.random() * 100);
   }
-  return n % EFFECT_VARIANTS[kind];
-};
+  return n % count;
+}
 
 const TEAL_GRADIENT = `linear-gradient(100deg,${TEAL} 20%,#e9fffe 42%,#26e0d8 60%,${TEAL} 80%)`;
 const TEAL_GLOW = "rgba(38,224,216,0.9)";
@@ -903,6 +1067,88 @@ function BrilliantEffect({
     );
   }
   switch (variant) {
+    // Turmopfer: der Turm kracht senkrecht aufs Feld, Staub, Risse, Brett bebt
+    case BRILLIANT_SPECIAL.rook:
+      return (
+        <>
+          <Slam x={x} y={y} squareSize={squareSize} glyph="♜" />
+          <Delayed ms={340}>
+            <Flash color="rgba(255,255,255,0.35)" />
+            <Clip>
+              <Cracks x={x} y={y} boardSize={boardSize} seed={effectKey} />
+            </Clip>
+            <Smoke x={x} y={y} size={squareSize} seed={effectKey} />
+            <Shockwave x={x} y={y} color="#ffffff" size={squareSize * 1.2} />
+            <Shockwave
+              x={x}
+              y={y}
+              color="#26e0d8"
+              size={squareSize}
+              delay={0.1}
+            />
+            <Banner
+              text="The Rook!!"
+              gradient={TEAL_GRADIENT}
+              glow={TEAL_GLOW}
+              style="pop"
+            />
+          </Delayed>
+        </>
+      );
+    // Springer: Sprung im Bogen mit Lichtspur, Landung mit Welle
+    case BRILLIANT_SPECIAL.knight:
+      return (
+        <>
+          <Clip>
+            <KnightLeap x={x} y={y} squareSize={squareSize} color="#26e0d8" />
+          </Clip>
+          <Shockwave
+            x={x}
+            y={y}
+            color="#26e0d8"
+            size={squareSize}
+            delay={0.62}
+          />
+          <Shockwave
+            x={x}
+            y={y}
+            color="#ffffff"
+            size={squareSize * 0.7}
+            delay={0.72}
+          />
+          <Sparkles boardSize={boardSize} seed={effectKey} color="#7ff5ee" />
+          <Banner
+            text="Brillant!!"
+            gradient={TEAL_GRADIENT}
+            glow={TEAL_GLOW}
+            style="slide"
+          />
+        </>
+      );
+    // Läuferopfer: der Läufer kracht diagonal rein, Splitter, „BRILLIANT!!“
+    case BRILLIANT_SPECIAL.bishop:
+      return (
+        <>
+          <Slam x={x} y={y} squareSize={squareSize} glyph="♝" diagonal />
+          <Delayed ms={340}>
+            <Flash color="rgba(38,224,216,0.45)" />
+            <Shards
+              x={x}
+              y={y}
+              spread={squareSize * 3.4}
+              seed={effectKey}
+              colors={TEAL_COLORS}
+            />
+            <Shockwave x={x} y={y} color="#ffffff" size={squareSize * 1.1} />
+            <Banner
+              text="Brilliant!!"
+              gradient={TEAL_GRADIENT}
+              glow={TEAL_GLOW}
+              style="letters"
+            />
+          </Delayed>
+        </>
+      );
     // Supernova: Lichtstrahlen + Funkeln, Banner fliegt seitlich rein
     case 1:
       return (
@@ -1319,6 +1565,7 @@ export const playClassificationSound = (
     }
     switch (classification) {
       case C.Brilliant:
+        // Spezial-Animationen (Turm, Springer, Läufer) nutzen die normalen Klänge
         BRILLIANT_SOUNDS[variant % BRILLIANT_SOUNDS.length]();
         break;
       case C.Blunder:

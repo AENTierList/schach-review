@@ -4,6 +4,13 @@ import { APP_NAME } from "@/config/app";
 import { useAuth } from "@/hooks/useAuth";
 import { stashGameForAnalysis } from "@/lib/analysisStore";
 import { importPayload, parsePgn, ParsedPgn } from "@/lib/pgnImport";
+import { api } from "@/lib/api";
+import {
+  mostFrequentPlayer,
+  splitPgnGames,
+  toImportRow,
+} from "@/lib/importedGames";
+import { useQueryClient } from "@tanstack/react-query";
 import { COLORS } from "@/sections/appShell/theme";
 import { Icon } from "@iconify/react";
 import {
@@ -24,6 +31,14 @@ export default function ImportPage() {
   const { user } = useAuth();
   const [text, setText] = useState("");
   const [color, setColor] = useState<"white" | "black" | null>(null);
+  const queryClient = useQueryClient();
+  const allGames = useMemo(() => splitPgnGames(text), [text]);
+  const multi = allGames.length > 1;
+  const [playerName, setPlayerName] = useState<string | null>(null);
+  const [saving, setSaving] = useState<{ done: number; added: number } | null>(
+    null
+  );
+  const [saveError, setSaveError] = useState<string | null>(null);
 
   const parsed = useMemo((): { ok: ParsedPgn } | { error: string } | null => {
     if (!text.trim()) return null;
@@ -45,6 +60,34 @@ export default function ImportPage() {
   const guessed: "white" | "black" =
     game && names.includes(game.black.toLowerCase()) ? "black" : "white";
   const side = color ?? guessed;
+
+  // Mehrere Partien: wer bin ich? (eigener Name, sonst der häufigste Spieler)
+  const myNameInGames = useMemo(() => {
+    if (!multi) return null;
+    const lower = new Set(names);
+    for (const g of allGames)
+      for (const m of g.matchAll(/^\[(?:White|Black) "([^"]*)"\]/gm))
+        if (lower.has(m[1].toLowerCase())) return m[1];
+    return mostFrequentPlayer(allGames);
+  }, [multi, allGames, names]);
+  const player = playerName ?? myNameInGames ?? "";
+
+  const saveAll = async () => {
+    setSaveError(null);
+    const rows = allGames.map((g) => toImportRow(g, player || null));
+    let added = 0;
+    setSaving({ done: 0, added: 0 });
+    try {
+      for (let i = 0; i < rows.length; i += 100) {
+        added += await api.addImported(rows.slice(i, i + 100));
+        setSaving({ done: Math.min(rows.length, i + 100), added });
+      }
+      await queryClient.invalidateQueries({ queryKey: ["imported"] });
+    } catch {
+      setSaveError("Speichern fehlgeschlagen – bitte nochmal versuchen.");
+      setSaving(null);
+    }
+  };
 
   return (
     <Box>
@@ -118,7 +161,75 @@ export default function ImportPage() {
           </Alert>
         )}
 
-        {game && (
+        {multi && (
+          <Box
+            mt={2}
+            p={1.75}
+            borderRadius={3}
+            sx={{ backgroundColor: COLORS.surface }}
+            data-testid="pgn-multi"
+          >
+            <Typography fontWeight={800}>
+              {allGames.length} Partien gefunden
+            </Typography>
+            <Typography fontSize={13} color="text.secondary" mt={0.5}>
+              Sie werden in deiner Partieliste gespeichert und können dort
+              einzeln analysiert werden.
+            </Typography>
+            <TextField
+              sx={{ mt: 1.5 }}
+              size="small"
+              label="Dein Name in den Partien"
+              value={player}
+              onChange={(e) => setPlayerName(e.target.value)}
+              inputProps={{ "data-testid": "pgn-player" }}
+            />
+            {saveError && (
+              <Alert severity="error" sx={{ mt: 1.5 }}>
+                {saveError}
+              </Alert>
+            )}
+            {saving && saving.done === allGames.length ? (
+              <>
+                <Alert
+                  severity="success"
+                  sx={{ mt: 1.5 }}
+                  data-testid="pgn-saved"
+                >
+                  {saving.added} neue Partien gespeichert
+                  {saving.added < allGames.length
+                    ? ` (${allGames.length - saving.added} waren schon da)`
+                    : ""}
+                  .
+                </Alert>
+                <Button
+                  variant="contained"
+                  fullWidth
+                  size="large"
+                  sx={{ mt: 1.5, height: 52, fontWeight: 800 }}
+                  onClick={() => router.push("/")}
+                >
+                  Zu meinen Partien
+                </Button>
+              </>
+            ) : (
+              <Button
+                variant="contained"
+                fullWidth
+                size="large"
+                disabled={!user || !!saving}
+                sx={{ mt: 1.5, height: 52, fontWeight: 800 }}
+                onClick={saveAll}
+              >
+                {saving
+                  ? `Speichere … ${saving.done}/${allGames.length}`
+                  : `Alle ${allGames.length} Partien hinzufügen`}
+              </Button>
+            )}
+          </Box>
+        )}
+
+        {game && !multi && (
           <Box
             mt={2}
             p={1.75}
@@ -156,6 +267,16 @@ export default function ImportPage() {
               onClick={() => {
                 const payload = importPayload(game, side);
                 stashGameForAnalysis(payload);
+                // auch in der Partieliste speichern (im Hintergrund)
+                if (user)
+                  api
+                    .addImported([
+                      { ...toImportRow(game.pgn, null, side), id: payload.id },
+                    ])
+                    .then(() =>
+                      queryClient.invalidateQueries({ queryKey: ["imported"] })
+                    )
+                    .catch(() => undefined);
                 router.push(`/review?cc=${encodeURIComponent(payload.id)}`);
               }}
             >

@@ -6,7 +6,7 @@ import {
 import { MoveClassification } from "@/types/enums";
 import { GameEval } from "@/types/eval";
 import { Chess, Color } from "chess.js";
-import { nonPawnMaterial, toGermanSan, uciLineToSan } from "./chessText";
+import { nonPawnMaterial, toDisplaySan, uciLineToSan } from "./chessText";
 import { buildComment } from "./comments";
 import { extractClocks } from "./clock";
 import { detectMotifs } from "./motifs";
@@ -115,7 +115,7 @@ export const buildReview = ({
       moveNumber: Math.floor(i / 2) + 1,
       color: m.color,
       san: m.san,
-      sanDe: toGermanSan(m.san),
+      sanDe: toDisplaySan(m.san),
       uci,
       from: m.from,
       to: m.to,
@@ -135,7 +135,7 @@ export const buildReview = ({
       evalLabelBefore: evalLabel({ cp: best?.cp, mate: best?.mate }),
       bestUci,
       bestSan,
-      bestSanDe: bestSan ? toGermanSan(bestSan) : undefined,
+      bestSanDe: bestSan ? toDisplaySan(bestSan) : undefined,
       bestLineUci,
       isBestPlayed: !!bestUci && bestUci === uci,
       opening: after.opening,

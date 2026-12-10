@@ -6,6 +6,8 @@ import { useLichessGames } from "@/hooks/useLichessGames";
 import { lichessApi, lichessErrorText } from "@/lib/lichessUser";
 import { loadSummaries, stashGameForAnalysis } from "@/lib/analysisStore";
 import { gamePayload } from "@/lib/gamePayload";
+import { importedToSummary } from "@/lib/importedGames";
+import { api } from "@/lib/api";
 import { useAutoAnalysis } from "@/hooks/useAutoAnalysis";
 import AutoAnalysisBanner from "@/sections/home/autoAnalysisBanner";
 import WeeklyCard from "@/sections/home/weeklyCard";
@@ -86,12 +88,34 @@ export default function HomePage() {
   const li = useLichessGames(lichessName);
 
   // Beide Plattformen in einer Liste, neueste zuerst
+  // per PGN importierte Partien (gespeichert auf dem Server)
+  const imported = useQuery({
+    queryKey: ["imported"],
+    queryFn: api.imported,
+    enabled: !!user,
+    staleTime: 5 * 60_000,
+  });
+  const importedGames = useMemo(
+    () =>
+      (imported.data ?? [])
+        .map(importedToSummary)
+        .filter((g): g is GameSummary => !!g),
+    [imported.data]
+  );
+
   const games = useMemo(
-    () => [...cc.games, ...li.games].sort((a, b) => b.endTime - a.endTime),
-    [cc.games, li.games]
+    () =>
+      [...cc.games, ...li.games, ...importedGames].sort(
+        (a, b) => b.endTime - a.endTime
+      ),
+    [cc.games, li.games, importedGames]
   );
   const isLoading = cc.isLoading || (games.length === 0 && li.isLoading);
-  const isEmpty = cc.isEmpty && li.games.length === 0 && !li.isLoading;
+  const isEmpty =
+    cc.isEmpty &&
+    li.games.length === 0 &&
+    !li.isLoading &&
+    importedGames.length === 0;
   const isRefreshing = cc.isRefreshing || li.isRefreshing;
   const hasOlder = cc.hasOlder || li.hasOlder;
   const isFetchingOlder = cc.isFetchingOlder || li.isFetchingOlder;

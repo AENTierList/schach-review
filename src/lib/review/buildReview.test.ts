@@ -50,7 +50,7 @@ describe("buildReview mit echten Engine-Daten", () => {
     expect(last.isMate).toBe(true);
     expect(last.comment.title).toMatch(/Schachmatt/);
     const qb8 = r.moves.find((m) => m.san === "Qb8+")!;
-    expect(qb8.sanDe).toBe("Db8+");
+    expect(qb8.sanDe).toBe("Qb8+");
     expect([
       MoveClassification.Brilliant,
       MoveClassification.Great,
@@ -78,7 +78,7 @@ describe("buildReview mit echten Engine-Daten", () => {
       /Gabel/
     );
     expect(shilling.moves.find((m) => m.san === "Nxe5")!.comment.text).toMatch(
-      /Nach Dg5 sind der Springer und der Bauer/
+      /Nach Qg5 sind der Springer und der Bauer/
     );
     const opera = review("opera", "w");
     expect(opera.moves.find((m) => m.san === "Nbd7")!.comment.text).toMatch(

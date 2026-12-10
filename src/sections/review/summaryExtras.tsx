@@ -578,7 +578,12 @@ export default function SummaryExtras({
             rel="noopener noreferrer"
             endIcon={<Icon icon="mdi:open-in-new" />}
           >
-            Partie auf {meta.source === "lichess" ? "Lichess" : "chess.com"}{" "}
+            Partie auf{" "}
+            {meta.url?.includes("lichess.org")
+              ? "Lichess"
+              : meta.url?.includes("chess.com")
+                ? "chess.com"
+                : "der Quelle"}{" "}
             öffnen
           </Button>
         )}

@@ -262,6 +262,12 @@ export const mockApis = async (
       }
     : null;
   const analyses: Record<string, unknown> = {};
+  const imported: {
+    id: string;
+    pgn: string;
+    userColor: string;
+    endTime: number;
+  }[] = [];
   const summaries: Record<string, unknown> = {};
   type F = {
     id: string;
@@ -378,6 +384,18 @@ export const mockApis = async (
           })),
         ],
       });
+    if (p === "/api/imported" && req.method() === "GET")
+      return json({ games: imported });
+    if (p === "/api/imported" && req.method() === "POST") {
+      const { games } = req.postDataJSON();
+      let added = 0;
+      for (const g of games)
+        if (!imported.some((x) => x.id === g.id)) {
+          imported.push(g);
+          added++;
+        }
+      return json({ added }, 201);
+    }
     if (p === "/api/friends" && req.method() === "GET") return json(friends);
     if (p === "/api/friends" && req.method() === "POST") {
       const { username } = req.postDataJSON();

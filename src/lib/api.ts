@@ -1,3 +1,4 @@
+import type { ImportedRow } from "./importedGames";
 /** Client für die eigene API unter /api/* (Worker + D1). */
 import { GameEval } from "@/types/eval";
 
@@ -168,6 +169,18 @@ export const api = {
     request<GameStatSummary>(
       `/api/analyses/${encodeURIComponent(gameId)}/summary`
     ),
+  imported: () =>
+    request<{ games: ImportedRow[] }>("/api/imported").then((d) => d.games),
+  addImported: (games: ImportedRow[]) =>
+    request<{ added: number }>("/api/imported", {
+      method: "POST",
+      json: { games },
+    }).then((d) => d.added),
+  removeImported: (id: string) =>
+    request(`/api/imported/${encodeURIComponent(id)}`, {
+      method: "DELETE",
+      json: {},
+    }),
   friends: () =>
     request<{ friends: Friend[]; incoming: Friend[]; outgoing: Friend[] }>(
       "/api/friends"

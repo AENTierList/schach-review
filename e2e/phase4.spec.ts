@@ -50,9 +50,9 @@ test("Review: Zeit-Auswertung, Spielstärke, Bilanz, Motive, Export, Erkunden", 
   expect(pgn).toContain('[Annotator "drachiianalysis');
   expect(pgn).toContain("Qb8+");
 
-  // Längstes Nachdenken antippen → springt zu Db8+
-  await time.getByText(/bei 16\. Db8\+/).click();
-  await expect(page.getByText(/Db8\+ ist/)).toBeVisible();
+  // Längstes Nachdenken antippen → springt zu Qb8+
+  await time.getByText(/bei 16\. Qb8\+/).click();
+  await expect(page.getByText(/Qb8\+ ist/)).toBeVisible();
   await expect(page.getByText("41 s").first()).toBeVisible();
   // Uhren neben den Namen; Kommentar inkl. Tags passt ohne Scrollen
   await expect(page.getByTestId("clock-w")).toBeVisible();
@@ -164,7 +164,7 @@ test("Training: Fehler nachspielen mit Tipp, richtig und falsch", async ({
   await tap(page, "e1");
   await tap(page, "e2");
   await expect(page.getByTestId("training-feedback")).toContainText(
-    "Besser war Sf7"
+    "Besser war Nf7"
   );
   await page.getByRole("button", { name: "Weiter" }).click();
   await expect(page.getByTestId("training-done")).toContainText(
@@ -222,6 +222,52 @@ test("PGN-Import → Review", async ({ page }) => {
       .getByText(/Partie wird analysiert|Engine wird geladen|Analyse starten/)
       .first()
   ).toBeVisible({ timeout: 60_000 });
+});
+
+test("PGN-Import: mehrere Partien zur Partieliste hinzufügen", async ({
+  page,
+}, info) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/import");
+  const now = new Date();
+  const d = `${now.getUTCFullYear()}.${String(now.getUTCMonth() + 1).padStart(2, "0")}.${String(now.getUTCDate()).padStart(2, "0")}`;
+  const game = (w: string, b: string, r: string, moves: string, t: string) =>
+    `[Event "rated bullet game"]\n[Site "https://lichess.org/game/x${t.replace(/:/g, "")}"]\n[Date "${d}"]\n[White "${w}"]\n[Black "${b}"]\n[Result "${r}"]\n[WhiteElo "1500"]\n[BlackElo "1450"]\n[TimeControl "60+0"]\n[UTCTime "${t}"]\n\n${moves} ${r}\n`;
+  await page
+    .getByTestId("pgn-input")
+    .fill(
+      game(
+        "TestSpieler",
+        "Importgegner",
+        "1-0",
+        "1. e4 e5 2. Qh5 Nc6 3. Bc4 Nf6 4. Qxf7#",
+        "00:01:00"
+      ) +
+        "\n" +
+        game(
+          "Zweitgegner",
+          "TestSpieler",
+          "0-1",
+          "1. f3 e5 2. g4 Qh4#",
+          "00:02:00"
+        )
+    );
+  const multi = page.getByTestId("pgn-multi");
+  await expect(multi).toContainText("2 Partien gefunden");
+  await expect(page.getByTestId("pgn-player")).toHaveValue("TestSpieler");
+  await page.getByRole("button", { name: "Alle 2 Partien hinzufügen" }).click();
+  await expect(page.getByTestId("pgn-saved")).toContainText(
+    "2 neue Partien gespeichert"
+  );
+  await page.screenshot({ path: shot("import-mehrere", info.project.name) });
+  await page.getByRole("button", { name: "Zu meinen Partien" }).click();
+  const row = page.getByRole("button", { name: /gegen Importgegner$/ });
+  await expect(row).toBeVisible();
+  await expect(row).toContainText("PGN");
+  await expect(row).toContainText("Schachmatt");
+  await expect(
+    page.getByRole("button", { name: /gegen Zweitgegner$/ })
+  ).toBeVisible();
 });
 
 test("Profil: Phasen, Eröffnungen, Motive, Zeit, Wochenrückblick, Erfolge, Teilen", async ({

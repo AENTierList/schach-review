@@ -23,6 +23,10 @@ const LOCK_MINUTES = 5;
 const MAX_ANALYSIS_BYTES = 1_500_000;
 const MAX_SUMMARY_BYTES = 24_000;
 const MAX_FRIENDS = 100;
+const MAX_IMPORTED = 3000;
+const MAX_IMPORT_BATCH = 100;
+const MAX_PGN_BYTES = 20_000;
+const IMPORT_ID_RE = /^pgn-[0-9a-f]{4,32}$/;
 
 const USERNAME_RE = /^[A-Za-z0-9_-]{3,24}$/;
 const CHESSCOM_RE = /^[A-Za-z0-9_-]{3,25}$/;
@@ -322,6 +326,7 @@ const deleteAccount = async (env: ApiEnv, request: Request) => {
   const { user } = await requireUser(env, request);
   await env.DB.batch([
     env.DB.prepare("DELETE FROM analyses WHERE user_id = ?").bind(user.id),
+    env.DB.prepare("DELETE FROM imported_games WHERE user_id = ?").bind(user.id),
     env.DB.prepare(
       "DELETE FROM friendships WHERE requester_id = ? OR addressee_id = ?"
     ).bind(user.id, user.id),
@@ -444,6 +449,75 @@ const friendView = (r: FriendRow) => ({
   lichessUsername: r.lichess_username,
   since: r.created_at,
 });
+
+// --- Importierte Partien (PGN) --------------------------------------------------
+
+const listImported = async (env: ApiEnv, request: Request) => {
+  const { user } = await requireUser(env, request);
+  const { results } = await env.DB.prepare(
+    "SELECT game_id, pgn, user_color, end_time FROM imported_games WHERE user_id = ? ORDER BY end_time DESC LIMIT ?"
+  )
+    .bind(user.id, MAX_IMPORTED)
+    .all<{ game_id: string; pgn: string; user_color: string; end_time: number }>();
+  return json({
+    games: results.map((r) => ({
+      id: r.game_id,
+      pgn: r.pgn,
+      userColor: r.user_color,
+      endTime: r.end_time,
+    })),
+  });
+};
+
+const addImported = async (env: ApiEnv, request: Request) => {
+  const { user } = await requireUser(env, request);
+  const body = await readJson<{ games?: unknown }>(request);
+  if (!Array.isArray(body.games) || body.games.length === 0)
+    throw new HttpError(400, "invalid_games");
+  if (body.games.length > MAX_IMPORT_BATCH) throw new HttpError(400, "too_many_games");
+  const enc = new TextEncoder();
+  const rows = body.games.map((g) => {
+    const x = (g ?? {}) as Record<string, unknown>;
+    const ok =
+      typeof x.id === "string" &&
+      IMPORT_ID_RE.test(x.id) &&
+      typeof x.pgn === "string" &&
+      x.pgn.length > 0 &&
+      enc.encode(x.pgn).length <= MAX_PGN_BYTES &&
+      (x.userColor === "white" || x.userColor === "black") &&
+      typeof x.endTime === "number" &&
+      Number.isFinite(x.endTime);
+    if (!ok) throw new HttpError(400, "invalid_game");
+    return x as { id: string; pgn: string; userColor: string; endTime: number };
+  });
+  const count = await env.DB.prepare(
+    "SELECT COUNT(*) AS n FROM imported_games WHERE user_id = ?"
+  )
+    .bind(user.id)
+    .first<{ n: number }>();
+  if ((count?.n ?? 0) + rows.length > MAX_IMPORTED)
+    throw new HttpError(400, "too_many_games");
+  const now = Date.now();
+  const res = await env.DB.batch(
+    rows.map((r) =>
+      env.DB.prepare(
+        "INSERT OR IGNORE INTO imported_games (user_id, game_id, pgn, user_color, end_time, created_at) VALUES (?, ?, ?, ?, ?, ?)"
+      ).bind(user.id, r.id, r.pgn, r.userColor, Math.round(r.endTime), now)
+    )
+  );
+  const added = res.reduce((n, r) => n + (r.meta?.changes ?? 0), 0);
+  return json({ added }, 201);
+};
+
+const removeImported = async (env: ApiEnv, request: Request, id: string) => {
+  const { user } = await requireUser(env, request);
+  await env.DB.prepare(
+    "DELETE FROM imported_games WHERE user_id = ? AND game_id = ?"
+  )
+    .bind(user.id, id)
+    .run();
+  return json({ ok: true });
+};
 
 const listFriends = async (env: ApiEnv, request: Request) => {
   const { user } = await requireUser(env, request);
@@ -610,6 +684,11 @@ export const handleApi = async (request: Request, env: ApiEnv): Promise<Response
     if (path === "/api/stats" && method === "GET") return await listStats(env, request);
 
     if (path === "/api/analyses" && method === "GET") return await listAnalyses(env, request, url);
+    if (path === "/api/imported" && method === "GET") return await listImported(env, request);
+    if (path === "/api/imported" && method === "POST") return await addImported(env, request);
+    const importedMatch = path.match(/^\/api\/imported\/(pgn-[0-9a-f]{4,32})$/);
+    if (importedMatch && method === "DELETE")
+      return await removeImported(env, request, importedMatch[1]);
     if (path === "/api/friends" && method === "GET") return await listFriends(env, request);
     if (path === "/api/friends" && method === "POST") return await requestFriend(env, request);
     if (path === "/api/friends/feed" && method === "GET") return await friendFeed(env, request);

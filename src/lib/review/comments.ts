@@ -21,7 +21,7 @@ import {
   PIECE_VALUE,
   pick,
   playUci,
-  toGermanSan,
+  toDisplaySan,
 } from "./chessText";
 import { MoveComment, ReviewMove } from "./types";
 
@@ -185,7 +185,7 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
           ? "deiner Seite"
           : `der Seite von ${COLOR_NAME[me]}`;
         parts.push(
-          `Nimmt der Gegner mit ${toGermanSan(reply.san)} an, ${winAfterMe >= 90 ? "bricht seine Stellung zusammen" : `bleibt die Initiative auf ${side}`}`
+          `Nimmt der Gegner mit ${toDisplaySan(reply.san)} an, ${winAfterMe >= 90 ? "bricht seine Stellung zusammen" : `bleibt die Initiative auf ${side}`}`
         );
       }
       parts.push(outlook(evalMe, winAfterMe, stand, seed, "strong"));
@@ -477,7 +477,7 @@ const describeBest = (
 ): { san: string; text: string } | null => {
   const { move } = ctx;
   if (!move.bestUci || move.isBestPlayed || !move.bestSan) return null;
-  const san = toGermanSan(move.bestSan);
+  const san = toDisplaySan(move.bestSan);
   const bestMove = playUci(move.fenBefore, move.bestUci);
   const before = forSide(ctx.evalBefore, move.color);
 
@@ -542,13 +542,13 @@ const describeConsequence = (
   if (evalMe.mate !== undefined && evalMe.mate < 0) {
     const n = -evalMe.mate;
     return n === 1
-      ? `Jetzt droht sofort Matt${reply ? ` mit ${toGermanSan(reply.san)}` : ""}`
+      ? `Jetzt droht sofort Matt${reply ? ` mit ${toDisplaySan(reply.san)}` : ""}`
       : `Das erlaubt ${them} ein Matt in ${n}`;
   }
   if (!reply)
     return winAfterMe < 15 ? "Die Stellung ist jetzt kaum noch zu halten" : "";
 
-  const replySan = toGermanSan(reply.san);
+  const replySan = toDisplaySan(reply.san);
   if (reply.captured) {
     const lostPiece = reply.captured;
     const hung = isHanging(move.fenAfter, reply.to, move.color);

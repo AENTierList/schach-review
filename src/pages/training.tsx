@@ -1,3 +1,4 @@
+import { toDisplaySan } from "@/lib/review/chessText";
 /** Training: eigene Fehler aus analysierten Partien nachspielen (Wiederholung nach Lernkurve). */
 import { CLASSIFICATION_COLORS, CLASSIFICATION_LABELS } from "@/constants";
 import { PageTitle } from "@/components/pageTitle";
@@ -283,7 +284,7 @@ export default function TrainingPage() {
       </Typography>
       <Typography fontSize={13} color="text.secondary" mb={1}>
         {summary ? `Gegen ${summary.opponent} · ` : ""}Zug {moveNo} · du
-        spieltest {item.playedSan} (
+        spieltest {toDisplaySan(item.playedSan)} (
         <span style={{ color: CLASSIFICATION_COLORS[item.cls as C] }}>
           {CLASSIFICATION_LABELS[item.cls as C] ?? item.cls}
         </span>
@@ -334,13 +335,13 @@ export default function TrainingPage() {
             <Typography fontWeight={800} color={COLORS.win}>
               Richtig!{" "}
               {answer.uci === item.best
-                ? `${item.bestSan} ist der beste Zug.`
-                : `Auch stark – die Engine nennt ${item.bestSan}.`}
+                ? `${toDisplaySan(item.bestSan)} ist der beste Zug.`
+                : `Auch stark – die Engine nennt ${toDisplaySan(item.bestSan)}.`}
             </Typography>
           ) : (
             <>
               <Typography fontWeight={800} color={COLORS.loss}>
-                Leider nicht. Besser war {item.bestSan}.
+                Leider nicht. Besser war {toDisplaySan(item.bestSan)}.
               </Typography>
               <Typography fontSize={13} color="text.secondary">
                 Diese Stellung kommt bald noch einmal.
