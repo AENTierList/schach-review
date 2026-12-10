@@ -77,7 +77,10 @@ export default function AppShell({ children }: PropsWithChildren) {
           pb: showNav
             ? `calc(${BOTTOM_NAV_HEIGHT}px + env(safe-area-inset-bottom))`
             : "env(safe-area-inset-bottom)",
-          overflowX: "hidden",
+          // „clip“ statt „hidden“: schneidet ab, ohne einen Scroll-Container zu bilden –
+          // sonst funktionieren klebende Leisten (position: sticky) nicht
+          overflowX: "clip",
+          "@supports not (overflow: clip)": { overflowX: "hidden" },
         }}
       >
         {isError && !isPublic ? (

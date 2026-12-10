@@ -8,6 +8,9 @@ const BASE_URL = process.env.BASE_URL;
 export default defineConfig({
   testDir: "e2e",
   timeout: 60_000,
+  // Engine-Analysen sind CPU-lastig – zu viele parallel machen die Tests wackelig
+  workers: 2,
+  expect: { timeout: 15_000 },
   use: {
     baseURL: BASE_URL ?? `http://127.0.0.1:${PORT}`,
     colorScheme: "dark",

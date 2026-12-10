@@ -45,6 +45,19 @@ const reducedMotionQuery = () =>
   typeof window !== "undefined" &&
   !!window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
 
+/** Sichtbare Höhe (berücksichtigt Browserleisten auf dem Handy). */
+const useViewportHeight = () => {
+  const [h, setH] = useState(800);
+  useEffect(() => {
+    const vv = window.visualViewport;
+    const update = () => setH(Math.round(vv?.height ?? window.innerHeight));
+    update();
+    (vv ?? window).addEventListener("resize", update);
+    return () => (vv ?? window).removeEventListener("resize", update);
+  }, []);
+  return h;
+};
+
 export default function StepScreen({
   review,
   userColor,
@@ -62,6 +75,11 @@ export default function StepScreen({
     userColor === "w" ? "white" : "black"
   );
   const reducedMotion = useMemo(reducedMotionQuery, []);
+
+  // Aus der (langen) Zusammenfassung kommend: oben anfangen, damit das Brett ganz zu sehen ist
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }, []);
 
   useEffect(() => {
     setSound(localStorage.getItem(SOUND_KEY) !== "off");
@@ -186,7 +204,14 @@ export default function StepScreen({
   // --- Brett-Zustand ---------------------------------------------------------
   const containerRef = useRef<HTMLDivElement>(null);
   const containerWidth = useElementWidth(containerRef);
-  const boardWidth = Math.max(200, containerWidth - 22);
+  // Brett so groß wie möglich, aber Spieler, Kommentar und Knöpfe müssen mit auf den
+  // Bildschirm passen (sonst müsste man zum „Weiter“-Knopf scrollen).
+  const viewportHeight = useViewportHeight();
+  const RESERVED = 336; // Kopf, Spielerleisten, Kommentar (Mindesthöhe), Knöpfe, Abstände
+  const boardWidth = Math.max(
+    220,
+    Math.min(containerWidth - 22, viewportHeight - RESERVED)
+  );
 
   let fen = review.startFen;
   let lastMove: { from: string; to: string } | undefined;
@@ -246,17 +271,32 @@ export default function StepScreen({
   };
 
   // --- Zugleiste automatisch mitscrollen -------------------------------------
+  // Nur die Leiste selbst seitlich scrollen – scrollIntoView würde auch die Seite
+  // verschieben, wenn die Leiste unterhalb des sichtbaren Bereichs liegt (Brett rutscht weg).
   const stripRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    const el = stripRef.current?.querySelector<HTMLElement>(
-      `[data-ply="${ply}"]`
-    );
-    el?.scrollIntoView({
+    const strip = stripRef.current;
+    const el = strip?.querySelector<HTMLElement>(`[data-ply="${ply}"]`);
+    if (!strip) return;
+    const left = el
+      ? el.offsetLeft - (strip.clientWidth - el.offsetWidth) / 2
+      : 0;
+    strip.scrollTo({
+      left: Math.max(0, left),
       behavior: reducedMotion ? "auto" : "smooth",
-      inline: "center",
-      block: "nearest",
     });
   }, [ply, reducedMotion]);
+
+  // Brett immer ganz sichtbar halten: rutscht es (z. B. nach eigenem Scrollen) aus dem
+  // Bild, beim Zugwechsel sanft zurück nach oben.
+  useEffect(() => {
+    const board = containerRef.current;
+    if (!board) return;
+    // Brett (samt Spielerleiste darüber) teilweise verdeckt → ganz nach oben
+    if (board.getBoundingClientRect().top < 56 && window.scrollY > 0) {
+      window.scrollTo({ top: 0, behavior: reducedMotion ? "auto" : "smooth" });
+    }
+  }, [ply, bestLine, reducedMotion]);
 
   const top: Color = orientation === "white" ? "b" : "w";
   const bottom: Color = orientation === "white" ? "w" : "b";
@@ -303,7 +343,9 @@ export default function StepScreen({
 
       <Box
         ref={containerRef}
+        data-testid="review-board-area"
         display="flex"
+        justifyContent="center"
         gap="6px"
         alignItems="stretch"
         onPointerDown={onPointerDown}
@@ -482,8 +524,23 @@ export default function StepScreen({
         )}
       </Box>
 
-      {/* Steuerung */}
-      <Box display="flex" gap={1} mt={1.25}>
+      {/* Steuerung – klebt unten, damit „Weiter“ ohne Scrollen erreichbar ist */}
+      <Box
+        display="flex"
+        gap={1}
+        mt={1.25}
+        data-testid="review-controls"
+        sx={{
+          position: "sticky",
+          bottom: 0,
+          zIndex: 10,
+          mx: -1.5,
+          px: 1.5,
+          pt: 1,
+          pb: "calc(10px + env(safe-area-inset-bottom))",
+          background: `linear-gradient(to bottom, rgba(48,46,43,0) 0, ${COLORS.bg} 10px)`,
+        }}
+      >
         <Button
           variant="contained"
           color="secondary"
@@ -550,7 +607,9 @@ export default function StepScreen({
       {/* Zugleiste */}
       <Box
         ref={stripRef}
+        data-testid="move-strip"
         mt={1}
+        position="relative"
         display="flex"
         gap={0.5}
         sx={{

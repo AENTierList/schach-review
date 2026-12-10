@@ -21,7 +21,9 @@ test("Lichess verknüpfen → gemischte Partieliste, Filter, Elo-Umschalter", as
   await page.getByRole("button", { name: "Suchen" }).click();
   await expect(page.getByText("Bist du das?")).toBeVisible();
   await expect(page.getByText("1742")).toBeVisible();
-  await page.screenshot({ path: shot("lichess-verknuepfen", info.project.name) });
+  await page.screenshot({
+    path: shot("lichess-verknuepfen", info.project.name),
+  });
   await page.getByRole("button", { name: "Ja, verknüpfen" }).click();
   await expect(page.getByText("LichessDrachi")).toBeVisible();
 
@@ -123,7 +125,9 @@ test("Animationen: vier Brillant-Varianten und vier Patzer-Varianten", async ({
     await page.getByRole("button", { name: "Weiter" }).click();
     await expect(page.getByText(/Db8\+ ist brillant/)).toBeVisible();
     await page.waitForTimeout(v === 3 ? 700 : 420);
-    await page.screenshot({ path: shot(`brillant-${v + 1}`, info.project.name) });
+    await page.screenshot({
+      path: shot(`brillant-${v + 1}`, info.project.name),
+    });
     await page.waitForTimeout(1600);
     await page.getByRole("button", { name: "Zurück" }).nth(1).click();
   }
@@ -144,4 +148,64 @@ test("Animationen: vier Brillant-Varianten und vier Patzer-Varianten", async ({
     await page.waitForTimeout(1600);
     await page.getByRole("button", { name: "Zurück" }).nth(1).click();
   }
+});
+
+test("Zug für Zug: Brett bleibt beim Weiterklicken komplett sichtbar", async ({
+  page,
+}, info) => {
+  test.setTimeout(240_000);
+  // echte Handys haben wegen Adress- und Navigationsleiste weniger Höhe
+  const vp = page.viewportSize()!;
+  await page.setViewportSize({
+    width: vp.width,
+    height: Math.round(vp.width * 1.62),
+  });
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/");
+  await page.getByRole("button", { name: /gegen Gegner1$/ }).click();
+  await page
+    .getByRole("button", { name: "Analyse starten" })
+    .click({ timeout: 200_000 });
+  await page.getByRole("button", { name: "Start" }).click();
+
+  await expect(page.getByTestId("review-board-area")).toBeVisible();
+  for (let i = 0; i < 20; i++) {
+    await page.getByRole("button", { name: "Weiter" }).click();
+    await page.waitForTimeout(450);
+    const pos = await page.evaluate(() => {
+      const el = document.querySelector(
+        '[data-testid="review-board-area"]'
+      ) as HTMLElement | null;
+      const r = el?.getBoundingClientRect();
+      return {
+        scrollY: window.scrollY,
+        top: r?.top ?? -1,
+        bottom: r?.bottom ?? 99999,
+        vh: window.innerHeight,
+      };
+    });
+    expect(
+      pos.top,
+      `Zug ${i + 1}: Brett oben abgeschnitten`
+    ).toBeGreaterThanOrEqual(0);
+    expect(
+      pos.bottom,
+      `Zug ${i + 1}: Brett unten abgeschnitten`
+    ).toBeLessThanOrEqual(pos.vh);
+    expect(pos.scrollY, `Zug ${i + 1}: Seite ist gescrollt`).toBe(0);
+    const controls = await page.getByTestId("review-controls").boundingBox();
+    expect(controls!.y + controls!.height).toBeLessThanOrEqual(pos.vh + 1);
+    expect(controls!.y).toBeGreaterThanOrEqual(pos.bottom);
+  }
+  // die Zugleiste ist trotzdem mitgewandert
+  const stripLeft = await page.evaluate(
+    () =>
+      (
+        document.querySelector(
+          '[data-testid="move-strip"]'
+        ) as HTMLElement | null
+      )?.scrollLeft ?? 0
+  );
+  expect(stripLeft).toBeGreaterThan(0);
+  await page.screenshot({ path: shot("brett-bleibt", info.project.name) });
 });
