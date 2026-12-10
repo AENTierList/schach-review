@@ -2,11 +2,16 @@ import { defineConfig, devices } from "@playwright/test";
 
 // Referenz-Viewports (Smartphone). Die App wird als statischer Export (out/) getestet.
 const PORT = 4173;
+// Gegen eine Live-URL testen: BASE_URL=https://� npx playwright test
+const BASE_URL = process.env.BASE_URL;
 
 export default defineConfig({
   testDir: "e2e",
   timeout: 60_000,
-  use: { baseURL: `http://127.0.0.1:${PORT}`, colorScheme: "dark" },
+  use: {
+    baseURL: BASE_URL ?? `http://127.0.0.1:${PORT}`,
+    colorScheme: "dark",
+  },
   projects: [
     {
       name: "iphone-390",
@@ -24,10 +29,12 @@ export default defineConfig({
       },
     },
   ],
-  webServer: {
-    command: `npx serve out -l ${PORT} --no-clipboard`,
-    url: `http://127.0.0.1:${PORT}`,
-    reuseExistingServer: true,
-    timeout: 120_000,
-  },
+  webServer: BASE_URL
+    ? undefined
+    : {
+        command: `npx serve out -l ${PORT} --no-clipboard`,
+        url: `http://127.0.0.1:${PORT}`,
+        reuseExistingServer: true,
+        timeout: 120_000,
+      },
 });
