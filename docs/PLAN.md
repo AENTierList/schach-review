@@ -5,9 +5,9 @@ Grundlage: [ANALYSE-CHESSKIT.md](ANALYSE-CHESSKIT.md). Jede Phase endet mit: App
 ## Zielarchitektur (entschieden)
 
 ```
-Cloudflare Pages-Projekt  schach-review  (GitHub-Anbindung, wie schach-analyse)
-├── statischer Next.js-Export (out/) inkl. /engines/sf-19.0.1/*
-└── Pages Functions  functions/api/*
+Cloudflare Worker  schach-review  (Workers Builds, GitHub-Anbindung)
+├── Static Assets: Next.js-Export (out/) inkl. /engines/sf-19.0.1/*
+└── worker/index.ts für /api/*  (run_worker_first)
     ├── /api/auth/*        Registrierung/Login mit Benutzername + Passwort (ohne E-Mail)
     ├── /api/me            Profil, chess.com-Name
     └── /api/analyses      Analysen lesen/schreiben
@@ -22,12 +22,12 @@ Eine Domain, ein Deployment, kein OpenNext nötig.
 - Neues GitHub-Repo (Import-Commit von Chesskit, danach eigene Commits).
 - `src/config/app.ts`: `APP_NAME`, `APP_SHORT_NAME`, `SOURCE_URL` – einzige Stelle für den Namen.
 - Entfernen: `cdk/`, `cdk.json`, `docker/`, `aws-cdk*`, Sentry (`sentry.client.config.ts`, `src/lib/sentry.ts`, `withSentryConfig`), Firebase.
-- `wrangler.toml` (Pages, `out/`), `functions/api/health.ts`.
+- `wrangler.jsonc` (Worker + Static Assets aus `out/`), `worker/index.ts` mit `/api/health`.
 - `public/_headers`: Cache-Regeln, Sicherheitsheader (ohne COOP/COEP).
 - Engine: Stockfish 19 aus npm, `scripts/prepare-engine.mjs` (Teile < 25 MiB + Manifest), Loader `src/lib/engine/stockfish19.ts`.
 - `package.json`: Lizenz `AGPL-3.0-only`, Skripte `dev`, `build`, `preview` (wrangler dev), `deploy`, `test`.
 - Vitest + Playwright einrichten, erster Smoke-Test.
-- GitHub ↔ Cloudflare Pages (Auto-Deploy bei Push auf `main`, Preview pro Branch).
+- GitHub ↔ Cloudflare Workers Builds (Auto-Deploy bei Push auf `main`).
 - `.env.example`, `docs/DEPLOYMENT.md`.
 
 ## Phase 2 – PWA und mobile Hülle
@@ -39,7 +39,7 @@ Eine Domain, ein Deployment, kein OpenNext nötig.
 - Eigene SVG-Symbole für alle Klassifizierungen (`src/components/classification/`).
 
 ## Phase 3 – Account und chess.com-Verknüpfung
-- Eigene Auth in Pages Functions (Benutzername + Passwort, PBKDF2, Session-Cookie), D1-Migrationen über `wrangler d1 migrations`.
+- Eigene Auth im Worker (Benutzername + Passwort, PBKDF2, Session-Cookie), D1-Migrationen über `wrangler d1 migrations`.
 - Screens: Login/Registrierung, Onboarding „Dein chess.com-Benutzername“ mit „Bist du das?“ (Avatar, Name, Ratings).
 - Tabelle `profile(user_id, chesscom_username, settings_json)`, `analysis(user_id, game_id, engine_version, review_version, data, accuracy_w, accuracy_b, created_at)`.
 - IndexedDB v2: Stores `chesscomGames`, `analyses`; Sync: lokal zuerst, dann D1 (Upload nach Analyse, Abgleich beim Start).
@@ -72,11 +72,11 @@ Eine Domain, ein Deployment, kein OpenNext nötig.
 
 ## Entscheidungen (10.12.2026)
 
-1. **Hosting:** wie `schach-analyse` – Cloudflare Pages mit GitHub-Anbindung, statischer Export, Pages Functions für `/api/*`.
-2. **Login:** Benutzername + Passwort, **ohne E-Mail** (kein Reset per Mail). Eigene schlanke Umsetzung in Pages Functions: PBKDF2 (WebCrypto), Session-Cookie (HttpOnly, Secure, SameSite=Lax), Sessions in D1. Better Auth entfällt, weil es eine E-Mail voraussetzt.
+1. **Hosting:** Cloudflare Worker `schach-review` mit Static Assets und GitHub-Anbindung (so im Dashboard angelegt), statischer Export, Worker-Code für `/api/*`.
+2. **Login:** Benutzername + Passwort, **ohne E-Mail** (kein Reset per Mail). Eigene schlanke Umsetzung im Worker: PBKDF2 (WebCrypto), Session-Cookie (HttpOnly, Secure, SameSite=Lax), Sessions in D1. Better Auth entfällt, weil es eine E-Mail voraussetzt.
 3. **COOP/COEP:** weggelassen – Single-Thread-Stockfish in mehreren Workern.
 4. **Engine:** **Stockfish 19** (`stockfish@19.0.1`), voll (95 MB, Standard) und Lite (2 MB). Alle älteren Engines entfernt. Welche Variante welcher Genauigkeitsstufe zugeordnet wird, entscheidet die Messung in Phase 5.
 5. **GitHub:** neues öffentliches Repo `AENTierList/schach-review` (AGPL: Quellcode öffentlich), Historie beginnt mit einem Import von Chesskit `9622d50` (ohne Engine-Binaries).
-6. **Cloudflare:** Pages-Projekt `schach-review` auf `*.pages.dev`.
+6. **Cloudflare:** Worker `schach-review` auf `*.workers.dev`.
 7. **Sentry/Firebase:** entfernt.
 8. **Figuren:** eigenes Set `eigen` (Standard); `horsey` (CC BY-NC-SA) entfernt.

@@ -7,12 +7,12 @@
     "prepare-engine": "node scripts/prepare-engine.mjs",
     "dev": "npm run prepare-engine && next dev --webpack",
     "build": "npm run prepare-engine && next build --webpack",
-    "preview": "wrangler pages dev out",
-    "lint": "eslint --ext .ts,.tsx src/ && tsc --noEmit",
+    "preview": "wrangler dev",
+    "lint": "eslint --ext .ts,.tsx src/ && tsc --noEmit && tsc --noEmit -p worker",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "screenshots": "playwright test e2e/screenshots.spec.ts",
-    "deploy": "npm run build && wrangler pages deploy out --project-name schach-review"
+    "deploy": "wrangler deploy"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
@@ -35,6 +35,7 @@
     "tinycolor2": "^1.6.0"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261208.1",
     "@playwright/test": "^1.65.2",
     "@tanstack/eslint-plugin-query": "^5.74.7",
     "@types/node": "^22.10.2",

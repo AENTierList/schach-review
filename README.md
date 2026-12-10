@@ -16,7 +16,7 @@ Siehe [docs/PLAN.md](docs/PLAN.md). Dokumentation:
 
 - [docs/ANALYSE-CHESSKIT.md](docs/ANALYSE-CHESSKIT.md) – Analyse der Ausgangsbasis
 - [docs/PLAN.md](docs/PLAN.md) – Phasenplan
-- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) – Cloudflare Pages, lokale Entwicklung
+- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) – Cloudflare Worker, lokale Entwicklung
 
 ## Entwicklung
 
