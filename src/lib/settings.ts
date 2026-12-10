@@ -8,7 +8,11 @@ export const ANALYSIS_LEVELS: Record<
   { label: string; depth: number; hint: string }
 > = {
   fast: { label: "Schnell", depth: 12, hint: "Tiefe 12 – ideal unterwegs" },
-  normal: { label: "Normal", depth: 14, hint: "Tiefe 14 – guter Mittelweg" },
+  normal: {
+    label: "Normal",
+    depth: 16,
+    hint: "Tiefe 16 – erkennt Opfer zuverlässiger",
+  },
   deep: { label: "Gründlich", depth: 20, hint: "Tiefe 20 – am besten im WLAN" },
 };
 

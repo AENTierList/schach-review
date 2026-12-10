@@ -51,6 +51,12 @@ export interface ReviewMove {
   moveAccuracy?: number;
   /** Züge, die fast so gut wie der beste sind (UCI, inkl. bestem Zug) */
   goodUcis: string[];
+  /** Bei brillanten Zügen: welche Figuren geopfert werden */
+  sacrifice?: {
+    pieces: { square: Square; type: PieceSymbol }[];
+    /** die gezogene Figur selbst steht geopfert da */
+    movedPiece: boolean;
+  };
   /** Taktische Motive des gespielten Zugs */
   motifs: Motif[];
   /** Motive des besseren Zugs, die verpasst wurden (bei Fehlern) */

@@ -4,20 +4,24 @@
  * Grundlage ist die Gewinnchance des ziehenden Spielers (0–100, Lichess-Formel).
  * Verlust = Gewinnchance mit dem besten Zug − Gewinnchance nach dem gespielten Zug.
  *
- *   Bester Zug   Engine-Zug (oder gleichwertig, Verlust < 0,5)
- *   Exzellent    Verlust < 2
- *   Gut          Verlust < 5
- *   Ungenau      Verlust < 10
- *   Fehler       Verlust < 20
- *   Patzer       Verlust ≥ 20
+ *   Bester Zug   Engine-Zug (oder gleichwertig, Verlust < 1)
+ *   Exzellent    Verlust < 4,5
+ *   Gut          Verlust < 8
+ *   Ungenau      Verlust < 12
+ *   Fehler       Verlust < 22
+ *   Patzer       Verlust ≥ 22
+ *
+ * Schwellen und Brillant/Großartig-Regeln folgen WintrChess (GPL-3.0), einem
+ * quelloffenen, an chess.com kalibrierten Nachbau (siehe pieceSafety.ts).
  *
  * Sonderfälle:
  *   Buchzug      Stellung steht in der Eröffnungsdatenbank
  *   Erzwungen    nur ein legaler Zug
- *   Brillant     gutes, echtes Figurenopfer (bester oder fast bester Zug), danach nicht
- *                schlechter stehend und ohne dass man ohnehin schon klar gewinnt
- *   Großartig    der einzige gute Zug: jede Alternative verliert deutlich (≥ 15 Punkte),
- *                keine einfache Rücknahme, kein Schlagen einer hängenden Figur, kein Matt
+ *   Brillant     bester Zug, nach dem eine eigene Figur ungeschützt dasteht (echtes
+ *                Opfer), danach nicht schlechter, ohne dass man ohnehin klar gewinnt
+ *                (zweitbester Zug ≥ +7), nicht aus dem Schach heraus, keine Umwandlung
+ *   Großartig    der einzige gute Zug: der zweitbeste verliert ≥ 10 Punkte; kein
+ *                Matt-Finden, keine Rücknahme, kein Schlagen einer hängenden Figur
  *   Verpasst     Gegner hat gepatzt (oder es gab Matt), die Chance bleibt liegen
  *
  * Damit Unterschiede in der Rechentiefe nicht als Verlust zählen, wird für Züge, die
@@ -30,31 +34,33 @@ import {
 } from "./winPercentage";
 import { MoveClassification } from "@/types/enums";
 import { openings } from "@/data/openings";
-import { getIsPieceSacrifice, isSimplePieceRecapture } from "@/lib/chess";
+import { isSimplePieceRecapture } from "@/lib/chess";
 import { Chess, Square } from "chess.js";
+import { getSacrifice, isPieceSafe, PIECE_VALUES } from "./pieceSafety";
 
-export const CLASSIFIER_VERSION = 2;
+export const CLASSIFIER_VERSION = 3;
 
 export const LOSS_THRESHOLDS = {
-  best: 0.5,
-  excellent: 2,
-  good: 5,
-  inaccuracy: 10,
-  mistake: 20,
+  best: 1,
+  excellent: 4.5,
+  good: 8,
+  inaccuracy: 12,
+  mistake: 22,
 } as const;
 
-/** Mindestabstand zur besten Alternative für „Großartig“ */
-const GREAT_GAP = 15;
-/** Ab hier „gewinnt man ohnehin“ – kein Brillant/Großartig mehr */
-const ALREADY_WINNING = 97;
+/** Mindestverlust des zweitbesten Zugs für „Großartig“ */
+const GREAT_GAP = 10;
+/** Ab hier (Centipawns aus Sicht des Ziehenden) „gewinnt man ohnehin“ */
+const ALREADY_WINNING_CP = 700;
 
-const PIECE_VALUE: Record<string, number> = {
-  p: 1,
-  n: 3,
-  b: 3,
-  r: 5,
-  q: 9,
-  k: 0,
+/** Bewertung einer Variante aus Sicht des Ziehenden in Centipawns (Matt = ±10000) */
+const moverCp = (line: LineEval | undefined, isWhiteMove: boolean) => {
+  if (!line) return undefined;
+  const cp =
+    line.mate !== undefined
+      ? Math.sign(line.mate || 1) * 10000
+      : (line.cp ?? 0);
+  return isWhiteMove ? cp : -cp;
 };
 
 const toMover = (win: number, isWhiteMove: boolean) =>
@@ -80,15 +86,16 @@ const safeMove = (fen: string, uci: string) => {
   }
 };
 
-/** Schlägt der Zug eine Figur, die einfach so (ungedeckt oder zu billig gedeckt) dastand? */
-const capturesFreePiece = (fen: string, uci: string): boolean => {
+/**
+ * Offensichtliches Schlagen: eine hängende Figur (auch Bauer) oder eine
+ * mindestens gleichwertige Figur – das ist nie „großartig“.
+ */
+const isObviousCapture = (fen: string, uci: string): boolean => {
   const move = safeMove(fen, uci);
-  if (!move?.captured || move.captured === "p") return false;
-  const board = new Chess(fen);
-  const target = uci.slice(2, 4) as Square;
-  const defenders = board.attackers(target, move.color === "w" ? "b" : "w");
-  if (!defenders.length) return true;
-  return PIECE_VALUE[move.piece] < PIECE_VALUE[move.captured];
+  if (!move?.captured) return false;
+  if (PIECE_VALUES[move.captured] >= PIECE_VALUES[move.piece]) return true;
+  const sq = move.isEnPassant() ? uci.slice(2, 3) + uci[1] : uci.slice(2, 4);
+  return !isPieceSafe(fen, sq as Square);
 };
 
 export const getMovesClassification = (
@@ -168,28 +175,35 @@ export const getMovesClassification = (
       moveClassification,
     });
 
-    // Brillant: echtes Opfer, (fast) bester Zug, danach mindestens ausgeglichen,
-    // und ohne das Opfer stünde man nicht ohnehin schon völlig auf Gewinn
-    if (
-      loss < LOSS_THRESHOLDS.excellent &&
-      altWin !== undefined &&
-      altWin < ALREADY_WINNING &&
-      winAfter >= 50 &&
-      !deliversMate &&
-      rawPosition.lines[0] &&
-      getIsPieceSacrifice(fenBefore, playedMove, rawPosition.lines[0].pv)
-    ) {
+    if (deliversMate) {
+      return result(
+        isBestLike ? MoveClassification.Best : classifyByLoss(loss)
+      );
+    }
+
+    // Kandidat für Brillant/Großartig: kritische Stellung, nicht schon klar gewonnen,
+    // nicht verloren, kein Ausweichen aus dem Schach
+    const afterLine = playedLine ?? rawPosition.lines[0];
+    const cpAfter = moverCp(afterLine, isWhiteMove);
+    const cpAlt = moverCp(alternative, isWhiteMove);
+    const isCandidate =
+      !new Chess(fenBefore).inCheck() &&
+      (cpAlt ?? cpAfter ?? 0) < ALREADY_WINNING_CP &&
+      (cpAfter ?? 0) >= 0 &&
+      !!afterLine;
+
+    // Brillant: (fast) bester Zug, der eine Figur echt opfert
+    if (isBestLike && isCandidate && getSacrifice(fenBefore, playedMove)) {
       return result(MoveClassification.Brilliant);
     }
 
-    // Großartig: der einzige gute Zug in einer kritischen Stellung
+    // Großartig: der einzige gute Zug – der zweitbeste verliert deutlich
     if (
-      isBestLike &&
+      playedMove === bestMove &&
+      isCandidate &&
       altWin !== undefined &&
-      winAfter - altWin >= GREAT_GAP &&
-      winAfter >= 45 &&
-      altWin < ALREADY_WINNING - 7 &&
-      !deliversMate &&
+      winBefore - altWin >= GREAT_GAP &&
+      !(cpAfter !== undefined && cpAfter >= 10000) &&
       !(
         index > 1 &&
         isSimplePieceRecapture(fens[index - 2], [
@@ -197,7 +211,7 @@ export const getMovesClassification = (
           playedMove,
         ])
       ) &&
-      !capturesFreePiece(fenBefore, playedMove)
+      !isObviousCapture(fenBefore, playedMove)
     ) {
       return result(MoveClassification.Great);
     }

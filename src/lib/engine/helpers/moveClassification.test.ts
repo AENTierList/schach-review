@@ -16,11 +16,11 @@ const at = (name: string, san: string, color: "w" | "b") =>
 describe("Zugbewertung (chess.com-Schwellen)", () => {
   it("Verlust an Gewinnchance → Kategorie", () => {
     expect(classifyByLoss(0.3)).toBe(C.Excellent);
-    expect(classifyByLoss(1.9)).toBe(C.Excellent);
-    expect(classifyByLoss(2)).toBe(C.Good);
-    expect(classifyByLoss(5)).toBe(C.Inaccuracy);
-    expect(classifyByLoss(10)).toBe(C.Mistake);
-    expect(classifyByLoss(20)).toBe(C.Blunder);
+    expect(classifyByLoss(4.4)).toBe(C.Excellent);
+    expect(classifyByLoss(4.5)).toBe(C.Good);
+    expect(classifyByLoss(8)).toBe(C.Inaccuracy);
+    expect(classifyByLoss(12)).toBe(C.Mistake);
+    expect(classifyByLoss(22)).toBe(C.Blunder);
     expect(classifyByLoss(60)).toBe(C.Blunder);
   });
 
@@ -37,7 +37,8 @@ describe("Zugbewertung (chess.com-Schwellen)", () => {
     for (const name of Object.keys(games)) {
       const r = review(name);
       const greats = r.white.counts.great + r.black.counts.great;
-      expect(greats / r.moves.length).toBeLessThan(0.12);
+      // taktische Miniaturen haben viele „einzige Züge“, normale Partien kaum
+      expect(greats / r.moves.length).toBeLessThan(0.15);
     }
   });
 

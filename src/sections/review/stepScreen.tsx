@@ -351,6 +351,9 @@ export default function StepScreen({
         : (moves[0]?.evalLabelBefore ?? "0.0");
 
   const center = move ? squareCenter(move.to, boardWidth, orientation) : null;
+  const fromCenter = move
+    ? squareCenter(move.from, boardWidth, orientation)
+    : null;
 
   // --- Wischen ----------------------------------------------------------------
   const swipe = useRef<{ x: number; y: number } | null>(null);
@@ -486,6 +489,8 @@ export default function StepScreen({
                   variant={variant}
                   x={center.x}
                   y={center.y}
+                  fromX={fromCenter?.x}
+                  fromY={fromCenter?.y}
                   squareSize={center.size}
                   boardSize={boardWidth}
                   effectKey={effectKey}

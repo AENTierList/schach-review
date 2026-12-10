@@ -129,11 +129,16 @@ test("Animationen: sieben Brillant-Varianten und vier Patzer-Varianten", async (
     );
     await page.getByRole("button", { name: "Weiter" }).click();
     await expect(page.getByText(/Qb8\+ ist brillant/)).toBeVisible();
+    // Turm/Läufer: kurz nach dem Aufprall; Springer: mitten im Salto
     await page.waitForTimeout(
-      v === 3 ? 700 : v === 5 ? 560 : [4, 6].includes(v) ? 620 : 420
+      v === 3 ? 700 : v === 4 ? 900 : v === 5 ? 480 : v === 6 ? 720 : 420
     );
-    if (v === 4) await expect(page.getByText("The Rook!!")).toBeVisible();
-    if (v === 6) await expect(page.getByText("Brilliant!!")).toBeVisible();
+    if (v === 4)
+      await expect(page.getByText("Brillant!!", { exact: true })).toBeVisible();
+    if (v === 6)
+      await expect(
+        page.getByText("Brilliant!!", { exact: true })
+      ).toBeVisible();
     await page.screenshot({
       path: shot(`brillant-${v + 1}`, info.project.name),
     });

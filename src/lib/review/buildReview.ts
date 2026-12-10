@@ -1,4 +1,5 @@
 import { getMovesClassification } from "@/lib/engine/helpers/moveClassification";
+import { getSacrifice } from "@/lib/engine/helpers/pieceSafety";
 import {
   getLineWinPercentage,
   getPositionWinPercentage,
@@ -50,6 +51,21 @@ export interface BuildReviewInput {
   /** Wie oft der Nutzer eine Eröffnung schon gespielt hat (für Zeit-Hinweise) */
   openingCount?: (opening: string) => number;
 }
+
+/** Geopferte Figuren eines brillanten Zugs (für Text und Animation) */
+const sacrificeOf = (
+  cls: MoveClassification | undefined,
+  fenBefore: string,
+  uci: string
+): ReviewMove["sacrifice"] => {
+  if (cls !== MoveClassification.Brilliant) return undefined;
+  const sac = getSacrifice(fenBefore, uci);
+  if (!sac) return undefined;
+  return {
+    pieces: sac.pieces.map(({ square, type }) => ({ square, type })),
+    movedPiece: sac.movedPieceSacrificed,
+  };
+};
 
 export const buildReview = ({
   pgn,
@@ -144,6 +160,7 @@ export const buildReview = ({
         toMover(winCurve[i + 1])
       ),
       goodUcis: goodUcis.length ? goodUcis : bestUci ? [bestUci] : [],
+      sacrifice: sacrificeOf(cls, m.before, uci),
       motifs: detectMotifs(m.before, uci),
       missedMotifs:
         isBad && bestUci && bestUci !== uci

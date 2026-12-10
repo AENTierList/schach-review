@@ -168,10 +168,17 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
       break;
 
     case C.Brilliant: {
-      const sac =
-        move.captured && PIECE_VALUE[move.captured] < PIECE_VALUE[move.piece]
-          ? `Für ${PIECE_ACC[move.piece]} gibt es nur ${PIECE_ACC[move.captured]} – ein echtes Opfer`
-          : `${cap(PIECE_NOM[move.piece])} wird geopfert`;
+      const sacPieces = move.sacrifice?.pieces ?? [];
+      const main = [...sacPieces].sort(
+        (a, b) => PIECE_VALUE[b.type] - PIECE_VALUE[a.type]
+      )[0];
+      const sac = !main
+        ? "Ein mutiges Opfer"
+        : move.sacrifice?.movedPiece && main.square === move.to
+          ? move.captured
+            ? `Für ${PIECE_ACC[main.type]} gibt es nur ${PIECE_ACC[move.captured]} – ein echtes Opfer`
+            : `${cap(PIECE_NOM[main.type])} wird auf ${main.square} geopfert`
+          : `${cap(PIECE_NOM[main.type])} auf ${main.square} bleibt absichtlich ungedeckt stehen – ein Opfer`;
       parts.push(
         pick(seed, [
           "Was für ein Zug!",
@@ -180,7 +187,7 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
         ])
       );
       parts.push(sac);
-      if (reply?.captured && reply.to === move.to) {
+      if (reply?.captured && sacPieces.some((p) => p.square === reply.to)) {
         const side = isUser
           ? "deiner Seite"
           : `der Seite von ${COLOR_NAME[me]}`;
@@ -304,12 +311,16 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
 
   // Matt verpasst?
   if (
+    !move.isBestPlayed &&
+    cls !== C.Best &&
+    cls !== C.Great &&
+    cls !== C.Brilliant &&
     evalBeforeMe.mate !== undefined &&
     evalBeforeMe.mate > 0 &&
     (evalMe.mate === undefined || evalMe.mate <= 0) &&
     !parts.some((p) => p.includes("Matt in"))
   ) {
-    parts.push(`Dabei gab es Matt in ${evalBeforeMe.mate}`);
+    parts.push(`Es gab sogar ein Matt in ${evalBeforeMe.mate}`);
   }
 
   const text = parts.filter(Boolean).map(sentence).join(" ");
@@ -345,7 +356,7 @@ const describeMove = (
 
   if (move.promotion) {
     return sentence(
-      `Der Bauer wird zur ${PIECE_NAME[move.promotion]}${neutral ? "" : ` – ${pick(seed, ["neue Power auf dem Brett", "das verändert alles", "eine frische Figur"])}`}`
+      `Der Bauer wird ${move.promotion === "q" ? "zur" : "zum"} ${PIECE_NAME[move.promotion]}${neutral ? "" : ` – ${pick(seed, ["neue Power auf dem Brett", "das verändert alles", "eine frische Figur"])}`}`
     );
   }
 
@@ -367,7 +378,7 @@ const describeMove = (
       move.piece !== "k"
     ) {
       out.push(
-        `${piece} schlägt ${PIECE_ACC[move.captured]} – ein guter Tausch`
+        `${cap(piece)} schlägt ${PIECE_ACC[move.captured]} – ein guter Tausch`
       );
     } else {
       out.push(`Schlägt ${PIECE_ACC[move.captured]} auf ${move.to}`);
@@ -604,7 +615,7 @@ const outlook = (
   if (evalMe.mate !== undefined && evalMe.mate < 0) {
     return tone === "weak"
       ? ""
-      : "Leider ist das Matt trotzdem nicht mehr zu verhindern";
+      : "Das Matt ist allerdings nicht mehr abzuwenden";
   }
   if (winMe >= 92)
     return tone === "neutral"
