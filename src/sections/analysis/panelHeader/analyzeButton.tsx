@@ -19,8 +19,15 @@ import { useEffect, useCallback } from "react";
 import { usePlayersData } from "@/hooks/usePlayersData";
 import { Typography } from "@mui/material";
 import { useCurrentPosition } from "../hooks/useCurrentPosition";
+import { saveAnalysis } from "@/lib/analysisStore";
+import { useRouter } from "next/router";
+import { useQueryClient } from "@tanstack/react-query";
 
 export default function AnalyzeButton() {
+  const router = useRouter();
+  const queryClient = useQueryClient();
+  const chesscomGameId =
+    typeof router.query.cc === "string" ? router.query.cc : undefined;
   const engineName = useAtomValue(engineNameAtom);
   const engine = useEngine(engineName);
   useCurrentPosition(engine);
@@ -68,6 +75,11 @@ export default function AnalyzeButton() {
       setGameEval(gameFromUrl.id, newGameEval);
     }
 
+    if (chesscomGameId && newGameEval.positions.length === params.fens.length) {
+      await saveAnalysis(chesscomGameId, newGameEval);
+      queryClient.invalidateQueries({ queryKey: ["summaries"] });
+    }
+
     const gameSavedEvals: SavedEvals = params.fens.reduce((acc, fen, idx) => {
       acc[fen] = { ...newGameEval.positions[idx], engine: engineName };
       return acc;
@@ -88,6 +100,8 @@ export default function AnalyzeButton() {
     setEval,
     gameFromUrl,
     setGameEval,
+    chesscomGameId,
+    queryClient,
     setSavedEvals,
     white.rating,
     black.rating,

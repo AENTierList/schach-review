@@ -16,5 +16,13 @@
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "drachiianalysis-db",
+      "database_id": "4b811c90-4985-45a0-a52a-9e1683e634c3",
+      "migrations_dir": "migrations"
+    }
+  ],
   "observability": { "enabled": true }
 }

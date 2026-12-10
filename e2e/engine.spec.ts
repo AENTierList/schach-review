@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { mockApis } from "./mocks";
 
 // Prüft, dass Stockfish 19 (Teile → Blob → Worker-Hash) im Browser startet und rechnet.
 const runEngine = (lite: boolean) => `(async () => {
@@ -51,6 +52,7 @@ test("Analyse-Seite startet Stockfish 19 über den App-Loader", async ({
         ),
     timeout: 90_000,
   });
-  await page.goto("/");
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/analysis");
   await created;
 });

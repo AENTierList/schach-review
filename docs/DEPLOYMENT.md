@@ -26,6 +26,16 @@ worker/index.ts           Worker-Code für /api/*  (ab Phase 3: Login, D1)
 - **Keine COOP/COEP-Header:** Es werden Single-Thread-Builds in mehreren parallelen Web Workern genutzt. `SharedArrayBuffer` ist nicht nötig, Avatare und andere externe Ressourcen laden ohne Einschränkung, und es läuft auch auf älteren iPhones.
 - `/engines/*` und `/_next/static/*` sind versioniert und werden `immutable` gecacht.
 
+## Konto & Datenbank (D1)
+
+- D1-Datenbank `drachiianalysis-db` (Binding `DB`), Schema in `migrations/` – neue Migrationen mit
+  `npx wrangler d1 migrations apply drachiianalysis-db --remote` einspielen.
+- Konten: Benutzername + Passwort (PBKDF2-SHA256, 100 000 Iterationen), keine E-Mail, kein Reset.
+- Sitzung: HttpOnly-Cookie `da_session` (90 Tage), in der DB nur als SHA-256 gespeichert.
+- Schutz: Origin-Prüfung bei schreibenden Anfragen, nach 5 Fehlversuchen 5 Minuten Sperre.
+- API: `/api/auth/{register,login,logout}`, `/api/me` (GET/DELETE), `/api/me/chesscom`,
+  `/api/analyses[/:id]` – siehe `worker/api.ts`.
+
 ## Lokal
 
 ```bash

@@ -1,0 +1,102 @@
+import { describe, expect, it } from "vitest";
+import { handleApi } from "./api";
+import { createFakeD1 } from "./testing/fakeD1";
+
+const ORIGIN = "https://app.test";
+
+const setup = () => {
+  const env = { DB: createFakeD1() };
+  let cookie = "";
+  const call = async (method: string, path: string, body?: unknown, headers: Record<string, string> = {}) => {
+    const res = await handleApi(
+      new Request(ORIGIN + path, {
+        method,
+        headers: {
+          ...(body !== undefined ? { "Content-Type": "application/json" } : {}),
+          ...(cookie ? { Cookie: cookie } : {}),
+          Origin: ORIGIN,
+          ...headers,
+        },
+        body: body !== undefined ? JSON.stringify(body) : undefined,
+      }),
+      env
+    );
+    const setCookie = res.headers.get("Set-Cookie");
+    if (setCookie) cookie = setCookie.split(";")[0];
+    return { status: res.status, body: await res.json().catch(() => null), setCookie };
+  };
+  return { call, clearCookie: () => (cookie = "") };
+};
+
+describe("Auth-API", () => {
+  it("registriert, liefert /api/me und meldet ab", async () => {
+    const { call } = setup();
+    const reg = await call("POST", "/api/auth/register", { username: "Drachi", password: "geheim123" });
+    expect(reg.status).toBe(201);
+    expect(reg.setCookie).toMatch(/HttpOnly/);
+    expect(reg.setCookie).toMatch(/Secure/);
+
+    const me = await call("GET", "/api/me");
+    expect(me.body.user.username).toBe("Drachi");
+    expect(me.body.user.chesscomUsername).toBeNull();
+
+    await call("POST", "/api/auth/logout");
+    expect((await call("GET", "/api/me")).status).toBe(401);
+  });
+
+  it("verhindert doppelte Benutzernamen (ohne Groß/Klein-Unterschied)", async () => {
+    const { call, clearCookie } = setup();
+    await call("POST", "/api/auth/register", { username: "Drachi", password: "geheim123" });
+    clearCookie();
+    const dup = await call("POST", "/api/auth/register", { username: "drachi", password: "anders123" });
+    expect(dup.status).toBe(409);
+  });
+
+  it("prüft Passwort und sperrt nach 5 Fehlversuchen", async () => {
+    const { call, clearCookie } = setup();
+    await call("POST", "/api/auth/register", { username: "Drachi", password: "geheim123" });
+    clearCookie();
+    expect((await call("POST", "/api/auth/login", { username: "drachi", password: "geheim123" })).status).toBe(200);
+    clearCookie();
+    for (let i = 0; i < 5; i++) {
+      expect((await call("POST", "/api/auth/login", { username: "Drachi", password: "falsch123" })).status).toBe(401);
+    }
+    expect((await call("POST", "/api/auth/login", { username: "Drachi", password: "geheim123" })).status).toBe(429);
+  });
+
+  it("lehnt ungültige Eingaben und fremde Origins ab", async () => {
+    const { call } = setup();
+    expect((await call("POST", "/api/auth/register", { username: "a", password: "geheim123" })).status).toBe(400);
+    expect((await call("POST", "/api/auth/register", { username: "abc", password: "kurz" })).status).toBe(400);
+    const evil = await call("POST", "/api/auth/register", { username: "abc", password: "geheim123" }, { Origin: "https://evil.test" });
+    expect(evil.status).toBe(403);
+  });
+});
+
+describe("Profil und Analysen", () => {
+  it("speichert chess.com-Namen und Analysen pro Nutzer", async () => {
+    const { call, clearCookie } = setup();
+    await call("POST", "/api/auth/register", { username: "Drachi", password: "geheim123" });
+    expect((await call("PUT", "/api/me/chesscom", { username: "hikaru" })).body.user.chesscomUsername).toBe("hikaru");
+    expect((await call("PUT", "/api/me/chesscom", { username: "x y" })).status).toBe(400);
+
+    const evalData = { accuracy: { white: 91.2, black: 77.5 }, settings: { engine: "stockfish_19" }, positions: [] };
+    expect((await call("PUT", "/api/analyses/abc-123", evalData)).status).toBe(200);
+    const list = await call("GET", "/api/analyses?ids=abc-123,unbekannt");
+    expect(list.body.analyses).toEqual([{ gameId: "abc-123", accuracyWhite: 91.2, accuracyBlack: 77.5 }]);
+    expect((await call("GET", "/api/analyses/abc-123")).body.accuracy.white).toBe(91.2);
+
+    // anderer Nutzer sieht die Analyse nicht
+    clearCookie();
+    await call("POST", "/api/auth/register", { username: "Andere", password: "geheim123" });
+    expect((await call("GET", "/api/analyses/abc-123")).status).toBe(404);
+  });
+
+  it("löscht das Konto samt Daten", async () => {
+    const { call } = setup();
+    await call("POST", "/api/auth/register", { username: "Drachi", password: "geheim123" });
+    await call("PUT", "/api/analyses/g1", { accuracy: { white: 1, black: 2 } });
+    expect((await call("DELETE", "/api/me")).status).toBe(200);
+    expect((await call("POST", "/api/auth/login", { username: "Drachi", password: "geheim123" })).status).toBe(401);
+  });
+});

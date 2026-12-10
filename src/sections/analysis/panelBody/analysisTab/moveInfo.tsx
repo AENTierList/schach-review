@@ -45,10 +45,10 @@ export default function MoveInfo() {
 
   const showBestMoveLabel =
     moveClassification !== MoveClassification.Best &&
-    moveClassification !== MoveClassification.Opening &&
+    moveClassification !== MoveClassification.Book &&
     moveClassification !== MoveClassification.Forced &&
-    moveClassification !== MoveClassification.Splendid &&
-    moveClassification !== MoveClassification.Perfect;
+    moveClassification !== MoveClassification.Brilliant &&
+    moveClassification !== MoveClassification.Great;
 
   return (
     <Stack
@@ -62,7 +62,7 @@ export default function MoveInfo() {
       {moveClassification && (
         <Stack direction="row" alignItems="center" spacing={1}>
           <Image
-            src={`/icons/${moveClassification}.png`}
+            src={`/icons/classification/${moveClassification}.png`}
             alt="move-icon"
             width={16}
             height={16}
@@ -88,7 +88,7 @@ export default function MoveInfo() {
       {showBestMoveLabel && (
         <Stack direction="row" alignItems="center" spacing={1}>
           <Image
-            src={"/icons/best.png"}
+            src={"/icons/classification/best.png"}
             alt="move-icon"
             width={16}
             height={16}
@@ -112,14 +112,15 @@ export default function MoveInfo() {
 }
 
 const moveClassificationLabels: Record<MoveClassification, string> = {
-  [MoveClassification.Opening]: "an opening move",
-  [MoveClassification.Forced]: "forced",
-  [MoveClassification.Splendid]: "splendid !!",
-  [MoveClassification.Perfect]: "the only good move !",
-  [MoveClassification.Best]: "the best move",
-  [MoveClassification.Excellent]: "excellent",
-  [MoveClassification.Okay]: "an okay move",
-  [MoveClassification.Inaccuracy]: "an inaccuracy",
-  [MoveClassification.Mistake]: "a mistake",
-  [MoveClassification.Blunder]: "a blunder",
+  [MoveClassification.Book]: "ein Buchzug",
+  [MoveClassification.Forced]: "erzwungen",
+  [MoveClassification.Brilliant]: "brillant !!",
+  [MoveClassification.Great]: "großartig !",
+  [MoveClassification.Best]: "der beste Zug",
+  [MoveClassification.Excellent]: "exzellent",
+  [MoveClassification.Good]: "gut",
+  [MoveClassification.Inaccuracy]: "eine Ungenauigkeit",
+  [MoveClassification.Mistake]: "ein Fehler",
+  [MoveClassification.Miss]: "eine verpasste Chance",
+  [MoveClassification.Blunder]: "ein Patzer",
 };

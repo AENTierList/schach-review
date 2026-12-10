@@ -25,7 +25,7 @@ export const getMovesClassification = (
       return {
         ...rawPosition,
         opening: opening.name,
-        moveClassification: MoveClassification.Opening,
+        moveClassification: MoveClassification.Book,
       };
     }
 
@@ -69,7 +69,7 @@ export const getMovesClassification = (
       return {
         ...rawPosition,
         opening: currentOpening,
-        moveClassification: MoveClassification.Splendid,
+        moveClassification: MoveClassification.Brilliant,
       };
     }
 
@@ -90,7 +90,7 @@ export const getMovesClassification = (
       return {
         ...rawPosition,
         opening: currentOpening,
-        moveClassification: MoveClassification.Perfect,
+        moveClassification: MoveClassification.Great,
       };
     }
 
@@ -130,7 +130,7 @@ const getMoveBasicClassification = (
   if (winPercentageDiff < -20) return MoveClassification.Blunder;
   if (winPercentageDiff < -10) return MoveClassification.Mistake;
   if (winPercentageDiff < -5) return MoveClassification.Inaccuracy;
-  if (winPercentageDiff < -2) return MoveClassification.Okay;
+  if (winPercentageDiff < -2) return MoveClassification.Good;
   return MoveClassification.Excellent;
 };
 

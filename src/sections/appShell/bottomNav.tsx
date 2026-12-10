@@ -1,0 +1,55 @@
+import { BottomNavigation, BottomNavigationAction, Paper } from "@mui/material";
+import { Icon } from "@iconify/react";
+import { useRouter } from "next/router";
+import { COLORS } from "./theme";
+
+export const BOTTOM_NAV_HEIGHT = 64;
+
+const TABS = [
+  { label: "Start", href: "/", icon: "mdi:home-variant" },
+  { label: "Analyse", href: "/analysis", icon: "mdi:magnify-scan" },
+  { label: "Einstellungen", href: "/settings", icon: "mdi:cog" },
+];
+
+export default function BottomNav() {
+  const router = useRouter();
+  const current = TABS.findIndex((t) => t.href === router.pathname);
+
+  return (
+    <Paper
+      component="nav"
+      elevation={0}
+      sx={{
+        position: "fixed",
+        bottom: 0,
+        left: 0,
+        right: 0,
+        zIndex: 1200,
+        backgroundColor: COLORS.nav,
+        borderTop: `1px solid ${COLORS.border}`,
+        pb: "env(safe-area-inset-bottom)",
+      }}
+    >
+      <BottomNavigation
+        showLabels
+        value={current === -1 ? false : current}
+        onChange={(_, idx: number) => router.push(TABS[idx].href)}
+        sx={{
+          backgroundColor: "transparent",
+          height: BOTTOM_NAV_HEIGHT,
+          maxWidth: 480,
+          mx: "auto",
+        }}
+      >
+        {TABS.map((t) => (
+          <BottomNavigationAction
+            key={t.href}
+            label={t.label}
+            icon={<Icon icon={t.icon} width={26} />}
+            sx={{ minWidth: 0, "&.Mui-selected": { color: COLORS.green } }}
+          />
+        ))}
+      </BottomNavigation>
+    </Paper>
+  );
+}

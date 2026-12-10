@@ -1,0 +1,98 @@
+/**
+ * Fertige Analysen von chess.com-Partien: lokal in IndexedDB (schneller Start, offline)
+ * und im Konto (D1, geräteübergreifend). Eine Partie wird nur einmal berechnet.
+ */
+import { openDB, DBSchema, IDBPDatabase } from "idb";
+import { GameEval } from "@/types/eval";
+import { api, AnalysisSummary } from "./api";
+
+interface StoreSchema extends DBSchema {
+  analyses: { key: string; value: { gameId: string; eval: GameEval } };
+}
+
+let dbPromise: Promise<IDBPDatabase<StoreSchema>> | null = null;
+const db = () => {
+  if (!dbPromise) {
+    dbPromise = openDB<StoreSchema>("drachiianalysis", 1, {
+      upgrade(d) {
+        d.createObjectStore("analyses", { keyPath: "gameId" });
+      },
+    });
+  }
+  return dbPromise;
+};
+
+const summaryOf = (gameId: string, e: GameEval): AnalysisSummary => ({
+  gameId,
+  accuracyWhite: e.accuracy?.white ?? null,
+  accuracyBlack: e.accuracy?.black ?? null,
+});
+
+/** Analyse laden: erst lokal, dann aus dem Konto (und lokal ablegen). */
+export const loadAnalysis = async (
+  gameId: string
+): Promise<GameEval | undefined> => {
+  const local = await (await db())
+    .get("analyses", gameId)
+    .catch(() => undefined);
+  if (local) return local.eval;
+  try {
+    const remote = await api.getAnalysis(gameId);
+    await (await db()).put("analyses", { gameId, eval: remote });
+    return remote;
+  } catch {
+    return undefined;
+  }
+};
+
+/** Analyse speichern: lokal sofort, im Konto im Hintergrund. */
+export const saveAnalysis = async (gameId: string, gameEval: GameEval) => {
+  await (await db()).put("analyses", { gameId, eval: gameEval });
+  api
+    .putAnalysis(gameId, gameEval)
+    .catch((error) =>
+      console.warn("Analyse konnte nicht ins Konto übertragen werden", error)
+    );
+};
+
+/** Accuracy-Zusammenfassungen für die Partieliste (lokal + Konto). */
+export const loadSummaries = async (
+  gameIds: string[]
+): Promise<Record<string, AnalysisSummary>> => {
+  const result: Record<string, AnalysisSummary> = {};
+  const store = await db();
+  await Promise.all(
+    gameIds.map(async (id) => {
+      const local = await store.get("analyses", id).catch(() => undefined);
+      if (local) result[id] = summaryOf(id, local.eval);
+    })
+  );
+  const missing = gameIds.filter((id) => !result[id]);
+  for (let i = 0; i < missing.length; i += 100) {
+    const remote = await api
+      .analysisSummaries(missing.slice(i, i + 100))
+      .catch(() => []);
+    for (const s of remote) result[s.gameId] = s;
+  }
+  return result;
+};
+
+export const clearLocalAnalyses = async () => {
+  await (await db()).clear("analyses");
+};
+
+/** Übergabe einer chess.com-Partie an die Analyse-Seite (per sessionStorage). */
+export interface OpenGamePayload {
+  id: string;
+  pgn: string;
+  userColor: "white" | "black";
+}
+
+export const stashGameForAnalysis = (payload: OpenGamePayload) => {
+  sessionStorage.setItem(`cc-game:${payload.id}`, JSON.stringify(payload));
+};
+
+export const readStashedGame = (id: string): OpenGamePayload | null => {
+  const raw = sessionStorage.getItem(`cc-game:${id}`);
+  return raw ? (JSON.parse(raw) as OpenGamePayload) : null;
+};

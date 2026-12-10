@@ -11,15 +11,16 @@ export enum EngineName {
 
 export enum MoveClassification {
   Blunder = "blunder",
+  Miss = "miss",
   Mistake = "mistake",
   Inaccuracy = "inaccuracy",
-  Okay = "okay",
+  Good = "good",
   Excellent = "excellent",
   Best = "best",
   Forced = "forced",
-  Opening = "opening",
-  Perfect = "perfect",
-  Splendid = "splendid",
+  Book = "book",
+  Great = "great",
+  Brilliant = "brilliant",
 }
 
 export enum Color {

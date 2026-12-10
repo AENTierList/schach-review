@@ -65,9 +65,10 @@ export default function GraphTab(props: GridProps) {
 
       if (
         [
-          MoveClassification.Splendid,
-          MoveClassification.Perfect,
+          MoveClassification.Brilliant,
+          MoveClassification.Great,
           MoveClassification.Blunder,
+          MoveClassification.Miss,
           MoveClassification.Mistake,
         ].includes(moveClass) ||
         (moveClass === MoveClassification.Best &&

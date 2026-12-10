@@ -73,7 +73,7 @@ export default function MoveItem({
     >
       {color && (
         <Image
-          src={`/icons/${moveClassification}.png`}
+          src={`/icons/classification/${moveClassification}.png`}
           alt="move-icon"
           width={14}
           height={14}
@@ -105,7 +105,7 @@ const getMoveColor = (moveClassification?: MoveClassification) => {
 };
 
 const moveClassificationsToIgnore: MoveClassification[] = [
-  MoveClassification.Okay,
+  MoveClassification.Good,
   MoveClassification.Excellent,
   MoveClassification.Forced,
 ];

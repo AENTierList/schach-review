@@ -14,6 +14,7 @@ import { Chess } from "chess.js";
 import { useRouter } from "next/router";
 import { GameEval } from "@/types/eval";
 import { fetchLichessGame } from "@/lib/lichess";
+import { loadAnalysis, readStashedGame } from "@/lib/analysisStore";
 
 export default function LoadGame() {
   const router = useRouter();
@@ -41,7 +42,23 @@ export default function LoadGame() {
     [joinedGameHistory, resetBoard, setGamePgn, setEval, setBoardOrientation]
   );
 
-  const { lichessGameId, orientation: orientationParam } = router.query;
+  const { lichessGameId, orientation: orientationParam, cc } = router.query;
+
+  // chess.com-Partie aus der Partieliste (?cc=<id>): gespeicherte Analyse verwenden,
+  // sonst startet die Analyse automatisch (AnalyzeButton).
+  useEffect(() => {
+    if (typeof cc !== "string" || !cc) return;
+    const stashed = readStashedGame(cc);
+    if (!stashed) return;
+    let cancelled = false;
+    loadAnalysis(cc).then((savedEval) => {
+      if (cancelled) return;
+      resetAndSetGamePgn(stashed.pgn, stashed.userColor === "white", savedEval);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [cc, resetAndSetGamePgn]);
 
   useEffect(() => {
     const handleLichess = async (id: string) => {

@@ -4,9 +4,8 @@ import { useAtomValue } from "jotai";
 import { boardAtom, gameAtom, gameEvalAtom } from "../../../states";
 import { useMemo } from "react";
 import Image from "next/image";
-import { capitalize } from "@/lib/helpers";
 import { useChessActions } from "@/hooks/useChessActions";
-import { CLASSIFICATION_COLORS } from "@/constants";
+import { CLASSIFICATION_COLORS, CLASSIFICATION_LABELS } from "@/constants";
 
 interface Props {
   classification: MoveClassification;
@@ -98,8 +97,8 @@ export default function ClassificationRow({ classification }: Props) {
         wrap="nowrap"
       >
         <Image
-          src={`/icons/${classification}.png`}
-          alt="move-icon"
+          src={`/icons/classification/${classification}.png`}
+          alt={CLASSIFICATION_LABELS[classification]}
           width={18}
           height={18}
           style={{
@@ -109,7 +108,7 @@ export default function ClassificationRow({ classification }: Props) {
         />
 
         <Typography align="center" fontSize="0.9rem">
-          {capitalize(classification)}
+          {CLASSIFICATION_LABELS[classification]}
         </Typography>
       </Grid>
 

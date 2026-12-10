@@ -1,4 +1,4 @@
-# [APP-NAME]
+# drachiianalysis
 
 Kostenlose, mobile Partieanalyse für chess.com-Partien im Stil einer „Game Review“: Partieliste → Analyse mit Stockfish 19 direkt auf dem Handy → Zug-für-Zug-Review mit Klassifizierung (Brilliant, Great, Best … Blunder), Accuracy und Kommentaren.
 

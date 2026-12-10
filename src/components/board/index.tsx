@@ -215,9 +215,9 @@ export default function Board({
       bestMove &&
       showBestMoveArrow &&
       moveClassification !== MoveClassification.Best &&
-      moveClassification !== MoveClassification.Opening &&
+      moveClassification !== MoveClassification.Book &&
       moveClassification !== MoveClassification.Forced &&
-      moveClassification !== MoveClassification.Perfect
+      moveClassification !== MoveClassification.Great
     ) {
       const bestMoveArrow = [
         bestMove.slice(0, 2),

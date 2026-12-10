@@ -80,3 +80,15 @@ Eine Domain, ein Deployment, kein OpenNext nötig.
 6. **Cloudflare:** Worker `schach-review` auf `*.workers.dev`.
 7. **Sentry/Firebase:** entfernt.
 8. **Figuren:** eigenes Set `eigen` (Standard); `horsey` (CC BY-NC-SA) entfernt.
+
+## Stand 10.12.2026 – drachiianalysis
+
+- App-Name `drachiianalysis` (zentral in `src/config/app.ts`). Worker/Repo heißen weiter `schach-review`.
+- Login/Registrierung (Benutzername + Passwort), chess.com-Verknüpfung mit „Bist du das?“, alles in D1.
+- Neue Startseite: Ratings je Modus mit 30-Tage-Veränderung, Bilanz der letzten 20 Partien,
+  Partieliste (Filter, Infinite Scroll, Pull-to-Refresh, 60-s-Polling, „Neu“-Markierung, Accuracy).
+- Partie antippen → Analyse startet automatisch, Ergebnis wird lokal (IndexedDB) und im Konto gespeichert.
+- Zugbewertungs-Icons vom Nutzer (`assets/classification-src/`, aufbereitet mit
+  `scripts/build-classification-icons.py`), Kategorien wie im Ziel (inkl. Verpasst/Buchzug/Erzwungen).
+- Neues dunkles UI mit Tab-Leiste (Start, Analyse, Einstellungen); Spielen/Datenbank unter Einstellungen.
+- Hinweis zu den Icons: Sie stammen vom Nutzer und ähneln chess.com-Grafiken; austauschbar über die Quelldateien.
