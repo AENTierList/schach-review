@@ -5,12 +5,39 @@ export interface AppUser {
   id: string;
   username: string;
   chesscomUsername: string | null;
+  lichessUsername: string | null;
 }
 
 export interface AnalysisSummary {
   gameId: string;
   accuracyWhite: number | null;
   accuracyBlack: number | null;
+}
+
+/** Kurzform einer Analyse aus Sicht des Nutzers – Grundlage der Profil-Statistik */
+export interface GameStatSummary {
+  v: 1;
+  source: "chesscom" | "lichess";
+  color: "w" | "b";
+  timeClass: string;
+  endTime: number;
+  outcome: "win" | "loss" | "draw";
+  opponent: string;
+  rating?: number;
+  opponentRating?: number;
+  accuracy: number;
+  opponentAccuracy: number;
+  estimatedElo?: number;
+  moves: number;
+  counts: Record<string, number>;
+}
+
+export interface StatsEntry {
+  gameId: string;
+  accuracyWhite: number | null;
+  accuracyBlack: number | null;
+  analyzedAt: number;
+  summary: GameStatSummary | null;
 }
 
 export class ApiError extends Error {
@@ -60,6 +87,18 @@ export const api = {
       method: "PUT",
       json: { username },
     }).then((d) => d.user),
+  setLichess: (username: string) =>
+    request<{ user: AppUser }>("/api/me/lichess", {
+      method: "PUT",
+      json: { username },
+    }).then((d) => d.user),
+  stats: () =>
+    request<{ analyses: StatsEntry[] }>("/api/stats").then((d) => d.analyses),
+  putSummary: (gameId: string, summary: GameStatSummary) =>
+    request(`/api/analyses/${encodeURIComponent(gameId)}/summary`, {
+      method: "PUT",
+      json: summary,
+    }),
   analysisSummaries: (ids: string[]) =>
     ids.length
       ? request<{ analyses: AnalysisSummary[] }>(
@@ -84,6 +123,7 @@ const ERROR_TEXTS: Record<string, string> = {
   too_many_attempts:
     "Zu viele Fehlversuche. Bitte warte 5 Minuten und versuche es erneut.",
   invalid_chesscom_username: "Ungültiger chess.com-Benutzername.",
+  invalid_lichess_username: "Ungültiger Lichess-Benutzername.",
 };
 
 export const errorText = (error: unknown): string => {

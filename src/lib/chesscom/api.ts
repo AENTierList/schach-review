@@ -31,19 +31,43 @@ export interface ChessComPlayer {
   country?: string;
   joined?: number;
   last_online?: number;
+  followers?: number;
+  status?: string;
+  league?: string;
+  is_streamer?: boolean;
+  verified?: boolean;
 }
 
-interface ChessComStatEntry {
-  last?: { rating: number; date: number };
-  best?: { rating: number; date: number };
-  record?: { win: number; loss: number; draw: number };
+export interface ChessComStatEntry {
+  last?: { rating: number; date: number; rd?: number };
+  best?: { rating: number; date: number; game?: string };
+  record?: {
+    win: number;
+    loss: number;
+    draw: number;
+    time_per_move?: number;
+    timeout_percent?: number;
+  };
 }
+
+/** Eintrag eines Spielmodus aus den chess.com-Statistiken */
+export const ccModeStats = (
+  stats: ChessComStats | undefined,
+  mode: string
+): ChessComStatEntry | undefined => stats?.[`chess_${mode}` as "chess_bullet"];
 
 export interface ChessComStats {
   chess_bullet?: ChessComStatEntry;
   chess_blitz?: ChessComStatEntry;
   chess_rapid?: ChessComStatEntry;
   chess_daily?: ChessComStatEntry;
+  chess960_daily?: ChessComStatEntry;
+  tactics?: {
+    highest?: { rating: number; date: number };
+    lowest?: { rating: number; date: number };
+  };
+  puzzle_rush?: { best?: { total_attempts: number; score: number } };
+  fide?: number;
 }
 
 export interface ChessComRawPlayer {

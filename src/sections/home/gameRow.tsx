@@ -3,6 +3,7 @@ import { GameSummary, relativeDate } from "@/lib/chesscom/games";
 import { COLORS } from "@/sections/appShell/theme";
 import { Box, ButtonBase, Typography } from "@mui/material";
 import { Icon } from "@iconify/react";
+import TimeClassIcon from "./timeClassIcon";
 import { TIME_CLASSES } from "./ratingCards";
 import { OUTCOME_STYLE } from "./formCard";
 
@@ -83,10 +84,10 @@ export default function GameRow({ game, analysis, isNew, onOpen }: Props) {
         alignItems="center"
         pt={0.25}
       >
-        <Icon
+        <TimeClassIcon
           icon={tc?.icon ?? "mdi:chess-pawn"}
-          width={22}
-          color={tc?.color}
+          size={22}
+          color={tc?.color ?? "#999"}
         />
         <Typography
           fontSize={11}
@@ -132,6 +133,21 @@ export default function GameRow({ game, analysis, isNew, onOpen }: Props) {
               }}
             >
               Neu
+            </Box>
+          )}
+          {game.source === "lichess" && (
+            <Box
+              component="span"
+              sx={{
+                color: "#fff",
+                backgroundColor: "#5a5754",
+                borderRadius: 1,
+                px: 0.6,
+                mr: 0.75,
+                fontWeight: 700,
+              }}
+            >
+              Lichess
             </Box>
           )}
           {game.moves} Züge · {relativeDate(game.endTime)}

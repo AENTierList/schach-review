@@ -2,18 +2,27 @@ import { APP_NAME } from "@/config/app";
 import { PageTitle } from "@/components/pageTitle";
 import { useAuth } from "@/hooks/useAuth";
 import { useChesscomGames } from "@/hooks/useChesscomGames";
+import { useLichessGames } from "@/hooks/useLichessGames";
+import { lichessApi, lichessErrorText } from "@/lib/lichessUser";
 import { loadSummaries, stashGameForAnalysis } from "@/lib/analysisStore";
 import { chesscomApi, chesscomErrorText } from "@/lib/chesscom/api";
-import { GameSummary, Outcome, TimeClass } from "@/lib/chesscom/games";
+import {
+  GameSource,
+  GameSummary,
+  Outcome,
+  TimeClass,
+} from "@/lib/chesscom/games";
 import { COLORS } from "@/sections/appShell/theme";
 import FormCard from "@/sections/home/formCard";
 import GameRow from "@/sections/home/gameRow";
 import RatingCards, { TIME_CLASSES } from "@/sections/home/ratingCards";
+import SourceToggle from "@/sections/home/sourceToggle";
 import usePullToRefresh from "@/sections/home/usePullToRefresh";
 import {
   Alert,
   Avatar,
   Box,
+  ButtonBase,
   Button,
   Chip,
   CircularProgress,
@@ -24,14 +33,16 @@ import {
 import { Icon } from "@iconify/react";
 import { useQuery } from "@tanstack/react-query";
 import { useRouter } from "next/router";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 const LAST_SEEN_KEY = "lastSeenGameEnd";
+const SOURCE_KEY = "ratingSource";
 
 type Filter =
   | { type: "all" }
   | { type: "tc"; value: TimeClass }
-  | { type: "outcome"; value: Outcome };
+  | { type: "outcome"; value: Outcome }
+  | { type: "source"; value: GameSource };
 
 const OUTCOME_FILTERS: { value: Outcome; label: string }[] = [
   { value: "win", label: "Siege" },
@@ -43,6 +54,8 @@ export default function HomePage() {
   const router = useRouter();
   const { user } = useAuth();
   const username = (user?.chesscomUsername ?? "").toLowerCase();
+  const lichessName = (user?.lichessUsername ?? "").toLowerCase();
+  const hasLichess = !!lichessName;
 
   const player = useQuery({
     queryKey: ["cc-player", username],
@@ -57,17 +70,49 @@ export default function HomePage() {
     refetchInterval: 60_000,
     staleTime: 30_000,
   });
-  const {
-    games,
-    isLoading,
-    error,
-    isEmpty,
-    isRefreshing,
-    refresh,
-    fetchOlder,
-    hasOlder,
-    isFetchingOlder,
-  } = useChesscomGames(username);
+  const lichessUser = useQuery({
+    queryKey: ["li-user", lichessName],
+    queryFn: ({ signal }) => lichessApi.user(lichessName, signal),
+    enabled: hasLichess,
+    refetchInterval: 60_000,
+    staleTime: 30_000,
+  });
+  const cc = useChesscomGames(username);
+  const li = useLichessGames(lichessName);
+
+  // Beide Plattformen in einer Liste, neueste zuerst
+  const games = useMemo(
+    () => [...cc.games, ...li.games].sort((a, b) => b.endTime - a.endTime),
+    [cc.games, li.games]
+  );
+  const isLoading = cc.isLoading || (games.length === 0 && li.isLoading);
+  const isEmpty = cc.isEmpty && li.games.length === 0 && !li.isLoading;
+  const isRefreshing = cc.isRefreshing || li.isRefreshing;
+  const hasOlder = cc.hasOlder || li.hasOlder;
+  const isFetchingOlder = cc.isFetchingOlder || li.isFetchingOlder;
+  const { refresh: ccRefresh, fetchOlder: ccOlder } = cc;
+  const { refresh: liRefresh, fetchOlder: liOlder } = li;
+  const ccHasOlder = cc.hasOlder;
+  const liHasOlder = li.hasOlder;
+  const refresh = useCallback(async () => {
+    await Promise.all([ccRefresh(), liRefresh()]);
+  }, [ccRefresh, liRefresh]);
+  const fetchOlder = useCallback(() => {
+    if (ccHasOlder) ccOlder();
+    if (liHasOlder) liOlder();
+  }, [ccHasOlder, liHasOlder, ccOlder, liOlder]);
+
+  // Welche Elo-Werte oben stehen (chess.com oder Lichess)
+  const [source, setSourceState] = useState<GameSource>("chesscom");
+  useEffect(() => {
+    if (localStorage.getItem(SOURCE_KEY) === "lichess")
+      setSourceState("lichess");
+  }, []);
+  const setSource = (s: GameSource) => {
+    localStorage.setItem(SOURCE_KEY, s);
+    setSourceState(s);
+  };
+  const ratingSource: GameSource = hasLichess ? source : "chesscom";
 
   // „Neu“: Partien, die seit dem letzten Besuch dazugekommen sind
   const [lastSeen] = useState(
@@ -92,7 +137,9 @@ export default function HomePage() {
           ? true
           : filter.type === "tc"
             ? g.timeClass === filter.value
-            : g.outcome === filter.value
+            : filter.type === "source"
+              ? g.source === filter.value
+              : g.outcome === filter.value
       ),
     [games, filter]
   );
@@ -109,7 +156,12 @@ export default function HomePage() {
   });
 
   const { pull, refreshing } = usePullToRefresh(async () => {
-    await Promise.all([refresh(), stats.refetch(), summaries.refetch()]);
+    await Promise.all([
+      refresh(),
+      stats.refetch(),
+      summaries.refetch(),
+      hasLichess ? lichessUser.refetch() : undefined,
+    ]);
   });
 
   // Infinite Scroll
@@ -128,7 +180,15 @@ export default function HomePage() {
   }, [hasOlder, isFetchingOlder, fetchOlder]);
 
   const openGame = (g: GameSummary) => {
-    stashGameForAnalysis({ id: g.id, pgn: g.pgn, userColor: g.userColor });
+    stashGameForAnalysis({
+      id: g.id,
+      pgn: g.pgn,
+      userColor: g.userColor,
+      source: g.source,
+      timeClass: g.timeClass,
+      endTime: g.endTime,
+      outcome: g.outcome,
+    });
     router.push(`/review?cc=${encodeURIComponent(g.id)}`);
   };
 
@@ -170,40 +230,70 @@ export default function HomePage() {
       </Box>
 
       <Box px={2} pt={2} display="flex" alignItems="center" gap={1.5}>
-        <Avatar
-          src={player.data?.avatar}
-          variant="rounded"
-          sx={{ width: 48, height: 48, borderRadius: 2 }}
+        <ButtonBase
+          onClick={() => router.push("/profile")}
+          aria-label="Profil öffnen"
+          sx={{ borderRadius: 2, flexShrink: 0 }}
         >
-          {username[0]?.toUpperCase()}
-        </Avatar>
-        <Box flex={1} minWidth={0}>
+          <Avatar
+            src={player.data?.avatar}
+            variant="rounded"
+            sx={{
+              width: 48,
+              height: 48,
+              borderRadius: 2,
+              boxShadow: `0 0 0 2px ${COLORS.green}`,
+            }}
+          >
+            {username[0]?.toUpperCase()}
+          </Avatar>
+        </ButtonBase>
+        <Box
+          flex={1}
+          minWidth={0}
+          onClick={() => router.push("/profile")}
+          sx={{ cursor: "pointer" }}
+        >
           <Typography variant="h6" noWrap lineHeight={1.2}>
             {player.data?.username ?? username}
           </Typography>
           <Typography variant="body2" color="text.secondary" noWrap>
-            {APP_NAME}
+            Profil ›
           </Typography>
         </Box>
-        <IconButton
-          aria-label="Aktualisieren"
-          onClick={() => refresh()}
-          disabled={isRefreshing}
-        >
-          {isRefreshing ? (
-            <CircularProgress size={20} />
-          ) : (
-            <Icon icon="mdi:refresh" width={24} />
-          )}
-        </IconButton>
+        {hasLichess && (
+          <SourceToggle value={ratingSource} onChange={setSource} />
+        )}
+        {!hasLichess && (
+          <IconButton
+            aria-label="Aktualisieren"
+            onClick={() => refresh()}
+            disabled={isRefreshing}
+          >
+            {isRefreshing ? (
+              <CircularProgress size={20} />
+            ) : (
+              <Icon icon="mdi:refresh" width={24} />
+            )}
+          </IconButton>
+        )}
       </Box>
 
       <Box px={2} pt={2} display="flex" flexDirection="column" gap={1.25}>
         <RatingCards
-          stats={stats.data}
-          games={games}
-          loading={stats.isLoading}
+          source={ratingSource}
+          chesscomStats={stats.data}
+          lichessUser={lichessUser.data}
+          games={games.filter((g) => g.source === ratingSource)}
+          loading={
+            ratingSource === "lichess" ? lichessUser.isLoading : stats.isLoading
+          }
         />
+        {ratingSource === "lichess" && lichessUser.error && (
+          <Alert severity="warning">
+            {lichessErrorText(lichessUser.error)}
+          </Alert>
+        )}
         <FormCard games={games} />
       </Box>
 
@@ -222,10 +312,21 @@ export default function HomePage() {
         }}
       >
         {chip("Alle", filter.type === "all", () => setFilter({ type: "all" }))}
-        {TIME_CLASSES.map((tc) =>
-          chip(tc.label, filter.type === "tc" && filter.value === tc.key, () =>
-            setFilter({ type: "tc", value: tc.key })
-          )
+        {hasLichess &&
+          (["chesscom", "lichess"] as GameSource[]).map((src) =>
+            chip(
+              src === "chesscom" ? "chess.com" : "Lichess",
+              filter.type === "source" && filter.value === src,
+              () => setFilter({ type: "source", value: src })
+            )
+          )}
+        {TIME_CLASSES.filter((tc) => tc.key !== "classical" || hasLichess).map(
+          (tc) =>
+            chip(
+              tc.label,
+              filter.type === "tc" && filter.value === tc.key,
+              () => setFilter({ type: "tc", value: tc.key })
+            )
         )}
         {OUTCOME_FILTERS.map((o) =>
           chip(
@@ -236,7 +337,7 @@ export default function HomePage() {
         )}
       </Box>
 
-      {error && (
+      {(cc.error || li.error) && (
         <Box px={2} pb={2}>
           <Alert
             severity="warning"
@@ -246,7 +347,9 @@ export default function HomePage() {
               </Button>
             }
           >
-            {chesscomErrorText(error)}
+            {cc.error
+              ? chesscomErrorText(cc.error)
+              : lichessErrorText(li.error)}
           </Alert>
         </Box>
       )}
@@ -289,9 +392,10 @@ export default function HomePage() {
               Noch keine Partien
             </Typography>
             <Typography variant="body2" color="text.secondary">
-              Spiele eine Partie auf chess.com – sie erscheint hier, sobald
-              chess.com sie bereitstellt (manchmal mit einigen Minuten
-              Verzögerung).
+              Spiele eine Partie auf chess.com
+              {hasLichess ? " oder Lichess" : ""} – sie erscheint hier, sobald
+              sie bereitgestellt wird (bei chess.com manchmal mit einigen
+              Minuten Verzögerung).
             </Typography>
           </Box>
         )}

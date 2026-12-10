@@ -1,16 +1,24 @@
-import { ChessComStats } from "@/lib/chesscom/api";
-import { GameSummary, ratingDelta, TimeClass } from "@/lib/chesscom/games";
+import { ccModeStats, ChessComStats } from "@/lib/chesscom/api";
+import {
+  GameSource,
+  GameSummary,
+  ratingDelta,
+  TimeClass,
+} from "@/lib/chesscom/games";
+import { LichessUser, lichessPerfFor } from "@/lib/lichessUser";
 import { COLORS } from "@/sections/appShell/theme";
 import { Box, Skeleton, Typography } from "@mui/material";
-import { Icon } from "@iconify/react";
+import TimeClassIcon from "./timeClassIcon";
 
-export const TIME_CLASSES: {
+export interface TimeClassInfo {
   key: TimeClass;
   label: string;
   icon: string;
   color: string;
-}[] = [
-  { key: "bullet", label: "Bullet", icon: "mdi:bullet", color: "#d3b543" },
+}
+
+export const TIME_CLASSES: TimeClassInfo[] = [
+  { key: "bullet", label: "Bullet", icon: "custom:bullet", color: "#e3aa24" },
   {
     key: "blitz",
     label: "Blitz",
@@ -19,6 +27,12 @@ export const TIME_CLASSES: {
   },
   { key: "rapid", label: "Rapid", icon: "mdi:timer-outline", color: "#81b64c" },
   {
+    key: "classical",
+    label: "Klassisch",
+    icon: "mdi:chess-rook",
+    color: "#c79c6b",
+  },
+  {
     key: "daily",
     label: "Daily",
     icon: "mdi:white-balance-sunny",
@@ -26,32 +40,80 @@ export const TIME_CLASSES: {
   },
 ];
 
+/** Welche Modi je Plattform als Karte erscheinen */
+export const CARD_CLASSES: Record<GameSource, TimeClass[]> = {
+  chesscom: ["bullet", "blitz", "rapid", "daily"],
+  lichess: ["bullet", "blitz", "rapid", "classical"],
+};
+
+export interface ModeRating {
+  rating?: number;
+  record?: { win: number; loss: number; draw: number };
+  games?: number;
+  provisional?: boolean;
+}
+
+export const modeRating = (
+  source: GameSource,
+  tc: TimeClass,
+  chesscom?: ChessComStats,
+  lichess?: LichessUser
+): ModeRating => {
+  if (source === "lichess") {
+    const perf = lichessPerfFor(lichess, tc);
+    return perf
+      ? { rating: perf.rating, games: perf.games, provisional: perf.prov }
+      : {};
+  }
+  const entry = ccModeStats(chesscom, tc);
+  return { rating: entry?.last?.rating, record: entry?.record };
+};
+
 interface Props {
-  stats?: ChessComStats;
+  source: GameSource;
+  chesscomStats?: ChessComStats;
+  lichessUser?: LichessUser;
+  /** Partien dieser Plattform (für die 30-Tage-Veränderung) */
   games: GameSummary[];
   loading: boolean;
 }
 
-export default function RatingCards({ stats, games, loading }: Props) {
+export default function RatingCards({
+  source,
+  chesscomStats,
+  lichessUser,
+  games,
+  loading,
+}: Props) {
   return (
     <Box display="grid" gridTemplateColumns="1fr 1fr" gap={1.25}>
-      {TIME_CLASSES.map((tc) => {
-        const entry = stats?.[`chess_${tc.key}` as keyof ChessComStats];
-        const rating = entry?.last?.rating;
-        const delta = ratingDelta(games, tc.key, rating);
-        const record = entry?.record;
+      {CARD_CLASSES[source].map((key) => {
+        const tc = TIME_CLASSES.find((t) => t.key === key)!;
+        const {
+          rating,
+          record,
+          games: count,
+          provisional,
+        } = modeRating(source, key, chesscomStats, lichessUser);
+        const delta = ratingDelta(games, key, rating);
         return (
           <Box
-            key={tc.key}
+            key={`${source}-${key}`}
+            data-testid={`rating-${source}-${key}`}
             sx={{
               backgroundColor: COLORS.surface,
               borderRadius: 2.5,
               p: 1.5,
               minHeight: 92,
+              animation: "cardIn 0.35s ease-out",
+              "@keyframes cardIn": {
+                from: { opacity: 0, transform: "translateY(6px)" },
+                to: { opacity: 1, transform: "none" },
+              },
             }}
           >
             <Box display="flex" alignItems="center" gap={0.75} mb={0.5}>
-              <Icon icon={tc.icon} width={20} color={tc.color} />
+              <TimeClassIcon icon={tc.icon} size={20} color={tc.color} />
               <Typography
                 variant="body2"
                 fontWeight={700}
@@ -66,6 +128,7 @@ export default function RatingCards({ stats, games, loading }: Props) {
               <Box display="flex" alignItems="baseline" gap={1}>
                 <Typography fontSize={26} fontWeight={800} lineHeight={1.2}>
                   {rating ?? "–"}
+                  {provisional && rating ? "?" : ""}
                 </Typography>
                 {delta !== null && delta !== 0 && (
                   <Typography
@@ -79,11 +142,15 @@ export default function RatingCards({ stats, games, loading }: Props) {
                 )}
               </Box>
             )}
-            {record && (
+            {record ? (
               <Typography variant="caption" color="text.secondary">
                 {record.win} S · {record.draw} R · {record.loss} N
               </Typography>
-            )}
+            ) : count ? (
+              <Typography variant="caption" color="text.secondary">
+                {count} Partien
+              </Typography>
+            ) : null}
           </Box>
         );
       })}

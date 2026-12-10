@@ -108,3 +108,25 @@ Eine Domain, ein Deployment, kein OpenNext nötig.
   (Gabel, hängende Figur, Konsequenz der besten Antwort, besserer Zug, verpasstes Matt, Lage danach …).
 - Neue Kategorie „Verpasst“ (`markMisses` in `moveClassification.ts`).
 - Tests mit echten Stockfish-19-Analysen: `scripts/make-review-fixtures.mjs` → `src/lib/review/__fixtures__/games.json`.
+
+## Stand 10.12.2026 (spät) – Phase 5, Profil, Lichess
+
+- Phase 5 – Zugbewertung nach chess.com-Vorbild (`src/lib/engine/helpers/moveClassification.ts`):
+  Verlust an Gewinnchance gegenüber dem besten Zug; Schwellen 2 / 5 / 10 / 20 (Exzellent, Gut,
+  Ungenau, Fehler, Patzer). Bester Zug = Engine-Zug oder gleichwertig (< 0,5). Züge aus den
+  Engine-Varianten werden mit deren Bewertung verglichen (gleiche Rechentiefe).
+  Großartig nur noch, wenn jede Alternative ≥ 15 Punkte schlechter ist (keine Rücknahme, kein
+  Schlagen einer hängenden Figur, kein Matt). Brillant: echtes Opfer, (fast) bester Zug, danach ≥ 50 %,
+  ohne dass man ohnehin klar gewinnt. Buchzüge nur durchgehend am Anfang.
+  Gespeicherte Analysen werden beim Öffnen mit der aktuellen Logik neu eingestuft.
+- Animationen: Großartig ohne Effekt; Brillant (Explosion, Supernova, Kristall, Polarlicht) und
+  Patzer (Erdbeben, Riss, Absturz, Alarm) mit je vier Varianten inkl. eigener Klänge, reihum.
+- Bullet-Symbol als Patrone (eigene SVG, `src/sections/home/timeClassIcon.tsx`).
+- Profil `/profile` (Profilbild auf der Startseite antippen): Wertungen je Modus (aktuell, beste,
+  Bilanz), Elo-Verlauf, Bilanz & Konto, Puzzles – von chess.com bzw. Lichess; dazu „Deine Analysen“
+  über alle Plattformen (Ø/beste Genauigkeit, nach Ergebnis und Modus, Verlauf, alle Zugkategorien).
+  Grundlage: Kurz-Zusammenfassung je Analyse (`analyses.summary`, `PUT /api/analyses/:id/summary`,
+  `GET /api/stats`). Ältere Analysen werden beim Öffnen des Profils nachberechnet.
+- Lichess: in den Einstellungen verknüpfen (`PUT /api/me/lichess`), Partien landen in der Liste
+  (Filter chess.com/Lichess, Klassisch), Umschalter für die Elo-Karten neben dem Namen.
+- D1-Migration `0002_lichess_summaries.sql` (auf Cloudflare angewendet).

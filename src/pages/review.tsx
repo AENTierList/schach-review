@@ -31,7 +31,7 @@ const useAvatar = (name?: string) => {
 };
 
 /**
- * Partie-Review einer chess.com-Partie:
+ * Partie-Review einer chess.com- oder Lichess-Partie:
  * Warte-Screen (Schnelldurchlauf) → Zusammenfassung → Zug für Zug.
  */
 export default function ReviewPage() {
@@ -47,7 +47,12 @@ export default function ReviewPage() {
     const h = getGameFromPgn(game.pgn).getHeaders();
     return { w: h.White, b: h.Black };
   }, [game]);
-  const avatars = { w: useAvatar(names?.w), b: useAvatar(names?.b) };
+  // Avatare gibt es nur bei chess.com (Lichess hat keine Profilbilder)
+  const isChesscom = game?.source !== "lichess";
+  const avatars = {
+    w: useAvatar(isChesscom ? names?.w : undefined),
+    b: useAvatar(isChesscom ? names?.b : undefined),
+  };
 
   const back = () => {
     if (view === "steps") setView("summary");

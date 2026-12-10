@@ -1,3 +1,4 @@
+import { getMovesClassification } from "@/lib/engine/helpers/moveClassification";
 import { getPositionWinPercentage } from "@/lib/engine/helpers/winPercentage";
 import { MoveClassification } from "@/types/enums";
 import { GameEval } from "@/types/eval";
@@ -51,13 +52,21 @@ export const buildReview = ({
   game.loadPgn(pgn);
   const headers = game.getHeaders();
   const history = game.history({ verbose: true });
-  const { positions } = gameEval;
-
-  if (positions.length !== history.length + 1) {
+  if (gameEval.positions.length !== history.length + 1) {
     throw new Error(
-      `Analyse passt nicht zur Partie (${positions.length} Stellungen, ${history.length} Züge)`
+      `Analyse passt nicht zur Partie (${gameEval.positions.length} Stellungen, ${history.length} Züge)`
     );
   }
+
+  // Immer mit der aktuellen Bewertungslogik neu einstufen – so profitieren auch
+  // ältere gespeicherte Analysen von Verbesserungen (die Engine-Daten bleiben gleich).
+  const positions = history.length
+    ? getMovesClassification(
+        gameEval.positions,
+        history.map((m) => m.from + m.to + (m.promotion ?? "")),
+        [history[0].before, ...history.map((m) => m.after)]
+      )
+    : gameEval.positions;
 
   const winCurve = positions.map((p) => getPositionWinPercentage(p));
   const names: Record<Color, string> = {

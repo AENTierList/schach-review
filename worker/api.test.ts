@@ -92,6 +92,36 @@ describe("Profil und Analysen", () => {
     expect((await call("GET", "/api/analyses/abc-123")).status).toBe(404);
   });
 
+  it("Lichess-Konto verknüpfen und lösen", async () => {
+    const { call } = setup();
+    await call("POST", "/api/auth/register", { username: "Drachi", password: "geheim123" });
+    expect((await call("GET", "/api/me")).body.user.lichessUsername).toBeNull();
+    expect((await call("PUT", "/api/me/lichess", { username: "DrNykterstein" })).body.user.lichessUsername).toBe("DrNykterstein");
+    expect((await call("GET", "/api/me")).body.user.lichessUsername).toBe("DrNykterstein");
+    expect((await call("PUT", "/api/me/lichess", { username: "nicht gültig!" })).status).toBe(400);
+    expect((await call("PUT", "/api/me/lichess", { username: "" })).body.user.lichessUsername).toBeNull();
+  });
+
+  it("Zusammenfassungen speichern und als Statistik liefern", async () => {
+    const { call, clearCookie } = setup();
+    await call("POST", "/api/auth/register", { username: "Drachi", password: "geheim123" });
+    expect((await call("PUT", "/api/analyses/li-abcd1234/summary", { color: "w" })).status).toBe(404);
+    await call("PUT", "/api/analyses/li-abcd1234", { accuracy: { white: 88, black: 70 } });
+    const summary = { v: 1, color: "w", accuracy: 88, counts: { brilliant: 1 } };
+    expect((await call("PUT", "/api/analyses/li-abcd1234/summary", summary)).status).toBe(200);
+    expect((await call("PUT", "/api/analyses/li-abcd1234/summary", "x".repeat(5000))).status).toBe(413);
+    const stats = await call("GET", "/api/stats");
+    expect(stats.body.analyses).toHaveLength(1);
+    expect(stats.body.analyses[0]).toMatchObject({ gameId: "li-abcd1234", accuracyWhite: 88, summary });
+    // Neu-Analyse überschreibt die Zusammenfassung nicht
+    await call("PUT", "/api/analyses/li-abcd1234", { accuracy: { white: 89, black: 70 } });
+    expect((await call("GET", "/api/stats")).body.analyses[0].summary).toEqual(summary);
+
+    clearCookie();
+    await call("POST", "/api/auth/register", { username: "Andere", password: "geheim123" });
+    expect((await call("GET", "/api/stats")).body.analyses).toEqual([]);
+  });
+
   it("löscht das Konto samt Daten", async () => {
     const { call } = setup();
     await call("POST", "/api/auth/register", { username: "Drachi", password: "geheim123" });

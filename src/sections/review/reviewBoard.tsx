@@ -143,21 +143,14 @@ export default function ReviewBoard({
             animation: `${
               classification === MoveClassification.Brilliant
                 ? "iconBrilliant 0.9s cubic-bezier(.2,1.6,.4,1)"
-                : classification === MoveClassification.Great
-                  ? "iconGreat 0.6s cubic-bezier(.2,1.5,.4,1)"
-                  : classification === MoveClassification.Blunder ||
-                      classification === MoveClassification.Miss
-                    ? "iconDrop 0.5s cubic-bezier(.3,1.4,.5,1)"
-                    : "iconPop 0.32s cubic-bezier(.2,1.4,.4,1)"
+                : classification === MoveClassification.Blunder ||
+                    classification === MoveClassification.Miss
+                  ? "iconDrop 0.5s cubic-bezier(.3,1.4,.5,1)"
+                  : "iconPop 0.32s cubic-bezier(.2,1.4,.4,1)"
             } both`,
             "@keyframes iconPop": {
               from: { transform: "scale(0)" },
               to: { transform: "scale(1)" },
-            },
-            "@keyframes iconGreat": {
-              "0%": { transform: "scale(0) rotate(-30deg)" },
-              "60%": { transform: "scale(1.5) rotate(8deg)" },
-              "100%": { transform: "scale(1) rotate(0)" },
             },
             "@keyframes iconBrilliant": {
               "0%": {

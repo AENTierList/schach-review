@@ -1,3 +1,28 @@
+/**
+ * Zugbewertung nach dem Vorbild von chess.com („Expected Points“-Modell).
+ *
+ * Grundlage ist die Gewinnchance des ziehenden Spielers (0–100, Lichess-Formel).
+ * Verlust = Gewinnchance mit dem besten Zug − Gewinnchance nach dem gespielten Zug.
+ *
+ *   Bester Zug   Engine-Zug (oder gleichwertig, Verlust < 0,5)
+ *   Exzellent    Verlust < 2
+ *   Gut          Verlust < 5
+ *   Ungenau      Verlust < 10
+ *   Fehler       Verlust < 20
+ *   Patzer       Verlust ≥ 20
+ *
+ * Sonderfälle:
+ *   Buchzug      Stellung steht in der Eröffnungsdatenbank
+ *   Erzwungen    nur ein legaler Zug
+ *   Brillant     gutes, echtes Figurenopfer (bester oder fast bester Zug), danach nicht
+ *                schlechter stehend und ohne dass man ohnehin schon klar gewinnt
+ *   Großartig    der einzige gute Zug: jede Alternative verliert deutlich (≥ 15 Punkte),
+ *                keine einfache Rücknahme, kein Schlagen einer hängenden Figur, kein Matt
+ *   Verpasst     Gegner hat gepatzt (oder es gab Matt), die Chance bleibt liegen
+ *
+ * Damit Unterschiede in der Rechentiefe nicht als Verlust zählen, wird für Züge, die
+ * in den Engine-Varianten der Stellung davor vorkommen, deren Bewertung genommen.
+ */
 import { LineEval, PositionEval } from "@/types/eval";
 import {
   getLineWinPercentage,
@@ -6,6 +31,65 @@ import {
 import { MoveClassification } from "@/types/enums";
 import { openings } from "@/data/openings";
 import { getIsPieceSacrifice, isSimplePieceRecapture } from "@/lib/chess";
+import { Chess, Square } from "chess.js";
+
+export const CLASSIFIER_VERSION = 2;
+
+export const LOSS_THRESHOLDS = {
+  best: 0.5,
+  excellent: 2,
+  good: 5,
+  inaccuracy: 10,
+  mistake: 20,
+} as const;
+
+/** Mindestabstand zur besten Alternative für „Großartig“ */
+const GREAT_GAP = 15;
+/** Ab hier „gewinnt man ohnehin“ – kein Brillant/Großartig mehr */
+const ALREADY_WINNING = 97;
+
+const PIECE_VALUE: Record<string, number> = {
+  p: 1,
+  n: 3,
+  b: 3,
+  r: 5,
+  q: 9,
+  k: 0,
+};
+
+const toMover = (win: number, isWhiteMove: boolean) =>
+  isWhiteMove ? win : 100 - win;
+
+export const classifyByLoss = (loss: number): MoveClassification => {
+  if (loss >= LOSS_THRESHOLDS.mistake) return MoveClassification.Blunder;
+  if (loss >= LOSS_THRESHOLDS.inaccuracy) return MoveClassification.Mistake;
+  if (loss >= LOSS_THRESHOLDS.good) return MoveClassification.Inaccuracy;
+  if (loss >= LOSS_THRESHOLDS.excellent) return MoveClassification.Good;
+  return MoveClassification.Excellent;
+};
+
+const safeMove = (fen: string, uci: string) => {
+  try {
+    return new Chess(fen).move({
+      from: uci.slice(0, 2),
+      to: uci.slice(2, 4),
+      promotion: uci[4],
+    });
+  } catch {
+    return null;
+  }
+};
+
+/** Schlägt der Zug eine Figur, die einfach so (ungedeckt oder zu billig gedeckt) dastand? */
+const capturesFreePiece = (fen: string, uci: string): boolean => {
+  const move = safeMove(fen, uci);
+  if (!move?.captured || move.captured === "p") return false;
+  const board = new Chess(fen);
+  const target = uci.slice(2, 4) as Square;
+  const defenders = board.attackers(target, move.color === "w" ? "b" : "w");
+  if (!defenders.length) return true;
+  return PIECE_VALUE[move.piece] < PIECE_VALUE[move.captured];
+};
 
 export const getMovesClassification = (
   rawPositions: PositionEval[],
@@ -14,105 +98,112 @@ export const getMovesClassification = (
 ): PositionEval[] => {
   const positionsWinPercentage = rawPositions.map(getPositionWinPercentage);
   let currentOpening: string | undefined = undefined;
+  let inBook = true;
 
   const positions = rawPositions.map((rawPosition, index) => {
     if (index === 0) return rawPosition;
+    const base = { ...rawPosition, moveClassification: undefined };
 
+    // Buchzüge nur, solange die Partie durchgehend in der Theorie bleibt
     const currentFen = fens[index].split(" ")[0];
-    const opening = openings.find((opening) => opening.fen === currentFen);
+    const opening = inBook
+      ? openings.find((o) => o.fen === currentFen)
+      : undefined;
     if (opening) {
       currentOpening = opening.name;
       return {
-        ...rawPosition,
+        ...base,
         opening: opening.name,
         moveClassification: MoveClassification.Book,
       };
     }
+    inBook = false;
 
     const prevPosition = rawPositions[index - 1];
-
     if (prevPosition.lines.length === 1) {
       return {
-        ...rawPosition,
+        ...base,
         opening: currentOpening,
         moveClassification: MoveClassification.Forced,
       };
     }
 
     const playedMove = uciMoves[index - 1];
+    const fenBefore = fens[index - 1];
+    const isWhiteMove = fenBefore.split(" ")[1] === "w";
 
-    const lastPositionAlternativeLine: LineEval | undefined =
-      prevPosition.lines.filter((line) => line.pv[0] !== playedMove)?.[0];
-    const lastPositionAlternativeLineWinPercentage = lastPositionAlternativeLine
-      ? getLineWinPercentage(lastPositionAlternativeLine)
-      : undefined;
-
-    const bestLinePvToPlay = rawPosition.lines[0].pv;
-
-    const lastPositionWinPercentage = positionsWinPercentage[index - 1];
-    const positionWinPercentage = positionsWinPercentage[index];
-
-    const sideToMove = fens[index - 1].split(" ")[1];
-    const isWhiteMove = sideToMove === "w";
-
-    if (
-      isSplendidMove(
-        lastPositionWinPercentage,
-        positionWinPercentage,
-        isWhiteMove,
-        playedMove,
-        bestLinePvToPlay,
-        fens[index - 1],
-        lastPositionAlternativeLineWinPercentage
-      )
-    ) {
-      return {
-        ...rawPosition,
-        opening: currentOpening,
-        moveClassification: MoveClassification.Brilliant,
-      };
-    }
-
-    const fenTwoMovesAgo = index > 1 ? fens[index - 2] : null;
-    const uciNextTwoMoves: [string, string] | null =
-      index > 1 ? [uciMoves[index - 2], uciMoves[index - 1]] : null;
-
-    if (
-      isPerfectMove(
-        lastPositionWinPercentage,
-        positionWinPercentage,
-        isWhiteMove,
-        lastPositionAlternativeLineWinPercentage,
-        fenTwoMovesAgo,
-        uciNextTwoMoves
-      )
-    ) {
-      return {
-        ...rawPosition,
-        opening: currentOpening,
-        moveClassification: MoveClassification.Great,
-      };
-    }
-
-    if (playedMove === prevPosition.bestMove) {
-      return {
-        ...rawPosition,
-        opening: currentOpening,
-        moveClassification: MoveClassification.Best,
-      };
-    }
-
-    const moveClassification = getMoveBasicClassification(
-      lastPositionWinPercentage,
-      positionWinPercentage,
+    const bestLine = prevPosition.lines[0];
+    const bestMove = prevPosition.bestMove ?? bestLine?.pv[0];
+    const winBefore = toMover(positionsWinPercentage[index - 1], isWhiteMove);
+    const winAfterPosition = toMover(
+      positionsWinPercentage[index],
       isWhiteMove
     );
 
-    return {
-      ...rawPosition,
+    // gleiche Suche → gleiche Tiefe: Bewertung aus den Varianten davor bevorzugen
+    const playedLine = prevPosition.lines.find((l) => l.pv[0] === playedMove);
+    const winAfter =
+      playedMove === bestMove
+        ? winBefore
+        : playedLine
+          ? toMover(getLineWinPercentage(playedLine), isWhiteMove)
+          : winAfterPosition;
+    const loss = Math.max(0, winBefore - winAfter);
+
+    const alternative: LineEval | undefined = prevPosition.lines.find(
+      (l) => l.pv[0] !== playedMove
+    );
+    const altWin = alternative
+      ? toMover(getLineWinPercentage(alternative), isWhiteMove)
+      : undefined;
+
+    const isBestLike = playedMove === bestMove || loss < LOSS_THRESHOLDS.best;
+    const deliversMate = fens[index]
+      ? new Chess(fens[index]).isCheckmate()
+      : false;
+
+    const result = (moveClassification: MoveClassification) => ({
+      ...base,
       opening: currentOpening,
       moveClassification,
-    };
+    });
+
+    // Brillant: echtes Opfer, (fast) bester Zug, danach mindestens ausgeglichen,
+    // und ohne das Opfer stünde man nicht ohnehin schon völlig auf Gewinn
+    if (
+      loss < LOSS_THRESHOLDS.excellent &&
+      altWin !== undefined &&
+      altWin < ALREADY_WINNING &&
+      winAfter >= 50 &&
+      !deliversMate &&
+      rawPosition.lines[0] &&
+      getIsPieceSacrifice(fenBefore, playedMove, rawPosition.lines[0].pv)
+    ) {
+      return result(MoveClassification.Brilliant);
+    }
+
+    // Großartig: der einzige gute Zug in einer kritischen Stellung
+    if (
+      isBestLike &&
+      altWin !== undefined &&
+      winAfter - altWin >= GREAT_GAP &&
+      winAfter >= 45 &&
+      altWin < ALREADY_WINNING - 7 &&
+      !deliversMate &&
+      !(
+        index > 1 &&
+        isSimplePieceRecapture(fens[index - 2], [
+          uciMoves[index - 2],
+          playedMove,
+        ])
+      ) &&
+      !capturesFreePiece(fenBefore, playedMove)
+    ) {
+      return result(MoveClassification.Great);
+    }
+
+    if (isBestLike) return result(MoveClassification.Best);
+    return result(classifyByLoss(loss));
   });
 
   return markMisses(positions, positionsWinPercentage, fens);
@@ -138,9 +229,8 @@ export const markMisses = (
     if (!PUNISHABLE.has(position.moveClassification)) return position;
 
     const isWhiteMove = fens[index - 1].split(" ")[1] === "w";
-    const toMover = (w: number) => (isWhiteMove ? w : 100 - w);
-    const before = toMover(winPercentages[index - 1]);
-    const after = toMover(winPercentages[index]);
+    const before = toMover(winPercentages[index - 1], isWhiteMove);
+    const after = toMover(winPercentages[index], isWhiteMove);
 
     const prevClassification = positions[index - 1]?.moveClassification;
     const opponentErred =
@@ -160,143 +250,3 @@ export const markMisses = (
     }
     return position;
   });
-
-const getMoveBasicClassification = (
-  lastPositionWinPercentage: number,
-  positionWinPercentage: number,
-  isWhiteMove: boolean
-): MoveClassification => {
-  const winPercentageDiff =
-    (positionWinPercentage - lastPositionWinPercentage) *
-    (isWhiteMove ? 1 : -1);
-
-  if (winPercentageDiff < -20) return MoveClassification.Blunder;
-  if (winPercentageDiff < -10) return MoveClassification.Mistake;
-  if (winPercentageDiff < -5) return MoveClassification.Inaccuracy;
-  if (winPercentageDiff < -2) return MoveClassification.Good;
-  return MoveClassification.Excellent;
-};
-
-const isSplendidMove = (
-  lastPositionWinPercentage: number,
-  positionWinPercentage: number,
-  isWhiteMove: boolean,
-  playedMove: string,
-  bestLinePvToPlay: string[],
-  fen: string,
-  lastPositionAlternativeLineWinPercentage: number | undefined
-): boolean => {
-  if (!lastPositionAlternativeLineWinPercentage) return false;
-
-  const winPercentageDiff =
-    (positionWinPercentage - lastPositionWinPercentage) *
-    (isWhiteMove ? 1 : -1);
-  if (winPercentageDiff < -2) return false;
-
-  const isPieceSacrifice = getIsPieceSacrifice(
-    fen,
-    playedMove,
-    bestLinePvToPlay
-  );
-  if (!isPieceSacrifice) return false;
-
-  if (
-    isLosingOrAlternateCompletelyWinning(
-      positionWinPercentage,
-      lastPositionAlternativeLineWinPercentage,
-      isWhiteMove
-    )
-  ) {
-    return false;
-  }
-
-  return true;
-};
-
-const isLosingOrAlternateCompletelyWinning = (
-  positionWinPercentage: number,
-  lastPositionAlternativeLineWinPercentage: number,
-  isWhiteMove: boolean
-): boolean => {
-  const isLosing = isWhiteMove
-    ? positionWinPercentage < 50
-    : positionWinPercentage > 50;
-  const isAlternateCompletelyWinning = isWhiteMove
-    ? lastPositionAlternativeLineWinPercentage > 97
-    : lastPositionAlternativeLineWinPercentage < 3;
-
-  return isLosing || isAlternateCompletelyWinning;
-};
-
-const isPerfectMove = (
-  lastPositionWinPercentage: number,
-  positionWinPercentage: number,
-  isWhiteMove: boolean,
-  lastPositionAlternativeLineWinPercentage: number | undefined,
-  fenTwoMovesAgo: string | null,
-  uciMoves: [string, string] | null
-): boolean => {
-  if (!lastPositionAlternativeLineWinPercentage) return false;
-
-  const winPercentageDiff =
-    (positionWinPercentage - lastPositionWinPercentage) *
-    (isWhiteMove ? 1 : -1);
-  if (winPercentageDiff < -2) return false;
-
-  if (
-    fenTwoMovesAgo &&
-    uciMoves &&
-    isSimplePieceRecapture(fenTwoMovesAgo, uciMoves)
-  )
-    return false;
-
-  if (
-    isLosingOrAlternateCompletelyWinning(
-      positionWinPercentage,
-      lastPositionAlternativeLineWinPercentage,
-      isWhiteMove
-    )
-  ) {
-    return false;
-  }
-
-  const hasChangedGameOutcome = getHasChangedGameOutcome(
-    lastPositionWinPercentage,
-    positionWinPercentage,
-    isWhiteMove
-  );
-
-  const isTheOnlyGoodMove = getIsTheOnlyGoodMove(
-    positionWinPercentage,
-    lastPositionAlternativeLineWinPercentage,
-    isWhiteMove
-  );
-
-  return hasChangedGameOutcome || isTheOnlyGoodMove;
-};
-
-const getHasChangedGameOutcome = (
-  lastPositionWinPercentage: number,
-  positionWinPercentage: number,
-  isWhiteMove: boolean
-): boolean => {
-  const winPercentageDiff =
-    (positionWinPercentage - lastPositionWinPercentage) *
-    (isWhiteMove ? 1 : -1);
-  return (
-    winPercentageDiff > 10 &&
-    ((lastPositionWinPercentage < 50 && positionWinPercentage > 50) ||
-      (lastPositionWinPercentage > 50 && positionWinPercentage < 50))
-  );
-};
-
-const getIsTheOnlyGoodMove = (
-  positionWinPercentage: number,
-  lastPositionAlternativeLineWinPercentage: number,
-  isWhiteMove: boolean
-): boolean => {
-  const winPercentageDiff =
-    (positionWinPercentage - lastPositionAlternativeLineWinPercentage) *
-    (isWhiteMove ? 1 : -1);
-  return winPercentageDiff > 10;
-};

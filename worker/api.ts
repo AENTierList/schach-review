@@ -1,6 +1,6 @@
 /**
- * API unter /api/*: Konto (Benutzername + Passwort), Profil mit chess.com-Name,
- * gespeicherte Analysen. Speicher: D1 (Binding DB).
+ * API unter /api/*: Konto (Benutzername + Passwort), Profil mit chess.com- und
+ * Lichess-Name, gespeicherte Analysen samt Kurz-Zusammenfassung. Speicher: D1 (Binding DB).
  */
 import {
   PBKDF2_ITERATIONS,
@@ -21,9 +21,11 @@ const SESSION_DAYS = 90;
 const MAX_FAILURES = 5;
 const LOCK_MINUTES = 5;
 const MAX_ANALYSIS_BYTES = 1_500_000;
+const MAX_SUMMARY_BYTES = 4_000;
 
 const USERNAME_RE = /^[A-Za-z0-9_-]{3,24}$/;
 const CHESSCOM_RE = /^[A-Za-z0-9_-]{3,25}$/;
+const LICHESS_RE = /^[A-Za-z0-9_-]{2,30}$/;
 const GAME_ID_RE = /^[A-Za-z0-9-]{1,64}$/;
 
 interface UserRow {
@@ -33,6 +35,7 @@ interface UserRow {
   password_salt: string;
   password_iterations: number;
   chesscom_username: string | null;
+  lichess_username?: string | null;
 }
 
 class HttpError extends Error {
@@ -58,6 +61,7 @@ const publicUser = (u: UserRow) => ({
   id: u.id,
   username: u.username,
   chesscomUsername: u.chesscom_username,
+  lichessUsername: u.lichess_username ?? null,
 });
 
 const now = () => Date.now();
@@ -245,6 +249,74 @@ const setChesscom = async (env: ApiEnv, request: Request) => {
   return json({ user: publicUser({ ...user, chesscom_username: name }) });
 };
 
+const setLichess = async (env: ApiEnv, request: Request) => {
+  const { user } = await requireUser(env, request);
+  const body = await readJson<{ username?: unknown }>(request);
+  const raw = typeof body.username === "string" ? body.username.trim() : "";
+  const name = raw === "" ? null : raw;
+  if (name !== null && !LICHESS_RE.test(name)) {
+    throw new HttpError(400, "invalid_lichess_username");
+  }
+  await env.DB.prepare("UPDATE users SET lichess_username = ? WHERE id = ?")
+    .bind(name, user.id)
+    .run();
+  return json({ user: publicUser({ ...user, lichess_username: name }) });
+};
+
+const putSummary = async (env: ApiEnv, request: Request, gameId: string) => {
+  const { user } = await requireUser(env, request);
+  const raw = await request.text();
+  if (raw.length > MAX_SUMMARY_BYTES) throw new HttpError(413, "too_large");
+  try {
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) throw new Error();
+  } catch {
+    throw new HttpError(400, "invalid_json");
+  }
+  const result = await env.DB.prepare(
+    "UPDATE analyses SET summary = ? WHERE user_id = ? AND game_id = ?"
+  )
+    .bind(raw, user.id, gameId)
+    .run();
+  const changes = (result as { meta?: { changes?: number } }).meta?.changes;
+  if (changes === 0) throw new HttpError(404, "not_found");
+  return json({ ok: true });
+};
+
+/** Alle Analysen des Nutzers in Kurzform (ohne Engine-Daten) – fürs Profil. */
+const listStats = async (env: ApiEnv, request: Request) => {
+  const { user } = await requireUser(env, request);
+  const { results } = await env.DB.prepare(
+    `SELECT game_id, accuracy_white, accuracy_black, summary, created_at FROM analyses
+     WHERE user_id = ? ORDER BY created_at DESC LIMIT 2000`
+  )
+    .bind(user.id)
+    .all<{
+      game_id: string;
+      accuracy_white: number | null;
+      accuracy_black: number | null;
+      summary: string | null;
+      created_at: number;
+    }>();
+  return json({
+    analyses: results.map((r) => {
+      let summary: unknown = null;
+      try {
+        summary = r.summary ? JSON.parse(r.summary) : null;
+      } catch {
+        summary = null;
+      }
+      return {
+        gameId: r.game_id,
+        accuracyWhite: r.accuracy_white,
+        accuracyBlack: r.accuracy_black,
+        analyzedAt: r.created_at,
+        summary,
+      };
+    }),
+  });
+};
+
 const deleteAccount = async (env: ApiEnv, request: Request) => {
   const { user } = await requireUser(env, request);
   await env.DB.batch([
@@ -340,8 +412,16 @@ export const handleApi = async (request: Request, env: ApiEnv): Promise<Response
     }
     if (path === "/api/me" && method === "DELETE") return await deleteAccount(env, request);
     if (path === "/api/me/chesscom" && method === "PUT") return await setChesscom(env, request);
+    if (path === "/api/me/lichess" && method === "PUT") return await setLichess(env, request);
+    if (path === "/api/stats" && method === "GET") return await listStats(env, request);
 
     if (path === "/api/analyses" && method === "GET") return await listAnalyses(env, request, url);
+    const summaryMatch = path.match(/^\/api\/analyses\/([^/]+)\/summary$/);
+    if (summaryMatch && method === "PUT") {
+      const gameId = decodeURIComponent(summaryMatch[1]);
+      if (!GAME_ID_RE.test(gameId)) throw new HttpError(400, "invalid_game_id");
+      return await putSummary(env, request, gameId);
+    }
     const match = path.match(/^\/api\/analyses\/([^/]+)$/);
     if (match) {
       const gameId = decodeURIComponent(match[1]);

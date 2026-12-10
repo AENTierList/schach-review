@@ -1,5 +1,6 @@
 import { api, errorText } from "@/lib/api";
 import {
+  ccModeStats,
   chesscomApi,
   chesscomErrorText,
   ChessComPlayer,
@@ -152,7 +153,8 @@ export default function ChesscomLinker({
                   {m.label}
                 </Typography>
                 <Typography fontWeight={700}>
-                  {found.stats[m.key]?.last?.rating ?? "–"}
+                  {ccModeStats(found.stats, m.key.replace("chess_", ""))?.last
+                    ?.rating ?? "–"}
                 </Typography>
               </Box>
             ))}

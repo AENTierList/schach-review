@@ -1,9 +1,12 @@
 import { useEngine } from "@/hooks/useEngine";
 import {
   loadAnalysis,
+  OpenGamePayload,
   readStashedGame,
   saveAnalysis,
+  saveStatSummary,
 } from "@/lib/analysisStore";
+import { toStatSummary } from "@/lib/review/statSummary";
 import { getEvaluateGameParams, getGameFromPgn } from "@/lib/chess";
 import {
   EngineDownloadProgress,
@@ -28,6 +31,8 @@ export interface ReviewGame {
   id: string;
   pgn: string;
   userColor: Color;
+  source: "chesscom" | "lichess";
+  meta: OpenGamePayload;
 }
 
 /**
@@ -57,6 +62,8 @@ export const useGameReview = (gameId: string | undefined) => {
           id: gameId,
           pgn: stashed.pgn,
           userColor: stashed.userColor === "white" ? "w" : "b",
+          source: stashed.source ?? "chesscom",
+          meta: stashed,
         }
       : null;
   }, [gameId]);
@@ -76,14 +83,20 @@ export const useGameReview = (gameId: string | undefined) => {
       if (cancelled) return;
       if (saved) {
         try {
-          setReview(
-            buildReview({
-              pgn: game.pgn,
-              gameEval: saved,
-              userColor: game.userColor,
-            })
-          );
+          const built = buildReview({
+            pgn: game.pgn,
+            gameEval: saved,
+            userColor: game.userColor,
+          });
+          setReview(built);
           setStage("ready");
+          // Zusammenfassung mit aktueller Bewertungslogik auffrischen
+          const summary = toStatSummary(built, game.meta);
+          if (summary) {
+            saveStatSummary(game.id, summary).then(() =>
+              queryClient.invalidateQueries({ queryKey: ["stats"] })
+            );
+          }
           return;
         } catch {
           // gespeicherte Analyse passt nicht (z. B. alte Version) → neu analysieren
@@ -95,7 +108,7 @@ export const useGameReview = (gameId: string | undefined) => {
     return () => {
       cancelled = true;
     };
-  }, [gameId, game]);
+  }, [gameId, game, queryClient]);
 
   // 2. Engine nur laden, wenn wirklich analysiert werden muss
   const engine = useEngine(needsEngine ? engineName : undefined);
@@ -124,12 +137,20 @@ export const useGameReview = (gameId: string | undefined) => {
       })
       .then(async (gameEval) => {
         setProgress(100);
-        await saveAnalysis(game.id, gameEval);
+        const { remote } = await saveAnalysis(game.id, gameEval);
         queryClient.invalidateQueries({ queryKey: ["summaries"] });
-        setReview(
-          buildReview({ pgn: game.pgn, gameEval, userColor: game.userColor })
-        );
+        const built = buildReview({
+          pgn: game.pgn,
+          gameEval,
+          userColor: game.userColor,
+        });
+        setReview(built);
         setStage("ready");
+        const summary = toStatSummary(built, game.meta);
+        remote.then(async (ok) => {
+          if (ok && summary) await saveStatSummary(game.id, summary);
+          queryClient.invalidateQueries({ queryKey: ["stats"] });
+        });
       })
       .catch((err) => {
         console.error(err);

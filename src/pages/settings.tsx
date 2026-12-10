@@ -5,6 +5,7 @@ import { api, errorText } from "@/lib/api";
 import { clearLocalAnalyses } from "@/lib/analysisStore";
 import { COLORS } from "@/sections/appShell/theme";
 import ChesscomLinker from "@/sections/auth/chesscomLinker";
+import LichessLinker from "@/sections/auth/lichessLinker";
 import EngineSettingsDialog from "@/sections/engineSettings/engineSettingsDialog";
 import {
   Alert,
@@ -93,6 +94,7 @@ export default function SettingsPage() {
   const queryClient = useQueryClient();
   const { user, setUser } = useAuth();
   const [editChesscom, setEditChesscom] = useState(false);
+  const [editLichess, setEditLichess] = useState(false);
   const [engineOpen, setEngineOpen] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -148,6 +150,30 @@ export default function SettingsPage() {
                 setEditChesscom(false);
                 queryClient.removeQueries({
                   predicate: (q) => String(q.queryKey[0]).startsWith("cc-"),
+                });
+              }}
+            />
+          </Box>
+        )}
+        <Row
+          icon="mdi:chess-knight"
+          label="Lichess"
+          value={user?.lichessUsername ?? "hinzufügen"}
+          onClick={() => setEditLichess((v) => !v)}
+        />
+        {editLichess && (
+          <Box p={2} borderTop={`1px solid ${COLORS.border}`}>
+            <Typography variant="body2" color="text.secondary" mb={2}>
+              Deine Lichess-Partien erscheinen dann zusätzlich in der
+              Partieliste. Oben auf der Startseite kannst du zwischen den
+              Wertungen umschalten.
+            </Typography>
+            <LichessLinker
+              initialUsername={user?.lichessUsername ?? ""}
+              onDone={() => {
+                setEditLichess(false);
+                queryClient.removeQueries({
+                  predicate: (q) => String(q.queryKey[0]).startsWith("li-"),
                 });
               }}
             />

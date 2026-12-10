@@ -4,7 +4,7 @@
  */
 import { openDB, DBSchema, IDBPDatabase } from "idb";
 import { GameEval } from "@/types/eval";
-import { api, AnalysisSummary } from "./api";
+import { api, AnalysisSummary, GameStatSummary } from "./api";
 
 interface StoreSchema extends DBSchema {
   analyses: { key: string; value: { gameId: string; eval: GameEval } };
@@ -45,15 +45,28 @@ export const loadAnalysis = async (
   }
 };
 
-/** Analyse speichern: lokal sofort, im Konto im Hintergrund. */
-export const saveAnalysis = async (gameId: string, gameEval: GameEval) => {
+/**
+ * Analyse speichern: lokal sofort, im Konto im Hintergrund.
+ * `remote` meldet, ob das Konto die Analyse hat (danach kann die Zusammenfassung folgen).
+ */
+export const saveAnalysis = async (
+  gameId: string,
+  gameEval: GameEval
+): Promise<{ remote: Promise<boolean> }> => {
   await (await db()).put("analyses", { gameId, eval: gameEval });
-  api
+  const remote = api
     .putAnalysis(gameId, gameEval)
-    .catch((error) =>
-      console.warn("Analyse konnte nicht ins Konto übertragen werden", error)
-    );
+    .then(() => true)
+    .catch((error) => {
+      console.warn("Analyse konnte nicht ins Konto übertragen werden", error);
+      return false;
+    });
+  return { remote };
 };
+
+/** Kurz-Zusammenfassung fürs Profil ablegen (Fehler sind egal – beim nächsten Öffnen erneut). */
+export const saveStatSummary = (gameId: string, summary: GameStatSummary) =>
+  api.putSummary(gameId, summary).catch(() => undefined);
 
 /** Accuracy-Zusammenfassungen für die Partieliste (lokal + Konto). */
 export const loadSummaries = async (
@@ -86,6 +99,10 @@ export interface OpenGamePayload {
   id: string;
   pgn: string;
   userColor: "white" | "black";
+  source?: "chesscom" | "lichess";
+  timeClass?: string;
+  endTime?: number;
+  outcome?: "win" | "loss" | "draw";
 }
 
 export const stashGameForAnalysis = (payload: OpenGamePayload) => {

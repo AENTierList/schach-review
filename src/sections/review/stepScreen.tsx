@@ -13,6 +13,7 @@ import EvalBar from "./evalBar";
 import EvalGraph from "./evalGraph";
 import {
   MoveEffect,
+  nextEffectVariant,
   playClassificationSound,
   shakeSx,
   vibrateFor,
@@ -54,6 +55,7 @@ export default function StepScreen({
   const [ply, setPly] = useState(0);
   const [effectKey, setEffectKey] = useState(0);
   const [showEffect, setShowEffect] = useState(false);
+  const [variant, setVariant] = useState(0);
   const [bestLine, setBestLine] = useState<{ step: number } | null>(null);
   const [sound, setSound] = useState(true);
   const [orientation, setOrientation] = useState<"white" | "black">(
@@ -81,16 +83,24 @@ export default function StepScreen({
       setPly(next);
       const m = next > 0 ? moves[next - 1] : undefined;
       if (!m) return;
+      const v =
+        withEffect && m.classification === C.Brilliant
+          ? nextEffectVariant("brilliant")
+          : withEffect && m.classification === C.Blunder
+            ? nextEffectVariant("blunder")
+            : 0;
       if (sound) {
         playSoundFromMove({ captured: m.captured } as never);
         if (withEffect)
           playClassificationSound(
             m.classification,
-            m.isMate && m.color === userColor
+            m.isMate && m.color === userColor,
+            v
           );
       }
       if (withEffect) {
         vibrateFor(m.classification);
+        setVariant(v);
         setEffectKey((k) => k + 1);
         setShowEffect(true);
       } else {
@@ -307,7 +317,11 @@ export default function StepScreen({
         />
         <Box
           key={showEffect ? `shake-${effectKey}` : "still"}
-          sx={showEffect ? shakeSx(classification, reducedMotion) : undefined}
+          sx={
+            showEffect
+              ? shakeSx(classification, reducedMotion, variant)
+              : undefined
+          }
         >
           <ReviewBoard
             fen={fen}
@@ -324,6 +338,7 @@ export default function StepScreen({
                   classification={move.classification}
                   isMate={move.isMate}
                   mateByUser={move.color === userColor}
+                  variant={variant}
                   x={center.x}
                   y={center.y}
                   squareSize={center.size}

@@ -1,7 +1,8 @@
 /** Umwandlung der chess.com-Partien in das Format der Partieliste + Statistiken. */
 import { ChessComRawGame } from "./api";
 
-export type TimeClass = "bullet" | "blitz" | "rapid" | "daily";
+export type TimeClass = "bullet" | "blitz" | "rapid" | "classical" | "daily";
+export type GameSource = "chesscom" | "lichess";
 export type Outcome = "win" | "loss" | "draw";
 
 export interface GamePlayer {
@@ -11,6 +12,7 @@ export interface GamePlayer {
 
 export interface GameSummary {
   id: string;
+  source: GameSource;
   url: string;
   pgn: string;
   fen?: string;
@@ -99,6 +101,7 @@ export const toGameSummary = (
 
   return {
     id: raw.uuid || raw.url.split("/").pop() || String(raw.end_time),
+    source: "chesscom",
     url: raw.url,
     pgn: raw.pgn,
     fen: raw.fen,
