@@ -252,7 +252,7 @@ export default function StepScreen({
       setRootTop(Math.round(el.getBoundingClientRect().top + window.scrollY));
   }, [viewportHeight]);
   const rootHeight = Math.max(480, viewportHeight - rootTop - safeBottom);
-  const COMMENT_MIN = 128;
+  const COMMENT_MIN = 90;
   const boardWidth = Math.max(
     200,
     Math.min(
@@ -270,7 +270,7 @@ export default function StepScreen({
     if (!card || !inner) return;
     let z = 1;
     inner.style.setProperty("zoom", "1");
-    while (card.scrollHeight > card.clientHeight + 1 && z > 0.72) {
+    while (card.scrollHeight > card.clientHeight + 1 && z > 0.6) {
       z = Math.round((z - 0.04) * 100) / 100;
       inner.style.setProperty("zoom", String(z));
     }
@@ -501,7 +501,7 @@ export default function StepScreen({
         sx={{
           mt: 0.25,
           px: 1.25,
-          py: 1,
+          py: 0.75,
           borderRadius: 2,
           backgroundColor: COLORS.surface,
           borderLeft: `4px solid ${coachColor}`,
