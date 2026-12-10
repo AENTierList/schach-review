@@ -1,94 +1,61 @@
-import {
-  ceilsNumber,
-  getHarmonicMean,
-  getStandardDeviation,
-  getWeightedMean,
-} from "@/lib/math";
-import { Accuracy, PositionEval } from "@/types/eval";
-import { getPositionWinPercentage } from "./winPercentage";
+/**
+ * Genauigkeit nach WintrChess (GPL-3.0, github.com/WintrCat/wintrchess), einem
+ * an chess.com kalibrierten Nachbau:
+ *
+ *   Erwartete Punkte  EP = 1 / (1 + e^(−0,0035 · cp))   (Matt: 1 bzw. 0)
+ *   Verlust           max(0, EP vor dem Zug − EP nach dem Zug)  (Sicht des Ziehenden)
+ *   Zug-Genauigkeit   103,16 · e^(−4 · Verlust) − 3,17   (auf 0–100 begrenzt)
+ *   Spieler           Mittelwert aller eigenen Züge
+ */
+import { Accuracy, LineEval, PositionEval } from "@/types/eval";
 
-export const computeAccuracy = (positions: PositionEval[]): Accuracy => {
-  const positionsWinPercentage = positions.map(getPositionWinPercentage);
+const CP_GRADIENT = 0.0035;
 
-  const weights = getAccuracyWeights(positionsWinPercentage);
-
-  const movesAccuracy = getMovesAccuracy(positionsWinPercentage);
-
-  const whiteAccuracy = getPlayerAccuracy(movesAccuracy, weights, "white");
-  const blackAccuracy = getPlayerAccuracy(movesAccuracy, weights, "black");
-
-  return {
-    white: whiteAccuracy,
-    black: blackAccuracy,
-  };
-};
-
-const getPlayerAccuracy = (
-  movesAccuracy: number[],
-  weights: number[],
-  player: "white" | "black"
+/** Erwartete Punkte für Weiß (0–1) aus der besten Linie einer Stellung */
+export const expectedPointsWhite = (
+  line: LineEval | undefined,
+  /** wer gerade gezogen hat – entscheidet bei „Matt 0“ (Stellung ist matt) */
+  lastMover: "w" | "b"
 ): number => {
-  const remainder = player === "white" ? 0 : 1;
-  const playerAccuracies = movesAccuracy.filter(
-    (_, index) => index % 2 === remainder
-  );
-  const playerWeights = weights.filter((_, index) => index % 2 === remainder);
-
-  const weightedMean = getWeightedMean(playerAccuracies, playerWeights);
-  const harmonicMean = getHarmonicMean(
-    playerAccuracies.map((a) => Math.max(a, 10))
-  );
-
-  return (weightedMean + harmonicMean) / 2;
-};
-
-const getAccuracyWeights = (movesWinPercentage: number[]): number[] => {
-  const windowSize = ceilsNumber(
-    Math.ceil(movesWinPercentage.length / 10),
-    2,
-    8
-  );
-
-  const windows: number[][] = [];
-  const halfWindowSize = Math.round(windowSize / 2);
-
-  for (let i = 1; i < movesWinPercentage.length; i++) {
-    const startIdx = i - halfWindowSize;
-    const endIdx = i + halfWindowSize;
-
-    if (startIdx < 0) {
-      windows.push(movesWinPercentage.slice(0, windowSize));
-      continue;
-    }
-
-    if (endIdx > movesWinPercentage.length) {
-      windows.push(movesWinPercentage.slice(-windowSize));
-      continue;
-    }
-
-    windows.push(movesWinPercentage.slice(startIdx, endIdx));
+  if (!line) return 0.5;
+  if (line.mate !== undefined) {
+    if (line.mate === 0) return lastMover === "w" ? 1 : 0;
+    return line.mate > 0 ? 1 : 0;
   }
-
-  const weights = windows.map((window) => {
-    const std = getStandardDeviation(window);
-    return ceilsNumber(std, 0.5, 12);
-  });
-
-  return weights;
+  return 1 / (1 + Math.exp(-CP_GRADIENT * (line.cp ?? 0)));
 };
 
-const getMovesAccuracy = (movesWinPercentage: number[]): number[] =>
-  movesWinPercentage.slice(1).map((winPercent, index) => {
-    const lastWinPercent = movesWinPercentage[index];
-    const isWhiteMove = index % 2 === 0;
-    const winDiff = isWhiteMove
-      ? Math.max(0, lastWinPercent - winPercent)
-      : Math.max(0, winPercent - lastWinPercent);
+/** Genauigkeit eines Zugs (0–100) aus dem Verlust an erwarteten Punkten (0–1) */
+export const accuracyFromPointLoss = (pointLoss: number): number =>
+  Math.min(100, Math.max(0, 103.16 * Math.exp(-4 * pointLoss) - 3.17));
 
-    // Source: https://github.com/lichess-org/lila/blob/a320a93b68dabee862b8093b1b2acdfe132b9966/modules/analyse/src/main/AccuracyPercent.scala#L44
-    const rawAccuracy =
-      103.1668100711649 * Math.exp(-0.04354415386753951 * winDiff) -
-      3.166924740191411;
-
-    return Math.min(100, Math.max(0, rawAccuracy + 1));
+/**
+ * Genauigkeit jedes Zugs: Eintrag i gehört zum Zug von Stellung i zu i + 1.
+ * Weiß zieht bei geradem i, sofern die Partie mit Weiß am Zug beginnt.
+ */
+export const getMovesAccuracy = (
+  positions: PositionEval[],
+  firstMover: "w" | "b" = "w"
+): number[] =>
+  positions.slice(1).map((after, i) => {
+    const mover = i % 2 === 0 ? firstMover : firstMover === "w" ? "b" : "w";
+    const before = positions[i];
+    const prevMover = mover === "w" ? "b" : "w";
+    const epBefore = expectedPointsWhite(before.lines[0], prevMover);
+    const epAfter = expectedPointsWhite(after.lines[0], mover);
+    const loss = Math.max(0, (epBefore - epAfter) * (mover === "w" ? 1 : -1));
+    return accuracyFromPointLoss(loss);
   });
+
+const mean = (xs: number[]) =>
+  xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0;
+
+export const computeAccuracy = (
+  positions: PositionEval[],
+  firstMover: "w" | "b" = "w"
+): Accuracy => {
+  const acc = getMovesAccuracy(positions, firstMover);
+  const own = (c: "w" | "b") =>
+    acc.filter((_, i) => (i % 2 === 0) === (c === firstMover));
+  return { white: mean(own("w")), black: mean(own("b")) };
+};

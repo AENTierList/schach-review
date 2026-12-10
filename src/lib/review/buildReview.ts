@@ -1,6 +1,10 @@
 import { getMovesClassification } from "@/lib/engine/helpers/moveClassification";
 import { getSacrifice } from "@/lib/engine/helpers/pieceSafety";
 import {
+  computeAccuracy,
+  getMovesAccuracy,
+} from "@/lib/engine/helpers/accuracy";
+import {
   getLineWinPercentage,
   getPositionWinPercentage,
 } from "@/lib/engine/helpers/winPercentage";
@@ -30,15 +34,6 @@ const evalLabel = (e: { cp?: number; mate?: number }): string => {
   const cp = e.cp ?? 0;
   const v = cp / 100;
   return `${v > 0 ? "+" : v < 0 ? "-" : ""}${Math.abs(v).toFixed(Math.abs(v) >= 10 ? 0 : 1)}`;
-};
-
-/** Genauigkeit eines Zugs nach Lichess aus dem Verlust an Gewinnchance (Sicht des Ziehenden). */
-const moveAccuracy = (winBeforeMover: number, winAfterMover: number) => {
-  const loss = Math.max(0, winBeforeMover - winAfterMover);
-  return Math.max(
-    0,
-    Math.min(100, 103.1668 * Math.exp(-0.04354 * loss) - 3.1669)
-  );
 };
 
 const mean = (xs: number[]) =>
@@ -94,6 +89,12 @@ export const buildReview = ({
     : gameEval.positions;
 
   const winCurve = positions.map((p) => getPositionWinPercentage(p));
+  // Genauigkeit immer mit der aktuellen Formel (WintrChess) neu berechnen
+  const firstMover = history[0]?.color ?? "w";
+  const plyAccuracy = getMovesAccuracy(gameEval.positions, firstMover);
+  const accuracy = history.length
+    ? computeAccuracy(gameEval.positions, firstMover)
+    : gameEval.accuracy;
   const names: Record<Color, string> = {
     w: headers.White || "Weiß",
     b: headers.Black || "Schwarz",
@@ -155,10 +156,7 @@ export const buildReview = ({
       bestLineUci,
       isBestPlayed: !!bestUci && bestUci === uci,
       opening: after.opening,
-      moveAccuracy: moveAccuracy(
-        toMover(winCurve[i]),
-        toMover(winCurve[i + 1])
-      ),
+      moveAccuracy: plyAccuracy[i],
       goodUcis: goodUcis.length ? goodUcis : bestUci ? [bestUci] : [],
       sacrifice: sacrificeOf(cls, m.before, uci),
       motifs: detectMotifs(m.before, uci),
@@ -226,10 +224,8 @@ export const buildReview = ({
     b: { opening: [], middlegame: [], endgame: [] },
   };
   for (const m of moves) {
-    const toMover = (w: number) => (m.color === "w" ? w : 100 - w);
-    phaseAcc[m.color][phaseOf(m.ply)].push(
-      moveAccuracy(toMover(m.winBefore), toMover(m.winAfter))
-    );
+    if (m.moveAccuracy != null)
+      phaseAcc[m.color][phaseOf(m.ply)].push(m.moveAccuracy);
   }
   const phases = (c: Color): PhaseAccuracy => ({
     opening: mean(phaseAcc[c].opening),
@@ -251,7 +247,7 @@ export const buildReview = ({
     white: {
       name: names.w,
       rating: rating(headers.WhiteElo),
-      accuracy: gameEval.accuracy.white,
+      accuracy: accuracy.white,
       estimatedElo: gameEval.estimatedElo?.white,
       counts: counts.w,
       phases: phases("w"),
@@ -260,7 +256,7 @@ export const buildReview = ({
     black: {
       name: names.b,
       rating: rating(headers.BlackElo),
-      accuracy: gameEval.accuracy.black,
+      accuracy: accuracy.black,
       estimatedElo: gameEval.estimatedElo?.black,
       counts: counts.b,
       phases: phases("b"),

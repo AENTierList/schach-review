@@ -4,6 +4,7 @@
  */
 import { openDB, DBSchema, IDBPDatabase } from "idb";
 import { GameEval } from "@/types/eval";
+import { computeAccuracy } from "./engine/helpers/accuracy";
 import { api, AnalysisSummary, GameStatSummary } from "./api";
 
 interface StoreSchema extends DBSchema {
@@ -22,11 +23,16 @@ const db = () => {
   return dbPromise;
 };
 
-const summaryOf = (gameId: string, e: GameEval): AnalysisSummary => ({
-  gameId,
-  accuracyWhite: e.accuracy?.white ?? null,
-  accuracyBlack: e.accuracy?.black ?? null,
-});
+const summaryOf = (gameId: string, e: GameEval): AnalysisSummary => {
+  // mit der aktuellen Formel neu rechnen (auch für ältere Analysen)
+  const acc =
+    e.positions?.length > 1 ? computeAccuracy(e.positions) : e.accuracy;
+  return {
+    gameId,
+    accuracyWhite: acc?.white ?? null,
+    accuracyBlack: acc?.black ?? null,
+  };
+};
 
 /** Analyse laden: erst lokal, dann aus dem Konto (und lokal ablegen). */
 export const loadAnalysis = async (
