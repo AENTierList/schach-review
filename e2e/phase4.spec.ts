@@ -54,6 +54,15 @@ test("Review: Zeit-Auswertung, Spielstärke, Bilanz, Motive, Export, Erkunden", 
   await time.getByText(/bei 16\. Db8\+/).click();
   await expect(page.getByText(/Db8\+ ist/)).toBeVisible();
   await expect(page.getByText("41 s").first()).toBeVisible();
+  // Uhren neben den Namen; Kommentar inkl. Tags passt ohne Scrollen
+  await expect(page.getByTestId("clock-w")).toBeVisible();
+  await expect(page.getByTestId("clock-b")).toBeVisible();
+  await expect(page.getByTestId("clock-w")).toHaveText(/^\d+:\d\d/);
+  const card = page.getByTestId("coach-card");
+  const fits = await card.evaluate(
+    (el) => el.scrollHeight <= el.clientHeight + 1
+  );
+  expect(fits).toBe(true);
   await page.screenshot({ path: shot("zug-zeit", info.project.name) });
 
   // Erkunden

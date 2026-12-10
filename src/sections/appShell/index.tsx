@@ -83,7 +83,8 @@ export default function AppShell({ children }: PropsWithChildren) {
       <CssBaseline />
       <GlobalStyles
         styles={{
-          ":root": cssVars(mode),
+          ":root": { ...cssVars(mode), "--top-extra": "0px" },
+          ":root.ios-standalone": { "--top-extra": "14px" },
           html: { backgroundColor: COLORS.bg },
           body: {
             backgroundColor: COLORS.bg,
@@ -117,7 +118,7 @@ export default function AppShell({ children }: PropsWithChildren) {
           maxWidth: 480,
           mx: "auto",
           backgroundColor: COLORS.bg,
-          pt: "env(safe-area-inset-top)",
+          pt: "calc(env(safe-area-inset-top) + var(--top-extra, 0px))",
           pb: showNav
             ? `calc(${BOTTOM_NAV_HEIGHT}px + env(safe-area-inset-bottom))`
             : "env(safe-area-inset-bottom)",
@@ -154,7 +155,7 @@ export default function AppShell({ children }: PropsWithChildren) {
           top: 0,
           left: 0,
           right: 0,
-          height: "env(safe-area-inset-top)",
+          height: "calc(env(safe-area-inset-top) + var(--top-extra, 0px))",
           backgroundColor: mode === "light" ? "#2b2a27" : COLORS.bg,
           zIndex: 1400,
           pointerEvents: "none",

@@ -28,6 +28,10 @@ export const usePwa = () => {
   const [, setUpdate] = useAtom(updateReadyAtom);
 
   useEffect(() => {
+    // iOS-Home-Bildschirm-App: iOS legt einen Unschärfe-Streifen unter die Statusleiste
+    // (WebKit-Bug 301994) – dort einen etwas höheren, einfarbigen Bereich reservieren.
+    if (isIos() && isStandalone())
+      document.documentElement.classList.add("ios-standalone");
     setOffline(!navigator.onLine);
     const on = () => setOffline(false);
     const off = () => setOffline(true);

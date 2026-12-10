@@ -222,7 +222,7 @@ export default function ExploreDialog({
     >
       <Box
         px={1.5}
-        pt="calc(env(safe-area-inset-top) + 8px)"
+        pt="calc(env(safe-area-inset-top) + var(--top-extra, 0px) + 8px)"
         pb="calc(env(safe-area-inset-bottom) + 12px)"
         display="flex"
         flexDirection="column"

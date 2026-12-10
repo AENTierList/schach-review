@@ -241,7 +241,7 @@ export default function StepScreen({
       setRootTop(Math.round(el.getBoundingClientRect().top + window.scrollY));
   }, [viewportHeight]);
   const rootHeight = Math.max(480, viewportHeight - rootTop - safeBottom);
-  const COMMENT_MIN = 96;
+  const COMMENT_MIN = 128;
   const boardWidth = Math.max(
     200,
     Math.min(
@@ -249,6 +249,33 @@ export default function StepScreen({
       rootHeight - topStripH - bottomStripH - bottomAreaH - COMMENT_MIN - 12
     )
   );
+
+  // Kommentar passt immer ohne Scrollen: bei Überlänge Schrift stufenweise verkleinern
+  const coachRef = useRef<HTMLDivElement>(null);
+  const coachInnerRef = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const card = coachRef.current;
+    const inner = coachInnerRef.current;
+    if (!card || !inner) return;
+    let z = 1;
+    inner.style.setProperty("zoom", "1");
+    while (card.scrollHeight > card.clientHeight + 1 && z > 0.72) {
+      z = Math.round((z - 0.04) * 100) / 100;
+      inner.style.setProperty("zoom", String(z));
+    }
+  });
+
+  // Uhren: Restzeit nach dem letzten eigenen Zug bis zum aktuellen Halbzug
+  const clockFor = (c: "w" | "b") => {
+    if (!review.clock) return undefined;
+    let seconds = review.clock.base;
+    for (const m of moves) {
+      if (m.ply > ply) break;
+      if (m.color === c && m.clockAfter !== undefined) seconds = m.clockAfter;
+    }
+    const toMove = ply % 2 === 0 ? "w" : "b";
+    return { seconds, active: toMove === c && ply < moves.length };
+  };
 
   // Eröffnung bis zum aktuellen Zug (am Start: die der ganzen Partie)
   let currentOpening: string | null =
@@ -388,36 +415,7 @@ export default function StepScreen({
           color={top}
           avatar={avatars[top]}
           isUser={top === userColor}
-          right={
-            <Box display="flex">
-              <IconButton
-                size="small"
-                aria-label={sound ? "Ton aus" : "Ton an"}
-                onClick={toggleSound}
-              >
-                <Icon
-                  icon={sound ? "mdi:volume-high" : "mdi:volume-off"}
-                  width={20}
-                />
-              </IconButton>
-              <IconButton
-                size="small"
-                aria-label="Stellung erkunden"
-                onClick={() => setExplore("explore")}
-              >
-                <Icon icon="mdi:compass-outline" width={20} />
-              </IconButton>
-              <IconButton
-                size="small"
-                aria-label="Brett drehen"
-                onClick={() =>
-                  setOrientation((o) => (o === "white" ? "black" : "white"))
-                }
-              >
-                <Icon icon="mdi:rotate-3d-variant" width={20} />
-              </IconButton>
-            </Box>
-          }
+          clock={clockFor(top)}
         />
       </Box>
 
@@ -482,6 +480,7 @@ export default function StepScreen({
           color={bottom}
           avatar={avatars[bottom]}
           isUser={bottom === userColor}
+          clock={clockFor(bottom)}
         />
       </Box>
 
@@ -489,9 +488,10 @@ export default function StepScreen({
       <Box
         key={bestLine ? "best" : ply}
         sx={{
-          mt: 0.5,
-          p: 1.5,
-          borderRadius: 2.5,
+          mt: 0.25,
+          px: 1.25,
+          py: 1,
+          borderRadius: 2,
           backgroundColor: COLORS.surface,
           borderLeft: `4px solid ${coachColor}`,
           flex: "1 1 0",
@@ -506,208 +506,244 @@ export default function StepScreen({
           },
         }}
         aria-live="polite"
+        data-testid="coach-card"
+        ref={coachRef}
       >
-        {bestLine && move ? (
-          <>
-            <Box display="flex" alignItems="center" gap={1}>
-              <Box
-                component="img"
-                src="/icons/classification/best.png"
-                alt=""
-                width={30}
-                height={30}
-              />
-              <Typography
-                fontWeight={800}
-                color={CLASSIFICATION_COLORS[C.Best]}
-                fontSize={17}
-              >
-                Beste Fortsetzung
-              </Typography>
-            </Box>
-            <Typography mt={1} fontSize={15} lineHeight={1.5}>
-              {bestLineSan.map((san, i) => (
-                <Box
-                  component="span"
-                  key={i}
-                  sx={{
-                    mr: 0.75,
-                    fontWeight: i < bestLine.step ? 800 : 400,
-                    color:
-                      i < bestLine.step ? "text.primary" : "text.secondary",
-                    transition: "color .3s",
-                  }}
-                >
-                  {toGermanSan(san)}
-                </Box>
-              ))}
-            </Typography>
-            <Typography mt={0.5} fontSize={13} color="text.secondary">
-              Statt {move.sanDe} – so hätte die Engine weitergespielt.
-            </Typography>
-          </>
-        ) : move ? (
-          <>
-            <Box display="flex" alignItems="center" gap={1}>
-              {move.classification && (
+        <Box ref={coachInnerRef}>
+          {bestLine && move ? (
+            <>
+              <Box display="flex" alignItems="center" gap={1}>
                 <Box
                   component="img"
-                  src={`/icons/classification/${move.classification}.png`}
+                  src="/icons/classification/best.png"
                   alt=""
-                  width={30}
-                  height={30}
-                />
-              )}
-              <Typography
-                fontWeight={800}
-                color={coachColor}
-                fontSize={17}
-                flex={1}
-                lineHeight={1.25}
-              >
-                {move.comment.title}
-              </Typography>
-              <Box
-                sx={{
-                  px: 0.9,
-                  py: 0.25,
-                  borderRadius: 1,
-                  fontSize: 13,
-                  fontWeight: 800,
-                  backgroundColor: move.winAfter >= 50 ? "#f2f2f2" : "#1d1c1a",
-                  color: move.winAfter >= 50 ? "#262421" : "#f2f2f2",
-                  border: `1px solid ${COLORS.border}`,
-                  flexShrink: 0,
-                }}
-              >
-                {move.evalLabel}
-              </Box>
-            </Box>
-            <Typography mt={1} fontSize={15} lineHeight={1.5}>
-              {move.comment.text}
-            </Typography>
-            {move.timeNote && (
-              <Box
-                mt={0.75}
-                display="flex"
-                gap={0.75}
-                alignItems="flex-start"
-                data-testid="time-note"
-              >
-                <Icon
-                  icon="mdi:timer-outline"
-                  width={17}
-                  color={COLORS.textMuted}
-                  style={{ marginTop: 2, flexShrink: 0 }}
+                  width={22}
+                  height={22}
                 />
                 <Typography
-                  fontSize={13.5}
-                  lineHeight={1.45}
-                  color="text.secondary"
+                  fontWeight={800}
+                  color={CLASSIFICATION_COLORS[C.Best]}
+                  fontSize={15}
                 >
-                  {move.timeNote}
+                  Beste Fortsetzung
                 </Typography>
               </Box>
-            )}
-            {(move.motifs.length > 0 ||
-              move.missedMotifs.length > 0 ||
-              move.timeSpent !== undefined ||
-              canRetry) && (
-              <Box
-                mt={1}
-                display="flex"
-                gap={0.75}
-                flexWrap="wrap"
-                alignItems="center"
-              >
-                {move.motifs
-                  .filter((m) => m !== "mate")
-                  .map((m) => (
-                    <Tag
-                      key={m}
-                      icon="mdi:lightning-bolt"
-                      text={MOTIF_NAME[m]}
-                      color={COLORS.green}
-                    />
-                  ))}
-                {move.missedMotifs
-                  .filter((m) => m !== "mate")
-                  .map((m) => (
-                    <Tag
-                      key={`x${m}`}
-                      icon="mdi:eye-off-outline"
-                      text={`Verpasst: ${MOTIF_NAME[m]}`}
-                      color="#e6912c"
-                    />
-                  ))}
-                {move.timeSpent !== undefined && (
-                  <Tag
-                    icon="mdi:clock-outline"
-                    text={formatSeconds(move.timeSpent)}
-                    color={COLORS.textMuted}
-                  />
-                )}
-                {canRetry && (
-                  <Button
-                    size="small"
-                    variant="outlined"
-                    onClick={() => setExplore("retry")}
-                    startIcon={<Icon icon="mdi:target-arrow" width={16} />}
+              <Typography mt={0.5} fontSize={13} lineHeight={1.38}>
+                {bestLineSan.map((san, i) => (
+                  <Box
+                    component="span"
+                    key={i}
                     sx={{
-                      ml: "auto",
-                      minHeight: 32,
-                      py: 0.25,
-                      borderRadius: 99,
-                      fontSize: 13,
+                      mr: 0.75,
+                      fontWeight: i < bestLine.step ? 800 : 400,
+                      color:
+                        i < bestLine.step ? "text.primary" : "text.secondary",
+                      transition: "color .3s",
                     }}
                   >
-                    Selbst probieren
-                  </Button>
-                )}
-              </Box>
-            )}
-          </>
-        ) : (
-          <>
-            <Box display="flex" alignItems="center" gap={1}>
-              <Box
-                component="img"
-                src="/logo.png"
-                alt=""
-                width={30}
-                height={30}
-              />
-              <Typography fontWeight={800} fontSize={17}>
-                Los geht&apos;s!
+                    {toGermanSan(san)}
+                  </Box>
+                ))}
               </Typography>
-            </Box>
-            <Typography mt={1} fontSize={15} lineHeight={1.5}>
-              Tippe auf <b>Weiter</b> oder wische nach links, um die Partie Zug
-              für Zug durchzugehen. Zu jedem Zug bekommst du eine Bewertung und
-              eine Erklärung.
-            </Typography>
-          </>
-        )}
+              <Typography mt={0.5} fontSize={13} color="text.secondary">
+                Statt {move.sanDe} – so hätte die Engine weitergespielt.
+              </Typography>
+            </>
+          ) : move ? (
+            <>
+              <Box display="flex" alignItems="center" gap={1}>
+                {move.classification && (
+                  <Box
+                    component="img"
+                    src={`/icons/classification/${move.classification}.png`}
+                    alt=""
+                    width={22}
+                    height={22}
+                  />
+                )}
+                <Typography
+                  fontWeight={800}
+                  color={coachColor}
+                  fontSize={15}
+                  flex={1}
+                  lineHeight={1.25}
+                >
+                  {move.comment.title}
+                </Typography>
+                <Box
+                  sx={{
+                    px: 0.9,
+                    py: 0.25,
+                    borderRadius: 1,
+                    fontSize: 12,
+                    fontWeight: 800,
+                    backgroundColor:
+                      move.winAfter >= 50 ? "#f2f2f2" : "#1d1c1a",
+                    color: move.winAfter >= 50 ? "#262421" : "#f2f2f2",
+                    border: `1px solid ${COLORS.border}`,
+                    flexShrink: 0,
+                  }}
+                >
+                  {move.evalLabel}
+                </Box>
+              </Box>
+              {(move.motifs.length > 0 ||
+                move.missedMotifs.length > 0 ||
+                move.timeSpent !== undefined ||
+                canRetry) && (
+                <Box
+                  mt={0.6}
+                  display="flex"
+                  gap={0.5}
+                  flexWrap="wrap"
+                  alignItems="center"
+                >
+                  {move.motifs
+                    .filter((m) => m !== "mate")
+                    .map((m) => (
+                      <Tag
+                        key={m}
+                        icon="mdi:lightning-bolt"
+                        text={MOTIF_NAME[m]}
+                        color={COLORS.green}
+                      />
+                    ))}
+                  {move.missedMotifs
+                    .filter((m) => m !== "mate")
+                    .map((m) => (
+                      <Tag
+                        key={`x${m}`}
+                        icon="mdi:eye-off-outline"
+                        text={`Verpasst: ${MOTIF_NAME[m]}`}
+                        color="#e6912c"
+                      />
+                    ))}
+                  {move.timeSpent !== undefined && !move.timeNote && (
+                    <Tag
+                      icon="mdi:clock-outline"
+                      text={formatSeconds(move.timeSpent)}
+                      color={COLORS.textMuted}
+                    />
+                  )}
+                  {canRetry && (
+                    <Button
+                      size="small"
+                      variant="outlined"
+                      onClick={() => setExplore("retry")}
+                      startIcon={<Icon icon="mdi:target-arrow" width={14} />}
+                      sx={{
+                        ml: "auto",
+                        minHeight: 26,
+                        py: 0,
+                        px: 1,
+                        borderRadius: 99,
+                        fontSize: 12,
+                      }}
+                    >
+                      Selbst probieren
+                    </Button>
+                  )}
+                </Box>
+              )}
+              <Typography mt={0.5} fontSize={13} lineHeight={1.38}>
+                {move.comment.text}
+              </Typography>
+              {move.timeNote && (
+                <Box
+                  mt={0.5}
+                  display="flex"
+                  gap={0.75}
+                  alignItems="flex-start"
+                  data-testid="time-note"
+                >
+                  <Icon
+                    icon="mdi:timer-outline"
+                    width={14}
+                    color={COLORS.textMuted}
+                    style={{ marginTop: 1, flexShrink: 0 }}
+                  />
+                  <Typography
+                    fontSize={12}
+                    lineHeight={1.3}
+                    color="text.secondary"
+                  >
+                    {move.timeNote}
+                  </Typography>
+                </Box>
+              )}
+            </>
+          ) : (
+            <>
+              <Box display="flex" alignItems="center" gap={1}>
+                <Box
+                  component="img"
+                  src="/logo.png"
+                  alt=""
+                  width={22}
+                  height={22}
+                />
+                <Typography fontWeight={800} fontSize={15}>
+                  Los geht&apos;s!
+                </Typography>
+              </Box>
+              <Typography mt={0.5} fontSize={13} lineHeight={1.38}>
+                Tippe auf <b>Weiter</b> oder wische nach links, um die Partie
+                Zug für Zug durchzugehen. Zu jedem Zug bekommst du eine
+                Bewertung und eine Erklärung.
+              </Typography>
+            </>
+          )}
+        </Box>
       </Box>
 
       <Box ref={bottomAreaRef} flexShrink={0} data-testid="review-bottom">
         {/* Eröffnung (klein) */}
-        <Typography
-          data-testid="opening-name"
-          fontSize={12}
-          color="text.secondary"
-          noWrap
-          mt={0.75}
-          sx={{ minHeight: 18 }}
-        >
-          {currentOpening ? `📖 ${currentOpening}` : "\u00a0"}
-        </Typography>
+        <Box display="flex" alignItems="center" mt={0.25} gap={0.5}>
+          <Typography
+            data-testid="opening-name"
+            fontSize={12}
+            color="text.secondary"
+            noWrap
+            flex={1}
+            minWidth={0}
+          >
+            {currentOpening ? `📖 ${currentOpening}` : "\u00a0"}
+          </Typography>
+          <Box display="flex">
+            <IconButton
+              size="small"
+              aria-label={sound ? "Ton aus" : "Ton an"}
+              onClick={toggleSound}
+            >
+              <Icon
+                icon={sound ? "mdi:volume-high" : "mdi:volume-off"}
+                width={18}
+              />
+            </IconButton>
+            <IconButton
+              size="small"
+              aria-label="Stellung erkunden"
+              onClick={() => setExplore("explore")}
+            >
+              <Icon icon="mdi:compass-outline" width={18} />
+            </IconButton>
+            <IconButton
+              size="small"
+              aria-label="Brett drehen"
+              onClick={() =>
+                setOrientation((o) => (o === "white" ? "black" : "white"))
+              }
+            >
+              <Icon icon="mdi:rotate-3d-variant" width={18} />
+            </IconButton>
+          </Box>
+        </Box>
         {/* Bewertungsverlauf */}
         <Box mt={0.5}>
           <EvalGraph
             winCurve={review.winCurve}
             moves={moves}
-            height={48}
+            height={38}
             current={ply}
             onSelect={(p) => goTo(p, p === ply + 1)}
           />
@@ -867,17 +903,17 @@ const Tag = ({
     alignItems="center"
     gap={0.4}
     sx={{
-      px: 0.9,
-      py: 0.3,
+      px: 0.75,
+      py: 0.15,
       borderRadius: 99,
-      fontSize: 12,
+      fontSize: 11,
       fontWeight: 700,
       color,
       border: `1px solid ${color}`,
       lineHeight: 1.2,
     }}
   >
-    <Icon icon={icon} width={13} />
+    <Icon icon={icon} width={12} />
     {text}
   </Box>
 );

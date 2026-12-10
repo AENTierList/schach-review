@@ -9,7 +9,7 @@ export default function OfflineBanner() {
       data-testid="offline-banner"
       sx={{
         position: "fixed",
-        top: "calc(env(safe-area-inset-top) + 8px)",
+        top: "calc(env(safe-area-inset-top) + var(--top-extra, 0px) + 8px)",
         left: "50%",
         transform: "translateX(-50%)",
         zIndex: 1400,
