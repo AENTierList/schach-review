@@ -1,0 +1,33 @@
+import { defineConfig, devices } from "@playwright/test";
+
+// Referenz-Viewports (Smartphone). Die App wird als statischer Export (out/) getestet.
+const PORT = 4173;
+
+export default defineConfig({
+  testDir: "e2e",
+  timeout: 60_000,
+  use: { baseURL: `http://127.0.0.1:${PORT}`, colorScheme: "dark" },
+  projects: [
+    {
+      name: "iphone-390",
+      use: { ...devices["iPhone 14"], viewport: { width: 390, height: 844 } },
+    },
+    {
+      name: "android-360",
+      use: { ...devices["Pixel 7"], viewport: { width: 360, height: 800 } },
+    },
+    {
+      name: "iphone-430",
+      use: {
+        ...devices["iPhone 14 Pro Max"],
+        viewport: { width: 430, height: 932 },
+      },
+    },
+  ],
+  webServer: {
+    command: `npx serve out -l ${PORT} --no-clipboard`,
+    url: `http://127.0.0.1:${PORT}`,
+    reuseExistingServer: true,
+    timeout: 120_000,
+  },
+});

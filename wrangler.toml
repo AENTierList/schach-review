@@ -1,0 +1,4 @@
+# Cloudflare Pages (Git-Integration). Build: `npm run build`, Ausgabe: out/
+name = "schach-review"
+pages_build_output_dir = "out"
+compatibility_date = "2026-12-01"

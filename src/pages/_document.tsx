@@ -1,8 +1,9 @@
 import { Head, Html, Main, NextScript } from "next/document";
+import { APP_DESCRIPTION, APP_NAME, THEME_COLOR } from "@/config/app";
 
 export default function Document() {
   return (
-    <Html lang="en">
+    <Html lang="de">
       <Head>
         <link
           rel="apple-touch-icon"
@@ -22,38 +23,10 @@ export default function Document() {
           sizes="16x16"
           href="/favicon-16x16.png"
         />
-        <meta
-          name="description"
-          content="Analyze your chess games for free on any device with Stockfish!"
-        />
-
-        {/* OG (Social networks) */}
-        <meta property="og:title" content="chesskit.org" />
-        <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="chesskit.org" />
-        <meta property="og:url" content="https://chesskit.org/" />
-        <meta
-          property="og:image"
-          content="https://chesskit.org/social-networks-1200x630.png"
-        />
-        <meta
-          property="og:description"
-          content="Analyze your chess games for free on any device with Stockfish!"
-        />
-
-        {/* Twitter */}
-        <meta name="twitter:title" content="chesskit.org" />
-        <meta name="twitter:domain" content="chesskit.org" />
-        <meta name="twitter:url" content="https://chesskit.org/" />
-        <meta
-          name="twitter:description"
-          content="Analyze your chess games for free on any device with Stockfish!"
-        />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta
-          name="twitter:image"
-          content="https://chesskit.org/social-networks-1200x630.png"
-        />
+        <link rel="manifest" href="/site.webmanifest" />
+        <meta name="theme-color" content={THEME_COLOR} />
+        <meta name="application-name" content={APP_NAME} />
+        <meta name="description" content={APP_DESCRIPTION} />
       </Head>
       <body>
         <Main />

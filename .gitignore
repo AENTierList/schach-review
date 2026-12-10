@@ -21,3 +21,14 @@ tsconfig.tsbuildinfo
 .cdk.staging
 cdk.out
 cdk.context.json
+
+# generierte Engine-Dateien (scripts/prepare-engine.mjs)
+/public/engines/
+
+# Cloudflare / Wrangler
+.wrangler/
+.dev.vars
+
+# Tests
+/test-results/
+/playwright-report/

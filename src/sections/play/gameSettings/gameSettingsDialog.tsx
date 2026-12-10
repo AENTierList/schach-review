@@ -28,10 +28,8 @@ import {
   enginePlayNameAtom,
 } from "../states";
 import { useChessActions } from "@/hooks/useChessActions";
-import { logAnalyticsEvent } from "@/lib/firebase";
 import { useEffect, useState } from "react";
 import { isEngineSupported } from "@/lib/engine/shared";
-import { Stockfish16_1 } from "@/lib/engine/stockfish16_1";
 import { DEFAULT_ENGINE, ENGINE_LABELS, STRONGEST_ENGINE } from "@/constants";
 import { getGameFromPgn } from "@/lib/chess";
 
@@ -93,21 +91,11 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
 
     setIsGameInProgress(true);
     handleClose();
-
-    logAnalyticsEvent("play_game", {
-      engine: engineName,
-      engineElo,
-      playerColor,
-    });
   };
 
   useEffect(() => {
     if (!isEngineSupported(engineName)) {
-      if (Stockfish16_1.isSupported()) {
-        setEngineName(EngineName.Stockfish16_1Lite);
-      } else {
-        setEngineName(EngineName.Stockfish11);
-      }
+      setEngineName(DEFAULT_ENGINE);
     }
   }, [setEngineName, engineName]);
 

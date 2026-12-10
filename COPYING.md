@@ -3,6 +3,8 @@
 Any file in this project that does not state otherwise and is not listed as an
 exception below is part of chesskit.
 
+This project is based on Chesskit (https://github.com/GuillaumeSD/Chesskit).
+
 Chesskit is free software; you can redistribute and/or modify it under the terms
 of the GNU Affero General Public License as published by the Free Software
 Foundation; version 3 of the License.
@@ -14,7 +16,7 @@ See the LICENSE file for a copy of the _GNU Affero General Public License_.
 <!-- prettier-ignore -->
 Files | Author(s) | License
 --- | --- | ---
-public/piece/horsey | cham, michael1241 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+public/piece/eigen | Projektinhaber | vom Projektinhaber bereitgestellt
 public/piece/cburnett | [Colin M.L. Burnett](https://en.wikipedia.org/wiki/User:Cburnett) | [GPLv2+](https://www.gnu.org/licenses/gpl-2.0.txt)
 public/piece/chessnut | [Alexis Luengas](https://github.com/LexLuengas) | [Apache 2.0](https://github.com/LexLuengas/chessnut-pieces/blob/master/LICENSE.txt)
 public/piece/letter | [usolando](https://lichess.org/@/usolando) | AGPLv3+
