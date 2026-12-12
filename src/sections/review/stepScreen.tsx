@@ -24,10 +24,10 @@ import EvalGraph from "./evalGraph";
 import { useElementHeight } from "./useElementHeight";
 import {
   MoveEffect,
-  nextEffectVariant,
   playClassificationSound,
   shakeSx,
-  specialBrilliantVariant,
+  pickEffectVariant,
+  SOUND_KEY,
   vibrateFor,
 } from "./effects";
 import PlayerStrip from "./playerStrip";
@@ -44,7 +44,6 @@ const STRIP_ICON = new Set([
   C.Blunder,
 ]);
 const BEST_LINE_PLIES = 6;
-const SOUND_KEY = "reviewSound";
 
 interface Props {
   review: ReviewData;
@@ -70,16 +69,6 @@ const useViewportHeight = () => {
     return () => (vv ?? window).removeEventListener("resize", update);
   }, []);
   return h;
-};
-
-/** Nur für Tests/Vorschau: feste Brillant-Variante (localStorage „fxForceBrilliant“). */
-const forcedBrilliantVariant = (): number | null => {
-  try {
-    const v = localStorage.getItem("fxForceBrilliant");
-    return v === null ? null : Number(v);
-  } catch {
-    return null;
-  }
 };
 
 export default function StepScreen({
@@ -127,14 +116,7 @@ export default function StepScreen({
       setPly(next);
       const m = next > 0 ? moves[next - 1] : undefined;
       if (!m) return;
-      const v =
-        withEffect && m.classification === C.Brilliant
-          ? (forcedBrilliantVariant() ??
-            specialBrilliantVariant(m) ??
-            nextEffectVariant("brilliant"))
-          : withEffect && m.classification === C.Blunder
-            ? nextEffectVariant("blunder")
-            : 0;
+      const v = withEffect ? pickEffectVariant(m.classification, m) : 0;
       if (sound) {
         playSoundFromMove({ captured: m.captured } as never);
         if (withEffect)

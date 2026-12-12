@@ -12,12 +12,16 @@ import { useScreenSize } from "@/hooks/useScreenSize";
 import { Color } from "@/types/enums";
 import Board from "@/components/board";
 import { usePlayersData } from "@/hooks/usePlayersData";
+import { shakeSx } from "@/sections/review/effects";
+import LiveMoveEffect, { useLiveMoveEffect } from "./liveMoveEffect";
 
 export default function BoardContainer() {
   const screenSize = useScreenSize();
   const boardOrientation = useAtomValue(boardOrientationAtom);
   const showBestMoveArrow = useAtomValue(showBestMoveArrowAtom);
   const { white, black } = usePlayersData(gameAtom);
+
+  const effect = useLiveMoveEffect();
 
   const boardSize = useMemo(() => {
     const width = screenSize.width;
@@ -44,6 +48,21 @@ export default function BoardContainer() {
       showBestMoveArrow={showBestMoveArrow}
       showPlayerMoveIconAtom={showPlayerMoveIconAtom}
       showEvaluationBar={true}
+      boardSx={
+        effect
+          ? shakeSx(
+              effect.classification,
+              window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+              effect.variant
+            )
+          : undefined
+      }
+      overlay={
+        <LiveMoveEffect
+          effect={effect}
+          orientation={boardOrientation ? "white" : "black"}
+        />
+      }
     />
   );
 }

@@ -57,9 +57,11 @@ export const loadAnalysis = async (
  */
 export const saveAnalysis = async (
   gameId: string,
-  gameEval: GameEval
+  gameEval: GameEval,
+  localOnly = false
 ): Promise<{ remote: Promise<boolean> }> => {
   await (await db()).put("analyses", { gameId, eval: gameEval });
+  if (localOnly) return { remote: Promise.resolve(false) };
   const remote = api
     .putAnalysis(gameId, gameEval)
     .then(() => true)
@@ -120,6 +122,8 @@ export interface OpenGamePayload {
   outcome?: "win" | "loss" | "draw";
   url?: string;
   timeControl?: string;
+  /** Fremde oder ausprobierte Partie: nur lokal, zählt nicht in der Statistik */
+  casual?: boolean;
   /** Bilanz gegen diesen Gegner (aus der Partieliste) */
   h2h?: HeadToHead;
 }

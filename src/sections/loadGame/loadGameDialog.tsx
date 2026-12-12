@@ -1,5 +1,6 @@
 import { useGameDatabase } from "@/hooks/useGameDatabase";
 import { getGameFromPgn } from "@/lib/chess";
+import { splitPgnGames } from "@/lib/importedGames";
 import { GameOrigin } from "@/types/enums";
 import {
   MenuItem,
@@ -16,7 +17,6 @@ import {
   Snackbar,
   Alert,
 } from "@mui/material";
-import { Chess } from "chess.js";
 import { useRef, useState } from "react";
 import GamePgnInput from "./gamePgnInput";
 import ChessComInput from "./chessComInput";
@@ -28,14 +28,14 @@ import { boardOrientationAtom } from "../analysis/states";
 interface Props {
   open: boolean;
   onClose: () => void;
-  setGame?: (game: Chess) => Promise<void>;
+  setGame?: (pgn: string, orientation?: boolean) => Promise<void>;
 }
 
 export default function NewGameDialog({ open, onClose, setGame }: Props) {
   const [pgn, setPgn] = useState("");
   const [gameOrigin, setGameOrigin] = useLocalStorage(
     "preferred-game-origin",
-    GameOrigin.ChessCom
+    GameOrigin.Pgn
   );
   const [parsingError, setParsingError] = useState("");
   const parsingErrorTimeout = useRef<NodeJS.Timeout | null>(null);
@@ -46,10 +46,15 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
     if (!pgn) return;
 
     try {
+      if (splitPgnGames(pgn).length > 1) {
+        throw new Error(
+          "Das sind mehrere Partien. Nutze dafür „PGN importieren“ auf der Startseite"
+        );
+      }
       const gameToAdd = getGameFromPgn(pgn);
 
       if (setGame) {
-        await setGame(gameToAdd);
+        await setGame(pgn, boardOrientation);
       } else {
         await addGame(gameToAdd);
       }
@@ -66,7 +71,7 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
       setParsingError(
         error instanceof Error
           ? `${error.message} !`
-          : "Invalid PGN: unknown error !"
+          : "Das ist keine gültige PGN!"
       );
 
       parsingErrorTimeout.current = setTimeout(() => {
@@ -102,7 +107,7 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
       }}
     >
       <DialogTitle marginY={1} variant="h5">
-        {setGame ? "Load a game" : "Add a game to your database"}
+        {setGame ? "Partie laden" : "Partie zur Datenbank hinzufügen"}
       </DialogTitle>
       <DialogContent sx={{ padding: { xs: 2, md: 3 } }}>
         <Grid
@@ -113,12 +118,12 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
           rowGap={2}
         >
           <FormControl sx={{ my: 1, mr: 2, width: 150 }}>
-            <InputLabel id="dialog-select-label">Game origin</InputLabel>
+            <InputLabel id="dialog-select-label">Quelle</InputLabel>
             <Select
               labelId="dialog-select-label"
               id="dialog-select"
               displayEmpty
-              input={<OutlinedInput label="Game origin" />}
+              input={<OutlinedInput label="Quelle" />}
               value={gameOrigin ?? ""}
               onChange={(e) => {
                 setGameOrigin(e.target.value as GameOrigin);
@@ -159,7 +164,7 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
       </DialogContent>
       <DialogActions sx={{ m: 2 }}>
         <Button variant="outlined" onClick={handleClose}>
-          Cancel
+          Abbrechen
         </Button>
         {gameOrigin === GameOrigin.Pgn && (
           <Button
@@ -169,7 +174,7 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
               handleAddGame(pgn);
             }}
           >
-            Add
+            {setGame ? "Analysieren" : "Hinzufügen"}
           </Button>
         )}
       </DialogActions>

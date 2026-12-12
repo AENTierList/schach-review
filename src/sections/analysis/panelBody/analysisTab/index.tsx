@@ -46,7 +46,7 @@ export default function AnalysisTab(props: GridProps) {
       >
         {gameEval && (
           <PlayersMetric
-            title="Accuracy"
+            title="Genauigkeit"
             whiteValue={`${gameEval.accuracy.white.toFixed(1)} %`}
             blackValue={`${gameEval.accuracy.black.toFixed(1)} %`}
           />
@@ -54,7 +54,7 @@ export default function AnalysisTab(props: GridProps) {
 
         {gameEval?.estimatedElo && (
           <PlayersMetric
-            title="Game Rating"
+            title="Partie-Elo"
             whiteValue={Math.round(gameEval.estimatedElo.white)}
             blackValue={Math.round(gameEval.estimatedElo.black)}
           />
@@ -66,7 +66,7 @@ export default function AnalysisTab(props: GridProps) {
 
         {isGameOver && (
           <Typography align="center" fontSize="0.9rem" noWrap>
-            Game is over
+            Partie beendet
           </Typography>
         )}
       </Stack>

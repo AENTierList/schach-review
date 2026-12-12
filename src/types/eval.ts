@@ -64,11 +64,3 @@ export interface EvaluateGameParams {
   playersRatings?: { white?: number; black?: number };
   workersNb?: number;
 }
-
-export interface SavedEval {
-  bestMove?: string;
-  lines: LineEval[];
-  engine: EngineName;
-}
-
-export type SavedEvals = Record<string, SavedEval | undefined>;

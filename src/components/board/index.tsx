@@ -1,4 +1,4 @@
-import { Box, Grid2 as Grid } from "@mui/material";
+import { Box, Grid2 as Grid, SxProps } from "@mui/material";
 import { Chessboard } from "react-chessboard";
 import { PrimitiveAtom, atom, useAtomValue, useSetAtom } from "jotai";
 import {
@@ -10,7 +10,14 @@ import {
   Square,
 } from "react-chessboard/dist/chessboard/types";
 import { useChessActions } from "@/hooks/useChessActions";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  ReactNode,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import { Color, MoveClassification } from "@/types/enums";
 import { Chess } from "chess.js";
 import { getSquareRenderer } from "./squareRenderer";
@@ -20,6 +27,7 @@ import { CLASSIFICATION_COLORS } from "@/constants";
 import { Player } from "@/types/game";
 import PlayerHeader from "./playerHeader";
 import { boardHueAtom, pieceSetAtom } from "./states";
+import { BOARD_THEMES, boardThemeAtom } from "@/lib/settings";
 import tinycolor from "tinycolor2";
 
 export interface Props {
@@ -34,6 +42,9 @@ export interface Props {
   showBestMoveArrow?: boolean;
   showPlayerMoveIconAtom?: PrimitiveAtom<boolean>;
   showEvaluationBar?: boolean;
+  /** Ebene über dem Brett (Zug-Animationen) */
+  overlay?: ReactNode;
+  boardSx?: SxProps;
 }
 
 export default function Board({
@@ -48,6 +59,8 @@ export default function Board({
   showBestMoveArrow = false,
   showPlayerMoveIconAtom,
   showEvaluationBar = false,
+  overlay,
+  boardSx,
 }: Props) {
   const boardRef = useRef<HTMLDivElement>(null);
   const game = useAtomValue(gameAtom);
@@ -62,6 +75,8 @@ export default function Board({
   const [moveClickTo, setMoveClickTo] = useState<Square | null>(null);
   const pieceSet = useAtomValue(pieceSetAtom);
   const boardHue = useAtomValue(boardHueAtom);
+  const boardTheme =
+    BOARD_THEMES[useAtomValue(boardThemeAtom)] ?? BOARD_THEMES.braun;
 
   const gameFen = game.fen();
 
@@ -320,6 +335,8 @@ export default function Board({
           alignItems="center"
           ref={boardRef}
           size={12}
+          position="relative"
+          sx={boardSx}
         >
           <Chessboard
             id={`${boardId}-${canPlay}`}
@@ -329,6 +346,8 @@ export default function Board({
               boardOrientation === Color.White ? "white" : "black"
             }
             customBoardStyle={customBoardStyle}
+            customDarkSquareStyle={{ backgroundColor: boardTheme.dark }}
+            customLightSquareStyle={{ backgroundColor: boardTheme.light }}
             customArrows={customArrows}
             isDraggablePiece={isPiecePlayable}
             customSquare={SquareRenderer}
@@ -342,6 +361,7 @@ export default function Board({
             animationDuration={200}
             customPieces={customPieces}
           />
+          {overlay}
         </Grid>
 
         <PlayerHeader

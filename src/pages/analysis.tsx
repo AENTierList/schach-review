@@ -20,11 +20,15 @@ import { Icon } from "@iconify/react";
 import EngineSettingsButton from "@/sections/engineSettings/engineSettingsButton";
 import GraphTab from "@/sections/analysis/panelBody/graphTab";
 import { PageTitle } from "@/components/pageTitle";
+import { useAnalysisEngine } from "@/sections/analysis/hooks/useAnalysisEngine";
+import { useCurrentPosition } from "@/sections/analysis/hooks/useCurrentPosition";
 
 export default function GameAnalysis() {
   const theme = useTheme();
   const [tab, setTab] = useState(0);
   const isLgOrGreater = useMediaQuery(theme.breakpoints.up("lg"));
+
+  useCurrentPosition(useAnalysisEngine());
 
   const gameEval = useAtomValue(gameEvalAtom);
   const game = useAtomValue(gameAtom);
@@ -96,12 +100,12 @@ export default function GameAnalysis() {
             <Tabs
               value={tab}
               onChange={(_, newValue) => setTab(newValue)}
-              aria-label="basic tabs example"
+              aria-label="Ansicht"
               variant="fullWidth"
               sx={{ minHeight: 0 }}
             >
               <Tab
-                label="Analysis"
+                label="Analyse"
                 id="tab0"
                 icon={<Icon icon="mdi:magnify" height={15} />}
                 iconPosition="start"
@@ -114,7 +118,7 @@ export default function GameAnalysis() {
               />
 
               <Tab
-                label="Moves"
+                label="Züge"
                 id="tab1"
                 icon={<Icon icon="mdi:format-list-bulleted" height={15} />}
                 iconPosition="start"

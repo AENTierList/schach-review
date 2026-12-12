@@ -24,7 +24,9 @@ export default function MoveInfo() {
 
   if (board.history().length === 0) return null;
 
-  if (!bestMoveSan) {
+  const moveClassification = position.eval?.moveClassification;
+
+  if (!moveClassification) {
     return (
       <Stack direction="row" alignItems="center" columnGap={5} marginTop={0.8}>
         <Skeleton
@@ -41,9 +43,8 @@ export default function MoveInfo() {
     );
   }
 
-  const moveClassification = position.eval?.moveClassification;
-
   const showBestMoveLabel =
+    bestMoveSan &&
     moveClassification !== MoveClassification.Best &&
     moveClassification !== MoveClassification.Book &&
     moveClassification !== MoveClassification.Forced &&
@@ -79,7 +80,7 @@ export default function MoveInfo() {
             san={position.lastMove?.san ?? ""}
             color={position.lastMove?.color ?? "w"}
             additionalText={
-              " is " + moveClassificationLabels[moveClassification]
+              " ist " + moveClassificationLabels[moveClassification]
             }
           />
         </Stack>
@@ -103,7 +104,7 @@ export default function MoveInfo() {
             }}
             san={bestMoveSan}
             color={position.lastMove?.color ?? "w"}
-            additionalText=" was the best move"
+            additionalText=" war der beste Zug"
           />
         </Stack>
       )}

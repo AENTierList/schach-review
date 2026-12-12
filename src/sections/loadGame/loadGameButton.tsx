@@ -1,10 +1,10 @@
 import { Button, Typography } from "@mui/material";
 import { useState } from "react";
 import NewGameDialog from "./loadGameDialog";
-import { Chess } from "chess.js";
 
 interface Props {
-  setGame?: (game: Chess) => Promise<void>;
+  /** Partie übernehmen; `orientation`: true = Weiß, undefined = unbekannt (PGN) */
+  setGame?: (pgn: string, orientation?: boolean) => Promise<void>;
   label?: string;
   size?: "small" | "medium" | "large";
 }
@@ -20,7 +20,7 @@ export default function LoadGameButton({ setGame, label, size }: Props) {
         size={size}
       >
         <Typography fontSize="0.9em" fontWeight="500" lineHeight="1.4em">
-          {label || "Add game"}
+          {label || "Partie hinzufügen"}
         </Typography>
       </Button>
 

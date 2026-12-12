@@ -1116,6 +1116,29 @@ function nextEffectVariantOf(kind: string, count: number): number {
   return n % count;
 }
 
+/** Nur für Tests/Vorschau: feste Brillant-Variante (localStorage „fxForceBrilliant“). */
+const forcedBrilliantVariant = (): number | null => {
+  try {
+    const v = localStorage.getItem("fxForceBrilliant");
+    return v === null ? null : Number(v);
+  } catch {
+    return null;
+  }
+};
+
+/** Animations-Variante für einen Zug (Review und Analysebrett) */
+export const pickEffectVariant = (
+  classification: C | undefined,
+  move: Parameters<typeof specialBrilliantVariant>[0]
+): number =>
+  classification === C.Brilliant
+    ? (forcedBrilliantVariant() ??
+      specialBrilliantVariant(move) ??
+      nextEffectVariant("brilliant"))
+    : classification === C.Blunder
+      ? nextEffectVariant("blunder")
+      : 0;
+
 const TEAL_GRADIENT = `linear-gradient(100deg,${TEAL} 20%,#e9fffe 42%,#26e0d8 60%,${TEAL} 80%)`;
 const TEAL_GLOW = "rgba(38,224,216,0.9)";
 const TEAL_COLORS = [TEAL, "#26e0d8", "#bffaf6", "#ffffff"];
@@ -1652,6 +1675,18 @@ const BLUNDER_SOUNDS: (() => void)[] = [
     );
   },
 ];
+
+/** Im Tipp-Ereignis aufrufen: iOS gibt Ton erst nach einer Berührung frei */
+export const unlockEffectAudio = () => {
+  try {
+    audio();
+  } catch {
+    /* Audio nicht verfügbar */
+  }
+};
+
+/** Ton-Schalter der Review (gilt auch fürs Analysebrett) */
+export const SOUND_KEY = "reviewSound";
 
 export const playClassificationSound = (
   classification?: C,

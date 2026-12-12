@@ -101,11 +101,13 @@ const isObviousCapture = (fen: string, uci: string): boolean => {
 export const getMovesClassification = (
   rawPositions: PositionEval[],
   uciMoves: string[],
-  fens: string[]
+  fens: string[],
+  /** false, wenn der Ausschnitt erst nach dem Verlassen der Theorie beginnt */
+  startsInBook = true
 ): PositionEval[] => {
   const positionsWinPercentage = rawPositions.map(getPositionWinPercentage);
   let currentOpening: string | undefined = undefined;
-  let inBook = true;
+  let inBook = startsInBook;
 
   const positions = rawPositions.map((rawPosition, index) => {
     if (index === 0) return rawPosition;

@@ -23,6 +23,7 @@ export class UciEngine {
   private workers: EngineWorker[] = [];
   private workerQueue: WorkerJob[] = [];
   private isReady = false;
+  private evalToken = 0;
   private enginePath: string;
   private customEngineInit?:
     | ((worker: EngineWorker) => Promise<void>)
@@ -85,7 +86,7 @@ export class UciEngine {
   private async setMultiPv(multiPv: number) {
     if (multiPv === this.multiPv) return;
 
-    if (multiPv < 2 || multiPv > 6) {
+    if (multiPv < 1 || multiPv > 6) {
       throw new Error(`Invalid MultiPV value : ${multiPv}`);
     }
 
@@ -145,6 +146,11 @@ export class UciEngine {
   }
 
   public async stopAllCurrentJobs(): Promise<void> {
+    this.evalToken++;
+    await this.stopJobs();
+  }
+
+  private async stopJobs(): Promise<void> {
     const abandonedJobs = [...this.workerQueue];
     this.workerQueue = [];
 
@@ -156,7 +162,16 @@ export class UciEngine {
       job.resolve([]);
     }
 
-    await this.sendCommandsToEachWorker(["stop", "isready"], "readyok");
+    // Erst weitermachen, wenn die alte Suche wirklich beendet ist: Die Engine
+    // meldet „readyok“ schon vorher, und ihr verspätetes „bestmove“ würde sonst
+    // der nächsten Suche zugerechnet.
+    await Promise.all(
+      this.workers.map((worker) => {
+        worker.uci("stop");
+        return worker.whenIdle();
+      })
+    );
+    await this.sendCommandsToEachWorker(["isready"], "readyok");
 
     for (const worker of this.workers) {
       this.releaseWorker(worker);
@@ -364,43 +379,57 @@ export class UciEngine {
   }: EvaluatePositionWithUpdateParams): Promise<PositionEval> {
     this.throwErrorIfNotReady();
 
-    const lichessEvalPromise = getLichessEval(fen, multiPv);
+    // Neuere Anfrage macht ältere ungültig (schnelles Ziehen hintereinander)
+    const token = ++this.evalToken;
+    const isCurrent = () => token === this.evalToken;
 
-    await this.stopAllCurrentJobs();
+    // Lichess-Cloud und eigene Engine laufen parallel: Die Engine wartet nicht
+    // mehr auf das Netz, eine tiefe Cloud-Bewertung kürzt die Suche aber ab.
+    const cloud = getLichessEval(fen, multiPv);
+
+    await this.stopJobs();
     await this.setMultiPv(multiPv);
+    if (!isCurrent()) return { lines: [] };
 
     let lastUpdate = 0;
+    let finished = false;
     const THROTTLE_MS = 60; // Limit UI updates to ~16 updates per second to avoid performance issues
 
     const onNewMessage = (messages: string[]) => {
-      if (!setPartialEval) return;
+      if (!setPartialEval || finished || !isCurrent()) return;
 
       const now = performance.now();
       if (now < lastUpdate + THROTTLE_MS) return;
       lastUpdate = now;
 
       const parsedResults = parseEvaluationResults(messages, fen);
-      setPartialEval(parsedResults);
+      // die ersten Meldungen enthalten noch keine Variante
+      if (parsedResults.lines.length) setPartialEval(parsedResults);
     };
 
     logMessageIfLocalhost(`Evaluating position: ${fen}`);
 
-    const lichessEval = await lichessEvalPromise;
-    if (
-      lichessEval.lines.length >= multiPv &&
-      lichessEval.lines[0].depth >= depth
-    ) {
-      setPartialEval?.(lichessEval);
-      return lichessEval;
-    }
-
-    const results = await this.sendCommands(
+    const own = this.sendCommands(
       [`position fen ${fen}`, `go depth ${depth}`],
       "bestmove",
       onNewMessage
+    ).then((results) => ({
+      fromCloud: false,
+      result: parseEvaluationResults(results, fen),
+    }));
+    const deepCloud = cloud.then((result) =>
+      result.lines.length >= multiPv && result.lines[0].depth >= depth
+        ? { fromCloud: true, result }
+        : own
     );
 
-    return parseEvaluationResults(results, fen);
+    const { fromCloud, result } = await Promise.race([own, deepCloud]);
+    finished = true;
+    if (fromCloud && isCurrent()) {
+      setPartialEval?.(result);
+      await this.stopJobs();
+    }
+    return result;
   }
 
   public async getEngineNextMove(

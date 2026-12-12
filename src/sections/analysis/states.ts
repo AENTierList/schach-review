@@ -1,8 +1,8 @@
 import { DEFAULT_ENGINE } from "@/constants";
 import { getRecommendedWorkersNb } from "@/lib/engine/worker";
-import { EngineName } from "@/types/enums";
-import { CurrentPosition, GameEval, SavedEvals } from "@/types/eval";
-import { Chess } from "chess.js";
+import { EngineName, MoveClassification } from "@/types/enums";
+import { CurrentPosition, GameEval, PositionEval } from "@/types/eval";
+import { Chess, Move } from "chess.js";
 import { atom } from "jotai";
 import { atomWithStorage } from "jotai/utils";
 
@@ -22,6 +22,14 @@ export const engineWorkersNbAtom = atomWithStorage(
   "engineWorkersNb",
   getRecommendedWorkersNb()
 );
-export const evaluationProgressAtom = atom(0);
+/** Schon berechnete Stellungen (Schlüssel: Engine + FEN), bewusst veränderlich */
+export const evalCacheAtom = atom(new Map<string, PositionEval>());
+/** Einmal vergebene Zugbewertungen (Schlüssel: Zugfolge) – bleiben stabil */
+export const verdictCacheAtom = atom(new Map<string, MoveClassification>());
 
-export const savedEvalsAtom = atom<SavedEvals>({});
+/** Gerade selbst gezogener, bewerteter Zug → startet Animation und Klang */
+export interface LiveMove {
+  move: Move;
+  classification: MoveClassification;
+}
+export const liveMoveAtom = atom<LiveMove | null>(null);

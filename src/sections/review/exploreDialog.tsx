@@ -4,7 +4,10 @@
  */
 import { CLASSIFICATION_COLORS, CLASSIFICATION_LABELS } from "@/constants";
 import { useEngine } from "@/hooks/useEngine";
-import { classifyByLoss } from "@/lib/engine/helpers/moveClassification";
+import {
+  classifyByLoss,
+  LOSS_THRESHOLDS,
+} from "@/lib/engine/helpers/moveClassification";
 import { getPositionWinPercentage } from "@/lib/engine/helpers/winPercentage";
 import { toDisplaySan, uciLineToSan } from "@/lib/review/chessText";
 import { detectMotifs, MOTIF_NAME } from "@/lib/review/motifs";
@@ -137,10 +140,10 @@ export default function ExploreDialog({
           .evaluatePositionWithUpdate({ fen: afterFen, depth: 14, multiPv: 1 })
           .catch(() => undefined);
         setChecking(false);
-        if (!e) return;
+        if (!e?.lines.length) return;
         const loss =
           moverWin(move.winBefore) - moverWin(getPositionWinPercentage(e));
-        cls = loss < 0.5 ? C.Best : classifyByLoss(loss);
+        cls = loss < LOSS_THRESHOLDS.best ? C.Best : classifyByLoss(loss);
       }
       const motifs = detectMotifs(move.fenBefore, uci).filter(
         (m) => m !== "mate"
@@ -207,7 +210,7 @@ export default function ExploreDialog({
     ] as Arrow);
   }
 
-  const win = live ? getPositionWinPercentage(live) : 50;
+  const win = live?.lines.length ? getPositionWinPercentage(live) : 50;
   const bestLine =
     mode === "explore" && live?.lines[0]
       ? uciLineToSan(fen, live.lines[0].pv, 6).map(toDisplaySan)

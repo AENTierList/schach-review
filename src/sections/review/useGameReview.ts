@@ -146,7 +146,7 @@ export const useGameReview = (gameId: string | undefined) => {
           setStage("ready");
           // Zusammenfassung mit aktueller Bewertungslogik auffrischen
           const summary = toStatSummary(built, game.meta);
-          if (summary) {
+          if (summary && !game.meta.casual) {
             saveStatSummary(game.id, summary).then(() =>
               queryClient.invalidateQueries({ queryKey: ["stats"] })
             );
@@ -192,7 +192,11 @@ export const useGameReview = (gameId: string | undefined) => {
       .then(async (gameEval) => {
         setProgress(100);
         setAnalyzedDepth(depth);
-        const { remote } = await saveAnalysis(game.id, gameEval);
+        const { remote } = await saveAnalysis(
+          game.id,
+          gameEval,
+          game.meta.casual
+        );
         queryClient.invalidateQueries({ queryKey: ["summaries"] });
         const built = buildReview({
           pgn: game.pgn,

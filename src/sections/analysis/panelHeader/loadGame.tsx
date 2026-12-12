@@ -4,7 +4,6 @@ import { useChessActions } from "@/hooks/useChessActions";
 import {
   boardAtom,
   boardOrientationAtom,
-  evaluationProgressAtom,
   gameAtom,
   gameEvalAtom,
 } from "../states";
@@ -13,6 +12,7 @@ import { useAtomValue, useSetAtom } from "jotai";
 import { Chess } from "chess.js";
 import { useRouter } from "next/router";
 import { GameEval } from "@/types/eval";
+import { useOpenPgnReview } from "@/hooks/useOpenPgnReview";
 import { fetchLichessGame } from "@/lib/lichess";
 import { loadAnalysis, readStashedGame } from "@/lib/analysisStore";
 
@@ -24,7 +24,7 @@ export default function LoadGame() {
   const { gameFromUrl } = useGameDatabase();
   const setEval = useSetAtom(gameEvalAtom);
   const setBoardOrientation = useSetAtom(boardOrientationAtom);
-  const evaluationProgress = useAtomValue(evaluationProgressAtom);
+  const { open: openReview } = useOpenPgnReview();
 
   const joinedGameHistory = useMemo(() => game.history().join(), [game]);
 
@@ -45,7 +45,7 @@ export default function LoadGame() {
   const { lichessGameId, orientation: orientationParam, cc } = router.query;
 
   // chess.com-Partie aus der Partieliste (?cc=<id>): gespeicherte Analyse verwenden,
-  // sonst startet die Analyse automatisch (AnalyzeButton).
+  // sonst bewertet die Engine Zug für Zug.
   useEffect(() => {
     if (typeof cc !== "string" || !cc) return;
     const stashed = readStashedGame(cc);
@@ -103,22 +103,18 @@ export default function LoadGame() {
     (!!game.getHeaders().White && game.getHeaders().White !== "?") ||
     game.history().length > 0;
 
-  if (evaluationProgress) return null;
-
   return (
     <LoadGameButton
-      label={isGameLoaded ? "Load another game" : "Load game"}
+      label={isGameLoaded ? "Andere Partie laden" : "Partie / PGN laden"}
       size="small"
-      setGame={async (game) => {
-        await router.replace(
-          {
-            query: {},
-            pathname: router.pathname,
-          },
-          undefined,
-          { shallow: true, scroll: false }
+      setGame={async (pgn, orientation) => {
+        // chess.com-/Lichess-Auswahl kennt die Seite, bei PGN entscheidet der Name
+        await openReview(
+          pgn,
+          orientation === undefined
+            ? {}
+            : { side: orientation ? "white" : "black", own: false }
         );
-        resetAndSetGamePgn(game.pgn());
       }}
     />
   );

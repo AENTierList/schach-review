@@ -2,8 +2,8 @@
 import { PageTitle } from "@/components/pageTitle";
 import { APP_NAME } from "@/config/app";
 import { useAuth } from "@/hooks/useAuth";
-import { stashGameForAnalysis } from "@/lib/analysisStore";
-import { importPayload, parsePgn, ParsedPgn } from "@/lib/pgnImport";
+import { useOpenPgnReview } from "@/hooks/useOpenPgnReview";
+import { parsePgn, ParsedPgn } from "@/lib/pgnImport";
 import { api } from "@/lib/api";
 import {
   mostFrequentPlayer,
@@ -29,6 +29,7 @@ import { useMemo, useState } from "react";
 export default function ImportPage() {
   const router = useRouter();
   const { user } = useAuth();
+  const { open: openReview, names } = useOpenPgnReview();
   const [text, setText] = useState("");
   const [color, setColor] = useState<"white" | "black" | null>(null);
   const queryClient = useQueryClient();
@@ -54,9 +55,6 @@ export default function ImportPage() {
   }, [text]);
 
   const game = parsed && "ok" in parsed ? parsed.ok : null;
-  const names = [user?.chesscomUsername, user?.lichessUsername, user?.username]
-    .filter(Boolean)
-    .map((n) => n!.toLowerCase());
   const guessed: "white" | "black" =
     game && names.includes(game.black.toLowerCase()) ? "black" : "white";
   const side = color ?? guessed;
@@ -264,21 +262,7 @@ export default function ImportPage() {
               fullWidth
               size="large"
               sx={{ mt: 2, height: 52, fontWeight: 800 }}
-              onClick={() => {
-                const payload = importPayload(game, side);
-                stashGameForAnalysis(payload);
-                // auch in der Partieliste speichern (im Hintergrund)
-                if (user)
-                  api
-                    .addImported([
-                      { ...toImportRow(game.pgn, null, side), id: payload.id },
-                    ])
-                    .then(() =>
-                      queryClient.invalidateQueries({ queryKey: ["imported"] })
-                    )
-                    .catch(() => undefined);
-                router.push(`/review?cc=${encodeURIComponent(payload.id)}`);
-              }}
+              onClick={() => openReview(game.pgn, { side, own: true })}
             >
               Analysieren
             </Button>

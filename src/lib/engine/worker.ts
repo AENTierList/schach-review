@@ -6,15 +6,31 @@ export const getEngineWorker = (enginePath: string): EngineWorker => {
 
   const worker = new window.Worker(enginePath);
 
+  // laufende Suchen: jedes „go“ endet mit genau einem „bestmove“
+  let searches = 0;
+  let idleCallbacks: (() => void)[] = [];
+
   const engineWorker: EngineWorker = {
     isReady: false,
-    uci: (command: string) => worker.postMessage(command),
+    uci: (command: string) => {
+      if (command.startsWith("go")) searches++;
+      worker.postMessage(command);
+    },
+    whenIdle: () =>
+      searches === 0
+        ? Promise.resolve()
+        : new Promise((resolve) => idleCallbacks.push(resolve)),
     listen: () => null,
     terminate: () => worker.terminate(),
   };
 
   worker.onmessage = (event) => {
     engineWorker.listen(event.data);
+    if (!String(event.data).startsWith("bestmove")) return;
+    searches = Math.max(0, searches - 1);
+    if (searches > 0) return;
+    idleCallbacks.forEach((resolve) => resolve());
+    idleCallbacks = [];
   };
 
   return engineWorker;

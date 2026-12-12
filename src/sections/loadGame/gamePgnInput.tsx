@@ -24,7 +24,7 @@ export default function GamePgnInput({ pgn, setPgn }: Props) {
   return (
     <FormControl fullWidth>
       <TextField
-        label="Enter PGN here..."
+        label="PGN hier einfügen …"
         variant="outlined"
         multiline
         value={pgn}
@@ -37,7 +37,7 @@ export default function GamePgnInput({ pgn, setPgn }: Props) {
         component="label"
         startIcon={<Icon icon="material-symbols:upload" />}
       >
-        Upload PGN File
+        PGN-Datei wählen
         <input type="file" hidden accept=".pgn" onChange={handleFileChange} />
       </Button>
     </FormControl>

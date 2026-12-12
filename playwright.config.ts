@@ -1,7 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
 // Referenz-Viewports (Smartphone). Die App wird als statischer Export (out/) getestet.
-const PORT = 4173;
+const PORT = Number(process.env.E2E_PORT ?? 4173);
 // Gegen eine Live-URL testen: BASE_URL=https://� npx playwright test
 const BASE_URL = process.env.BASE_URL;
 
