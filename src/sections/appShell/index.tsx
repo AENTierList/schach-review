@@ -15,6 +15,7 @@ import { themeModeAtom } from "@/lib/settings";
 import { usePwa } from "./usePwa";
 import OfflineBanner from "./offlineBanner";
 import AchievementWatcher from "@/sections/profile/achievementWatcher";
+import { AutoAnalysisRunner } from "@/hooks/useAutoAnalysis";
 import BottomNav, { BOTTOM_NAV_HEIGHT } from "./bottomNav";
 import { useAuth } from "@/hooks/useAuth";
 import { APP_NAME } from "@/config/app";
@@ -163,6 +164,7 @@ export default function AppShell({ children }: PropsWithChildren) {
       />
       {offline && <OfflineBanner />}
       {user && <AchievementWatcher />}
+      {user && <AutoAnalysisRunner />}
       {showNav && <BottomNav />}
     </ThemeProvider>
   );

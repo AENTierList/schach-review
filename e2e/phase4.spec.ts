@@ -364,6 +364,30 @@ test("Auto-Analyse neuer Partien auf der Startseite", async ({
   });
 });
 
+test("Auto-Analyse läuft app-weit und pausiert, wo schon eine Engine rechnet", async ({
+  page,
+}, info) => {
+  test.skip(info.project.name !== "iphone-390", "einmal reicht (Engine)");
+  test.setTimeout(240_000);
+  await mockApis(page, { loggedIn: true, linked: true, autoAnalyze: true });
+  const puts: string[] = [];
+  page.on("request", (r) => {
+    if (/\/api\/analyses\/uuid-\d+$/.test(r.url()) && r.method() === "PUT")
+      puts.push(r.url());
+  });
+  // Auf dem Analysebrett pausiert der Hintergrund-Job
+  await page.goto("/analysis");
+  await page.waitForTimeout(8_000);
+  expect(puts).toHaveLength(0);
+  // In den Einstellungen (nicht die Startseite) rechnet er weiter
+  await page
+    .getByRole("button", { name: "Einstellungen", exact: true })
+    .click();
+  await expect
+    .poll(() => puts.length, { timeout: 220_000, intervals: [1000] })
+    .toBeGreaterThan(0);
+});
+
 test("Offline-Hinweis und Navigation", async ({ page, context }) => {
   await mockApis(page, { loggedIn: true, linked: true });
   await page.goto("/");

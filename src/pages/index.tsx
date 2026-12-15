@@ -1,14 +1,12 @@
 import { APP_NAME } from "@/config/app";
 import { PageTitle } from "@/components/pageTitle";
 import { useAuth } from "@/hooks/useAuth";
-import { useChesscomGames } from "@/hooks/useChesscomGames";
-import { useLichessGames } from "@/hooks/useLichessGames";
+import { useAllGames } from "@/hooks/useAllGames";
 import { lichessApi, lichessErrorText } from "@/lib/lichessUser";
 import { loadSummaries, stashGameForAnalysis } from "@/lib/analysisStore";
 import { gamePayload } from "@/lib/gamePayload";
-import { importedToSummary } from "@/lib/importedGames";
-import { api } from "@/lib/api";
-import { useAutoAnalysis } from "@/hooks/useAutoAnalysis";
+import { autoAnalysisStateAtom } from "@/hooks/useAutoAnalysis";
+import { useAtomValue } from "jotai";
 import AutoAnalysisBanner from "@/sections/home/autoAnalysisBanner";
 import WeeklyCard from "@/sections/home/weeklyCard";
 import InstallCard from "@/sections/appShell/installCard";
@@ -40,7 +38,7 @@ import {
 import { Icon } from "@iconify/react";
 import { useQuery } from "@tanstack/react-query";
 import { useRouter } from "next/router";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 const LAST_SEEN_KEY = "lastSeenGameEnd";
 const SOURCE_KEY = "ratingSource";
@@ -84,52 +82,18 @@ export default function HomePage() {
     refetchInterval: 60_000,
     staleTime: 30_000,
   });
-  const cc = useChesscomGames(username);
-  const li = useLichessGames(lichessName);
-
-  // Beide Plattformen in einer Liste, neueste zuerst
-  // per PGN importierte Partien (gespeichert auf dem Server)
-  const imported = useQuery({
-    queryKey: ["imported"],
-    queryFn: api.imported,
-    enabled: !!user,
-    staleTime: 5 * 60_000,
-  });
-  const importedGames = useMemo(
-    () =>
-      (imported.data ?? [])
-        .map(importedToSummary)
-        .filter((g): g is GameSummary => !!g),
-    [imported.data]
-  );
-
-  const games = useMemo(
-    () =>
-      [...cc.games, ...li.games, ...importedGames].sort(
-        (a, b) => b.endTime - a.endTime
-      ),
-    [cc.games, li.games, importedGames]
-  );
-  const isLoading = cc.isLoading || (games.length === 0 && li.isLoading);
-  const isEmpty =
-    cc.isEmpty &&
-    li.games.length === 0 &&
-    !li.isLoading &&
-    importedGames.length === 0;
-  const isRefreshing = cc.isRefreshing || li.isRefreshing;
-  const hasOlder = cc.hasOlder || li.hasOlder;
-  const isFetchingOlder = cc.isFetchingOlder || li.isFetchingOlder;
-  const { refresh: ccRefresh, fetchOlder: ccOlder } = cc;
-  const { refresh: liRefresh, fetchOlder: liOlder } = li;
-  const ccHasOlder = cc.hasOlder;
-  const liHasOlder = li.hasOlder;
-  const refresh = useCallback(async () => {
-    await Promise.all([ccRefresh(), liRefresh()]);
-  }, [ccRefresh, liRefresh]);
-  const fetchOlder = useCallback(() => {
-    if (ccHasOlder) ccOlder();
-    if (liHasOlder) liOlder();
-  }, [ccHasOlder, liHasOlder, ccOlder, liOlder]);
+  const {
+    cc,
+    li,
+    games,
+    isLoading,
+    isEmpty,
+    isRefreshing,
+    hasOlder,
+    isFetchingOlder,
+    refresh,
+    fetchOlder,
+  } = useAllGames();
 
   // Welche Elo-Werte oben stehen (chess.com oder Lichess)
   const [source, setSourceState] = useState<GameSource>("chesscom");
@@ -184,7 +148,7 @@ export default function HomePage() {
     staleTime: 30_000,
   });
 
-  const auto = useAutoAnalysis(games, summaries.data, summaries.isSuccess);
+  const auto = useAtomValue(autoAnalysisStateAtom);
 
   const { pull, refreshing } = usePullToRefresh(async () => {
     await Promise.all([

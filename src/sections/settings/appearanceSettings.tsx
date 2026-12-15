@@ -103,8 +103,8 @@ export function AnalysisSettings() {
         </ToggleButtonGroup>
       </Block>
       <Line
-        title="Neue Partien automatisch analysieren"
-        sub="Im Hintergrund, solange die Startseite offen ist"
+        title="Partien automatisch analysieren"
+        sub="Alle noch nicht analysierten Partien – im Hintergrund, solange die App offen ist und gerade nichts anderes rechnet"
       >
         <Switch
           checked={auto.enabled}
@@ -112,15 +112,6 @@ export function AnalysisSettings() {
           inputProps={{ "aria-label": "Automatisch analysieren" }}
         />
       </Line>
-      {auto.enabled && (
-        <Line title="Nur gewertete Partien">
-          <Switch
-            checked={auto.ratedOnly}
-            onChange={(e) => setAuto({ ...auto, ratedOnly: e.target.checked })}
-            inputProps={{ "aria-label": "Nur gewertete Partien" }}
-          />
-        </Line>
-      )}
       <Line
         title="Benachrichtigung nach der Analyse"
         sub={

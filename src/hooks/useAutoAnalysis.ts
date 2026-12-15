@@ -1,9 +1,15 @@
 /**
- * Analysiert neue Partien automatisch im Hintergrund, solange die Startseite offen ist:
- * eine nach der anderen, mit der gewählten Engine-Stufe. Ergebnis landet lokal + im Konto.
+ * Analysiert im Hintergrund alle Partien, die noch keine Analyse haben, solange
+ * die App offen ist und gerade nichts anderes die Engine braucht: eine nach der
+ * anderen, neueste zuerst, mit der gewählten Engine-Stufe. Sind alle geladenen
+ * Partien fertig, werden ältere Monate nachgeladen. Ergebnis landet lokal + im Konto.
  */
-import { saveAnalysis, saveStatSummary } from "@/lib/analysisStore";
-import { AnalysisSummary } from "@/lib/api";
+import {
+  hasLocalAnalysis,
+  loadSummaries,
+  saveAnalysis,
+  saveStatSummary,
+} from "@/lib/analysisStore";
 import { getEvaluateGameParams, getGameFromPgn } from "@/lib/chess";
 import { GameSummary } from "@/lib/chesscom/games";
 import { Stockfish19 } from "@/lib/engine/stockfish19";
@@ -21,13 +27,25 @@ import {
 } from "@/lib/settings";
 import { engineWorkersNbAtom } from "@/sections/analysis/states";
 import { MoveClassification } from "@/types/enums";
-import { useQueryClient } from "@tanstack/react-query";
-import { useAtomValue } from "jotai";
+import { useAllGames } from "@/hooks/useAllGames";
+import { useAuth } from "@/hooks/useAuth";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { atom, useAtomValue, useSetAtom } from "jotai";
+import { useRouter } from "next/router";
 import { useEffect, useMemo, useRef, useState } from "react";
 
-/** In dieser Sitzung schon versucht (auch fehlgeschlagene) – nicht endlos wiederholen */
+/** Auf diesen Seiten rechnet schon eine Engine – dort pausiert der Hintergrund-Job */
+const BUSY_ROUTES = new Set([
+  "/review",
+  "/analysis",
+  "/play",
+  "/training",
+  "/login",
+  "/onboarding",
+]);
+
+/** In dieser Sitzung schon erledigt oder fehlgeschlagen – nicht endlos wiederholen */
 const attempted = new Set<string>();
-let sessionCount = 0;
 
 export interface AutoAnalysisState {
   current: GameSummary | null;
@@ -36,23 +54,43 @@ export interface AutoAnalysisState {
   lastDone: { game: GameSummary; accuracy: number; brilliant: number } | null;
 }
 
-export const useAutoAnalysis = (
-  games: GameSummary[],
-  summaries: Record<string, AnalysisSummary> | undefined,
-  /** false, solange die Zusammenfassungen noch laden */
-  ready: boolean
-): AutoAnalysisState => {
+export const autoAnalysisStateAtom = atom<AutoAnalysisState>({
+  current: null,
+  progress: 0,
+  queued: 0,
+  lastDone: null,
+});
+
+/** Einmal in der App-Hülle einbinden. */
+export const useAutoAnalysis = () => {
+  const { user } = useAuth();
+  const router = useRouter();
   const settings = useAtomValue(autoAnalyzeAtom);
   const level = useAtomValue(analysisLevelAtom);
   const notify = useAtomValue(notifyAtom);
   const workersNb = useAtomValue(engineWorkersNbAtom);
+  const setState = useSetAtom(autoAnalysisStateAtom);
   const queryClient = useQueryClient();
-  const [state, setState] = useState<AutoAnalysisState>({
-    current: null,
-    progress: 0,
-    queued: 0,
-    lastDone: null,
+  const { games, hasOlder, isFetchingOlder, fetchOlder } = useAllGames();
+
+  const paused =
+    !user ||
+    !settings.enabled ||
+    !router.isReady ||
+    BUSY_ROUTES.has(router.pathname);
+
+  const candidates = useMemo(
+    () => games.filter((g) => g.rules === "chess" && g.moves >= 6),
+    [games]
+  );
+  const ids = useMemo(() => candidates.map((g) => g.id), [candidates]);
+  const summaries = useQuery({
+    queryKey: ["auto-summaries", ids],
+    queryFn: () => loadSummaries(ids),
+    enabled: !paused && ids.length > 0,
+    staleTime: 10 * 60_000,
   });
+
   const running = useRef(false);
   const active = useRef<{
     engine: UciEngine | null;
@@ -61,42 +99,47 @@ export const useAutoAnalysis = (
   } | null>(null);
   const [tick, setTick] = useState(0);
 
-  // Beim Verlassen der Seite laufende Analyse abbrechen (wird später erneut versucht)
-  useEffect(
-    () => () => {
-      const a = active.current;
-      if (!a) return;
-      a.cancelled = true;
-      a.engine?.shutdown();
-      attempted.delete(a.id);
-      sessionCount = Math.max(0, sessionCount - 1);
-      running.current = false;
-    },
-    []
-  );
-
   const queue = useMemo(() => {
-    if (!settings.enabled || !ready || !summaries) return [];
-    const weekAgo = Date.now() - 14 * 86400_000;
-    return games
-      .filter(
-        (g) =>
-          !summaries[g.id] &&
-          !attempted.has(g.id) &&
-          g.rules === "chess" &&
-          g.endTime > weekAgo &&
-          (!settings.ratedOnly || g.rated) &&
-          g.moves >= 6
-      )
-      .sort((a, b) => b.endTime - a.endTime);
-  }, [games, summaries, ready, settings.enabled, settings.ratedOnly]);
+    if (paused || !summaries.isSuccess) return [];
+    return candidates.filter(
+      (g) => !summaries.data[g.id] && !attempted.has(g.id)
+    );
+    // tick: nach jeder Partie neu filtern (attempted ist kein State)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [paused, candidates, summaries.data, summaries.isSuccess, tick]);
+
+  // Pausieren (andere Seite rechnet, Einstellung aus): laufende Analyse abbrechen,
+  // die Partie kommt später wieder dran
+  useEffect(() => {
+    if (!paused) return;
+    const a = active.current;
+    if (!a) return;
+    a.cancelled = true;
+    a.engine?.shutdown();
+    attempted.delete(a.id);
+    active.current = null;
+    running.current = false;
+    setState((s) => ({ ...s, current: null, progress: 0 }));
+  }, [paused, setState]);
+
+  // Alles Geladene erledigt → ältere Monate nachladen
+  useEffect(() => {
+    if (paused || !summaries.isSuccess || queue.length || running.current)
+      return;
+    if (hasOlder && !isFetchingOlder) fetchOlder();
+  }, [
+    paused,
+    summaries.isSuccess,
+    queue.length,
+    hasOlder,
+    isFetchingOlder,
+    fetchOlder,
+  ]);
 
   useEffect(() => {
     if (running.current || !queue.length || !isWasmSupported()) return;
-    if (sessionCount >= settings.maxPerSession) return;
     const game = queue[0];
     attempted.add(game.id);
-    sessionCount++;
     running.current = true;
     const job = {
       engine: null as UciEngine | null,
@@ -113,6 +156,9 @@ export const useAutoAnalysis = (
 
     (async () => {
       try {
+        // Inzwischen anderswo analysiert (z. B. in der Review geöffnet)?
+        if (await hasLocalAnalysis(game.id)) return;
+        if (job.cancelled) return;
         job.engine = await Stockfish19.create(true);
         if (job.cancelled) {
           job.engine.shutdown();
@@ -164,20 +210,30 @@ export const useAutoAnalysis = (
           );
         }
       } catch (error) {
-        console.warn("Auto-Analyse fehlgeschlagen", error);
+        if (!job.cancelled) console.warn("Auto-Analyse fehlgeschlagen", error);
       } finally {
         if (!job.cancelled) {
           job.engine?.shutdown();
           running.current = false;
           active.current = null;
           setState((s) => ({ ...s, current: null, progress: 0 }));
-          setTick((t) => t + 1);
         }
+        setTick((t) => t + 1);
       }
     })();
     // Bewusst nur auf die Warteschlange reagieren
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [queue[0]?.id, tick]);
 
-  return { ...state, queued: queue.length };
+  useEffect(() => {
+    setState((s) =>
+      s.queued === queue.length ? s : { ...s, queued: queue.length }
+    );
+  }, [queue.length, setState]);
 };
+
+/** Unsichtbare Komponente für die App-Hülle */
+export function AutoAnalysisRunner() {
+  useAutoAnalysis();
+  return null;
+}

@@ -304,15 +304,9 @@ export const mockApis = async (
       if (sessionStorage.getItem("__init")) return;
       sessionStorage.setItem("__init", "1");
       if (!auto)
-        localStorage.setItem(
-          "autoAnalyze",
-          JSON.stringify({ enabled: false, ratedOnly: true, maxPerSession: 5 })
-        );
+        localStorage.setItem("autoAnalyze", JSON.stringify({ enabled: false }));
       else {
-        localStorage.setItem(
-          "autoAnalyze",
-          JSON.stringify({ enabled: true, ratedOnly: true, maxPerSession: 1 })
-        );
+        localStorage.setItem("autoAnalyze", JSON.stringify({ enabled: true }));
         localStorage.setItem("analysisLevel", JSON.stringify("fast"));
       }
       if (!achievements)

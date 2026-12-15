@@ -23,14 +23,11 @@ export const analysisLevelAtom = atomWithStorage<AnalysisLevel>(
 
 export interface AutoAnalyzeSettings {
   enabled: boolean;
-  ratedOnly: boolean;
-  /** höchstens so viele Partien pro App-Start */
-  maxPerSession: number;
 }
 
 export const autoAnalyzeAtom = atomWithStorage<AutoAnalyzeSettings>(
   "autoAnalyze",
-  { enabled: true, ratedOnly: true, maxPerSession: 5 }
+  { enabled: true }
 );
 
 /** Benachrichtigung, sobald eine Partie im Hintergrund analysiert wurde */
