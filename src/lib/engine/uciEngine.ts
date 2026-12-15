@@ -18,12 +18,17 @@ import { EngineWorker, WorkerJob } from "@/types/engine";
 import { getEngineWorker, sendCommandsToWorker } from "./worker";
 import { logMessageIfLocalhost } from "../helpers";
 
+/** Großzügig: das Übersetzen der großen Engine dauert auf alten Handys einige Sekunden */
+const ENGINE_START_TIMEOUT_MS = 30_000;
+
 export class UciEngine {
   public readonly name: EngineName;
   private workers: EngineWorker[] = [];
   private workerQueue: WorkerJob[] = [];
   private isReady = false;
   private evalToken = 0;
+  private starting: EngineWorker[] = [];
+  private startAllowed = true;
   private enginePath: string;
   private customEngineInit?:
     | ((worker: EngineWorker) => Promise<void>)
@@ -48,7 +53,25 @@ export class UciEngine {
   ): Promise<UciEngine> {
     const engine = new UciEngine(engineName, enginePath, customEngineInit);
 
-    await engine.addNewWorker();
+    // Start mit Zeitlimit: Ein abgestürzter oder hängender Worker darf die App
+    // nicht ewig beim Aufwärmen festhalten.
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    try {
+      await Promise.race([
+        engine.addNewWorker(),
+        new Promise<never>((_, reject) => {
+          timer = setTimeout(
+            () => reject(new Error(`${engineName}: Start dauert zu lange`)),
+            ENGINE_START_TIMEOUT_MS
+          );
+        }),
+      ]);
+    } catch (error) {
+      engine.shutdown();
+      throw error;
+    } finally {
+      clearTimeout(timer);
+    }
     engine.isReady = true;
 
     return engine;
@@ -130,7 +153,10 @@ export class UciEngine {
 
   public shutdown(): void {
     this.isReady = false;
+    this.startAllowed = false;
     this.workerQueue = [];
+    for (const worker of this.starting) this.terminateWorker(worker);
+    this.starting = [];
 
     for (const worker of this.workers) {
       this.terminateWorker(worker);
@@ -227,16 +253,30 @@ export class UciEngine {
 
   private async addNewWorker() {
     const worker = getEngineWorker(this.enginePath);
+    // sofort merken, damit ein Abbruch (Zeitlimit) ihn beenden kann
+    this.starting.push(worker);
+    const failed = new Promise<never>((_, reject) => {
+      worker.onFail = reject;
+    });
+    const send = (commands: string[], finalMessage: string) =>
+      Promise.race([
+        sendCommandsToWorker(worker, commands, finalMessage),
+        failed,
+      ]);
 
-    await sendCommandsToWorker(worker, ["uci"], "uciok");
-    await sendCommandsToWorker(
-      worker,
+    await send(["uci"], "uciok");
+    await send(
       [`setoption name MultiPV value ${this.multiPv}`, "isready"],
       "readyok"
     );
     await this.customEngineInit?.(worker);
-    await sendCommandsToWorker(worker, ["ucinewgame", "isready"], "readyok");
+    await send(["ucinewgame", "isready"], "readyok");
 
+    this.starting = this.starting.filter((w) => w !== worker);
+    if (!this.startAllowed) {
+      this.terminateWorker(worker);
+      return;
+    }
     this.workers.push(worker);
     this.releaseWorker(worker);
   }

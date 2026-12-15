@@ -56,3 +56,28 @@ test("Analyse-Seite startet Stockfish 19 über den App-Loader", async ({
   await page.goto("/analysis");
   await created;
 });
+
+test("Review: stürzt die große Engine ab, rechnet die kleine weiter", async ({
+  page,
+}, info) => {
+  test.skip(info.project.name !== "iphone-390", "einmal reicht (Engine)");
+  test.setTimeout(200_000);
+  await mockApis(page, { loggedIn: true, linked: true });
+  // große Engine bricht beim Laden ab (wie bei zu wenig Speicher)
+  await page.route("**/stockfish-19-single.js", (route) =>
+    route.fulfill({
+      contentType: "application/javascript",
+      body: 'throw new Error("out of memory");',
+    })
+  );
+  const fallback = page.waitForEvent("console", {
+    predicate: (m) => m.text().includes("nutze die kleine Engine"),
+    timeout: 120_000,
+  });
+  await page.goto("/");
+  await page.getByRole("button", { name: /gegen Gegner5$/ }).click();
+  await fallback;
+  await expect(
+    page.getByRole("button", { name: "Analyse starten" })
+  ).toBeVisible({ timeout: 150_000 });
+});

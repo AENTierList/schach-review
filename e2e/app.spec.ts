@@ -57,7 +57,9 @@ test("Startseite: Ratings, Form, Partieliste, Filter", async ({
   });
 
   await page.getByRole("button", { name: "Rapid" }).click();
-  const rows = page.getByRole("button", { name: /gegen Gegner/ });
+  const rows = page
+    .getByRole("button", { name: /gegen Gegner/ })
+    .filter({ hasText: "Züge" });
   await expect(rows.first()).toBeVisible();
   for (const text of await rows.allTextContents())
     expect(text).toContain("10 min");

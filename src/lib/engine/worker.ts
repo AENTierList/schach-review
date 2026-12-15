@@ -24,6 +24,13 @@ export const getEngineWorker = (enginePath: string): EngineWorker => {
     terminate: () => worker.terminate(),
   };
 
+  // Absturz beim Laden (z. B. zu wenig Speicher) an wartende Befehle melden
+  worker.onerror = (event) => {
+    event.preventDefault?.();
+    engineWorker.failed = true;
+    engineWorker.onFail?.(new Error(event.message || "Engine abgestürzt"));
+  };
+
   worker.onmessage = (event) => {
     engineWorker.listen(event.data);
     if (!String(event.data).startsWith("bestmove")) return;

@@ -259,7 +259,7 @@ export default function HomePage() {
           sx={{ borderRadius: 2, flexShrink: 0 }}
         >
           <Avatar
-            src={player.data?.avatar}
+            src={ratingSource === "chesscom" ? player.data?.avatar : undefined}
             variant="rounded"
             sx={{
               width: 48,
@@ -268,7 +268,7 @@ export default function HomePage() {
               boxShadow: `0 0 0 2px ${COLORS.green}`,
             }}
           >
-            {username[0]?.toUpperCase()}
+            {(user?.username ?? username)[0]?.toUpperCase()}
           </Avatar>
         </ButtonBase>
         <Box
@@ -277,11 +277,23 @@ export default function HomePage() {
           onClick={() => router.push("/profile")}
           sx={{ cursor: "pointer" }}
         >
-          <Typography variant="h6" noWrap lineHeight={1.2}>
-            {player.data?.username ?? username}
+          <Typography
+            variant="h6"
+            noWrap
+            lineHeight={1.2}
+            data-testid="home-name"
+          >
+            {user?.username ?? username}
           </Typography>
-          <Typography variant="body2" color="text.secondary" noWrap>
-            Profil ›
+          <Typography
+            variant="body2"
+            color="text.secondary"
+            noWrap
+            data-testid="home-account"
+          >
+            {ratingSource === "lichess"
+              ? `Lichess: ${lichessUser.data?.username ?? lichessName}`
+              : `chess.com: ${player.data?.username ?? username}`}
           </Typography>
         </Box>
         {hasLichess && (

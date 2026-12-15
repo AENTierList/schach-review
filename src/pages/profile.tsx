@@ -419,10 +419,20 @@ export default function ProfilePage() {
             },
           }}
         >
-          {displayName[0]?.toUpperCase()}
+          {(user?.username ?? displayName)[0]?.toUpperCase()}
         </Avatar>
         <Box minWidth={0} flex={1}>
           <Box display="flex" alignItems="center" gap={0.75} minWidth={0}>
+            <Typography
+              fontWeight={800}
+              fontSize={22}
+              noWrap
+              data-testid="profile-name"
+            >
+              {user?.username ?? displayName}
+            </Typography>
+          </Box>
+          <Box display="flex" alignItems="center" gap={0.5} minWidth={0}>
             {title && (
               <Box
                 component="span"
@@ -430,24 +440,25 @@ export default function ProfilePage() {
                   backgroundColor: "#7c2929",
                   color: "#fff",
                   fontWeight: 800,
-                  fontSize: 12,
-                  px: 0.6,
+                  fontSize: 11,
+                  px: 0.5,
                   borderRadius: 0.75,
                 }}
               >
                 {title}
               </Box>
             )}
-            <Typography fontWeight={800} fontSize={22} noWrap>
-              {displayName}
+            <Typography
+              color="text.secondary"
+              noWrap
+              fontSize={14}
+              data-testid="profile-account"
+            >
+              {src === "lichess" ? "Lichess" : "chess.com"}: {displayName}
+              {src === "chesscom" && p?.name ? ` (${p.name})` : ""}
             </Typography>
-            {flag && <Typography fontSize={20}>{flag}</Typography>}
+            {flag && <Typography fontSize={15}>{flag}</Typography>}
           </Box>
-          {src === "chesscom" && p?.name && (
-            <Typography color="text.secondary" noWrap fontSize={14}>
-              {p.name}
-            </Typography>
-          )}
           <Box display="flex" gap={0.75} mt={0.75} flexWrap="wrap">
             <Chip
               size="small"

@@ -1,4 +1,4 @@
-import { useEngine } from "@/hooks/useEngine";
+import { useEngineWithStatus } from "@/hooks/useEngine";
 import {
   deleteLocalAnalysis,
   loadAnalysis,
@@ -165,7 +165,16 @@ export const useGameReview = (gameId: string | undefined) => {
   }, [gameId, game, lookupDone, queryClient, openingCount]);
 
   // 2. Engine nur laden, wenn wirklich analysiert werden muss
-  const engine = useEngine(needsEngine ? engineName : undefined);
+  const { engine, failed: engineFailed } = useEngineWithStatus(
+    needsEngine ? engineName : undefined
+  );
+  useEffect(() => {
+    if (!engineFailed) return;
+    setError(
+      "Stockfish ließ sich auf diesem Gerät nicht starten. Schließe andere Apps und versuche es noch einmal."
+    );
+    setStage("error");
+  }, [engineFailed]);
   useEffect(
     () => (needsEngine ? subscribeEngineDownload(setDownload) : undefined),
     [needsEngine]

@@ -34,8 +34,17 @@ test("Lichess verknüpfen → gemischte Partieliste, Filter, Elo-Umschalter", as
 
   // Umschalter neben dem Namen
   await expect(page.getByTestId("rating-chesscom-blitz")).toContainText("1534");
+  // oben immer der eigene Name, darunter das gewählte Konto
+  await expect(page.getByTestId("home-name")).toHaveText("Drachi");
+  await expect(page.getByTestId("home-account")).toContainText(
+    "chess.com: TestSpieler"
+  );
   await page.getByRole("tab", { name: "Lichess" }).click();
   await expect(page.getByTestId("rating-lichess-blitz")).toContainText("1742");
+  await expect(page.getByTestId("home-name")).toHaveText("Drachi");
+  await expect(page.getByTestId("home-account")).toContainText(
+    "Lichess: LichessDrachi"
+  );
   await expect(page.getByTestId("rating-lichess-classical")).toContainText(
     "1795?"
   );
@@ -45,7 +54,10 @@ test("Lichess verknüpfen → gemischte Partieliste, Filter, Elo-Umschalter", as
 
   // Filter: nur Lichess
   await page.getByRole("button", { name: "Lichess", exact: true }).click();
-  const rows = page.getByRole("button", { name: /gegen / });
+  // nur Partiezeilen (der Wochenrückblick zeigt je nach Wochentag eine weitere Karte)
+  const rows = page
+    .getByRole("button", { name: /gegen / })
+    .filter({ hasText: "Züge" });
   await expect(rows.first()).toBeVisible();
   const texts = await rows.allTextContents();
   expect(texts.length).toBe(6);
@@ -69,7 +81,9 @@ test("Profil: Wertungen, Verlauf, Puzzles, eigene Analysen", async ({
   await expect(page).toHaveURL(/\/profile/);
 
   await expect(page.getByTestId("profile-rating-blitz")).toContainText("1534");
-  await expect(page.getByText("Ø Genauigkeit", { exact: true })).toBeVisible();
+  await expect(
+    page.getByText("Ø Genauigkeit", { exact: true }).first()
+  ).toBeVisible();
   await expect(page.getByText("76.5")).toBeVisible(); // (91.7 + 74.2 + 63.5) / 3
   await expect(page.getByTestId("best-accuracy")).toContainText("91.7");
   await expect(page.getByTestId("best-accuracy")).toContainText("Gegner3");
@@ -86,6 +100,10 @@ test("Profil: Wertungen, Verlauf, Puzzles, eigene Analysen", async ({
 
   await page.getByRole("tab", { name: "Lichess" }).click();
   await expect(page.getByTestId("profile-rating-rapid")).toContainText("1810");
+  await expect(page.getByTestId("profile-name")).toHaveText("Drachi");
+  await expect(page.getByTestId("profile-account")).toContainText(
+    "Lichess: LichessDrachi"
+  );
   await expect(page.getByText("Puzzle Storm")).toBeVisible();
   await expect(page.getByText("2011")).toBeVisible();
   await page.waitForTimeout(900);
