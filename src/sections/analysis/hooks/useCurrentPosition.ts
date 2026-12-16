@@ -192,12 +192,18 @@ export const useCurrentPosition = (engine: UciEngine | null) => {
       const from = Math.max(0, n - 2);
       const evals =
         n >= 2 ? [cached(fens[n - 2]) ?? before, before, e] : [before, e];
-      return getMovesClassification(
-        evals,
-        history.slice(from).map((m) => m.from + m.to + (m.promotion ?? "")),
-        fens.slice(from),
-        history.slice(0, from).every((m) => openingOf(m.after))
-      ).at(-1)?.moveClassification;
+      try {
+        return getMovesClassification(
+          evals,
+          history.slice(from).map((m) => m.from + m.to + (m.promotion ?? "")),
+          fens.slice(from),
+          history.slice(0, from).every((m) => openingOf(m.after))
+        ).at(-1)?.moveClassification;
+      } catch (error) {
+        // Bewertungsbalken und Linien trotzdem weiter anzeigen
+        console.error("Zugbewertung fehlgeschlagen", error);
+        return undefined;
+      }
     };
 
     const onCurrent = (e: PositionEval) => {

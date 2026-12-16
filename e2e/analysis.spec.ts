@@ -111,6 +111,31 @@ test("Analysebrett: sehr schnelles Ziehen bringt die Bewertung nicht durcheinand
   ).toBeVisible({ timeout: 30_000 });
 });
 
+test("Analysebrett: Damenopfer mit Schach wird bewertet (Lasker–Thomas)", async ({
+  page,
+}, info) => {
+  test.skip(info.project.name !== "iphone-390", "einmal reicht (Engine)");
+  test.setTimeout(150_000);
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/analysis");
+  const moves =
+    "d2d4 e7e6 g1f3 f7f5 b1c3 g8f6 c1g5 f8e7 g5f6 e7f6 e2e4 f5e4 c3e4 b7b6 f3e5 e8g8 f1d3 c8b7 d1h5 d8e7";
+  for (const m of moves.split(" ")) await play(page, m.slice(0, 2), m.slice(2));
+  await expect(
+    page.locator('[data-square="e7"] img[alt="move-icon"]')
+  ).toBeVisible({ timeout: 30_000 });
+  // 11. Dxh7+ – vorher kam hier gar keine Bewertung
+  await play(page, "h5", "h7");
+  await expect(
+    page.locator('[data-square="h7"] img[alt="move-icon"]')
+  ).toBeVisible({ timeout: 30_000 });
+  // 11… Kxh7 ebenfalls
+  await play(page, "g8", "h7");
+  await expect(
+    page.locator('[data-square="h7"] img[alt="move-icon"]')
+  ).toBeVisible({ timeout: 30_000 });
+});
+
 test("Analysebrett: geladene PGN öffnet die volle Review", async ({
   page,
 }, info) => {

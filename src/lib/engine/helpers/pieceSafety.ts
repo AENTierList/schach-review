@@ -240,6 +240,9 @@ const isTrapped = (fen: string, piece: BoardPiece): boolean => {
     return false;
   }
   return moves.every((m) => {
+    // Steht der Gegner im Schach, ist bei gedachtem Zugrecht auch „König schlagen“
+    // dabei – die Figur ist dann nicht eingesperrt, sie gibt ja Schach
+    if (m.captured === "k") return false;
     const c = new Chess(b.fen());
     try {
       c.move(m.san);
@@ -263,6 +266,19 @@ export interface SacrificeInfo {
  * denen das Schlagen mehr kostet, und Figuren, die ohnehin verloren waren.
  */
 export const getSacrifice = (
+  fenBefore: string,
+  uci: string
+): SacrificeInfo | null => {
+  // Eine ungewöhnliche Stellung darf nie die ganze Bewertung abbrechen
+  try {
+    return findSacrifice(fenBefore, uci);
+  } catch (error) {
+    console.warn("Opfer-Erkennung fehlgeschlagen", fenBefore, uci, error);
+    return null;
+  }
+};
+
+const findSacrifice = (
   fenBefore: string,
   uci: string
 ): SacrificeInfo | null => {
