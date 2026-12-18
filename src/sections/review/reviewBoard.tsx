@@ -23,6 +23,8 @@ export interface ReviewBoardProps {
   /** Schlüssel, der sich bei jedem neuen Zug ändert (startet die Icon-Animation neu) */
   moveKey?: string | number;
   arrows?: Arrow[];
+  /** Felder mit farbigem Rahmen (Studienmarkierungen), Feld → Farbe */
+  highlights?: Record<string, string>;
   animationMs?: number;
   /** zusätzliche Ebene über dem Brett (Effekte) */
   overlay?: ReactNode;
@@ -54,6 +56,7 @@ export default function ReviewBoard({
   classification,
   moveKey,
   arrows = [],
+  highlights,
   animationMs = 220,
   overlay,
   showIcon = true,
@@ -119,6 +122,9 @@ export default function ReviewBoard({
 
   const squareStyles = useMemo(() => {
     const extra: Record<string, CSSProperties> = {};
+    const marks: Record<string, CSSProperties> = {};
+    for (const [sq, color] of Object.entries(highlights ?? {}))
+      marks[sq] = { boxShadow: `inset 0 0 0 4px ${color}cc` };
     if (selected)
       extra[selected] = { backgroundColor: "rgba(255, 235, 59, 0.55)" };
     for (const t of targets)
@@ -126,17 +132,19 @@ export default function ReviewBoard({
         background:
           "radial-gradient(circle, rgba(0,0,0,0.28) 22%, transparent 24%)",
       };
-    if (!lastMove) return extra;
+    if (!lastMove) return { ...marks, ...extra };
     const color = classification
       ? CLASSIFICATION_COLORS[classification]
       : "#f6f669";
     const style: CSSProperties = { backgroundColor: `${color}80` };
-    return {
+    const merged: Record<string, CSSProperties> = {
       [lastMove.from]: style,
       [lastMove.to]: style,
-      ...extra,
-    } as Record<string, CSSProperties>;
-  }, [lastMove, classification, selected, targets]);
+    };
+    for (const [sq, st] of Object.entries(marks))
+      merged[sq] = { ...merged[sq], ...st };
+    return { ...merged, ...extra };
+  }, [lastMove, classification, selected, targets, highlights]);
 
   const icon =
     lastMove && classification && showIcon

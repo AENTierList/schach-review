@@ -1,0 +1,2343 @@
+[Event "Masterclass - Hyperaccelerated Dragon"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[Variant "Standard"]
+[StudyName "Sicilian - Hyperaccelerated Dragon"]
+[Annotator "drachii"]
+[Orientation "black"]
+
+1. e4 c5 2. Nf3 {This line with 3.d4 usually transposes...} (2. d4
+{[%cal Gc5d4]} 2... cxd4 {[%cal Gc2c3,Yg1f3,Yd1d4]} 3. c3
+{This sacrifice of the c-pawn for fast development signifies the start of a Smith-Morra-like game by white. Accepting it is generally the best move, although it can lead to very sharp positions and might play into white's preparation. If black continues with an HAD setup, they have to be especially careful not to get their kingside knight trapped and might want to give a pawn back to release some pressure later. [%cal Gd4c3,Yg8f6,Yd4d3]}
+(3. Nf3
+{This would be the reasonable move to play, but if white wanted this position, they would have played the usual move order. But this strange variation is called the Morphy Gambit, and usually black plays with the queen and pawns on the queenside. It is possible to go into Dragon structures here, but not the very best continuation. [%cal Ga7a6,Gd8a5,Yg7g6,Ye7e6,Ye6e5,Yg8f6,Gb8c6,Gd7d6]}
+3... Qa5+ {[%cal Gc2c3,Gd1d2,Gc1d2]} (3... g6 {[%cal Gf3d4,Gd1d4]} 4. Nxd4
+{And this transposes into the usual 4. Nxd4 Variations.} (4. Qxd4
+{And this transposes into the usual 4. Qxd4 Variation.})) (3... a6
+{[%cal Gf1c4,Gd1d4,Gf3d4,Yc2c3]}) 4. c3 {[%cal Gd4c3,Yb8c6,Yg8f6]} 4... dxc3
+{[%cal Gb1c3]} (4... Nc6 {[%cal Gf3d4,Gb2b4]} 5. b4 {[%cal Ga5c7,Ya5h5,Yc7d8]}
+5... Qc7 {[%cal Gb4b5]} 6. b5 {[%cal Gc6e5]} 6... Ne5 {[%cal Gf3e5,Yc3d4]} 7.
+Nxe5 {[%cal Gc7e5]} 7... Qxe5 {[%cal Gd1d4]} 8. Qxd4 {[%cal Ge5d4,Yd7d6,Ge5c7]}
+8... Qc7 {[%cal Gf1e2,Gc1e3,Ye4e5,Yc3c4]}) (4... Nf6 {[%cal Ge4e5,Yf1d3]} 5. e5
+{[%cal Gd4c3,Gf6e4]} 5... dxc3 {[%cal Gb1c3,Re5f6]} 6. Nxc3 {[%cal Gf6e4]} 6...
+Ne4 {[%cal Be4c3,Ba5c3,Bc3e1,Gd1d5,Yd1c2]} 7. Qd5 {[%cal Ga5d5]} 7... Qxd5
+{[%cal Gc3d5]} 8. Nxd5 {[%csl Bc7] [%cal Ge8d8,Rb8a6]} 8... Kd8
+{[%cal Gf1d3,Gc1e3]} (8... Na6 {[%cal Gf1a6]} 9. Bxa6 {[%cal Gb7a6]} 9... bxa6
+{[%cal Gd5c7]} 10. Nc7+ {[%cal Bc7a8,Bc7e8,Ge8d8]})) 5. Nxc3
+{[%cal Gb8c6,Gg8f6]} 5... Nc6 {[%cal Gf1c4,Gc1d2]} 6. Bd2
+{[%cal Ge7e6,Gd7d6,Gg8f6]} (6. Bc4
+{Leitao, Rafael Duailibe - Correa, Aron Antunes, 1-0, BRA-ch62, 1995, https://lichess.org/JXRp5wxe [%cal Gg8f6,Ge7e6]}))
+(3. Qxd4 {[%cal Gg8f6,Ge7e6,Gb8c6]} 3... Nc6 {[%cal Gd4d3,Gd4a4]} (3... Nf6
+{Engine preferres this [%cal Gb1c3,Gd4d3]} 4. Nc3 {[%cal Gb8c6]} 4... Nc6
+{[%cal Gd4d3,Gd3d1]}) 4. Qd3 {[%cal Gg7g6,Yg8f6]} 4... g6 {[%cal Gg1f3]} 5. Nf3
+{[%cal Gg8f6,Gf8g7]} 5... Bg7 {[%cal Gb1c3,Gf1e2,Yh2h3]} 6. Be2 {[%cal Gg8f6]}
+6... Nf6 {[%cal Gb1c3,Gc2c4,Re4e5]} 7. Nc3 (7. c4
+{[%cal Gd7d6,Ge8g8,Gh8f8,Yb7b6]} 7... O-O {[%cal Gb1c3,Ge1g1,Gh1f1]}) (7. e5
+{[%cal Gf6g4]} 7... Ng4 {[%cal Bg4e5,Bc6e5,Ge1g1,Gh1f1,Gb1c3,Gc2c4,Ye5e6]} 8.
+O-O {[%cal Gg4e5,Gc6e5]} (8. e6 {[%cal Gf7e6,Yd7e6,Bd3d8]} 8... fxe6
+{[%cal Ge1g1,Gh1f1,Yh2h3,Gf3g5]} 9. O-O {[%cal Gd7d5,Ye8g8,Yh8f8]} (9. Ng5
+{[%cal Be2g4,Gg4f6,Yg4e5,Yd8b6]} 9... Nf6 {[%cal Gh2h4,Ge1g1,Gh1f1,Be8g8,Bh8f8]})
+9... d5 {[%cal Gc2c4,Gh2h3,Yb1c3]} 10. c4 {[%cal Ge8g8,Gh8f8,Yd8d6]}) 8... Ngxe5
+{[%cal Gf3e5,Gd3d1]} 9. Nxe5 {[%cal Gc6e5,Gg7e5]})) 3... dxc3 {[%cal Gb1c3]} (3...
+Nf6
+{This is playable, but weird, see the next few main moves. [%cal Ge4e5,Yd1d4]}
+4. e5 {[%cal Gf6d5]} 4... Nd5 {[%cal Gc3d4,Gg1f3]} 5. Nf3 {[%cal Gb8c6,Gd7d6]}
+5... Nc6 {[%cal Gf1c4,Gc3d4]}) (3... d3
+{[%cal Gf1d3,Gc3c4] The Push Variation of a declined Smith-Morra. Probably playable in the dragon, but is not yet looked at in this study [TO DO]}
+4. Bxd3 {[%cal Gg7g6,Gb8c6]} (4. c4
+{Engine's choice, probably very similar to the 3.c4 variations [see chapter above].})
+4... g6 {[%cal Gg1f3,Gb1a3]} 5. Nf3 {[%cal Gf8g7,Gb8c6,Gd7d6]} 5... Bg7
+{[%cal Gb1a3,Gc1f4,Ge1g1,Gh1f1]} 6. O-O {[%cal Gd7d6,Gb8c6]} 6... Nc6
+{[%cal Gh2h3,Gd1e2,Gc3c4]}) 4. Nxc3 {[%cal Gb8c6,Yg7g6]} 4... Nc6
+{[%cal Gf1c4,Gg1f3]} (4... g6 {[%cal Ge4e5,Gg1f3,Yf1c4]} 5. e5
+{[%cal Gf8g7,Gb8c6]} (5. Nf3 {[%cal Gb8c6,Gf8g7]} 5... Nc6
+{[%cal Gf1c4,Ge4e5,Yh2h4]} 6. Bc4 {[%cal Gf8g7]} 6... Bg7
+{[%cal Ge4e5,Ye1g1,Yh1f1,Yc1f4]} 7. e5
+{Even though the pawn on e5 looks like easy loot, it's actually poisoned and may not be captures until after black castled! Play like Gata: https://lichess.org/DxAPep8C/black [%cal Gg8h6,Yd7d6,Rc6e5]}
+(7. Ng5 {[%csl Bf7] [%cal Gc6e5,Gg8h6]} 7... Nh6 (7... Ne5 {[%cal Rf2f4,Be5c4]}
+8. Bb3 {[%cal Gh7h6,Ge7e6]} 8... h6 {[%cal Gg5f3]})) 7... Nh6
+{[%cal Ge1g1,Gh1f1,Gc1f4]} (7... Nxe5 {[%cal Gf3e5]} 8. Nxe5 {[%cal Gg7e5]} 8...
+Bxe5 {[%cal Gc4f7]} 9. Bxf7+ {[%cal Ge8f7]} 9... Kxf7 {[%cal Gd1d5]} 10. Qd5+
+{[%cal Gf7g7,Rf7f6]} 10... Kg7 {[%cal Gd5e5]} (10... Kf6 {[%cal Gc1g5]} 11. Bg5+
+{[%cal Gf6g7,Rf6g5]} 11... Kg7 {[%cal Gd5e5]} (11... Kxg5 {[%cal Gd5e5]} 12.
+Qxe5+ {[%cal Gg5h6]} 12... Kh6 {[%cal Ge5h8]} 13. Qxh8) 12. Qxe5+ {[%cal Gg8f6]}
+12... Nf6 {[%cal Ge5g3,Ge1g1,Gh1f1]}) 11. Qxe5+ {[%cal Gg8f6]} 11... Nf6
+{[%cal Ge5g3,Ge1g1,Gh1f1]}) 8. O-O {[%cal Ge8g8,Gh8f8]} 8... O-O
+{[%csl Be5] [%cal Gc1f4,Gf1e1,Bg7e5,Bc6e5]} 9. Bf4 {[%cal Gh6f5,Gd7d6]} 9... Nf5
+{[%cal Gg2g4,Yc3e4]} 10. g4 {[%cal Gd7d6,Yf5h6]} 10... d6
+{Best move according to stockfish, scarificing the knight for an open white kingside!? [%cal Gg4f5]}
+11. gxf5 {[%cal Gd6e5,Rc8f5]} 11... dxe5 {[%cal Gf4e3,Gd1d8]} (11... Bxf5
+{This moveorder allows white more active play than necessary. [%cal Ge5d6]} 12.
+exd6 {[%cal Gf5g4,Ye7d6]} 12... Bg4 {[%cal Gh2h3]} 13. h3 {[%cal Yg4h3,Yg4h5]})
+12. Be3 {[%cal Gc8f5,Yg6f5]} 12... Bxf5 {[%cal Gd1d8,Gc4d5]} 13. Qxd8
+{[%cal Gf8d8,Ga8d8]}) 5... Nc6 {[%cal Gg1f3,Gc1f4]} (5... Bg7
+{[%cal Gg1f3,Gf1c4,Gc1f4]} 6. Nf3 {[%cal Gb8c6]} 6... Nc6
+{Transposes [%cal Gf1c4,Yc1f4]} 7. Bc4 {[%cal Gc6e5,Gg8h6]}) 6. Nf3
+{[%cal Gf8g7,Yf7f6,Yg8h6]} 6... Bg7 {[%cal Gf1c4,Yc1f4]} 7. Bc4
+{[%cal Gg8h6,Gd7d6]} (7. Bf4 {[%cal Gg8h6,Yf7f6]} 7... Nh6 {[%cal Gf1c4,Gc4b5]}
+8. Bc4 {[%cal Ge8g8,Gh8f8,Gd7d6]} 8... O-O (8... d6
+{Strange computery line, giving back the pawn. [%cal Ge5d6,Yd1e2,Yf4h6]} 9. exd6
+{[%cal Gh6f5,Ye8g8,Yh8f8]} 9... Nf5 {[%cal Gc3e4,Ge1g1,Gh1f1]} 10. Ne4
+{[%cal Ge8g8,Gh8f8,Yh7h6]} 10... O-O {[%cal Ge1g1,Gh1f1,Ya1c1]} 11. O-O
+{[%cal Ge7d6,Yh7h6]} 11... exd6 {[%cal Ga1c1,Gf1e1]})) 7... Nh6
+{[%cal Ge1g1,Gh1f1,Gc1f4]}) 5. Nf3 {[%cal Ge7e6,Gd7d6,Yh7h6,Yg7g6]} 5... g6
+{[%cal Gf1c4,Ge4e5,Gc4b5]} (5... e6
+{Most common continuation, going into a Kan or Taimanov Sicilian structure, arguably the better setup. [%cal Ba7a6,Bd8c7,Bg8f6,Bf8e7,Be7d6,Bd6b4]})
+(5... d6
+{This can transpose into a Najdorf or regular Dragon structure. [%cal Gf1c4,Gc4b5,Yd1b3]})
+6. Bc4 {[%cal Yg8f6,Gf8g7]} (6. Bb5 a6 {[%cal Gb5c6,Yb5c4]} 7. Bxc6
+{[%cal Gd7c6,Gb7c6]} 7... dxc6 {[%cal Gd1d8,Yd1b3]} 8. Qxd8+ {[%cal Ge8d8]} 8...
+Kxd8 {[%cal Gc3a4,Yc1f4]}) (6. e5 {[%cal Gf8g7,Gf7f6]} 6... Bg7 {[%cal Gf1c4]}
+7. Bc4 {[%cal Gg8h6,Gd7d6,Yc6e5]} 7... Nh6
+{[%cal Bh6g4,Bg4e5,Ge1g1,Gh1f1,Gc1f4]} (7... d6) (7... Nxe5 $6 {[%cal Gf3e5]} 8.
+Nxe5 {[%cal Gg7e5]} 8... Bxe5 {[%cal Gc4f7]} 9. Bxf7+ {[%cal Ge8f7]} 9... Kxf7
+{[%cal Gd1d5,Bd5e5,Bd5f7]} 10. Qd5+ {[%cal Gf7g7]} 10... Kg7 {[%cal Gd5e5]} 11.
+Qxe5+ {[%cal Gg8f6]} 11... Nf6 $14 {[%cal Ge5f4,Ge1g1,Gh1f1]})) 6... Bg7
+{[%cal Ge4e5,Yc1f4,Ye1g1,Yh1f1,Yd1b3]} 7. e5
+{This is the move Smith-Morra-Guru Marc Esserman consideres best. See GM Naroditsky play white in this variation: https://www.youtube.com/watch?v=7ntWn4K1_E4 [%cal Gg8h6,Yc6e5,Ge7e6,Gd7d6]}
+(7. Bf4
+{Eninge likes d6 slightly better to prevent white from playing e5, but Nf6 is more in the spirit of the opening. [%cal Bc3b5,Bb5c7,Bf4c7,Gg8f6,Gd7d6,Be4e5]}
+7... Nf6 {[%cal Ge4e5,Gh2h3]} 8. e5 {[%cal Gf6h5]} 8... Nh5
+{[%cal Gf4g5,Yf4g3,Yf4e3]} 9. Bg5 {[%cal Ge8g8,Gh8f8,Gh7h6]} 9... O-O
+{[%cal Gc3d5,Ye1g1,Yh1f1]} 10. Nd5
+{[%csl Be7] [%cal Gh7h6,Gb7b5,Bd8a5,Ba5e1,Ba5b5,Bg5e7,Bd5e7,Bc6e7]} 10... h6
+{[%cal Gg5h4,Rg5e3]} 11. Bh4 {[%cal Yd8a5,Yd7d6,Gb7b5]} (11. Be3
+{Too passive, this gives all the initiative to black. [%cal Gd7d6]}) 11... b5
+{[%cal Rc4b5,Yc4b3,Yc4d3,Gc4e2]} 12. Be2 (12. Bxb5 {[%cal Gd8a5,Gg6g5]} 12...
+Qa5+ {[%cal Gd5c3]} 13. Nc3 {[%cal Gc6e5,Ya8b8,Ba5c3,Bg7c3,Bc3b5,Yg6g5]} 13...
+Nxe5 {[%cal Bg7c3,Ba5c3,Bc3e1,Bc3b5,Ge1g1,Gh1f1,Ga2a4]})) (7. Qb3
+{This typical idea in the smith morry leads to complicated structures and sharp lines. With correct play black should be better, but it's easy to go wrong here. [%cal Bb3f7,Gc6a5,Ye8f8]}
+7... Na5 {[%cal Gc4f7,Ba5c4,Yb3b4,Ba5b3]} 8. Bxf7+ {[%cal Ge8f8]} (8. Qb4
+{If white chickens out of their sharp plan black can relax, play normal chess moves and enjoy a little better position. [%cal Gd7d6,Ga5c6,Ya5c4]})
+8... Kf8 {[%cal Gb3d5,Yb3b5]} 9. Qd5 {[%cal Gg8f6]} (9. Qb5
+{This is a tricky sideline, players for white might have prepared. Bad for white, it black knows how to play, but could be potentially crushing. [%cal Gf8f7,Bf3g5,Bg5e6,Bf7e8,Bb5e8]}
+9... Kxf7 {[%cal Gf3g5]} 10. Ng5+ {[%cal Gf7e8]} 10... Ke8 {[%cal Gg5e6]} 11.
+Ne6 {[%cal Be6g7,Be6d8,Rd7e6,Bb5e8,Ga7a6,Yg7c3]} 11... a6 {[%cal Ge6g7,Yb5a4]}
+12. Nxg7+ {[%cal Ge8f7]} 12... Kf7 {[%cal Gb5e5]} 13. Qe5 {[%cal Gd7d6,Ga5c6]}
+13... d6 {[%cal Gg7e6,Ye5d4]} 14. Ne6 {[%cal Gd6e5,Rc8e6,Be5h8,Be6d8]} (14. Qd4
+{[%cal Ge7e5]} 14... e5 {[%cal Gd4d3,Gd4e3,Bf7g7,Gd3d2]}) 14... dxe5
+{[%cal Ge6d8]} (14... Bxe6 {[%cal Ge5h8]} 15. Qxh8) 15. Nxd8+ {[%cal Gf7e8]}
+15... Ke8 {[%csl Bg8,Bc8,Ba5,Bc3,Bc1,Rd8] [%cal Gf2f4,Be8d8,Ye1g1,Yh1f1]}) 9...
+Nf6 {[%cal Yd5d3,Gd5d2]} 10. Qd2 {[%cal Gf8f7]} 10... Kxf7 {[%cal Ge4e5]} 11. e5
+{[%cal Gf6g8,Ya5c4,Rf6g4]} 11... Ng8
+{Best move and only continuation to keep the advantage acording to engine! [%cal Gd2f4,Gb2b4]}
+(11... Nc4
+{Not recommended! Risking much, leads to very messy game where black has to find best moves to keep equality [%cal Gd2f4,Yd2e2]}
+12. Qf4 {[%cal Bf4c4,Be5f6,Gd7d5,Yc4e5]} 12... d5 {[%cal Ge1g1,Gh1f1,Ge5f6]} 13.
+O-O {[%cal Gc8f5]} (13. exf6 {[%cal Gg7f6]} 13... Bxf6
+{[%cal Ge1g1,Gh1f1,Bh7h5,Bc8f5,Bd8b8]}) 13... Bf5 {[%cal Ge5f6]} 14. exf6
+{[%cal Gg7f6]} 14... Bxf6 {[%cal Gg2g4]} 15. g4 {[%cal Ge7e5]} 15... e5
+{[%cal Gf4g3]} 16. Qg3 {[%cal Gd5d4,Yf5e4,Ye5e4,Bg4f5,Bg6f5,Bh8g8,Bg8g1]} 16...
+d4 {[%cal Gc3e2,Yg4f5]} 17. gxf5 {[%cal Gg6f5]} 17... gxf5 {[%cal Gf3g5]} 18.
+Ng5+ {[%cal Gf6g5]} 18... Bxg5 {[%cal Gc1g5]} 19. Bxg5 {[%cal Gd8d7,Gd8g5]}
+19... Qd7) (11... Ng4 {[%cal Gd2f4]} 12. Qf4+
+{[%cal Gf7g8,Gf7e8,Bf4f7,Gg4f6,Bf4g4]}) 12. Qf4+ {[%cal Gf7e8]} 12... Ke8
+{[%cal Ge1g1,Gh1f1,Yb2b4]} 13. O-O {[%cal Gg8h6,Ya5c6]} 13... Nh6 {[%cal Gf1e1]}
+14. Re1 {[%cal Ga5c6,Gh6f5]} 14... Nc6 {[%cal Gc3b5]} 15. Nb5
+{[%cal Bb5d6,Be5d6,Be7d6,Be1e8,Gd8a5,Yh6f5]} 15... Qa5
+{[%cal Ba5b5,Ga2a4,Gb5d6]} (15... Nf5
+{White now has only one move to keep the initiative, everything other than g4 is losing. And even after g4 black sacrifices the knight for initiative and a half-open file to the white king. [%cal Rf4e4,Gg2g4,Bh8f8,Bf8f4]}
+16. g4 {Only move here for white to keep an adavantage [%cal Gh8f8,Yd8b6]} (16.
+Qe4
+{This move just as a random example of any other move than g4! [%cal Gd8b6,Ga7a6]}
+16... Qb6 {[%cal Ga2a4,Gb5d6,Gb5c3]} (16... a6 {[%cal Gb5c3]} 17. Nc3
+{[%cal Ge7e6,Gd7d6]})) 16... Rf8 {[%cal Gg4f5]} 17. gxf5 {[%cal Gf8f5]} 17...
+Rxf5 {[%cal Gf4c4]} 18. Qc4 {[%cal Bc4g8,Ge8f8]} 18... Kf8 {[%cal Rc4g8,Gb5d4]}
+19. Nbd4 {[%cal Gf5h5,Yc6d4,Ge1e4]} 19... Rh5 {[%cal Gc1f4,Gd4c6,Yd7c6,Ge1e4]})
+16. a4 {[%cal Gh6f5,Yh8f8]} (16. Nd6+ {[%cal Ge8d8,Re7d6]} 16... Kd8
+{[%cal Gf4h4,Gf4e4]} (16... exd6 {[%cal Ge5d6,Be1e8]} 17. exd6+ {[%cal Ga5e1]}
+17... Qxe1+ {[%cal Gf3e1]} 18. Nxe1 {[%cal Gb7b6,Yh6f5]}) 17. Qh4
+{[%cal Bc1h6,Bh4h6,Bh6f7,Bd6f7,Gh6f5]} 17... Nf5 {[%cal Bf5h4,Rd6f7,Gd6f5]} 18.
+Nxf5 {[%cal Gg6f5]} 18... gxf5 {[%cal Gc1f4]}) 16... Nf5 {[%cal Gb2b4]} 17. b4
+{[%cal Ga5b4,Bb5c7,Bc1d2,Ya5b6,Yc6b4]} 17... Qxb4 {[%cal Gb5c7]} (17... Nxb4
+{[%cal Gc1d2]} 18. Bd2 {[%cal Gg7h6]} 18... Bh6 {[%cal Gf4b4]} 19. Qxb4
+{[%cal Gh6d2]} 19... Bxd2 {[%cal Gb4d2]} 20. Qxd2 {[%cal Ga5d2]} 20... Qxd2
+{[%cal Gf3d2]} 21. Nxd2 {[%cal Bb5c7,Ge8f7,Bc7e8,Bc7a8]} 21... Kf7
+{[%cal Ga4a5,Gd2f3]}) 18. Nc7+ {[%cal Ge8d8]} 18... Kd8 {[%cal Gc7a8]} 19. Nxa8
+{[%cal Gf5d4,Yb4e1]} 19... Nfd4 {[%cal Ge1e4]} (19... Qxe1+
+{This crazy move is a computer line, arguing two blacks rooks and minor pieces will be better than white's queen and minor pieces, regarding the knight on a8 a prisoner of war about to be executed. [%csl Ba8] [%cal Gf3e1,Ra8b6,Ra8c7,Bg7e5,Be5f4,Be5a1]}
+20. Nxe1 {[%cal Gg7e5]} 20... Bxe5 {[%cal Be5f4,Be5a1,Gf4c4,Gf4d2]} 21. Qc4
+{[%cal Ge5a1]} 21... Bxa1 {[%cal Ge1f3,Ge1c2,Ge1d3]} 22. Nd3
+{[%cal Gf5d6,Gh8f8]} 22... Rf8 {[%cal Gc1f4,Gc4f4,Gd3b4]} 23. Qf4
+{[%cal Ba8c7,Bf4c7,Gd7d6,Bf4f8]} 23... d6 {[%cal Rf4c7,Ra8c7,Gg2g4]} 24. g4 Be6
+{[%cal Gg4f5]} 25. gxf5 {[%cal Gg6f5]} 25... gxf5
+{[%cal Gg1f1,Gf4h6,Bd8d7,Bf8a8]}) 20. Re4 {[%cal Gb4c3,Gh8f8]} 20... Rf8
+{[%cal Gf4e3]} 21. Qe3 {[%cal Gd4f3]} 21... Nxf3+ {[%cal Gg2f3]} 22. gxf3
+{[%cal Gb4a5]} 22... Qa5
+{[%cal Gc1b2,Gf3f4,Gc1d2,Bd2c3,Bb2e5,Be3e5,Bc6e5,Bg7e5,Ba5e5]} 23. Bb2
+{[%cal Gb7b6,Ya5d5]} 23... b6 {[%cal Gf3f4,Ga1c1,Gc1d1,Bc8b7,Bb7a8]} 24. Rc1
+{[%cal Gc8b7,Ya5d5]} 24... Bb7 {[%cal Gb2c3]} 25. Bc3
+{[%csl Bb6] [%cal Ga5c5,Ga5a6,Rc5d5,Ba8b6]} 25... Qc5 {[%cal Gc3d4]} (25... Qd5
+{[%cal Ga8b6]} 26. Nxb6 {[%cal Ga7b6]} 26... axb6 {[%cal Ge3b6]} 27. Qxb6+
+{[%cal Gd8c8]} 27... Kc8
+{This now gets hard to defend! [%cal Bc1c8,Bb1b7,Gc3a1,Gc1b1]}) (25... Qa6
+{[%cal Ge3d2,Ye4f4]} 26. Qd2 (26. Rf4 {[%cal Gf8f5,Gg6g5]})) 26. Bd4
+{[%cal Gc5a5,Gc6d4]} 26... Qa5 {[%cal Ba5c5,Bc5a5,Bc3d4,Gd4c3]} (26... Nxd4
+{[%cal Gc1c5]} 27. Rxc5 {[%cal Gd4f3]} 27... Nxf3+ {[%cal Gg1g2,Gg1h1]} 28. Kg2
+bxc5 {[%cal Ge4b4,Ge3c5,Bb7e4,Bb7a8]})) 7... Nh6
+{Even though the pawn looks edible, taking it could give white a little edge with a little bit of tactics. So the more solid approach is just to develop normally for now. [%cal Ge1g1,Gh1f1,Gc1f4,Yd1b3]}
+(7... Nxe5
+{Very sharp line, only recommended if you know what you're going into. [%cal Gf3e5]}
+8. Nxe5 {[%cal Gg7e5]} 8... Bxe5 {[%cal Gc4f7,Ye1g1,Yh1f1]} 9. Bxf7+
+{[%cal Ge8f7]} 9... Kxf7 {[%cal Gd1d5]} 10. Qd5+ {[%cal Gf7g7,Bd5f7,Bd5e5]}
+10... Kg7 {[%cal Gd5e5]} 11. Qxe5+ {[%cal Gg8f6]} 11... Nf6
+{[%cal Ge1g1,Gh1f1,Ye5e3,Ye5g3]} 12. O-O {[%cal Gd7d6,Yh7h6]} 12... d6
+{White is a little bit better, mainly because of king safety and their active queen. White now has a multitude of different continuations to choose from. [%cal Ge5e3,Ge5d4,Ge5g5,Ge5f4,Gf4g3]}
+13. Qe3 {[%cal Bc1h6,Gc8d7,Yd7f5,Yh7h6,Yh6h5,Gh8f8,Gf6g4]} (13. Qg5
+{[%cal Gh7h6]} 13... h6 {[%cal Gg5e3]} 14. Qe3 {[%cal Gc8d7,Ge7e5]}) 13... Re8
+{[%cal Ge3h6,Gf1e1]} (13... Rf8 {[%cal Gf1e1,Ge3h6]} 14. Qh6+
+{[%cal Gg7g8,Gg7h8]} (14. Re1 {[%cal Gf8f7]} 14... Rf7 {[%cal Ge3h6]}) 14... Kg8
+{[%cal Gc1g5,Gh6h4]}) 14. Re1 {[%cal Yc8d7,Yd7f5,Yb7b6,Yg7g8,Yf6g4]} (14. Qh6+
+{[%cal Gg7g8]} 14... Kg8 {[%cal Gc1g5,Gf1e1]})) 8. O-O
+{[%cal Ge8g8,Gh8f8,Ye7e6,Yd7d6,Yh6g4]} (8. Qb3
+{This move is a common idea in the Smith-Morra, but too slow at this stage of the game. [%cal Bb3f7,Ge8g8,Gh8f8]}
+8... O-O {[%cal Bc6a5,Ba5b3,Ba5c4,Gc1h6]} 9. Bxh6 {[%cal Gg7h6,Yc6a5]} 9... Bxh6
+{[%cal Ge1g1,Gh1f1]} 10. O-O {[%cal Gc6a5,Gd7d6,Ga8b8,Gh6g7]}) (8. Bf4
+{[%cal Ge8g8,Gh8f8,Gd7d6]} 8... O-O {[%cal Ge1g1,Gh1f1,Yh2h3,Yd1e2]} (8... d6
+$146
+{Engine's choice! Potentially sacrificing a pawn for faster development (white better not take it). [%cal Bh6f5,Ge5d6,Yf4h6]}
+9. exd6 {[%cal Gh6f5,Ye8g8,Yh8f8]} 9... Nf5
+{[%cal Gc3e4,Ge1g1,Gh1f1,Yc3b5,Yd6e7]} 10. Ne4 {[%cal Ge8g8,Gh8f8,Yh7h6]} (10.
+dxe7 $6 {[%cal Gd8e7]} 10... Qxe7+ {[%cal Gd1e2]} 11. Qe2
+{[%cal Ge7e2,Ye8g8,Yh8f8]} 11... Qxe2+ {[%cal Gc4e2,Yc3e2,Ge1e2]} 12. Bxe2 $15
+{[%cal Ge8g8,Gh8f8,Gc8e6]}) 10... O-O $10 {[%cal Ge1g1,Gh1f1,Be7d6]}) 9. O-O
+{[%cal Gd7d6,Gd6d5,Gh6f5]} 9... d6 {[%cal Ge5d6,Yf4h6,Yd1e2,Bc8g4]} 10. exd6
+{[%cal Gh6f5,Yc8g4,Ge7d6]} 10... exd6 $10
+{For some reason the engine is in no hurry to take the pawn for white now. Many moves are evaluated completly equal, so from a black perspective the opening was a succes. [%cal Gf1e1,Gd1d2,Gh2h3,Yf4d6]}
+(10... Nf5
+{Like in similar variations black can give the pawn back now for a more active setup. [%cal Gd6e7,Yc3e4,Yd1e2]}
+11. dxe7 {[%cal Gd8e7,Gf5e7,Yc6e7,Bc6d4,Bc6e5]} 11... Qxe7
+{[%cal Ga1c1,Gf1e1,Gc3d5,Be7c5]} (11... Nfxe7 {[%cal Gh2h3,Gf3g5,Gd1d8]}))) 8...
+O-O {[%csl Be5] [%cal Gf1e1,Bg7e5,Bc6e5,Bf3e5,Gc1f4]} 9. Bf4
+{Here best continuation for black is to sacrifice a pawn back to open the center and get their pieces into the game. [%cal Gh6f5,Ge7e6,Gd7d6,Gd6d5]}
+9... d6 {[%cal Ge5d6]} 10. exd6 {[%cal Bf5e7,Ge7d6,Gh6f5]} 10... Nf5
+{Engine likes this line, giving back the pawn for open files in the center and a reactivated knight. The extra pawn is lost anyway, as seen in the main line. [%cal Gd6e7]}
+(10... exd6 {[%cal Gf1e1,Gd1d2,Gf4d6,Bh6f5,Bf8e8]}) 11. dxe7
+{[%cal Gf5e7,Yd8e7]} 11... Nfxe7 {[%cal Gh2h3,Gf3g5]} 12. h3
+{[%cal Ge7f5,Gc8e6,Gd8d1]} (12. Ng5 {[%cal Gh7h6,Gd8d1]} 12... h6
+{[%cal Gd1d8,Gg5e4]})) (2. c4
+{This is the Staunton-Cochrane Variation of the Sicilian Defense, establishing a very early Maroczy Bind. It is possible to go into a Dragon structure here, usually with the e- and d-pawn on the 6th row and black might try to get a break in the d-file. [%csl Be4,Bc4,Ge6,Gd6,Gc5,Gg6,Gh7,Gf7] [%cal Gb8c6,Gg7g6,Gd7d6]}
+2... Nc6
+{This Nc6 move does not run into Bb5 in this variation, so unlike in the HAD it's safe to play it immediately here. [%cal Rf1b5,Gb1c3,Gg1e2,Yg2g3,Yg1f3]}
+3. Nc3 {[%cal Gg7g6,Ye7e6,Yd7d6]} (3. Ne2
+{Popular variation here. White intends to fianchetto the bishop and push the f-pawn later, so the knight is not in the way on e2. Often these lines just transpose into the main line. [%cal Bg2g3,Bf1g2,Bf2f4,Gg7g6,Gg8f6,Ye7e6,Ye6e5,Yc6d4]})
+3... g6 {[%cal Gg2g3,Gd2d3,Gg1f3,Yf2f4]} 4. g3 {[%cal Gf8g7]} (4. d3
+{[%cal Gf8g7,Gd7d6]} 4... Bg7 {[%cal Gg2g3,Gg1e2,Gf2f4,Gc1e3]}) 4... Bg7
+{[%cal Gf1g2,Gd2d3]} 5. Bg2 {[%cal Gd7d6,Ge7e6,Ga7a6,Gg8f6]} 5... d6
+{[%cal Gg1e2,Gd2d3,Ya2a3]} 6. Nge2 {[%cal Ge7e6,Gh7h5,Gg8f6,Ye6e5,Ya7a6]} (6. d3
+{[%cal Ge7e6,Gg8f6,Ga7a6,Ye6e5,Yc6d4,Yc8d7,Yd8d7]}) 6... e6
+{And this is the typical pawn position in the center for this variation. [%csl Be6,Bd6,Bc5,Be4,Bc4,Bd3] [%cal Ge1g1,Gh1f1,Gd2d3]}
+7. O-O {[%cal Gg8e7,Ya7a6,Yh7h5]} (7. d3 {[%cal Gg8e7,Ya7a6,Yh7h5,Yc8d7]} 7...
+Nge7 {[%cal Ge1g1,Gh1f1,Ga1b1,Gc1e3,Ge3g5]} 8. O-O
+{This transposes into the main line.}) 7... Nge7 {[%cal Gd2d3,Ga1b1,Ga2a3]} 8.
+d3 {[%cal Ge8g8,Gh8f8,Yc8d7,Ya7a6]} 8... O-O
+{[%cal Ga1b1,Gc1e3,Ge3f4,Gf4g5,Ga2a3]} 9. Rb1
+{This move frees the bishop from guarding b2 and also has the idea to later after a3 maybe push the b-pawn. [%csl Bc1,Bb1] [%cal Bb1b2,Be3f4,Bc1d2,Bd2e3,Bf4g5,Gb7b6,Ga8b8,Ga7a6,Gc6d4]}
+(9. Be3
+{This move prepares d4! Black almost always plays Nd4 to prevent this. [%cal Gc6d4,Bd3d4]}
+9... Nd4 {[%cal Gd1d2,Bd2h6,Ga1b1]} 10. Qd2
+{This move makes an exchange of the dragon bishop possible for white. [%cal Bd2h6,Ge7c6,Ga8b8,Gc8d7]}
+10... Nec6 {[%cal Ga1b1,Ye3g5,Ge3h6]} 11. Bh6
+{[%cal Gg7h6,Gc8d7,Ga8b8,Gc6e5,Gf7f6]} (11. Rab1
+{[%cal Gb7b6,Ga8b8,Gd8d7,Ya7a6,Gc8d7]} 11... Rb8 {[%cal Ga2a3,Ge3g5,Gg5h6]}) (11.
+Bg5 {[%cal Gf7f6,Gd8d7,Gd4e2]} 11... f6 {[%cal Gg5h6,Gg5e3]})) 9... b6
+{[%cal Gc1e3,Ga2a3,Ge3g5]} (9... Rb8
+{This will probably transpose into main line. [%cal Gc1e3,Ye3g5,Ya2a3]} 10. Be3
+{Preparing the e4 push, black will prevent it with Nd4. [%cal Gc6d4,Bd3d4,Yf7f5,Ye6e5]}
+(10. a3 {This transposes. [%cal Gb7b6,Gc6d4,Gd8d7]}) 10... Nd4
+{[%cal Gb2b4,Ye3g5]} 11. b4 {[%cal Gb7b6,Yc8d7,Ye7c6,Yf8e8]} 11... b6
+{[%cal Gd1d2,Yf2f4,Ye3d4,Ya2a4]})) (2. Nc3
+{This setup is sometimes played when white wants to play a closed sicilian or a grand prix style attack. This chapter looks at this plan from an HAD perspective (obviously there are other answers to this plan, some might be better suited like the Kan Sicilian). [%cal Bf2f4]}
+2... g6 {[%cal Gf2f4,Gd2d4,Gg1f3]} 3. f4
+{This pair of pawns on the e- and f-pawn are the front of a comming attack on the kingside by white. With correct play they are nothing to worry about. In many variations (especially if white puts a bishop on c4) black will play e6 and put the knight on e7. [%csl Bf4,Be4] [%cal Gf8g7,Gb8c6,Be7e6]}
+(3. d4
+{This move leads to similar play like the variations in chapter 4. Qxd4, but avoids some of the more dangerous lines, since white already committed its knight to c3. [%cal Gc5d4]}
+3... cxd4 {[%cal Gd1d4]} 4. Qxd4 {[%cal Bd4h8,Gg8f6]} 4... Nf6
+{[%cal Gc1e3,Ye3g5,Re4e5,Yf1b5]} 5. Be3 {[%cal Gb8c6,Gf8g7]} (5. e5
+{This move does not work in with that setup for white, because the queen is the only defender of the advanced pawn can be chased around, while black develops. Thus white will fall back in development and black will be better. [%cal Gb8c6,Bc6d4,Bc6e5]}
+5... Nc6 {[%cal Gd4f4]} 6. Qf4 {[%cal Gf6h5]} 6... Nh5 {[%cal Gf4e4,Gf4g5]} 7.
+Qe4 {[%cal Gf8g7]} 7... Bg7 {[%cal Bg7e5,Bc6e5,Gg1f3,Bf3e5]} 8. Nf3
+{[%cal Gd7d6,Ye8g8,Yh8f8]} 8... d6 {[%cal Gf1b5,Ge5d6]} 9. exd6 {[%cal Gd8d6]}
+9... Qxd6 {[%cal Gf1e2,Ge2c4,Gc4b5,Gc1d2]} 10. Bb5 {[%cal Ge8g8,Gh8f8]} 10...
+O-O {[%cal Ge1g1,Gh1f1]} 11. O-O {[%cal Gc8f5]}) (5. Nf3 {[%cal Gb8c6]} 5... Nc6
+{[%cal Gd4d3,Gd4a4]}) (5. Bb5 {[%cal Ga7a6,Gb8c6]} 5... a6 {[%cal Ge4e5,Gd4a4]}
+(5... Nc6 {[%cal Gd4a4,Gb5c6]} 6. Bxc6 {[%cal Gb7c6,Gd7c6]} (6. Qa4
+{[%cal Gf8g7]} 6... Bg7 {[%cal Gg1f3]} 7. Nf3 {[%cal Ge8g8,Gh8f8,Gd8c7]} 7...
+O-O {[%cal Ge4e5]} 8. e5 {[%cal Gf6e8]} 8... Ne8 {[%cal Gc1f4,Yb5c6]} 9. Bf4
+{[%cal Gd7d6,Ga7a6,Ge8c7,Ga8b8]}) 6... dxc6 {[%cal Gd4d8]} (6... bxc6
+{[%cal Ge4e5]} 7. e5 {[%cal Gf6h5,Gf6d5]} 7... Nh5 {[%cal Gg1f3]} 8. Nf3
+{[%cal Gh5g7,Bg7e6,Gd7d5,Gd8b6]}) 7. Qxd8+ {[%cal Ge8d8]} 7... Kxd8
+{[%cal Gc1f4,Gg1f3]}) 6. e5 {[%cal Ga6b5]} 6... axb5 {[%cal Ge5f6]} 7. exf6
+{[%cal Gb8c6]} 7... Nc6 {[%cal Gd4d3,Gf6e7]} 8. Qd3 {[%cal Gb5b4,Gd7d5]} (8.
+fxe7
+{More common move, grabbing another pawn, but conceds the initiative to black. [%cal Gd8e7]}
+8... Qxe7+ {[%cal Gd4e3,Gd4e4]} 9. Qe3 {[%cal Gc6d4]} 9... Nd4
+{[%cal Bd4c2,Ge1d1,Ge3e7]}) 8... b4 {[%cal Gc3b5]} 9. Nb5
+{[%cal Gd7d6,Gd6d5,Gc6e5]} 9... Ne5 {[%cal Gd3d4,Gd4d5]} 10. Qd5 {[%cal Ge7f6]}
+10... exf6 {[%cal Gg1e2,Gg1f3]}) 5... Nc6 {[%cal Yd4d3,Gd4d2]} 6. Qd2
+{[%cal Gf8g7,Gd7d6]} (6. Qd3 {[%cal Bf1e2,Re2b5,Gf8g7,Gf6g4]} 6... Ng4
+{Engine's move, no idea why moving the knight again attacking the bishop would be better than developing the bishop and preparing castling, so here are a few computer moves. [%cal Ge3c1,Ge3d4]}
+(6... Bg7 {Human move, preparing to castle. [%cal Gh2h3,Gf2f3]} 7. h3
+{[%cal Ge8g8,Gh8f8,Gb7b5]} 7... O-O (7... b5
+{Engine move, pawn sacrifice!? The idea behind this move seems to be to open the b-file for the rook. [%csl Bb2] [%cal Gc3b5,Ya2a3,Ba8b8,Bb8b2,Bg7b2]}
+8. Nxb5 {[%cal Ga7a6,Ye8g8,Yh8f8,Yc8a6]} 8... a6 {[%cal Gb5d4,Gb5c3]} 9. Nc3
+{[%cal Ga8b8,Gd8a5]} 9... Rb8 {[%csl Bb2] [%cal Ga1b1,Ge1c1,Ga1d1,Gh8f8]} 10.
+O-O-O {[%cal Ge8g8,Gh8f8,Gd7d6]} (10. Rb1 {[%cal Gd7d5]} 10... d5 {[%cal Gc3d5]}
+11. Nxd5 {[%cal Gf6d5]} 11... Nxd5 {[%cal Gd3d5,Re4d5]} 12. Qxd5
+{[%cal Gd8d5,Gd8c7]} (12. exd5 {[%cal Gc6b4,Gd8a5]} 12... Nb4
+{[%cal Bb4d3,Bb4d5,Bd8d5,Gd3c4,Bb4c2]} (12... Qa5+
+{[%cal Ba5d5,Ba5e1,Ba5a2,Ge3d2,Gd3d2]} 13. Bd2 {[%cal Ga5a2]} 13... Qxa2
+{[%cal Ba2b1,Gb1c1,Gc1d1]} 14. Rc1 {[%cal Gc6b4]} 14... Nb4
+{[%cal Ba2d5,Bb4d5,Bb4d3]}) 13. Qc4 {[%cal Ge8g8,Gh8f8,Yb4d5,Bb4c2]} 13... O-O
+{[%cal Gg1f3,Yf1d3,Ye3d2]} 14. Nf3 {[%cal Gb4d5,Ga6a5]}) 12... Qxd5
+{[%cal Ge4d5]} (12... Qc7 {[%cal Gf1d3]} 13. Bd3 {[%cal Gg7c3,Gc3b2,Gc8e6]}
+13... Bc3+ {[%cal Ge1e2,Ye1f1,Rb2c3]} 14. Ke2 (14. bxc3 {[%cal Gb8b1]} 14...
+Rxb1+ {[%cal Ye1e2]} 15. Ke2
+{Black here is much better, up an exchange and white's rook and knight on the backrank are tied down. [%csl Bg1] [%cal Gc8e6,Ge8g8,Gh8f8,Bb1h1]}
+15... Be6 {[%cal Yd5c5]} 16. Qc5 {[%cal Ge8g8,Gh8f8,Yf7f6]} 16... O-O
+{[%cal Yf2f4]} 17. f4 {[%cal Gf8c8,Gc8b8]})) 13. exd5 {[%cal Gc6b4]} 13... Nb4
+{[%cal Bb4c2,Bb4d5,Bb4a2,Gf1d3,Ge3f4,Bd3c2,Bf4b8]} 14. Bd3
+{[%cal Gc8b7,Ge8g8,Gh8f8,Gb4d3]} (14. Bf4 {[%cal Gb4c2,Gb8b7]}))))) 6... Bg7
+{[%cal Gf2f3,Yh2h3]} 7. f3 {[%cal Ge8g8,Gh8f8,Ga7a6,Gd7d6]} 7... O-O
+{[%cal Ge1c1,Ga1d1,Yh2h4]} 8. O-O-O (8. h4
+{Black going immediately going for a kingside attack without having developed half their pieces should end badly for white, if black reacts properly. [%cal Gh7h5,Ye7e6]}
+8... h5 {[%cal Gg1h3,Gg1e2,Ge1c1,Ga1d1]} 9. Nh3 {[%cal Ga7a6,Gd8a5]} (9. Nge2
+{[%cal Ga7a6,Gd7d6,Yc6e5,Gb7b5]} 9... a6 (9... b5
+{Common idea in the dragon, sacrificing the b-pawn for an open file for the rook and an attack... [%cal Gc3b5,Ba8b8,Bb8b2,Bg7b2]}))))
+3... Bg7 {[%cal Gg1f3,Gg2g3]} 4. Nf3 {[%cal Gb8c6,Ya7a6,Yd7d6]} (4. g3
+{This structure is a playable sideline and should get very sharp, since with all space white has created their king could get a bit lonely down the line. [%cal Bf1g2,Gb8c6,Gd7d6]}
+4... Nc6 {[%cal Gg1f3,Gf1g2]} 5. Nf3 {[%cal Gd7d6,Ye7e6,Yg8f6]} 5... d6
+{d6 is a usefull move here, since d5 would not be beneficial with white's current pawn structure, and it keeps the e-pawn at bay. [%cal Re4e5]}
+(5... Nf6 {Playable, but could get uncomfortably after e5. [%cal Gf1g2,Gd2d3]}
+6. Bg2 {[%cal Ge8g8,Gh8f8,Gd7d6]} 6... O-O {[%cal Ge4e5]} 7. e5
+{[%cal Gf6e8,Yf6g4,Bg4h6,Bh6f5]} 7... Ne8 {[%cal Gd2d3,Ge1g1,Gh1f1,Gd3d4]}))
+4... Nc6
+{Here white has a great choice of possible continuations. Most commonly they develop their bishop to c4 or b5, but also g3, d3 are sometimes seen as are other, quiet moves. Interestingly a4 is a move the engine likes a lot. [%cal Gf1c4,Gc4b5,Ga2a4,Gg2g3,Gd2d3]}
+5. Bb5 {[%cal Gc6d4,Yd7d6]} (5. Bc4 {[%cal Ge7e6,Yd7d6]} 5... e6
+{[%cal Bg8e7,Ge4e5,Gf4f5,Ge1g1,Gh1f1]} 6. O-O {[%cal Gg8e7]} (6. e5
+{Engine's choice move. [%cal Gd7d6,Gd6d5]} 6... d5 {[%cal Ge5d6,Gc4b5]}) (6. f5
+{Most commonly played move, in the spirit of the Grand Prix Attack. The difference being here white is not yet castled and has no rook behind the f-pawn to back it up. With correct play, black is better. Best response is - as in the Grand Prix - gxf5. [%cal Gg6f5,Ye6f5]}
+6... gxf5 {[%cal Ge4f5]} 7. exf5 {[%cal Gd7d5,Gg8h6]} 7... d5
+{[%cal Gc4b5,Yc4b3]} (7... Nh6 {[%cal Gf5e6]} 8. fxe6 {[%cal Gf7e6]} 8... fxe6
+{Black will get a big center, but less king safety. [%csl Be6,Bd7,Bc5] [%cal Bd7d5,Gd2d3,Ge1g1,Gh1f1]}
+9. d3 {[%cal Ge8g8,Gh8f8,Gd7d5]} 9... O-O {[%cal Ge1g1,Gh1f1,Yc4b3]} 10. O-O
+{[%cal Gh6f5,Gd7d5,Bc1g5,Bd8e8]}) 8. Bb5 {[%cal Ge6e5,Gg8e7]} 8... Ne7
+{[%cal Gf5e6,Gb5c6]} 9. fxe6 {[%cal Gf7e6,Ge8g8,Gh8f8,Yc8e6]} 9... O-O
+{[%cal Ge1g1,Gh1f1,Gb5c6]} (9... fxe6 {[%cal Ge1g1,Gh1f1,Gb5c6,Gd2d3]} 10. Bxc6+
+{[%cal Gb7c6,Ge7c6,Bd2d3,Be1g1,Bh1f1,Be8g8,Bh8f8]}) 10. O-O (10. Bxc6
+{[%cal Gb7c6]}) (10. exf7+
+{Seems to slow, stockfish seems to think this move benefits black more than white. [%cal Gf8f7]}
+10... Rxf7 {[%cal Gb5e2]} 11. Be2 {[%cal Gd8b6,Gc8d7]})) 6... Nge7
+{[%cal Gd2d3,Gc4b3,Gd1e1]} 7. d3 {[%cal Ge8g8,Gh8f8,Gd7d5]} (7. Qe1
+{[%cal Rd7d5,Gb7b6,Ge8g8,Gh8f8,Be1e8]} 7... O-O (7... d5
+{Not a good move here, the knight will get pinned and cannot defend d5 with the uncastled king. [%cal Ge4d5,Be1e8]}
+8. exd5 {[%cal Gc6d4,Ye6d5]} 8... Nd4 {[%cal Gf3d4,Yd5d6,Bd4c2]} (8... exd5
+{[%cal Gc3d5]} 9. Nxd5 {[%cal Re7d5,Be1e8,Ge8g8,Gh8f8]}) 9. Nxd4 {[%cal Gc5d4]}
+9... cxd4 {[%cal Gc4b5]} 10. Bb5+ {[%cal Ge8f8,Yc8d7]} 10... Kf8 (10... Bd7
+{[%cal Gb5d7,Gd5e6]} 11. Bxd7+ {[%cal Gd8d7]} (11. dxe6 {[%cal Gd7b5,Gf7e6]}
+11... Bxb5 {[%cal Gc3b5,Ge6f7]} 12. Nxb5 {[%cal Gd8b6,Gd4d3]}) 11... Qxd7
+{[%cal Gd5e6]} 12. dxe6 {[%cal Gd7e6,Gf7e6]} 12... Qxe6 {[%cal Ge1e6]} 13. Qxe6
+{[%cal Gf7e6]} 13... fxe6 {[%cal Gc3e4,Gc3b5]}))) 7... O-O
+{[%cal Gc4b3,Gd1e1,Gd1e2,Bd7d5]} (7... d5 {[%cal Gc4b3,Gc4b5]} 8. Bb3
+{[%cal Ge8g8,Gh8f8,Gb7b6]} (8. Bb5 {[%cal Ge8g8,Gh8f8,Yc8d7]} 8... O-O
+{[%cal Gb5c6,Ge4e5]}) 8... O-O {[%cal Ge4e5,Gd1e1,Be1h4]} 9. Qe1
+{Classical Grand Prix manuver: The Queen wants to get to h4 to mate the king with the help of the knight on h7 or something like that. In that sceme of things usually f5 is played (rather sooner than later), yet the engine preferred here e5 immediately instead. [%cal Be1h4,Bf3g5,Bh4h7,Bg5h7,Bf4f5]}
+(9. e5 {Engine's choice, seldom played. [%cal Gf7f6,Ge7f5]} 9... f6
+{[%cal Ge5f6,Rd1e1]} 10. exf6 {[%cal Gg7f6,Gf8f6]} (10. Qe1
+{After this move white loses their pressure on black's center. [%cal Gf6e5]}
+10... fxe5 {[%cal Gf4e5,Yf3e5]} 11. fxe5 {[%cal Gc8d7,Ya7a6]} 11... Bd7
+{[%cal Ge1h4,Gc1d2,Gc1g5]} 12. Bg5 {[%cal Gh7h6]} (12. Qh4 {[%cal Ge7f5,Gd8c7]}
+12... Nf5 {[%cal Gh4d8]} (12... Qc7 {[%cal Gc1f4,Yb3a4,Rf4h6,Rc3b5]} 13. Bf4
+{[%cal Ge7f5]} (13. Ba4 {[%cal Ge7f5,Gc6e5]}) (13. Nb5 {[%cal Gc7b6]} 13... Qb6
+{[%cal Bb6g1,Gc2c4,Bb6b5,Yb3a4]} 14. c4 {[%cal Ge7f5]} 14... Nf5) (13. Bh6
+{This move is crazy, given the potential fork with Nf5. But after that there is a desparado move for white to try open the center and get some counterplay. [%cal Ge7f5,Yg7h6,Bf5h4,Bf5h6]}
+13... Nf5 {[%cal Gc3d5,Bf5h4,Bf5h6,Bg7h6]} 14. Nxd5
+{Only move to not lose immediately. White sacrifices the knight for two pawns and a bit of counterplay. [%cal Ge6d5,Yf5h4,Bd5c7]}
+14... exd5 {[%cal Gb3d5]} 15. Bxd5+ {[%cal Gg8h8]} 15... Kh8 {[%cal Gh6g7]} 16.
+Bxg7+ {[%cal Gh8g7]} 16... Kxg7 {[%cal Gh4e4,Gh4e1,Ba8e8,Bf5d4,Bd7g4]}))) 12...
+h6 {[%cal Gg5f6,Gf6e7]}) 10... Rxf6 {[%cal Gg1h1,Gc3e2]} 11. Ne2
+{[%cal Ge7f5,Yb7b6,Yf6f8]} 11... Nf5 {[%cal Gc2c3,Gg2g4]}))) (5. g3) (5. d3) (5.
+a4 {Engine's choice! [%cal Gb7b6,Gd7d6]}) 5... Nd4
+{[%cal Bd4b5,Gf3d4,Ge1g1,Gh1f1]} 6. Nxd4 {[%cal Gc5d4,Rg7d4]} (6. O-O
+{[%cal Ga7a6,Gg8h6,Gd4b5]} 6... a6 {[%cal Gb5d3,Yd3e2]} (6... Nxb5
+{[%cal Gc3b5]} 7. Nxb5 {[%cal Ga7a6,Gd7d6,Gd6d5]} 7... d5
+{d5! In the spirit of the Hyperaccelerated Dragon! Most commonly played, though arguably in this position not the best move. [%cal Ge4e5]}
+(7... a6 {[%cal Gb5c3,Yb5a3]} 8. Nc3 {[%cal Gb7b5,Gd7d6]}) 8. e5
+{[%cal Gd5d4,Ga7a6,Gg8h6]} 8... d4 {[%cal Gc2c3]} (8... a6 {[%cal Gb5c3,Yb5a3]}
+9. Nc3 {[%cal Gg8h6,Gc8g4]})) 7. Bd3 {[%cal Gg8h6,Gd4c6,Rg8f6,Bg7d4]} 7... Nh6
+{[%cal Gf3d4,Gc3d5]} 8. Nxd4
+{After white's castling, black can take either with pawn or bishop. If they take with bishop it comes with check and can retreat again before white can try and cut him of from his castle. Still engine likes cxd a bit better. [%cal Gc5d4,Gg7d4]}
+8... cxd4 {[%cal Gc3e2,Yc3a4]} 9. Ne2 {[%cal Gd7d5,Ye8g8,Yh8f8]} 9... d5
+{[%cal Ge4e5,Ge2g3]} 10. e5 {[%cal Gf7f6,Ge8g8,Gh8f8]} 10... f6 {[%cal Ge5f6]}
+11. exf6 {[%csl Be5,Bd4] [%cal Gg7f6,Re7f6,Be7e5]} 11... Bxf6
+{[%cal Gb2b3,Ga2a4,Ge2g3]} (11... exf6
+{This pawn was needed to reinforce the center later. [%cal Ge2d4,Gb2b3]})) 6...
+cxd4 {[%cal Gc3e2,Yc3b1]} (6... Bxd4
+{This is possible, but the dragon bishop can get cut off from the kingside and could be forced to exchange itself for some weak piece. So much better here would be cxd!. [%cal Ge4e5]}
+7. e5 {[%cal Rd4g7,Gg8h6,Ga7a6]}) 7. Ne2 {[%cal Gg8h6,Ga7a6,Gd8b6,Gg8f6]} 7...
+Nh6
+{Best move according to engine, seldom played. [%cal Gb5c4,Gc2c3,Ge1g1,Gh1f1]} (7...
+a6 {[%cal Gb5a4,Yb5c4,Gb5d3]} 8. Bd3 (8. Ba4 {[%cal Gb7b5,Ye7e6]} 8... b5
+{[%cal Ga4b3]} 9. Bb3 {[%cal Gd4d3,Ge7e6]} 9... d3 $1
+{A pawn sacrifice to choke up whites position. Their dark squared bishop will take a long time to come out now! [%cal Gc2d3,Ge2c3]}
+10. cxd3 {[%csl Bc1,Bd2,Bb2]} (10. Nc3
+{Maybe the better way for white to deal with that restricting pawn, hoping for black to take. [%cal Gc8b7,Ge7e6]}
+10... Bb7 {[%cal Gc2d3]} 11. cxd3 {[%cal Ge7e6,Ga8c8]} 11... e6
+{With the comming pressure on f7, e6 dulls the bishops eyes and creates a safe space for the knight to hop to. [%csl Bf7] [%cal Bg8e7,Bb3f7,Bf1f7,Gd1f3,Ge1g1,Gh1f1]}))
+(8. Bc4 $6 {[%cal Gd7d5]} 8... d5 $1
+{This move is the reason why the natural looking 8.Bc4 isn't such a great move. White will either get the pawn back quickly or get positional compensation for the d-pawn. [%cal Gc4d5,Ye4d5,Yc4d3]}
+9. Bxd5 {[%cal Gg8f6]} (9. exd5 {[%cal Gb7b5]} 9... b5 {[%cal Gc4d3,Gc4b3]} 10.
+Bb3 {[%cal Gd4d3]} (10. Bd3 {[%cal Gd8d5]} 10... Qxd5 $17
+{[%cal Bc8b7,Bd5g2,Be1g1,Bh1f1,Be2g3,Ba2a4]}) 10... d3
+{Again the idea of cramping white's position, making it very tough for white to develop their queenside. [%cal Gc2d3,Ge2c3]}
+11. cxd3 $17 {[%cal Gg8h6,Gc8b7,Ga6a5]}) 9... Nf6
+{[%cal Bf6d5,Bd8d5,Gd5c4,Gc4b3,Bf6e4]} 10. Bc4 {[%cal Gf6e4]} 10... Nxe4 $17
+{[%cal Be4d6,Be8g8,Bh8f8,Bd2d3]})) (7... Qb6
+{The most practical approach! [%cal Bb6d4,Bb6b5,Gb5a4,Ga2a4,Gb5c4,Gc4d3]} 8. Ba4
+{[%cal Gg8h6,Ge7e6]} (8. Bd3 {[%cal Gd7d5,Bd5c4,Bd4c3,Bd4e3,Bd5e4]} 8... d5
+{No fear! Lock in white's light-squared bishop. If they push their pawn it gets challenged with f6 and there is nothing dangerous white can do in that situation because of black's control over the center. [%csl Bc3,Bc4,Be3,Be4] [%cal Ge4e5,Ye4d5]}
+9. e5 {[%cal Gf7f6]} (9. exd5 {[%cal Gg8f6,Gb6d6]} 9... Nf6
+{[%cal Ye1g1,Yh1f1,Ya2a4,Yc2c3,Gc2c4]} 10. c4 {[%cal Gd4c3]} 10... dxc3 $15
+{[%cal Gb2c3,Gd2c3,Re1g1,Rh1f1,Bb6g1,Bf6d5]}) 9... f6 {[%cal Gc2c3,Ye5f6]} 10.
+c3 $15 {[%cal Gf6e5]}) 8... Nh6 {[%cal Gd2d3,Ga4b3,Gh2h3]} 9. d3
+{[%cal Ge8g8,Gh8f8,Gb6a5]} 9... O-O $10 (9... Qa5+ {[%cal Gc2c3]} 10. c3
+{[%cal Gd4c3,Gb7b5]} 10... dxc3 {[%cal Ge2c3,Gb2c3]} 11. bxc3
+{[%cal Gb7b5,Yg7c3]} 11... b5 {[%cal Ga4b3,Yb3c2]} (11... Bxc3+ $5
+{Is it worth giving up the strong bishop for two pawns? Maybe... [%cal Ge2c3]}
+12. Nxc3 {[%cal Ga5c3]} 12... Qxc3+ {[%cal Gc1d2]} 13. Bd2 {[%cal Gc3d3]} 13...
+Qxd3 $10
+{Even though black is up two pawns, stockfish considers the position equal due to white's lead in development and the bishop pair. In any case this position should make for an Interesting game. [%cal Ga4c2,Bd3e4,Yd1f3]})
+12. Bb3 $15 {[%cal Gb5b4,Gc8b7,Gg7c3]})) (7... Nf6
+{[%cal Be2d4,Bf6e4,Gb5d3,Ge4e5]} 8. Bd3 {[%cal Gd7d6,Ge8g8,Gh8f8,Ge7e5]} (8. e5
+{[%cal Gf6d5,Yf6h5]} 8... Nd5 {[%cal Gc2c3,Gc3c4,Gb5c4]} 9. c3
+{[%cal Ge8g8,Gh8f8,Ga7a6,Gd4c3]}) 8... d6 {[%cal Ge1g1,Gh1f1,Gc2c3,Ge2d4]} 9.
+O-O {[%cal Ge8g8,Gh8f8,Gc8d7,Ye7e5]} (9. c3 {[%cal Gd4c3,Ge8g8,Gh8f8,Ge7e5]}
+9... e5 {[%cal Ge1g1,Gh1f1,Gc3d4,Gf4e5,Gd3c2]} 10. fxe5 {[%cal Gd6e5]} 10...
+dxe5 {[%cal Gd3b5]} 11. Bb5+ {[%cal Gf6d7,Gc8d7]}) 9... O-O (9... e5
+{While this looks like it's preserving the pawn, the engine doesn't like this move too much, probably because of the lack of development for black and because the f4-pawn might pass the e-pawn now. But it should be playable. [%cal Gd3c4,Gc4b5,Bf4f5]}
+10. Bb5+ {[%cal Gf6d7,Gc8d7]} 10... Bd7 {[%cal Gb5d7]} 11. Bxd7+
+{[%cal Gd8d7,Gf6d7]} 11... Qxd7 {[%cal Gd2d3]} 12. d3 {[%cal Ge8g8,Gh8f8,Ga8c8]}
+12... O-O {[%cal Gc2c3,Gc3c4]})) 8. Bc4 {[%cal Ge7e6,Ge8g8,Gh8f8]}) 2... g6
+{This early g6 in the Sicilian signifies the Hyper-Accelerated Dragon (HAD). The main idea is to delay d6, in order to later be able to play d5 push in one go. When it gets too risky, black can always transpose into the regular dragon structure by playing d6. Another plus is, that black often has opportunities to force white to castle kingside. The drawback is that white can play c4 before Nc3 (Maroczy Bind) or get into sharp lines early on. [%cal Gc2c3,Yf1c4,Gc3c4,Yb1c3,Yg2g3,Yd2d3,Gd2d4,Bd7d5,Ge4e5,Bd2d4,Gc2c4,Gf1c4] [%csl Bc3,Bd4]}
+(2... Nc6
+{The old sicilian, allowing white to play the Rossolimo Attack. [%cal Gf1b5]} 3.
+Bb5
+{The Nyezhmetdinov-Rossolimo Attack. There is a ton of theroy behind this line, so the average player is better off as black to play 2. ...g6. [%cal Ge7e6,Gg7g6]}
+3... g6
+{Going into a Dragon line (most common). Alternatively black could go for a Kan structure with e6. [%cal Ge1g1,Gh1f1,Gb5c6]}
+4. O-O
+{Engine recommended, but in practice white has probably better chances with Bxc6, since it leads to a more complicated position. [%cal Gf8g7]}
+(4. Bxc6 {[%cal Gd7c6,Gb7c6]} 4... bxc6 {[%cal Ge1g1,Gh1f1,Gd2d3,Gd3d4]}) 4...
+Bg7 {[%cal Gf1e1,Gc2c3,Gb1c3]}) 3. d4 {[%cal Gc5d4,Yf8g7]} (3. c3
+{[%cal Gd7d5,Gf8g7,Bd2d4] Intending to take over control of the center with d4. Best reaction against this early c3 is to play d5 now or after the exchange on d4, to not allow white to take all the control of the center. [%csl Bd5]}
+3... d5
+{Immediately challange white's idea of a strong pawn center is the better idea! [%cal Ge4d5,Ge4e5,Yf1b5] This line immediately challanges white's claim on the center and is more fun to play for black in my experience. Bg7 can lead to pretty passive play.}
+(3... Bg7 {[%csl Bd5] [%cal Gd2d4]} 4. d4 {[%csl Bd5] [%cal Gc5d4]} 4... cxd4
+{[%csl Bd5] [%cal Gc3d4,Bd7d5]} 5. cxd4 {[%cal Gd7d5,Yg8f6]} 5... d5
+{[%cal Ge4d5,Ge4e5,Ye4d5,Yf1b5] d5! Best move according to GM Eugene Perelshteyn and also to stockfish (earlier versions preferred Nf6).}
+(5... Nf6 {[%cal Ge4e5,Gb1c3,Gf1d3]} 6. e5 {[%cal Gf6e4,Gf6d5]} 6... Ne4
+{[%cal Gf1d3]} 7. Bd3 {[%cal Gd7d5,Yd8a5]} 7... d5
+{[%cal Gb1c3,Ge1g1,Gh1f1,Ye5d6]} 8. exd6 {[%cal Ge4d6]} (8. Nc3 {[%cal Ge4c3]}
+8... Nxc3 {[%cal Gb2c3]} 9. bxc3 {[%cal Gb8c6]} 9... Nc6 {[%cal Gc1f4]} 10. Bf4
+{[%cal Ge8g8,Gh8f8]} 10... O-O {[%cal Ge1g1,Gh1f1,Yh2h4,Bh4h5,Bf4g3]} 11. O-O
+{[%cal Bc6a5,Ba5c4,Bf7f6,Bc8d7]}) 8... Nxd6) 6. e5
+{e5 is probably the better move for white compared to exd5 (engine move and more often played, though exd5 is played a lot too. [%cal Gg8h6,Gb8c6,Gc8g4,Ga7a6,Bf1b5]}
+(6. exd5 {[%cal Gg8f6,Ya7a6,Yd8d5]} 6... Nf6 {[%cal Yf1c4,Gf1b5]} (6... Qxd5
+{Though this is playable and wins the pawn, it let's white develop with tempo. [%cal Gb1c3,Yc1e3]}
+7. Nc3 {[%cal Gd5d8,Yd5a5,Yd5e6]} 7... Qd8 {[%cal Gf1c4,Gc4b5]} (7... Qe6+
+{[%cal Gf1e2,Gc1e3]} 8. Be2 {[%cal Gg8f6]} 8... Nf6
+{[%cal Gd4d5,Yh1f1,Ye1g1,Gc1e3]} 9. Be3 {[%cal Ge8g8,Gh8f8,Ye6b6]} (9. d5
+{[%cal Ge6b6]} 9... Qb6
+{[%csl Bf6] [%cal Bb6f2,Bf6g4,Bg4f2,Bb6d6,Rd5d6,Ge1g1,Gh1f1,Ga2a3]} 10. O-O (10.
+a3 {[%cal Ge8g8,Gh8f8,Gb8d7]} 10... O-O {[%cal Gc1e3,Ge1g1,Gh1f1]} 11. Be3
+{[%cal Gb6d8,Rb6b2,Gb6d6]} 11... Qd8 {[%cal Gd1d2,Ge1g1,Gh1f1]} (11... Qxb2
+{[%cal Gc3a4]} 12. Na4
+{And the queen is trapped. Best deal now is take the rook and hope to flag the opponent. [%cal Gb2a1]}
+12... Qxa1 {[%cal Gd1a1]} 13. Qxa1 {[%cal Yf6d5,Yf8d8]}))) 9... O-O) 8. Bc4 (8.
+Bb5+ {[%cal Yc8d7,Gb8d7]} 8... Nd7 {[%cal Ge1g1,Gh1f1,Gb5d3,Yf3e5]} 9. O-O
+{[%cal Gg8f6,Ya7a6]} 9... Nf6 {[%cal Gf1e1,Ga2a4,Yb5d3,Be8g8,Bh8f8,Ba7a6]})) 7.
+Bb5+ {[%cal Yc8d7,Gb8d7]} 7... Nbd7 {[%cal Gd5d6,Gb1c3,Ye1g1,Yh1f1]} 8. d6
+{[%cal Ge8g8,Gh8f8,Ga7a6,Ye7d6]} 8... O-O {[%cal Gd6e7,Ge1g1,Gh1f1,Gb1c3]} (8...
+a6 {[%cal Gb5c4,Gc4d3,Yb5d7,Yd3e2]} 9. Bd3 {[%cal Ge8g8,Gh8f8,Gd7b6]} 9... O-O
+{[%cal Ge1g1,Gh1f1,Yb1c3]} 10. O-O {[%cal Ge7d6,Bf8e8]} 10... exd6) (8... exd6
+{[%cal Gd1e2,Yb1c3,Ye1g1,Yh1f1]} 9. Qe2+ {[%cal Gd8e7,Ye8f8]} 9... Qe7
+{[%cal Ge1g1,Gh1f1,Gc1f4,Gb1c3,Ge2e7,Be8g8,Bh8f8]})) 6... Nc6
+{[%cal Gf1b5,Gh2h3]} (6... a6
+{This move is not played too often, but a very good move nonetheless. It prevents lines with the bishop on b5. Ding, Liren - Morozevich, Alexander, 1-0, Beijing Sportaccord blitz, 2012, https://lichess.org/J6b3JWts [%cal Gb1c3,Gf1e2,Gh2h3,Re2b5]})
+7. Bb5 {[%cal Gc8d7,Gd7g4,Yg8h6]} 7... Bg4
+{[%cal Gb5c6,Ge1g1,Gh1f1,Bg8h6,Bb7c6]} 8. Bxc6+ {[%cal Gb7c6]} 8... bxc6
+{[%cal Gb1d2,Ye1g1,Yh1f1]} 9. Nbd2 {[%cal Ge7e6,Gg8h6]} 9... e6 (9... Nh6
+{[%cal Gh2h3,Ge1g1,Gh1f1]} 10. h3 {[%cal Gg4f3,Gg4f5]} 10... Bf5
+{[%cal Gg2g4,Ge1g1,Gh1f1]} 11. g4 {[%cal Gf5c8,Gf5e4]} (11. O-O
+{[%cal Ge8g8,Gh8f8,Yf7f6]}))) 4. exd5 {[%cal Gd8d5,Yg8f6]} (4. e5
+{White invades black's domain and plans to establish a pawn island on d4 and e4. [%csl Bd4,Be5] [%cal Gf8g7,Gb8c6,Ga7a6,Gc8g4,Bd2d4]}
+4... a6
+{Engine's choice! This move makes sure the knight can move to c6 without being harrassed by the bishop later. [%cal Bb8c6,Rf1b5,Gd2d4,Gf1e2]}
+(4... Bg7 {Stockfish's favourite. [%cal Yf1b5,Gd2d4]} 5. d4
+{[%cal Gc5d4,Gb8c6,Gc8g4]}) (4... Nc6 {Most common move. [%cal Gf1b5,Gd2d4]} 5.
+d4 {[%cal Ga7a6,Ge7e6,Gc8g4,Gc5d4,Gf8g7]} (5. Bb5
+{[%cal Gc8d7,Ge7e6,Gd8b6,Gf8g7]} 5... Bd7 {[%cal Gb5c6,Yb1a3,Gb5a4,Ya2a4]} 6.
+Bxc6 {[%cal Gd7c6]} 6... Bxc6 {[%cal Gd2d4,Ge1g1,Gh1f1]} 7. d4
+{[%cal Gc5d4,Ge7e6]} 7... cxd4 {[%cal Gc3d4,Gf3d4]} 8. Nxd4 (8. cxd4
+{[%cal Gf8g7,Ge7e6,Gg8h6,Be5e6,Ga8c8]} 8... e6
+{Arguably the best move: White's pawn sacrifice e6 could have weakened white's kingside pawnstructure and would allow white to attack before black's king is castled. [%cal Gb1c3,Ge1g1,Gh1f1,Yc1g5]}
+9. O-O (9. Nc3 {[%cal Gg8e7,Gf8g7]} 9... Bg7 {[%cal Ge1g1,Gh1f1,Ga2a4]} 10. O-O
+{[%cal Gg8e7,Gh7h6,Ga8c8]} 10... Ne7 {[%cal Ga2a4,Yc1g5,Gd1d3]} 11. Qd3
+{[%cal Ga8c8,Ga7a6,Ge8g8,Gh8f8,Bc3b5,Bb5d6]} 11... a6
+{Preventing all ideas of putting a knight on d6 or forcing an exchange for the bishop. [%cal Rc3b5,Ga2a4,Gc1d2]}
+12. a4 {[%cal Ge8g8,Gh8f8,Ga8c8]} 12... O-O {[%cal Gb2b3,Gb3b4]} 13. b3
+{[%cal Ga8c8,Gf8e8]} (13. b4 {[%cal Bb4b5,Gc6d7,Ga8c8]} 13... Rc8
+{[%cal Gb4b5,Gc1a3]} 14. b5 {[%cal Ga6b5,Gc6d7]} 14... axb5 {[%cal Gc3b5,Ga4b5]}
+15. axb5 {[%cal Gc6d7]} 15... Bd7 {[%cal Gc1a3,Ga1b1,Gc1g5]}) 13... Rc8) (9. Bg5
+{[%cal Yd8d7,Yd8c7,Gd8b6]} 9... Qb6 {[%cal Gg5c1,Gd1b3,Gd1d2]}))) 5... Bg4
+{[%cal Gf1b5,Gb1d2]} 6. Bb5 {[%cal Gc5d4,Gg4f3,Gd8b6]}) (4... Bg4
+{[%cal Gh2h3,Gd2d4,Gf1b5]} 5. d4 {[%cal Rf8c5,Bf8g7,Gc5d4,Gb8c6,Rf3d4]} 5...
+cxd4 {[%cal Yf1b5,Gc3d4]} 6. cxd4 {[%cal Gb8c6]} 6... Nc6
+{[%cal Bc6d4,Rf3d4,Gf1b5,Gb1d2]} 7. Bb5 {[%cal Rc6d4,Bb5e8,Ga8c8,Gg4f3,Yf8g7]}
+7... Rc8 {[%cal Ge1g1,Gh1f1,Gb5c6]} (7... Bg7 {[%cal Gb5c6]} 8. Bxc6+
+{[%cal Gb7c6]} 8... bxc6 {[%cal Gb1d2]} 9. Nbd2 {[%cal Gf7f6,Ge7e6]} 9... f6
+{[%cal Gh2h3,Gd1a4]} 10. h3 {[%cal Gg4f3,Yg4f5]} 10... Bxf3 {[%cal Gd2f3]} 11.
+Nxf3 {[%cal Gg8h6,Gf6e5]} 11... Nh6 {[%cal Gd1a4,Ge1g1,Gh1f1]} 12. O-O
+{[%cal Ge8g8,Gh8f8]} 12... O-O {[%cal Gd1a4,Gf1e1]}) 8. O-O {[%cal Gg4f3,Ga7a6]}
+8... Bxf3 {[%cal Gd1f3,Gb5c6]} (8... a6 {[%cal Gb5c6,Yh2h3]} 9. Bxc6+
+{[%cal Gc8c6,Rb7c6]} 9... Rxc6 {[%cal Gb1d2,Gh2h3]} (9... bxc6
+{Somehow the engine really dislikes this pawn structure for black, probably because of the isolated a-pawn and the closed file for the rook. [%csl Ba6,Bb2,Ba2] [%cal Rc8c6,Gb1d2,Gh2h3]})
+10. Nbd2 {[%cal Ge7e6,Gf8g7]} 10... e6
+{[%cal Gh2h3,Gd1e2,Gf1e1,Gd2b3,Bf8g7,Bg8h6,Bg8e7]}) 9. Qxf3 {[%cal Ge7e6,Gg8h6]}
+9... Nh6) 5. d4 {[%cal Gf8g7,Gb8c6]} 5... Bg7 {[%cal Gf1d3,Gc1e3]} 6. Bd3
+{[%cal Gb8c6,Gf7f6]} 6... Nc6 {[%cal Ge1g1,Gh1f1,Gb1d2,Gh2h3,Gc1e3]} (6... f6
+{[%cal Ge1g1,Gh1f1]} 7. O-O {[%cal Gb8c6,Yc5c4,Yf6e5]} 7... Nc6
+{[%cal Gf1e1,Gb1d2]} 8. Re1 {[%cal Gf6e5]} 8... fxe5 {[%cal Gf3e5,Yd4e5]} 9.
+Nxe5 {[%cal Gc6e5]} 9... Nxe5 {[%cal Gd4e5]} 10. dxe5 {[%cal Gg8h6,Gc5c4]}) 7.
+O-O {[%cal Gf7f6,Gc5d4]} 7... f6 {[%cal Gc1f4,Gf1e1,Bf6e5]} 8. Re1
+{[%cal Gf6e5,Yc5c4]} 8... fxe5 {[%cal Gf3e5,Yd4e5]} 9. Nxe5 {[%cal Gc6e5,Yc5d4]}
+(9. dxe5 {[%cal Gg8h6,Ye7e6]} 9... Nh6 {[%cal Gh2h3,Gc1f4,Gb1a3]} 10. h3
+{[%cal Ge8g8,Gh8f8,Yh6f7,Yc5c4]} 10... O-O {[%cal Gd3c2,Gc1e3]}) 9... Nxe5
+{[%cal Gd4e5,Ye1e5]} 10. dxe5 {[%cal Gg8h6,Ge7e6,Gc5c4]} 10... Nh6
+{[%cal Gc3c4,Gb1d2,Ye5e6,Gh2h3]} 11. c4 {[%cal Gd5d4,Yd5c4]} (11. e6
+{This move is supposed to be better for black, because it will be (too) hard for white to defend. [%cal Ge8g8,Gh8f8,Yc5c4,Bd8d6,Bd6e6,Bc8e6]}
+11... O-O {[%cal Gb1d2,Gd3c2,Yc3c4,Yb1a3]} 12. Nd2
+{[%cal Gf8f6,Gd8d6,Bf6e6,Bd6e6,Bc8e6,Gc5c4]} 12... Rf6 {[%cal Gd2f3,Gc3c4]} 13.
+Nf3 {[%cal Gf6e6]} (13. c4 {[%cal Gc8e6]} 13... Bxe6 {[%cal Gc4d5]} 14. cxd5
+{[%cal Ge6d5]} 14... Bxd5 {[%cal Gd2e4]} 15. Ne4 {[%cal Gf6c6,Gc6b6]} 15... Rc6
+{[%cal Gd3c2,Ge4c3]}) 13... Rxe6 {[%cal Ge1e6,Gc1e3,Ge3f4]}) 11... d4
+{[%cal Gb1d2,Gh2h3]} 12. Nd2 {[%cal Ge8g8,Gh8f8,Yh6g4]} 12... O-O
+{[%cal Gd2e4,Gh2h3]} 13. Ne4 {[%cal Gh6g4,Gd8c7]}) (4. Bb5+ {[%cal Gc8d7,Gb8c6]}
+4... Bd7 {[%cal Gb5d7,Yb5d3]} 5. Bxd7+ {[%cal Gd8d7]} 5... Qxd7
+{[%cal Ge4e5,Ge4d5]}) 4... Qxd5 {[%cal Gd2d4,Gb1a3]} 5. d4
+{[%cal Yc5d4,Yg8f6,Gf8g7]} (5. Na3 {[%cal Bf1c4,Gf8g7,Gg8f6]} 5... Bg7
+{[%cal Gf1c4,Gd2d4]} 6. d4 {[%cal Gc5d4,Gg8f6]} (6. Bc4 {[%cal Gd5e4,Yd5d8]}
+6... Qe4+ {[%cal Gd1e2,Gc4e2]}) 6... cxd4 {[%cal Ga3b5,Gf1e2,Ge2c4]} 7. Bc4
+{[%cal Gd5e4,Yd5a5,Yd5d8]} 7... Qe4+ {[%cal Gc1e3,Ge1f1]} 8. Be3
+{This is not hanging a piece, but a very clever tactic. Black must not take the bishop! [%cal Rd4e3,Gg8h6,Yc8e6]}
+8... Nh6 {[%cal Gc3d4,Ga3b5]} (8... dxe3 {[%cal Gc4f7]} 9. Bxf7+
+{[%cal Ye8f7,Re8f8]} 9... Kxf7 {[%cal Gf3g5]} (9... Kf8 {[%cal Gd1d8]} 10. Qd8+
+{[%cal Yf8f7]} 10... Kxf7 {[%cal Gf3g5]} 11. Ng5+ {[%cal Bg5f7,Bg5e4,Yf7f6]})
+10. Ng5+ {[%cal Bg5f7,Bg5e4,Yf7e8]}) 9. cxd4 {[%cal Ge8g8,Gh8f8,Yb8c6]} (9. Nb5
+{[%csl Bc7] [%cal Ge8g8,Gh8f8,Bb5c7,Rb8a6]} 9... O-O
+{[%cal Gc3d4,Gc4d3,Rb5c7,Bd4e3,Be3f2]} 10. cxd4 {[%cal Gh6f5]} (10. Bd3
+{[%cal Ge4d5]} 10... Qd5 {[%cal Gc3d4,Gc3c4,Ye3d4]} 11. cxd4 (11. c4
+{[%cal Gd5c5,Yd5e6,Yd5h5]} 11... Qc5 {[%cal Yf3d4,Ge3d4,Bg7d4]} 12. Bxd4
+{[%cal Gg7d4]} (12. Nfxd4 {[%cal Gh6g4,Bg4e3]} 12... Ng4 {[%cal Gd4e6]} 13. Ne6
+{[%cal Gc5c6,Yg4e3]} 13... Qc6 {[%cal Gd1g4,Ye6f8]} 14. Qxg4 {[%cal Gc8e6]}
+14... Bxe6 {[%cal Gg4f4,Gf4e4]} 15. Qf4 {[%cal Gc6g2,Ge6h3,Gb8d7,Gf8d8]}) 12...
+Bxd4 {[%cal Gb5d4]} 13. Nbxd4)) 10... Nf5) 9... O-O {[%cal Gh1f1,Ga3b5,Ge1g1]}
+10. Nb5 {[%csl Bd4] [%cal Gb8c6,Gh6f5]} 10... Nf5 {[%csl Bd4]} (10... Nc6
+{[%csl Bd4] [%cal Gb5c3,Yc4d3,Gd1d2,Ye1g1,Yh1f1]} 11. Nc3 {[%cal Ge4g4,Ge4f5]}))
+5... Bg7 {[%cal Gb1a3,Gf1e2,Gc1e3,Gb1d2,Gc3c4,Yd4c5]} (5... cxd4
+{Playable, but no need to resolve the tension yet. Better focus on development. [%cal Gc3d4]}
+6. cxd4 {[%cal Gg8f6,Gf8g7,Yb8c6]} 6... Nf6 {[%cal Gb1c3,Gc1f4]} 7. Nc3
+{[%cal Gd5d6,Gd6d8,Yd5a5]} 7... Qd8 {[%cal Gf1b5]} 8. Bb5+ {[%cal Gc8d7,Gb8d7]}
+8... Bd7 {[%cal Gb5c4,Gd1b3,Gb5d7]}) 6. Na3 {[%cal Bf1c4,Gc5d4,Yg8f6]} (6. Be2
+{[%cal Gc5d4,Gg8f6]}) (6. Be3 {[%cal Gc5d4,Gg8f6]}) (6. c4
+{[%cal Gd5e4,Yd5e6,Yd5d8]} 6... Qe4+ {[%cal Gc1e3,Yf1e2]} 7. Be3 {[%cal Gc5d4]}
+7... cxd4 {[%cal Gf3d4]} 8. Nxd4 {[%cal Gg8h6,Ge4e5,Bb1c3,Yg8f6]} 8... Nh6
+{[%cal Bh6f5,Gb1c3,Gb1d2,Gd1d2]} 9. Nc3 {[%cal Ge4e5]} 9... Qe5
+{[%cal Gd4f3,Gd1d2]} 10. Qd2 {[%cal Yh6g4,Ye8g8,Yh8f8,Gh6f5]} (10. Nf3
+{[%cal Ge5a5,Ye5e6]} 10... Qa5 {[%cal Ge3d4,Ge3d2,Gd1d2]}) 10... Nf5
+{[%cal Gd4f3,Yd4f5,Ya1d1]} 11. Nf3 {[%cal Ge5a5,Ye5d6]} 11... Qa5
+{[%cal Gc3d5,Gc3b5]} 12. Nd5 {[%cal Ga5d2,Ya5d8]} 12... Qxd2+ {[%cal Ge3d2]} 13.
+Bxd2 {[%cal Bd5c7,Gb8a6]} 13... Na6 {[%cal Gd2c3,Yf1d3]} 14. Bc3
+{[%cal Gg7c3,Ge8g8,Gh8f8]} 14... Bxc3+ {[%cal Gd5c3]} 15. Nxc3
+{[%cal Gf7f6,Gb7b6,Bc8b7]}) 6... cxd4 {[%cal Gf1e2,Ge2c4,Ga3b5,Gf3d4]} 7. Bc4
+{Careful! This line holds a trap, but with precise play black will be fine. Also black must be aware of the dangers of a battery with Qb3, so from here on a few only moves have to be played! [%csl Bf7] [%cal Gd5e4,Rd5a5,Bd1b3,Bb3f7,Yd5d8]}
+(7. Nb5 {[%csl Bc7] [%cal Bb5c7,Gb8a6,Bb5d4,Yd5c5]} 7... Na6
+{[%csl Bc7] [%cal Rb5c7,Ba6c7,Gc3d4,Gb5d4,Gc1e3]} 8. Nbxd4
+{[%cal Gg8f6,Ya6c5,Ya6c7]} (8. Be3
+{The bishop cannot be taken, since the queen is hanging. [%cal Rd4e3,Gg8f6,Yg8h6,Yc8d7,Bd1d5]}
+8... Nf6 {[%cal Gd1d4,Gb5d4,Ge3d4,Be8g8,Bh8f8]} 9. Bxd4
+{[%cal Ge8g8,Gh8f8,Yb7b6,Yc8g4]} 9... O-O {[%cal Gf1e2,Yd4a7,Ya2a4]}) 8... Nf6
+{[%cal Gf1b5]} 9. Bb5+ {[%cal Gc8d7,Yf6d7]} 9... Bd7 {[%cal Gb5a6,Gb5d7,Gd1e2]}
+10. Qe2 {[%cal Ge8g8,Gh8f8,Gd7b5]} (10. Bxa6 {[%cal Gb7a6]} 10... bxa6
+{[%cal Ge1g1,Gh1f1,Yd1e2]} 11. O-O {[%cal Ge8g8,Gh8f8,Yh7h6,Ye7e5,Ga8b8]} 11...
+O-O {[%cal Gf1e1,Gd4b3,Gd1e2]}) 10... O-O {[%cal Gb5d7,Ge1g1,Gh1f1,Yb5c4,Yb5a6]})
+(7. Be2 {[%cal Gg8f6,Gb8c6]} 7... Nf6 {[%cal Ga3b5,Gd1d4]} 8. Nb5
+{[%cal Bb5d4,Bb5c7,Gb8a6,Gd5d7]} 8... Na6 {[%cal Gd1d4,Gb5d4,Yc3c4]} 9. Qxd4 (9.
+Nbxd4 {[%cal Ge8g8,Gh8f8,Ga6c5]} 9... O-O (9... Nc5
+{[%cal Ge1g1,Gh1f1,Gc1e3,Be8g8,Bh8f8,Bb7b6,Bc8b7]})) (9. c4
+{Khairullin, Ildar - Beshukov, Sergei, 1-0, Moscow Aeroflot op-A, 2004, https://lichess.org/LhLbhcNR [%cal Gd5c5,Gd5d7,Gd7d8]}))
+7... Qe4+ {[%cal Gc1e3,Ye1f1]} (7... Qd8 {[%cal Gd1b3]}) (7... Qa5
+{Pap, Misa - Darmarakis, Mihail, 1-0, Rethymno op 4th, 2012, https://lichess.org/KQUgSbU0 [%cal Gd1b3,Ye1g1,Yh1f1,Yf3d4]}
+8. Qb3 {[%csl Bf7] [%cal Bb3f7,Bh6f7,Ye7e6,Yg8h6]} 8... Nh6
+{[%csl Bf7] [%cal Gc1h6,Bh6f7,Rb3f7]} (8... e6 {[%cal Bb5d6,Ga3b5]} 9. Nb5
+{[%cal Yg8e7,Yd4c3]}) 9. Bxh6 {[%csl Bf7] [%cal Bb3f7,Yg7h6]} 9... Bxh6
+{[%csl Bf7] [%cal Gc4f7]} 10. Bxf7+ {[%cal Ye8f8]} 10... Kf8
+{[%cal Gf3d4,Ge1g1,Gh1f1]}) 8. Be3
+{It's a trap! https://lichess.org/CB3LmBhb#15 Transposition, for continuation after dxe3?? see the lines after 5. Na3 [%csl Bf7] [%cal Rd4e3,Gg8h6,Yc8e6,Bd1d8,Bc4f7,Bf3g5,Bg5f7,Bg5e4,Bh6f7]}
+8... Nh6 {[%csl Bf7] [%cal Gc3d4,Bh6f7,Rc4f7,Gc4d3,Ga3b5]} (8... dxe3
+{[%cal Gc4f7]} 9. Bxf7+ {[%cal Ye8f8,Ye8f7]} 9... Kxf7 {[%cal Gf3g5]} (9... Kf8
+{[%cal Gd1d8]} 10. Qd8+ {[%cal Gf8f7]} 10... Kxf7 {[%cal Gf3g5]} 11. Ng5+
+{[%cal Bg5f7,Bg5e4]}) 10. Ng5+ {[%cal Bg5f7,Bg5e4,Gf7e8]}) 9. Nb5
+{[%cal Ge8g8,Gh8f8]} (9. Bd3) (9. cxd4 {[%cal Ge8g8,Gh8f8,Yb8c6]} 9... O-O
+{[%cal Ge1g1,Gh1f1,Ga3b5]} 10. O-O (10. Nb5 {[%cal Gb8c6,Gh6f5,Yb8a6]} 10... Nc6
+{[%cal Gb5c3,Gd1d2]} (10... Na6
+{White was not really threating Nc7, because it does not fork anything and the rook can simply avoid getting captured with b8. So the knight is a bit silly on the edge.})
+11. Nc3 {[%cal Ge4f5,Ge4g4]} 11... Qg4 {[%cal Gh2h3,Ye1g1,Yh1f1]} 12. h3
+{[%cal Gg4h5,Yg4d7]} 12... Qh5 {[%cal Gd4d5,Ge1g1,Gh1f1,Gd1d2,Gc4e2]} 13. Qd2
+{[%cal Gh6g4]} (13. d5 {[%cal Gc6e5,Yf8d8]} 13... Ne5 {[%cal Gf3e5,Gc4e2]} 14.
+Nxe5 {[%cal Gh5e5]} 14... Qxe5 {[%cal Ge1g1,Gh1f1,Yg2g4]} 15. O-O {[%cal Gh6f5]}
+15... Nf5 {[%cal Gf1e1,Ye3d2]} 16. Re1 {[%cal Gf5e3,Ge5c7]}) (13. O-O) 13... Ng4
+{[%cal Rh3g4,Bh5h1,Ge1g1,Gh1f1,Ge3g5]} 14. O-O {[%cal Gg4e3]} (14. Bg5
+{[%cal Gh7h6]} 14... h6 {[%cal Rg5e7,Bf8e8,Be8e1,Gg5h4,Gg5e3]} 15. Bh4
+{[%cal Bh3g4,Gg4f6,Yf8d8]} 15... Nf6 {[%cal Ga1d1,Gd2e3]} 16. Rd1
+{[%cal Gf8d8,Gg6g5]} 16... Rd8 {[%cal Bc6d4,Bf3h4,Bf3d4,Gd2e3,Gh4g3]} 17. Qe3
+{[%cal Gg6g5,Gc6a5]} 17... g5 {[%cal Gh4g3]} 18. Bg3 {[%cal Gc8g4,Yc6b4]} 18...
+Bg4 {[%cal Rh3g4,Bh5h1,Gc4e2]} 19. Be2 {[%cal Gg4f3]} 19... Bxf3 {[%cal Ge2f3]}
+20. Bxf3 {[%cal Gg5g4]} 20... g4 {[%cal Gf3e2,Gf3c6,Rh3g4,Bh5h1,Rf3g4]}) 14...
+Nxe3 {[%cal Gf2e3,Gd2e3]})) 9... O-O {[%cal Yb5d4,Yc4d3,Gc3d4]} 10. cxd4
+{[%cal Gb8c6,Yh6f5]} 10... Nc6 {[%cal Gb5c3,Gd1d2,Rb5c7]} 11. Nc3
+{In this position the black queen only has 2 safe squares left and while it looks very dangerous for black, with correct play they are in good shape. Historically Qf5 ends much better for black than Qg5, though the engine thinks they are almost equal. [%cal Ge4g4,Ge4f5]}
+(11. Nc7 {[%cal Ga8b8,Gh6f5]} 11... Rb8
+{The knight is just silly while white's king isn't even castled yet. [%csl Bc7] [%cal Gd1d2,Ye1g1,Yh1f1]}
+12. Qd2 {[%cal Bd2h6,Ge4g4,Yc6d4,Yh6f5]} 12... Qg4
+{[%csl Bg2] [%cal Bg2h1,Bg2f3,Bg4g2,Ge1g1,Yh1g1,Gh1f1]} 13. O-O
+{[%cal Gh6f5,Yg4h5]} 13... Nf5 {[%cal Gh2h3,Ga1d1]} 14. h3 {[%cal Gg4h5]} 14...
+Qh5 {[%cal Gd1e1,Ga1c1,Gc1d1,Rg2g4]} 15. Rac1 {[%cal Gc8d7,Yf5e3,Ge7e5]} (15. g4
+{[%cal Gh5h3]} 15... Qxh3 {[%cal Yg4f5]} 16. gxf5 {[%cal Gh3g4,Yh3f3]} 16...
+Qg4+ {[%cal Yg1h2]} 17. Kh2 {[%cal Gg4f3]} 17... Qxf3
+{[%cal Bf3h5,Bf8d8,Yf1h1,Yc4d5,Yc4e2]} 18. Bd5 {[%cal Gf3f5,Gf3h5]} (18. Be2
+{[%cal Gf3f5]} 18... Qxf5 {[%csl Gc7] [%cal Yh2g1,Yf2f4]} 19. f4
+{[%cal Gf5h3,Gc6d4,Bf8d8]} 19... Nxd4 {[%cal Ye3d4,Bf8d8]} 20. Bxd4
+{[%cal Gf8d8,Yf5h3]} 20... Rd8 {[%cal Yc7b5]}) 18... Qxf5 {[%cal Yd5g2,Yh2g1]})
+15... e5 {[%cal Gd4e5,Yc7d5,Yd4d5,Yf3e5]} 16. dxe5 {[%cal Gf5e3]} 16... Nxe3
+{[%cal Gd2e3]} 17. Qxe3 {[%cal Gc6e5]} 17... Nxe5 {[%cal Gc4e2,Gc4d5]}) 11...
+Qf5 {[%cal Gh2h3,Ge1g1,Gh1f1]} (11... Qg4 {[%cal Ge1g1,Gh1f1,Gh2h3,Rg4g2]} 12.
+O-O (12. h3
+{This move is possible, because g2 is a poisoned pawn, Rh2 will win the queen! [%cal Gg4h5,Yg4d7,Rg4g2]}
+12... Qxg2 {[%cal Gh1h2]} (12... Qh5
+{[%cal Rg2g4,Gd1d2,Gc4e2,Bh6g4,Gd4d5,Ge1g1,Gh1f1]}) 13. Rh2
+{And the queen is trapped. second best black can do now is grab the rook. Best? Resign. [%cal Yg2h2]}))
+12. h3 {[%cal Gf5h5,Gf5a5]}) (3. c4
+{This pawn on c4 is a structural element usually not found in normal Dragon Variations, but since black develops the kingside knight late, white can go for this structure (Maróczy Bind) before developing their queenside knight. Establishing a Maroczy Bind, intendig later to play b3 and f3 and solidify that position. Also telegraphs to black that white intends to castle kingside. This structure is usually not found in the normal Dragon Variation, since black will attack the e-pawn early with Nf6, usually answered by white with Nc3, blocking the c-pawn. In my experience, this is the best play for white in the HAD and hardest to counter for white. Positional play is required against formidable opponents, sacrificial play might work against weaker opponents. [%csl Bc4,Bb3,Ba2,Bg2,Bf3,Be4] [%cal Gb8c6,Gf8g7,Bb2b3,Bf2f3]}
+3... Bg7 {Setting up a Maroczy Bind. [%csl Be4,Bc4] [%cal Gd2d4]} (3... Nc6
+{[%cal Gd2d4,Yb1c3]} 4. d4 {[%cal Gc5d4]} 4... cxd4 {[%cal Gf3d4]} 5. Nxd4
+{[%cal Gf8g7,Gg8f6]} 5... Bg7
+{Transposes into main line after move 7. [%cal Gc1e3,Yd4c2]}) 4. d4
+{[%cal Gc5d4,Gd8a5]} 4... cxd4 {[%cal Gf3d4]} 5. Nxd4
+{[%cal Gb8c6,Yd7d6,Yd8b6,Yb6a5]} 5... Nc6
+{[%cal Gc1e3,Yd4c2,Yd4f3,Yd4b3,Yd4c6,Yb1c3]} (5... Qa5+ {[%cal Gb1c3,Yc1d2]} 6.
+Nc3 (6. Bd2 {[%cal Ga5e5,Ya5b6]} 6... Qe5 {[%cal Bg7d4,Gd4b5]} 7. Nb5
+{[%cal Gg8f6,Ga7a6,Yb8c6,Rg7b2]} 7... Nf6 {[%cal Gf1d3,Gf2f3]} (7... a6
+{[%cal Gf1e2,Gb5c3,Ge2d3,Bd2c3]} 8. Be2 {[%cal Ge5b2,Bb5c7,Ra6b5,Bd2c3]} 8...
+Qxb2 {[%cal Gb5c7]} (8... axb5 {[%cal Gd2c3]} 9. Bc3) 9. Nc7+) (7... Qxb2 $4
+{This one is losing, while white can now develop everything and create threats black will be busy saving their queen. [%cal Gb1c3,Gd2c3]}
+8. N1c3 {[%cal Yb2b4,Yb8c6,Ya7a6]} 8... a6 {[%cal Ga1b1]} (8... Qb4
+{[%cal Gc3a4,Gc3d5,Gb5c7]}) 9. Rb1 {[%cal Yg7c3,Yb2d2]}))) 6. Be3
+{This is the Accelerated Dragon, Maroczy Bind Position. White plans to cement his position by later playing b3 and f3. [%csl Bg2,Bf3,Be4,Ba2,Bb3,Bc4] [%cal Bf2f3,Bb2b3,Gg8f6,Yd7d6,Yg8h6,Yd8b6]}
+(6. Nc2 d6 7. Be2 Nf6 8. Nc3 O-O 9. O-O Nd7 10. Bd2 Nc5 11. f3 (11. b4
+{Main move in this line, possibly not the best. If black wants to part with his dragon bishop he can win a pawn and break the Maroczy Bind.}
+11... Bxc3 12. Bxc3 Nxe4 13. Bb2 e5 {[%cal Ge2f3,Ge4f6]})) (6. Nb3) (6. Nxc6
+{Not the best continuation, but often seen on lichess against players U2000. Stockfish actually would take with the d-pawn, but that seems very computery, so let's look at the other line with bxc6. [%cal Gd7c6,Gb7c6]}
+6... bxc6 {[%cal Gb1c3,Gf1e2,Ge2d3,Bd7d6,Ba8b8,Bg8f6]} 7. Nc3
+{[%cal Ga8b8,Gd7d6,Bf1e2,Be2d3]} (7. Be2 {[%cal Gd7d6,Ga8b8]} 7... d6
+{Transposes. [%cal Gb1c3,Ge1g1,Gh1f1]}) 7... d6 {[%cal Gf1e2,Gc1d2]} 8. Be2
+{[%cal Ga8b8,Gg8f6]} 8... Nf6 {[%cal Ge1g1,Gh1f1,Yd1c2,Gc1f4,Ga1b1]} 9. O-O
+{[%cal Ge8g8,Gh8f8,Ga8b8]} (9. Bf4
+{This move prepares an early push of the e-pawn. Not actually dangerous for black, they can react in different good ways, or even ignore it and castle, but that gives white all the initiative. [%cal Ga8b8,Gf6d7,Be4e5,Gd8a5,Ye8g8,Yh8f8]}
+9... Rb8
+{Best defense is a counter-attack says stockfish. [%csl Bb2] [%cal Ga1b1,Gd1d2]}
+(9... O-O {[%cal Gd1d2,Ye1g1,Yh1f1,Re4e5,Ba1d1]} 10. Qd2 (10. e5
+{Now that the black king is already in safety e5 holds no threat and black can defend calmly. [%cal Gf6h5,Gf6e8,Bh5f4,Be8d6,Bc8e6]}
+10... Nh5 {[%cal Ge2h5,Yf4e3,Bg7e5,Bd6e5]} 11. Bxh5 {[%cal Gd6e5,Rg6h5]} 11...
+dxe5
+{And white has three hanging pieces... [%csl Bh5,Bf4,Bd1] [%cal Gf4g5,Gd1d8]}
+12. Qxd8 {[%cal Gf8d8]} (12. Bg5 {[%cal Gf7f6,Gg6h5]} 12... gxh5
+{[%cal Gd1d8,Gd1h5]} 13. Qxh5 {[%cal Gd8b6,Gd8d4]} 13... Qb6
+{[%csl Bb2] [%cal Gh5e2,Ye1g1,Yh1f1,Rg5e7]} 14. Qe2 {[%cal Gb6b4,Gf7f6]} (14.
+Bxe7 {[%cal Gb6b2]} 14... Qxb2 {[%cal Bb2a1,Bb2c3,Bc3e1,Ge1g1,Gh1f1]} 15. O-O
+{[%cal Gf8e8]} 15... Re8 {[%csl Be7,Bc3] [%cal Gc3e4,Ge7f6]})) 12... Rxd8
+{[%cal Gf4g5,Yf4e3,Yh5f3]} 13. Bg5 {[%cal Gg6h5,Gf7f6]})) 10. Qd2
+{[%cal Gf6d7,Gd8a5,Ye8g8,Yh8f8]}) 9... O-O {[%cal Gc1e3,Ya1b1,Ye3f4,Yf4g5]} 10.
+Be3 {[%cal Ga8b8,Yd8c7,Yf6d7,Gc8b7]} 10... Rb8 {[%cal Gd1d2,Gb2b3,Ya1b1,Re3a7]}
+11. b3 {[%cal Gc6c5,Yd8a5]} (11. Qd2 {[%cal Gf6g4,Gc6c5]}) (11. Bxa7
+{[%cal Gb8b7,Gb7b2]} 11... Rb7
+{Best first scare away the bishop before getting the pawn back. [%cal Ga7d4,Gd4e3]}
+12. Bd4 {[%cal Gb7b2,Ye7e5,Yc6c5]} 12... Rxb2 {[%cal Ga1b1,Gd1c1]} (12... c5
+{[%cal Gd4f6,Yd4e3]} 13. Bxf6 {[%cal Gg7f6]} 13... Bxf6 {[%cal Gd1c2]}) 13. Qc1
+{[%cal Gb2b7,Gb7b8]} 13... Rb8 {[%cal Ga1b1,Gc1c2]}) 11... c5
+{[%cal Ga1c1,Gh2h3]}) 6... Nf6 {[%cal Gb1c3]} (6... d6
+{This move is prophylactic against any pawn pushes in the e- or c-file.}) (6...
+Nh6
+{This weird looking move prepares an early aggressive (and possibly crazy) push of the f-pawn?! [%cal Bh6f5,Bf7f5]})
+(6... Qb6
+{This move statistically scores well! Stockfish is okay with it, and it has the psychological value of stunning the opponent about why somebody would put his queen into a pin against the bishop. At the same time the knight on d4 now is 3 times attacked and only twice defended, so white needs to move it! [%cal Gd4b3,Gd4b5,Gd4c6,Gd4f5]}
+7. Nb3
+{Mission accomplished, the aggressively placed knight falls back, so the queen retreats as well, crisis averted. [%cal Gb6c7,Gc7d8]}
+(7. Nb5
+{Aggressive option for white, threatening a fork on king and rook and attacking the queen. Black [%cal Bb5c7,Be3b6,Gb6a5]}
+7... Qa5+ {[%cal Gb1c3,Ye3d2,Yb5c3]} 8. N1c3 {[%cal Ga7a6,Gg8f6,Gd7d6]} 8... Nf6
+{[%cal Gf2f3,Gf1d3,Yd1a4,Bf6e4]} 9. f3 {[%cal Ge8g8,Gh8f8,Gd7d6,Ga7a6]} 9... O-O
+{[%cal Gf1e2,Gb5d4]} 10. Be2 {[%cal Ga7a6,Gf6h5]} 10... a6 {[%cal Gb5d4]} 11.
+Nd4 {[%cal Gf6h5,Gc6d4]}) 7... Qd8 {[%cal Gd1d2,Gb1c3]}) 7. Nc3
+{[%cal Ge8g8,Gh8f8,Gf6g4,Bg4e3,Gd7d6]} 7... Ng4
+{Seemingly sacrificing the knight, but not really, since the queen also defends the knight on d4. [%csl Bg4,Bd4] [%cal Bd1g4,Bd1d4,Bg7d4,Bc6d4,Gd1g4,Rd1d4] Intending to exchange knights. This is the Accelerated Dragon, Maroczy Bind, Breyer Variation. It might be the better way for black, as it helps to un-cramp the position a bit.}
+(7... O-O
+{Main move, recommended by GM Yasser Seirawan https://youtu.be/icJcMIv2q50} 8.
+Be2 {[%cal Gc6d4,Gd7d6,Gb7b6]} 8... d6 (8... Nxd4 9. Bxd4 d6 10. O-O
+{[%cal Gc8d7,Gd7e6]} 10... Bd7
+{Intending to put the bishop on c6 going after the e-pawn. [%csl Be4] [%cal Gd1d2,Ga1c1,Bd7c6]}
+(10... Be6
+{Going after the c-pawn, but inviting white to push his f-pawn. [%csl Bc4] [%cal Gd1d2,Gf2f4]}
+11. f4 {[%cal Gb7b6,Ga8c8,Gd8c8]}) 11. Qd2
+{And white has connected rooks, thus ending entering the middlegame.} 11... Bc6
+{[%csl Re4] [%cal Gf2f3,Gd2c2]} 12. f3
+{Defending with the f-pawn. The engine suggested move Qc2 was never played in elite games, probably due to strategic plans. [%cal Gf6d7,Ga7a5]})
+9. O-O {[%cal Gc8d7,Gc6d4,Ga7a6,Gd8c7]} 9... Bd7 10. Qd2
+{Forming a battery, intending to kill the dragon bishop. [%cal Bd2h6,Gc6d4,Gf6g4]}
+10... Nxd4 {Most commonly played, disrupting the battery against the bishop.} (10...
+Ng4 {Engine suggested move, going for the bishop on e3.} 11. Bxg4
+{White does not allow the knight to take on e3, prefers to give the light squared bishop instead.}
+11... Bxg4 12. f3 {[%cal Gg4e6,Ge6d7]} 12... Bd7 {[%cal Ga1c1,Gc1d1,Gf1d1]} (12...
+Be6
+{Engine suggested move, accepting the possible doubled pawns for a strong pawn center. [%cal Gc3d5,Gb2b3]}))
+11. Bxd4
+{White now usually plays Bc6 (attacking e4) or push the a-pawn to a4 followed by Qa5. [%cal Ga7a5,Ga5a4,Gd8a5,Gd7c6]}
+11... Bc6 {[%csl Re4] [%cal Gf2f3,Ge2f3,Ge2d3,Gd2c2]} (11... a5
+{White now has various ways to respond with his pawns. Either defensively on the queenside (b3 is most common, engine suggests a3) or offensively on the kingside with f3 or even f4). [%cal Ga2a3,Gf2f3,Gf3f4,Gb2b3]})
+12. f3 {[%cal Ga7a5,Gf6d7]} 12... Nd7
+{Black now allows dark-squared bishop trade with the intention to follow up with Qb6+, bringing the queen ultimately to c5. White usually doesn't allow this and retreats the bishop. [%cal Bd4g7,Bd8b6,Bb6c5,Ba7a5,Gd4e3,Ge3f2]}
+(12... a5
+{This move usually transposes to positions after 12...Nd7. The plan is the same, hope for an exchange of bishops and put the queen on c5. [%cal Gb2b3,Rb3b4,Bf6d7,Bg7d4,Bd4g7,Bd8b6,Bb6c5]}
+13. b3 {[%cal Gf6d7]}) 13. Be3 {[%cal Ga7a5,Gd7c5,Bb2b4,Bb4c5]} 13... a5
+{Most commonly played, preparing Nc5 without being harassed by b4. [%cal Rb2b4,Bd7c5,Ba5b4]}
+(13... Nc5 {Engine suggested move. [%cal Ga1b1,Gb2b4]} 14. Rab1 (14. b4
+{In case the knight gets attacked with b4, black can exchange knights on a4 [%cal Gc5a4,Gc3a4,Gc6a4]})
+14... a5) 14. b3 Nc5 {[%cal Ga1b1,Gb1c1]} 15. Rab1 {[%cal Gg7e5,Ge7e6,Gd8b6]}
+15... Qb6
+{Most common move. Looks scary going into that pin. [%cal Gf1d1,Gd1c1,Gc3d5,Gc3b5,Gd2c1]}
+(15... Be5 {Engine suggested move. [%cal Gf1d1,Gd1c1]} 16. Rfd1 (16. f4 Bxc3 17.
+Qxc3 Bxe4 18. Rbe1 {And black won a pawn. [%cal Gd8b6]}) 16... e6
+{Threatening a simple attack on h2. [%cal Gg2g3,Ge3d4,Be5h2,Bd8h4,Bh4h2]} 17.
+Bd4
+{Most common move, now agreeing to bishop trade. The engine would rather defend with g3. [%cal Gd8e7,Gd8b6]}
+17... Qe7 18. Qe3 Rfd8) 16. Nd5 {[%cal Gc6d5,Yb6d8]} (16. Rfc1
+{[%cal Gg7e5,Gf8c8,Gb6b4]} 16... Rfc8) (16. Nb5 {[%cal Gf8c8,Gh7h5]} 16... Rfc8
+{[%cal Yf1e1,Yd1c1,Gf1d1]} 17. Rfd1 {[%cal Gb6d8,Yh7h5]} 17... Qd8
+{[%cal Gb5c3,Gb1c1]}) 16... Bxd5 {[%cal Gc4d5,Ye4d5]} 17. cxd5
+{[%cal Gb6b4,Bb3b4]} 17... Qb4 {[%cal Gf1d1,Gd1c1]}) (7... d6
+{Transposes into lines of the the Sicilian Dragon.}) 8. Qxg4
+{[%csl Rd4] [%cal Gc6d4]} (8. Nxc6 {[%cal Gg4e3]} 8... Nxe3 {[%cal Gc6d8]} 9.
+Nxd8 {[%cal Ge3d1]} 9... Nxd1 {[%cal Ga1d1]} 10. Rxd1 {[%cal Ge8d8,Gg7c3]} 10...
+Bxc3+ {[%cal Gb2c3]} 11. bxc3 {[%cal Ge8d8]} 11... Kxd8
+{This position is actually favourable to black. The king finds a home on c7 and black enjoys a much better pawn structure. [%csl Be4,Bc4,Ba2,Bc3] [%cal Gc4c5,Bd8c7,Ga2a4,Ge4e5,Gh2h4]})
+8... Nxd4
+{[%cal Gg4d1,Bd4c2,Bd1c2] Threatening Nc2+ forking king and rook. [%csl Bc2]} 9.
+Qd1
+{Usually whited doesn't allow exchange of bishops here. [%cal Gd4e6,Ye7e5,Yd4c6,Bd1c2] White does not want to give up its bishop for the knight, so queen goes back protecting c2. [%csl Bc2]}
+9... Ne6
+{With the knight on e6, black has even more dark-square control in the center now. [%csl Bg5,Bf4,Bd4,Bc5,Bf6,Be5,Bd6,Bc7,Bh6,Bb6,Ba5] [%cal Ga1c1,Gd1d2,Gf1e2,Ge2d3,Bg7c3,Bc8c4,Ba8c8,Bc8b7,Bb7a6,Bb7b6] Black intends either to go for Bxc3+, bxc3, b6 go after the pawn on c4 with bishop and rook or to go b6, Bb7 and have a double fianchetto.}
+10. Be2 {[%cal Gg7c3,Yd8a5,Yb7b6]} (10. Rc1
+{White overprotects c3, so that Bxc3 doesn't ruin his pawn structure. [%cal Gh7h6,Ge8g8,Gh8f8,Gd8a5,Gb7b6,Gd7d6]})
+(10. Qd2 {[%cal Gd8a5,Gd7d6,Ye8g8,Yh8f8]} 10... Qa5 {[%cal Bg7c3,Ba5c3,Ga1c1]}
+11. Rc1 {[%cal Gd7d6,Gb7b6,Ge8g8,Gh8f8,Gg6g5]} 11... b6
+{[%cal Bc8a6,Gf1e2,Gd2d5]} (11... d6 {[%cal Gf1e2,Ye2d3,Ya2a3]} 12. Be2
+{[%cal Gc8d7,Ge8g8,Gh8f8,Gb7b6]}) (11... g5 $5
+{That weird move is possible. It's basicly black saying to white: "you got nothing, let me just casually grab space on the kingside". Should lead to fun lines. [%cal Gf1e2,Yb2b3,Yc4c5,Ye2d3,Ya2a3]}))
+10... Bxc3+
+{Interesting for a Dragon position, here black parts with his dragon-bishop for initiative. [%cal Gb2c3]}
+11. bxc3 {[%cal Gb7b6,Gd8c7,Gc7a5]} 11... Qa5 {[%cal Ge1g1,Gh1f1]} 12. O-O
+{Most often played and engine recommended. The pawn on c3 is not worth saving! [%csl Bc3] [%cal Ga5c3,Gd7d6]}
+12... Qxc3 {[%cal Ga1c1,Gc4c5]}) (3. Bc4
+{Rarely played variation by masters, pretty popular in my rating range on lichess. This is the starting position for this chapter, rarley played by masters, but often met on lichess at my rating range (~1600). [%cal Gb8c6,Yd7d6,Yg8f6,Gf8g7]}
+3... Bg7
+{As usual, the Hyperaccelerated Dragon rarely stops developing for any old move, same here: Bg7 is the main move, followed by Nc6, usually just a question of moveorders transposing into the same lines. [%cal Ge1g1,Gh1f1,Gc2c3]}
+(3... Nc6
+{This line almost always transposes into 3. ...Bg7 4. ...Nc6 main line. Immediate 4. d4 now most likely transposes into lines from the chapter 4. Qxd4 Variation. [%cal Ge1g1,Gh1f1,Gd2d4,Gc2c3,Bc5d4,Bf8g7]})
+(3... Nf6 {[%cal Ge4e5,Gd2d4,Gb1c3]} 4. d4 {[%cal Gf6e4,Gc5d4]} (4. e5
+{[%cal Gd7d5]} 4... d5 {[%cal Gc4b5,Gc4b3,Bf6d7]} 5. Bb5+ {[%cal Gf6d7,Yc8d7]} (5.
+Bb3 {[%cal Gf6d7,Yc5c4]} 5... Nfd7 {[%cal Gb3d5]} 6. Bxd5 {[%cal Gd7e5]} 6...
+Nxe5 {[%csl Be5,Bd5,Bd8,Bf3] [%cal Gd5b3,Gb1c3]} 7. Bb3 (7. Nc3
+{[%cal Ge7e6,Ye5c6]} 7... e6 {[%cal Gd5e4,Gd5b3]})) 5... Nfd7
+{[%cal Gc2c3,Gd2d4]}) 4... cxd4 {[%cal Gd1d4,Ye1g1,Yh1f1,Ge4e5,Yf3d4]} 5. Qxd4
+{[%cal Gd7d6,Gb8c6,Rf6e4,Bd4e4]} (5. Nxd4
+{This lines leaves the center to black. [%cal Gf6e4,Yf8g7]} 5... Nxe4
+{[%cal Gd4b5]} 6. Nb5 {[%cal Ga7a6,Gd8a5]} 6... a6 {[%cal Gd1d5]} 7. Qd5
+{[%cal Bc4f7,Bd5e4,Ge7e6]} 7... e6 {[%cal Gd5e4]} 8. Qxe4 {[%cal Ga6b5,Rd7d5]}
+8... axb5 {[%cal Ge4d4,Yc4b5]} 9. Qd4 {[%cal Bd4h8,Gf7f6]} 9... f6
+{[%cal Gc4b5]} 10. Bxb5 {[%cal Gb8c6,Ye8f7]} 10... Nc6
+{[%cal Yd4e3,Gd4d3,Gd3d1]} 11. Qd1 {[%csl Bd6] [%cal Gf8g7,Gd7d5,Bf8d6]} 11...
+Bg7 {[%csl Bd6] [%cal Gd1d6,Rf8d6]} (11... d5
+{[%csl Bd6] [%cal Rd1d6,Bf8g7,Ge1g1,Gh1f1,Yc1e3]} 12. O-O {[%cal Gf8g7,Ge6e5]}
+12... Bg7 {[%cal Gc1e3,Gc2c3,Be8g8,Bh8f8]}) 12. Qd6 {[%cal Gf6f5,Yd8e7,Gg7f8]})
+5... Nc6
+{Queen has to guard e4 and be prepared to guard c2 too. [%csl Be4,Bc2] [%cal Gd4e3,Bc6b4,Gd4d3]}
+6. Qe3 {[%cal Gd7d6,Gd6d5,Gf8g7]} 6... Bg7 {[%cal Gb1c3,Ge1g1,Gh1f1]}) (3... d6
+{[%cal Gd2d4,Ge1g1,Gh1f1]}) 4. O-O {[%cal Gd7d6,Gb8c6,Rg8f6,Be4e5,Ye7e6]} (4. c3
+{[%cal Bd2d4,Ge7e6,Gd7d6,Bd6d5,Yb8c6]} 4... e6
+{[%cal Bd7d5,Ge1g1,Gh1f1,Gd2d4,Gc4b3,Yd1e2,Ye4e5]} 5. O-O {[%cal Gg8e7,Gb8c6]} (5.
+d4 {[%cal Gc5d4]} 5... cxd4 {[%cal Gf3d4,Ge1g1,Gh1f1,Gc3d4]} 6. O-O
+{A move resembling the Smith-Morra-Gambit, white sacrifices a pawn for open lines and quick development. Usually Ne7 is played here, stockfish slightly prefers taking the pawn. [%cal Gd4c3,Gg8e7]}
+6... Ne7 (6... dxc3
+{White will take back, even though after Qe2 even Danish-Gambit-like structures would be possible. [%cal Yd1e2,Bc1b2,Gb1c3]}
+7. Nxc3 {[%cal Gg8e7,Ya7a6]} 7... Ne7 {[%cal Gc1f4,Gf4g5]} 8. Bg5
+{[%cal Gb8c6,Ge8g8,Gh8f8,Gh7h6]})) 5... Ne7 {[%cal Yc4b3,Yf1e1,Yd2d3,Gd2d4]} (5...
+Nc6) 6. d4 {[%cal Gc5d4,Yd7d5]} 6... cxd4 {[%cal Gf3d4,Yc3d4]} (6... d5
+{[%cal Ge4d5,Ye4e5,Yc4d3]} 7. exd5 {[%cal Ge6d5]} 7... exd5 {[%cal Gc4b5,Gc4b3]}
+8. Bb5+ {[%cal Gc8d7]} (8. Bb3 {[%cal Gc5c4,Yb8a6]}) 8... Bd7
+{[%cal Gb5d7,Gd1e2]} 9. Bxd7+ {[%cal Gb8d7,Bd7c5,Yd8d7]} 9... Nxd7
+{[%cal Gd4c5,Gd1b3]} 10. Qb3
+{Black can continue in different ways now. Note: The queen must guard the knight until the king is castled and connot help protect the b-pawn, also the rook cannot got to b8 because of Bf4. [%cal Gc5d4,Rd8c7,Rd8c8,Bd8e7,Ra8b8,Bc1f4,Ye8g8,Yh8f8,Gb7b6]}
+10... cxd4 {[%cal Gc3d4,Gf3d4,Gb3b7]} (10... O-O {[%cal Gb3b7]} 11. Qxb7
+{[%cal Ga8b8]} 11... Rb8 {[%cal Gb7a7]} 12. Qxa7
+{Black just lost 2 pawns, that's fine, says stockfish. Guess the initiative makes up for it? Would not play that way. [%cal Ge7f5,Gf8e8]})
+(10... b6) (10... Rb8 {[%cal Gc1f4,Yf1e1]} 11. Bf4 {[%cal Gb8c8]} 11... Rc8
+{[%cal Gb3b7,Yb1a3]} 12. Qxb7 {[%cal Gc5d4,Ge8g8,Gh8f8]}) (10... Qc8
+{[%cal Gf1e1,Yc1g5]} 11. Re1 {[%cal Re8g8,Rh8f8,Ye8f8,Yg7f6,Gc8c6]}) 11. Nxd4
+{[%cal Ge8g8,Gh8f8,Yd7b6]} 11... O-O {[%cal Gb3b7]} 12. Qxb7
+{[%cal Gd7c5,Gf8e8,Ga7a5]}) 7. Nxd4 {[%cal Ge8g8,Gh8f8,Yd7d5,Ya7a6]} 7... O-O) (4.
+Ng5
+{Not a very good move, but tempting for casual players hoping for easy loot. Black can easily equalize now or even be better with e6. [%csl Bf7] [%cal Ge7e6,Yg8h6,Bg5f7,Bc4f7]}
+4... e6 {[%cal Bd8g5,Gg5f3,Gd2d3,Bd7d5,Yg5f7]} (4... Nh6
+{Variation for those who like a little challenge [%cal Ge1g1,Gh1f1,Gd2d3]} 5.
+O-O {[%cal Ge8g8,Gh8f8,Ge7e6,Gb8c6]}) 5. Nf3 (5. d3) (5. Nxf7
+{This move is bad, but black has to react correctly since there is some venom in white's play. [%cal Ge8f7]}
+5... Kxf7 {[%cal Gd1f3,Gd2d3,Ye1g1,Yh1f1]} 6. Qf3+ {[%cal Gd8f6]} (6. d3
+{[%cal Gd7d5,Gg8e7,Gb8c6]} 6... Ne7 {[%cal Bh8f8,Bf7g8,Gb1c3,Gc4b3]}) 6... Qf6
+{[%cal Gf3g3,Gf3e3]} 7. Qg3 {[%cal Gh7h5,Bg8h6,Gg7h6]} 7... h5
+{[%cal Bg8h6,Bg7h6,Gb1c3,Gh2h4]})) 4... Nc6
+{[%cal Gc2c3,Bd2d4,Yf1e1,Yb1c3,Re4e5]} (4... d6
+{[%cal Gc4b3,Gc2c3,Gf1e1,Bd2d4,Bc1e3]} 5. c3 {[%cal Gg8f6,Yb8c6]} 5... Nf6
+{[%csl Be4] [%cal Gf1e1,Gd2d3,Ye4e5]} 6. Re1 (6. d3) (6. e5 {[%cal Gd6e5]} 6...
+dxe5 {[%cal Gf3e5]} 7. Nxe5 {[%cal Ge8g8,Gh8f8,Ye7e6]} 7... O-O
+{[%cal Gd2d3,Gd3d4,Yd1e2,Bf1e1,Yd1b3]} 8. d4 (8. d3) (8. Qb3
+{[%csl Bf7] [%cal Ge7e6]} 8... e6 {[%cal Gf1d1,Gd2d4]} 9. d4
+{[%cal Gf6d5,Gc5d4]} (9. Rd1 {[%cal Ga7a6,Gf6d5,Gb7b6,Bd2d4,Bb6b5]} 9... a6
+{[%cal Ga2a4,Gd2d4,Gc4e2]} (9... b6 {[%cal Bc8b7,Yc4e2,Yb1a3,Gd2d4]} 10. d4
+{[%cal Gf6d5,Yb8d7,Gd8c7]}) (9... Nd5 {[%cal Gd2d4,Bg7e5]} 10. d4
+{[%cal Gd8c7,Gc5d4,Gb7b6,Ya7a6]})) 9... Nd5
+{[%cal Rd4c5,Bg7e5,Yb1d2,Bd2f3,Ye5f3,Yf1e1,Ge1d1]}))) (4... e6
+{Maybe playable, little played sideline, but weakens the dark squares pretty much. Yet this structure with all pawns on white squares is very common in these lines. [%cal Bd7d5,Gd2d4,Yc2c3,Yf1e1]})
+(4... Nf6 {[%cal Ge4e5]} 5. e5 {[%cal Gf6g4,Yf6h5]} 5... Ng4 {[%cal Gc4f7]} 6.
+Bxf7+ {[%cal Ge8f7]} 6... Kxf7 {[%cal Gf3g5]} 7. Ng5+ {[%cal Gf7g8]} 7... Kg8
+{[%cal Gd1g4]} 8. Qxg4 {[%cal Gg7e5]} 8... Bxe5 {[%cal Gg4c4,Yg4f3]} 9. Qc4+
+{[%cal Gd7d5]} (9. Qf3 {[%csl Bf7] [%cal Bf3f7,Bg5f7,Ge5f6]} 9... Bf6
+{[%cal Gg5e4,Yd2d3]} 10. Ne4 {[%csl Bf6] [%cal Gg8g7,Gb8c6]} 10... Kg7
+{[%cal Ge4f6,Yd2d3,Ye4c5]} 11. Nxf6 {[%cal Ge7f6]} 11... exf6
+{[%cal Gd2d3,Yf3d5]}) 9... d5 {[%cal Gc4c5]} 10. Qxc5 {[%cal Gb8c6]} 10... Nc6)
+5. c3 {[%cal Ge7e6,Yg8f6,Yd7d6]} (5. Re1 {[%cal Ge7e6,Gd7d6,Be4e5]} 5... e6
+{[%cal Gc2c3,Gb1c3,Gd2d4]} 6. c3 {[%cal Gg8e7,Bd2d4,Gd8b6]} 6... Nge7
+{[%cal Gc4b3,Yc4f1,Gd2d4]} 7. d4 {[%cal Gc5d4]} 7... cxd4
+{[%cal Gc3d4,Gf3d4,Gc4b3]} 8. cxd4 {[%cal Gd7d5]} 8... d5 {[%cal Ge4d5,Gc4d3]}
+9. exd5 {[%cal Ge6d5]} 9... exd5 {[%cal Gc4b3,Gc4b5]} 10. Bb3
+{[%cal Ge8g8,Gh8f8,Gc8g4]} 10... O-O {[%cal Gb1c3,Gh2h3]}) (5. Nc3
+{[%cal Gd7d6,Ge7e6,Gg8f6]} 5... d6 {[%cal Gc4b3,Gc4b5,Gd2d3]} (5... e6
+{[%cal Gd2d4,Gf1e1]} 6. d4 {[%cal Gc5d4]} 6... cxd4 {[%cal Gc3b5]} 7. Nb5
+{[%cal Gd7d6,Yd6d5]} 7... d6 {[%cal Gf3d4,Gc1g5]}) (5... Nf6
+{[%cal Gf1e1,Gd2d3,Ge4e5]} 6. e5 {[%cal Gf6g4,Yf6h5]} 6... Ng4 {[%cal Gc4f7]} 7.
+Bxf7+ {[%cal Ge8f7]} 7... Kxf7 {[%cal Gf3g5]} 8. Ng5+ {[%cal Gf7g8,Yf7f8,Yf7e8]}
+8... Kg8 {[%cal Gd1g4]} 9. Qxg4 {[%cal Gc6e5,Gd7d5]} 9... Nxe5
+{[%cal Gg4e4,Gg4g3]}) 6. d3 {[%cal Gg8f6,Ge7e6]} 6... Nf6) 5... e6
+{[%cal Gd2d4,Gf1e1,Yd1e2,Yc4b3]} (5... Nf6 {[%cal Ge4e5,Yf1e1]} 6. e5
+{[%cal Gf6h5,Yf6g4]} 6... Nh5 (6... Ng4 {[%cal Gd2d4]} 7. d4
+{[%cal Gd7d5,Yc5d4]} 7... d5 {[%cal Gc4b3,Gc4b5,Ge5d6]})) (5... d6
+{[%csl Ge4,Gc4,Gd6] [%cal Gd2d4,Yh2h3,Yf1e1,Yc4b3]} 6. d4 {[%cal Gg8f6,Gc5d4]}
+6... cxd4 {[%cal Gc3d4,Rf3d4]} 7. cxd4 {[%cal Gg8f6,Ya7a6]} (7. Nxd4
+{This move wastes the possibility for white to dominate the center with pawns. But with some luck black counter-blunders and takes the knight... [%cal Gg8f6,Yc6e5,Rc6d4,Gc8d7]}
+7... Nf6 {[%cal Gf1e1,Gd1e2,Be8g8,Bh8f8]}) 7... Nf6
+{[%csl Be4] [%cal Gd4d5,Yb1c3]} 8. d5 {[%cal Gc6a5,Yc6b8,Gc6e5]} 8... Na5
+{[%cal Gc4d3,Yc4b5,Yd3e2]} 9. Bd3 {[%cal Ge8g8,Gh8f8,Gc8d7]} 9... O-O
+{[%cal Gb1c3,Gc1d2,Rb2b4]} 10. Nc3 {[%cal Ga7a6,Yc8g4]} (10. Bd2
+{[%cal Gb6b5,Ye7e6,Yb7b6]}) (10. b4 {[%csl Ba1,Ba5] [%cal Gf6h5,Gf6d7,Bg7a1]}
+10... Nh5 {[%cal Gb1c3,Ge4e5,Bg7a1,Bb4a5]}) 10... a6) 6. d4 {[%cal Gc5d4,Gd7d5]}
+(6. Re1 {[%cal Gg8e7,Yd8b6,Yc6a5]} 6... Nge7 {[%cal Gd2d4,Gc4b3]} (6... Na5
+{[%cal Gc4e2,Ge2f1]} 7. Bf1 {[%cal Gg8e7,Yb7b6]} 7... Ne7 {[%cal Ge4e5,Gd2d4]})
+7. d4 {[%cal Gc5d4]} 7... cxd4 {[%cal Gf3d4,Gc4b3,Yc3d4]} 8. Nxd4
+{[%cal Gc6d4,Gd7d5,Ye8g8,Yh8f8]} (8. Bb3
+{Here stockfish sees the position almost equally as good whether black takes the free pawn or castles. Guess taking will give white good compensation. [%cal Gd4c3,Ge8g8,Gh8f8,Yf7f5]}
+8... O-O (8... dxc3 {[%cal Gb1c3]} 9. Nxc3 {[%cal Ge8g8,Gh8f8,Gb7b6]} 9... O-O
+{[%cal Gc1f4,Gf4g5]})) (8. cxd4
+{For some reason stockfish is not a fan of this move, even though it's played otb. Possibly because the white queen now cannot help if black pushes the d-pawn? [%cal Gd7d5]}
+8... d5 {[%cal Ge4d5,Yc4b3,Yc4d3]} 9. exd5 {[%cal Re7d5,Ge6d5]} 9... exd5
+{[%cal Gc4b5,Gc4b3]} (9... Nxd5
+{This move allows white to force black into a worse pawn structure or to give up the dragon bishop. [%cal Gc1g5,Yb1c3]}
+10. Bg5 {[%cal Gf7f6,Yd5e7]} 10... f6 {[%cal Gg5d2]} (10... Nde7 {[%cal Gb1c3]}
+11. Nc3 {[%cal Ge8g8,Gh8f8,Bd4d5,Yh7h6]} 11... O-O {[%cal Gd1d2,Yd4d5]} 12. Qd2
+{Best move now is h6, trying to overwork the queen. [%cal Gh7h6,Yc6a5,Bd2g5,Bd2d4]}
+(12. d5
+{It's getting dangerous with all the pins, black needs to remove an attacker! [%cal Gg7c3]}
+12... Bxc3 {[%cal Gb2c3]} 13. bxc3 {[%cal Ge6d5]} 13... exd5 {[%cal Gc4b3]})
+12... h6 {[%cal Gg5h6]} 13. Bxh6 {[%cal Gc6d4]} 13... Nxd4
+{[%cal Gf3e5,Yf3d4,Bd2d4,Bd2h6]} 14. Ne5 (14. Nxd4
+{working into black's hands... [%cal Gg7h6]} 14... Bxh6 {[%cal Gd2h6,Bd2d4]} 15.
+Qxh6 {[%cal Gd8d4]} 15... Qxd4)) 11. Bd2 {[%cal Ge8g8,Gh8f8]}) 10. Bb3
+{[%cal Ge8g8,Gh8f8,Gc8g4]} 10... O-O {[%cal Gb1c3,Yh2h3]} 11. Nc3
+{[%cal Yc8e6,Gc8g4]} (11. h3 {[%cal Gc8e6,Ge7f5]}))) 6... cxd4
+{[%cal Gf3d4,Yc1g5,Yc3d4]} (6... d5 {[%cal Ge4d5]} 7. exd5 {[%cal Ge6d5]} 7...
+exd5 {[%cal Gf1e1,Gc4b5]} 8. Bb5 {[%cal Gc5d4,Yc5c4]} (8. Re1+
+{[%cal Gg8e7,Yc8e6]} 8... Nge7 {[%cal Gc4b5,Be8g8,Bh8f8]} 9. Bb5
+{[%cal Gc5d4,Gc5c4]}) 8... cxd4 {[%cal Gc1g5,Yf3d4]}) 7. Nxd4
+{[%cal Gg8f6,Gd7d5,Yc6d4]} (7. cxd4 {[%cal Gd7d5]} 7... d5 {[%cal Gc4d3,Ge4d5]}
+8. exd5 (8. Bd3 {Engine's preferred move! [%cal Gd5e4,Yg8e7]} 8... dxe4
+{Breaking up white's strong center! [%cal Gd3e4]} (8... Nge7
+{This allows white to gain space with e5, not recommended unless you are prepared to play with this restriction. [%cal Ge4e5]})
+9. Bxe4 {[%cal Gg8e7,Yh7h6,Yc6d4]} 9... Nge7 {[%cal Gc1e3,Gb1c3]})) 7... Nf6 (7...
+d5 {[%cal Ge4d5,Yc4b3]} 8. exd5 {[%cal Ge6d5,Yc6d4]} 8... exd5
+{[%cal Gc4b5,Gf1e1]} 9. Bb5 {[%cal Gg8e7,Yc8d7]} (9. Re1+ {[%cal Gg8e7]} 9...
+Nge7 {[%cal Gc4b5,Yd4c6]} 10. Bb5 {[%cal Ge8g8,Gh8f8]} 10... O-O
+{[%cal Yc1e3,Gc1g5]} 11. Bg5 {[%cal Gd8c7,Yf7f6]}))) (3. g3
+{This leads to a Closed Sicilian structure. [%cal Gf8g7,Yb8c6]} 3... Bg7
+{[%cal Gf1g2,Yd2d3]} 4. Bg2 {[%cal Gg8f6,Gb8c6,Yd7d6,Yd6d5,Yh7h5]} 4... Nc6
+{[%cal Ge1g1,Gh1f1,Yd2d3,Yc2c3,Yb1c3]} (4... h5
+{The Nakamura Variation (inofficially): According to IM Eric Rosen GM Hikaru Nakamura liked to play this variation on ICC, just pushing the h-pawn like nothing else matters, Probably not the best move, but good for blitz/bullet. https://lichess.org/JvomPueG/black [%cal Bh5h4,Bh4h3,Ge1g1,Gh1f1,Gc2c3,Bd2d4]}
+5. O-O {[%cal Gd7d6,Gb8c6]} 5... d6 {[%cal Gd2d3,Gc2c3]} 6. c3 {[%cal Bd2d4]} (6.
+d3 {[%cal Gb8c6,Gg8f6]})) 5. O-O {[%cal Gd7d6,Gg8f6,Ge7e6,Ge6e5]} 5... d6
+{Most commonly played move, playing it safe, no need to push d5 in one go with a position so closed up. [%cal Gc2c3,Gd2d3]}
+(5... e5 {Closing it up even more is a good choice here!})) 3... cxd4
+{[%cal Gf3d4,Gd1d4,Yc2c3,Gc2c3]} (3... Bg7
+{This alternative is to capturing the d-pawn is called Hyperaccelerated Pterodactyl. This is the Hyperaccelerated Pterodactyl. It has the idea of quickly bringing the queen into the game with Qa5+. Not a solid opening, but maybe a fun one. [%cal Gc2c3,Gc3c4,Gb1c3,Gd4d5,Gd4c5,Bd8a5,Gc1e3]}
+4. c4 {[%cal Gc5d4,Gd8b6,Gb6a5,Gd7d6]} (4. c3 {[%cal Gc5d4]} 4... cxd4
+{[%cal Gc3d4,Yf1c4]} 5. cxd4
+{This transposes into the regular 3. c3 Variations with 3. c3 Bg7. [%cal Gg8f6,Gd7d5]})
+(4. Nc3 {[%cal Gc5d4,Yd8a5]} 4... cxd4 {[%cal Gf3d4,Yc3b5]} 5. Nxd4
+{[%cal Gb8c6,Yd7d6]} 5... Nc6
+{This transposes into the regular 4. Nxd4 Variations. [%cal Gd4c6,Gd4b3]}) (4.
+d5 {[%cal Gd7d6,Gg8f6]} 4... d6 (4... Nf6 {[%cal Ge4e5,Gb1c3]} 5. Nc3 (5. e5
+{[%cal Gf6g4]} 5... Ng4 {[%cal Gc2c3,Gf3d2,Yd1e2]} 6. Nfd2
+{[%cal Gf7f5,Yg4e5,Yg4h6,Yd7d6,Bd1g4]} 6... f5 {[%cal Ge5f6]} 7. exf6
+{[%cal Gg4f6]} 7... Nxf6 {[%cal Gc2c4,Gb1c3]} 8. c4 {[%cal Ge8g8,Gh8f8,Gd7d6]}
+8... O-O {[%cal Gb1c3,Gf1e2]} 9. Be2 {[%cal Ge7e6,Gd7d6]} 9... e6
+{[%cal Gb1c3,Ge1g1,Gh1f1]} 10. Nc3 {[%cal Ge6d5,Gd7d6]} (10. O-O) (10. d6
+{While this pawn cannot be taken instantly, white has no way to exploit that, thus the move lost a tempo and black can later pick up the pawn. [%cal Gb7b6,Gb8c6,Yd8b6]}
+10... b6 {[%cal Bc8b7,Bb8c6,Gb1c3,Gd2f3]} 11. Nc3 {[%cal Gc8b7,Gb8c6]} 11... Bb7
+{[%cal Gd2f3,Ge1g1,Gh1f1]} 12. O-O {[%cal Gb8c6]} 12... Nc6
+{[%cal Gd2f3,Ye2f3,Gf1e1]} 13. Nf3 {[%cal Gd8b8,Gf6e8,Be8d6,Bb8d6]} 13... Qb8
+{[%cal Gc1e3,Yc3b5,Ge3g5]} 14. Be3 {[%cal Gf6e8,Gf6g4]} (14. Bf4
+{Trying to hold on to the pawn this way does not work... [%cal Gf6e4,Gf6h5,Bf8f4]})
+(14. Nb5
+{Trying to hold on this way does not work either... [%csl Bc7] [%cal Gf6e8]}
+14... Ne8 {[%cal Rb5c7,Be8c7,Ba7a6,Gc1e3]} 15. Be3 {[%cal Ga7a6,Yg7b2,Yc6a5]}
+15... a6 {[%cal Gb5c3,Yb5c7]} 16. Nc3 {[%cal Ge8d6,Yc6a5]}) 14... Ne8
+{[%csl Bd6] [%cal Gd1d2,Gd2d3]} 15. Qd2 {[%cal Ge8d6,Ye6e5]} 15... Nxd6
+{[%cal Yf1d1,Ya1c1,Ga1d1]} 16. Rad1 {[%cal Gd6f7,Gd6f5]} 16... Nf7
+{[%cal Gh2h3,Ge3f4,Yf1e1,Rd2d7]} 17. Bf4 {[%cal Ge6e5,Yb8c8]} (17. Qxd7
+{[%cal Gc6d4]} 17... Nd4 {[%cal Rf3d4,Ge3d4,Gd7e7]} 18. Bxd4 {[%cal Gc5d4]}
+18... cxd4 {[%cal Gc3b5,Yc3b1,Rf3d4]} 19. Nb5 {[%cal Ge6e5,Gf8d8]} (19. Nxd4
+{[%cal Gf8d8]} 19... Rd8 {[%cal Gd7e6,Yd7e7]} 20. Qxe6 {[%cal Gg7d4,Gd8d4]}))
+17... e5 {[%cal Gf4g3,Yf4e3]} 18. Bg3 {[%cal Gc6d4,Gd7d6]} 18... Nd4
+{[%cal Gc3d5,Gf3d4,Yf1e1]}) 10... d6 {[%cal Ge1g1,Gh1f1,Yh2h3]} 11. O-O
+{[%cal Ge6d5,Gb8d7]} 11... exd5 {[%cal Gc4d5,Yc3d5]} 12. cxd5
+{[%cal Gb8d7,Gf8e8]} (12. Nxd5 {[%cal Gf6d5]} 12... Nxd5 {[%cal Gc4d5]} 13. cxd5
+{[%cal Gb8a6,Gd8e7,Yb8d7]})))) (4. dxc5 {[%cal Yb8c6,Yb8a6,Gd8a5,Gg8f6]} 4...
+Qa5+ {[%cal Yc1d2,Yb1c3,Gc2c3]} (4... Nf6 {[%cal Gb1c3,Gd1d3,Gf1c4,Ye4e5]}) 5.
+c3 {[%cal Ga5c5,Yg8f6]} (5. Bd2 {[%cal Ga5c5]} 5... Qxc5
+{[%cal Gb1c3,Gd1c1,Gd2c3]}) 5... Qxc5 {[%cal Gb1a3,Gc1e3]} 6. Na3
+{[%cal Gb8c6,Gd7d6,Yc5a5,Rg7c3]} 6... Nc6 {[%cal Ga3b5,Ya3c4]} (6... d6
+{[%cal Ga3b5,Gc1e3]}) (6... Bxc3+
+{This might look like a good tactic, but it does not work against a good player as they can trap the queen with good play - might be an interesting tactic against weaker players or in very short time control though. [%cal Gb2c3]}
+7. bxc3 {[%cal Yc5c3]} 7... Qxc3+ {[%cal Gd1d2]} 8. Qd2 {[%cal Yc3a1]} 8... Qxa1
+{[%cal Ga3b5]} 9. Nb5 {[%cal Yb8c6,Yb8a6]} 9... Na6 {[%cal Gf1c4,Gb5c3]} (9...
+Nc6 {Engine move, supposed to be better than the natural Na6. [%cal Gb5c7]} 10.
+Nc7+ {[%cal Ye8f8]} 10... Kf8 {[%cal Gc7a8]} 11. Nxa8 {[%cal Ya1b1,Yd7d6]} 11...
+Qb1 {[%cal Bb1e4,Gf1d3,Ge4e5]} 12. Bd3 {[%cal Yb1b4]} 12... Qb4 {[%cal Gc1b2]}
+13. Bb2 {[%cal Yb4d2]} 13... Qxd2+ {[%cal Ge1d2,Gf3d2]}) 10. Nc3
+{[%cal Ya6c5,Yg8f6]} (10. Bc4 {Engine's first choice. [%cal Ya1g7]} 10... Qg7
+{[%cal Gf3g5]} 11. Ng5 {[%csl Bf7] [%cal Re7e6,Yg8h6,Yf7f6]} 11... Nh6
+{[%cal Gc1b2,Ge1g1,Gh1f1]} 12. Bb2 {[%cal Yf7f6]} 12... f6 {[%cal Ge1g1,Gh1f1]}
+13. O-O {[%cal Be4e5,Yg7f8]} 13... Qf8 {[%cal Gf2f4,Ga2a4]} 14. f4
+{[%cal Yb7b6]} 14... b6 {[%cal Gf1d1]} 15. Rd1 {[%cal Yf6g5,Ya8b8]}) 10... Nc5
+{[%cal Gf1c4]} 11. Bc4 {[%cal Yg8f6]} 11... Nf6 {[%cal Ge1g1,Gh1f1]} 12. O-O
+{[%cal Yf6e4,Yc5e4,Bc1b2]} 12... Ncxe4 {[%cal Gc3e4]} 13. Nxe4 {[%cal Yf6e4]}
+13... Nxe4 {[%cal Gd2c2,Gd2e2,Ba1f6,Bf6g7]} 14. Qe2 {[%cal Ga1f6,Gf6g7]} 14...
+Qf6 {[%cal Ge2e4,Gc1b2]} 15. Qxe4 {[%cal Ye8g8,Yh8f8]} 15... O-O) 7. Nb5
+{[%cal Bb5c7,Gc5b6]} 7... Qb6 {[%cal Gc1e3,Yh2h3]} 8. Be3 {[%cal Gb6d8,Gb6a5]}
+8... Qd8 {[%cal Gf1c4,Yd1b3]} 9. Bc4 {[%cal Gg8f6]} 9... Nf6 {[%cal Ge4e5]} 10.
+e5 {[%cal Gf6g4]} 10... Ng4 {[%cal Gc4f7]} 11. Bxf7+ {[%cal Ge8f7]} 11... Kxf7
+{[%cal Gf3g5]} 12. Ng5+ {[%cal Gf7g8,Rf7e8]} 12... Kg8 {[%cal Gd1g4]} 13. Qxg4
+{[%cal Gc6e5]} 13... Nxe5 {[%cal Gg4e2]} 14. Qe2 {[%cal Gh7h6,Yd7d6,Ya7a6]}
+14... h6 {[%cal Gf2f4,Gg5f3]} 15. f4 {[%cal Ge5c6]} 15... Nc6
+{[%cal Gg5f3,Yg5e4]} 16. Nf3 {[%cal Gd7d6,Gd6d5]} 16... d6 {[%cal Ga1d1,Gb5d4]}
+17. Nbd4 {[%cal Gd8e8,Ge8f8]}) 4... cxd4 (4... Qb6
+{This moves ties down the bishop on c1 to defend b2. [%csl Bb2] [%cal Gd4c5,Rc1e3,Bc1b2]}
+5. dxc5 {[%cal Gb6c5,Yb6c6,Rb6b4]} 5... Qxc5
+{White usually moves the bishop on f1, preparing to castle short. Nc3 sometimes also is played. [%cal Gf1e2,Ge2d3,Gb1c3]}
+(5... Qb4+ {[%cal Gb1c3,Yd1d2]} 6. Nc3 {[%cal Gb4c5,Gg8f6,Yg7c3]} 6... Bxc3+
+{This is not a good move, but the idea behind Qb4+, so let's look why it's not so great. [%cal Gb2c3]}
+7. bxc3 {[%cal Gb4c5,Gb4c3]} 7... Qxc3+ {[%cal Gc1d2]} (7... Qxc5
+{Would be better.}) 8. Bd2 {[%cal Gc3a3,Yc3g7]} 8... Qa3
+{White has doubled pawns, yes. But also 2 developed pieces and about to develop another one, and two half-open files to work with. Black lost the dragon bishop, has no pieces developed aside from a queen, that needs to be careful not to get harrassed or trapped. [%csl Bf3,Bd2,Bf1,Bg8,Bc8,Bb8] [%cal Ga1b1,Ye4e5]})
+6. Be2
+{Most often black now plays d6, so that the knight can come to f6 without being harassed by e5. [%cal Gg8f6,Gd7d6,Be4e5]}
+6... d6 {[%cal Re4e5,Ge1g1,Gh1f1,Yd1c2]} 7. O-O {[%cal Gb8c6,Gc8g4,Gg8f6,Gc5c7]}
+7... Nc6 {[%cal Ga2a3,Gh2h3,Gb1c3]} (7... Qc7 {[%cal Gd1c2,Gh2h3]}) 8. a3
+{[%cal Gc6e5,Gc8g4,Gc6d4,Gc5b6]} (8. Nc3 {[%cal Gg7c3,Gg8f6]})) (4... Qa5+
+{[%cal Gb1c3,Gc1d2]} 5. Nc3 {[%cal Gg8f6,Gc5d4,Gd7d6,Gb8c6]} (5. Bd2
+{[%cal Ga5b6,Yb6d8]} 5... Qb6 {[%cal Gd2c3,Yb1c3]} 6. Bc3
+{[%cal Gc5d4,Yb8c6,Yg8f6,Yb8a6]} 6... cxd4 {[%cal Gc3d4,Yf3d4]} 7. Bxd4
+{[%cal Gg7d4]} 7... Bxd4 {[%cal Gd1d4,Rf3d4]} 8. Qxd4 {[%cal Gb6d4,Yg8f6]} (8.
+Nxd4 {[%cal Gb6b2]} 8... Qxb2 {[%cal Gd4c2,Yd4b3]} 9. Nc2 {[%cal Gd7d6,Gg8f6]})
+8... Qxd4 {[%cal Gf3d4]} 9. Nxd4 {[%cal Gb8c6,Gg8f6,Gd7d6]} 9... Nc6
+{[%cal Gd4b5,Gd4c2]} 10. Nb5 {[%csl Bc7] [%cal Ga8b8,Ge8f8]} 10... Rb8
+{[%cal Gb5c7,Gb1c3]} 11. N1c3 {[%cal Gg8f6,Gd7d6]} 11... Nf6
+{[%cal Gb5c7,Yf1e2,Yf2f4]} 12. Nc7+ {[%cal Ge8f8]} 12... Kf8
+{[%cal Gc7d5,Gf1e2,Ga1d1]} 13. N7d5 {[%cal Gf8g7]} 13... Kg7
+{[%cal Gf1e2,Ge1c1,Yd5f6,Yc4c5,Ya1c1,Ga1d1]})) 5. Nxd4 Nc6 {[%cal Gc1e3,Gd4c2]}
+(5... Qa5+ 6. Nc3 Nc6 7. Be3 Nf6 8. Nb3 Qd8 9. Nd4 O-O 10. Be2 d6) 6. Be3
+{This Line transposes into an Sicilian Accelerated Dragon, Maroczy Bind (see also Chapter 3. c4 Variation) [%cal Gg8f6,Yd7d6,Yg8h6,Gd8b6,Bb6b2]}
+6... Nf6 {[%cal Gb1c3]} (6... Qb6
+{This move is a bit of a waste of time, unless white plays some silly move and maybe blunders Bxb2 with an attack on the rook. If white plays the knight back with Nb3, black can retreat the queen and argue the knight away from the center is better for them. If white plays the more agressive Nb5, black can hope for complications with Na5+ or go back to d8, but has to be careful not to allow the knight into c7 with a fork. [%cal Gd4b3,Gd4b5,Bg7b2]}
+7. Nb3 {[%cal Gb6c7,Gc7d8,Bg7b2,Bd1d2]} (7. Nb5 {[%cal Gb6a5,Gb6d8]} 7... Qa5+
+{[%cal Gb5c3,Gb1c3,Ge3d2]} 8. N1c3 {[%cal Gg8f6,Ga7a6,Gd7d6]}) 7... Qc7
+{[%cal Gd1d2,Yd1c2,Yb1c3]} 8. Qd2 {[%cal Gg8f6,Yd7d6,Yb7b6]} 8... Nf6
+{[%cal Gb1c3,Gf2f3]}) 7. Nc3 {[%cal Ge8g8,Gh8f8,Gd7d6,Gf6g4]} 7... O-O
+{[%cal Gf1e2,Yf2f3]} (7... Ng4 {[%csl Bg4,Bd4] [%cal Gd1g4,Bc6d4]} 8. Qxg4
+{[%cal Gc6d4]} 8... Nxd4 {[%cal Gg4d1]} 9. Qd1 {[%cal Gd4e6,Ge7e5,Yd4c6]} 9...
+Ne6 {[%cal Ga1c1,Yd1d2]} (9... e5 {[%cal Gf1d3,Yc3b5,Yd1d2]} 10. Bd3
+{[%cal Ge8g8,Gh8f8,Yd7d6]} (10. Qd2
+{In this sideline, white tries to launch a kingside attack and castle queenside. Black can restrict some of those ideas by the prophylactic Qa5. [%cal Ge8g8,Gh8f8,Gd7d6,Yd8a5]}
+10... O-O {[%cal Bh2h4,Bf1d3,Be1c1,Ba1d1]} (10... Qa5
+{And all kinds of games are possible now. [%cal Ga1b1,Gb1d1,Ge3d4,Gc3d5]}))
+10... O-O {[%cal Ge1g1,Gh1f1,Yd1d2]} 11. O-O) 10. Rc1
+{[%cal Ge8g8,Gh8f8,Gd8a5,Gb7b6,Gd7d6]} 10... Qa5
+{[%cal Gd1d2,Gf2f4,Gf1e2,Ge2d3,Ya2a3,Bb2b4,Yd2d5]} (10... b6
+{[%cal Bc8b7,Bb7a6]}) (10... d6) (10... O-O {[%cal Gf1e2,Ge2d3,Gf2f3]} 11. Bd3
+{[%cal Gd7d6,Gb7b6]})) (7... d6) 8. Be2 {[%cal Gd7d6,Yb7b6,Ya7a6]} 8... d6
+{[%cal Ge1g1,Gh1f1,Yf2f3,Yd1d2]} 9. O-O
+{[%cal Ga7a6,Gc8d7,Gd8c7,Yc6d4,Bf1e1,Ba1c1,Bh2h3]}) 4. Qxd4
+{This is arguably the better move in the HAD, since it comes with tempo on the rook on h8, but the resulting game will likely be sharp. For details on this variation see Chapter 3. [%cal Bd4h8,Gg8f6] Starting Position for this chapter. White is threatening the rook on h8 and is not afraid to get into sharp positions. [%csl Rh8]}
+(4. Nxd4
+{The most common continuation keeping with the usual open sicilian motivs. For details on this variation see Chapter 2. [%cal Gb8c6,Gg8f6,Gf8g7] This is the starting position for this chapter. 4. Nxd4 is the most common continuation for white, like in a typical Open Sicilian and avoids the sharp lines 4. Qxd4 leads to.}
+4... Nc6 {[%cal Gc2c4,Gb1c3,Re4e5,Bc6e5,Yf1e2,Yd4c6,Yc1e3]} (4... Bg7
+{Usually transposes into same lines as those with Nc6 first. [%cal Gb1c3,Gc2c4,Yc1e3,Yf1e2,Yd4b3,Yg2g3,Re4e5,Bg7e5,Yf2f4] Honestly probably the better continuation [TODO: one day, when I'm not lazy anymore, promote this to main line in this chapter]}
+5. Nc3 {[%cal Gb8c6]} (5. c4
+{Transposes into 3. c3 Variation (see chapter). [%cal Gb8c6,Gd7d6,Yg8f6,Yd8b6]})
+(5. f4
+{This looks scary and the first time I encountered this I reacted with the bad move e5? allowing Nb5 with winning pressure on d6: https://lichess.org/tQteT25F/black Best continuation is to ignore it for now and keep developing. The kingside knight might want to develop to h6 though. This usually will transpose into Dragon Levenfish structures. [%cal Gb8c6,Yg8h6]}
+5... Nc6 {[%cal Gc2c3,Gd4b3,Gd4f3,Gd4c6]} 6. Nb3 {Most common continuation.} (6.
+c3
+{Engine's choice. The knight remaining on the d-file allows black to play the aggressive d5 as well as the more cautious d6. [%cal Gd7d6,Gd6d5]}
+6... d6 (6... d5 {[%cal Ge4e5,Gd4c6,Ye4d5]} 7. e5 (7. Nxc6 {[%cal Gb7c6]} 7...
+bxc6) (7. exd5 {This move is good for black. [%cal Gc6d4,Yd8d5]} 7... Nxd4
+{[%cal Gc3d4]} 8. cxd4 {[%cal Gd8b6,Yd8d5,Yg8h6]} 8... Qb6
+{Best move for black is not just to take back (and allowing Nc3 with tempo), but to build up pressure on d4! Best continuation for white here already is to seek the queen exchange. [%cal Bg7d4,Bb6d4,Bb6b2,Rc1e3,Bc1b2,Gd1b3,Gb1d2]}
+9. Qb3 {[%cal Gg7d4,Yb6b3,Gb6d4]} 9... Qxd4 {[%cal Gb1c3,Gb1d2,Yf1b5,Bd2f3]} 10.
+Nc3 {[%cal Gg8f6,Ga7a6,Ge8f8,Gc8f5,Bf1b5]} (10. Bb5+ {[%cal Ge8f8]} 10... Kf8
+{[%cal Gb1d2,Gb1c3]} 11. Nd2 {[%cal Gg8f6,Yc8f5,Yh7h5,Yg8h6]} 11... Nf6
+{[%cal Yb5e2,Gd2f3]} 12. Nf3 {[%cal Gd4d5,Gd4e4]} 12... Qxd5
+{[%cal Gb5c4,Ge1g1,Gh1f1]} 13. O-O {[%cal Gd5b3,Gc8e6]} (13. Bc4 {[%cal Gd5e4]}
+13... Qe4+ {[%cal Ge1f2,Ge1f1]} 14. Kf2 {[%cal Bh1e1,Gf6g4]} 14... Ng4+
+{[%cal Gf2f1,Yf2g3]} 15. Kf1 {[%cal Gc8d7,Yd7f5,Yg7d4]} (15. Kg3 {[%cal Gh7h5]}
+15... h5 {[%cal Gh2h4]} 16. h4 {[%cal Gb7b6,Ga7a5,Ge4c6,Gg7d4,Gc8d7,Ge4f5]})
+15... Bd7 {[%cal Gc1d2,Gc4d3,Gc4d5]} 16. Bd5 {[%cal Ge4f5,Ge4a4]})) (10. Nd2
+{[%cal Gg8f6,Gc8d7,Yd7f5,Yd4f4]} 10... Nf6 {[%cal Gf1b5]} 11. Bb5+
+{[%cal Ge8f8,Gc8d7]} 11... Kf8 {[%cal Gd2f3,Yb5e2]}) 10... a6
+{[%cal Rf1b5,Gc3e2,Gf1e2]} 11. Ne2 {[%cal Gd4f6,Gd4e4]} 11... Qf6
+{[%cal Ge2g3,Gg2g3]} 12. Ng3 {[%cal Gh7h5,Gg8h6]} 12... h5 (12... Nh6
+{[%cal Gf1e2,Gc1d2]})))) (6. Nxc6 {[%cal Gb7c6]} 6... bxc6 {[%cal Gf1e2,Gb1c3]})
+(6. Nf3 {[%cal Gd7d6,Ya7a6,Yd8c7,Yc7b6]} 6... d6
+{[%cal Gf1d3,Gh2h3,Rc1d2,Rd2e3,Bc1b2,Gb1c3]} 7. Nc3
+{[%cal Bc1d2,Bd2e3,Gg8f6,Yc8g4,Ya7a6]} 7... Nf6 {[%cal Gf1d3,Yd3c4,Ya2a3]} 8.
+Bd3 {[%cal Ge8g8,Gh8f8,Ya7a6,Yd8b6,Yf6d7]} 8... O-O {[%cal Ge1g1,Gh1f1,Yh2h3]}
+9. O-O {[%cal Gb7b5,Gc8g4,Ge7e6,Ga7a6]})) (5. Be2
+{Maybe coincidence, but I noticed this variation being played more often in September 2020 with the intent to put the bishop on f3!? [%cal Gg8f6]}
+5... Nf6 {[%cal Gb1c3,Gd1d3,Ge2f3]} 6. Nc3 {[%cal Gb8c6,Ge8g8,Gh8f8]} (6. Bf3
+{[%cal Ge8g8,Gh8f8,Gd7d6,Gb8c6,Gd6d5]} 6... O-O {[%cal Ge1g1,Gh1f1,Gb1c3,Yc2c3]}
+7. Nc3 (7. O-O) (7. c3
+{This move isn't the best, but sometimes seen on lower levels, where they want to recapture the knight for a strong pawn center. The plan is easily thwarted by chasing the knight away with e5! [%cal Bc1e3,Bb1d2,Ge7e5]}
+7... e5 {[%cal Gd4b3,Yd4c2]} 8. Nb3 {[%cal Gd7d5]} 8... d5 {[%cal Ge4d5,Be5e4]}
+9. exd5 {[%cal Ge5e4]} 9... e4 {[%cal Gf3e2]})) (6. Qd3
+{[%cal Gb8c6,Ge8g8,Gh8f8]} 6... Nc6 {[%cal Ge1g1,Gh1f1,Yb1c3]} 7. O-O
+{[%cal Ge8g8,Gh8f8,Yc6e5,Gd7d5]} 7... O-O {[%cal Gf1d1,Gb1c3]}) 6... O-O
+{[%cal Ge1g1,Gh1f1,Gd4b3]}) (5. Be3 {[%cal Gg8f6,Yb8c6,Yd7d6]} 5... Nf6
+{[%cal Gb1c3,Yb1d2,Yf2f3,Bf6e4,Re4e5]} 6. Nc3 (6. f3
+{[%cal Gb8c6,Ge7e5,Ge8g8,Gh8f8]}) (6. e5 $2 {[%cal Gd8a5,Ba5e1,Ba5e5]})) 5...
+Nc6 {Transposes into main line. [%cal Yd4b3,Yd4c6,Yd4e2,Gc1e3]}) (4... Nf6
+{While this move is playable, it most likely will require black to play d6 soon to discourage e5, giving up on the plan of playing d5 in one go. Thus it will probably transpose into normal dragon territory. [%cal Gb1c3,Bf6e4,Yf2f3,Re4e5]}
+5. Nc3 {[%cal Rf6e4,Gd7d6,Yb8c6,Be4e5]} (5. f3
+{f3 is a bit dubious, weakening the black kingside pawns in case of castling, yet the queenside pieces are not developed, so castling there is a long way off. [%cal Gf8g7,Gb8c6]}
+5... Nc6 {[%cal Re4e5,Gc2c4,Gb1c3,Yd4c6,Gf1c4]} 6. c4
+{This will transpose into lines from the 3. c4 variation.} (6. Nc3
+{[%cal Gf8g7]} 6... Bg7 {[%cal Gc1e3,Gf1c4]} 7. Be3 {[%cal Ge8g8,Gh8f8]} (7. Bc4
+{[%cal Ge8g8,Gh8f8,Gd8b6]} 7... O-O (7... Qb6
+{[%csl Bd4,Bb2] [%cal Gd4c6,Gd4b3,Rc1e3]})) 7... O-O
+{[%cal Gd1d2,Gd4b3,Gf1c4,Gg2g4]})) (5. e5 {[%cal Gd8a5]} 5... Qa5+
+{[%cal Ba5e5,Ba5e1,Gb1c3,Yd1d2,Gc2c3]} 6. c3 {[%cal Ga5e5]} 6... Qxe5+
+{[%cal Gd1e2,Gf1e2]}) 5... d6
+{This line transposes into a regular dragon position, since d6 is the best move to prevent the knight from going to awkward places after e5. [%cal Gf2f3,Gf1e2,Re4e5,Bf6g4,Bg4e5,Bc8g4,Yg2g3,Ye2c4,Gc1e3]}
+(5... Nc6
+{Playable, but gives white too much advantage. [%cal Gd4c6,Yc1e3,Yf1c4]} 6. Nxc6
+{Takeback happens usually with the b-pawn, though the engine likes bxc6 slightly better for some strange reason! [%cal Gd7c6,Gb7c6]}
+6... bxc6 {[%cal Ge4e5]} (6... dxc6 {[%cal Gd1d8]} 7. Qxd8+ {[%cal Ge8d8]} 7...
+Kxd8 {[%csl Bf7] [%cal Gf1c4,Yc1f4,Yf4g5,Gf2f3]} 8. Bc4
+{[%csl Bf7] [%cal Gd8e8,Yc8e6]} 8... Ke8 {[%csl Bf7] [%cal Ge4e5,Ya2a4]} 9. e5
+{[%cal Gf6d7,Yf6g4]} 9... Nd7 {[%cal Ge5e6,Yf2f4]} 10. e6 {[%cal Gf7e6]} (10. f4
+{[%cal Gd7b6]} 10... Nb6 {[%cal Gc4b3,Yc4d3]} 11. Bb3 {[%cal Gc8f5,Gh7h5]} 11...
+Bf5 {[%cal Gc1e3,Bg2g4,Ye1f2,Yh2h3]} 12. Be3 {[%cal Ge7e6,Gh7h5]}) 10... fxe6
+{[%cal Gc4e6,Yc3e4]} 11. Bxe6) 7. e5 {[%cal Gf6h5,Yf6g8]} 7... Nh5
+{[%cal Yf1d3,Gf1c4]} (7... Ng8 {[%cal Gf1c4]} 8. Bc4
+{[%cal Gd8a5,Gf8g7,Yd7d5,Yg8h6]}) 8. Bc4 {[%cal Yh5g7,Gf8g7,Gd7d5,Gd8a5]})) 5.
+Nc3 {[%cal Gf8g7]} (5. c4
+{The Maroczy Bind! [%csl Ge4,Gc4] [%cal Gf8g7,Gd7d6,Gg8f6]} 5... Nf6
+{Knight before bishop, to attack the unprotected e4-pawn [%cal Gf6e4]} (5... Bg7
+{[%cal Gg7d4,Gc6d4]} 6. Be3
+{This line transposes into a 3. c4 Variation. For possible continuation look in that chapter.}
+6... Nf6 {[%cal Gf6e4]} 7. Nc3 Ng4 {[%cal Gd1g4,Gd1d4]} 8. Qxg4 Nxd4 9. Qd1 Ne6
+{White now has a few moves to choose from. Be2 isn't too great, since black can play Bxc3!, doubling the pawns on the c-file and c4 is hard to defend. [%cal Gf1e2,Gd1c2,Ga1c1,Gg7c3]})
+6. Nc3 {Protecting the pawn. [%cal Gc6d4,Gf8g7,Gd7d6]} 6... d6
+{Black has different move to choose from, the most common with the Maroczy bind is d6, thereby giving up on the idea of d5 in one go.}
+(6... Bg7 7. Be3 Ng4
+{Giving up the knight for central control [%cal Gd1g4,Gd1d4,Gc6d4,Gg7d4]} 8.
+Qxg4 Nxd4 9. Qd1
+{White doesn't want to give up the bishop and thus retreats the queen.} 9... Ne6)
+7. Be2 {[%cal Gf8g7,Gc6d4]} 7... Nxd4 {Be gone, strong centralized knight!} 8.
+Qxd4 Bg7 {[%cal Gc1e3,Ge3g5]}) (5. Nxc6
+{This is not the best continuation, but one often seen against U2000 players, so let's look at the best continuation for black. [%cal Gb7c6,Yd7c6]}
+5... bxc6
+{Taking toward the center. Taking with the d-pawn is playable, but allows white a queentrade where black gives up castling rights. Maybe a good line against well prepared players, to take them out of theory. [%cal Gd1d4,Gc2c4,Yf1d3,Gf1c4,Gb1c3]}
+6. Qd4 {[%cal Yf7f6,Gg8f6]} (6. c4
+{Best according to stockfish, transposes into lines of the 3. c4 variation (see chapter).})
+(6. Bc4 {[%cal Gf8g7,Gd7d6,Gg8f6]} 6... Bg7 {[%cal Gb1c3,Ge1g1,Gh1f1]}) (6. Nc3
+{[%cal Gd8c7,Gc7a5,Gf8g7]} 6... Bg7 {[%cal Yf1d3,Gf1c4]} 7. Bc4
+{[%cal Gd8c7,Gc7a5,Gg8f6,Gd7d6]}) 6... Nf6 {[%cal Ge4e5,Gb1c3,Yf1c4]} 7. e5
+{[%cal Gf6d5,Yf6g8,Yf6h5,Yd8a5]} 7... Nd5 {[%cal Ge5e6,Gb1c3,Gc2c4,Yf1c4]} 8. e6
+{[%cal Gd5f6,Gf7f6]} (8. c4) 8... Nf6 {[%cal Ge6f7,Ge6d7]} 9. exf7+
+{[%cal Ge8f7]} 9... Kxf7 {[%cal Gd4c4,Gf1e2,Ge2c4]} 10. Qc4+ {[%cal Gf7g7]} (10.
+Bc4+ {[%cal Gd7d5]} 10... d5 {[%cal Gc4e2,Yd4d1,Bd4d8,Gc4b3]} 11. Bb3
+{[%cal Ge7e5,Yc8f5]} 11... e5 {[%cal Rd4e5,Gd4e3,Gd4h4,Gd4d1]} 12. Qd1
+{[%cal Gf7g7,Gf8c5,Ga7a5,Bc8a6]} (12. Qh4) (12. Qe3) (12. Qxe5
+{[%cal Yf8d6,Gf8b4]} 12... Bb4+ {[%cal Ge1d1,Bh8e8,Be8e1]} 13. Kd1
+{[%cal Gh8e8]} 13... Re8 {[%cal Ge5g3,Ge5g5]} 14. Qg3 {[%cal Gb4d6,Ga7a5]} 14...
+Bd6 {[%cal Gg3g5,Gg3d3,Gd3c3]})) 10... Kg7) 5... Bg7
+{[%cal Gd4c6,Gd4b3,Yd4e2,Gc1e3,Yd4b3,Yd4c6] [%csl Bd4]} 6. Be3
+{[%cal Gg8f6,Yd7d6]} (6. Nde2
+{This move is usually played with black's intention of fianchettoing the bishop onf g2. [%cal Gg8f6,Gd7d6,Yh7h6,Yb7b6,Ya8b8,Bg2g3,Bf1g2]}
+6... Nf6 {[%cal Gg2g3,Ge2g3,Ge2f4]} (6... d6 {[%cal Gg2g3,Yf2f3,Yc1e3,Yh2h3]} 7.
+g3 {[%cal Bf1g2,Gg8f6,Gc8g4,Yh7h5,Yb7b6]} 7... Nf6 {[%cal Gf1g2,Yh2h3]} (7...
+Bg4 {The point behind the early d6, pinning the knight. [%cal Gf1g2]} 8. Bg2
+{[%cal Yc6d4,Gg8f6,Yg7c3,Yc6e5,Yg4d7]} 8... Nf6 {[%cal Gh2h3,Gc1e3,Ge1g1,Gh1f1]}
+(8... Bxc3+
+{Second most common move and even scores quite well, though the engine is not such a fan of giving up the strong dragon bishop. [%cal Gb2c3]}
+9. bxc3 {[%cal Gd8a5,Gg8f6]} 9... Nf6 {[%cal Gc1h6,Yh2h3,Gf2f3,Ye1g1,Yh1f1]} (9...
+Qa5
+{Idea here: Bxe2, then Qxc3+, picking up the rook. So getting the rook or the king out of the line of fire is best plan, second best is block or overprotect. [%cal Ga1b1,Ge1g1,Gh1f1,Yf2f3,Yc1d2,Yc1b2,Bg4e2,Ba5c3,Bc3a1,Bc3e1]}
+10. O-O (10. Rb1 {[%cal Ga8b8,Gg8f6]}) (10. f3 {[%cal Gg4e6,Ge6d7]} 10... Bd7
+{[%cal Ge1g1,Gh1f1]} 11. O-O {[%cal Gh7h5,Gg8f6]})) 10. Bh6 {[%cal Gd8a5,Gh8g8]}
+(10. f3 {[%cal Gg4e6,Ge6d7]} 10... Be6 {[%cal Ge2d4,Gc1h6,Ge1g1,Gh1f1]} 11. O-O
+{[%cal Ge8g8,Gh8f8,Gh7h5]}))) 8. Bg2
+{Transposes [%cal Be1g1,Bh1f1,Be8g8,Bh8f8,Yc8d7,Ya7a6]}) 7. g3
+{[%cal Ge8g8,Gh8f8,Gb7b6,Gb6b5,Gd7d6]} 7... O-O {[%cal Gf1g2,Ya2a3]} (7... b5
+{[%csl Be4] [%cal Bc3e4,Gf1g2,Rc3b5]} 8. Bg2
+{[%csl Be4,Ba8] [%cal Ga8b8,Bg2a8,Bc3b5,Gb5b4]} 8... Rb8
+{[%cal Ge1g1,Gh1f1,Ya2a3,Gc3d5]} 9. O-O {[%cal Ge8g8,Gh8f8,Gd7d6,Gb5b4,Ga7a5]} (9.
+Nd5 {Engine's choice, probably worth exploring...})) (7... d6
+{[%cal Gf1g2,Yh2h3]} 8. Bg2 {[%cal Ge8g8,Gh8f8,Yc8d7,Ya8b8,Yh7h6]} 8... O-O) 8.
+Bg2 {[%cal Gd7d6,Yf6e8,Ga8b8,Yf8e8,Yb7b6]} 8... d6 {[%cal Ge1g1,Gh1f1,Yh2h3]}) (6.
+Nxc6 {This move is often seen in U2000 games on Lichess. [%cal Gb7c6,Yd7c6]}
+6... bxc6 {[%cal Gd3c4,Yc1e3,Yf1e2,Gf1d3]} 7. Bc4
+{[%cal Gd7d6,Yd8a5,Ga8b8,Ye7e6,Be4e5]} (7. Bd3 {[%cal Gg8f6,Gd7d6,Ga8b8]} 7...
+Nf6 {[%cal Ge1g1,Gh1f1,Yf2f4,Yc1g5]} 8. O-O
+{[%cal Ge8g8,Gh8f8,Yd8c7,Yd7d6,Gd7d5]} 8... d5
+{One of the possibilities to push d5 in one go, yes! [%cal Gf1e1,Yc1f4,Ye4d5,Re4e5]}
+(8... O-O {[%cal Yf2f4,Yh2h3,Yf4g5,Ya1b1,Yc1f4,Gf1e1]}) 9. Re1
+{[%cal Ge8g8,Gh8f8,Ya8b8,Yc8g4,Yd5d4]} (9. Bf4 {[%cal Be4e5]}) (9. exd5
+{[%cal Gc6d5,Yf6d5]} 9... cxd5 {[%cal Gc1f4,Gf1e1,Yd3b5]} 10. Re1
+{[%cal Ge7e6,Ge8g8,Gh8f8]}) (9. e5 {[%cal Gf6g4]} 9... Ng4
+{[%cal Bg7e5,Bg4e5,Gf1e1,Gc1f4]} 10. Bf4 {[%cal Gg4e5,Yg7e5,Ye8g8,Yh8f8]} 10...
+Nxe5 {[%cal Gf1e1,Yd1d2,Yc3a4,Yf4g3]} 11. Re1 {[%cal Gf7f6,Ge5d7,Ye5d3]}) 9...
+O-O {[%cal Ge4d5,Gh2h3,Yc1f4,Yf4g5]} 10. h3 (10. exd5 {[%cal Gc6d5,Yf6d5]} 10...
+cxd5 {[%cal Gc1f4,Ya1b1,Yf4g5]} 11. Bf4 {[%cal Ge7e6,Gc8b7]} 11... e6
+{[%cal Gf4e5,Gd1d3]})) (7. Be3
+{This position was played by IM John Bartholomew on a stream: https://lichess.org/R6WPBIry/black#13 [%cal Ga8b8,Bb8b2,Gd8a5,Ba5c3,Bg7c3,Gg8f6]}
+7... Rb8 {[%cal Ge3d4,Bb8b2,Bg7c3,Bc3a1,Bc3e1,Yf1c4,Ye3c1]} 8. Bd4
+{[%cal Ge7e5,Gg8f6]} 8... Nf6 {[%cal Ge4e5,Yf1c4,Ya1b1,Yd1d2]} 9. e5
+{[%cal Gf6d5,Gf6h5,Gf6g8]}) 7... d6 {[%cal Re4e5,Ge1g1,Gh1f1,Yc4b3,Yd1f3]} (7...
+Qa5 {[%cal Gc4b3,Gc1d2]} 8. Bd2 {[%cal Gg8f6,Ga5c7]} 8... Nf6
+{[%cal Ge1g1,Gh1f1,Gd1e2]} 9. O-O {[%cal Ge8g8,Gh8f8,Ga5e5,Ga5c7]}) 8. O-O
+{[%cal Gg8f6,Gd8c7]} (8. Qf3 {[%csl Bf7] [%cal Gg8f6]} 8... Nf6
+{[%cal Gc4b3,Ge1g1,Gh1f1,Ye4e5]} 9. Bb3 {[%cal Gc8b7,Ge8g8,Gh8f8,Gc8d7]} (9. O-O)
+(9. e5 {[%cal Gd6e5]} 9... dxe5 {[%cal Gf3c6]} 10. Qxc6+ {[%cal Gc8d7]} 10...
+Bd7 {[%cal Gc6a6,Yc6f3]} 11. Qa6 {[%cal Ge8g8,Gh8f8,Gd8c7]} 11... O-O
+{[%cal Gc4b3,Ge1g1,Gh1f1]})) 8... Nf6 {[%cal Ge4e5,Yc4b3,Gc1f4,Yd1e2]} 9. e5
+{A (temporary?) pawn sacrifice for black's right to castle. [%cal Gd6e5,Yf6g4]}
+9... dxe5 {[%cal Gd1d8]} (9... Ng4 {[%cal Ge5d6,Ye5e6]} 10. exd6 {[%cal Gd8d6]}
+(10. e6 {[%cal Gf7f5,Rc8g4,Bd1g4]} 10... fxe6 (10... f5 {[%cal Gc1f4,Gc4b3]} 11.
+Bf4 {[%cal Gg4e5,Gg4f6,Gd8c7,Gc7b6]} 11... Qb6 {[%cal Yc4b3,Yh2h3,Gc3a4]} 12.
+Na4 {[%cal Gb6b4,Gb6a5]} 12... Qb4 {[%cal Gb2b3,Bb4c4,Bb4a4]} 13. b3
+{[%cal Ye5a1,Gg4e5,Yg7e5]} 13... Ne5 {[%cal Gc2c3,Gf4d2]} 14. Bd2
+{[%cal Gb4b7,Gb7b8]} 14... Qb8 {[%cal Gd2c3,Gf1e1]})) 10... Qxd6 {[%cal Gd1d6]}
+11. Qxd6 {[%cal Ge7d6]} 11... exd6 {[%cal Gf1e1,Yc1f4]} 12. Re1+ {[%cal Gc8e6]}
+12... Be6 {[%cal Gh2h3,Gc4b3,Yc4e6]} 13. h3 {[%cal Gg4e5,Yg4f6]} (13. Bb3
+{[%cal Gg4e5,Gd6d5]} 13... d5 {[%cal Gb3a4,Gh2h3]}) 13... Ne5
+{[%cal Gc4b3,Gc4e6]} 14. Bxe6 {[%cal Gf7e6]} 14... fxe6 {[%cal Gc1g5]}) 10.
+Qxd8+ {[%cal Ge8d8]} 10... Kxd8 {[%cal Gf1e1]}) (6. Nb3
+{[%cal Gd7d6,Yg7c3,Gg8f6,Ya7a6]} 6... Nf6 {[%cal Gf1e2,Yg2g4,Yc1e3,Ye2c4,Ye3g5]}
+7. Be2 {[%cal Ge8g8,Gh8f8,Gd7d6,Ga7a6,Ya6a5]} (7. Bg5
+{Engine's choice [%cal Gd7d6,Gh7h6,Ga7a6]}) (7. g4
+{White goes for early suffocation, maybe hoping to suffocate blacks knight? [%cal Gd7d6,Ga7a5,Ge8g8,Gh8f8,Bf2f3,Bh2h3,Bf1g2,Bf1e2]})
+(7. Bc4 {Preventing d5 for good. [%cal Rd7d5,Gb7b6,Bc8b7,Bb7h1,Yd7d6]}) 7... O-O
+{[%cal Ge1g1,Gh1f1,Yc1e3,Gc1g5]} 8. O-O {[%cal Gd7d6,Ga7a6,Ya6a5]} 8... d6
+{[%cal Gc1e3,Ge3g5,Gf1e1,Yg1h1]} 9. Bg5 {[%cal Gc8e6,Ga7a6,Ya6a5]} 9... Be6
+{[%cal Gg1h1,Yf2f4,Gd1d2,Yf1e1,Gd1c1,Gh2h3]} 10. Kh1
+{[%cal Bf2f4,Ga8c8,Ga7a6,Yc6a5,Ya6a5,Yh7h6]} 10... Rc8 {[%cal Gf2f4]} 11. f4
+{[%cal Gc6a5,Ga7a6,Ga6a5,Gf8e8,Gd8d7]} 11... a6
+{[%cal Gg5h4,Gf4f5,Ga2a3,Ya3a4,Ge2f3]} 12. Bf3
+{[%cal Gf6d7,Gd8c7,Ge6c4,Yh7h6,Yb7b5]} 12... Nd7
+{[%cal Ga1b1,Gf3e2,Bd7b6,Bb6c4]} 13. Rb1 {[%cal Gc6b4,Gh7h6,Gd7b6,Ge6c4]} 13...
+Nb4 {[%cal Ga2a3,Gd1d2]}) 6... Nf6
+{[%cal Gf1e2,Ge2c4,Gf2f4,Yd4c6,Gd4c6,Gd4b3,Yf3f4,Yd1d2,Gf2f3]} 7. Bc4 $1
+{Most common move, engine suggests the more passive Be2 [%cal Ge8g8,Gh8f8,Gd8a5,Yd7d6,Rd6d5,Yc6a5] Preventing d5, but allowing Qa5, practically forcing white to castle kingside.}
+(7. f3
+{If white here wants to go into the Yugoslav attack, black can refute this attempt effectively in the HAD with d5 (after castling) as this line shows: [%cal Ge8g8,Gh8f8,Bd7d5,Bd1d2,Be1c1,Ba1d1,Yb6a5,Rd8b6,Ya7a6]}
+7... O-O {[%cal Yd1d2,Gd4b3,Gf1c4]} (7... Qa5 {[%cal Gd1d2,Gd4b3]} 8. Qd2 (8.
+Nb3 {[%cal Ga5c7,Gc7d8]} 8... Qc7 {[%cal Gd1d2,Gg2g4,Yc3b5]} 9. Qd2
+{[%cal Ge8g8,Gh8f8,Gd7d6,Ya7a6]}) 8... O-O) (7... d5) (7... Qb6
+{This line is what happens, if you confuse the move order. Very risky but fun line, white is winning, but black can maybe create many complications and create chances against weaker players. [%csl Bb2,Bg7] [%cal Bb6b2,Bb2c3,Bb2a1,Bd4f5,Bf5g7,Be8f8,Bf8g7]})
+8. Qd2
+{Good move if the Yugoslav Attack worked here, useless in this line. [%cal Gd7d5,Rd8b6]}
+(8. Nb3
+{Engine's choice and probably best continuation for white, but might end white's plans of queenside castling. [%cal Gd7d5,Gd8c7]}
+8... d5 {[%cal Gc3d5,Ye4d5]} 9. Nxd5 {[%cal Gf6d5]} (9. exd5 {[%cal Gc6b4]} 9...
+Nb4 {[%cal Gf1c4,Yd5d6,Yd1d2]} 10. Bc4 {[%cal Gb7b5,Yd8c7]} 10... b5
+{[%cal Gc3b5,Gc4b5]} 11. Nxb5 {[%cal Gc8f5,Gf6d5]} 11... Bf5
+{[%csl Bc2] [%cal Gb5a3,Ya1c1]} 12. Na3 {[%cal Gf6d5,Ga8c8]} 12... Nfxd5
+{[%cal Ge3d4,Yc4d5]} 13. Bd4 {[%cal Gg7d4,Ya8c8,Ge7e5]}) 9... Nxd5
+{[%cal Bg7b2,Ge4d5,Yd1d5]} 10. exd5 {[%cal Gc6b4]} 10... Nb4
+{[%cal Gd1d2,Rc2c3,Bd8d5,Bb4d5,Bg7b2]} 11. Qd2 {[%cal Gb4d5,Ga7a5,Bd2b4]} (11.
+c3 {[%cal Gb4d5]} 11... Nxd5 {[%cal Ge3d4,Gd1d2,Ge3f2]} 12. Qd2
+{[%cal Gd5e3,Gc8e6]}) 11... Nxd5 {[%cal Ge1c1,Ga1d1]} (11... a5
+{[%cal Ga2a3,Gc2c4,Re1c1,Ya1d1]} 12. a3 {[%cal Gb4d5]} (12. c4
+{[%csl Bc2] [%cal Gc8f5,Bf5c2,Bb4c2]} 12... Bf5
+{[%csl Bc2] [%cal Ga1c1,Ge1f2,Yc1d1]} 13. Rc1 {[%cal Gb4a2,Ge7e6]} 13... Nxa2
+{[%cal Gc1d1,Yc1a1]} 14. Rd1 {[%cal Ga2b4]} (14. Ra1 {[%cal Ga2b4]} 14... Nb4
+{[%cal Ga1c1,Ge1f2,Gc1d1]}) 14... Nb4 {[%csl Bc2] [%cal Gb3d4,Bd4f5,Bd4c2]} 15.
+Nd4 {[%csl Rc2] [%cal Gf5d7,Gg7d4]}) (12. O-O-O
+{Castling long doesn't work now, too quickly blacks forces can concentrate onf the c-pawn now. [%csl Bc2,Bc8] [%cal Bf5c2,Bb4c2,Ba8c8,Bd8c7,Bc7c2,Bc8c2,Gc8f5]}
+12... Bf5 {[%cal Ye3c5,Ya2a3]} 13. a3 {[%cal Gb4c2,Yf5c2]} 13... Nxc2
+{[%cal Yf1d3]} 14. Bd3 {[%cal Gc2e3,Gf5d3,Be3f5]} 14... Nxe3 {[%cal Yd2e3]} 15.
+Qxe3 {[%cal Gd8d5,Bd5b3,Bd5f5]} 15... Qxd5 {[%cal Yd3e4]} 16. Be4
+{[%csl Bb2] [%cal Gd5e5,Yd5c4,Bg7e5,Be5b2]} 16... Qe5
+{[%csl Bb2] [%cal Bg7b2,Yd1d2,Re3d4]} 17. Rd2 {[%cal Ga5a4,Yf5e4]} (17. Qd4
+{[%cal Ge5c7]} 17... Qc7+ {[%cal Bg7d4,Yd4c5]} 18. Qc5 {[%cal Gc7c5]} 18...
+Qxc5+ {[%cal Yb3c5]} 19. Nxc5 {[%cal Ga8c8,Gg8c8]} 19... Rac8
+{[%cal Ye4f5,Bb7b6]} 20. Bxf5 {[%cal Gc8c5,Gg6f5]} 20... Rxc5+
+{[%cal Yc1b1,Yf5c2]} 21. Bc2 {[%cal Gf8c8]} 21... Rfc8 {[%cal Yc1b1,Rd1d2]} 22.
+Kb1 {[%cal Gc5c2]} (22. Rd2 {[%cal Gg7h6,Bh6c1]})) 17... a4 {[%cal Yb3d4,Yb3a1]}
+18. Nd4 {[%cal Gf5e4,Gf8d8]} 18... Bxe4 {[%cal Yf3e4,Ye3e4]} (18... Rfd8
+{[%cal Yh1d1,Yd4e2]})) 12... Nxd5 {[%cal Ge1c1,Ga1d1]} 13. O-O-O {[%cal Gc8e6]}
+13... Be6
+{Protecting with the bishop as the pawn on e6 would lock the bishop in. [%cal Gf1c4,Ye3d4]}
+14. Bc4 {[%cal Gd8c7]} 14... Qc7 {[%cal Bf8d8,Bd8d2,Gc4d5,Bc7c4,Ba8c8,Bc8c7]}
+15. Bxd5 {[%cal Gf8d8]} 15... Rfd8 {[%cal Ge3f4]} 16. Bf4
+{[%csl Bb2] [%cal Gc7b6,Bg7b2,Bb6b2,Ba5a4]} 16... Qb6 {[%cal Gf4e3,Gd2e3]}) 12.
+O-O-O {[%cal Gc8e6]} 12... Be6 {[%cal Gf1c4]} 13. Bc4 {[%cal Gd8c7]} 13... Qc7
+{[%cal Ba8c8,Bc8c2,Gc4d5,Bf8d8,Bd8d2,Bc8d8]} 14. Bxd5 {[%cal Ga8d8,Yf8d8]} 14...
+Rad8 {[%cal Ge3f4]} 15. Bf4 {[%cal Gc7b6]} 15... Qb6 {[%cal Gf4e3,Gd2e3]} 16.
+Qe3 {[%cal Gd8d5,Yb6e3]} 16... Rxd5 {[%cal Ge3b6,Gd1d5]}) (8. Bc4
+{Transposes to the line with 7.Bc4 O-O 8. f3. [%csl Be3,Bb2] [%cal Gd8b6,Bb6e3,Be3e1,Bb6b2]})
+8... d5 {[%cal Ge1c1,Ga1d1,Gd4c6,Ye4d5]} (8... Qb6 $2 $16
+{While this move is interesting when the Bishop on e3 is unprotected, here it just helps white. [%cal Bd2e3,Rb6e3,Ge1c1,Ga1d1,Gd4b3,Gd4f5,Gd4c6]})
+9. O-O-O {[%cal Gc6d4,Gd5e4]} (9. Nxc6 {[%cal Gb7c6]} 9... bxc6
+{[%cal Ge1c1,Ga1d1,Ge4e5,Gf1e2]} 10. O-O-O {[%cal Gd8c7,Gc7a5,Gc8e6]} (10. e5
+{[%cal Gf6d7,Gf6e8]} 10... Nd7 {[%cal Gf3f4]} 11. f4 {[%cal Ge7e6,Gf7f6]} 11...
+e6
+{And black has good attacking chances in the center and on the queenside. [%cal Bb8b2,Ba8b8,Bc6c5,Bh2h4,Bf1d3,Bc3a4]}
+(11... f6
+{Engine's choice... wild continuation with Nxd5. [%cal Ge1c1,Ga1d1,Gc3d5]} 12.
+O-O-O {[%cal Ge7e6,Yf6e5,Ya8b8]} (12. Nxd5 {[%cal Gf6e5,Yd7e5,Rc6d5]} 12... fxe5
+{[%cal Ge1c1,Ga1d1,Yd5c3]} (12... cxd5 {[%cal Gd2d5,Bd5a8,Bd5g8]}) 13. O-O-O
+{[%cal Ga8b8,Rc6d5,Gg8h8]} 13... Kh8 {[%cal Bc6d5,Gd5c3,Rd5b4]} 14. Nc3 (14. Nb4
+{[%cal Ge5f4]} 14... exf4 {[%cal Ge3f4,Ge3d4]} 15. Bxf4 {[%cal Gd8b6]} 15... Qb6
+{[%cal Bg7b2,Bb6b2,Gc2c3,Yb4d3]} 16. c3 {[%cal Gd7f6,Yd7c5,Ya7a5]} 16... Nf6
+{[%cal Gd1e1,Gf4e3]} 17. Re1 {[%cal Gc6c5]} 17... c5 {[%cal Gb4d3]} 18. Nd3
+{[%cal Gc8f5]} 18... Bf5 {[%cal Ge1e7,Gf4h6]} 19. Rxe7 {[%cal Gf6e4]} 19... Ne4
+{[%cal Gd2e3,Gd2e1]} 20. Qe3 {[%cal Gf8e8]} 20... Rfe8 {[%cal Gf4c7,Ge7g7]} 21.
+Bc7 {[%cal Gb6f6,Gb6b7]} (21. Rxg7 {[%cal Gh8g7]} 21... Kxg7) (21. Rxe8+
+{[%cal Ga8e8]} 21... Rxe8)))) 12. h4 {[%cal Gc6c5,Gh7h5,Yf7f6]} (12. Na4
+{This move - inteded to stop c5 - allows white some nice tactics, as this line shows: [%cal Rc6c5,Gd7e5]}
+12... Nxe5 {[%cal Ge3d4]} 13. fxe5
+{Engine thinks Bd4 was better here! [%cal Gd8h4]} (13. Bd4 Qh4+
+{[%cal Gg2f3,Rg2g3]} 14. Bf2
+{White cannot defend with g3 because of Nf3+ hitting the king and the queen.}
+14... Qg4 15. Bd4 Nd7 {And black is up a pawn. [%cal Gd4g7]}) 13... Qh4+
+{[%csl Ra4] [%cal Ge3f2,Bh4e1,Bh4a4]} 14. Qf2 Qxa4 {Winning the knight back!})
+12... c5 {[%cal Bd5d4,Ge3f2,Yc3b5,Gc3a4]} 13. Bf2 {[%cal Gh7h5,Ga8b8]} 13... Rb8
+(13... h5 {[%cal Gg2g4,Ge1c1,Ga1d1]} 14. O-O-O {[%cal Ga8b8,Gd5d4]} (14. g4
+{[%cal Gd5d4,Yc8b7,Ga8b8]} 14... d4 {[%cal Gc3e4,Gc3b5,Bc8b7]} 15. Ne4
+{[%cal Gc8b7,Ga8b8]} 15... Bb7 {[%cal Gf1g2]} 16. Bg2 {[%cal Ga8b8,Yb7d5]} 16...
+Rb8 {[%cal Gf2g3,Gg4h5,Ge1c1,Ga1d1]} 17. gxh5 {[%cal Gg7h6,Yf7f5]} 17... Bh6
+{[%cal Gh5g6,Ye1g1,Yh1f1,Yb2b4,Bh6d2]} 18. hxg6 {[%cal Gd7e5,Yf7g6]} 18... Nxe5
+{[%cal Gh4h5,Ye1g1,Yh1f1,Rf4e5,Bh6d2]} (18... fxg6 {[%cal Gf2g3]}) 19. h5
+{[%cal Gf7g6,Ge5g4]} (19. fxe5 {[%cal Gh6d2]} 19... Bxd2+) 19... fxg6
+{[%cal Gf2g3,Gg3h4,Yh5g6]} 20. Bg3 {[%cal Ge5c4]} (20. Bh4
+{[%cal Gf8f4,Gh6f4,Bh4d8,Gd8c7]} 20... Qc7 (20... Rxf4 {[%cal Gh4d8,Gd2f4]} 21.
+Bxd8 {[%cal Gf4e4]} 21... Rxe4+ {[%cal Bh6d2,Be4e1,Gg2e4]} 22. Bxe4
+{[%cal Gh6d2]} 22... Bxd2+ {[%cal Ge1d2]} 23. Kxd2 {[%cal Gb7e4]} 23... Bxe4)))))
+10... Qc7
+{Getting out of file with white's battery and preventing e5. [%cal Re4e5,Bc7e5,Ge4d5,Ye3f4]}
+11. exd5 {[%cal Gf6d5,Gc6d5]} 11... cxd5 {[%cal Gd2e2,Yd2e1,Ye3h6]} (11... Nxd5
+{[%cal Ge3d4,Gc3d5]} 12. Bd4 {[%cal Ge7e5]} 12... e5 {[%cal Gd4c5,Yd4f2]} 13.
+Bc5 {[%cal Gf8e8,Ge8d8]} 13... Rd8 {[%cal Gf1c4]} 14. Bc4 {[%cal Gc8e6]} 14...
+Be6 {And black completed developement and is better. [%cal Gc4b3,Yc3e4]}) 12.
+Qe2 {[%cal Ge7e5,Bc8e6,Be6a2,Be6f5,Bf5c2,Yf8e8]} (12. Nxd5
+{This move wins a pawn for white, but brings a lot of initiative to black, white must defend very precicely not to lose! [%cal Gf6d5]}
+12... Nxd5 {[%cal Gd2d5]} 13. Qxd5 {[%cal Gc8f5,Bf5c2,Bg7b2,Bc7c2,Ba8b8,Bb8b2]}
+13... Bf5 {[%cal Gf1d3,Yd5c5,Bf5c2,Bg7b2,Bc7c2,Ba8b8,Bb8b2,Bf8c8,Bc8c7]} 14. Bd3
+{[%cal Gf8c8,Yc8b8]} 14... Rfc8 {[%cal Gd3f5]} 15. Bxf5 {[%cal Gg7b2]} 15...
+Bxb2+ {[%cal Gc1b2]} 16. Kxb2 {[%cal Gc7c3]} 16... Qc3+ {[%cal Gb2c1]} 17. Kc1
+{[%cal Gc3e3]} 17... Qxe3+ {[%cal Gd1d2]} 18. Rd2 {[%cal Gg6f5]} 18... gxf5
+{[%cal Gd5d4,Rd5f5]} 19. Qd4 {[%cal Ge3a3]} (19. Qxf5 {[%cal Gc8d8,Be3c1]} 19...
+Rd8 {[%cal Gf5a5,Ba5d2]} 20. Qa5 {[%cal Ga8b8]} 20... Rab8 {[%cal Gh2h4,Rh1d1]}
+21. h4 {[%cal Gd8d2]} (21. Rd1 {[%cal Gd8d2]} 21... Rxd2 22. Rxd2 Qe1+ 23. Rd1
+Qxa5) 21... Rxd2 {[%cal Ga5d2]} 22. Qxd2 {[%cal Gb8b1]} 22... Rb1+
+{[%cal Gc1b1]} 23. Kxb1 {[%cal Ge3d2]} 23... Qxd2 {And white resigns.}) 19...
+Qa3+ {[%cal Gc1d1]} 20. Kd1 {[%cal Ga3a2,Ga3a6]} 20... Qa6
+{[%csl Be2,Bc1,Bd1,Be1] [%cal Ba8b8,Bb8b1,Gc2c4,Gd4d3,Ba6e2]} (20... Qxa2
+{[%cal Ba2b1,Bb1h1,Gh1e1]} 21. Re1 {[%cal Ga8b8,Yc8d8]} 21... Rab8
+{[%cal Bb8b1,Ba2e6,Be6e1,Bb1e1,Gc2c4]} 22. c4 {[%cal Gc8c4,Ga2b3,Bd2a2]} 22...
+Rxc4
+{Queen exchange, black is up 2 pawns and should win the endgame. [%cal Gd2a2,Bc4d4]}
+(22... Qb3+ {[%cal Gd1e2]} 23. Ke2 {[%cal Gb3c4]} 23... Qxc4+ {[%cal Gd4c4]} 24.
+Qxc4 {[%cal Gc8c4]} 24... Rxc4
+{And black should win the engame. [%cal Ge1a1,Ge2f2,Ba7a6,Ba6a5,Ba5a4,Ba4a3,Ba3a2,Ba2a1]}))
+21. c4 Rxc4 {[%cal Gd4d3]} 22. Qd3 {[%cal Ga8c8]} 22... Rac8 {[%cal Gd1e2]} 23.
+Ke2 {[%cal Gc8c6,Ga6e6]}) 12... e5 {[%cal Gc3d5]} 13. Nxd5 {[%cal Gf6d5]} 13...
+Nxd5 {[%cal Gd1d5]} 14. Rxd5 {[%cal Gc8e6]} 14... Be6 {[%cal Gd5c5]} 15. Rc5
+{[%cal Gc7e7]} 15... Qe7 {[%cal Ge2f2,Yc2c3]} 16. Qf2 {[%cal Ge6a2,Yf8c8]} 16...
+Bxa2 {[%cal Gf1d3,Gd3c4]}) (9. exd5 {[%cal Gf6d5]} 9... Nxd5
+{[%cal Gd4c6,Gc3d5]} 10. Nxc6 {[%cal Gb7c6]} (10. Nxd5 {[%cal Gd8d5]} 10... Qxd5
+{[%cal Gd4c6]} 11. Nxc6 {[%cal Gd5c6,Yb7c6]} 11... Qxc6
+{[%csl Bg7,Bb2] [%cal Gc2c3]} 12. c3 {[%cal Gc8f5,Gg7e5,Bd2h6]} 12... Bf5
+{[%cal Gf1e2,Ga1d1]} (12... Be5 {[%cal Ge3h6,Gf1e2,Be5d6,Bd6c7]} 13. Bh6
+{[%cal Gf8e8,Yc8e6,Ye5g7]} 13... Re8 {[%cal Gd2e3,Gf1d3,Be5d6,Bd6c7]} 14. Qe3
+{[%cal Ge5d6,Gd6c7]} 14... Bd6 {[%cal Gf1d3,Ge3d4,Ge3e4]} 15. Bd3
+{[%cal Gc8e6,Ge8d8]} 15... Be6 {[%cal Ge3d4,Yd3c2,Ye3e2,Ye1c1,Ya1d1]} 16. Qd4
+{[%csl Bg7,Bd4,Bh6] [%cal Gf7f6]} 16... f6 {[%cal Gd4e4,Gd3c2,Gd4e3,Be6f7]}))
+10... bxc6 {[%cal Gc3d5,Ya1d1]} 11. Nxd5 {[%cal Gc6d5,Yd8d5]} 11... cxd5
+{[%csl Bb2,Bg7] [%cal Gc2c3]} 12. c3 {[%cal Ga8b8,Ge7e5,Gd8a5]}) 9... dxe4
+{[%cal Gd4c6,Yf3e4]} 10. Nxc6 {[%cal Gd8d2]} 10... Qxd2+
+{No, Yugoslav! Bad Yugoslav! [%cal Ge3d2,Gd1d2,Gc1d2]} 11. Rxd2 {[%cal Gb7c6]}
+11... bxc6 {[%cal Gc3e4]} 12. Nxe4 {[%cal Gf6d5,Yf6e4]} 12... Nd5 {[%cal Ge3c5]}
+13. Bc5 {[%cal Gf8e8,Yc8f5,Ya8b8]} 13... Re8 {[%cal Bg2g3,Bc2c4,Bg7h6,Bh6c1]}) (7.
+Nxc6 {Less common move, but engine choice. [%cal Gb7c6]} 7... bxc6
+{[%cal Ge4e5]} 8. e5 {[%cal Gf6g8,Bg8h6,Yf6d5]} 8... Ng8
+{GM Perelshteyn: "Very important here to play Ng8 and not to be afraid of this move." The knight will relocate to h6 soon. [%cal Gf2f4,Ge3d4,Bg8h6]}
+9. Bd4 {[%csl Be5] [%cal Gg8h6,Gf7f6,Gd8c7,Gc7a5,Bc7e5,Ba5e5]} (9. f4
+{[%cal Gg8h6,Gf7f6]} 9... f6 {[%cal Ge3d4,Ge5e6,Yf1c4]} (9... Nh6
+{[%cal Gd1f3,Gf1c4]} 10. Qf3 (10. Bc4 {[%cal Gd7d6,Ge8g8,Gh8f8]} 10... d6
+{[%cal Gh2h3,Gd1d2]} 11. Qd2 {[%cal Be1c1,Ba1d1,Ge8g8,Gh8f8,Gd8a5,Ya8b8,Gh6f5]}
+(11. h3 {[%cal Bg2g4,Gh6f5,Gd8c7,Gc8e6]} 11... Nf5 {[%cal Ge3f2]} 12. Bf2
+{[%cal Gh7h5,Gd6e5,Ge8g8,Gh8f8]} 12... h5 (12... dxe5 {[%cal Gd1d8,Yf4e5]} 13.
+Qxd8+ {[%cal Ge8d8]} 13... Kxd8 {[%cal Gf4e5,Ge1c1,Ga1d1]} 14. O-O-O+
+{[%cal Gf5d6]} (14. fxe5 {[%cal Gg7e5]} 14... Bxe5 {[%cal Ge1c1,Ga1d1]} 15.
+O-O-O+ {[%cal Gf5d6]} 15... Nd6 {[%cal Gh1e1,Gc4b3,Bd8c7]}) 14... Nd6
+{[%cal Gh1e1,Gc4b3,Gf4e5,Bd8c7,Bc8d7]} 15. Rhe1 {[%cal Gc8d7,Gd8c7]})) 11... O-O
+{[%cal Ge1c1,Ga1d1]} 12. O-O-O {[%cal Gh6f5,Gc8g4]})) 10. Bd4
+{[%cal Gf6e5,Gd8a5]} (10. Bc4 {[%cal Gf6e5,Yg8h6]} 10... fxe5
+{[%cal Rf4e5,Ge1g1,Gh1f1]} 11. O-O {[%cal Ge5f4,Ye5e4]} (11. fxe5 {[%cal Gg7e5]}
+11... Bxe5
+{And white's attack on the kingside has vanished. [%cal Gc4g8,Ge3d4,Gd1e2]} 12.
+Qe2 {[%cal Gd7d5,Bd5d4,Gg8f6]} (12. Bxg8 {[%cal Gh8g8]} 12... Rxg8
+{[%cal Gd1d2,Gd1g4,Be1c1,Ba1d1,Ye1g1,Yh1f1]} 13. Qd2
+{[%cal Bd8a5,Be5c3,Ba5c3,Bb8b2,Be1c1,Ba1d1,Bg8f8,Ga8b8]}) 12... d5
+{[%cal Ge3c5,Be2e7,Bc5e7,Gc4b3]} 13. Bc5 {[%cal Gd8c7,Bc7e5,Bc7e7,Ye5g7]} 13...
+Qc7 {[%csl Be7] [%cal Bc3d5,Bd5c7,Bd5e7,Gc4d5]} 14. Bxd5
+{White sacs the bishop, hoping to get additional pressure on e7, in case of cxd5 Nxd5. That's why it is now time for a zwischenzug taking out the knight with check [%cal Bc3d5,Bd5e7,Ge5c3]}
+14... Bxc3+ {[%cal Gb2c3]} 15. bxc3 {[%cal Gc6d5]} 15... cxd5 {[%cal Gc5d4]} 16.
+Bd4 {[%cal Gg8f6]} 16... Nf6 {[%cal Gd4f6]} 17. Bxf6
+{[%cal Ge8g8,Gh8f8,Be2e8,Re7f6]} 17... O-O
+{This might be the line after 11. fxe5?! where white has the best chances, yet they would have to find the sac with 14 Bxd5. Black is still slightly better here. [%cal Gf6e5,Ge5d4,Bf8f7,Bc8f5,Ba8f8,Bc7c6]})
+11... exf4 {[%cal Ge3f4,Yc4g8]} 12. Bxf4 {[%cal Gg8f6]} 12... Nf6
+{[%cal Yf4e5,Gf4d6,Bd7d5]} 13. Bd6
+{This engine move is pretty nice: Black cannot retake (see variation) and is prevented from playing d5. White will sooner or later win the e7 pawn. [%cal Gc8a6,Yd8b6,Re7d6,Bf1e1,Be1e7]}
+13... Ba6 {[%cal Gc4a6]} (13... exd6 {[%cal Gf1e1]} 14. Re1+
+{[%cal Gd8e7,Gf6e4,Re8f8]} 14... Ne4 {[%cal Ge1e4]} (14... Kf8 {[%cal Gd1d6]}
+15. Qxd6+ {[%cal Gd8e7]} 15... Qe7 {[%cal Gd6e7]} 16. Qxe7#) 15. Rxe4+
+{[%cal Gg7e5]} 15... Be5 {[%cal Gd1d6]} 16. Qxd6 {[%cal Gd8b6]} 16... Qb6+
+{[%cal Gg1h1]} 17. Kh1 {[%cal Ge8d8]} 17... Kd8 {[%cal Gd6e5]} 18. Qxe5
+{And black resigns.}) 14. Bxa6 {[%cal Gd8b6,Bb6a6,Bb6g1]} 14... Qb6+
+{[%cal Gg1h1]} 15. Kh1 {[%cal Gb6a6]} 15... Qxa6 {[%cal Gf1e1]} 16. Re1
+{[%cal Ge8g8,Gh8f8]} 16... O-O {[%cal Ge1e7,Gd6e7]}) 10... fxe5
+{[%cal Gf4e5,Gd4e5]} 11. Bxe5 {[%cal Yg7e5,Gg8f6]} (11. fxe5
+{[%cal Yc7a5,Bc7e5,Ba5e5,Bg7e5,Yd8c7,Gd8a5,Gg8h6]} 11... Qa5
+{[%cal Ge5e6,Gd1d2]} 12. e6 {[%cal Yg7f6,Gg8f6]} 12... Nf6 {[%cal Ge6d7,Gf1d3]}
+13. exd7+ {[%cal Gc8d7]} 13... Bxd7 {[%cal Gf1c4,Gd1e2,Gd1d2,Gd2d3]} 14. Bc4
+{[%cal Gd7g4]} 14... Bg4 {[%cal Gd1d2,Gd2d3,Gd4f6]} 15. Bxf6 {[%cal Gg4d1]}
+15... Bxd1 {[%cal Gf6g7]} 16. Bxg7 {[%cal Gd1h5]} 16... Bh5 {[%cal Gg7h8]} 17.
+Bxh8 {[%cal Ga5g5]} 17... Qg5 {[%cal Gc4a6,Ye1g1,Yh1f1]} 18. Ba6 {[%cal Gg5g2]}
+(18. O-O {[%cal Gg5c5,Bc5g1,Bc5c4]}) 18... Qxg2 {[%cal Gh1f1]} 19. Rf1
+{[%cal Gg2h2,Bh5e2,Bg2e2,Bc3e2]} 19... Qxh2 {[%cal Gh8g7,Yf1f2]} 20. Bg7
+{[%cal Bg7f8,Bf1f8,Ga8d8,Ra1d1,Bh5d1]} 20... Rd8 {[%cal Gf1f8]} 21. Rf8+
+{[%cal Ge8d7]} 21... Kd7 {[%cal Gf8f2,Ra1d1,Bh5d1,Yf8d8]}) 11... Nf6
+{[%cal Yd1f3,Gf1c4]} 12. Bc4 {[%cal Gd7d6,Gd6d5]} 12... d6 {[%cal Ge5d4,Ye5f6]}
+13. Bd4 {[%cal Gd6d5,Ya8b8,Ge7e6]} (13. Bxf6 {[%cal Gg7f6,Bd6d5,Be8g8,Bh8f8]})
+13... d5 {[%cal Gc4b3,Gc4e2]} 14. Be2 {[%cal Ge8g8,Gh8f8,Gd8c7,Gc8f5]} 14... O-O
+{[%cal Ge1g1,Gh1f1,Gc3a4]}) 9... Qc7 {[%csl Be5] [%cal Gf2f4,Gd1e2]} 10. f4
+{[%cal Gg8h6]} 10... Nh6 {[%cal Gh2h3,Gd1f3]} 11. Qf3 Nf5 12. Bf2 h5
+{Preventing g4 kicking the knight. [%cal Gg2g3,Ge1c1,Ga1d1]} 13. g3
+{[%cal Ga8b8,Gd7d6]} 13... d6 14. Bg2 {[%csl Rc6]} 14... Bb7 15. O-O-O O-O 16.
+Rhe1 Rfb8) (7. f4
+{With this aggressive pawn push an immediate d5 is no longer an option. At the same time white gives up on king safety, which might be exploited later. [%cal Gd7d6,Ge8g8,Gh8f8,Be4e5]}
+7... d6
+{In the case of the very aggressive pawn push on the f-file d5 will be too dangerous, but the more cautious d6 gives black a solid position. [%cal Gh2h3,Gf1e2,Gd4b3,Yd1d2,Re4e5,Bd6e5]}
+(7... O-O {[%cal Gf1e2,Ge4e5]} 8. Be2 {[%cal Gd7d6,Ge7e5]} (8. e5 {[%cal Gf6e8]}
+8... Ne8 {[%cal Bd7d6,Be8d6,Gd1e2,Ge2f3,Yh2h4,Yf1c4]} 9. Qf3
+{[%cal Gd7d6,Yc6d4]} 9... d6 {[%cal Ge1c1,Ga1d1,Yd4c6]} (9... Nxd4
+{Maybe not stockfish's first choice, but less risky of running into tactics with long castles. [%cal Ge3d4]}
+10. Bxd4 {[%cal Gd7d6,Yd8a5]} 10... d6 {[%cal Ge1c1,Ga1d1]} 11. O-O-O
+{[%cal Gd8a5,Gc8e6]} 11... Be6 {[%cal Ge5d6,Yf3b7]} 12. exd6 {[%cal Ge8d6]}
+12... Nxd6 {[%cal Gd4g7]} 13. Bxg7 {[%cal Gg8g7]} 13... Kxg7
+{[%cal Gg2g4,Gf1d3]}) 10. O-O-O {[%cal Gc8d7,Yc6d4]} 10... Bd7)) 8. Be2
+{[%cal Bg2g4,Ge8g8,Gh8f8,Yd8b6]} 8... O-O {[%cal Ge1g1,Gh1f1,Gd4b3,Yd1d2,Ga2a3]}
+(8... Qb6 {[%cal Ge4e5]} 9. e5 {[%cal Gf6g4]} 9... Ng4 {[%cal Ge3g1,Ye2g4]} 10.
+Bxg4
+{Not best move, but most likely played, because the tactic is not obvious. [%cal Gc8g4]}
+(10. Bg1 {[%cal Gb6b2]} 10... Qxb2 {[%cal Gc3d5]} 11. Nd5
+{[%csl Bc7,Be7] [%cal Re8g8,Rh8f8,Ge8f8,Bd5c7,Bd5e7]} 11... Kf8
+{[%csl Be7] [%cal Ga2a4,Ya1b1]} (11... O-O
+{Castling gives up control of e7 which white can use to destroy black's center and coordination. [%csl Re7] [%cal Ga1b1,Gd4c6]}
+12. Rb1 {[%cal Gb2a2,Yb2a3]} 12... Qxa2 {[%cal Gd4c6]} 13. Nxc6 {[%cal Gb7c6]}
+13... bxc6 {[%cal Gd5e7]} 14. Nxe7+ {[%cal Gg8h8]} 14... Kh8 {[%cal Ge7c8]} 15.
+Nxc8 {[%cal Gf8c8,Ga8c8,Gd6e5]} 15... dxe5 {[%cal Gc8d6,Ge2g4]} (15... Rfxc8
+{[%cal Ge2g4]} 16. Bxg4 {[%cal Gc8d8,Gd8e8]} 16... Rd8 {[%cal Ge5d6,Ge5e6]}) 16.
+Nd6 {[%cal Gf8d8]} 16... Rfd8 {[%cal Gb1a1,Gb1b3]}) 12. a4
+{[%cal Gh7h5,Yd6e5,Yc8d7,Yd7f5]} 12... h5 {[%cal Gd4c6,Ga1b1]} 13. Rb1
+{[%cal Gb2a3,Rb2a2]} 13... Qa3 {[%cal Gb1a1,Gd4c6]} (13... Qa2
+{Queen gets trapped here. [%cal Gd5c3]} 14. Nc3 {[%cal Ya2b1,Ra2a3]} 14... Qa3
+{[%cal Gd4b5]} (14... Qxb1 {Best way to lose. [%cal Gc3b1,Gd1b1]}) 15. Ndb5
+{And no way out. [%cal Ya3c3]} 15... Qxc3+ {[%cal Gb5c3]} 16. Nxc3) 14. Nxc6
+{[%cal Gb7c6]} (14. Ra1 {[%cal Ga3b2]} 14... Qb2
+{White can force a draw by repetition, unless black gives up the queen. [%cal Ga1b1,Bb2a3,Ba3b2]})
+14... bxc6 {[%cal Gd5c7,Gb1a1]} 15. Nc7 {[%cal Gf8g8,Bg8h7,Bc8f5,Bh8a8]} 15...
+Kg8 {[%cal Gc7a8]} 16. Nxa8 {[%cal Gd6e5,Gg8h7]} 16... dxe5
+{[%cal Gd1d3,Yg1a7,Yc2c3]}) 10... Bxg4 {[%cal Gd1d2,Yd1g4]} 11. Qxg4
+{Again, sub-optimal. [%cal Gd6e5]} (11. Qd2) 11... dxe5
+{[%cal Gd4c6,Yf4e5,Yc3a4]} 12. Nxc6 {[%cal Gb6e3]} (12. fxe5 {[%cal Gb6b2]}
+12... Qxb2 {[%cal Ge1g1,Gh1f1]} 13. O-O {[%cal Gb2c3]} 13... Qxc3) (12. Na4
+{[%cal Gb6a5,Yb6b4]} 12... Qa5+ {[%cal Ge3d2]} 13. Bd2 {[%cal Ga5a4]} 13... Qxa4
+{[%cal Gd4c6]} 14. Nxc6 {[%cal Gb7c6,Ya4c6,Ba4c2,Ba4g4]} 14... bxc6
+{[%cal Gd2c3,Yb2b3,Yc2c3]} 15. Bc3 {[%cal Ga4e4]} 15... Qe4+
+{[%cal Ge1f2,Gg4e2]} 16. Qe2 {[%cal Ge4f4]} (16. Kf2 {[%cal Gf7f5,Ge8g8,Gh8f8]}
+16... f5 {[%cal Gg4f3]} 17. Qf3 {[%cal Ge4c2]} 17... Qxc2+ {[%cal Gf3e2]} 18.
+Qe2 {[%cal Gc2e2]} 18... Qxe2+ {[%cal Gf2e2]} 19. Kxe2 {[%cal Ge8f7,Ga8b8]}
+19... Kf7 {Active king in the endgame. [%cal Gf4e5,Yh1f1]} 20. fxe5
+{[%cal Gf7e6,Gh8d8]} 20... Ke6 {[%cal Be6e5,Bg7e5,Ga1c1,Gh1f1]}) 16... Qxf4)
+12... Qxe3+ {[%cal Gg4e2]} 13. Qe2 {[%cal Ge3e2]} 13... Qxe2+ {[%cal Gc3e2]} 14.
+Nxe2 {[%cal Gb7c6]} 14... bxc6 {[%cal Ge1c1,Ga1d1,Gf4e5]} 15. O-O-O (15. fxe5
+{[%cal Ga8d8,Yg7e5]} 15... Rd8 {[%cal Re1c1,Ra1d1,Ge2f4,Bf4d3,Ge2c1,Bc1d3]} 16.
+Nf4 {[%cal Gg7e5]} 16... Bxe5 {[%cal Gf4d3]} 17. Nd3 {[%cal Ge5d6]} 17... Bd6
+{[%cal Ge1g1,Gh1f1,Ge1c1,Ga1d1,Ye1f2]})) 9. Nb3 {[%cal Ge7e5,Ga7a6,Ga6a5,Gc8e6]}
+9... e5 {[%cal Ge1g1,Gh1f1,Gf4e5,Yf4f5]} (9... Be6
+{Often played line for some reason, I would not recommend this get's sharp. [%cal Ge1g1,Gh1f1,Gg2g4,Ga2a3]}
+10. g4 {[%cal Gf6e8,Ga8c8,Gc6a5]} (10. O-O) 10... Na5 {[%cal Gg4g5,Gf4f5]} (10...
+Ne8 {Engine's choice... [%cal Gh2h3,Gb3d4]} 11. Nd4 {[%cal Gg7d4,Ge6d7]} 11...
+Bxd4 {[%cal Ge3d4]} 12. Bxd4 {[%cal Gd6d5,Rc6d4]} 12... d5 {[%cal Ge4e5,Ge4d5]}
+(12... Nxd4
+{Not quite sure why, but stockfish really does not like this move, probably the knight is needed to defend or attack later. Giving it up leaves black with less space and passive pieces. [%cal Gd1d4]}
+13. Qxd4 {[%cal Gd8b6]} 13... Qb6 {[%cal Ge1c1,Ga1d1,Gd4b6]}) 13. e5
+{[%cal Gf7f6,Gd8a5,Ya8b8]} 13... f6 {[%cal Gd1d2,Re5f6]} 14. Qd2
+{[%cal Gf6e5,Gc6d4]} (14. exf6 {[%cal Ge8f6]} 14... Nxf6
+{Finally black can breath again. [%cal Gf4f5]}) 14... fxe5 {[%cal Gf4e5]} 15.
+fxe5 {[%cal Ge8g7,Yc6d4]} 15... Ng7 {[%cal Ge1c1,Ga1d1]} 16. O-O-O
+{[%cal Ge6f7,Gd8a5]})) 10. O-O {[%cal Ge5f4,Ya7a6,Yf8e8,Yc8e6]} 10... exf4
+{[%cal Ge3f4,Yf1f4]} 11. Bxf4 {[%cal Gf8e8,Yd8b6]} 11... Re8
+{[%cal Gd1d6,Ge2c4]} 12. Bc4 {[%cal Gc6e5,Gc8e6]} (12. Qxd6
+{[%cal Gd8b6,Yd8d6,Yf6e4]} 12... Qb6+ {[%cal Gg1h1,Yd6c5]} 13. Kh1
+{[%cal Gf6e4]} (13. Qc5 {[%cal Gf6e4]} 13... Nxe4 {[%cal Gc5b6,Yc3e4]} 14. Qxb6
+{[%cal Ga7b6]} 14... axb6 {[%cal Gc3e4,Gc3d5]}) 13... Nxe4 {[%cal Gc3e4]} 14.
+Nxe4 {[%cal Ge8e4]} 14... Rxe4 {[%cal Ge2f3]} 15. Bf3 {[%cal Ge4e6,Ge6e8]} 15...
+Re8 {[%csl Bg7,Bb2] [%cal Gc2c3,Gf1e1]} 16. c3 {[%cal Gc8e6,Ge6f5]} 16... Be6
+{[%cal Be8a8,Ba8e8,Gf4g3,Gf1e1]})) (7. Qd2 {[%cal Gf6g4,Ge8g8,Gh8f8,Bg4e3]} 7...
+O-O {[%cal Ge1c1,Ga1d1,Gd4b3,Gh2h3,Gf2f3]} (7... Ng4 {[%cal Gd4c6,Yd4f3,Yd4b3]}
+8. Nxc6 {[%cal Gd7c6,Yb7c6]} 8... dxc6 {[%cal Gd2d8]} (8... bxc6 {[%cal Ge3d4]}
+9. Bd4 {[%cal Gg7h6,Yg7d4]} 9... Bh6 {[%cal Gd2e2,Gd2d1,Gd2d3]} 10. Qe2
+{[%cal Ge7e5,Gg4f6]} 10... e5 {[%cal Gd4c5]} 11. Bc5 {[%cal Ga8b8,Rd7d6]} 11...
+Rb8 (11... d6 {[%cal Ga1d1,Bd1d6,Bc5d6]} 12. Rd1 {[%cal Gh6f8]} 12... Bf8
+{[%cal Ge2d2,Bd1d6,Bc5d6]} 13. Qd2 {[%cal Gd8h4]} 13... Qh4
+{[%csl Bf2] [%cal Gc3b5,Gh2h3,Gc3d5]} 14. Nb5 {[%cal Gc6b5]} 14... cxb5
+{[%cal Gf1b5]} 15. Bxb5+ {[%cal Gc8d7]} 15... Bd7 {[%cal Gb5d7]} 16. Bxd7+
+{[%cal Ge8d7]} 16... Kxd7 {[%cal Gd2d5]} 17. Qd5 {[%csl Ba8,Bf7] [%cal Ga8c8]}
+17... Rc8 {[%cal Gd5f7]} 18. Qxf7+ {[%cal Gd7c6,Gd7d8]})) 9. Qxd8+
+{[%cal Ge8d8]} 9... Kxd8 {[%cal Ga1d1,Yf4g5,Ge3f4]} 10. Rd1+
+{[%cal Gd8c7,Gd8e8]} 10... Ke8 {[%cal Ge3c1,Ge3f4]} 11. Bc1 {[%cal Gc8e6,Gg7c3]}
+(11. Bf4 {[%cal Gg4e5,Gc8e6]} 11... Ne5 {[%cal Gh2h4,Gf1e2,Gf2f3]})) 8. O-O-O
+{[%cal Gf6g4]} (8. Nb3 {[%cal Ga7a5]} 8... a5
+{[%cal Ga2a4,Ya1d1,Yf1e2,Ye2b5,Ba5a4]} 9. a4 {[%cal Gd7d5]} 9... d5
+{[%cal Ge1c1,Ga1d1,Ye4d5,Yc3d5]} 10. O-O-O (10. exd5 {[%cal Gc6b4]} 10... Nb4
+{[%cal Bf6d5,Bb4d5,Bd8d5,Gf1c4,Ga1d1]} 11. Bc4 {[%cal Gd8c7,Gc8f5]} (11. Rd1) (11.
+O-O-O {[%cal Gc8f5,Bf5c2,Bb4c2]} 11... Bf5 {[%cal Gb3d4]} 12. Nd4
+{[%cal Gf6e4,Ga8c8]}))) (8. f3 {Transposes to lines with 7.f3... 8.Qd2})) (7.
+Be2
+{Tactics with Qa5 do not work in this line, but d5 is a (rarely played) possibilty. [%cal Ge8g8,Gh8f8,Yd7d6,Gd7d5,Rd8a5]}
+7... O-O {[%cal Ge1g1,Gh1f1,Gd4b3,Yf2f4,Yd1d2]} (7... d5
+{ToDo: Explore these crazy lines! [%cal Gd4b5,Ge2b5,Ge2f3,Ge4d5,Re4e5]} 8. Bb5
+{White can protect c6 some more, or just castle (stockfish's recommendation, black gets enough compensation for the pawn along the then open b-file) [%cal Ge8g8,Gh8f8,Gc8d7,Ba8b8,Bb8b2]}
+(8. exd5 {[%cal Gf6d5]} 8... Nxd5 {[%cal Gc3d5,Gd4c6]} 9. Nxd5 {[%cal Gd8d5]}
+9... Qxd5 {[%cal Ge2f3,Gd4c6]} 10. Bf3 {[%cal Gd5a5]} 10... Qa5+
+{[%cal Gc2c3,Re3d2,Ye1f1]} 11. c3 {[%cal Ge8g8,Gh8f8,Gc6e5]} (11. Bd2
+{[%cal Ga5e5]} 11... Qe5+ {[%cal Gd4e2]} 12. Ne2 {[%cal Ge5b2]} 12... Qxb2
+{[%cal Bg7a1,Ga1b1,Yf3c6,Gc2c3]} 13. c3 {[%cal Yc6e5,Yc8e6,Gc8f5]} 13... Bf5
+{[%cal Gd1c1,Gf3c6]}) 11... O-O {[%cal Gd4c6]} 12. Nxc6 {[%cal Gb7c6]} 12...
+bxc6 {[%cal Ge1g1,Gh1f1,Rf3c6]} 13. Bxc6 {[%cal Gg7c3]} (13. O-O
+{[%cal Bf3c6,Gf8d8,Ga8b8,Ya5b5]} 13... Rd8 {[%cal Gd1c1,Yb2b4]} 14. Qc1
+{[%cal Ya8b8,Ya5b5,Ga5c7]} 14... Qc7 {[%cal Gc1c2,Gf1d1,Ye3h6]}) 13... Bxc3+
+{[%cal Gb2c3,Ye1f1]} 14. bxc3 {[%cal Ga5c3]} 14... Qxc3+
+{[%cal Bc3e1,Bc3a1,Bc3c6,Ge3d2,Ye1f1]} 15. Bd2 Qxc6) (8. Bf3) (8. Ndb5
+{[%cal Gf6e4,Ga7a6]} 8... a6 {[%cal Ge4d5,Yc3d5]} 9. exd5
+{[%csl Bc6,Bb5] [%cal Ga6b5,Gc6a5]}) (8. e5 {[%cal Gc6e5]} 8... Nxe5
+{[%cal Gh2h3,Gd1d2,Ge1g1,Gh1f1]}) 8... O-O {[%cal Gd4c6,Gb5c6]} 9. Nxc6
+{[%cal Gb7c6]} 9... bxc6 {[%cal Gb5c6]} 10. Bxc6 {[%cal Ga8b8]} 10... Rb8
+{[%cal Ge1g1,Gh1f1,Ga1b1,Rc6d5,Rc3d5]} 11. O-O {[%cal Gc8a6,Yd5e4]} (11. Bxd5
+{[%cal Gf6d5,Yb8b2]} 11... Nxd5 {[%cal Gc3d5,Gd1d5]} 12. Qxd5 {[%cal Gb8b2]}
+12... Rxb2 {[%cal Gd5d8,Bg7c3,Bc8a6,Ba6f1,Bc3e1]} 13. Qxd8 {[%cal Gf8d8]} 13...
+Rxd8 {[%cal Gc3d5]} 14. Nd5 {[%cal Ge7e6,Yc8a6,Yb2c2,Yd8d7]} 14... e6
+{[%cal Ge3g5,Yd5e7]} 15. Bg5 {[%cal Gb2c2,Ye6d5,Bg7a1,Bg5d8]} 15... Rxc2
+{[%cal Ge1g1,Gh1f1,Gg5d8,Bg7a1]}) (11. Nxd5 {[%cal Gf6d5]} 11... Nxd5
+{[%cal Gc6d5,Ge4d5]} 12. Bxd5 {[%cal Gc8a6,Yg7b2]} 12... Ba6
+{[%csl Ba6,Bf1] [%cal Re1g1,Rh1f1,Gf2f4,Ya1b1]} 13. f4
+{[%cal Gb8b2,Gd8c7,Gg7b2,Gd8c8]} 13... Bxb2 {[%cal Ga1b1]} 14. Rb1
+{[%cal Gb2c3,Gd8c8,Yd8c7]} 14... Bc3+ {[%cal Ge1f2,Re3d2]} 15. Kf2
+{[%cal Gb8b1,Ye7e6]} (15. Bd2 {[%cal Gb8b1,Gc3d2,Bd1d2,Bd1b1]} 15... Rxb1
+{[%cal Yd1b1]} 16. Qxb1 {[%cal Gc3d2,Yd8a5]} 16... Bxd2+ {[%cal Ye1d2]} 17. Kxd2
+{[%cal Ge7e6]} 17... e6 {[%cal Bd8d2,Yh1d1,Yb1b4,Yd2e3]}) 15... Rxb1
+{[%cal Gd1b1]} 16. Qxb1 {[%cal Ge7e6]} 16... e6 {[%cal Gd5b7,Yd5b3]} 17. Bb7
+{[%cal Ga6c4,Ya6b7]} 17... Bc4 {[%cal Ge4e5]} 18. e5 {[%cal Gc3d2,Yd8a5]} 18...
+Bd2 {[%cal Gb7f3,Ge3c5]}) 11... Ba6 {[%cal Gf1e1,Ye4e5]} 12. Re1
+{[%cal Gd5e4,Yf6e4]} (12. e5 {[%cal Ga6f1,Yf6d7]} 12... Bxf1 {[%cal Ge5f6]} 13.
+exf6 {[%cal Gg7f6]} 13... Bxf6 {[%cal Gc3d5,Ye3a7,Rg1f1]} 14. Nxd5
+{[%cal Gf1c4,Yc4b5,Yd8d6]} (14. Kxf1 {[%cal Gd5d4]} 14... d4 {[%cal Ye3f4]} 15.
+Bf4 {[%cal Gd4c3]} 15... dxc3 {[%cal Yb2b3,Yd1d8]}) 14... Bc4 {[%cal Gd5f6]} 15.
+Nxf6+ {[%cal Ge7f6]} 15... exf6 {[%cal Gb2b3,Gd1c1]} 16. Qc1
+{[%cal Gb8c8,Gd8c7]}) 12... dxe4 {[%cal Gd1d8,Ga1b1,Gc6a4]} 13. Qxd8
+{[%cal Gf8d8]} (13. Rb1 {[%cal Gd8c7,Gd8c8]} 13... Qc7 {[%cal Gc6e4,Yc3d5]} 14.
+Bxe4 {[%cal Gf6e4,Yb8b4]} 14... Nxe4 {[%cal Gc3e4]} 15. Nxe4
+{[%cal Gg7e5,Gb8b5,Gb5b4,Gb4b2,Ge5b2]} 15... Bxb2 {[%cal Gc2c3,Ge4c5]} 16. c3
+{[%cal Gf8d8]} 16... Rfd8 {[%cal Ge3d4,Gd1f3,Gf3g4]}) 13... Rfxd8
+{[%cal Ga1b1,Ye1b1]}) (7... d6
+{This transposes into classical Dragon lines. [%cal Ge1g1,Gh1f1,Gd4b3,Gd1d2,Ga2a3,Gf2f3]})
+(7... Qa5 {[%cal Gf2f3,Gd4b3]} 8. f3
+{Here there is no fork on b4, white can simply react to blacks silly queen moves and gain and advantage in development thereby. [%csl Bc4,Be2] [%cal Ge8g8,Gh8f8,Bb4b2,Bb4c4,Ra5b4,Gd7d6,Yc6d4]}
+(8. Nb3
+{And black's queen looks very silly. [%csl Bc4,Be2] [%cal Ga5c7,Gc7d8,Ra5b4,Bb4c4]})
+8... d6) 8. O-O {[%cal Yd7d6,Gd7d5]} (8. Nb3 {[%cal Gd7d6,Ga7a6,Ga6a5,Yb7b6]}
+8... d6 {[%cal Ge1g1,Gh1f1,Gf2f4,Gh2h3,Yg2g4]}) (8. f4 {[%cal Gd7d6,Yd6d5]} 8...
+d6 {[%cal Ge1g1,Gh1f1,Gd4b3,Gd1d2,Ga2a3]} (8... d5
+{Playable, but allows e5, making black's position pretty cramped. [%cal Ge4e5]}
+9. e5 {[%cal Gf6e8,Yf6e4]} 9... Ne8
+{[%cal Gd1d2,Gd4f3,Ye2f3,Ya2a4,Ye1g1,Yh1f1,Bf7f6,Bc8f5]})) 8... d5
+{[%cal Ge4d5,Gd4c6,Ge2f3,Re4e5,Gc3d5]} 9. exd5 {[%cal Gc6b4,Gf6d5]} 9... Nxd5
+{[%cal Gc3d5]} 10. Nxd5 {[%cal Gd8d5]} 10... Qxd5 {[%cal Ge2f3,Gd4b5]} 11. Bf3
+{[%cal Gd5c4,Gd5a5]} 11... Qc4 {[%cal Gd4c6,Gc2c3]} (11... Qa5 {[%cal Gd4c6]}
+12. Nxc6 {[%cal Gb7c6]} 12... bxc6 {[%cal Gd1c1,Gc2c3,Rf3c6]} 13. c3 (13. Qc1
+{[%cal Gc8f5,Ga8b8,Ya5c7]} 13... Bf5 {[%cal Ge3h6,Gc2c3,Gf1e1,Ge1d1]}) (13. Bxc6
+{[%cal Ga8b8]} 13... Rb8 {[%csl Bb2] [%cal Ga1b1,Gb2b4]} 14. Rb1
+{[%cal Gb8b2,Gc8f5,Gg8d8]})) 12. Nxc6 {[%cal Gb7c6]} 12... bxc6
+{[%cal Gc2c3,Yb2b3,Yd1d3]} 13. c3 {[%cal Gc8e6,Ga8b8,Ge6f5]}) (7. Nb3
+{[%cal Ge8g8,Gh8f8,Gd7d6]} 7... O-O {[%cal Gf1e2,Gf2f3]} 8. Be2
+{[%cal Gd7d6,Ga7a6]} (8. f3 {[%cal Be1c1,Ba1d1,Bd1d2,Ga7a5,Gd8c7,Gd7d6,Gd6d5]}
+8... Qc7 {[%cal Gd1d2,Bf8d8]} 9. Qd2 {[%cal Gf8d8,Yd7d6,Ya7a6]} 9... Rd8
+{[%cal Ge1c1,Ga1d1,Gc3b5]} 10. Nb5 {[%cal Gc7e5,Gc7b8]} (10. O-O-O
+{[%cal Yd7d6,Gd7d5]} 10... d5 {[%cal Ge4d5,Yc3b5,Bc7b8]} 11. exd5
+{[%cal Gc8e6,Ge6f5]} 11... Be6 {[%cal Gd5e6,Yf1c4,Ye3f4]} 12. dxe6
+{[%cal Gd8d2]} 12... Rxd2 {[%cal Ge6f7]} 13. exf7+ {[%cal Gg8f7,Gg8f8,Gg8h8]}
+13... Kf8 {[%cal Gd1d2,Ye3d2,Yb3d2]} (13... Kxf7 {[%cal Gf1c4,Gd1d2]}) 14. Rxd2
+{[%cal Gc7e5,Gc6e5,Bg7h6,Bh6c1,Bc3d1,Bd1e3]}) 10... Qb8 {[%cal Gc2c4]} (10...
+Qe5 {[%cal Gc2c4,Gb5d4]} 11. N5d4 {[%cal Gc7b8,Ge5d6,Gd6c7,Gd7d5]}) 11. c4
+{[%cal Ga7a6]} 11... a6 {[%cal Gb5c3,Gb5d4]}) 8... d6) 7... O-O $1
+{[%cal Gc4b3,Ye1g1,Yh1f1,Ge1g1,Gh1f1,Yf2f3,Rf3f4,Yd1d2]} (7... Qa5 $1
+{Important move, if black wants to force white to castle kingside! [%csl Be4,Bc4] [%cal Ge1g1,Gh1f1,Yf2f3,Ba5e1,Be8g8,Bh8f8,Rc3e4,Yd4b3,Rd1d2] An important sideline to know. The idea is to force white to castle short (because of tactics with Nxe4). White can still achive castling queenside if they really want and know their moves, but it will not be too easy. Also note: This does not work with the bishop anywhere else than c4, because then Qb4 does not come with a threat after Nb3.}
+8. O-O {[%cal Ge8g8,Gh8f8,Ya8b8,Yd7d6]} (8. f3 {[%cal Ga5b4]} 8... Qb4
+{[%cal Bb4b2,Bb4c4,Gd4c6,Gc4b3,Gd4b5]} 9. Nxc6 {[%cal Gb7c6,Yd7c6,Yb4c4]} (9.
+Nb5 {[%cal Bb5c7,Gb4c4,Ge8g8,Gh8f8]} 9... O-O {[%cal Gc4b3,Yc4e2]} (9... Qxc4
+{[%cal Gb5c7]} 10. Nc7+ {[%cal Ge8f8]} 10... Kf8 {[%cal Gc7a8]} 11. Nxa8
+{[%csl Ra8] [%cal Gf6e8,Be8c7]} 11... Ne8
+{Locking in the knight. [%cal Gd1d3,Ye1f2]} 12. Qd3 {[%cal Gc4b4,Yc4e6,Yc4a6]}
+12... Qb4 {[%cal Ga1b1,Ye1g1,Yh1f1]}) 10. Bb3 {[%cal Gd7d6,Gb4a5,Ga7a6]} 10...
+a6 {[%cal Ga2a3,Gb5c7]} 11. Nc7 {[%cal Ga8b8]} (11. a3 {[%cal Gb4a5]} 11... Qa5
+{[%cal Rb5c7,Gb5d4]} 12. Nd4 {[%cal Gd7d6,Ga5c7,Gc6e5,Gb7b5]} 12... Qc7
+{[%cal Gd1d2,Ye1g1,Yh1f1]} 13. Qd2 {[%cal Be1c1,Ba1d1,Gc6a5,Gb7b5]}) 11... Rb8
+{[%cal Ga2a3,Gd1d2]}) (9. Bb3 {[%cal Gf6e4]} 9... Nxe4
+{[%cal Bg7d4,Bc6d4,Bb4d4,Gd4c6,Rc3e4]} 10. Nxc6 {[%cal Gg7c3,Bc6b4]} 10... Bxc3+
+{[%cal Gb2c3,Ye1f1]} 11. bxc3 {[%cal Gb4c3]} 11... Qxc3+ {[%cal Ge1e2]} 12. Ke2
+{[%cal Gd7c6]} 12... dxc6 {[%cal Rf3e4,Bc8g4,Bg4d1,Gh1e1,Gd1d4,Ge3d4]} 13. Qd4
+{[%cal Gc3d4]} (13. Re1 {[%cal Be2f1,Ge8g8,Gh8f8,Gc3b3]} 13... O-O (13... Qxb3
+{[%cal Ga2b3]} 14. axb3 {[%cal Ge4c3]} 14... Nc3+ {[%cal Bc3e2,Bc3d1,Ge2d2]})) (13.
+Bd4 {[%cal Ge7e5]} 13... e5 {[%cal Gd4e3,Rd4e5,Yd4c3]} 14. Be3
+{[%cal Gb7b6,Gc8f5]} (14. Bxc3 {[%cal Ge4c3]} 14... Nxc3+ {[%cal Bc3e2,Bc3d1]})
+(14. Bxe5 {[%cal Gc3e5]} 14... Qxe5 {[%cal Rf3e4,Bc8g4,Bg4d1,Gh1e1]} 15. Re1
+{[%cal Gc8f5,Ge5c5]})) 13... Qxd4 {[%cal Ge3d4]} 14. Bxd4 {[%cal Bf3e4,Ge4f6]}
+14... Nf6 {[%cal Gh1e1,Ge2f2,Be8g8,Bh8f8]}) 9... bxc6 {[%cal Gc4b3]} 10. Bb3
+{[%cal Gd7d6,Ge8g8,Gh8f8,Gc8a6,Ba6f1]}) (8. Nb3 {[%cal Ga5b4]} 8... Qb4
+{[%csl Bc4] [%cal Gc4d5,Gc4d3,Yb3d2]} 9. Bd3 {[%cal Gf6e4]} (9. Bd5
+{[%cal Gf6e4,Yf6d5]} 9... Nxe4 {[%cal Gd5e4]} 10. Bxe4 {[%cal Gg7c3]} 10...
+Bxc3+ {[%cal Gb2c3]} 11. bxc3 {[%cal Gb4e4]} 11... Qxe4) (9. Nd2
+{[%cal Gb4b2,Yf6g4]} 9... Qxb2 {[%cal Gc3b5,Yc3a4,Bb2c3]} (9... Ng4
+{[%cal Gd1g4,Gc3d5,Bb4b2,Bb2c3,Bb2a1]} 10. Qxg4 {[%cal Gb4b2]} (10. Nd5
+{[%cal Gg4e3]} 10... Nxe3 {[%cal Gf2e3,Gd5e3,Rd5b4,Rd5c7]} 11. fxe3
+{[%cal Gb4a5,Gb4d6]} (11. Nxe3 {[%cal Gb4b2]} 11... Qxb2 {[%cal Ga1b1,Gb1c1]}
+12. Rb1 {[%cal Gb2a3,Gb2c3]}) (11. Nxb4 {[%cal Ge3d1]} 11... Nxd1
+{[%cal Ye1d1,Ya1d1]} 12. Rxd1 {[%cal Gc6b4]} 12... Nxb4
+{[%csl Bg7,Bb4,Bc8,Bc4,Bd2] [%cal Yc2c3,Ye1g1,Yh1f1]}) (11. Nc7+ {[%cal Ge8d8]}
+11... Kd8 {[%cal Yf2e3,Yc7e6,Yc2c3]} 12. fxe3 {[%cal Gd8c7]} 12... Kxc7
+{[%csl Bc8,Bc6,Bg7,Bc4,Bd2] [%cal Ye1g1,Yh1f1,Yd1e2]}) 11... Qd6) 10... Qxb2
+{[%cal Bb2a1,Bb2c3,Ge1g1,Gh1f1,Ga1b1]} 11. Rb1 {[%cal Gb2c3]} 11... Qxc3) 10.
+Nb5 {[%csl Bc7] [%cal Bb5c7,Gb2e5]} 10... Qe5
+{[%csl Bc7] [%cal Be5c7,Ga1b1,Ge1g1,Gh1f1,Gf2f4,Rb5c7]} 11. O-O (11. Rb1) (11.
+f4 {[%cal Ge5b8]} 11... Qb8 {[%cal Gc4e2,Ge4e5,Ge1g1,Gh1f1,Ga1b1]} 12. e5
+{[%cal Gc6e5]} 12... Nxe5 {[%cal Gf4e5]} 13. fxe5 {[%cal Gb8e5]} 13... Qxe5
+{Piece sacrifice for two pawns, a very strong center and tactics! [%csl Be7,Bd7,Be5,Be2,Bd2] [%cal Gd2f1,Ge1f2]}
+14. Nf1 {[%cal Gf6g4,Ge8g8,Gh8f8]} 14... Ng4
+{Tactics! [%cal Be5a1,Gd1g4,Bg4e3,Be5e3]} 15. Qxg4 {[%cal Ge5a1]} 15... Qxa1+
+{[%cal Gg4d1,Ye1f2]} 16. Qd1 {[%cal Ga1d1,Ga1e5]} 16... Qe5 {[%cal Yc4e2,Gd1d5]}
+17. Qd5
+{This gets so dangerous for white, best bet is to insist on the queentrade. Black already can offer draw repetition of Qa1-Qe5, or just castle and let white do the exchanging. [%cal Ge8g8,Gh8f8,Ye5a1]}
+17... O-O {[%cal Gd5e5,Yc4b3]} (17... Qa1+ {[%cal Gd5d1,Ba1e5]}) 18. Qxe5
+{[%cal Gg7e5]} 18... Bxe5 {[%cal Gb5a7]} 19. Nxa7 {[%cal Gb7b5,Ye7e6]} 19... b5
+{[%cal Ga7b5,Yc4d3,Yc4d5]} 20. Nxb5 {[%cal Gc8a6]} (20. Bd5 {[%cal Gc8a6,Ya8b8]}
+20... Ba6
+{Engine wouldn't even go for the "winning" of the exchange, since the active bishop pair is probably worth more than winning a rook for a bishop. Black needs to insist on it with e6. [%cal Ge1f2,Gf1g3,Gf1d2]}
+21. Ng3 {[%cal Ge7e6]} 21... e6 {[%cal Gd5f3,Gd5a8]} 22. Bxa8 {[%cal Gf8a8]}
+22... Rxa8 {[%cal Ra7c8,Ra7c6,Ra7b5]}) (20. Bxb5 {[%cal Gc8b7]} 20... Bb7
+{[%csl Bg2] [%cal Gb5d7,Yb5d3]} 21. Bxd7 {[%cal Gf8d8,Yb7g2]} 21... Rfd8
+{[%cal Gd7b5,Yd7g4,Rg4h3]} 22. Bb5 {[%cal Ge5d4,Gd8d6]} 22... Bd4
+{[%cal Ge3d4,Ga7c6]} 23. Bxd4 {[%cal Gd8d4]} 23... Rxd4 {[%cal Ga7c6]} 24. Nc6
+{[%cal Gb7c6]} 24... Bxc6 {[%cal Gb5c6]} 25. Bxc6 {[%cal Ga8a2]} 25... Rxa2
+{[%cal Gc6f3]}) 20... Ba6 {[%cal Ga2a4]} 21. a4 {[%cal Ga6b7]} 21... Bb7
+{[%cal Ba8a4,Gc4b3,Ge1f2]} 22. Bb3 {[%cal Gb7g2]} 22... Bxg2 {[%cal Gh1g1]} 23.
+Rg1 {[%cal Gg2c6,Yc6b7]} 23... Bc6 {[%cal Gh2h4,Gg1g5]})) 9... Nxe4
+{[%cal Gd3e4]} 10. Bxe4 {[%cal Gg7c3]} 10... Bxc3+ {[%cal Gb2c3]} 11. bxc3
+{[%cal Gb4e4]} 11... Qxe4 {[%cal Ge1g1,Gh1f1,Be8g8,Bh8f8]}) (8. Qd2
+{[%cal Gf6e4]} 8... Nxe4 {[%cal Gd4c6,Yc3e4]} 9. Nxc6 {[%cal Ga5c3]} (9. Nxe4
+{[%cal Ga5d2]} 9... Qxd2+ {[%cal Ge4d2,Ge3d2]} 10. Nxd2 {[%cal Gc6d4,Gg7d4]}
+10... Nxd4 {[%cal Ge1c1,Ga1d1,Ye3d4,Bg7b2]}) 9... Qxc3 {[%cal Gd2c3,Rb2c3]} 10.
+Qxc3 {[%cal Ge4c3,Yg7c3]} (10. bxc3 {[%cal Ge4d2]} 10... Nxd2
+{[%cal Ge3d2,Ye1d2,Bd2c4,Bb7c6]}) 10... Nxc3 {[%cal Gc6d4,Ge3d4,Rb2c3]} 11. Nd4
+{[%cal Gc3e4,Gc3a4]} (11. bxc3 {[%cal Gg7c3,Bc3e1,Bc3a1,Bd7c6]}) (11. Bd4
+{[%cal Gg7d4,Ye8f8]} 11... Bxd4 {[%cal Gc6d4]} 12. Nxd4 {[%cal Gc3e4,Gc3a4]})
+11... Ne4 {[%cal Gf2f3,Gd4b5,Bb5c7,Gc2c3,Bb5c3]}) 8... O-O
+{[%cal Bd7d6,Ba5c7,Gc4b3,Yd4b3,Yh2h3]} 9. Bb3 {[%cal Gd7d6,Ya5c7,Yf6g4]} 9... d6
+{[%cal Gh2h3,Yf2f3,Yc3d5,Yf3f4]} 10. h3 {[%cal Gc8d7,Ya5h5,Gf6d7,Yc6d4,Ga8b8]}
+10... Bd7 {[%cal Gf1e1,Gf2f4,Gd1d3]} 11. Re1 {[%cal Gf8e8,Ga8c8,Ye8c8,Gc8e8]} (11.
+f4 {[%cal Gc6d4,Ya5h5,Ga8d8]} 11... Nxd4 {[%cal Ge3d4,Yd1d4]} 12. Bxd4
+{[%cal Gd7c6,Ya8e8]} 12... Bc6 {[%cal Gc3d5,Gd1d3]} 13. Qd3
+{[%cal Ga8d8,Gf6d7,Gf6h5]} 13... Rad8 (13... Nd7 {[%cal Gc3d5,Gd4g7]})) 11...
+Rac8 {[%cal Gc3d5,Gd1e2,Gd4f3,Ga2a4,Gf2f4,Gd1d2]}) (7... Na5
+{This is a sharp sideline, where white can get an advantage, if they play good moves. Possibly a playable line against weaker players. [%cal Gc4f7,Yc4e2]}
+8. Bxf7+ {[%cal Ge8f7]} (8. Be2 {[%cal Gd7d6,Ge8g8,Gh8f8]}) 8... Kxf7
+{[%cal Ge4e5]} 9. e5
+{Black better give back the piece now, holding on to the knight will invite the queen and it get's very uncomfortable. [%cal Ga5c4,Gb7b6,Yd7d5,Rf6g4,Bd1f3,Bf3f7,Rf6e4,Rf6d5,Bf3g4,Bf3e4,Be4d5,Rf6h5,Bg2g4]}
+9... b6 {[%cal Ge5f6,Gd4b5]} (9... Nh5 {[%cal Gg2g4]} 10. g4
+{[%cal Gg7e5,Ga5c4,Gd7d6,Bg4h5]}) 10. exf6 {[%cal Gg7f6]} 10... Bxf6
+{[%cal Gc3d5,Gc3e4]} 11. Ne4 {[%cal Gc8b7,Yh8e8,Yd7d5]} 11... Bb7
+{[%cal Ge4f6,Yd1d3]} 12. Nxf6 {[%cal Ge7f6]} 12... exf6
+{[%cal Gd1d3,Ge1g1,Gh1f1]}) 8. Bb3
+{Black is ready to push pawns and start an attack. [%cal Ga7a5,Gd7d6,Gd8c7,Yd6d5,Yc7a5,Yd8c7,Ya7a6,Yf6g4,Bg4e3,Ya6a5]}
+(8. O-O {[%cal Gf6e4,Gd7d6]} 8... Nxe4 {[%cal Gc3e4,Yc4f7,Gd4c6]} 9. Nxe4
+{[%cal Yg7d4,Gd7d5]} (9. Nxc6 {[%cal Gb7c6,Ge4c3]} 9... bxc6
+{[%cal Gc3e4,Yc4f7]} 10. Nxe4 {[%cal Gd7d5]} (10. Bxf7+ {[%cal Gf8f7,Yg8f7]}
+10... Rxf7 {[%cal Gc3e4]} 11. Nxe4 {[%cal Gg7b2,Yd7d5]} 11... Bxb2
+{[%cal Ga1b1,Ye4g5]} 12. Rb1 {[%cal Yb2e5,Gb2g7,Gg7h8]} (12. Ng5
+{[%cal Gf7f8,Bg5e6,Bd1d8,Yf7f5,Rd7e6]} 12... Rf8
+{[%cal Rg5e6,Bf8d8,Bd8f8,Bd7e6,Ga1b1]} 13. Rb1 {[%cal Yb2f6,Gb2g7,Yg7h8]} 13...
+Bg7 {[%cal Gd1d2,Gf1e1]}) 12... Bg7 {[%cal Ge4g5,Gf1e1,Gc2c4]}) 10... d5
+{[%cal Gc4d3]} 11. Bd3 {[%cal Gd5e4]} 11... dxe4 {[%cal Gd3e4]} 12. Bxe4
+{[%cal Gc8a6,Ga8b8,Gd8c7]} 12... Qc7 {[%cal Gc2c3,Ga1b1]}) (9. Bxf7+
+{This is a sneaky variation avoiding the fork d5 and grabbing a pawn out of the king's castle. For some reason the engine is not too much of a fan, but leads to tricky lines. [%cal Gf8f7,Yg8f7]}
+9... Rxf7 {[%cal Gc3e4]} 10. Nxe4
+{Important in this situation, the queen is not covered, Ne6 is possible. Engine likes Bxd4 here, but not Nxd4, let's see why. [%csl Bd8] [%cal Gg7d4,Rc6d4,Yh7h6,Bd4e6]}
+10... Bxd4 {[%cal Ge3d4]} (10... Nxd4
+{For some strange reason stockfish doesn't like this variation compared to taking with the dragon bishop... (why?) [%cal Ge3d4]}
+11. Bxd4
+{Don't take back, inviting the queen to the center! [%cal Gg7h6,Gh7h6,Rg7d4]}
+11... Bh6 {[%cal Gc2c4,Gd4e3,Gf1e1]} (11... Bxd4 {[%cal Gd1d4]} 12. Qxd4
+{[%cal Ba1d1,Bf1e1,Be1e7,Bd1d7,Be4g5,Gh7h6,Gd8f8]})) 11. Bxd4
+{Don't invite the queen to the center by taking that bishop! [%cal Gd7d5,Rc6d4]}
+11... d5 {[%cal Ge4g5,Ge4g3]} 12. Ng5 {[%cal Gf7f5]} 12... Rf5
+{[%cal Gd4e3,Yg5f3,Yf2f4]} 13. Be3 {[%cal Ge7e5,Yd5d4]} (13. f4 {[%cal Ge7e5]}
+13... e5 {[%cal Bf4g5,Bf4e5,Bd8g5,Gd4f2,Gd4c5]}) 13... e5
+{[%cal Bf5g5,Bd8g5,Gd1g4]} 14. Qg4
+{That pin of the queen cannot really be exploited... [%cal Gg8g7,Gf5f4,Bc8g4]}
+14... Kg7 {[%cal Gg4g3,Yg5f3]} (14... Rf4 {[%cal Bc8g4,Gg4d1]} 15. Qd1
+{[%cal Gf4f5,Gf5f8,Yd8g5]} 15... Rf5 {[%cal Gd1g4]} (15... Qxg5 {[%cal Gd1d5]}
+16. Qxd5+ {[%cal Gg8g7]} 16... Kg7 {[%cal Gg2g3]} 17. g3 {[%cal Gg5g4]} 17...
+Qg4 {[%cal Gf2f3]} 18. f3 Rd4 {[%cal Gd5c6]} 19. Qxc6 {[%cal Gb7c6]} 19... bxc6
+{[%cal Gf3g4]} 20. fxg4 {[%cal Gd4g4,Gd4c4]} 20... Rxg4 {[%cal Ga1d1]})) (14...
+Rxf2 {[%cal Gg4h4]} 15. Qh4 {[%cal Gf2f1]} 15... Rxf1+ {[%cal Ga1f1]} 16. Rxf1
+{[%cal Gh7h5,Rd8e7,Bf1f7]} 16... h5
+{[%csl Rg8] [%cal Bf1f8,Gh4g3,Bg3g6,Bg5h7,Bg5f7,Be3h6]}) 15. Qg3
+{[%cal Gh7h6,Gd8f6]} 15... Qf6 {[%cal Yg5f3,Yf2f4,Yc2c3,Gc2c4]} 16. c4
+{[%cal Gh7h6,Yc8e6,Yd5d4]} 16... h6 {[%cal Gc4d5]} (16... d4 {[%cal Gg5e4]} 17.
+Ne4 {[%cal Gf6e6,Gf6f8]} 17... Qe6 {[%cal Ge3d2,Ge3g5]} 18. Bd2
+{[%cal Gb7b6,Gc8d7]}) 17. cxd5 {[%cal Gc6d4]} 17... Nd4 {[%cal Gg5e6]} 18. Ne6+
+{[%cal Gc8e6,Yd4e6]} 18... Bxe6 {[%cal Ge3d4]} 19. Bxd4 {[%cal Ge5d4]} 19...
+exd4 {[%cal Gd5e6]} 20. dxe6 {[%cal Ga8e8,Gf6e6]}) 9... d5 {[%cal Gd4c6,Yc4b3]}
+10. Nxc6 {[%cal Gb7c6]} 10... bxc6 {[%cal Gc4d3]} 11. Bd3 {[%cal Gd5e4]} 11...
+dxe4 {[%cal Gd3e4]} 12. Bxe4 {[%cal Gd8c7,Gc8e6,Gc8a6,Ga8b8]} 12... Qc7
+{[%cal Gc2c3,Ga1b1]}) (8. f3
+{Here a risky but potentially fun line starts, where black purposefully pins their own queen. [%csl Be3,Bb2] [%cal Gd8b6,Rf2e3,Bb6e3,Bb6b2,Be3e1]}
+8... Qb6
+{This sharp line is only recommended with whites unprotected bishops on e3 and c4! The threat is to take on b2, and the knight on d4 is pinned to the bishop, but could potentially jump to f5, protecting the bishop. So only play this line if you are sure self-pinning is worth the risk! [%csl Bb2,Be3,Bc4] [%cal Gc4b3,Ga1b1,Ga2a3,Yd1d2,Ye1g1,Yh1f1,Bb6b2,Bb6e3,Rd4f5]}
+9. Bb3 {[%cal Gf6e4]} (9. Rb1
+{This line is passive for white, they will no longer castle queenside and their f-pawn now looks a bit silly. Black can continue normally with e6 or cocky with Nxe4 (generally not advised, as the lines might get very sharp). [%cal Ge7e6,Gf6e4,Gb6c5]}
+9... e6 {[%cal Ge1g1,Gh1f1,Gc4e2,Gc4b5,Gd4f5]} (9... Nxe4
+{[%cal Bg7d4,Bc6d4,Bb6d4,Gc3d5]} 10. Nd5 {[%cal Gb6a5]} 10... Qa5+
+{[%cal Gc2c3,Ye1e2,Yb2b4]} 11. c3 {[%cal Gg7d4]} 11... Bxd4 {[%cal Ge3d4]} 12.
+Bxd4 {[%cal Ge4d6,Rc6d4,Ye4f6]} 12... Nd6 {[%cal Gc4b3,Yd1d3]} (12... Nxd4
+{[%cal Gd1d4,Gd5e7]} 13. Qxd4
+{This way white gets the initiative, the black knight willnot find a safe home anymore and white is probably winning. [%cal Ye4f6,Ya5c5,Bd5e7,Be7f6,Bd4f6]})
+13. Bb3 {[%cal Gd6f5,Yd6b5,Bf5d4,Bb5d4]} 13... Nf5 {[%cal Gd4f2]} 14. Bf2
+{[%cal Ge7e6]} 14... e6 {[%cal Gd5e3,Gd5f6,Bf6g4]}) 10. O-O {[%cal Gf6e4]} (10.
+Nf5 {[%cal Be3b6,Bf5e3,Gb6b4]} 10... Qb4 {[%cal Gf5g7,Bb4c4]} 11. Nxg7
+{[%cal Gb4c4]} 11... Qxc4 {[%cal Ge3h6,Yd1d6]} 12. Bh6 {[%cal Gd7d5]} 12... d5
+{[%cal Gd1c1,Gd1d2,Bc1f4,Bf4f6,Re4d5]} 13. Qd2 {[%cal Gd5e4,Bd2f4,Bf4f6]} (13.
+exd5 {[%csl Be1,Bh6] [%cal Gc4h4,Bh4h6,Bh4e1]}) 13... dxe4 {[%cal Gd2f4]} 14.
+Qf4 {[%cal Gf6d5]} 14... Nd5 {[%cal Gf4e4]} 15. Qxe4 {[%cal Gc6d4,Gc4c5]} 15...
+Nd4 {[%cal Gb1d1,Ge1f2]} 16. Rd1 {[%cal Gd4c2]} 16... Nxc2+
+{[%cal Ge1d2,Re4c2,Ye1f2]} 17. Qxc2 {[%csl Bh6,Be1] [%cal Gc4h4,Bh4h6,Bh4e1]} (17.
+Kd2 {[%cal Gc2a3]} 17... Na3 {[%cal Gg7e8,Gc3d5]})) 10... Nxe4
+{[%cal Gd4f5,Gf3e4,Gc3a4]} 11. Nf5 {[%cal Ge4c3,Bc3d1,Be3b6,Yb6b4]} (11. fxe4
+{[%cal Gg7d4]} 11... Bxd4 {[%cal Ge3d4,Ye3f2]} 12. Bxd4
+{And black will get their piece back and can now force the queen trade if they wish. Due to the pawn situation black stands better. [%cal Gb6d4,Gc6d4]})
+(11. Na4 {[%cal Gb6a5,Yb6b4]} 11... Qa5 {[%cal Gd4c6,Gf3e4]} 12. Nxc6
+{[%cal Gb7c6,Yd7c6]} 12... bxc6
+{White has three ways to continue: Exchange knights after fxe4, or protect their own knight with Bb3 or c3, which the engine likes best. [%cal Gf3e4,Gc2c3,Gc4b3]}
+13. c3 {[%cal Bd1a4,Ge4f6]} 13... Nf6 {[%cal Gb2b4,Ge3c5,Bf8e8]}) 11... Nxc3
+{[%cal Gb2c3,Bc3d1,Be3b6]} 12. bxc3 {[%cal Gb6a5,Be3b6]} 12... Qa5
+{[%cal Gf5g7]} 13. Nxg7
+{The knight is trapped, black can take their time with taking back. [%cal Yg8g7,Ga5c3,Rg7h5,Rg7f5,Rg7e6,Rg7e8]}
+13... Qxc3
+{Multiple things are hanging now in white's camp. [%cal Bc3e3,Bc3c4,Bc3g7,Gc4d3,Yd1e2]}
+14. Bd3 {[%cal Gc3g7]} 14... Qxg7
+{Due to the pawn situation black stands better. [%cal Gc2c4,Gd3b5]}) (9. Qd2
+{[%cal Gf6e4]} 9... Nxe4 {[%cal Gf3e4,Gd4c6]} 10. Nxc6
+{[%cal Gb6c6,Be3b6,Bd2e3]} 10... Qxc6 {[%cal Bc6c4,Be4d2,Gf3e4,Gc4f7]} 11. Bxf7+
+{[%cal Gf8f7]} 11... Rxf7 {[%cal Gc3e4,Gf3e4]}) (9. Nf5
+{Doesn't work here, black's attack is too quick and too strong for this kind of tactical trickery. [%cal Bf5e3,Be3b6,Gb6b2,Bb2c3,Bg6f5]}
+9... Qxb2 {[%cal Bb2c3,Bg6f5,Yc3e2,Ye3d2]} 10. Bd2 {[%cal Gg6f5]}) 9... Nxe4
+{This looks crazy at first, but the idea is that now there are three attackers on d4, so black should with good play win control over the center and with some luck additionally a pawn. White's best response is not to take back, but to counter-attack with Nd5 against the queen. [%cal Gc3d5,Yf3e4,Bg7d4,Bc6d4,Bb6d4,Yc3e4]}
+10. Nd5 {[%cal Gb6a5,Bd5b6]} (10. fxe4 {[%cal Gg7d4]} 10... Bxd4
+{[%cal Ge3d4,Gc3d5]} 11. Bxd4 {[%cal Gb6d4]} 11... Qxd4 {[%cal Gd1d4]} 12. Qxd4
+{[%cal Gc6d4]} 12... Nxd4 {[%csl Bc2] [%cal Bd4c2,Ge1c1,Ga1d1,Yh2h4,Yc3d5]} 13.
+O-O-O {[%cal Gd4c6,Gd4b3]}) (10. Nxe4 {[%cal Gg7d4]} 10... Bxd4 {[%cal Ge3d4]}
+11. Bxd4 {[%cal Yb6d4,Gc6d4]} 11... Nxd4 {[%cal Gd1d2,Gc2c3]}) 10... Qa5+
+{[%cal Gc2c3]} 11. c3 {[%cal Ge4c5,Ge4f6]} 11... Nc5 {[%cal Gd4c6,Yb3c2]} (11...
+Nf6 {The more quiet variation, consolidating the situation. [%cal Gd4c6]} 12.
+Nxc6 {[%cal Gd7c6,Rb7c6]} 12... dxc6 {[%cal Gd5e7]} (12... bxc6
+{Not recommende in this position, the light squared bishop will now be tied down to defend the d-pawn. [%csl Bd7] [%cal Gd5e7,Bc8d7,Rc8b7,Rb7a6]}
+13. Nxe7+ {[%cal Gg8h8]} 13... Kh8 {[%cal Gd1d6]} 14. Qd6
+{[%csl Bd7] [%cal Gf6e8,Bc8d7,Rc8b7,Rb7a6]}) 13. Nxe7+ {[%cal Gg8h8]} 13... Kh8
+{[%cal Ge7c8]} 14. Nxc8 {[%cal Ga8c8]} 14... Raxc8 {[%cal Ge1g1,Gh1f1,Gd1c1]}
+15. O-O {[%cal Gc6c5,Bc5c4,Yf6d5,Bf8e8,Yf8d8]} 15... c5
+{[%csl Ba6,Bb5,Bc4] [%cal Bf8e8,Bc5c4,Gb3c2,Gd1e2,Ba7a6,Bb7b5]}) 12. Nxc6
+{[%csl Gc5] [%cal Gd7c6,Gb7c6]} 12... dxc6 {[%cal Gd5e7]} (12... bxc6
+{[%cal Gd5e7]} 13. Nxe7+ {[%cal Gg8h8]} 13... Kh8 {[%cal Ge7c8]} 14. Nxc8
+{[%cal Ga8c8,Gf8e8,Ge8c8]} 14... Raxc8 {[%cal Ge1g1,Gh1f1]} 15. O-O
+{[%cal Gd7d5,Gf8e8]} 15... d5 {[%cal Gf1e1,Gb3d5]} (15... Rfe8
+{[%cal Ge3f2,Gd1d2]} 16. Bf2 {[%cal Gd7d5]} 16... d5 {[%cal Gb3d5]} 17. Bxd5
+{The idea is to fork knight and queen after the sacrifice. In this situation it is advised to accept the sacrifice, since Bxc5 won't come with tempo on the rook anymore. [%csl Be8,Rf8] [%cal Gc6d5,Bb2b4,Bf2c5,Rc5f8]}
+17... cxd5 {[%cal Gb2b4]} 18. b4 {[%cal Ga5b5,Ga5a6]} 18... Qb5
+{[%cal Gf2c5,Gb4c5]} 19. bxc5 {[%cal Gb5c6,Yb5c4,Rg7c3,Bg7f8,Bf8c5]} 19... Bxc3
+{This is too greedy, only activates white's rook for an unimportant pawn. [%cal Ga1c1,Bc3f6,Bf6g7]}
+(19... Qc6 {[%cal Gf2d4,Ga1c1,Gf1e1]} 20. Rc1 {[%cal Gh8g8,Gg7f8,Bf8c5]} 20...
+Kg8
+{Preventive move to get out of the diagonal when the bishop goes to capture the c-pawn. [%cal Bg7f8,Bf8c5,Bf2d4,Bd4h8,Gd1d2,Gd2d3]}))
+16. Bxd5
+{The idea is to fork queen and knight after the sacrifice. Taking back with the pawn is not recommended, as white will probably win the pawn and the initiative. [%cal Bb2b4,Gc5a4,Yf8d8,Rc6d5]}
+16... Na4 {[%cal Ba5d5,Ba4b2,Gd5b3,Gb2b4]} (16... Rfd8 {[%cal Gb2b4]} 17. b4
+{[%cal Ga5a3,Ya5c7,Ya5b5]} 17... Qa3 {[%cal Ge3c5,Ba3c3,Gb4c5]} 18. Bxc5
+{[%cal Gd8d5]} 18... Rxd5 {[%cal Gd1e2,Gd1b3]}) (16... cxd5
+{[%cal Gb2b4,Be3c5,Rc5f8]} 17. b4 {[%cal Ga5a3,Ya5b5]} 17... Qa3
+{[%cal Ge3c5,Bc5f8]} 18. Bxc5 {[%cal Gf8d8,Gc8c5,Bc5f8]} 18... Rfd8
+{[%cal Gd1b3]} 19. Qb3 {[%cal Ga3b3,Ga3a6]}) 17. Bb3 {[%cal Ga4b2]} 17... Nxb2
+{[%cal Gd1c2,Gd1d2]} 18. Qc2 {[%cal Ga5c3]} 18... Qxc3 {[%cal Gc2c3]} 19. Qxc3
+{[%cal Gg7c3]} 19... Bxc3 {[%cal Ga1b1,Gb1c1,Bc3f6,Bf6g7]}) 13. Nxe7+
+{[%cal Gg8h8]} 13... Kh8 {[%cal Ge7c8,Bf8e8,Be8e1]} 14. Nxc8
+{[%cal Ga8c8,Gf8c8]} 14... Raxc8 {[%cal Ge1g1,Gh1f1,Bf8e8,Be3f2]}) (8. f4
+{Sometimes white is tempted to start a big attack, unfortunately this doesn't really work here if black knows the good response Nxe4! [%cal Gf6e4]}
+8... Nxe4 {[%cal Gc3e4,Yd4c6]} 9. Nxe4 {[%cal Gd7d5,Bd5e4,Bd5c4]} 9... d5
+{[%cal Bd5e4,Bd5c4,Gd4c6]} 10. Nxc6 {[%cal Gb7c6]} 10... bxc6
+{[%cal Gc4b3,Yc4e2]} 11. Bb3 {[%cal Gd5e4]} 11... dxe4
+{[%cal Ga1b1,Bg7b2,Gd1d8,Gc2c3]}) (8. Qd2 {[%cal Gf6g4,Yf6e4]} 8... Ng4
+{[%cal Bg4e3,Gd4e2,Gd4c6]} (8... Nxe4 {[%cal Gc3e4,Bd7d5,Bd5e4,Yc4f7,Bd5c4]} 9.
+Nxe4 {[%cal Gd7d5]} (9. Bxf7+ {[%cal Gf8f7]} 9... Rxf7 {[%cal Gc3e4]} 10. Nxe4
+{[%cal Gd8b6,Gb6a5]} 10... Qb6 {[%cal Bb6b2,Bb6c6,Ge1c1,Ga1d1]}) 9... d5) 9.
+Nde2 {[%cal Gg4e3,Gc6a5]} (9. Nxc6 {[%cal Gd7c6,Yb7c6]} 9... dxc6 {[%cal Gd2d8]}
+10. Qxd8 {[%cal Gf8d8]} 10... Rxd8 {[%cal Ge3f4,Gf4g5]} 11. Bf4 {[%cal Gg4e5]}
+11... Ne5 {[%cal Gc4b3,Gc4e2]}) 9... Nxe3 {[%cal Gd2e3]} 10. Qxe3
+{[%cal Ga7a6,Gd7d6,Ga8b8]} 10... d6 {[%cal Ge1g1,Gh1f1,Ga1d1,Gf2f4]}) 8... a5
+{White can now play it safe and castle kingside (thereby relinquishing the idea of an Yugoslav Attack) or play f3 and go for it. [%cal Ge1g1,Gh1f1,Gf2f3,Ya2a3,Ga2a4]}
+(8... d6 {[%cal Gf2f3,Yh2h3,Yd1d2]} 9. f3
+{[%cal Yc6a5,Yc6d4,Gc6e5,Yd8a5,Gc8d7,Ba5b3]} 9... Bd7 (9... Na5
+{[%cal Ba5b3,Gd1d2,Ye1g1,Yh1f1,Yh2h4]} 10. Qd2
+{[%cal Gc8d7,Ga8b8,Ga5b3,Ya7a6,Yf6d7]} 10... Bd7
+{[%cal Ga1d1,Ge1c1,Ye1g1,Yh1f1,Yh2h4,Yg2g4,Ye3h6]} 11. O-O-O (11. h4
+{[%cal Gh7h5,Ya8c8,Ga5b3,Yd8c7]} 11... Nxb3 {[%cal Ga2b3,Yc2b3,Yd4b3]} 12. axb3
+{[%cal Gh7h5]} 12... h5 {[%cal Ge3h6,Ge1g1,Gh1f1,Ye1c1,Ya1d1]} 13. Bh6
+{[%cal Gd8b6,Gg8h7,Ya7a6]} 13... Qb6 {[%cal Bd2d4,Bd2h6,Gh6e3,Bb6d4,Gh6g7]} 14.
+Bxg7 {[%cal Gg8g7]} (14. Be3 {[%cal Gb6c7,Gc7d8]}) 14... Kxg7
+{Carton, Patrick - Baudot, Denis, 1/2-1/2, EU-chT (Men) 09th, 1989, https://lichess.org/dA0ro3DR [%cal Ge1c1,Ga1d1,Gd4e2]})))
+(8... Qa5) (8... Ng4 {[%csl Bg4,Bd4] [%cal Gd1g4]} 9. Qxg4 {[%cal Gc6d4]} 9...
+Nxd4 {[%cal Gg4d1,Gg4g5,Yg4h4]} 10. Qd1 {[%cal Yd4c6,Yd4e6,Gd4b3]} 10... Nxb3
+{[%cal Ga2b3,Yc2b3]} 11. axb3 {[%cal Gb7b6,Ga7a6,Ga6a5,Gd7d6]}) 9. f3 (9. O-O
+{[%cal Ga5a4,Yd7d6,Yc6d4,Yf6g4]} 9... a4 {[%csl Ba4,Be4] [%cal Gc3a4,Yd4c6]} (9...
+d6 {[%cal Gf2f3,Gd4b5]} 10. Ndb5 {[%cal Gb7b6,Ga5a4,Gf6g4]}) 10. Nxa4
+{[%cal Gf6e4]} 10... Nxe4 {[%cal Gd4b5,Yc2c4,Yd4c6]} 11. Nb5
+{[%cal Ga8a6,Be3b6,Bb5c7,Yd7d6,Yd6d5]} 11... Ra6
+{[%csl Bb6] [%cal Re3b6,Ba6b6,Gc2c4,Gd1e2]} (11... d6 {[%cal Gd1e2,Ge3b6]} 12.
+Qe2 {[%cal Ga8a6,Ga6a4]} 12... Ra6 {[%cal Gc2c4]} (12... Rxa4 {[%cal Gb3a4]} 13.
+Bxa4 {[%cal Gg7b2,Gd8a5]} 13... Qa5 {[%cal Ga4b3,Yb2b3]} (13... Bxb2
+{[%cal Ga1b1,Gb1d1]} 14. Rab1 {[%cal Gb2g7,Ye4c3]} 14... Bg7
+{[%cal Ga4b3,Gf1d1]}) 14. Bb3 {[%cal Gg7b2]} (14. b3 {[%cal Gg7a1]} 14... Bxa1
+{[%cal Gf1a1]} 15. Rxa1 {[%cal Ge4c5]} 15... Nc5 {[%cal Bc5a4,Ge3c5,Ye3d2]} 16.
+Bxc5 {[%cal Gd6c5]} 16... dxc5 {[%cal Ga1d1,Gc2c3]} 17. Rd1 {[%cal Gf8d8,Gc8e6]})
+14... Bxb2 {[%cal Ga1b1,Gb1d1,Bb2g7]}))) (9. a4) (9. a3 {[%cal Gf6g4,Ya5a4]}
+9... Ng4 {[%cal Gd4c6,Gd1g4]}) 9... d5 {[%cal Gb3d5,Ge4d5]} 10. exd5
+{Best move according to the engine, more often white takes with bishop.} 10...
+Nb4 {[%cal Rb3d5,Rc3d5,Gd4e2,Bf6d5,Bb4d5,Yd5d6,Bd8d5]} 11. Nde2
+{[%cal Ga5a4,Bf6d5,Bd8d5,Bb4d5,Bb3d5,Bc3d5,Bd1d5,Ye7e6]} 11... a4
+{D [%csl Bd5,Ba4] [%cal Gc3a4]} 12. Nxa4 {[%cal Gf6d5,Gb4d5]} 12... Nfxd5
+{Better to take with the knight from f6, opening up the diagonal and still keeping an eye on c3, just in case. [%cal Bg7b2,Bb4c2,Ge3f2,Ye3d4,Ye3d2,Bd5e3]}
+13. Bf2 {[%cal Gc8f5,Gb7b5]} 13... b5 {[%cal Ga4c3,Ga4b6]} (13... Bf5
+{[%csl Bc2] [%cal Ga2a3,Ge1g1,Gh1f1]}) 14. Nb6 Nxb6 15. Qxd8 Rxd8 16. Bxb6
+{[%cal Gd8d7,Gd8e8]} 16... Re8
+{Engine suggested move, Rd7 has the advantage that it doesn't allow white to castle queenside.}
+17. O-O-O Nxa2+ {Winning the pawn back.} 18. Kb1
+{Not wanting to exchange the bishop for a knight, the king moves.} 18... Nb4 19.
+Bc5 Nc6 {[%cal Gh1e1,Ge2c3]} 20. Nc3 {[%cal Gc3b5]} 20... Bxc3 21. bxc3 Na5 22.
+Rhe1 {[%cal Bc5e7,Be1e7,Ge7e6,Ga5b3]} 22... e6 {[%cal Gb1b2,Gb3a2,Gc5b6]} 23.
+Kb2 Nc4+ 24. Bxc4 bxc4
+{Almost at the endgame, and black's light-squared bishop is still not developed xD})
+(4. c3
+{Sometimes seen: A kind of Smith-Morra-Gambit in the HAD. See Chapter 4 for lines in this variation. [%cal Gd4c3,Gf8g7,Yd4d3,Yd7d5] This is the starting position for this chapter. It resembles the Smith-Morra-Gambit and has the same ideas: Quick development and possibly attack, at the cost of a pawn. Far less common than 4. Nxd4 or 4. Qxd4. The main continuation is ignoring the gambit and developing normally, since these lines usually transpose into lines of 3. c3 Variation. Alternatively accepting with dxc3 is playable, as well as declining with d3 or to play d5.}
+4... dxc3
+{Accepting the gambitted pawn. The best move according to the engine, but can lead to very sharp lines. Especially the kingside knight might become trapped and black should be ready to give a pawn back to decrease white's pressure in some variations. [%cal Gb1c3,Yf1c4]}
+(4... Bg7
+{This is the main move in the position, ignoring the gambitted pawn. These lines usually transpose into the lines of the 3. c3 Variation [%cal Yf1c4,Gc3d4]}
+5. cxd4 {[%cal Gg8f6,Gd7d5]} (5. Bc4
+{This line gives black another turn to go for the gambit. [%cal Gd4c3,Gd4d3,Ge7e6]})
+5... d5 {[%cal Ge4e5,Ye4d5,Yf1b5]} 6. e5 {[%cal Gc8g4,Gb8c6,Gg8h6,Ga7a6]} (6.
+exd5) (6. Bb5+ {[%cal Yb8d7,Gc8d7]} 6... Bd7 {[%cal Gb5d7,Yb5d3]} 7. Bxd7+
+{[%cal Gd8d7,Yb8d7]} 7... Qxd7 {[%cal Yf3e5,Ye4d5,Ge4e5]} 8. e5
+{[%cal Ge7e6,Yb8a6,Gb8c6,Yh7h5]} (8. exd5 $6
+{The pawn is lost, black can simply develop with Nf6, castles and take back later and white will have an isolated queen's pawn to protect. [%cal Gg8f6,Bf6d5,Yd7d5]}
+8... Nf6 $10 {[%cal Gb1c3,Ge1g1,Gh1f1,Yf3e5]}) (8. Ne5
+{Best move according to the engine is simply to give up the dragon bishop and chop the knight. [%cal Gg7e5,Yd7d8,Yd7e6]}
+8... Bxe5 {[%cal Gd4e5]} 9. dxe5 {[%cal Gd5e4]} 9... dxe4
+{[%cal Ge1g1,Gh1f1,Yd1e2]} 10. O-O {[%cal Gd7d1]} 10... Qxd1 {[%cal Gf1d1]} 11.
+Rxd1 {[%cal Gb8c6,Gb8d7,Yf7f5]} 11... Nc6 {[%cal Gb1c3,Bc3e4,Bc6e5,Gc1f4]} 12.
+Nc3 {[%cal Gc6e5,Yf7f5]} (12. Bf4 {[%cal Gf7f6,Gf6f5,Be5f6]} 12... f5
+{[%cal Ge5f6,Yb1a3,Gb1c3]} (12... f6 {[%cal Ge5f6]} 13. exf6
+{[%cal Gg8f6,Ye7e5]} 13... Nxf6 {[%cal Gb1c3,Yf4h6,Yb1d2]} 14. Nc3
+{Already so far in the middlegame, black is better to castle unconventionally with Kf7, thinking already about active king for the endgame. [%cal Ge8f7,Ye8g8,Yh8f8,Gh7h6]})
+13. Nc3 {[%cal Ga8c8,Gc8d8,Gh7h6]} (13. exf6
+{Transposes into the line with 12. ...f6. [%cal Gg8f6,Ye7e5]}) 13... h6
+{[%cal Bg6g5,Ga1c1,Be8f7,Gh2h4,Yc3b5]}) 12... Nxe5 {[%cal Gc3e4]} 13. Nxe4
+{[%cal Gg8f6,Ga8d8,Gh7h5]}) 8... Nc6 (8... e6 {[%cal Gb1c3,Ge1g1,Gh1f1]} 9. Nc3
+(9. O-O {[%cal Gb8c6,Yh7h6,Gg8e7]} 9... Ne7 {[%cal Gb1c3,Gc1g5,Yh2h3,Yf1e1]} 10.
+Bg5 {[%cal Gb8c6,Yh7h6,Ye8g8,Yh8f8]} 10... Nbc6 {[%cal Gb1c3,Yh2h3,Gd1d3]} 11.
+Qd3 {[%cal Gh7h6,Ge8g8,Gh8f8]} 11... h6 {[%cal Gg5d2,Yg5e7,Rg5h4]} 12. Bd2 $10
+{[%cal Ge7f5,Ge8g8,Gh8f8]} (12. Bxe7 {[%cal Gc6e7,Gd7e7]} 12... Nxe7 $10
+{[%cal Gb1c3,Ba7a6]}) (12. Bh4 $2 {[%cal Ge7f5,Gg6g5]} 12... Nf5
+{[%cal Gh4g3,Yh2h3,Gb1c3,Bg6g5]} 13. Nc3 {[%cal Gg6g5,Gc6d4]} 13... Ncxd4
+{[%csl Bd4,Bh4] [%cal Gf3d4]} (13... g5 {[%cal Gh4g3]} 14. Bg3
+{[%cal Gd7d8,Gg5g4]} 14... Qd8 {[%csl Bd4] [%cal Bg5g4,Gc3e2,Yh2h3]} 15. Ne2 $17
+{[%cal Bh6h5,Bg5g4,Be8g8,Bh8f8]}) 14. Nxd4 {[%cal Gf5h4]} 14... Nxh4 $17
+{[%cal Gf2f4,Gd3g3,Ga1e1]})))) 6... Bg4 (6... Nc6) (6... Nh6) (6... a6)) (4...
+d3 {Similar to the Push Variation in the Smith-Morra-Gambit [%cal Gf1d3,Yb1a3]}
+5. Bxd3 {[%cal Gf8g7,Yd7d6,Yb8c6]} 5... Bg7 {[%cal Gc1f4,Gb1a3,Ge1g1,Gh1f1]} 6.
+O-O {[%cal Gb8c6,Gd7d6]} (6. Bf4
+{Waldschmidt, Georg - Hausrath, Daniel, 0-1, NRW-ch, 2007, https://lichess.org/3Ogteivl})
+(6. Na3 $146 {[%cal Gb8c6,Gd7d6]} 6... Nc6 {[%cal Ge1g1,Gh1f1,Gd1e2]}) 6... d6 (6...
+Nc6)) (4... d5 {[%cal Gd1a4,Ye4d5,Yd1d4]} 5. Qa4+ {[%cal Gb8c6,Yc8d7]} 5... Nc6
+{[%cal Gf3d4,Gf1b5,Ye4d5]} 6. Bb5 {[%cal Gd5e4,Yg8f6]} 6... dxe4 {[%cal Gf3d4]}
+7. Nxd4 {[%cal Gc8d7,Gg8f6]} 7... Bd7 {[%cal Gd4c6]} (7... Nf6
+{[%cal Gd4c6,Gc1e3]} 8. Nxc6 {[%cal Gb7c6]} 8... bxc6 {[%cal Gb5c6]} 9. Bxc6+
+{[%cal Gc8d7]} 9... Bd7 {[%cal Rc6a8,Bd7a4,Yb1d2,Gc1e3,Ye1g1,Yh1f1]} 10. Be3
+{[%cal Ga8c8,Gd8c8,Gd8c7,Gf8g7]} 10... Qc7 {[%cal Gc6d7,Yc6b5,Bc7c6]} 11. Bxd7+
+{[%cal Gc7d7,Yf6d7]} 11... Qxd7 {[%cal Ga4d7,Ya4d4,Ya4c2]} 12. Qxd7+
+{[%cal Gf6d7]} 12... Nxd7 {[%cal Gb1d2,Gb1a3]} 13. Nd2 {[%cal Gf7f5,Ge7e5]}
+13... f5 {[%cal Ge1c1,Ga1d1,Gf2f3]})) 5. Nxc3 {[%cal Gb8c6,Gf8g7]} (5. Bc4
+{Offering another pawn like in the danish gambit. [%cal Gc3b2,Gf8g7,Gb8c6,Gc3c2]}
+5... Nc6 (5... Bg7 {[%cal Yd1c2,Yc2b3,Gb1c3]} 6. Nxc3 (6. Qc2 $6 {[%cal Gc3b2]}
+6... cxb2 {[%cal Gc1b2]} 7. Bxb2 {[%cal Gg8f6]} 7... Nf6
+{[%cal Ge4e5,Ye1g1,Yh1f1,Gb1c3]} 8. e5 {[%cal Gf6h5]} (8. Nc3) 8... Nh5
+{[%cal Ge1g1,Gh1f1,Gb1c3]} 9. O-O {[%cal Ge8g8,Gh8f8,Yb8c6]} 9... O-O)) (5...
+cxb2
+{Accepting the second gambitted pawn, leading to Danish Gambit style structures, where white gets a lot of initiative for the 2 pawns. [%cal Gc1b2]}
+6. Bxb2 {[%cal Gg8f6]} 6... Nf6 {[%cal Gf3g5,Ge1g1,Gh1f1,Ge4e5]} 7. O-O
+{[%cal Gf8g7]} (7. Ng5 {[%csl Bf7] [%cal Ge7e6,Gd7d5,Gd8a5]} 7... d5
+{[%cal Gc4d5,Re4d5]} (7... Qa5+ {[%cal Ba5e1,Ba5g5,Bd1d2,Bd2g5]} 8. Qd2 $7
+{[%cal Ga5d2]} 8... Qxd2+ {[%cal Gb1d2]} 9. Nxd2
+{[%csl Bf7] [%cal Gf8g7,Yd7d5,Re7e6,Be7f6]} 9... Bg7 {[%cal Gg5f7,Yc4f7]} (9...
+d5 {Crazy line. [%cal Gc4d5,Ye4d5]} 10. Bxd5 {[%cal Gf6d5]} 10... Nxd5
+{[%cal Ye4d5,Gb2h8]} 11. Bxh8
+{With correct play, the bishop can be trapped for the price of a pawn or two. [%csl Bh8] [%cal Gd5b4,Yd5f4,Bb4c2]}
+11... Nb4 {[%csl Bc2] [%cal Bb4c2,Ge1g1,Gh1f1]} 12. O-O {[%cal Gf7f6,Yb8c6]}
+12... f6 {[%cal Gg5h7]} 13. Nxh7 {[%cal Gb8c6,Yf8h6]} 13... N8c6
+{[%cal Gf2f4,Yf1d1,Ya2a3,Gd2f3,Be8f7,Bf7g8,Bg8h7,Bg8h8]}) (9... e6 $4
+{[%cal Gb2f6]} 10. Bxf6 $18) 10. Nxf7 {[%cal Gb7b5,Ye8g8,Yh8f8,Yd7d5]} 10... b5
+{[%cal Gc4b3]} 11. Bb3 {[%cal Ye8g8,Gh8f8]} 11... Rf8 {[%cal Gf7g5]} 12. Ng5
+{[%cal Gg7h6,Yh7h6]} 12... Bh6 {[%csl Bg5,Bd2] [%cal Bh6d2,Gb2f6,Gh2h4]} 13.
+Bxf6 {[%cal Gf8f6,Re7f6]} (13. h4 {[%cal Gb8a6,Gc8b7,Gb8c6]}) 13... Rxf6
+{[%cal Gg5h7]} 14. Nxh7 {[%cal Yh6d2,Gf6d6,Gd6b6]} 14... Bxd2+
+{The engine thinks this line is inferior to Rb6 or Rd6 (equal position), but it's a very human line with clear initiative. [%cal Ge1d2]}
+(14... Rb6
+{Engine prefers this, advantage for humans not so clear. [%cal Gd2f3,Gh2h4]} 15.
+Nf3 {[%csl Bf3,Bg5] [%cal Gb8a6,Gb8c6,Gc8b7,Bh7g5]} 15... Nc6
+{[%cal Gh7g5,Ge1g1,Gh1f1]} 16. Nhg5 {[%cal Gc6d8,Ye7e6]}) 15. Kxd2
+{[%cal Gf6f2]} 15... Rxf2+ {[%cal Gd2e3]} 16. Ke3 {[%cal Gf2g2,Yf2b2]} 16...
+Rxg2 $10 {[%cal Ga1g1,Gh2h4,Bg2g1,Be7e6]}) 8. Bxd5 {[%cal Ge7e6,Yf6d5]} (8. exd5
+$6
+{With this move white gives black chance to develop the bishop, castle and avoid any attack white had planned. [%csl Rf7] [%cal Gf8g7,Gg7h6,Rc4f7]})
+8... e6 {[%cal Gd5e6,Yd5b7]} 9. Bxe6 {[%cal Gf8b4,Yd8d1,Rf7e6]} 9... Bb4+
+{[%cal Ge1e2]} (9... fxe6 $4 {[%cal Gd1d8]} 10. Qxd8+ {[%cal Ge8d8]} 10... Kxd8
+{[%cal Gb2f6]} 11. Bxf6+ {[%cal Gf8e7]} 11... Be7 {[%cal Gg5e6,Yf6h8]} 12. Nxe6+
+{[%cal Bf6h8,Gc8e6]} (12. Bxh8 {[%cal Ge7g5]} 12... Bxg5) 12... Bxe6
+{[%cal Gf6h8]} 13. Bxh8 $18 {[%cal Yd8c7,Yd8e8,Ye7c5,Ye6c4,Gb8c6]}) 10. Ke2
+{[%cal Gd8d1]} 10... Qxd1+ {[%cal Gh1d1]} 11. Rxd1 {[%cal Gf7e6,Yc8e6]} 11...
+fxe6 {[%cal Gb2f6]} 12. Bxf6 {[%cal Ge8g8,Gh8f8,Bg5h7,Bf6h8]} 12... O-O
+{[%cal Rg5h7,Rf6h8,Ge4e5]} 13. e5 {[%cal Gb8d7,Gc8d7]}) (7. e5 {[%cal Gf6h5]}
+7... Nh5 {[%cal Ge5e6,Yg2g4,Yf3g5,Yd1c1]} 8. e6 {[%cal Yf8g7,Gf7f6]} 8... f6
+{[%cal Ge6d7]} 9. exd7+ {[%cal Gb8d7,Gd8d7,Gc8d7]} 9... Nxd7
+{[%cal Ge1g1,Gh1f1,Gb1c3,Gd1b3,Yb3a4]}) 7... Bg7 {[%cal Ge4e5]} 8. e5
+{[%cal Gf6h5,Yf6g4]} 8... Nh5)) 5... Nc6 {[%cal Gf1c4,Ge4e5,Yh2h4,Yc4b5]} (5...
+Bg7 {[%cal Ge4e5,Gf1c4,Gc1f4]} 6. Bc4 {[%cal Gb8c6]} 6... Nc6 {[%cal Ge4e5]} 7.
+e5 $1
+{This is one of the tricky moves of this variations. This just looks like another free pawn, but black better not take here! [%cal Gd7d6,Gg8h6,Rg7e5,Rc6e5]}
+7... Nh6 {[%cal Ge1g1,Gh1f1,Gc1f4]} (7... d6 {[%cal Ge5d6,Gd1b3]}) (7... Nxe5 $2
+{[%cal Gf3e5]} 8. Nxe5 {[%cal Gg7e5]} 8... Bxe5 {[%cal Gc4f7]} 9. Bxf7+ $1
+{[%cal Ge8f7]} 9... Kxf7 {[%cal Gd1d5]} 10. Qd5+ {[%cal Bd5f7,Bd5e5,Gf7g7]}
+10... Kg7 {[%cal Gd5e5]} 11. Qxe5+ {[%cal Gg8f6]} 11... Nf6 $16) (7... Bxe5 $2
+{[%cal Gc4f7]} 8. Bxf7+ $1 {[%cal Ge8f7]} 8... Kxf7
+{[%cal Gd1d5,Gf3e5,Bd5e5,Bd5f7]} 9. Nxe5+ {[%cal Gc6e5]} 9... Nxe5
+{[%cal Gd1d5]} 10. Qd5+ {[%cal Bd5f7,Bd5e5,Gf7g7]} 10... Kg7 {[%cal Gd5e5]} 11.
+Qxe5+ {[%cal Gg8f6]} 11... Nf6 $16) 8. O-O {[%cal Gh8f8,Ge8g8,Ye7e6]} 8... O-O
+{[%cal Gf1e1,Gc1f4]} (8... e6 $5 $146
+{Engine suggested, looks a bit scetchy with the dark squared holes around the king. [%cal Gc1g5,Gc3e4]}
+9. Bg5 {[%cal Gd8b6]} 9... Qb6 {[%cal Gc3e4]} 10. Ne4
+{[%cal Be4f6,Be4d6,Ge8g8,Gh8f8]} 10... O-O {[%cal Ge4f6]} 11. Nf6+ $13
+{The engine calls this almos equal, practically that squeeze doesn't look comfortable for black [%cal Gg7f6,Gg8h8]}))
+6. Bc4
+{[%cal Yg8f6,Gf8g7,Re7e6] No fear! Just develop according to plan, no need to risk weakening the dark squares with e6. White might have some tricks, but with correct play they can be fended off.}
+(6. e5
+{Zelic, Mladen - Cebalo, Miso, 1-0, Makarska, 1995, https://lichess.org/1hHP5gPt [%cal Gf8g7,Yd8a5]}
+6... Bg7 {[%cal Gf1c4,Gc1f4]} 7. Bc4 (7. Bf4
+{[%cal Gf7f6,Gg8h6,Bh6g4,Bg4e5,Bc6e5,Bg7e5] In this aggressive setup blacks best bet is to immediately challenge the pawn with f6.}
+7... Nh6 {[%cal Gf1c4,Gc4b5,Gd1d2,Bh6g4,Bg4e5]} (7... f6 {[%cal Ge5f6,Re5e6]} 8.
+exf6 {[%cal Gg8f6]} (8. e6 {[%cal Gd7e6]} 8... dxe6
+{[%csl Bh7,Bg6,Bf6,Be6,Be7] [%cal Gd1d8,Gd1b3]}) 8... Nxf6 {[%cal Gf1c4]} 9. Bc4
+{[%cal Re8g8,Rh8f8,Bc4g8,Gd7d5,Ga7a6]} 9... a6 (9... d5
+{This move seems crazy since white has more defenders thatn black has attackers, but works because the queen can be cut off with Nd4 later. [%csl Bd1,Bd4] [%cal Gc3d5,Bc6d4]}
+10. Nxd5 {[%cal Gf6d5]} 10... Nxd5 {[%cal Gd1d5,Gc4d5]} 11. Qxd5 {[%cal Gd8d5]}
+(11. Bxd5 {[%cal Gc6d4]} 11... Nd4 {[%cal Rd1d5,Bd8d5,Gd5e4,Bg7d4,Yd5b3]} 12.
+Be4 {[%cal Ge8g8,Gh8f8]} 12... O-O {[%cal Gf4e3]}) 11... Qxd5 {[%cal Gc4d5]} 12.
+Bxd5 {[%cal Gh8f8,Gc6b4]})))) (6. h4) (6. Bb5 {[%cal Gf8g7,Gd7d6,Yd8a5,Ya7a6]}
+6... Bg7 {[%cal Ge1g1,Gh1f1,Gh2h3]} 7. O-O {[%cal Gd7d6,Gg8f6]} 7... d6
+{[%cal Ge4e5,Yf1e1,Yd1e2]} (7... Nf6 {[%cal Ge4e5,Yd1a4]} 8. e5 {[%cal Gf6g4]}
+8... Ng4 {[%cal Bg4e5,Bc6e5,Bg7e5,Gb5c6,Yf1e1]} 9. Bxc6
+{[%cal Bg4e5,Bg7e5,Gd7c6,Yb7c6]} 9... dxc6 {[%cal Gd1d8,Gd1e2]} 10. Qxd8+
+{[%cal Ge8d8]} (10. Qe2 {[%cal Gh7h5,Yd8a5]} 10... h5
+{[%cal Bg4h6,Bg7h6,Bh8h6,Gh2h3,Gf1d1]}) 10... Kxd8 {[%cal Gf1e1,Gc1f4]}) 8. e5
+{[%cal Gd6e5,Yg8h6,Ya7a6]} 8... dxe5 {[%cal Gd1d8,Yd1e2]} 9. Qxd8+
+{[%cal Ge8d8]} 9... Kxd8 {[%cal Gf1d1]} 10. Rd1+ {[%cal Yd8c7,Yc6d4,Gc8d7]}
+10... Bd7 $10 {[%cal Gc1e3,Gb5c4]}) 6... Bg7 {[%cal Ge4e5,Yc1f4]} 7. e5
+{This pawn is not free! [%cal Gg8h6,Yd8a5,Rc6e5,Rg7e5,Ye7e6,Gd7d6,Gc6e5] And so on as shown in the main line...}
+7... Nh6 {[%cal Ge1g1,Gh1f1,Gc1f4]} (7... Bxe5 $2 {[%cal Gc4f7]} 8. Bxf7+
+{[%cal Ge8f7]} 8... Kxf7 {[%cal Gf3e5,Yd1d5]} 9. Nxe5+ {[%cal Yc6e5,Gf7g7]} 9...
+Kg7 {[%cal Ge5c6]} (9... Nxe5 {[%cal Gd1d5,Bd5f7,Bd5e5]} 10. Qd5+
+{[%cal Gf7g7,Rf7f6,Rf7f8]} 10... Kg7 {[%cal Gd5e5]} 11. Qxe5+ {[%cal Gg8f6]}
+11... Nf6 $14 {[%cal Ge1g1,Gh1f1]} 12. Qe2) 10. Nxc6 {[%cal Gb7c6]} 10... bxc6
+{[%cal Gd1d4]} 11. Qd4+ {[%cal Gg8f6]} 11... Nf6 $14
+{Again: Engine sees the position as almost equal, but white will have the easier game here. [%cal Ge1g1,Gh1f1]})
+(7... Nxe5 $2 {[%cal Gf3e5]} 8. Nxe5 {[%csl Bf7] [%cal Gg7e5,Bc4f7,Be5f7]} 8...
+Bxe5 {[%cal Gc4f7]} 9. Bxf7+ $1 {[%cal Ge8f7]} 9... Kxf7 {[%cal Gd1d5]} 10. Qd5+
+{[%cal Gf7g7]} 10... Kg7 {[%cal Gd5e5]} 11. Qxe5+ {[%cal Gg8f6]} 11... Nf6 $14
+{Even though the engine evaluates the position as almost equal, white will have the easier time and safer king. [%cal Ge1g1,Gh1f1,Ye5e3,Ye5g3]})
+(7... e6 $5
+{Computer thinks this is a playable alternative, but it leads to even more sharp lines. Play at your own risk! [%cal Gc3b5,Yd1e2,Bb5d6,Yc1f4]}
+8. Nb5 {[%cal Gg8e7,Yc6e5,Bb5d6]} 8... Nge7
+{Best according to computer [%cal Gb5d6]} 9. Nd6+ {[%cal Ge8f8]} 9... Kf8 $7
+{[%cal Gc1f4,Ye1g1,Yh1f1]} 10. Bf4 {[%cal Gd8a5,Yh7h6,Ye7f5]} 10... Qa5+
+{[%cal Gf4d2,Ye1f1,Ye1e2]} 11. Bd2 {[%cal Ga5c7]} 11... Qc7
+{[%cal Gd2c3,Gd2f4,Yd6b5]} 12. Bc3 {[%cal Ge7f5,Ya7a6,Yh7h5]} 12... Nf5 $14
+{And black is relatively save. If you plan on playing this line better study the continuations beforehand. [%cal Yd6f5,Ge1g1,Gh1f1,Yd6b5,Ya1c1]})
+8. O-O {[%cal Ge8g8,Gh8f8,Ya7a6,Yd7d6,Yh6g4]} (8. Bf4
+{[%cal Ge8g8,Gh8f8,Ye7e6,Gd7d6]} 8... O-O {[%cal Ge1g1,Gh1f1]} (8... d6
+{[%cal Ge5d6,Yd1e2,Yf4h6]} 9. exd6 {[%cal Ge8g8,Gh8f8,Gh6f5]} 9... Nf5
+{[%cal Gc3e4,Ge1g1,Gh1f1]} 10. Ne4 {[%cal Ge8g8,Gh8f8,Yh7h6]} 10... O-O
+{[%cal Ge1g1,Gh1f1]} 11. O-O {[%cal Ge7d6,Yh7h6]} 11... exd6
+{[%cal Gf1e1,Ga1c1]}) 9. O-O {[%cal Gh6f5]} 9... Nf5 {[%cal Gg2g4,Yc3e4]} 10. g4
+{[%cal Gd7d6,Yf5h6]} 10... d6 $1
+{The engine seems to evaluate the worth of the pawn and the weakened king's defence worth the knight, gives almost equal position to this move d6! [%cal Gg4f5]}
+(10... Nh6 {[%cal Gh2h3]} 11. h3 {[%cal Gg8h8,Yd7d6,Gh6g4,Bc8g4]}) 11. gxf5
+{[%cal Gd6e5]} 11... dxe5 {[%cal Gf4e3,Yf4g5,Gf4g3,Gd1d8,Bc8f5]} 12. Be3
+{[%cal Gc8f5,Yg6f5]} 12... Bxf5 {[%cal Gd1d8,Gc4d5]}) 8... O-O
+{Situation is quite equal, with both sides trying to develop and fight for the center. Black will stand better, it he can capture the (overextended?) pawn on e5, but white has ways to keep it defende. [%csl Be5] [%cal Gf1e1,Gc1f4,Gh2h3,Bh6g4,Bg4e5,Be1e5]}
+9. Bf4 {[%cal Ge7e6,Gd7d6,Yd6d5]} (9. h3
+{Note: the e-pawn is indirectly defended due to the overworked bishop [%cal Gd7d6,Gc6a5,Ya7a6,Rc6e5,Bg7e5,Bg7h6,Bc1h6]}
+9... Na5 {[%cal Yc4d5,Gc4d3,Gd3e2]} (9... Nxe5 $4
+{This only looks good, and here's why: [%cal Gf3e5]} 10. Nxe5
+{[%csl Bg7,Bh6,Be5] [%cal Rg7e5,Yh6f5,Ye7e6,Ya7a6]} 10... Bxe5 $18
+{[%cal Gc1h6]}) (9... d6 {[%cal Ge5d6,Yc1h6,Yd1e2]} 10. exd6
+{[%cal Gd8d6,Yh6f5,Ye7d6]} 10... Qxd6 {[%cal Gd1d6]} 11. Qxd6 {[%cal Ge7d6]}
+11... exd6 {[%cal Gc1f4,Gf1e1,Gc3b5]}))) 4... Nf6
+{Blocking the rook. White has two main continuations here, more solid is probably Nc3, e5 immediately makes for the wilder ride. [%cal Rd4h8,Ge4e5,Yd4a4,Yf1b5,Gb1c3,Gf1b5]}
+5. e5 {[%cal Gb8c6,Bc6d4,Be5f6] [%csl Rf6]} (5. Nc3
+{See chapter 4. Qxd4 Variation for this line [%cal Gb8c6,Rf8g7,Rd8a5]} 5... Nc6
+{[%cal Gd4a4,Gd4d3]} (5... Qa5 {[%cal Gb2b4]} 6. b4 {[%cal Ga5d8]} 6... Qd8
+{[%cal Ge4e5]}) (5... Bg7 {[%cal Ge4e5,Gd4a4]} 6. e5 {[%cal Gb8c6]} 6... Nc6
+{[%cal Gd4a4,Yd4h4]} 7. Qa4 {[%cal Gf6g8]} 7... Ng8 {[%cal Gc1f4,Ya4e4]} 8. Bf4
+{[%cal Gf7f6,Rg8h6]} 8... f6 {[%cal Gf1b5,Ge5f6,Ye5e6,Yf4e3]} (8... Nh6
+{[%cal Gf1b5,Gf4g5,Gh2h3,Bg2g4,Be1c1,Ba1d1]} 9. Bg5 {[%cal Gh6g8]} (9. Bb5
+{[%cal Ga7a6,Ge8g8,Gh8f8]})) 9. exf6 {[%cal Gg8f6]} 9... Nxf6
+{[%cal Ge1c1,Ga1d1,Gf1c4,Gc4b5]}) 6. Qa4
+{In this position, with the white knight controlling d5 it's best to go d6, preparing Bd7 against white's plan of Bb5. [%cal Yd6d5,Yf8g7,Bc8d7,Bf1b5,Ba4d7,Gd7d6]}
+(6. Qd3 {[%cal Gf8g7,Gd7d6]} 6... Bg7 {[%cal Gf1e2,Gc3d5]} 7. Be2
+{[%cal Ge8g8,Gh8f8,Gd7d6]} (7. Nd5 {[%cal Gd7d6,Ge8g8,Gh8f8]}) 7... O-O
+{[%cal Ge1g1,Gh1f1,Yh2h3,Ya2a3]} 8. O-O {[%cal Gd7d6,Yb7b6]} 8... d6
+{[%cal Gh2h3,Yf1d1,Yc1f4,Ya2a3]}) 6... d6
+{Almost forced, to counter Bb5 and e5. [%cal Ge4e5,Gc3d5]} (6... d5
+{[%cal Ge4d5,Yf1b5]}) (6... Bg7 {[%cal Ge4e5]} 7. e5 {[%cal Gf6g8]} 7... Ng8
+{[%cal Gc1f4,Ga4e4]} 8. Bf4 {[%cal Gf7f6,Ge7e6]}) 7. e5 {[%cal Gd6e5,Gf6g4]} (7.
+Nd5 {[%cal Gf8g7]} 7... Bg7 {[%cal Gd5f6,Yc2c3]}) 7... dxe5 {[%cal Gf3e5]} (7...
+Ng4 8. exd6 Bg7 9. h3 (9. Bb5 {[%csl Rc6]} 9... Qxd6 {[%csl Gc6]} 10. O-O (10.
+Bf4 Qe6+ 11. Kf1 {And white lost castling rights.})) 9... Ne5 10. Nxe5 Bxe5 11.
+dxe7 Qxe7 {Threatening a discovered check with Bxc3. [%cal Ge5c3,Ge7e1]} 12. Be3
+Be6 13. Bc4 O-O) 8. Nxe5 {[%cal Gc8d7,Gd8d4,Gf8g7]} 8... Bd7
+{Most often played. Engine actually says Bg7 was best, which is never played in master games. [%cal Ge5d7,Ye5c6]}
+(8... Qd4 {Forcing white to go into the endgame. [%cal Ge5c4,Ge5c6,Ya4d4]} 9.
+Nxc6 {[%cal Gd4a4]} (9. Nc4 {[%cal Gd4d8,Gf8g7,Bc3b5]}) (9. Qxd4 {[%cal Gc6d4]}
+9... Nxd4 10. Bd3 Bf5 11. Nb5 {[%csl Rc7]} 11... Bxd3 {[%cal Gb5c7,Gb5d4]} 12.
+Nc7+ Kd8 13. Nxa8 Nxc2+ 14. Kd2 Bf5 15. Nxf7+ Kc8 16. Nxh8 Nxa1 17. Nf7 Bg7 18.
+Ke2 Nc2 19. Rd1 Nd7) 9... Qxa4 {[%cal Gc3a4]} 10. Nxa4 {[%cal Gb7c6]} 10... bxc6
+{[%cal Gb2b3,Gf1c4,Yc1b2]}) (8... Bg7 {[%cal Ge5c6]} 9. Nxc6 {[%cal Gb7c6]} 9...
+bxc6 {[%cal Ga4c6]} 10. Qxc6+ {[%cal Gc8d7]} 10... Bd7
+{[%cal Gc6c5,Gc6a6,Gc6f3]}) 9. Nxd7 {[%cal Gd8d7]} 9... Qxd7
+{[%cal Ba1d1,Yf1d3,Gc1e3]} 10. Be3 {[%cal Gf8g7,Gd7c8]} 10... Bg7
+{[%cal Ga1d1,Gf1e2]} 11. Rd1 {[%cal Gd7c8,Gd7g4,Gd7c7]} 11... Qc7
+{[%cal Gg2g3,Yc3b5,Gf1e2]} (11... Qc8 {[%cal Gf1e2,Gh2h3]} 12. Be2
+{[%cal Ga7a6,Ge8g8,Gh8f8]} 12... O-O {[%cal Ge1g1,Gh1f1,Gh2h3]} 13. O-O
+{[%cal Ga7a6,Ge7e6,Yf8d8]} 13... a6 {[%cal Bb7b5,Ga4b3,Gf1e1]} 14. Qb3
+{[%cal Ga8b8,Ge7e6]}) 12. g3 {[%cal Ge8g8,Gh8f8,Ga7a6]} (12. Nb5 {[%cal Gc7e5]}
+12... Qe5 {[%cal Gf1e2,Yb5c3]} 13. Be2 {[%cal Ge8g8,Gh8f8]} 13... O-O
+{[%cal Gb5c3]} 14. Nc3
+{Since best move for white is to move the knight back, the knight maneuver was a waste of tempi. [%cal Bc3b5,Bb5c3,Gf8d8,Ga8d8]})
+(12. Be2 {[%cal Ge8g8,Gh8f8]} 12... O-O {[%cal Ge1g1,Gh1f1,Ge2f3,Ga4b3,Gc3b5]}
+13. Bf3 {[%cal Ga7a6,Gc6e5]} 13... Ne5 {[%cal Gf3e2]}) 12... O-O {[%cal Gf1g2]}
+13. Bg2 {[%cal Ga7a6,Ga8c8]} 13... a6) (5. Bb5
+{[%cal Ga7a6,Gb8c6] Intending to stop Nc6.} 5... a6 {[%cal Gb5a4,Gb5e2,Ge4e5]} (5...
+Nc6 {[%cal Gd4a4,Gb5c6]} 6. Bxc6 bxc6 7. e5 {[%cal Gf6d5]} 7... Nd5
+{[%cal Ge1g1,Gh1f1,Yc2c4,Yb1c3,Ye5e6]} 8. O-O {[%cal Gf8g7,Yd5c7,Yc8b7,Yb7a6]} (8.
+c4
+{This is not really a threat, just forces blacks knight to find a better square. Defensive and solid on C7 or sharp with the threat of a royal fork on b4. [%cal Gd5c7,Gd5b4,Bb4c2,Bc7e6]}
+8... Nb4 {[%cal Bb4c2,Bc2d4,Bc2e1,Yd4d2,Gd4d1,Yb1a3]}) (8. e6
+{This move only looks dangerous, threatening the rook and to take a pawn with check. If black knows the correct move f6 here, he is better. If not it's advantage white. [%cal Bd4h8,Gf7f6,Rd5f6]}
+8... f6 {[%cal Ge6d7,Yc2c4,Ye1g1,Yh1f1]} (8... Nf6 {[%cal Ge6f7]} 9. exf7+
+{[%cal Ge8f7]} 9... Kxf7 {[%cal Yd4c4,Yb1c3,Ge1g1,Gh1f1,Yf3e5]}) 9. exd7+
+{[%cal Gc8d7,Gd8d7]} 9... Qxd7 {[%cal Ge1g1,Gh1f1,Bf8g7,Be8g8,Bh8f8]}) 8... Bg7
+{[%cal Gd4h4,Gf1d1,Yc2c4,Yb1c3]}) 6. Ba4 {[%cal Gb7b5]} (6. e5 axb5 7. exf6 Nc6
+8. fxe7 Qxe7+ 9. Qe3 b4 {Preventing the knight from comming to c3. [%csl Rc3]}
+10. c3 (10. O-O Qxe3 11. Bxe3 Bg7 {[%csl Rb2]} 12. c3 O-O
+{White cannot yet take on b4 because of the bishop then hitting b2.} 13. a3 d5
+14. Rd1 Be6)) 6... b5 {[%cal Ga4b3,Ye4e5]} 7. Bb3 {[%cal Gb8c6]} (7. e5 Nc6
+{[%cal Gd4h4,Gd4d1]}) 7... Nc6 {[%cal Gd4d3,Gd4e3]} 8. Qd3 {[%cal Gf8g7,Yc8b7]}
+8... Bg7 {[%cal Ge1g1,Gh1f1,Ga2a4]} 9. O-O (9. a4 {[%cal Gc8b7,Yd8a5]} 9... Bb7
+{[%cal Ge1g1,Gh1f1,Gb1c3,Ga4b5]} (9... Qa5+ {[%cal Gc1d2,Gb1d2]} 10. Bd2
+{[%cal Gb5b4]} 10... b4 {[%cal Gb1a3,Gc2c3]} 11. Na3
+{[%cal Rb4a3,Bd2a5,Gc6e5,Ga5c7]} 11... Ne5 {[%cal Gf3e5,Yd3e2]} 12. Nxe5
+{[%cal Ga5e5]} 12... Qxe5 {[%cal Bb4a3,Be5b2,Ga3c4,Gd2b4,Be5e4]} 13. Bxb4
+{[%cal Ge5e4]} (13. Nc4 {[%cal Ge5e4]} 13... Qxe4+ {[%cal Gd3e4,Yd3e3]} 14. Qxe4
+{[%cal Gf6e4]} 14... Nxe4 {[%cal Gd2b4,Yd2e3]} 15. Bxb4 {[%cal Ga8b8,Yd7d6]}
+15... Rb8 {[%cal Gb4a3,Gc2c3]}) 13... Qxe4+ {[%cal Gd3e4]} 14. Qxe4
+{[%cal Gf6e4]} 14... Nxe4 {[%cal Ga3c4,Gb3d5]} 15. Nc4 {[%cal Ga8b8,Yd7d6]} (15.
+Bd5 {[%cal Ga8b8]} 15... Rb8 {[%cal Bd5e4,Bb8b4,Gc2c3]} 16. c3 {[%cal Ge4f6]}
+16... Nf6 {[%cal Gd5f3,Yd5a2]}) 15... Rb8 {[%cal Gc2c3,Gb4a3]}) 10. axb5
+{[%cal Ga6b5]} 10... axb5 {[%cal Ga1a8]} 11. Rxa8 {[%cal Gd8a8,Yb7a8]} 11...
+Qxa8 {[%cal Ge1g1,Gh1f1,Yb1c3,Yd3b5]} 12. O-O {[%cal Gf6e4]} 12... Nxe4
+{[%cal Gd3e4]} 13. Qxe4 {[%cal Gc6d4]} 13... Nd4 {[%cal Ge4g4]} 14. Qg4
+{[%cal Gb7f3]} 14... Bxf3 {[%cal Gg2f3]} 15. gxf3 {[%cal Gd4f3]} 15... Nxf3+
+{[%cal Gg1h1]} 16. Kh1 {[%cal Gf3d2]} 16... Nd2+ {[%cal Gg4g2,Yh1g1]} 17. Qg2
+{[%cal Ga8g2]} 17... Qxg2+ {[%cal Gh1g2]} 18. Kxg2 {[%cal Gd2f1]} 18... Nxf1
+{[%cal Gg2f1]} 19. Kxf1
+{And engine thinks even though black is down a piece, the number and structure of the pawns give black the advantage. [%cal Ge7e6,Ge8g8,Gh8f8]}))
+5... Nc6 {[%cal Bc6d4,Gd4a4,Yd4f4,Rd4d1,Rf4h4,Bc6e5,Yd4c3] [%csl Rf6,Gd4]} 6.
+Qa4 {[%cal Gf6d5]} (6. Qf4 {[%cal Gf6h5,Gf6d5]} 6... Nd5 {[%cal Gf4e4,Gf4g3]} (6...
+Nh5 {[%cal Gf4e3,Ge3d2]} 7. Qd2 {[%cal Gd7d6,Gd6d5]} (7. Qe3
+{[%cal Rf8g7,Bg2g4,Gd7d6,Gd6d5]} 7... d6 {[%cal Rg2g4,Bc8g4,Bf8g7,Gb1c3,Ge5d6]}
+(7... d5 {[%cal Gf1b5,Ge5d6]} 8. Bb5 {[%cal Ga7a6,Gh5g7]} (8. exd6
+{This transposes to the lines with 7... d6 8. exd6. [%cal Gd8d6,Gc8f5]}) 8... a6
+{[%cal Gb5c6,Yb5a4]} 9. Bxc6+ {[%cal Gb7c6]} (9. Ba4 {[%cal Gh5g7,Gc8g4]}) 9...
+bxc6 {[%cal Ge1g1,Gh1f1,Gc2c4]}) 8. Nc3
+{Black has multiple good continuations now. Engine prefers pawn takes pawn, but also Nxe5 or Bg7 are good now. [%cal Gf8g7,Gc6e5,Gd6e5]}
+(8. exd6 {[%cal Gd8d6,Gc8f5]} 8... Bf5
+{Development is key! [%cal Gf1c4,Gb1c3,Yh2h3]} 9. Bc4 {[%cal Gd8d6]} (9. h3
+{[%cal Gd8d6,Yh5f6]} 9... Qxd6 {[%cal Gf1c4,Gb1a3,Rg2g4]} 10. Na3
+{[%csl Bc7,Bd6] [%cal Ba3b5]} (10. Bc4) (10. g4
+{While this looks winning at first glance, it is actually too slow, since black actually has mate threats going. [%cal Gf5c2,Bd6d1]}
+10... Bxc2 {[%cal Rg4h5,Bd6d1,Gc1d2,Gb1c3]})) 9... Qxd6
+{[%cal Ge1g1,Gh1f1,Gb1c3]} 10. O-O {[%cal Gf8g7,Yh5f6]} 10... Bg7
+{[%cal Gb1c3,Yh2h3]} 11. Nc3)) 7... d6 {[%cal Ge5d6,Gh2h3,Gb1c3]} (7... d5
+{Transposes after exd6. [%cal Ge5d6,Gb1c3]}) 8. exd6 {[%cal Gf8g7,Ge7d6,Gd8d6]}
+8... Bg7 {[%cal Gf1c4,Gb1c3]} 9. Bc4 {[%cal Ge8g8,Gh8f8,Gd8d6]}) 7. Qe4
+{[%cal Gd5b4,Gd5b6]} 7... Nb6 {[%cal Gb1c3,Gf1b5]} 8. Nc3
+{[%cal Gd7d6,Gd6d5,Gf8g7]} (8. Bb5 {[%cal Gd7d5,Ga7a6]}) 8... Bg7 {[%csl Re5]} (8...
+d5 {[%cal Ge5d6]} 9. exd6 {[%cal Gc8f5]} 9... Bf5 {[%cal Ge4e2,Ye4h4]} 10. Qe2
+{[%cal Gd8d6,Gf8g7]} 10... Qxd6 {[%cal Gc3b5]} (10... Bg7 {[%cal Gd6e7]} 11.
+dxe7 {[%cal Gd8e7]} 11... Qxe7 {[%cal Ge2e7,Yc3b5]} 12. Qxe7+ {[%cal Gc6e7]}
+12... Nxe7 {[%cal Gf1b5,Gc3b5,Gc1e3]}) 11. Nb5 {[%cal Gd6b8,Gd6d7]} 11... Qb8
+{[%cal Gb5d4]} 12. Nbd4 {[%cal Gf5d7]} 12... Bd7 {[%cal Gc1g5,Yd4c6]} 13. Bg5
+{[%cal Gb6d5]} 13... Nd5 {[%csl Ge2] [%cal Ge2e4,Ga1d1]}) (8... d6
+{[%cal Ge5d6,Gf1b5]}) 9. Bf4 {[%cal Gf7f6,Gd7d5,Ge8g8,Gh8f8]} 9... d5
+{[%cal Ge5d6]} 10. exd6 {[%cal Gg7c3,Gc8f5,Ge8g8,Gh8f8]} 10... Bf5
+{[%cal Gd6e7,Ge4e3]} (10... Bxc3+
+{Engine's choice, no games like that in the database.} 11. bxc3 {[%cal Gc8f5]}
+11... Bf5 {[%cal Gd6e7,Ye4e2]} 12. dxe7 Bxe4 {[%cal Ge7d8]} 13. exd8=Q+
+{[%cal Ga8d8]} 13... Rxd8 {[%cal Gf4h6,Gf1b5]} 14. Bh6 {[%cal Ge4f3]} 14... Bxf3
+{[%cal Gg2f3]} 15. gxf3
+{White's pawn structure looks silly now, while black has a nice structure. The rook lifts and the king will find a home on the queenside. Black is slightly better now. [%csl Bh7,Bg6,Bf7,Bb7,Ba7,Bh2,Bf2,Bf3,Bc2,Bc3,Ba2] [%cal Gd8d5,Be8d8,Bd8c8,Gd8d7,Bf1d3]}))
+(6. Qd1 {This loses a pawn: [%cal Gf6g4,Bg4e5,Gc6e5]} 6... Nxe5 {[%cal Gf3e5]} (6...
+Ng4 {Computery line for fans of making stuff complicated. [%cal Gb1c3,Gf3g5]} 7.
+Nc3 {[%cal Gg4e5,Gf8g7]} 7... Bg7 {[%cal Gf3g5]} 8. Ng5 {[%cal Gg4e5,Gg4h6]}
+8... Ngxe5 {[%cal Gf2f4]} 9. f4 {[%cal Gf7f6]} 9... f6 {[%cal Gf4e5]} 10. fxe5
+{[%cal Gf6g5]} 10... fxg5 {[%cal Gc1g5]} 11. Bxg5 {[%cal Gd8c7,Ye8g8,Yh8f8]}
+11... Qc7 {[%cal Bc7e5,Be5g5,Be5e1,Gd1d5,Gd1e2]}) 7. Nxe5
+{[%cal Gd8a5,Ba5e5,Ba5e1]} 7... Qa5+ {[%csl Re5] [%cal Gb1c3,Ba5e1,Ba5e5]} 8.
+Nc3 {[%cal Ga5e5]} 8... Qxe5+ {[%cal Gf1e2]}) (6. Qh4
+{This loses a pawn: [%cal Gc6e5]} 6... Nxe5 {[%cal Gf3e5]} 7. Nxe5
+{[%cal Gd8a5,Ba5e5,Ba5e1]} 7... Qa5+ {[%cal Gb1c3]} 8. Nc3 {[%cal Ga5e5]} 8...
+Qxe5+ {[%cal Gf1e2,Gc1e3]}) (6. Qc3 {[%cal Gf6e4,Gf6g4]} 6... Ne4
+{[%cal Gc3a3,Gc3e3]} (6... Ng4 {[%cal Ge5e6,Yc1f4]} 7. e6
+{[%cal Bc3h8,Gf7f6,Yg4f6]} 7... f6 {[%cal Gh2h3,Gc3c4]} 8. Qc4
+{[%cal Gg4e5,Gc6e5,Gf6f5]} (8. h3 {[%cal Gg4e5,Gg4h6]} 8... Nh6 {[%cal Ge6d7]}
+9. exd7+ {[%cal Gc8d7,Yd8d7]} 9... Bxd7 {[%cal Gf1d3,Gd3c4,Gc4b5]}) 8... f5
+{[%cal Gc4c3,Gh2h3,Ge6d7]} 9. Qc3 {[%cal Gg4f6]} 9... Nf6 {[%cal Ge6d7,Gf1b5]}
+10. exd7+ {[%cal Gc8d7]} 10... Bxd7 {[%cal Gf1c4,Gc4b5]} 11. Bc4
+{[%cal Ge7e5,Ga8c8,Gd8c7]} 11... e5 {[%cal Ge1g1,Gh1f1,Yf3e5]} 12. O-O (12. Nxe5
+{[%cal Gd8e7]} 12... Qe7 {[%cal Gc1f4]})) 7. Qe3 {[%cal Gd7d5]} 7... d5
+{[%cal Gb1d2,Gb1c3,Ye5d6]}) 6... Nd5
+{[%csl Bd5,Bc2] [%cal Ga4b3,Ga4e4,Bb3d5,Be4d5]} 7. Qe4
+{The queen goes to b3 or e4, where it both attacks the knight on d5 and has an eye on c3 [%csl Bc2] [%cal Gd5b4,Gd5b6,Gd5c7,Be4c2,Bb4c2]}
+(7. Qb3 {[%cal Gd5b6,Gd5c7,Bb3d5]} 7... Nc7 {[%cal Gc1f4,Gf1c4,Gb1c3]} 8. Nc3
+{[%cal Gf8g7,Gc7e6,Gd7d5]} (8. Bc4 {[%csl Rf7]} 8... Ne6
+{[%csl Rd4] [%cal Gc4e6,Gb3e3]} 9. Bxe6
+{Most often played, engine suggested Qe3 [%cal Gf7e6,Gd7e6]} 9... fxe6
+{Engine suggested. In games usually dxe3 is played. This move prevents suprises on the queen if white castles long (after Nd2 for example) and has an open file for the rook after castling kingside for black.}
+10. Bf4 Bg7 {[%cal Gb1d2,Ge1g1,Gh1f1]} 11. Nbd2 Qb6 {[%cal Gh2h4,Ge1g1,Gh1f1]})
+(8. Bf4 Ne6 9. Bg3 {[%cal Gf8g7,Ge6c5]} 9... Bg7
+{Engine actually suggests Nc5, threatening the queen. But in the continuation the lines will become sharper (half open h-file for example), so Bg7 is the more comfortable move.}
+(9... Nc5 10. Qa3 Ne4 11. Nbd2 Nxg3 12. hxg3 Bg7 13. O-O-O) 10. Nc3
+{[%cal Ge6d4,Ge6c5,Gc6d4]} 10... Nc5 11. Qa3 b6 {[%cal Ge1c1,Ga1d1,Gf1b5]} 12.
+O-O-O O-O {[%cal Gc1b1,Gf1c4,Gc4b5]}) 8... Ne6
+{[%csl Bd4] [%cal Bc6d4,Be6d4,Bd4b3,Bd4c2]} (8... d5 {[%cal Gc1f4,Ge5d6]} 9.
+exd6 {[%cal Gd8d6]} 9... Qxd6 {[%cal Gf1c4,Bb3f7,Gf3g5,Bg5f7]} 10. Ng5
+{[%cal Gc8e6,Gc7e6]} 10... Ne6 {[%cal Gc3e4,Gc3b5]} 11. Nce4
+{[%cal Gd6c7,Gd6e5]} 11... Qc7 {[%cal Gc1e3,Gf1c4]} (11... Qe5 {[%cal Gf2f4]}
+12. f4 {[%cal Ge5c7]} 12... Qc7
+{Same as 11. ...Qc7 but white pawn on f4, might be a weakness later.}) 12. Be3
+{[%cal Gf8g7]} 12... Bg7 {[%cal Gf1c4,Yc2c3]} 13. Bc4 {[%cal Ge6g5]} 13... Nxg5
+{[%cal Ge4g5,Bg5f7,Bb3f7]} 14. Nxg5 {[%cal Bg5f7,Bb3f7,Ge7e6]} 14... e6
+{[%cal Gb3a3]} 15. Qa3 {[%cal Gg7f8,Gc6e7,Rc7e7]} 15... Ne7 (15... Qe7
+{This exchange allows white some counterplay. [%cal Ga3e7]} 16. Qxe7+
+{[%cal Gc6e7]} 16... Nxe7 {[%cal Gc4b5,Ge1c1,Ga1d1]} 17. O-O-O
+{[%cal Ge8g8,Gh8f8,Ga7a6,Ge7c6,Be3c5,Bc5f8,Bc4b5,Bb5e8]})) 9. Be3
+{[%csl Bd4] [%cal Gf8g7]} 9... Bg7 10. O-O-O {[%cal Gb7b6,Gc6e5]} 10... b6
+{Maybe safer move: Nxe5 could run into some tactics with the pinned queen.} 11.
+h4 {[%cal Gh7h5,Ga8b8]} 11... Rb8 {[%cal Gc3d5,Gh4h5,Gb3a3]} 12. Qa3
+{[%cal Gh7h5,Gc8b7]} 12... h5 13. Bc4 Nc7) 7... Nb6
+{[%cal Gb1c3,Yc1f4,Ye4h4,Gf1b5] The engine's preferred move. More commonly played are Ndb4 and Nc7.}
+(7... Nc7 {Second most common line. [%cal Gb1c3,Yf1c4,Gc1f4]} 8. Nc3
+{[%cal Gf8g7]} (8. Bf4
+{Rarely played, but best move according to engine. [%cal Gf8g7,Gc7e6]} 8... Bg7
+{[%cal Gb1c3]} (8... Ne6
+{No games with this move in master's games database, but should be alright for black. They can now take out white's bishop, develop quietly with Bg7 or play the aggressive d5. [%cal Gb1c3,Gf1c4,Bf8g7,Be6f4,Bd7d5]}
+9. Nc3 {[%cal Ge6f4,Gd7d5,Gf8g7]} 9... d5
+{Stockfish likes this move best. Looks like losing a pawn, no? Well yes, but actually no, you see... [%cal Ge5d6,Yc3d5]}
+10. exd6 {[%cal Ge6f4,Yf7f5]} (10. Nxd5 {[%cal Ge6f4]} 10... Nxf4 {[%cal Gd5f4]}
+11. Nxf4 {[%cal Gf8g7,Gg7h6]} 11... Bg7 {[%cal Ga1d1,Gc2c3]} 12. c3
+{[%cal Gd8b6]} (12. Rd1 {[%cal Gd8a5]} 12... Qa5+ {[%cal Gc2c3]} 13. c3
+{[%cal Gc8f5,Gc6e5,Ga5a2]} 13... Bf5 {[%cal Ge4d5,Ge4c4,Ge4e3]} 14. Qd5
+{[%cal Ga5d5]} (14. Qe3 {[%cal Ge7e6,Gc6e5]}) (14. Qc4
+{[%cal Ge8g8,Gh8f8,Ge7e6]}) 14... Qxd5 {[%cal Gf4d5,Gd1d5]} 15. Nxd5
+{[%csl Bc7] [%cal Ge8c8,Bd5c7,Ya8c8,Ga8d8]} 15... O-O-O
+{[%cal Gf1c4,Gc4b5,Gd5e3,Bg7e5,Bc6e5]}) 12... Qb6
+{Here the engine doesn't even try to defend b2, because of the potential pin with Bf5! Instead white should develop the bishop and castle next move. [%cal Bb6b2,Gf1d3,Gd3c4,Be1g1,Bh1f1,Bc8f5,Bf5b1]}
+13. Bc4 {[%cal Gb6b2]} (13. Bd3 {[%cal Gb6b2]} 13... Qxb2 {[%cal Ge1g1,Gh1f1]})
+(13. Rb1 {[%cal Gc8f5]} 13... Bf5 {[%cal Bf5b1,Yf4d5,Ye4a4]} 14. Nd5
+{[%cal Gb6d8,Gb6a5,Yf5e4]} 14... Qd8 {[%cal Ye4c4,Ye4e3,Bf5b1,Bd8d5]}) 13...
+Qxb2 {[%cal Ge1g1,Gh1f1]}) 10... Nxf4 {[%cal Ge4f4,Rd6e7,Yd6d7]} 11. Qxf4
+{[%cal Gd8d6]} (11. d7+ {[%cal Gd8d7]} 11... Qxd7 {[%cal Ge4f4]} 12. Qxf4
+{[%cal Gf8g7,Gd7g4,Bg4g2,Bg4f4]} 12... Bg7 {[%cal Gf1c4,Gc4b5,Ya2a3,Gh2h3]} (12...
+Qg4
+{Black proposes trading queens. If white declines they have to solve the issue of the pawn on b2 and how to develop their bishop. [%csl Bg4,Bg2,Bf1] [%cal Gf4g4,Gf4e3]}
+13. Qxg4 {[%cal Gc8g4]} (13. Qe3 {[%cal Gf8g7,Yg4e6]} 13... Bg7 (13... Qe6
+{Black can insist on the trade. [%cal Ge6e1]})) 13... Bxg4
+{[%cal Ge1c1,Ga1d1,Gf1e2]})) 11... Qxd6 {[%cal Gf4d6]}) 9. Nc3
+{[%cal Gb7b5,Yc7e6]}) 8... Bg7 {[%cal Yc1e3,Gc1f4]} 9. Bf4 {[%cal Gb7b5,Yc7e6]}
+9... b5
+{This temporary pawn sacrifice is thematic in these positions, it's the most commonly played move and also the engine's choice. The idea is to get the pawn back after Rb8- [%cal Gf1b5,Gh2h4,Ge1c1,Ga1d1,Rc3b5,Ba8b8,Bb8b2]}
+(9... Ne6 {[%cal Ge1c1,Ga1d1,Yf4g3,Yf1c4]} 10. O-O-O {[%cal Ge8g8,Gh8f8,Ge6f4]}
+(10. Bc4 {[%cal Ge6f4,Ge8g8,Gh8f8]}) (10. Bg3 {[%cal Gd8a5,Yd7d6]})) 10. Bxb5
+{[%cal Gc7b5]} 10... Nxb5 {[%cal Gc3b5]} 11. Nxb5
+{[%cal Ga8b8,Ye8g8,Yh8f8,Yd8a5]} 11... Rb8 {[%cal Gc2c4,Ga2a4]} 12. c4
+{[%cal Ga7a6,Ge8g8,Gh8f8]} 12... a6 {[%cal Gb5c3,Yb5d4,Ye5e6]} 13. Nc3
+{[%cal Gb8b2]} (13. e6
+{Objectively a bad move, but leads to a very unbalanced game. [%cal Bf4b8,Bc6b8,Ba6b5,Be6f7]}
+13... axb5 {[%cal Ge6f7]} 14. exf7+ {[%cal Ge8f8,Ye8f7]} 14... Kf8
+{Safer move than taking the pawn, which gives white the initiaive with checks. [%cal Ge1g1,Gh1f1,Gf4b8]}
+15. Bxb8 {[%cal Gd8a5]} (15. O-O
+{Safer variation, getting the king into safety. [%cal Gb8b6]}) 15... Qa5+
+{[%cal Gf3d2,Ge1f1]} 16. Nd2 {[%cal Gc6b8]} 16... Nxb8 {[%cal Gb2b4,Ga1c1]})
+13... Rxb2 {[%csl Ge4] [%cal Ge1g1,Gh1f1,Ge4e3]} 14. O-O {[%cal Ge8g8,Gh8f8]}
+14... O-O {[%cal Ge4e3,Ga1b1]}) (7... Ndb4
+{[%csl Bc2] [%cal Gf1b5,Yb1a3,Ya2a3,Yc2c3]} 8. Bb5
+{Best continuation: Bb5 prepares castling and threatens to take on d6, black would have to take back with the (then undefended) other knight. [%cal Bb5c6,Bb4c6,Gf8g7,Ga7a6,Gd8a5]}
+(8. c3 {[%csl Bc2] [%cal Gd7d5,Bc8f5,Bf5e4,Be4c2]} 8... d5 {[%cal Ge4e2,Re5d6]}
+9. exd6 {[%cal Gc8f5]} (9. Qe2 {[%cal Gb4a6]} 9... Na6
+{Turov, Maxim - Mrva, Martin, 0-1, EU-ch 2nd, 2001, https://lichess.org/fOHwCiA8 [%cal Ye2e3,Yb1a3,Ba3c2,Gc1f4,Gb1d2]})
+9... Bf5 {[%cal Bf5c2,Bb4c2,Ye4b4,Ye4f5]}) (8. Na3
+{[%cal Yd7d6,Gd7d5,Bc8f5,Bf5e4,Be4c2]} 8... d5 {[%cal Ge5d6]} 9. exd6
+{[%cal Gc8f5]} 9... Bf5
+{Rolletschek, Heinrich - Sandor, Christian, 1/2-1/2, AUT-chT2O 9798, 1998, https://lichess.org/VKfBDdZi [%csl Bc2] [%cal Ye4c4,Ye4f4,Ge4h4]}
+10. Qh4 {[%cal Ye7d6,Gd8d6]} 10... Qxd6 {[%cal Gf1c4]} 11. Bc4
+{[%cal Gf8g7,Ye8c8,Ya8d8,Yd6f6]} 11... Bg7 {[%cal Ge1g1,Gh1f1,Yc1f4,Yf4h6]} 12.
+O-O {[%cal Ye8c8,Ya8d8,Yh7h6,Ge8g8,Gh8f8]}) 8... Qa5 {[%cal Gb1c3]} (8... a6
+{[%cal Gb5a4,Yb5c6,Ba4b3,Bb3f7]} 9. Ba4
+{Less often played, but better for white. Exchanging the bishop for the knight actually favours black in the long run. [%cal Ba4b3,Bb3f7,Gb7b5]}
+(9. Bxc6 {Commonly played continuation. [%cal Gb4c6]} 9... Nxc6
+{[%cal Gc1f4,Gb1c3,Bf8g7]} 10. Bf4 {[%cal Gf8g7,Yd7d6,Yd6d5,Yd8b6]} 10... Bg7
+{[%cal Gb1c3]} 11. Nc3 {[%cal Ge8g8,Gh8f8,Yd7d6]} 11... O-O
+{[%cal Ge1c1,Ga1d1,Ye4e3,Ye1g1,Yh1f1,Yh2h4]} (11... d6
+{This line is considered as good as castling by stockfish, but gets quite sharp. [%cal Ge1c1,Ga1d1,Ge5d6]}
+12. O-O-O
+{De la Riva Aguado, Oscar - Leon Hoyos, Manuel, 1/2-1/2, Iberoamerican-ch GpC 4th, 2012, https://lichess.org/wyYstGDd [%cal Ge8g8,Gh8f8]}
+(12. exd6 {[%cal Gc8f5,Ye8g8,Yh8f8]} 12... Bf5 {[%cal Ge4e3,Ye3e2]} 13. Qe3
+{[%cal Ge8g8,Gh8f8]} 13... O-O {[%cal Gd6e7,Ye1g1,Yh1f1]} 14. dxe7
+{[%cal Gc6e7,Yg7c3]} 14... Nxe7 {[%cal Ge1g1,Gh1f1,Ya1d1]}) 12... O-O
+{[%cal Ge4e3,Ye5d6,Bc8f5,Yh1e1,Bf5g4]} 13. Qe3 {[%cal Gc8g4]} (13. exd6
+{[%cal Ge7d6,Yg7c3]} 13... exd6 {[%cal Yd1d6,Gf4d6]} 14. Bxd6
+{[%cal Gg7c3,Yf8e8,Gc8f5]}) 13... Bg4) 12. O-O-O {[%cal Yf8e8,Bc8f5,Gd7d6]}
+12... d6 {[%cal Bc8f5,Ge4e3,Yh1e1]} 13. Qe3 {[%cal Yc8f5,Gc8g4,Gd8a5]} 13... Bg4
+{[%cal Ge5d6,Gh1e1]} 14. exd6 {[%cal Ge7d6]} 14... exd6 {[%cal Gd1d6,Gh1e1]} 15.
+Rxd6 {[%cal Gd8c8,Yd8a5]} 15... Qc8
+{De la Riva Aguado, Oscar - Leon Hoyos, Manuel, 1/2-1/2, Iberoamerican-ch GpC 4th, 2012, https://lichess.org/wyYstGDd [%cal Gh1e1,Gf4h6,Gc3d5]}
+(15... Qa5
+{Rasulov, Vugar Ural Oglu - Guseinov, Gadir, 1/2-1/2, Baku op, 2010, https://lichess.org/dBjVt6Dx [%cal Gd6d5,Bb7b5]}))
+9... b5 {[%cal Ga4b3]} 10. Bb3 {[%cal Gd7d5]} 10... d5 {[%cal Ge5d6]} 11. exd6
+{[%cal Gd8d6,Gc8f5]} 11... Qxd6 {[%cal Ge1g1,Gh1f1,Gc1f4]} (11... Bf5
+{[%csl Bc2,Bb4] [%cal Ge4e2,Be2c2,Rd6e7]} 12. Qe2 (12. dxe7
+{This move helps black develop, gives good choices on how to continue and generally hands over initiative to black. [%cal Yf5e4,Gd8e7,Yf8e7,Be4c2,Bb4c2]}
+12... Qxe7 {[%cal Ge4e7]} 13. Qxe7+ {[%cal Gf8e7]} 13... Bxe7
+{[%csl Bc2] [%cal Gb1a3,Ye1g1,Yh1f1,Yb1c3,Bf5c2,Bb4c2]} 14. Na3
+{[%csl Bc2] [%cal Ga6a5,Ba3c2,Bb3c2,Ba5a4]} 14... a5 {[%cal Gc2c3,Ya3b5]} 15. c3
+{[%cal Ga5a4,Gb4d3,Be8c8,Ba8d8]})) 12. Bf4
+{Amin, Bassem - Zakaria, Esam, 1-0, Cairo Assiut op 6th, 2010, https://lichess.org/XBf66FSv [%cal Gf7f5,Yd6f6]}
+12... f5 {[%cal Ge4e3]} 13. Qe3 {[%cal Gb4d5]} 13... Nd5 {[%cal Gb3d5,Gf4d6]})
+9. Nc3 {[%cal Gd7d5,Gf8g7,Bc8f5]} 9... Bg7 {[%cal Ga2a3,Ge1g1,Gh1f1]} (9... d5
+{[%cal Ge5d6,Bc8f5]} 10. exd6 {[%cal Gc8f5]} 10... Bf5 {[%cal Ge4e5,Ge4c4]} 11.
+Qe5 {[%cal Gb4c2,Gf7f6]} 11... f6 {[%cal Gb5c6]} 12. Bxc6+ {[%cal Gb4c6]} 12...
+Nxc6 {[%cal Ge5a5]} 13. Qxa5 {[%cal Gc6a5]} 13... Nxa5 {[%cal Gd6e7,Gc1e3]}) 10.
+a3 {[%cal Ge8g8,Gh8f8,Yb4a6,Ba5a1,Ra3b4]} 10... O-O {[%cal Ge1g1,Gh1f1,Gb5a4]})
+8. Nc3 {[%cal Gd7d6,Gd6d5,Gf8g7]} (8. Bf4 {[%cal Gd7d5]} 8... d5
+{[%cal Ge5d6,Ye4e3]} 9. exd6 {[%cal Gc8f5]} 9... Bf5
+{[%cal Ge4e3,Ge3e2,Rd6e7,Rd6d7]} 10. Qe3 {[%cal Gb6d5]} (10. dxe7 $2
+{[%cal Gf8e7]} 10... Bxe7 {[%cal Ge4e3,Ge3e2]} 11. Qe3
+{[%cal Ge8g8,Gh8f8,Gb6d5]} 11... Nd5 $17 {[%cal Ge3d2,Be8g8,Bh8f8,Bd5f4]}) (10.
+d7+ $2 {[%cal Gd8d7]} 10... Qxd7 {[%cal Ge4e3,Ge3e2]} 11. Qe3
+{[%cal Gb6d5,Gf8g7]} 11... Bg7 $17 {[%cal Gb1c3,Bg7b2,Ye3b3,Bb2a1]}) (10. Qe2
+{[%cal Gb6d5]} 10... Nd5 {[%cal Gf4g3]} 11. Bg3 {[%cal Gf8g7,Gd5b4,Bb4c2,Bf5c2]}
+11... Bg7 (11... Ndb4 {[%cal Gb1a3,Bf5c2,Bb4c2]} 12. Na3 {[%cal Ba3c2,Gf8g7]}
+12... Bg7 {[%cal Bg7b2,Ga1b1]} 13. Rb1 {[%cal Gd8a5,Ge8g8,Gh8f8]} 13... O-O
+{[%cal Ge2d2]} 14. Qd2 {[%cal Ge7d6,Gd8a5]} 14... exd6 {[%cal Gf1e2,Rg3d6]} 15.
+Be2 {[%cal Be1g1,Bh1f1,Gd6d5]} (15. Bxd6 $2 {[%cal Gf8e8]} 15... Re8+
+{[%cal Gf1e2]} 16. Be2 {[%cal Gd8f6]} 16... Qf6 {[%cal Ba8d8,Gd6b4,Ge1g1,Gh1f1]}
+17. Bxb4 {[%cal Ga8d8]} 17... Rad8 {[%cal Gd2c3,Gd2g5]} 18. Qc3 {[%cal Gf6e6]} (18.
+Qg5 $17 {[%cal Gf6g5,Gc6b4]}) 18... Qe6 $17 {[%cal Be8e2,Gc3e3,Gc3c4]}))) 10...
+Nd5 {[%cal Ge3d2,Gd2c1]}) (8. Bb5 {[%cal Ga7a6,Gd7d5]} 8... d5
+{[%cal Ge5d6,Ye4h4]} 9. exd6 {[%cal Gd8d6]} 9... Qxd6
+{[%cal Gb1c3,Ge1g1,Gh1f1,Gc1f4]} 10. Nc3 {[%cal Gc8f5,Gf8g7]} (10. O-O
+{[%cal Gf8g7,Gc8f5]}) (10. Bf4 {[%cal Gd6e6,Gd6d5]} 10... Qd5
+{[%cal Gb1c3,Ge4e2,Bd5b5,Bd5e4]} 11. Nc3 {[%cal Gd5e4]} (11. Qe2
+{[%cal Gf8g7,Gd5e6]}) 11... Qxe4+ {[%cal Gc3e4]}) 10... Bg7) 8... Bg7 (8... d5
+{[%cal Ge5d6,Ye4h4]} 9. exd6 {[%cal Gc8f5]} (9. Qh4 {[%cal Gh7h6,Bc1h6,Bh4h6]}
+9... h6 {[%cal Gc1e3,Re3h6,Bh8h6,Bf8h6,Gf1d3]} 10. Be3 $10
+{[%cal Gf8g7,Gc8f5,Be1c1,Ba1d1]}) 9... Bf5
+{[%cal Ge4e2,Ye4h4,Ge4f4,Gf4h4,Gd6e7]} 10. Qe2
+{[%cal Gd8d6,Gf8g7] Played most often, blocks the bishop on f1. [%csl Bf1]}
+10... Qxd6 {[%cal Gc3b5]} (10... Bg7
+{Rarely played, but engine likes this. Giving a pawn for quicker development. [%cal Gd6e7,Gc1f4]}
+11. dxe7 {[%cal Gc6e7,Gd8e7]} 11... Nxe7 {[%cal Gc1g5,Ge2b5]} (11... Qxe7
+{[%cal Yc3b5,Yc1g5,Ge2e7]} 12. Qxe7+ {[%cal Gc6e7]} 12... Nxe7 $14
+{[%cal Gc1e3,Gf1b5]} 13. Be3 $10 {[%cal Gf5c2,Ge8g8,Gh8f8]} (13. Bb5+
+{[%cal Ge7c6]} 13... Nc6 {[%cal Gc1e3,Ye3f4]} 14. Be3 $10
+{[%cal Gf5c2,Ga8d8,Ge8g8,Gh8f8]})) 12. Bg5 {[%cal Gh7h6]} 12... h6
+{[%cal Ga1d1]} 13. Rd1 {[%cal Gf5d7]} 13... Bd7 {[%cal Gg5e3]} 14. Be3
+{[%cal Gg7c3,Ye8g8,Yh8f8]} 14... Bxc3+ {[%cal Gb2c3]} 15. bxc3 {[%cal Gd8c7]}
+15... Qc7 {[%cal Ge3d4,Ge2d2,Bc7c3]} 16. Bd4 {[%cal Ge8g8,Gh8f8]} (16. Qd2
+{[%cal Ge8c8,Ga8d8]} 16... O-O-O {[%cal Ge3f4]} 17. Bf4 {[%cal Gc7c6]} 17... Qc6
+{[%cal Gf1d3,Gf3d4]} 18. Bd3 {[%cal Gb6c4,Gd7g4]} (18. Nd4 {[%cal Gc6e4]} 18...
+Qe4+ {[%cal Gf4e3,Gd2e3]})) 16... O-O {[%cal Ge2e5,Gd4e5,Re5e7]} 17. Qe5 $14
+{[%cal Gc7e5]} (17. Be5 {[%cal Gc7c5]} 17... Qc5 {[%cal Ge5d4]} 18. Bd4
+{[%cal Gc5a5,Gc5c7]} 18... Qc7 $14 {[%cal Gd4e5,Ge2e5]}) (17. Qxe7 $4
+{[%cal Ga8e8,Gf8e8,Be8e1]})) 11. Nb5 {[%cal Gd6b8,Yd6d7,Bd6f4,Rc1f4] [%csl Bf4]}
+11... Qb8
+{[%cal Gb5d4] Keeping the bishop from comming to f4! [%csl Bf4,Bb8,Bc1]} (11...
+Qd7 $6 $146
+{This move runs into trouble after Bf4! Then the knight can even jump to d6 because of the pinned pawn on e7. The engine seems to like it though, but it's not very practical for the casual player. Also white has a forced draw in this line if they want. [%cal Gc1f4,Bb5d6,Bb5c7,Bf4c7]}
+12. Bf4 {[%csl Rc7,Rd6] [%cal Bb5c7,Bf4c7,Bb5d6,Be2e8,Re7d6,Gb6d5,Bf4g3]} 12...
+Nd5 {[%cal Gb5d6,Gf4e5]} 13. Nd6+ {[%cal Re7d6,Be2e8,Ge8d8]} 13... Kd8
+{[%cal Gd6f7]} 14. Nxf7+
+{Here white can force a draw with their knight. [%cal Gd8e8,Bf7d6,Bd6f7]} 14...
+Ke8 {[%cal Gf7d6,Gf4e5]} 15. Nd6+ {[%cal Ge8d8,Bd6f7,Bf7d6]} (15. Be5
+{[%cal Gh8g8]} 15... Rg8 {[%cal Gf7g5,Ga1d1]} 16. N7g5 {[%cal Gd5b4]} (16. Rd1
+{[%cal Ge8f7]} 16... Kxf7 {[%cal Gc2c4,Gf3g5]} 17. Ng5+ {[%cal Gf7e8]} 17... Ke8
+{[%cal Gc2c4]} 18. c4 {[%cal Gc6e5,Ge7e6]} 18... Nxe5 {[%cal Ge2e5]} 19. Qxe5
+$13 {[%cal Gf8g7,Ge7e6,Bd1d7,Bc4d5,Bg7e5]}) 16... Ndb4 $14
+{[%cal Bf5c2,Bb4c2,Ga1c1]}) 15... Kd8 {[%cal Bd8e8,Be8d8,Gd6f7]}) 12. Nbd4
+{White usually continues with Bg7, accepting the possibility of Nxf5 damaging the pawn structure in front of the king. Engine likes Bg4 best, followed by Bd7. [%cal Gf5g4,Yf8g7,Gf5d7,Gf8g7,Gc6d4,Bd4f5]}
+12... Bd7 {[%cal Gc1g5,Yd4c6]} (12... Bg7
+{Engine would move Bg4, but Bg2 develops quicker and the resulting position after Nxf5 is fine for black. [%cal Gd4f5]}
+13. Nxf5 {[%cal Gg6f5]} 13... gxf5 {[%cal Gg2g3,Bf1g2,Gc2c3]}) (12... Bg4
+{[%cal Ge2e4]} 13. Qe4 {[%csl Bg4] [%cal Gg4f3,Yb8c8,Be4g4]} 13... Bxf3
+{[%cal Gd4f3]} (13... Qc8
+{Now white has the initiative and black is on the defending side. [%csl Gf1] [%cal Gf1b5,Gd4c6,Gc1g5]})
+14. Nxf3 {[%cal Gb8d6,Gf8g7]} 14... Qd6 {[%cal Gf1b5,Yc1e3,Yc2c3]} 15. Bb5
+{[%cal Ga7a6]} 15... a6 {[%cal Gb5c6,Gc1f4]} 16. Bxc6+ {[%cal Gd6c6]} (16. Bf4
+{[%cal Gd6d5]} 16... Qd5 {[%cal Gb5c6,Ge4d5]} 17. Qxd5 {[%cal Gb6d5]} 17... Nxd5
+{[%cal Gb5c6]} 18. Bxc6+ {[%cal Gb7c6]} 18... bxc6 {[%cal Gf4d2,Gf4g3]} 19. Bd2)
+16... Qxc6 {[%cal Ge4c6]} 17. Qxc6+ {[%cal Gb7c6]} 17... bxc6 {[%cal Gc1e3]} 18.
+Be3 {[%cal Gb6d5,Gb6c4]} 18... Nd5 {[%cal Ge1c1,Ga1d1,Ge3d2]}) 13. Bg5
+{[%cal Bd5f6,Ye7e6,Yc6d4,Gb6d5,Ya7a6]} 13... Nd5 {[%cal Ge2e4,Ga1d1]} 14. Qe4
+{[%cal Gh7h6,Be4d5,Ye7e6]} (14. Rd1 {[%cal Gf8g7]} 14... Bg7 $10
+{[%cal Gd4c6,Gd4b3]}) 14... h6 {[%cal Gg5h4,Ye4d5]} 15. Bh4
+{[%cal Ge7e6,Gb8d6,Be4d5,Rd5f6]} 15... e6 {[%cal Ge1c1,Ga1d1,Gf1c4,Gh4g3]} 16.
+O-O-O {[%cal Gf8g7]} 16... Bg7 {[%cal Gh4g3,Yc2c4,Yf1c4]} 17. Bg3 {[%cal Gb8d8]}
+17... Qd8 $10 {[%cal Bd5f6,Gf1c4,Gc2c4]}) (8... d6 {[%cal Gf1b5,Ge5d6]} 9. Bb5
+{[%cal Gf8g7,Yd6d5]} 9... Bg7 {[%cal Ge4h4,Gc1g5]} 10. Qh4
+{[%cal Gd6e5,Gh7h6,Yh6h5]} 10... dxe5 {[%cal Gc1h6,Ge1g1,Gh1f1,Gb5c6]}) 9. Bf4
+{[%cal Gd7d5,Ge8g8,Gh8f8]} 9... O-O (9... d5 {[%cal Ge5d6]} 10. exd6
+{[%cal Gg7c3,Ge8g8,Gh8f8,Gc8f5]} 10... Bf5 {[%cal Ge4e3,Gd6e7]} 11. dxe7
+{[%csl Be4,Bd8] [%cal Gg7c3,Yd8d7]} (11. Qe3 {[%cal Ge8g8,Gh8f8,Ga8c8]}) 11...
+Bxc3+ {[%cal Gb2c3]} 12. bxc3 {[%cal Gf5e4]} 12... Bxe4 {[%cal Ge7d8]} 13.
+exd8=Q+ {[%cal Ga8d8]} 13... Rxd8 {[%cal Gf4h6]} 14. Bh6
+{[%cal Re8g8,Rh8f8,Bh6f8,Ge8e7,Ye4c2,Ye4f3]} 14... Ke7 {[%cal Gf1e2,Ge2b5]} 15.
+Be2 {[%cal Gf7f6,Yh8e8,Ye4c2]} 15... f6 {[%cal Ge1g1,Gh1f1,Ga2a4,Gh6e3]}) 10.
+O-O-O {[%cal Bc8f5,Be5d6,Bg7c3,Gd7d6,Gd6d5]} 10... d5 {[%cal Ge5d6]} 11. exd6
+{[%cal Gg7c3,Ye7d6]} 11... Bxc3 {[%cal Gb2c3,Yd6e7]} 12. bxc3
+{[%cal Gc8f5]}
+(12. dxe7 {[%cal Gd8e7,Gc3b2]} 12... Bxb2+ {[%cal Gc1b2]} (12... Qxe7
+{[%cal Ge4e7]} 13. Qxe7 {[%cal Gc3b2,Yc6e7]} 13... Bxb2+ {[%cal Gc1b2]} 14. Kxb2
+{[%cal Gc6e7]} 14... Nxe7 {[%cal Gf4h6,Yf4d6]} 15. Bh6 {[%cal Gf8e8]} (15. Bd6
+{[%cal Gf8e8]} 15... Re8) 15... Re8 {[%cal Gf1b5]} 16. Bb5 {[%cal Ge7c6]} 16...
+Nc6) 13. Kxb2 {[%cal Gd8e7]} 13... Qxe7 {[%cal Ge4e7]}) *

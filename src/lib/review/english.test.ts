@@ -87,8 +87,10 @@ describe("English opening courses", () => {
       id: string;
       lessons: { id: string; moves: { uci: string }[] }[];
     }[];
-    expect(m.COURSES.map((c) => c.id)).toEqual(de.map((c) => c.id));
-    m.COURSES.forEach((c, i) =>
+    // Masterclasses kommen nicht aus openingCourses.json
+    const basic = m.COURSES.filter((c) => c.source !== "masterclass");
+    expect(basic.map((c) => c.id)).toEqual(de.map((c) => c.id));
+    basic.forEach((c, i) =>
       c.lessons.forEach((l, j) => {
         expect(l.id).toBe(de[i].lessons[j].id);
         expect(l.moves.map((x) => x.uci)).toEqual(

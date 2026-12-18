@@ -21,6 +21,7 @@ import {
   saveLessonResult,
   searchCourses,
 } from "@/lib/openingCourses";
+import { STUDY_COLORS } from "@/lib/masterclasses";
 import { toDisplaySan } from "@/lib/review/chessText";
 import { playSoundFromMove } from "@/lib/sounds";
 import { COLORS } from "@/sections/appShell/theme";
@@ -593,6 +594,32 @@ function CourseView({ course }: { course: Course }) {
 
 // ---------- Lektion ----------
 
+/** URLs in Kommentaren anklickbar machen (Partien, Videos) */
+const LinkedText = ({ text }: { text: string }) => (
+  <>
+    {text.split(/(https?:\/\/[^\s)\]]+)/g).map((part, i) =>
+      i % 2 ? (
+        <Box
+          key={i}
+          component="a"
+          href={part}
+          target="_blank"
+          rel="noopener noreferrer"
+          sx={{ color: COLORS.green, wordBreak: "break-all" }}
+        >
+          {part}
+        </Box>
+      ) : (
+        <Fragment key={i}>{part}</Fragment>
+      )
+    )}
+  </>
+);
+
+/** SAN mit Bewertungszeichen aus der Studie */
+const sanOf = (m: { san: string; nag?: string }) =>
+  toDisplaySan(m.san) + (m.nag ?? "");
+
 const Note = ({ title, text }: { title: string; text?: string }) => (
   <Box data-testid="opening-reply">
     <Typography fontWeight={800} fontSize={14}>
@@ -600,7 +627,7 @@ const Note = ({ title, text }: { title: string; text?: string }) => (
     </Typography>
     {text && (
       <Typography fontSize={14} mt={0.25} color="text.secondary">
-        {text}
+        <LinkedText text={text} />
       </Typography>
     )}
   </Box>
@@ -639,11 +666,13 @@ function LessonView({
       };
     const intro = lesson.moves
       .slice(0, start)
-      .map((m, i) => (i % 2 === 0 || i === 0 ? numberedSan(i, m.san) : m.san))
+      .map((m, i) =>
+        i % 2 === 0 || i === 0 ? numberedSan(i, sanOf(m)) : sanOf(m)
+      )
       .join(" ");
     return {
       kind: "info",
-      title: `${lesson.title}: ${toDisplaySan(intro)}`,
+      title: `${lesson.title}: ${intro}`,
       text: lesson.moves[start - 1]?.comment,
     };
   });
@@ -666,8 +695,7 @@ function LessonView({
       const c = new Chess(fenAt(lesson, ply));
       playSoundFromMove(c.move(m.san));
       setReply({
-        title:
-          tx("Antwort: ", "Reply: ") + numberedSan(ply, toDisplaySan(m.san)),
+        title: tx("Antwort: ", "Reply: ") + numberedSan(ply, sanOf(m)),
         text: m.comment,
       });
       setLastOk(false);
@@ -719,8 +747,7 @@ function LessonView({
       playSoundFromMove(m);
       setFeedback({
         kind: "ok",
-        title:
-          tx("Richtig: ", "Correct: ") + numberedSan(ply, toDisplaySan(m.san)),
+        title: tx("Richtig: ", "Correct: ") + numberedSan(ply, sanOf(expected)),
         text: expected.comment,
       });
       setHint(0);
@@ -751,8 +778,22 @@ function LessonView({
     });
   };
 
-  const arrows: Arrow[] =
-    !done && expected && isLearnerMove(lesson, ply) && hint >= 3
+  // Studienpfeile zur aktuellen Stellung; am eigenen Zug erst ab dem ersten
+  // Tipp, damit sie die Lösung nicht verraten
+  const learnerTurn = !done && isLearnerMove(lesson, ply);
+  const showStudy = !learnerTurn || hint >= 1;
+  const studyArrows: Arrow[] = showStudy
+    ? (lastMove?.arrows ?? [])
+        .filter((a) => STUDY_COLORS[a[0]])
+        .map((a) => [a.slice(1, 3), a.slice(3, 5), STUDY_COLORS[a[0]]] as Arrow)
+    : [];
+  const studySquares: Record<string, string> = {};
+  if (showStudy)
+    for (const q of lastMove?.squares ?? [])
+      if (STUDY_COLORS[q[0]]) studySquares[q.slice(1, 3)] = STUDY_COLORS[q[0]];
+  const arrows: Arrow[] = [
+    ...studyArrows,
+    ...(!done && expected && learnerTurn && hint >= 3
       ? [
           [
             expected.uci.slice(0, 2),
@@ -760,7 +801,8 @@ function LessonView({
             CLASSIFICATION_COLORS[C.Best],
           ] as Arrow,
         ]
-      : [];
+      : []),
+  ];
   const hintSquare =
     !done && expected && isLearnerMove(lesson, ply) && hint >= 2
       ? expected.uci.slice(0, 2)
@@ -816,6 +858,7 @@ function LessonView({
           classification={lastOk && !hintSquare ? C.Book : undefined}
           moveKey={`${lesson.id}-${ply}`}
           arrows={arrows}
+          highlights={studySquares}
           draggable={yourTurn}
           onMove={onMove}
         />
@@ -845,7 +888,9 @@ function LessonView({
                 : tx("✅ Lektion geschafft!", "✅ Lesson completed!")}
             </Typography>
             <Typography fontSize={14} mt={0.5}>
-              {(reply ?? feedback).text}
+              {(reply ?? feedback).text && (
+                <LinkedText text={(reply ?? feedback).text!} />
+              )}
             </Typography>
             <Typography fontSize={13} color="text.secondary" mt={0.5}>
               {mistakes === 0
@@ -879,7 +924,7 @@ function LessonView({
             </Typography>
             {feedback.text && (
               <Typography fontSize={14} mt={0.25}>
-                {feedback.text}
+                <LinkedText text={feedback.text} />
               </Typography>
             )}
             {reply && feedback.kind === "ok" && (

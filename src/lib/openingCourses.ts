@@ -9,6 +9,7 @@ import { Chess, Color } from "chess.js";
 import data from "@/data/openingCourses.json";
 import dataEn from "@/data/openingCourses.en.json";
 import { isEnglish } from "@/lib/i18n";
+import { buildMasterclass, MASTERCLASS_DATA } from "@/lib/masterclasses";
 
 export interface CourseMove {
   san: string;
@@ -16,6 +17,12 @@ export interface CourseMove {
   comment?: string;
   hint1?: string;
   hint2?: string;
+  /** Bewertungszeichen aus der Studie („!?“, „?!“, „ ±“ …) */
+  nag?: string;
+  /** Studienpfeile nach diesem Zug, z. B. „Gf4h6“ (Farbe + von + nach) */
+  arrows?: string[];
+  /** Markierte Felder nach diesem Zug, z. B. „Rd5“ */
+  squares?: string[];
 }
 
 export interface Lesson {
@@ -39,7 +46,7 @@ export interface Lesson {
 
 export type CourseSide = "w" | "b" | "both";
 
-export type CourseSource = "coach" | "openrep" | "opening-gym";
+export type CourseSource = "coach" | "openrep" | "opening-gym" | "masterclass";
 
 /** basic = Eröffnungskurse für alle, advanced = komplette Masterclasses */
 export type CourseLevel = "basic" | "advanced";
@@ -122,9 +129,15 @@ export const toEnglish = (
     };
   });
 
-export const COURSES: Course[] = isEnglish()
-  ? toEnglish(data as Course[], dataEn as Record<string, CourseEn>)
-  : (data as Course[]);
+const SIDE_ORDER: Record<CourseSide, number> = { w: 0, b: 1, both: 2 };
+
+/** Basic-Kurse plus Masterclasses, nach Farbe sortiert (Weiß, Schwarz, beide) */
+export const COURSES: Course[] = [
+  ...(isEnglish()
+    ? toEnglish(data as Course[], dataEn as Record<string, CourseEn>)
+    : (data as Course[])),
+  ...MASTERCLASS_DATA.map((d) => buildMasterclass(d, isEnglish())),
+].sort((a, b) => SIDE_ORDER[a.side] - SIDE_ORDER[b.side]);
 
 export const courseLevel = (c: Course): CourseLevel => c.level ?? "basic";
 

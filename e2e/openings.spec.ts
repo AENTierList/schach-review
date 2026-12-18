@@ -162,7 +162,7 @@ test("Openings: Basic/Advanced-Umschalter mit Warnung", async ({ page }) => {
     page.getByText("Du spielst deine Züge selbst", { exact: false })
   ).toHaveCount(0);
   await expect(page.getByTestId("course-sizilianisch")).toHaveCount(0);
-  await expect(page.getByTestId("level-empty")).toBeVisible();
+  await expect(page.getByTestId("course-mc-had")).toBeVisible();
 
   // Auswahl bleibt nach dem Neuladen erhalten
   await page.reload();
@@ -172,4 +172,55 @@ test("Openings: Basic/Advanced-Umschalter mit Warnung", async ({ page }) => {
   );
   await page.getByTestId("level-basic").click();
   await expect(page.getByTestId("course-sizilianisch")).toBeVisible();
+});
+
+test("Openings: Masterclass Hyperbeschleunigter Drache mit Studienpfeilen", async ({
+  page,
+}, info) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/openings");
+  await page.getByTestId("level-advanced").click();
+  const card = page.getByTestId("course-mc-had");
+  await expect(card).toContainText("Hyperbeschleunigter Drache");
+  await expect(card).toContainText("843 Linien");
+  await card.click();
+  await expect(
+    page.getByText("4. Nxd4-Variante", { exact: true }).first()
+  ).toBeVisible();
+  await expect(
+    page.getByText("2. Nc3 (Geschlossen / Grand Prix)")
+  ).toBeVisible();
+  await page.screenshot({
+    path: `docs/screenshots/masterclass-${info.project.name}.png`,
+  });
+
+  // Lektion 1: Weiß spielt 1.e4 selbst, du spielst Schwarz
+  await page.goto("/openings?l=mc-had-001");
+  const fb = page.getByTestId("opening-feedback");
+  await expect(
+    page.locator('[data-square="e4"] [data-piece="wP"]')
+  ).toBeVisible();
+  await play(page, "c7c5");
+  await expect(fb).toContainText("Richtig: 1… c5");
+  await expect(fb).toContainText("Antwort: 2. Nf3");
+  await expect(fb).toContainText("Diese Linie mit 3.d4");
+  await play(page, "g7g6");
+  await expect(fb).toContainText("Hyper-Accelerated Dragon (HAD)");
+  await expect(fb).toContainText("Antwort: 3. d4");
+
+  // Studienpfeile zur Stellung erst nach dem Tipp (keine Spoiler)
+  const arrows = page.locator('[data-testid="opening-board"] line[marker-end]');
+  await expect(arrows).toHaveCount(0);
+  await page.getByRole("button", { name: "Tipp" }).click();
+  await expect(arrows).toHaveCount(2);
+  await expect(fb).toContainText("Schlage mit einem Bauern.");
+  await page.screenshot({
+    path: `docs/screenshots/masterclass-lesson-${info.project.name}.png`,
+  });
+
+  // Partie-Links in Kommentaren sind anklickbar
+  await page.goto("/openings?l=mc-had-421");
+  await expect(
+    page.locator('a[href="https://lichess.org/1hHP5gPt"]')
+  ).toBeVisible();
 });

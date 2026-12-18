@@ -1,15 +1,48 @@
 import { describe, expect, it } from "vitest";
 import { Chess } from "chess.js";
-import { COURSES, fenAt, isLearnerMove, searchCourses } from "./openingCourses";
+import {
+  COURSES,
+  courseLevel,
+  fenAt,
+  isLearnerMove,
+  searchCourses,
+} from "./openingCourses";
 
 const lessons = COURSES.flatMap((c) =>
   c.lessons.map((l) => [l.id, l, c] as const)
 );
 
 describe("Eröffnungskurse", () => {
-  it("haben 43 Kurse mit 364 Lektionen", () => {
-    expect(COURSES).toHaveLength(43);
-    expect(lessons).toHaveLength(364);
+  it("haben 43 Basic-Kurse mit 364 Lektionen", () => {
+    const basic = COURSES.filter((c) => courseLevel(c) === "basic");
+    expect(basic).toHaveLength(43);
+    expect(basic.flatMap((c) => c.lessons)).toHaveLength(364);
+  });
+
+  it("hat die Masterclass Hyperbeschleunigter Drache als Advanced-Kurs", () => {
+    const had = COURSES.find((c) => c.id === "mc-had")!;
+    expect(courseLevel(had)).toBe("advanced");
+    expect(had.side).toBe("b");
+    // jede Variante der Studie ist eine Lektion
+    expect(had.lessons).toHaveLength(843);
+    expect(new Set(had.lessons.map((l) => l.chapter)).size).toBe(12);
+    // Hauptlinie zuerst, Züge 1:1 aus der Studie
+    expect(had.lessons[0].moves.slice(0, 8).map((m) => m.san)).toEqual([
+      "e4",
+      "c5",
+      "Nf3",
+      "g6",
+      "d4",
+      "cxd4",
+      "Nxd4",
+      "Nc6",
+    ]);
+    const moves = had.lessons.flatMap((l) => l.moves);
+    expect(moves.some((m) => m.arrows?.length)).toBe(true);
+    expect(moves.some((m) => m.nag === "!?")).toBe(true);
+    expect(
+      moves.some((m) => m.comment?.includes("https://lichess.org/JXRp5wxe"))
+    ).toBe(true);
   });
 
   it("sind nach Farbe sortiert: erst Weiß, dann Schwarz, dann beide", () => {
