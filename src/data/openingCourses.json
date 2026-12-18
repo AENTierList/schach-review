@@ -1,0 +1,1422 @@
+[
+ {
+  "id": "italienisch",
+  "title": "Italienisch",
+  "sub": "1. e4 e5 2. Sf3 Sc6 3. Lc4 – der klassische Aufbau mit Weiß",
+  "lessons": [
+   {
+    "id": "italian-white-pianissimo",
+    "title": "Italienisches Spiel mit Weiß",
+    "goal": "Zentrum, schnelle Entwicklung, Rochade und den d4-Vorstoß vorbereiten",
+    "eco": "C50",
+    "side": "w",
+    "drillStartPly": 0,
+    "category": "established",
+    "weight": 47,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum und öffnest Dame und Läufer Wege ins Spiel.",
+      "hint1": "Suche einen Zug, der das Zentrum besetzt und zugleich Linien für zwei Figuren öffnet.",
+      "hint2": "Der gesuchte Zug wird mit dem Bauern vor deinem König gespielt."
+     },
+     {
+      "san": "e5",
+      "uci": "e7e5",
+      "comment": "Schwarz beansprucht ebenfalls das Zentrum und begrenzt deinen e4-Bauern."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst den Königsspringer und greifst gleichzeitig den schwarzen e5-Bauern an.",
+      "hint1": "Entwickle eine Figur so, dass sie zugleich Druck auf e5 macht.",
+      "hint2": "Der Springer auf dem Königsflügel soll ins Spiel kommen."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt den Damenspringer und deckt damit den angegriffenen e5-Bauern."
+     },
+     {
+      "san": "Bc4",
+      "uci": "f1c4",
+      "comment": "Der Läufer entwickelt sich mit Blick auf f7, das zu Beginn nur vom schwarzen König gedeckt wird.",
+      "hint1": "Entwickle einen Läufer auf eine aktive Diagonale gegen die schwarze Königsstellung.",
+      "hint2": "Der weißfeldrige Läufer soll in Richtung f7 schauen."
+     },
+     {
+      "san": "Bc5",
+      "uci": "f8c5",
+      "comment": "Schwarz entwickelt spiegelbildlich und richtet den Läufer auf deinen empfindlichen Punkt f2."
+     },
+     {
+      "san": "d3",
+      "uci": "d2d3",
+      "comment": "Der d-Bauer stützt e4 und hält den Aufbau stabil, während die übrigen Figuren entwickelt werden.",
+      "hint1": "Sichere zuerst deinen e4-Bauern, ohne das Zentrum sofort zu öffnen.",
+      "hint2": "Nutze dafür den Bauern vor deiner Dame."
+     },
+     {
+      "san": "Nf6",
+      "uci": "g8f6",
+      "comment": "Schwarz entwickelt den zweiten Springer und erhöht den Druck auf e4."
+     },
+     {
+      "san": "O-O",
+      "uci": "e1g1",
+      "comment": "Mit der kurzen Rochade bringst du den König in Sicherheit und den Turm näher zur Mitte.",
+      "hint1": "Deine Zentralstellung steht; kümmere dich jetzt um die Königssicherheit.",
+      "hint2": "Gesucht ist kein normaler Figurenzug, sondern die kurze Rochade."
+     },
+     {
+      "san": "d6",
+      "uci": "d7d6",
+      "comment": "Schwarz stabilisiert e5 und schafft dem Läufer auf c8 Entwicklungsmöglichkeiten."
+     },
+     {
+      "san": "c3",
+      "uci": "c2c3",
+      "comment": "Der c-Bauer bereitet den späteren Vorstoß d4 vor und gibt dem Läufer auf c4 bei Bedarf das Rückzugsfeld c2.",
+      "hint1": "Bereite den thematischen Bauernvorstoß d4 vor.",
+      "hint2": "Der Nachbarbauer links vom d-Bauern schafft die nötige Unterstützung."
+     },
+     {
+      "san": "O-O",
+      "uci": "e8g8",
+      "comment": "Schwarz schließt die eigene Entwicklung mit der kurzen Rochade ab und sichert den König."
+     },
+     {
+      "san": "Re1",
+      "uci": "f1e1",
+      "comment": "Der Turm stützt e4; dadurch kann Weiß den d4-Vorstoß später besser vorbereiten.",
+      "hint1": "Verbessere eine bereits entwickelte Figur und verstärke zugleich e4.",
+      "hint2": "Welcher Turm kann nach der Rochade auf die e-Linie ziehen?"
+     },
+     {
+      "san": "a6",
+      "uci": "a7a6",
+      "comment": "Schwarz bereitet ...b5 vor, um deinen Läufer auf c4 mit Raumgewinn zu befragen."
+     },
+     {
+      "san": "Bb3",
+      "uci": "c4b3",
+      "comment": "Der Läufer weicht dem vorbereiteten ...b5 aus und behält die Diagonale nach f7.",
+      "hint1": "Reagiere vorbeugend auf den geplanten Bauernvorstoß ...b5.",
+      "hint2": "Bewahre den Läufer und seine Diagonale nach f7."
+     },
+     {
+      "san": "Ba7",
+      "uci": "c5a7",
+      "comment": "Schwarz erhält den eigenen Läufer und bewahrt dessen Diagonale in Richtung f2."
+     },
+     {
+      "san": "Nbd2",
+      "uci": "b1d2",
+      "comment": "Der Damenspringer wird entwickelt, unterstützt e4 und kann später über f1 nach g3 manövrieren.",
+      "hint1": "Bringe nun auch deine letzte unentwickelte Leichtfigur ins Spiel.",
+      "hint2": "Der Springer auf b1 soll sich entwickeln, ohne den c-Bauern zurückzustellen."
+     },
+     {
+      "san": "Re8",
+      "uci": "f8e8",
+      "comment": "Schwarz stellt den Turm hinter den e5-Bauern und erhöht damit den Druck im Zentrum."
+     },
+     {
+      "san": "h3",
+      "uci": "h2h3",
+      "comment": "Der Zug verhindert ...Bg4 und gibt deinem König ein Luftfeld, ohne den zentralen Aufbau zu verändern.",
+      "hint1": "Verhindere, dass der Läufer auf c8 eine Figur auf f3 fesselt.",
+      "hint2": "Ein Randbauer kann dem Feld g4 die Kontrolle entziehen."
+     },
+     {
+      "san": "h6",
+      "uci": "h7h6",
+      "comment": "Schwarz nimmt dem weißen Läufer oder Springer das Feld g5 und schafft ebenfalls ein Luftfeld."
+     }
+    ]
+   },
+   {
+    "id": "italian-white-vs-petroff",
+    "title": "Gegen die Russische Verteidigung",
+    "goal": "Den e5-Bauern vorübergehend nehmen, dann den Springer rechtzeitig zurückziehen",
+    "eco": "C42",
+    "side": "w",
+    "drillStartPly": 4,
+    "category": "established",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum und öffnest Dame und Läufer.",
+      "hint1": "Besetze ein zentrales Feld.",
+      "hint2": "Ziehe den Königsbauern zwei Felder."
+     },
+     {
+      "san": "e5",
+      "uci": "e7e5",
+      "comment": "Schwarz beansprucht ebenfalls das Zentrum."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst mit Angriff auf e5.",
+      "hint1": "Entwickle eine Figur mit Angriff auf e5.",
+      "hint2": "Der Königsspringer gehört nach f3."
+     },
+     {
+      "san": "Nf6",
+      "uci": "g8f6",
+      "comment": "Schwarz wählt Russisch und greift spiegelbildlich deinen e4-Bauern an. Italienisch ist vorerst nicht möglich."
+     },
+     {
+      "san": "Nxe5",
+      "uci": "f3e5",
+      "comment": "Du gewinnst den e5-Bauern vorübergehend. Nach ...d6 ziehst du den Springer rechtzeitig zurück; erst danach stellt Schwarz das materielle Gleichgewicht wieder her.",
+      "hint1": "Prüfe, ob der angegriffene Zentralbauer wirklich gedeckt ist.",
+      "hint2": "Der Springer auf f3 kann e5 nehmen."
+     },
+     {
+      "san": "d6",
+      "uci": "d7d6",
+      "comment": "Schwarz greift deinen Springer an und öffnet dem Läufer auf c8 eine Linie."
+     },
+     {
+      "san": "Nf3",
+      "uci": "e5f3",
+      "comment": "Der Springer kehrt rechtzeitig zurück; den e4-Bauern erst jetzt zu verteidigen oder zurückzugewinnen ist Teil der Zugfolge.",
+      "hint1": "Rette den Springer auf ein sicheres Entwicklungsfeld.",
+      "hint2": "Kehre nach f3 zurück."
+     },
+     {
+      "san": "Nxe4",
+      "uci": "f6e4",
+      "comment": "Schwarz stellt materielles Gleichgewicht her und nimmt e4."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du besetzt das Zentrum und öffnest dem Läufer c1 eine Linie, während der schwarze Springer auf e4 später befragt werden kann.",
+      "hint1": "Gewinne Raum im Zentrum und öffne deinen Damenläufer.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "d5",
+      "uci": "d6d5",
+      "comment": "Schwarz stützt den Springer und das Zentrum."
+     },
+     {
+      "san": "Bd3",
+      "uci": "f1d3",
+      "comment": "Du entwickelst mit Angriff auf den Springer e4.",
+      "hint1": "Entwickle eine Figur mit Tempo gegen den schwarzen Springer.",
+      "hint2": "Der Läufer auf f1 kann nach d3."
+     }
+    ]
+   },
+   {
+    "id": "italian-white-vs-philidor",
+    "title": "Gegen die Philidor-Verteidigung",
+    "goal": "Den passiven schwarzen Aufbau mit einem breiten Zentrum beantworten",
+    "eco": "C41",
+    "side": "w",
+    "drillStartPly": 4,
+    "category": "solid",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum.",
+      "hint1": "Besetze ein zentrales Feld.",
+      "hint2": "Ziehe den e-Bauern zwei Felder."
+     },
+     {
+      "san": "e5",
+      "uci": "e7e5",
+      "comment": "Schwarz beansprucht ebenfalls das Zentrum."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst und greifst e5 an.",
+      "hint1": "Entwickle mit Angriff auf e5.",
+      "hint2": "Spiele den Königsspringer nach f3."
+     },
+     {
+      "san": "d6",
+      "uci": "d7d6",
+      "comment": "Schwarz wählt Philidor und stützt e5, entwickelt dabei aber noch keine Figur."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du nutzt die Zeit für ein breites Zentrum und stellst die Struktur sofort infrage.",
+      "hint1": "Nutze den passiven gegnerischen Zug für mehr Raum im Zentrum.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "exd4",
+      "uci": "e5d4",
+      "comment": "Schwarz tauscht den e-Bauern gegen deinen d-Bauern."
+     },
+     {
+      "san": "Nxd4",
+      "uci": "f3d4",
+      "comment": "Der Springer nimmt zurück und steht aktiv im Zentrum.",
+      "hint1": "Nimm mit einer Figur zurück, die dabei zentralisiert wird.",
+      "hint2": "Der Springer auf f3 kann nach d4 schlagen."
+     },
+     {
+      "san": "Nf6",
+      "uci": "g8f6",
+      "comment": "Schwarz entwickelt und greift e4 an."
+     },
+     {
+      "san": "Nc3",
+      "uci": "b1c3",
+      "comment": "Du entwickelst den zweiten Springer und sicherst e4.",
+      "hint1": "Decke e4 durch weitere Entwicklung.",
+      "hint2": "Der Springer auf b1 gehört nach c3."
+     }
+    ]
+   },
+   {
+    "id": "italian-white-vs-damiano",
+    "title": "Den Damiano-Fehler erkennen",
+    "goal": "Einen frühen gegnerischen Schwächungszug konkret ausnutzen",
+    "eco": "C40",
+    "side": "w",
+    "drillStartPly": 4,
+    "category": "mistake",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum.",
+      "hint1": "Besetze das Zentrum.",
+      "hint2": "Ziehe den e-Bauern zwei Felder."
+     },
+     {
+      "san": "e5",
+      "uci": "e7e5",
+      "comment": "Schwarz beansprucht ebenfalls das Zentrum."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst und greifst e5 an.",
+      "hint1": "Entwickle mit Angriff auf e5.",
+      "hint2": "Der Königsspringer gehört nach f3."
+     },
+     {
+      "san": "f6",
+      "uci": "f7f6",
+      "comment": "Schwarz deckt e5, schwächt aber die Königsdiagonale und nimmt dem Springer g8 sein natürliches Feld."
+     },
+     {
+      "san": "Nxe5",
+      "uci": "f3e5",
+      "comment": "Du nutzt die Schwächung sofort: Nach ...fxe5 kann Qh5+ den unrochierten König angreifen.",
+      "hint1": "Prüfe einen direkten Schlag auf den nur ungeschickt gedeckten e5-Bauern.",
+      "hint2": "Der Springer auf f3 kann e5 nehmen."
+     }
+    ]
+   },
+   {
+    "id": "italian-white-two-knights",
+    "title": "Italienisch gegen die Zweispringer-Verteidigung",
+    "goal": "Den angegriffenen e4-Bauern sichern und den italienischen Aufbau ruhig fortsetzen",
+    "eco": "C55",
+    "side": "w",
+    "drillStartPly": 6,
+    "category": "established",
+    "weight": 35,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum.",
+      "hint1": "Besetze das Zentrum.",
+      "hint2": "Ziehe den e-Bauern zwei Felder."
+     },
+     {
+      "san": "e5",
+      "uci": "e7e5",
+      "comment": "Schwarz beansprucht ebenfalls das Zentrum."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst mit Angriff auf e5.",
+      "hint1": "Entwickle mit Angriff auf e5.",
+      "hint2": "Spiele den Königsspringer nach f3."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt und deckt e5."
+     },
+     {
+      "san": "Bc4",
+      "uci": "f1c4",
+      "comment": "Der Läufer entwickelt sich mit Blick auf f7.",
+      "hint1": "Entwickle den weißfeldrigen Läufer gegen f7.",
+      "hint2": "Der Läufer gehört nach c4."
+     },
+     {
+      "san": "Nf6",
+      "uci": "g8f6",
+      "comment": "Schwarz wählt die Zweispringer-Verteidigung und greift e4 an."
+     },
+     {
+      "san": "d3",
+      "uci": "d2d3",
+      "comment": "Du stützt e4 und hältst die Stellung ruhig; Ng5 wäre eine bewusst schärfere Alternative.",
+      "hint1": "Sichere e4 und behalte einen ruhigen Aufbau.",
+      "hint2": "Der d-Bauer kann e4 stützen."
+     },
+     {
+      "san": "Bc5",
+      "uci": "f8c5",
+      "comment": "Schwarz entwickelt aktiv gegen f2."
+     },
+     {
+      "san": "O-O",
+      "uci": "e1g1",
+      "comment": "Du sicherst den König, bevor du das Zentrum weiter vorbereitest.",
+      "hint1": "Bringe zuerst den König in Sicherheit.",
+      "hint2": "Spiele die kurze Rochade."
+     },
+     {
+      "san": "d6",
+      "uci": "d7d6",
+      "comment": "Schwarz stabilisiert e5 und öffnet den Damenläufer."
+     },
+     {
+      "san": "c3",
+      "uci": "c2c3",
+      "comment": "Du bereitest d4 vor und baust den vertrauten italienischen Plan auf.",
+      "hint1": "Bereite den zentralen Vorstoß d4 vor.",
+      "hint2": "Nutze den c-Bauern als Unterstützung."
+     }
+    ]
+   },
+   {
+    "id": "italian-white-hungarian",
+    "title": "Gegen die Ungarische Verteidigung",
+    "goal": "Den zurückhaltenden Läuferzug mit mehr Zentrum beantworten",
+    "eco": "C50",
+    "side": "w",
+    "drillStartPly": 6,
+    "category": "solid",
+    "weight": 6,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum.",
+      "hint1": "Besetze das Zentrum.",
+      "hint2": "Ziehe den e-Bauern zwei Felder."
+     },
+     {
+      "san": "e5",
+      "uci": "e7e5",
+      "comment": "Schwarz beansprucht ebenfalls das Zentrum."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst mit Angriff auf e5.",
+      "hint1": "Entwickle mit Angriff auf e5.",
+      "hint2": "Spiele Nf3."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt und deckt e5."
+     },
+     {
+      "san": "Bc4",
+      "uci": "f1c4",
+      "comment": "Der Läufer entwickelt sich gegen f7.",
+      "hint1": "Entwickle den Läufer gegen f7.",
+      "hint2": "Spiele Bc4."
+     },
+     {
+      "san": "Be7",
+      "uci": "f8e7",
+      "comment": "Schwarz wählt einen soliden, aber zurückhaltenden Aufbau und richtet keinen Druck auf f2."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du nutzt den geringeren schwarzen Druck, um das Zentrum sofort weiter zu besetzen.",
+      "hint1": "Beanspruche mehr Raum im Zentrum.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "d6",
+      "uci": "d7d6",
+      "comment": "Schwarz stützt e5 und hält das Zentrum geschlossen."
+     },
+     {
+      "san": "d5",
+      "uci": "d4d5",
+      "comment": "Du nutzt den Raumvorteil und vertreibst den Springer von c6; weil Schwarz keinen Druck auf f2 aufgebaut hat, konntest du das Zentrum früher schließen.",
+      "hint1": "Gewinne Raum und befrage die einzige bereits entwickelte schwarze Figur am Damenflügel.",
+      "hint2": "Schiebe den d-Bauern ein Feld vor."
+     }
+    ]
+   },
+   {
+    "id": "italian-white-rousseau",
+    "title": "Gegen das Rousseau-Gambit",
+    "goal": "Den verfrühten Flügelangriff mit einem starken Zentrum beantworten",
+    "eco": "C50",
+    "side": "w",
+    "drillStartPly": 6,
+    "category": "dubious",
+    "weight": 4,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum.",
+      "hint1": "Besetze das Zentrum.",
+      "hint2": "Ziehe den e-Bauern zwei Felder."
+     },
+     {
+      "san": "e5",
+      "uci": "e7e5",
+      "comment": "Schwarz beansprucht ebenfalls das Zentrum."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst mit Angriff auf e5.",
+      "hint1": "Entwickle mit Angriff auf e5.",
+      "hint2": "Spiele Nf3."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt und deckt e5."
+     },
+     {
+      "san": "Bc4",
+      "uci": "f1c4",
+      "comment": "Der Läufer entwickelt sich gegen f7.",
+      "hint1": "Entwickle den Läufer gegen f7.",
+      "hint2": "Spiele Bc4."
+     },
+     {
+      "san": "f5",
+      "uci": "f7f5",
+      "comment": "Schwarz greift früh am Königsflügel an, schwächt dabei aber die eigene Königsstellung und vernachlässigt die Entwicklung."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du reagierst im Zentrum, solange der schwarze König noch dort steht; das ist stärker als automatisch den f5-Bauern zu nehmen.",
+      "hint1": "Beantworte einen verfrühten Flügelangriff durch Spiel im Zentrum.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "exd4",
+      "uci": "e5d4",
+      "comment": "Schwarz löst die Spannung und nimmt deinen d-Bauern."
+     },
+     {
+      "san": "Nxd4",
+      "uci": "f3d4",
+      "comment": "Du nimmst mit Entwicklung und zentraler Aktivität zurück.",
+      "hint1": "Nimm mit einer aktiven Figur zurück.",
+      "hint2": "Der Springer auf f3 kann nach d4 schlagen."
+     }
+    ]
+   },
+   {
+    "id": "italian-white-blackburne-shilling",
+    "title": "Die Blackburne-Shilling-Falle vermeiden",
+    "goal": "Den ungewöhnlichen Springerzug einfach tauschen, statt dem vergifteten e5-Bauern nachzujagen",
+    "eco": "C50",
+    "side": "w",
+    "drillStartPly": 6,
+    "category": "trap",
+    "weight": 4,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum.",
+      "hint1": "Besetze das Zentrum.",
+      "hint2": "Ziehe den e-Bauern zwei Felder."
+     },
+     {
+      "san": "e5",
+      "uci": "e7e5",
+      "comment": "Schwarz beansprucht ebenfalls das Zentrum."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst mit Angriff auf e5.",
+      "hint1": "Entwickle mit Angriff auf e5.",
+      "hint2": "Spiele Nf3."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt und deckt e5."
+     },
+     {
+      "san": "Bc4",
+      "uci": "f1c4",
+      "comment": "Der Läufer entwickelt sich gegen f7.",
+      "hint1": "Entwickle den Läufer gegen f7.",
+      "hint2": "Spiele Bc4."
+     },
+     {
+      "san": "Nd4",
+      "uci": "c6d4",
+      "comment": "Schwarz zieht dieselbe Figur erneut und bietet scheinbar e5 an; dahinter können Angriffe auf c2 und die weiße Königsstellung stecken."
+     },
+     {
+      "san": "Nxd4",
+      "uci": "f3d4",
+      "comment": "Du entfernst den vorgerückten Springer sofort und vermeidest die Falle um den scheinbar freien e5-Bauern.",
+      "hint1": "Frage dich, ob du die weit vorgerückte Figur direkt tauschen kannst.",
+      "hint2": "Der Springer auf f3 kann den Springer auf d4 schlagen."
+     },
+     {
+      "san": "exd4",
+      "uci": "e5d4",
+      "comment": "Schwarz nimmt zurück, hat dafür aber den e-Bauern aus dem Zentrum gezogen."
+     },
+     {
+      "san": "O-O",
+      "uci": "e1g1",
+      "comment": "Du sicherst den König und kannst den Bauern d4 später mit c3 angreifen.",
+      "hint1": "Sichere zuerst den König, bevor du den vorgerückten Bauern angreifst.",
+      "hint2": "Spiele die kurze Rochade."
+     }
+    ]
+   },
+   {
+    "id": "italian-white-slow-h6",
+    "title": "Wenn Schwarz früh ...h6 spielt",
+    "goal": "Einen harmlosen Randbauernzug nicht überbestrafen, sondern den eigenen Plan fortsetzen",
+    "eco": "C50",
+    "side": "w",
+    "drillStartPly": 8,
+    "category": "slow",
+    "weight": 2,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum.",
+      "hint1": "Besetze das Zentrum.",
+      "hint2": "Spiele e4."
+     },
+     {
+      "san": "e5",
+      "uci": "e7e5",
+      "comment": "Schwarz beansprucht ebenfalls das Zentrum."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst mit Angriff auf e5.",
+      "hint1": "Entwickle mit Angriff auf e5.",
+      "hint2": "Spiele Nf3."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt und deckt e5."
+     },
+     {
+      "san": "Bc4",
+      "uci": "f1c4",
+      "comment": "Der Läufer entwickelt sich gegen f7.",
+      "hint1": "Entwickle den Läufer gegen f7.",
+      "hint2": "Spiele Bc4."
+     },
+     {
+      "san": "Bc5",
+      "uci": "f8c5",
+      "comment": "Schwarz entwickelt aktiv gegen f2."
+     },
+     {
+      "san": "d3",
+      "uci": "d2d3",
+      "comment": "Du stützt e4 und hältst den Aufbau stabil.",
+      "hint1": "Stütze e4.",
+      "hint2": "Spiele d3."
+     },
+     {
+      "san": "h6",
+      "uci": "h7h6",
+      "comment": "Schwarz nimmt g5 unter Kontrolle, entwickelt damit aber keine Figur und bedroht dich nicht unmittelbar."
+     },
+     {
+      "san": "O-O",
+      "uci": "e1g1",
+      "comment": "Du bleibst beim wichtigen Plan und sicherst den König, statt den langsamen Zug erzwingen zu wollen.",
+      "hint1": "Reagiere nicht künstlich; erledige die wichtigste Entwicklungsaufgabe.",
+      "hint2": "Spiele die kurze Rochade."
+     },
+     {
+      "san": "Nf6",
+      "uci": "g8f6",
+      "comment": "Schwarz entwickelt und greift e4 an."
+     },
+     {
+      "san": "c3",
+      "uci": "c2c3",
+      "comment": "Du bereitest d4 vor und baust normal weiter auf.",
+      "hint1": "Bereite den zentralen Vorstoß d4 vor.",
+      "hint2": "Spiele c3."
+     }
+    ]
+   },
+   {
+    "id": "italian-white-slow-a6",
+    "title": "Wenn Schwarz früh ...a6 spielt",
+    "goal": "Ruhig entwickeln und den möglichen Raumgewinn ...b5 einplanen",
+    "eco": "C50",
+    "side": "w",
+    "drillStartPly": 8,
+    "category": "slow",
+    "weight": 2,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum.",
+      "hint1": "Besetze das Zentrum.",
+      "hint2": "Spiele e4."
+     },
+     {
+      "san": "e5",
+      "uci": "e7e5",
+      "comment": "Schwarz beansprucht ebenfalls das Zentrum."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst mit Angriff auf e5.",
+      "hint1": "Entwickle mit Angriff auf e5.",
+      "hint2": "Spiele Nf3."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt und deckt e5."
+     },
+     {
+      "san": "Bc4",
+      "uci": "f1c4",
+      "comment": "Der Läufer entwickelt sich gegen f7.",
+      "hint1": "Entwickle den Läufer gegen f7.",
+      "hint2": "Spiele Bc4."
+     },
+     {
+      "san": "Bc5",
+      "uci": "f8c5",
+      "comment": "Schwarz entwickelt aktiv gegen f2."
+     },
+     {
+      "san": "d3",
+      "uci": "d2d3",
+      "comment": "Du stützt e4 und hältst den Aufbau stabil.",
+      "hint1": "Stütze e4.",
+      "hint2": "Spiele d3."
+     },
+     {
+      "san": "a6",
+      "uci": "a7a6",
+      "comment": "Schwarz bereitet ...b5 vor, bedroht den Läufer aber noch nicht direkt."
+     },
+     {
+      "san": "O-O",
+      "uci": "e1g1",
+      "comment": "Du sicherst zuerst den König; auf ...b5 kannst du den Läufer später zurückziehen.",
+      "hint1": "Erledige die Königssicherheit, bevor die Stellung geöffnet wird.",
+      "hint2": "Spiele die kurze Rochade."
+     },
+     {
+      "san": "d6",
+      "uci": "d7d6",
+      "comment": "Schwarz stabilisiert e5."
+     },
+     {
+      "san": "c3",
+      "uci": "c2c3",
+      "comment": "Du bereitest d4 vor und gibst dem Läufer zusätzlich c2 als Rückzugsfeld.",
+      "hint1": "Bereite d4 vor und schaffe dem Läufer ein weiteres Feld.",
+      "hint2": "Spiele c3."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sizilianisch",
+  "title": "Gegen Sizilianisch",
+  "sub": "1. e4 c5 – mit d4 das Zentrum öffnen",
+  "lessons": [
+   {
+    "id": "sicilian-white-d6",
+    "title": "Sizilianisch: Grundplan gegen ...d6",
+    "goal": "Mit d4 das Zentrum öffnen, mit dem Springer zurücknehmen und e4 decken",
+    "eco": "B54",
+    "side": "w",
+    "drillStartPly": 0,
+    "category": "established",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du nimmst Raum im Zentrum und öffnest Linien für Läufer und Dame. Nach ...c5 brauchst du einen anderen Aufbau als im Italienischen Spiel.",
+      "hint1": "Besetze mit einem Bauern das Zentrum.",
+      "hint2": "Ziehe den Königsbauern zwei Felder."
+     },
+     {
+      "san": "c5",
+      "uci": "c7c5",
+      "comment": "Schwarz greift d4 mit dem c-Bauern an. So entsteht die Sizilianische Verteidigung; der italienische Aufbau nach ...e5 ist hier nicht möglich."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst den Königsspringer. Er kann nach einem Tausch auf d4 zurücknehmen und hilft bei der kurzen Rochade.",
+      "hint1": "Entwickle eine Figur, die später auf d4 zurücknehmen kann.",
+      "hint2": "Ziehe den Königsspringer nach f3."
+     },
+     {
+      "san": "d6",
+      "uci": "d7d6",
+      "comment": "Schwarz hält e5 unter Kontrolle und macht den Weg für den Läufer auf c8 frei. Der c5-Bauer greift weiter d4 an."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du stellst den d-Bauern ins Zentrum und greifst c5 an. Nach einem Tausch wird dein Springer auf d4 aktiv stehen.",
+      "hint1": "Fordere den schwarzen c5-Bauern mit einem Zentralbauern heraus.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "cxd4",
+      "uci": "c5d4",
+      "comment": "Schwarz tauscht seinen c-Bauern gegen deinen d-Bauern und erhält die halboffene c-Linie. Du kannst nun mit einer Figur zurücknehmen."
+     },
+     {
+      "san": "Nxd4",
+      "uci": "f3d4",
+      "comment": "Dein bereits entwickelter Springer nimmt zurück und steht zentral. Schwarz hat dafür Druck auf der c-Linie als mögliches Gegenspiel.",
+      "hint1": "Nimm mit der Figur zurück, die schon auf f3 steht.",
+      "hint2": "Der Springer auf f3 kann nach d4 schlagen."
+     },
+     {
+      "san": "Nf6",
+      "uci": "g8f6",
+      "comment": "Schwarz entwickelt den Springer und greift deinen e4-Bauern an. Du solltest die Drohung mit Entwicklung beantworten."
+     },
+     {
+      "san": "Nc3",
+      "uci": "b1c3",
+      "comment": "Du deckst e4 mit dem Damenspringer und entwickelst zugleich eine Figur. Als Nächstes kannst du den Läufer entwickeln und die Königssicherheit planen.",
+      "hint1": "Entwickle eine Figur, die e4 deckt.",
+      "hint2": "Der Springer auf b1 soll nach c3."
+     }
+    ]
+   },
+   {
+    "id": "sicilian-white-nc6",
+    "title": "Sizilianisch gegen ...Nc6",
+    "goal": "Nach ...Nc6 mit d4 das Zentrum öffnen und den e4-Bauern im Blick behalten",
+    "eco": "B33",
+    "side": "w",
+    "drillStartPly": 0,
+    "category": "established",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du nimmst Raum im Zentrum und öffnest Linien für Läufer und Dame.",
+      "hint1": "Besetze das Zentrum mit einem Bauern.",
+      "hint2": "Ziehe den Königsbauern zwei Felder."
+     },
+     {
+      "san": "c5",
+      "uci": "c7c5",
+      "comment": "Schwarz greift d4 von der Seite an. Auch gegen diese Antwort kannst du um das Zentrum kämpfen."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Der Königsspringer entwickelt sich und kann nach einem Tausch auf d4 zurücknehmen.",
+      "hint1": "Entwickle eine Figur, die später auf d4 aktiv werden kann.",
+      "hint2": "Ziehe den Königsspringer nach f3."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt einen Springer und kontrolliert d4 sowie e5. Der c5-Bauer bleibt ein Angriffsziel für deinen d-Bauern."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du greifst c5 mit deinem d-Bauern an und öffnest bei einem Tausch das Zentrum für die Figuren.",
+      "hint1": "Fordere c5 mit einem Zentralbauern heraus.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "cxd4",
+      "uci": "c5d4",
+      "comment": "Schwarz tauscht auf d4 und öffnet die c-Linie für späteres Gegenspiel."
+     },
+     {
+      "san": "Nxd4",
+      "uci": "f3d4",
+      "comment": "Du nimmst mit dem Springer zurück. Er steht aktiv im Zentrum und die Dame bleibt auf ihrem Ausgangsfeld sicher.",
+      "hint1": "Nutze die bereits entwickelte Figur zum Zurücknehmen.",
+      "hint2": "Der Springer auf f3 schlägt auf d4."
+     },
+     {
+      "san": "Nf6",
+      "uci": "g8f6",
+      "comment": "Schwarz greift e4 an, während sein Springer sich entwickelt."
+     },
+     {
+      "san": "Nc3",
+      "uci": "b1c3",
+      "comment": "Du deckst den angegriffenen e4-Bauern und entwickelst den zweiten Springer. Danach sind Läuferentwicklung und Rochade die nächsten Aufgaben.",
+      "hint1": "Verbinde das Decken von e4 mit Entwicklung.",
+      "hint2": "Der Springer auf b1 kann nach c3."
+     }
+    ]
+   },
+   {
+    "id": "sicilian-white-e6",
+    "title": "Sizilianisch gegen ...e6",
+    "goal": "Nach ...e6 das Zentrum mit d4 öffnen und die Figuren zügig entwickeln",
+    "eco": "B40",
+    "side": "w",
+    "drillStartPly": 0,
+    "category": "established",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du nimmst Raum im Zentrum und öffnest Linien für Läufer und Dame.",
+      "hint1": "Besetze das Zentrum mit einem Bauern.",
+      "hint2": "Ziehe den Königsbauern zwei Felder."
+     },
+     {
+      "san": "c5",
+      "uci": "c7c5",
+      "comment": "Schwarz greift d4 mit dem c-Bauern an und wählt die Sizilianische Verteidigung."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst den Königsspringer und bereitest vor, nach einem Tausch auf d4 mit ihm zurückzunehmen.",
+      "hint1": "Entwickle eine Figur mit Blick auf das Zentrum.",
+      "hint2": "Ziehe den Königsspringer nach f3."
+     },
+     {
+      "san": "e6",
+      "uci": "e7e6",
+      "comment": "Schwarz bereitet ...d5 vor und öffnet dem Läufer auf f8 den Weg. Der c5-Bauer greift weiterhin d4 an."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du greifst den c5-Bauern an und bringst einen zweiten Bauern ins Zentrum, bevor Schwarz selbst ...d5 spielt.",
+      "hint1": "Fordere den schwarzen c-Bauern mit einem Zentralbauern heraus.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "cxd4",
+      "uci": "c5d4",
+      "comment": "Schwarz tauscht auf d4. Der weiße Springer kann die zentrale Stellung übernehmen."
+     },
+     {
+      "san": "Nxd4",
+      "uci": "f3d4",
+      "comment": "Der Springer nimmt zurück und kontrolliert von d4 aus wichtige Felder. Du brauchst nun weitere Entwicklung, damit er dort gut unterstützt ist.",
+      "hint1": "Nimm mit einer entwickelten Figur zurück.",
+      "hint2": "Der Springer auf f3 kann nach d4 schlagen."
+     },
+     {
+      "san": "Nf6",
+      "uci": "g8f6",
+      "comment": "Schwarz entwickelt den Königsspringer und greift deinen e4-Bauern an."
+     },
+     {
+      "san": "Nc3",
+      "uci": "b1c3",
+      "comment": "Du entwickelst den zweiten Springer und deckst damit e4. Danach bleiben Läufer und Königssicherheit auf deiner Aufgabenliste.",
+      "hint1": "Decke e4 durch Entwicklung einer Figur.",
+      "hint2": "Der Springer auf b1 gehört nach c3."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "franzoesisch",
+  "title": "Gegen Französisch",
+  "sub": "1. e4 e6 – Vorstoßvariante mit e5",
+  "lessons": [
+   {
+    "id": "french-white-nc6",
+    "title": "Französisch: Bauernkette gegen ...Nc6",
+    "goal": "Mit e5 Raum gewinnen, d4 durch c3 stützen und die Figuren entwickeln",
+    "eco": "C02",
+    "side": "w",
+    "drillStartPly": 0,
+    "category": "established",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum und öffnest Linien für Dame und Läufer.",
+      "hint1": "Besetze das Zentrum und öffne zwei Figurenlinien.",
+      "hint2": "Ziehe den Bauern vor deinem König zwei Felder."
+     },
+     {
+      "san": "e6",
+      "uci": "e7e6",
+      "comment": "Schwarz bereitet ...d5 vor. Die Partie führt in die Französische Verteidigung, nicht in den italienischen Aufbau."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du stellst einen zweiten Bauern ins Zentrum. e4 und d4 geben deinen Figuren Raum.",
+      "hint1": "Ergänze deinen e-Bauern durch einen zweiten Zentralbauern.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "d5",
+      "uci": "d7d5",
+      "comment": "Schwarz greift den Bauern auf e4 mit dem d-Bauern an."
+     },
+     {
+      "san": "e5",
+      "uci": "e4e5",
+      "comment": "Du schiebst den angegriffenen Bauern vor, gewinnst Raum und bildest mit d4 eine Bauernkette. Schwarz kann deren Basis auf d4 mit ...c5 angreifen.",
+      "hint1": "Gewinne Raum, indem du den angegriffenen e-Bauern vorschiebst.",
+      "hint2": "Ziehe den Bauern von e4 nach e5."
+     },
+     {
+      "san": "c5",
+      "uci": "c7c5",
+      "comment": "Schwarz greift mit dem c-Bauern die Basis deiner Bauernkette auf d4 an."
+     },
+     {
+      "san": "c3",
+      "uci": "c2c3",
+      "comment": "Du stützt d4 mit dem c-Bauern. Deine Bauern stehen nun auf c3, d4 und e5; die Figuren sollen folgen.",
+      "hint1": "Stütze den Bauern auf d4 mit einem Nachbarbauern.",
+      "hint2": "Ziehe den c-Bauern ein Feld vor."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt einen Springer, der d4 zusätzlich angreift."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst einen Springer, deckst d4 und bereitest die kurze Rochade vor.",
+      "hint1": "Entwickle eine Figur, die d4 zusätzlich deckt.",
+      "hint2": "Der Königsspringer kann nach f3."
+     },
+     {
+      "san": "Qb6",
+      "uci": "d8b6",
+      "comment": "Schwarz stellt die Dame auf b6. Sie schaut auf b2; der weiße Läufer auf c1 deckt diesen Bauern. Nach einem Tausch auf d4 kann die Dame dort Druck ausüben."
+     }
+    ]
+   },
+   {
+    "id": "french-white-qb6",
+    "title": "Französisch: Entwicklung gegen ...Qb6",
+    "goal": "Die Bauernkette festigen und auch gegen frühen Damendruck entwickeln",
+    "eco": "C02",
+    "side": "w",
+    "drillStartPly": 0,
+    "category": "established",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum und öffnest Linien für Dame und Läufer.",
+      "hint1": "Besetze mit einem Bauern das Zentrum.",
+      "hint2": "Ziehe den Königsbauern zwei Felder."
+     },
+     {
+      "san": "e6",
+      "uci": "e7e6",
+      "comment": "Schwarz bereitet ...d5 vor und wählt die Französische Verteidigung."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du nutzt den Raum und stellst zwei Bauern nebeneinander ins Zentrum.",
+      "hint1": "Besetze auch das Feld d4 mit einem Bauern.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "d5",
+      "uci": "d7d5",
+      "comment": "Schwarz greift e4 an."
+     },
+     {
+      "san": "e5",
+      "uci": "e4e5",
+      "comment": "Du schiebst den angegriffenen e-Bauern vor und gewinnst Raum. d4 stützt e5 und bleibt der Angriffspunkt für Schwarz.",
+      "hint1": "Halte den e-Bauern im Zentrum, indem du ihn vorschiebst.",
+      "hint2": "Ziehe e4 nach e5."
+     },
+     {
+      "san": "c5",
+      "uci": "c7c5",
+      "comment": "Schwarz greift deinen Bauern auf d4 mit dem c-Bauern an."
+     },
+     {
+      "san": "c3",
+      "uci": "c2c3",
+      "comment": "Du stützt d4 und hältst die Bauernkette zusammen.",
+      "hint1": "Decke die Basis deiner Bauernkette mit einem Bauern.",
+      "hint2": "Ziehe den c-Bauern nach c3."
+     },
+     {
+      "san": "Qb6",
+      "uci": "d8b6",
+      "comment": "Die schwarze Dame steht auf b6 und blickt auf b2. Dein Läufer auf c1 deckt b2; nach einem späteren ...cxd4 kann die Dame auch d4 angreifen."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst eine Figur, deckst d4 zusätzlich und kommst der Rochade näher.",
+      "hint1": "Entwickle eine Figur, die d4 deckt.",
+      "hint2": "Ziehe den Königsspringer nach f3."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt den Springer und greift d4 zusätzlich an."
+     }
+    ]
+   },
+   {
+    "id": "french-white-cxd4",
+    "title": "Französisch: nach ...cxd4 zurücknehmen",
+    "goal": "Die Bauernkette nach einem Tausch auf d4 erhalten",
+    "eco": "C02",
+    "side": "w",
+    "drillStartPly": 0,
+    "category": "established",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum und öffnest Linien für Dame und Läufer.",
+      "hint1": "Besetze das Zentrum mit einem Bauern.",
+      "hint2": "Ziehe den Königsbauern zwei Felder."
+     },
+     {
+      "san": "e6",
+      "uci": "e7e6",
+      "comment": "Schwarz bereitet ...d5 vor und wählt die Französische Verteidigung."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du stellst e4 und d4 nebeneinander ins Zentrum.",
+      "hint1": "Gewinne weiteren Raum mit einem Zentralbauern.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "d5",
+      "uci": "d7d5",
+      "comment": "Schwarz greift e4 an."
+     },
+     {
+      "san": "e5",
+      "uci": "e4e5",
+      "comment": "Du gewinnst Raum und bildest die Bauernkette d4–e5.",
+      "hint1": "Schiebe den angegriffenen e-Bauern vor.",
+      "hint2": "Ziehe e4 nach e5."
+     },
+     {
+      "san": "c5",
+      "uci": "c7c5",
+      "comment": "Schwarz greift die Basis deiner Bauernkette auf d4 an."
+     },
+     {
+      "san": "c3",
+      "uci": "c2c3",
+      "comment": "Du stützt d4 mit dem c-Bauern und hältst das Zentrum zusammen.",
+      "hint1": "Stütze d4 mit einem zweiten Bauern.",
+      "hint2": "Ziehe den Bauern von c2 nach c3."
+     },
+     {
+      "san": "cxd4",
+      "uci": "c5d4",
+      "comment": "Schwarz tauscht den c5-Bauern gegen deinen d4-Bauern. Der Bauer auf c3 kann zurücknehmen."
+     },
+     {
+      "san": "cxd4",
+      "uci": "c3d4",
+      "comment": "Du nimmst mit dem c-Bauern zurück. Damit stehen wieder weiße Bauern auf d4 und e5; die c-Linie ist geöffnet.",
+      "hint1": "Stelle nach dem Tausch wieder einen Bauern auf d4.",
+      "hint2": "Der Bauer auf c3 kann nach d4 schlagen."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt einen Springer und greift den Bauern auf d4 an."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caro-kann",
+  "title": "Gegen Caro-Kann",
+  "sub": "1. e4 c6 – Vorstoßvariante mit e5",
+  "lessons": [
+   {
+    "id": "caro-kann-white-bf5",
+    "title": "Caro-Kann: entwickeln gegen ...Bf5",
+    "goal": "Mit e5 Raum gewinnen und gegen den aktiven Läufer ruhig entwickeln",
+    "eco": "B12",
+    "side": "w",
+    "drillStartPly": 0,
+    "category": "established",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum und öffnest Linien für Dame und Läufer.",
+      "hint1": "Besetze das Zentrum mit einem Bauern.",
+      "hint2": "Ziehe den Königsbauern zwei Felder."
+     },
+     {
+      "san": "c6",
+      "uci": "c7c6",
+      "comment": "Schwarz bereitet ...d5 vor. Anders als im Französischen bleibt der Läufer auf c8 zunächst außerhalb der Bauernkette beweglich."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du stellst einen zweiten Bauern ins Zentrum und beanspruchst Raum auf e5 und c5.",
+      "hint1": "Ergänze den e-Bauern durch einen zweiten Zentralbauern.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "d5",
+      "uci": "d7d5",
+      "comment": "Schwarz greift deinen Bauern auf e4 an und stellt eine feste Bauernkette c6–d5 auf."
+     },
+     {
+      "san": "e5",
+      "uci": "e4e5",
+      "comment": "Du schiebst den angegriffenen Bauern vor. Der Raumgewinn erschwert dem schwarzen Königsspringer das natürliche Feld f6.",
+      "hint1": "Gewinne Raum, indem du den angegriffenen Bauern vorschiebst.",
+      "hint2": "Ziehe den Bauern von e4 nach e5."
+     },
+     {
+      "san": "Bf5",
+      "uci": "c8f5",
+      "comment": "Schwarz entwickelt den weißfeldrigen Läufer, bevor ...e6 die eigene Bauernkette schließt."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst den Königsspringer, stützt d4 und bereitest die kurze Rochade vor.",
+      "hint1": "Entwickle eine Figur und bereite die Rochade vor.",
+      "hint2": "Der Königsspringer gehört nach f3."
+     },
+     {
+      "san": "e6",
+      "uci": "e7e6",
+      "comment": "Schwarz stützt d5 und öffnet dem Läufer auf f8 den Weg, schließt aber den bereits entwickelten Läufer auf f5 nicht ein."
+     },
+     {
+      "san": "Be2",
+      "uci": "f1e2",
+      "comment": "Du entwickelst den Läufer auf ein sicheres Feld und kannst als Nächstes kurz rochieren.",
+      "hint1": "Entwickle die letzte Figur, die du vor der kurzen Rochade noch bewegen musst.",
+      "hint2": "Stelle den Läufer von f1 nach e2."
+     },
+     {
+      "san": "c5",
+      "uci": "c6c5",
+      "comment": "Schwarz greift mit dem c-Bauern deine Bauernkette an. Der wichtigste Druck richtet sich gegen ihre Basis auf d4."
+     }
+    ]
+   },
+   {
+    "id": "caro-kann-white-c5",
+    "title": "Caro-Kann: auf den frühen Hebel ...c5 reagieren",
+    "goal": "Den frühen Angriff auf d4 erkennen, die Spannung lösen und entwickeln",
+    "eco": "B12",
+    "side": "w",
+    "drillStartPly": 0,
+    "category": "established",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum und öffnest Linien für Dame und Läufer.",
+      "hint1": "Beginne mit einem Bauernzug ins Zentrum.",
+      "hint2": "Ziehe den Königsbauern zwei Felder."
+     },
+     {
+      "san": "c6",
+      "uci": "c7c6",
+      "comment": "Schwarz bereitet ...d5 vor und hält sich die Entwicklung des Läufers auf c8 offen."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Mit zwei Bauern nebeneinander kontrollierst du wichtige Zentralfelder.",
+      "hint1": "Baue neben e4 einen zweiten Zentralbauern auf.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "d5",
+      "uci": "d7d5",
+      "comment": "Schwarz greift e4 an und fordert eine Entscheidung im Zentrum."
+     },
+     {
+      "san": "e5",
+      "uci": "e4e5",
+      "comment": "Du schiebst den angegriffenen Bauern vor und gewinnst Raum.",
+      "hint1": "Halte den Bauern im Zentrum, indem du ihn vorschiebst.",
+      "hint2": "Ziehe e4 nach e5."
+     },
+     {
+      "san": "c5",
+      "uci": "c6c5",
+      "comment": "Schwarz greift sofort deinen Bauern auf d4 an. Der c-Bauer, der den Aufbau mit ...c6 vorbereitet hat, zieht nun weiter nach c5."
+     },
+     {
+      "san": "dxc5",
+      "uci": "d4c5",
+      "comment": "Du löst die Spannung und nimmst auf c5. Den Mehrbauern wirst du nicht dauerhaft halten; wichtiger ist, Schwarz Zeit zum Zurücknehmen zu kosten.",
+      "hint1": "Löse den Druck auf d4 durch einen Tausch.",
+      "hint2": "Der Bauer auf d4 kann den Angreifer auf c5 schlagen."
+     },
+     {
+      "san": "e6",
+      "uci": "e7e6",
+      "comment": "Schwarz öffnet dem Läufer auf f8 die Diagonale zum Bauern auf c5 und bereitet dessen Rückgewinn vor."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst eine Figur, stützt e5 und bereitest die kurze Rochade vor, statt den c5-Bauern mit weiteren Zügen festhalten zu wollen.",
+      "hint1": "Entwickle eine Figur und stütze zugleich deinen vorgerückten Bauern.",
+      "hint2": "Der Königsspringer kann nach f3."
+     },
+     {
+      "san": "Bxc5",
+      "uci": "f8c5",
+      "comment": "Schwarz gewinnt den vorübergehend abgegebenen Bauern zurück und entwickelt dabei den Läufer. Das Material ist wieder ausgeglichen."
+     }
+    ]
+   },
+   {
+    "id": "caro-kann-white-e6",
+    "title": "Caro-Kann: Raum nutzen gegen ...e6",
+    "goal": "Den Raumvorteil sichern, das Zentrum stützen und Figuren entwickeln",
+    "eco": "B12",
+    "side": "w",
+    "drillStartPly": 0,
+    "category": "slow",
+    "weight": 0,
+    "moves": [
+     {
+      "san": "e4",
+      "uci": "e2e4",
+      "comment": "Du besetzt das Zentrum und öffnest Linien für Dame und Läufer.",
+      "hint1": "Besetze das Zentrum mit einem Bauern.",
+      "hint2": "Ziehe den Königsbauern zwei Felder."
+     },
+     {
+      "san": "c6",
+      "uci": "c7c6",
+      "comment": "Schwarz bereitet ...d5 vor. Caro-Kann gibt Schwarz eine solide Bauernbasis für diesen Vorstoß."
+     },
+     {
+      "san": "d4",
+      "uci": "d2d4",
+      "comment": "Du nutzt den Raum und stellst zwei Bauern nebeneinander ins Zentrum.",
+      "hint1": "Ergänze deinen ersten Zentralbauern.",
+      "hint2": "Ziehe den d-Bauern zwei Felder."
+     },
+     {
+      "san": "d5",
+      "uci": "d7d5",
+      "comment": "Schwarz greift e4 an."
+     },
+     {
+      "san": "e5",
+      "uci": "e4e5",
+      "comment": "Du schiebst den angegriffenen Bauern vor und gewinnst Raum am Königsflügel.",
+      "hint1": "Gewinne Raum mit dem angegriffenen Bauern.",
+      "hint2": "Ziehe e4 nach e5."
+     },
+     {
+      "san": "e6",
+      "uci": "e7e6",
+      "comment": "Schwarz stützt d5, schließt damit aber den Läufer auf c8 hinter der eigenen Bauernkette ein."
+     },
+     {
+      "san": "Nf3",
+      "uci": "g1f3",
+      "comment": "Du entwickelst den Königsspringer, deckst d4 und bereitest die Rochade vor.",
+      "hint1": "Entwickle eine Figur, die d4 zusätzlich schützt.",
+      "hint2": "Ziehe den Königsspringer nach f3."
+     },
+     {
+      "san": "c5",
+      "uci": "c6c5",
+      "comment": "Schwarz greift die Basis deiner Bauernkette auf d4 an."
+     },
+     {
+      "san": "c3",
+      "uci": "c2c3",
+      "comment": "Du stützt d4 mit dem c-Bauern und erhältst die Bauernkette c3–d4–e5. Danach sollen die übrigen Figuren folgen.",
+      "hint1": "Stütze die Basis deiner Bauernkette mit einem Nachbarbauern.",
+      "hint2": "Ziehe den Bauern von c2 nach c3."
+     },
+     {
+      "san": "Nc6",
+      "uci": "b8c6",
+      "comment": "Schwarz entwickelt den Damenspringer und erhöht den Druck auf d4."
+     }
+    ]
+   }
+  ]
+ }
+]

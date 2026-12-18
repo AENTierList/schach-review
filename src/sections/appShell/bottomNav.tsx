@@ -8,6 +8,7 @@ export const BOTTOM_NAV_HEIGHT = 64;
 const TABS = [
   { label: "Start", href: "/", icon: "mdi:home-variant" },
   { label: "Training", href: "/training", icon: "mdi:target" },
+  { label: "Openings", href: "/openings", icon: "mdi:book-open-variant" },
   { label: "Freunde", href: "/friends", icon: "mdi:account-group" },
   { label: "Analyse", href: "/analysis", icon: "mdi:magnify-scan" },
   { label: "Optionen", href: "/settings", icon: "mdi:cog" },
