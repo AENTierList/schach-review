@@ -1,6 +1,7 @@
 /**
- * Eröffnungskurse: Lektionen aus scmstorz/chess-opening-coach (MIT), siehe
- * scripts/opening-courses. Der Fortschritt liegt nur auf dem Gerät.
+ * Eröffnungskurse aus chess-opening-coach (MIT), OpenRep (CC BY-SA 4.0) und
+ * Opening Gym (MIT), ins Deutsche übersetzt – siehe scripts/opening-courses.
+ * Der Fortschritt liegt nur auf dem Gerät.
  */
 import { Chess, Color } from "chess.js";
 import data from "@/data/openingCourses.json";
@@ -23,13 +24,29 @@ export interface Lesson {
   drillStartPly: number;
   category?: string;
   weight: number;
+  /** Kapitel innerhalb des Kurses (OpenRep) */
+  chapter?: string;
+  /** Einleitung vor dem ersten Zug */
+  intro?: string;
+  /** „Falle“, „Warnung“ oder „Nebenvariante“ */
+  tag?: string;
   moves: CourseMove[];
 }
+
+export type CourseSide = "w" | "b" | "both";
+
+export type CourseSource = "coach" | "openrep" | "opening-gym";
 
 export interface Course {
   id: string;
   title: string;
   sub: string;
+  /** Mit welcher Farbe du in diesem Kurs spielst */
+  side: CourseSide;
+  source: CourseSource;
+  description?: string;
+  /** Kernideen als Stichpunkte */
+  ideas?: string[];
   lessons: Lesson[];
 }
 

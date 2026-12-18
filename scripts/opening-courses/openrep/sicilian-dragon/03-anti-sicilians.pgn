@@ -1,0 +1,40 @@
+[Title "3.Bb5+: the Moscow"]
+[Id "moscow"]
+[Summary "White gives check. Block with ...Bd7 and trade."]
+
+1. e4 c5 2. Nf3 d6 3. Bb5+ {The Moscow Variation: White avoids the Open Sicilian.} Bd7 {Block and offer a trade.} 4. Bxd7+ Qxd7 {Recapture with the queen so the b8-knight can still go to c6.} 5. c4 {The Maroczy-style bind.} Nc6 {Develop and hit d4.} 6. Nc3 g6 {Fianchetto anyway: the dragon bishop is still our best piece. [%cal Gf8g7]} 7. d4 cxd4 {Trade the wing pawn for a centre pawn.} 8. Nxd4 Bg7 {Pressure the d4 knight along the diagonal.} 9. Be3 Nf6 {Develop and hit e4.} 10. f3 O-O {Solid. We'll aim for ...a6 and ...b5 or ...e6 and ...d5 breaks.}
+
+[Title "2.c3: the Alapin"]
+[Id "alapin"]
+[Summary "White wants a big centre with d4. Hit e4 with ...Nf6."]
+
+1. e4 c5 2. c3 {The Alapin: White prepares d4.} Nf6 {Attack e4 straight away.} 3. e5 Nd5 {The knight is centralised and well placed.} 4. d4 cxd4 {Trade, so the c-file opens for us.} 5. Nf3 Nc6 {Pressure d4.} 6. cxd4 d6 {Challenge e5.} 7. Bc4 Nb6 {Kick the bishop.} 8. Bb5 dxe5 {Take on e5 and open the centre.} 9. Nxe5 Bd7 {Trade off White's active pieces. A comfortable, equal position for Black.}
+
+[Title "2.Nc3: Closed Sicilian"]
+[Id "closed"]
+[Summary "White fianchettoes. Mirror with ...g6 and go for ...e6 and ...Nge7."]
+
+1. e4 c5 2. Nc3 {The Closed Sicilian.} Nc6 {Develop and control d4.} 3. g3 g6 {Mirror White's fianchetto.} 4. Bg2 Bg7 {The dragon bishop again.} 5. d3 d6 {Solid: control e5.} 6. f4 e6 {Prepare ...Nge7 so our f-pawn stays free.} 7. Nf3 Nge7 {On e7 the knight keeps the long diagonal open and can go to f5 or c6 later.} 8. O-O O-O {Solid. We'll aim for ...Rb8 and ...b5 on the queenside while White goes for f5. [%cal Gb7b5]}
+
+[Title "Grand Prix Attack: 2.Nc3 and 3.f4"]
+[Id "grand-prix"]
+[Summary "White goes for a quick kingside attack. Fianchetto, play ...e6 and strike back with ...d5."]
+[Kind "alternative"]
+
+1. e4 c5 2. Nc3 Nc6 3. f4 {The Grand Prix: White wants f5 and a kingside attack.} g6 {Fianchetto, Dragon-style.} 4. Nf3 Bg7 {The bishop eyes the long diagonal and e5.} 5. Bc4 e6 {Blunt the c4-bishop and stop f5 from opening lines easily.} 6. f5 Nge7 {Develop and add a defender to f5 and g6.} 7. fxe6 fxe6 {Recapture toward the centre: our pawns now cover d5 and f5.} 8. d3 d5 {Strike in the centre. Our pawns control the key squares and the c4-bishop is hit. [%cal Gd5c4]}
+
+[Title "Off-book: Moscow 9.O-O?"]
+[Id "off-moscow-oo"]
+[Summary "White castles and forgets the d4-knight is attacked by our bishop. Take it."]
+[Kind "trap"]
+[Maia "1100=0.169,1500=0.071,1900=0.005"]
+
+1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Qxd7 5. c4 Nc6 6. Nc3 g6 7. d4 cxd4 8. Nxd4 Bg7 9. O-O? {Castling leaves the d4-knight attacked twice and defended once.} Bxd4 {Take it.} 10. Nd5 {White threatens Nc7+.} Bg7 {Retreat to safety: the bishop returns to its long diagonal.} 11. Be3 Nh6 {Develop and defend. We are a piece up.}
+
+[Title "Off-book: Alapin 8.Ng5?"]
+[Id "off-alapin-ng5"]
+[Summary "White's knight leaves the defence of e5. Take the bishop, then the pawn."]
+[Kind "trap"]
+[Maia "1100=0.119,1500=0.044,1900=0.012"]
+
+1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 7. Bc4 Nb6 8. Ng5? {White aims at f7, but the c4-bishop and e5-pawn are now loose.} Nxc4 {Take the bishop.} 9. Qf3 {Threatening Qxf7#!} N4xe5 {Take e5 with the knight, which also blocks the queen from f7. [%cal Ge5f7]} 10. dxe5 Nxe5 {We have won two pawns and a bishop for a knight. Black is winning.}

@@ -68,4 +68,6 @@ public/piece/riohacha | |
 Pfad | Quelle | Lizenz
 --- | --- | ---
 src/lib/review/tagger | [ornicar/lichess-puzzler](https://github.com/ornicar/lichess-puzzler) (tagger/cook.py, util.py, test.py) | AGPL-3.0
-scripts/opening-courses, src/data/openingCourses.json | [scmstorz/chess-opening-coach](https://github.com/scmstorz/chess-opening-coach), © 2026 Sacha Storz | MIT
+scripts/opening-courses/*.pgn, Coach-Kurse in src/data/openingCourses.json | [scmstorz/chess-opening-coach](https://github.com/scmstorz/chess-opening-coach), © 2026 Sacha Storz | MIT
+scripts/opening-courses/openrep, Texte der OpenRep-Kurse in src/data/openingCourses.json (übersetzt) | [OpenRep](https://github.com/mje07/openrep) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+scripts/opening-courses/opening-gym, Opening-Gym-Kurse in src/data/openingCourses.json (übersetzt) | Opening Gym contributors | [MIT](https://github.com/Amansome/opening-gym/blob/main/LICENSE)

@@ -1,5 +1,6 @@
 import { expect, Page, test } from "@playwright/test";
 import { mockApis } from "./mocks";
+import courses from "../src/data/openingCourses.json";
 
 const tap = (page: Page, square: string) =>
   page.locator(`[data-square="${square}"]`).first().click();
@@ -66,11 +67,50 @@ test("Openings: Kurs öffnen, Lektion mit Fehlversuch und Tipp durchspielen", as
   });
 
   await page.getByRole("button", { name: "Weiter" }).click();
-  await expect(fb).toContainText("Sizilianisch gegen ...Nc6");
+  await expect(fb).toContainText("Sizilianisch gegen ...Sc6");
   await page.getByRole("button", { name: "Beenden" }).click();
   await expect(page.getByTestId("lesson-sicilian-white-d6")).toBeVisible();
   await page.getByRole("button", { name: "Alle Kurse" }).click();
   await expect(page.getByTestId("course-sizilianisch")).toContainText(
     "1/3 Lektionen"
   );
+});
+
+test("Openings: Kurs mit Schwarz – Brett gedreht, Falle durchspielen", async ({
+  page,
+}) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/openings");
+  await expect(page.getByTestId("course-group-w")).toContainText("Mit Weiß");
+  await expect(page.getByTestId("course-group-b")).toContainText("Mit Schwarz");
+  await page.getByTestId("course-og-petrov-defence").click();
+  await expect(page.getByTestId("course-ideas")).toBeVisible();
+  await expect(page.getByText("Falle").first()).toBeVisible();
+  await page.getByRole("button", { name: "Kurs starten" }).click();
+
+  const lesson = courses.find((c) => c.id === "og-petrov-defence")!.lessons[0];
+  const fb = page.getByTestId("opening-feedback");
+  await expect(fb).toContainText(lesson.title);
+
+  // Tipp-Stufe 1 nennt die Figur, Stufe 2 das Feld
+  await expect(page.getByTestId("opening-reply")).toContainText(
+    "Antwort: 1. e4"
+  );
+  await page.getByRole("button", { name: "Tipp" }).click();
+  await expect(fb).toContainText("Ziehe mit einem Bauern");
+
+  for (const [ply, m] of lesson.moves.entries()) {
+    if (ply % 2 === 0) continue;
+    // erst die Antwort von Weiß abwarten
+    await expect(page.getByTestId("opening-reply")).toContainText(
+      `Antwort: ${(ply - 1) / 2 + 1}.`
+    );
+    await play(page, m.uci);
+    await expect(fb).toHaveAttribute("data-kind", "ok");
+  }
+  await expect(fb).toContainText("geschafft");
+  // Schwarz unten: a8 steht rechts unten
+  const a8 = await page.locator('[data-square="a8"]').first().boundingBox();
+  const h1 = await page.locator('[data-square="h1"]').first().boundingBox();
+  expect(a8!.y).toBeGreaterThan(h1!.y);
 });

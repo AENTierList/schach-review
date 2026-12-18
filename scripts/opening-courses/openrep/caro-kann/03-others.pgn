@@ -1,0 +1,46 @@
+[Title "Exchange Variation"]
+[Id "exchange"]
+[Summary "White trades on d5 and plays Bd3. Develop ...Bg4 and ...Qd7."]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 {The pawn structure is symmetrical, with a half-open c-file for us.} 4. Bd3 Nc6 {Pressure on d4.} 5. c3 Nf6 {Develop and control e4.} 6. Bf4 Bg4 {Develop the bishop actively before ...e6, as always.} 7. Qb3 {White attacks b7.} Qd7 {Defend b7 with the queen. Our queen also connects with the bishop.} 8. Nd2 e6 {Now that the bishop is out, ...e6 builds a solid chain.} 9. Ngf3 Bxf3 {Trade before White plays Ne5.} 10. Nxf3 Bd6 {Activate the bishop. We'll castle and play ...b5–b4 in a minority attack of our own! [%cal Gb7b5,Gb5b4]}
+
+[Title "Fantasy Variation: 3.f3"]
+[Id "fantasy"]
+[Summary "White props up e4 with f3. Play ...e6 and pin with ...Bb4."]
+
+1. e4 c6 2. d4 d5 3. f3 {The Fantasy: aggressive but a little loosening.} e6 {Solid. Now ...Bb4 and ...c5 are coming.} 4. Nc3 Bb4 {Pin the knight and pressure e4. [%cal Gb4c3]} 5. Bd2 Ne7 {The knight goes to e7 so the f-pawn stays free.} 6. a3 Bxc3 {Take the knight before it can recapture with the pawn.} 7. Bxc3 O-O {Castle first. With the centre still closed, there is no rush to open lines.} 8. Ne2 b6 {Prepare ...Ba6 to trade off our worst piece, and get ready for ...c5. [%cal Gc8a6]} 9. Qd2 c5 {Strike at d4! White's f3 pawn means e4 has less support, so the centre is shaky. [%cal Gc5d4]} 10. exd5 exd5 {Recapture with the pawn. We get a solid d5 point and an open e-file for our rook, and White's king still has to decide where to live.}
+
+[Title "Two Knights: 2.Nc3 and 3.Nf3"]
+[Id "two-knights"]
+[Summary "White develops knights first. Pin with ...Bg4 and trade."]
+
+1. e4 c6 2. Nc3 d5 {Challenge e4, Caro-Kann style.} 3. Nf3 {The Two Knights Variation.} Bg4 {Pin the knight. If White kicks, we trade bishop for knight.} 4. h3 Bxf3 {Give up the bishop pair to get a solid centre.} 5. Qxf3 e6 {Solid. Our pawns on light squares work well with the remaining bishop on f8.} 6. d3 Nf6 {Develop the knight to its best square.} 7. Bd2 Nbd7 {Flexible development. We'll play ...Bc5 or ...Be7 and castle.} 8. O-O-O Qb6 {Our queen eyes b2 and f2. A solid, comfortable position. [%cal Gb6b2,Gb6f2]}
+
+[Title "Panov-Botvinnik Attack: 4.c4"]
+[Id "panov"]
+[Summary "White plays c4 for an isolated d-pawn position. Blockade d5 and pressure d4."]
+[Kind "alternative"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 {The Panov: White attacks d5 again and aims for active piece play.} Nf6 {Develop and defend d5.} 5. Nc3 e6 {Solid: we support d5 and open the bishop.} 6. Nf3 Be7 {Develop calmly and get ready to castle.} 7. cxd5 Nxd5 {Recapture with the knight. White will be left with an isolated pawn on d4. [%csl Rd4]} 8. Bd3 Nc6 {Develop and pressure d4 straight away.} 9. O-O O-O {Castle. Our plan is simple: blockade d5, trade pieces, and target the d4-pawn.} 10. Re1 Bf6 {The bishop joins the attack on d4. Black has a very comfortable game. [%cal Gf6d4,Gc6d4]}
+
+[Title "Accelerated Panov: 2.c4"]
+[Id "accelerated-panov"]
+[Summary "White plays c4 on move two. Recapture with the knight, develop fast and pin with ...Bg4."]
+[Kind "alternative"]
+
+1. e4 c6 2. c4 {White fights for d5 immediately.} d5 {Challenge the centre anyway.} 3. exd5 cxd5 {Recapture toward the centre.} 4. cxd5 Nf6 {Don't rush to take back: develop with a threat on d5 first.} 5. Nc3 Nxd5 {Now recapture. Our knight is beautifully centralised.} 6. Nf3 Nc6 {Develop and eye d4.} 7. d4 Bg4 {Pin the knight and put more pressure on d4. [%cal Gg4f3]} 8. Qb3 {White hits b7 and our d5-knight.} Bxf3 {Give up the bishop to wreck White's pawns.} 9. gxf3 e6 {Defend the d5-knight. If White grabs b7 now, our pieces become very active against White's exposed queen. White's kingside pawns are broken, and we have a solid, easy position.}
+
+[Title "Hillbilly Attack: 2.Bc4 and Qh5"]
+[Id "hillbilly"]
+[Summary "White goes for a cheap shot on f7. Block it with ...g6 and enjoy the extra time."]
+[Kind "alternative"]
+
+1. e4 c6 2. Bc4 {Unusual. White hopes to set up Qh5 and Qxf7.} d5 {Hit the bishop at once.} 3. Bb3 dxe4 {Grab the pawn. Now White's queen sortie comes.} 4. Qh5 {Threatening Qxf7+. [%cal Gh5f7] [%csl Rf7]} g6 {Block the queen's line to f7. Simple and strong.} 5. Qe2 Nf6 {Develop and defend e4.} 6. Nc3 Bf5 {Another defender for e4, and our bishop is active.} 7. f3 exf3 {Take, so White can't play fxe4.} 8. Nxf3 Bg7 {Complete development. We are a pawn up with a great position.}
+
+[Title "Off-book: Hillbilly 7.d3?"]
+[Id "off-hillbilly-d3"]
+[Summary "White opens the d-file too early. Take twice and trade queens a pawn up."]
+[Kind "trap"]
+[Maia "1100=0.257,1500=0.127,1900=0.079"]
+
+1. e4 c6 2. Bc4 d5 3. Bb3 dxe4 4. Qh5 g6 5. Qe2 Nf6 6. Nc3 Bf5 7. d3? {White tries to open lines, but our e4-pawn simply takes, and the d-file opens for our queen.} exd3 {Take.} 8. cxd3 Qxd3 {And take again. The d3-pawn was only defended by the queen.} 9. Qxd3 Bxd3 {We are two pawns up in the endgame.}

@@ -4,6 +4,7 @@ import { CLASSIFICATION_COLORS } from "@/constants";
 import {
   COURSES,
   Course,
+  CourseSide,
   fenAt,
   findLesson,
   isLearnerMove,
@@ -23,7 +24,7 @@ import { Icon } from "@iconify/react";
 import { Box, Button, ButtonBase, Typography } from "@mui/material";
 import { Chess } from "chess.js";
 import { useRouter } from "next/router";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import { Arrow } from "react-chessboard/dist/chessboard/types";
 
 const useBoardWidth = () => {
@@ -87,65 +88,115 @@ const ProgressBar = ({ value }: { value: number }) => (
 const solvedCount = (course: Course, progress: ProgressMap) =>
   course.lessons.filter((l) => progress[l.id]?.done).length;
 
-function Overview() {
+const GROUPS: { side: CourseSide; title: string; swatch: string }[] = [
+  { side: "w", title: "Mit Weiß", swatch: "#f4f4f2" },
+  { side: "b", title: "Mit Schwarz", swatch: "#1f1e1c" },
+  {
+    side: "both",
+    title: "Beide Farben",
+    swatch: "linear-gradient(135deg, #f4f4f2 50%, #1f1e1c 50%)",
+  },
+];
+
+function CourseCard({
+  course: c,
+  progress,
+}: {
+  course: Course;
+  progress: ProgressMap;
+}) {
   const router = useRouter();
+  const solved = solvedCount(c, progress);
+  return (
+    <ButtonBase
+      data-testid={`course-${c.id}`}
+      onClick={() => router.push(`/openings?c=${c.id}`)}
+      sx={{
+        display: "block",
+        textAlign: "left",
+        p: 1.75,
+        borderRadius: 3,
+        backgroundColor: COLORS.surface,
+      }}
+    >
+      <Box display="flex" alignItems="center" gap={1.5}>
+        <Icon icon="mdi:book-open-variant" width={30} color={COLORS.green} />
+        <Box flex={1} minWidth={0}>
+          <Typography fontWeight={900} fontSize={17}>
+            {c.title}
+          </Typography>
+          <Typography
+            fontSize={13}
+            color="text.secondary"
+            sx={{
+              display: "-webkit-box",
+              WebkitLineClamp: 2,
+              WebkitBoxOrient: "vertical",
+              overflow: "hidden",
+            }}
+          >
+            {c.sub}
+          </Typography>
+        </Box>
+        <Icon icon="mdi:chevron-right" width={24} />
+      </Box>
+      <Box display="flex" alignItems="center" gap={1} mt={1.25}>
+        <Box flex={1}>
+          <ProgressBar value={solved / c.lessons.length} />
+        </Box>
+        <Typography fontSize={12} color="text.secondary">
+          {solved}/{c.lessons.length} Lektionen
+        </Typography>
+      </Box>
+    </ButtonBase>
+  );
+}
+
+function Overview() {
   const [progress] = useProgress();
+  const lessons = COURSES.reduce((n, c) => n + c.lessons.length, 0);
   return (
     <Box px={2} pt={2} pb={4}>
       <PageTitle title={`${APP_NAME} – Openings`} />
       <Typography variant="h5">Openings</Typography>
       <Typography color="text.secondary" fontSize={14} mt={0.5}>
-        Eröffnungskurse für Weiß mit 1. e4: Du spielst deine Züge selbst, jeder
-        Zug wird erklärt – mit Tipps, wenn du hängst.
+        {COURSES.length} Eröffnungskurse mit {lessons} Lektionen: Du spielst
+        deine Züge selbst, jeder Zug wird erklärt – mit Tipps, wenn du hängst.
       </Typography>
 
-      <Box display="flex" flexDirection="column" gap={1.25} mt={2}>
-        {COURSES.map((c) => {
-          const solved = solvedCount(c, progress);
-          return (
-            <ButtonBase
-              key={c.id}
-              data-testid={`course-${c.id}`}
-              onClick={() => router.push(`/openings?c=${c.id}`)}
-              sx={{
-                display: "block",
-                textAlign: "left",
-                p: 1.75,
-                borderRadius: 3,
-                backgroundColor: COLORS.surface,
-              }}
-            >
-              <Box display="flex" alignItems="center" gap={1.5}>
-                <Icon
-                  icon="mdi:book-open-variant"
-                  width={30}
-                  color={COLORS.green}
-                />
-                <Box flex={1} minWidth={0}>
-                  <Typography fontWeight={900} fontSize={17}>
-                    {c.title}
-                  </Typography>
-                  <Typography fontSize={13} color="text.secondary">
-                    {c.sub}
-                  </Typography>
-                </Box>
-                <Icon icon="mdi:chevron-right" width={24} />
-              </Box>
-              <Box display="flex" alignItems="center" gap={1} mt={1.25}>
-                <Box flex={1}>
-                  <ProgressBar value={solved / c.lessons.length} />
-                </Box>
-                <Typography fontSize={12} color="text.secondary">
-                  {solved}/{c.lessons.length} Lektionen
-                </Typography>
-              </Box>
-            </ButtonBase>
-          );
-        })}
-      </Box>
+      {GROUPS.map((g) => {
+        const list = COURSES.filter((c) => c.side === g.side);
+        if (!list.length) return null;
+        return (
+          <Box key={g.side} data-testid={`course-group-${g.side}`} mt={2.5}>
+            <Box display="flex" alignItems="center" gap={1} mb={1}>
+              <Box
+                width={18}
+                height={18}
+                borderRadius={1}
+                border={`1px solid ${COLORS.border}`}
+                sx={{ background: g.swatch }}
+              />
+              <Typography fontWeight={900} fontSize={18}>
+                {g.title}
+              </Typography>
+              <Typography fontSize={13} color="text.secondary">
+                {list.length} Kurse
+              </Typography>
+            </Box>
+            <Box display="flex" flexDirection="column" gap={1.25}>
+              {list.map((c) => (
+                <CourseCard key={c.id} course={c} progress={progress} />
+              ))}
+            </Box>
+          </Box>
+        );
+      })}
 
       <Typography fontSize={12} color="text.secondary" mt={3}>
-        Kursinhalte: chess-opening-coach von Sacha Storz (MIT-Lizenz).
+        Kursinhalte (übersetzt): OpenRep (CC BY-SA 4.0), Opening Gym
+        (MIT-Lizenz) und chess-opening-coach von Sacha Storz (MIT-Lizenz). Die
+        übersetzten OpenRep-Kurse stehen ebenfalls unter CC BY-SA 4.0.
       </Typography>
     </Box>
   );
@@ -173,6 +224,22 @@ function CourseView({ course }: { course: Course }) {
       <Typography color="text.secondary" fontSize={14}>
         {course.sub}
       </Typography>
+      {course.description && (
+        <Typography color="text.secondary" fontSize={13.5} mt={1}>
+          {course.description}
+        </Typography>
+      )}
+      {course.ideas && (
+        <Box
+          component="ul"
+          data-testid="course-ideas"
+          sx={{ pl: 2.5, my: 1, color: "text.secondary", fontSize: 13.5 }}
+        >
+          {course.ideas.map((idea) => (
+            <li key={idea}>{idea}</li>
+          ))}
+        </Box>
+      )}
 
       <Button
         variant="contained"
@@ -193,35 +260,68 @@ function CourseView({ course }: { course: Course }) {
             : p?.done
               ? "mdi:check-circle-outline"
               : "mdi:circle-outline";
+          const chapter =
+            l.chapter && l.chapter !== course.lessons[i - 1]?.chapter
+              ? l.chapter
+              : undefined;
           return (
-            <ButtonBase
-              key={l.id}
-              data-testid={`lesson-${l.id}`}
-              onClick={() => router.push(`/openings?l=${l.id}`)}
-              sx={{
-                display: "flex",
-                justifyContent: "flex-start",
-                gap: 1.25,
-                textAlign: "left",
-                p: 1.5,
-                borderRadius: 2.5,
-                backgroundColor: COLORS.surface,
-              }}
-            >
-              <Icon
-                icon={icon}
-                width={24}
-                color={p?.done ? COLORS.green : COLORS.textMuted}
-              />
-              <Box flex={1} minWidth={0}>
-                <Typography fontWeight={800} fontSize={15}>
-                  {i + 1}. {l.title}
+            <Fragment key={l.id}>
+              {chapter && (
+                <Typography fontWeight={900} fontSize={15} mt={i ? 1.5 : 0}>
+                  {chapter}
                 </Typography>
-                <Typography fontSize={12.5} color="text.secondary">
-                  {l.goal}
-                </Typography>
-              </Box>
-            </ButtonBase>
+              )}
+              <ButtonBase
+                data-testid={`lesson-${l.id}`}
+                onClick={() => router.push(`/openings?l=${l.id}`)}
+                sx={{
+                  display: "flex",
+                  justifyContent: "flex-start",
+                  gap: 1.25,
+                  textAlign: "left",
+                  p: 1.5,
+                  borderRadius: 2.5,
+                  backgroundColor: COLORS.surface,
+                }}
+              >
+                <Icon
+                  icon={icon}
+                  width={24}
+                  color={p?.done ? COLORS.green : COLORS.textMuted}
+                />
+                <Box flex={1} minWidth={0}>
+                  <Typography fontWeight={800} fontSize={15}>
+                    {i + 1}. {l.title}
+                    {l.tag && (
+                      <Box
+                        component="span"
+                        sx={{
+                          ml: 1,
+                          px: 0.75,
+                          py: 0.1,
+                          borderRadius: 1,
+                          fontSize: 11,
+                          fontWeight: 800,
+                          verticalAlign: "middle",
+                          backgroundColor: COLORS.surfaceRaised,
+                          color:
+                            l.tag === "Nebenvariante"
+                              ? "text.secondary"
+                              : COLORS.loss,
+                        }}
+                      >
+                        {l.tag}
+                      </Box>
+                    )}
+                  </Typography>
+                  {l.goal && (
+                    <Typography fontSize={12.5} color="text.secondary">
+                      {l.goal}
+                    </Typography>
+                  )}
+                </Box>
+              </ButtonBase>
+            </Fragment>
           );
         })}
       </Box>
@@ -271,7 +371,8 @@ function LessonView({
       return {
         kind: "info",
         title: lesson.title,
-        text: `Ziel: ${lesson.goal}`,
+        text:
+          lesson.intro ?? (lesson.goal ? `Ziel: ${lesson.goal}` : undefined),
       };
     const intro = lesson.moves
       .slice(0, start)

@@ -1,0 +1,40 @@
+[Title "Tartakower main line"]
+[Id "qgd-tartakower"]
+[Summary "Pin with Bg5, trade on d5 and pressure the c-file."]
+
+{The Queen's Gambit: we offer the c-pawn to drag Black's d-pawn away from the centre.}
+1. d4 {Take the centre.} d5 2. c4 {The Queen's Gambit. It's not really a gambit: if Black takes, we can usually win the pawn back. [%cal Gc4d5]} e6 {The Queen's Gambit Declined: Black holds d5 firmly.} 3. Nc3 {Pile up on d5. [%cal Gc3d5]} Nf6 4. Bg5 {Pin the knight that defends d5. [%cal Gg5d8]} Be7 {Black unpins.} 5. e3 {Open the light-squared bishop's path.} O-O 6. Nf3 {Develop the last minor piece toward the centre.} h6 {Black asks our bishop a question.} 7. Bh4 {Keep the pin.} b6 {The Tartakower: Black plans ...Bb7 to fight for the long diagonal.} 8. cxd5 {Release the tension at the right moment.} Nxd5 9. Bxe7 {Trade off Black's good bishop.} Qxe7 10. Nxd5 {Simplify.} exd5 11. Rc1 {Our rook takes the half-open c-file and eyes c7. We'll follow with Be2 or Bd3 and pressure Black's hanging pawns if they appear. [%cal Gc1c7]}
+
+[Title "Exchange variation: minority attack"]
+[Id "qgd-exchange"]
+[Summary "Trade on d5 early, then push your b-pawn to create weaknesses."]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 {The Exchange variation: we fix Black's pawn structure.} exd5 5. Bg5 {Pin the knight.} c6 6. Qc2 {A clever move: it stops ...Bf5, keeping Black's light-squared bishop passive. [%csl Rf5]} Be7 7. e3 {Solid.} Nbd7 8. Bd3 {Develop.} O-O 9. Nge2 {The knight goes to e2 to keep f2–f3 and e4 possible later.} Re8 10. O-O {Our plan: the minority attack. We'll play Rab1, b4 and b5 to create a weak pawn on c6. [%cal Gb2b4,Gb4b5]}
+
+[Title "Avoid the Elephant Trap"]
+[Id "elephant-trap"]
+[Summary "Black's ...Nbd7 sets a trap on d5. Don't take the pawn!"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 {This looks like it hangs d5. It doesn't!} 5. cxd5 {Trade to clarify the centre.} exd5 6. e3 {Don't play Nxd5?? Black answers ...Nxd5! and if Bxd8 then ...Bb4+ wins back the queen with an extra piece. Just develop calmly. [%csl Rd5]} c6 7. Bd3 {Develop the bishop.} Be7 8. Qc2 {Stop ...Bf5 and prepare to castle.} O-O 9. Nge2 {Same structure as the Exchange variation. The minority attack is coming.}
+
+[Title "Tarrasch Defence: 3...c5"]
+[Id "tarrasch"]
+[Summary "Black accepts an isolated pawn for active pieces. Fianchetto and pressure d5."]
+[Kind "alternative"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c5 {The Tarrasch: Black fights for the centre at once, accepting an isolated pawn.} 4. cxd5 {Take on d5 to fix Black's structure.} exd5 5. Nf3 {Develop and put a piece on d4 soon.} Nc6 6. g3 {The fianchetto: the bishop on g2 will stare straight at the d5-pawn. [%cal Gf1g2,Gg2d5]} Nf6 7. Bg2 {The bishop takes up its post.} Be7 8. O-O {Castle.} O-O 9. Bg5 {Pin the knight that defends d5. Next we pile up with Rc1, dxc5 or Nxd4 ideas. The isolated pawn is a long-term target. [%cal Gg5f6] [%csl Rd5]}
+
+[Title "Ragozin: 4...Bb4"]
+[Id "ragozin"]
+[Summary "Black pins the c3-knight. Clarify the centre with cxd5, then pin back with Bg5."]
+[Kind "alternative"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 {Develop the knight first.} Bb4 {The Ragozin: Black pins our knight, a mix of QGD and Nimzo-Indian ideas.} 5. cxd5 {Clarify the centre so Black can't take on c4 later.} exd5 6. Bg5 {Pin back! Black's knight on f6 is now under pressure too.} Nbd7 7. e3 {Support d4 and open the f1-bishop.} c5 8. Bd3 {Develop toward Black's king. We'll castle next and keep a nice, healthy position. [%cal Gd3h7]}
+
+[Title "Off-book: Exchange 4...Bb4?"]
+[Id "off-exchange-bb4"]
+[Summary "In the Exchange, Black pins with ...Bb4 before recapturing. Check on a4 and the bishop falls."]
+[Kind "trap"]
+[Maia "1100=0.152,1500=0.106,1900=0.083"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Bb4? {Black pins instead of recapturing. The b4-bishop has no defender.} 5. Qa4+ {Fork: check and attack on b4. [%cal Ga4e8,Ga4b4]} c6 6. Qxb4 {Win the bishop.} a5 7. Qb3 {Keep the queen safe. We are a piece up.}
