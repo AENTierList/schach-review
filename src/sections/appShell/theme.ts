@@ -78,7 +78,7 @@ export const appThemeFor = (mode: "dark" | "light"): Theme => {
             boxShadow: `0 4px 0 ${P.greenDark}`,
             "&:hover": {
               boxShadow: `0 4px 0 ${P.greenDark}`,
-              backgroundColor: mode === "dark" ? "#95c95f" : "#7aad46",
+              backgroundColor: mode === "dark" ? "#6ea7f5" : "#3474d0",
             },
             "&:active": {
               transform: "translateY(2px)",

@@ -4,7 +4,7 @@ Die App läuft als **Cloudflare Worker mit Static Assets** und GitHub-Anbindung 
 
 | | |
 |---|---|
-| Worker | `schach-review` (`https://schach-review.drachenkerl3986.workers.dev`) |
+| Worker | `chesscheck` (`https://chesscheck.drachenkerl3986.workers.dev`), bis 18.12.2026 `schach-review` |
 | Repository | `AENTierList/schach-review`, Branch `main` |
 | Build command (Cloudflare) | leer – `wrangler deploy` ruft selbst `npm run build` auf (`build.command` in `wrangler.jsonc`) |
 | Deploy command (Cloudflare) | `npx wrangler deploy` |

@@ -2,7 +2,7 @@
   // Cloudflare Worker mit Static Assets (Workers Builds, GitHub-Anbindung).
   // Build: `npm run build` â†’ out/ ; Deploy: `npx wrangler deploy`
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "schach-review",
+  "name": "chesscheck",
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-01",
   // Workers Builds führt nur `npx wrangler deploy` aus; der Export wird hier gebaut.

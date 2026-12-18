@@ -83,7 +83,7 @@ Eine Domain, ein Deployment, kein OpenNext nötig.
 
 ## Stand 10.12.2026 – drachiianalysis
 
-- App-Name `ChessCheck` (vorher drachiianalysis) (zentral in `src/config/app.ts`). Worker/Repo heißen weiter `schach-review`.
+- App-Name `ChessCheck` (vorher drachiianalysis) (zentral in `src/config/app.ts`). Worker heißt seit 18.12.2026 `chesscheck` (https://chesscheck.drachenkerl3986.workers.dev), das Repo weiter `schach-review`.
 - Login/Registrierung (Benutzername + Passwort), chess.com-Verknüpfung mit „Bist du das?“, alles in D1.
 - Neue Startseite: Ratings je Modus mit 30-Tage-Veränderung, Bilanz der letzten 20 Partien,
   Partieliste (Filter, Infinite Scroll, Pull-to-Refresh, 60-s-Polling, „Neu“-Markierung, Accuracy).
