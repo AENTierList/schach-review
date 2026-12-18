@@ -4,6 +4,7 @@ import { Icon } from "@iconify/react";
 const MASK_ICONS: Record<string, string> = {
   "custom:bullet": "/icons/timeclass/bullet.png",
   "custom:blitz": "/icons/timeclass/blitz.png",
+  "custom:rapid": "/icons/timeclass/rapid.png",
 };
 
 export default function TimeClassIcon({
