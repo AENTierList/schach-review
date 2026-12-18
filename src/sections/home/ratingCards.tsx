@@ -23,8 +23,8 @@ export const TIME_CLASSES: TimeClassInfo[] = [
   {
     key: "blitz",
     label: "Blitz",
-    icon: "mdi:lightning-bolt",
-    color: "#f2c94c",
+    icon: "custom:blitz",
+    color: "#fad541",
   },
   { key: "rapid", label: "Rapid", icon: "mdi:timer-outline", color: "#81b64c" },
   {
