@@ -3,6 +3,7 @@
  * Doku: https://lichess.org/api
  */
 import { sleep } from "@/lib/helpers";
+import { withPreciseClocks } from "@/lib/review/clock";
 import {
   formatTimeControl,
   GameSummary,
@@ -96,6 +97,8 @@ export interface LichessRawGame {
   players: { white: LichessRawPlayer; black: LichessRawPlayer };
   winner?: "white" | "black";
   pgn?: string;
+  /** Restzeit je Halbzug in Hundertstelsekunden (clocks=true) */
+  clocks?: number[];
   clock?: { initial: number; increment: number };
   daysPerTurn?: number;
 }
@@ -245,7 +248,7 @@ export const lichessToGameSummary = (
     id: `li-${raw.id}`,
     source: "lichess",
     url: `https://lichess.org/${raw.id}`,
-    pgn: raw.pgn,
+    pgn: withPreciseClocks(raw.pgn, raw.clocks),
     endTime: raw.lastMoveAt,
     timeClass: SPEED_TO_CLASS[raw.speed] ?? "rapid",
     timeControl: tc === "-" ? "–" : formatTimeControl(tc),

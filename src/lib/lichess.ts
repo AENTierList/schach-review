@@ -8,6 +8,7 @@ import {
 } from "@/types/lichess";
 import { formatUciPv } from "./chess";
 import { LoadedGame } from "@/types/game";
+import { withPreciseClocks } from "./review/clock";
 
 export const getLichessEval = async (
   fen: string,
@@ -117,7 +118,7 @@ export const fetchLichessGame = async (
     }
 
     const gameData: LichessGame = await res.json();
-    return gameData.pgn;
+    return withPreciseClocks(gameData.pgn, gameData.clocks);
   } catch (error) {
     console.error(error);
 
@@ -128,7 +129,7 @@ export const fetchLichessGame = async (
 const formatLichessGame = (data: LichessGame): LoadedGame => {
   return {
     id: data.id,
-    pgn: data.pgn || "",
+    pgn: withPreciseClocks(data.pgn || "", data.clocks),
     white: {
       name: data.players.white.user?.name || "White",
       rating: data.players.white.rating,

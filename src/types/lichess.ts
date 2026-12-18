@@ -43,6 +43,8 @@ export interface LichessGame {
   winner?: "white" | "black";
   moves: string;
   pgn: string;
+  /** Restzeit je Halbzug in Hundertstelsekunden */
+  clocks?: number[];
   clock: LichessClock;
   url?: string;
 }
