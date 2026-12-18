@@ -85,6 +85,17 @@ const num = (ply, san, first) =>
 for (const mc of MASTERCLASSES) {
   const pgn = readFileSync(join(SRC, `${mc.file}.pgn`), "utf8");
   const de = JSON.parse(readFileSync(join(SRC, `${mc.file}.de.json`), "utf8"));
+  // Tippfehler-Korrekturen für die englischen Kommentare (Züge bleiben 1:1)
+  const fixes = JSON.parse(
+    readFileSync(join(SRC, `${mc.file}.en-fixes.json`), "utf8")
+  );
+  const used = new Set();
+  const fixEn = (en) =>
+    fixes.reduce((t, [from, to], i) => {
+      if (!t.includes(from)) return t;
+      used.add(i);
+      return t.split(from).join(to);
+    }, en);
   const { headers, nodes } = parseStudy(pgn);
   const learner = headers.Orientation === "white" ? 0 : 1;
 
@@ -97,7 +108,7 @@ for (const mc of MASTERCLASSES) {
     if (!textIndex.has(en)) {
       if (!(en in de)) missing.push(en);
       textIndex.set(en, texts.length + 1);
-      texts.push([en, de[en] ?? en]);
+      texts.push([fixEn(en), de[en] ?? en]);
     }
     return textIndex.get(en);
   };
@@ -184,6 +195,11 @@ for (const mc of MASTERCLASSES) {
     // [Blatt, Kapitel, Drill-Start, Abzweig, Warnung]
     lessons,
   };
+  const unused = fixes.filter((_, i) => !used.has(i));
+  if (unused.length) {
+    console.error("Korrekturen ohne Treffer:", unused.map(([f]) => f));
+    process.exit(1);
+  }
   if (missing.length) {
     console.error(`${missing.length} Texte ohne Übersetzung:`);
     for (const m of missing.slice(0, 10)) console.error(" -", m.slice(0, 80));
