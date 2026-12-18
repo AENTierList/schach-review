@@ -48,6 +48,7 @@ import {
 import { useQuery } from "@tanstack/react-query";
 import { useRouter } from "next/router";
 import { ReactNode, useEffect, useMemo, useState } from "react";
+import { formatNumber, locale, pctUnit, tx } from "@/lib/i18n";
 
 const SOURCE_KEY = "ratingSource";
 
@@ -66,7 +67,7 @@ const CLASS_ROWS: C[] = [
 
 const longDate = (ms?: number) =>
   ms
-    ? new Date(ms).toLocaleDateString("de-DE", {
+    ? new Date(ms).toLocaleDateString(locale(), {
         day: "numeric",
         month: "long",
         year: "numeric",
@@ -187,13 +188,14 @@ function RecordBar({
       </Box>
       <Box display="flex" justifyContent="space-between" mt={0.4}>
         <Typography fontSize={11.5} color={COLORS.win} fontWeight={700}>
-          {win} S ({Math.round(w)} %)
+          {win} {tx("S", "W")} ({Math.round(w)}
+          {pctUnit()})
         </Typography>
         <Typography fontSize={11.5} color="text.secondary">
-          {draw} R
+          {draw} {tx("R", "D")}
         </Typography>
         <Typography fontSize={11.5} color={COLORS.loss} fontWeight={700}>
-          {loss} N
+          {loss} {tx("N", "L")}
         </Typography>
       </Box>
     </Box>
@@ -361,12 +363,19 @@ export default function ProfilePage() {
         }
       : ccRecord;
   const totalGames = record.win + record.draw + record.loss;
+  const historyMonths = Math.min(
+    24,
+    Math.max(
+      1,
+      Math.round((Date.now() - (series[0]?.t ?? Date.now())) / (30 * 86400_000))
+    )
+  );
   const ratingsLoading =
     src === "lichess" ? liUser.isLoading : ccStats.isLoading;
 
   return (
     <Box pb={3}>
-      <PageTitle title={`${APP_NAME} – Profil`} />
+      <PageTitle title={`${APP_NAME} – ${tx("Profil", "Profile")}`} />
 
       {/* Kopf */}
       <Box
@@ -377,11 +386,14 @@ export default function ProfilePage() {
         pt={0.5}
         height={48}
       >
-        <IconButton aria-label="Zurück" onClick={() => router.push("/")}>
+        <IconButton
+          aria-label={tx("Zurück", "Back")}
+          onClick={() => router.push("/")}
+        >
           <Icon icon="mdi:arrow-left" width={24} />
         </IconButton>
         <Typography fontWeight={800} fontSize={18} flex={1}>
-          Profil
+          {tx("Profil", "Profile")}
         </Typography>
         {hasLichess && (
           <Box pr={1}>
@@ -491,7 +503,7 @@ export default function ProfilePage() {
             {src === "chesscom" && p?.league && (
               <Chip
                 size="small"
-                label={`Liga: ${p.league}`}
+                label={tx(`Liga: ${p.league}`, `League: ${p.league}`)}
                 sx={{ fontWeight: 700, backgroundColor: COLORS.surfaceRaised }}
               />
             )}
@@ -501,7 +513,10 @@ export default function ProfilePage() {
 
       <Box px={2} display="flex" flexDirection="column" gap={1.5}>
         {/* Wertungen */}
-        <Section title="Wertungen" icon="mdi:chart-line-variant">
+        <Section
+          title={tx("Wertungen", "Ratings")}
+          icon="mdi:chart-line-variant"
+        >
           <Box display="flex" flexDirection="column" gap={1}>
             {modes.map((m) => {
               const tc = TIME_CLASSES.find((t) => t.key === m)!;
@@ -542,7 +557,7 @@ export default function ProfilePage() {
                         mb={0.5}
                       >
                         <Typography fontSize={12} color="text.secondary">
-                          Beste:{" "}
+                          {tx("Beste:", "Best:")}{" "}
                           <b style={{ color: "inherit" }}>
                             {entry.best?.rating ?? "–"}
                           </b>
@@ -564,7 +579,7 @@ export default function ProfilePage() {
                   {src === "lichess" && perf && (
                     <Box display="flex" justifyContent="space-between" mt={0.5}>
                       <Typography fontSize={12} color="text.secondary">
-                        {perf.games} Partien · ± {perf.rd}
+                        {perf.games} {tx("Partien", "games")} · ± {perf.rd}
                       </Typography>
                       {perf.prog !== 0 && (
                         <Typography
@@ -573,7 +588,7 @@ export default function ProfilePage() {
                           color={perf.prog > 0 ? COLORS.win : COLORS.loss}
                         >
                           {perf.prog > 0 ? "+" : ""}
-                          {perf.prog} (letzte 12)
+                          {perf.prog} {tx("(letzte 12)", "(last 12)")}
                         </Typography>
                       )}
                     </Box>
@@ -585,7 +600,10 @@ export default function ProfilePage() {
         </Section>
 
         {/* Verlauf */}
-        <Section title="Elo-Verlauf" icon="mdi:chart-bell-curve-cumulative">
+        <Section
+          title={tx("Elo-Verlauf", "Rating history")}
+          icon="mdi:chart-bell-curve-cumulative"
+        >
           <Box
             display="flex"
             gap={0.75}
@@ -610,9 +628,9 @@ export default function ProfilePage() {
           <Box display="flex" gap={0.5} mb={1}>
             {(
               [
-                ["3m", "3 Monate"],
-                ["1y", "1 Jahr"],
-                ["all", "Alles"],
+                ["3m", tx("3 Monate", "3 months")],
+                ["1y", tx("1 Jahr", "1 year")],
+                ["all", tx("Alles", "All")],
               ] as const
             ).map(([k, label]) => (
               <Chip
@@ -632,25 +650,38 @@ export default function ProfilePage() {
             testId="rating-chart"
             emptyText={
               src === "chesscom"
-                ? "Noch keine gewerteten Partien in den geladenen Monaten"
-                : "Noch kein Verlauf"
+                ? tx(
+                    "Noch keine gewerteten Partien in den geladenen Monaten",
+                    "No rated games in the loaded months yet"
+                  )
+                : tx("Noch kein Verlauf", "No history yet")
             }
           />
           {src === "chesscom" && (
             <Typography fontSize={11} color="text.secondary" mt={0.75}>
               {ccHistory.isFetching
-                ? "Ältere Monate werden geladen …"
-                : `Aus deinen chess.com-Partien der letzten ${Math.min(24, Math.max(1, Math.round((Date.now() - (series[0]?.t ?? Date.now())) / (30 * 86400_000))))} Monate.`}
+                ? tx("Ältere Monate werden geladen …", "Loading older months …")
+                : tx(
+                    historyMonths === 1
+                      ? "Aus deinen chess.com-Partien des letzten Monats."
+                      : `Aus deinen chess.com-Partien der letzten ${historyMonths} Monate.`,
+                    historyMonths === 1
+                      ? "From your chess.com games of the last month."
+                      : `From your chess.com games of the last ${historyMonths} months.`
+                  )}
             </Typography>
           )}
         </Section>
 
         {/* Bilanz & Konto */}
-        <Section title="Bilanz & Konto" icon="mdi:account-details">
+        <Section
+          title={tx("Bilanz & Konto", "Record & account")}
+          icon="mdi:account-details"
+        >
           {totalGames > 0 && (
             <Box mb={1.25}>
               <Typography fontSize={13} color="text.secondary" mb={0.5}>
-                {totalGames.toLocaleString("de-DE")} Partien
+                {formatNumber(totalGames)} {tx("Partien", "games")}
                 {src === "chesscom" ? " (Bullet, Blitz, Rapid, Daily)" : ""}
               </Typography>
               <RecordBar {...record} />
@@ -660,7 +691,7 @@ export default function ProfilePage() {
             {src === "chesscom" ? (
               <>
                 <Stat
-                  label="Dabei seit"
+                  label={tx("Dabei seit", "Joined")}
                   value={
                     <Box fontSize={15}>
                       {longDate(p?.joined ? p.joined * 1000 : undefined)}
@@ -668,7 +699,7 @@ export default function ProfilePage() {
                   }
                 />
                 <Stat
-                  label="Zuletzt online"
+                  label={tx("Zuletzt online", "Last online")}
                   value={
                     <Box fontSize={15}>
                       {p?.last_online
@@ -678,19 +709,21 @@ export default function ProfilePage() {
                   }
                 />
                 <Stat
-                  label="Follower"
-                  value={p?.followers?.toLocaleString("de-DE") ?? "–"}
+                  label={tx("Follower", "Followers")}
+                  value={
+                    p?.followers !== undefined ? formatNumber(p.followers) : "–"
+                  }
                 />
                 <Stat label="FIDE" value={ccStats.data?.fide || "–"} />
               </>
             ) : (
               <>
                 <Stat
-                  label="Dabei seit"
+                  label={tx("Dabei seit", "Joined")}
                   value={<Box fontSize={15}>{longDate(lu?.createdAt)}</Box>}
                 />
                 <Stat
-                  label="Zuletzt online"
+                  label={tx("Zuletzt online", "Last online")}
                   value={
                     <Box fontSize={15}>
                       {lu?.seenAt ? relativeDate(lu.seenAt) : "–"}
@@ -698,7 +731,7 @@ export default function ProfilePage() {
                   }
                 />
                 <Stat
-                  label="Spielzeit"
+                  label={tx("Spielzeit", "Play time")}
                   value={
                     lu?.playTime
                       ? `${Math.round(lu.playTime.total / 3600)} h`
@@ -706,8 +739,12 @@ export default function ProfilePage() {
                   }
                 />
                 <Stat
-                  label="Gewertet"
-                  value={lu?.count?.rated?.toLocaleString("de-DE") ?? "–"}
+                  label={tx("Gewertet", "Rated")}
+                  value={
+                    lu?.count?.rated !== undefined
+                      ? formatNumber(lu.count.rated)
+                      : "–"
+                  }
                 />
               </>
             )}
@@ -720,7 +757,7 @@ export default function ProfilePage() {
             {src === "chesscom" ? (
               <>
                 <Stat
-                  label="Höchste Wertung"
+                  label={tx("Höchste Wertung", "Highest rating")}
                   value={ccStats.data?.tactics?.highest?.rating ?? "–"}
                   sub={
                     ccStats.data?.tactics?.highest
@@ -731,13 +768,13 @@ export default function ProfilePage() {
                 <Stat
                   label="Puzzle Rush"
                   value={ccStats.data?.puzzle_rush?.best?.score ?? "–"}
-                  sub="Bestes Ergebnis"
+                  sub={tx("Bestes Ergebnis", "Best score")}
                 />
               </>
             ) : (
               <>
                 <Stat
-                  label="Puzzle-Wertung"
+                  label={tx("Puzzle-Wertung", "Puzzle rating")}
                   value={lu?.perfs?.puzzle?.rating ?? "–"}
                   sub={
                     lu?.perfs?.puzzle
@@ -748,17 +785,17 @@ export default function ProfilePage() {
                 <Stat
                   label="Puzzle Storm"
                   value={lu?.perfs?.storm?.score ?? "–"}
-                  sub="Bestes Ergebnis"
+                  sub={tx("Bestes Ergebnis", "Best score")}
                 />
                 <Stat
                   label="Puzzle Racer"
                   value={lu?.perfs?.racer?.score ?? "–"}
-                  sub="Bestes Ergebnis"
+                  sub={tx("Bestes Ergebnis", "Best score")}
                 />
                 <Stat
                   label="Puzzle Streak"
                   value={lu?.perfs?.streak?.score ?? "–"}
-                  sub="Bestes Ergebnis"
+                  sub={tx("Bestes Ergebnis", "Best score")}
                 />
               </>
             )}
@@ -767,11 +804,11 @@ export default function ProfilePage() {
 
         {/* Eigene Analysen */}
         <Section
-          title="Deine Analysen"
+          title={tx("Deine Analysen", "Your analyses")}
           icon="mdi:magnify-scan"
           action={
             <Typography fontSize={12} color="text.secondary">
-              alle Plattformen
+              {tx("alle Plattformen", "all platforms")}
             </Typography>
           }
         >
@@ -779,9 +816,10 @@ export default function ProfilePage() {
             <Skeleton variant="rounded" height={120} />
           ) : profile.count === 0 ? (
             <Typography color="text.secondary" fontSize={14}>
-              Noch keine analysierten Partien. Tippe auf der Startseite eine
-              Partie an – danach erscheinen hier Genauigkeit, Brillants und
-              mehr.
+              {tx(
+                "Noch keine analysierten Partien. Tippe auf der Startseite eine Partie an – danach erscheinen hier Genauigkeit, Brillants und mehr.",
+                "No analysed games yet. Tap a game on the home screen – then accuracy, brilliant moves and more will show up here."
+              )}
             </Typography>
           ) : (
             <>
@@ -792,7 +830,7 @@ export default function ProfilePage() {
                 mb={1.25}
               >
                 <Stat
-                  label="Analysierte Partien"
+                  label={tx("Analysierte Partien", "Analysed games")}
                   value={profile.count}
                   sub={
                     hasLichess
@@ -801,21 +839,24 @@ export default function ProfilePage() {
                   }
                 />
                 <Stat
-                  label="Ø Genauigkeit"
+                  label={tx("Ø Genauigkeit", "Avg. accuracy")}
                   value={pct(profile.avgAccuracy)}
                   color={COLORS.green}
                 />
                 <Stat
-                  label="Ø Spielstärke"
+                  label={tx("Ø Spielstärke", "Avg. playing strength")}
                   value={
                     profile.avgEstimatedElo
                       ? Math.round(profile.avgEstimatedElo)
                       : "–"
                   }
-                  sub="geschätzt aus der Genauigkeit"
+                  sub={tx(
+                    "geschätzt aus der Genauigkeit",
+                    "estimated from accuracy"
+                  )}
                 />
                 <Stat
-                  label="Ø Patzer pro Partie"
+                  label={tx("Ø Patzer pro Partie", "Avg. blunders per game")}
                   value={(profile.totals.blunder / profile.count).toFixed(1)}
                   color={CLASSIFICATION_COLORS[C.Blunder]}
                 />
@@ -842,10 +883,10 @@ export default function ProfilePage() {
                   <Icon icon="mdi:trophy" width={30} color="#f2c94c" />
                   <Box flex={1} minWidth={0}>
                     <Typography fontSize={12} color="text.secondary">
-                      Beste Genauigkeit
+                      {tx("Beste Genauigkeit", "Best accuracy")}
                     </Typography>
                     <Typography fontWeight={800} noWrap>
-                      gegen {profile.best.opponent}
+                      {tx("gegen", "vs.")} {profile.best.opponent}
                     </Typography>
                     <Typography fontSize={11.5} color="text.secondary">
                       {tcLabel(profile.best.timeClass)} ·{" "}
@@ -864,14 +905,20 @@ export default function ProfilePage() {
                 color="text.secondary"
                 mb={0.5}
               >
-                Genauigkeit der letzten Partien
+                {tx(
+                  "Genauigkeit der letzten Partien",
+                  "Accuracy of recent games"
+                )}
               </Typography>
               <LineChart
                 points={profile.trend.map((t) => ({ t: t.t, v: t.accuracy }))}
                 color="#26e0d8"
                 height={110}
                 format={(v) => v.toFixed(1)}
-                emptyText="Ab zwei analysierten Partien"
+                emptyText={tx(
+                  "Ab zwei analysierten Partien",
+                  "From two analysed games"
+                )}
                 testId="accuracy-chart"
               />
 
@@ -882,13 +929,16 @@ export default function ProfilePage() {
                 mt={1.25}
               >
                 <Stat
-                  label="in Siegen"
+                  label={tx("in Siegen", "in wins")}
                   value={pct(profile.avgByOutcome.win)}
                   color={COLORS.win}
                 />
-                <Stat label="in Remis" value={pct(profile.avgByOutcome.draw)} />
                 <Stat
-                  label="in Niederl."
+                  label={tx("in Remis", "in draws")}
+                  value={pct(profile.avgByOutcome.draw)}
+                />
+                <Stat
+                  label={tx("in Niederl.", "in losses")}
                   value={pct(profile.avgByOutcome.loss)}
                   color={COLORS.loss}
                 />
@@ -956,7 +1006,7 @@ export default function ProfilePage() {
                 mt={2}
                 mb={0.75}
               >
-                Alle deine Züge
+                {tx("Alle deine Züge", "All your moves")}
               </Typography>
               <Box display="flex" flexDirection="column" gap={0.5}>
                 {CLASS_ROWS.map((cls) => {
@@ -985,7 +1035,7 @@ export default function ProfilePage() {
                         width={70}
                         textAlign="right"
                       >
-                        Ø {(n / profile.count).toFixed(1)}
+                        {tx("Ø", "avg")} {(n / profile.count).toFixed(1)}
                       </Typography>
                       <Typography
                         fontWeight={800}
@@ -1003,8 +1053,10 @@ export default function ProfilePage() {
               </Box>
               {profile.missing.length > 0 && (
                 <Typography fontSize={11} color="text.secondary" mt={1}>
-                  {profile.missing.length} ältere Analyse(n) werden noch
-                  ausgewertet, sobald die Partie in deiner Liste geladen ist.
+                  {tx(
+                    `${profile.missing.length} ältere Analyse(n) werden noch ausgewertet, sobald die Partie in deiner Liste geladen ist.`,
+                    `${profile.missing.length} older analysis(es) will be evaluated once the game is loaded in your list.`
+                  )}
                 </Typography>
               )}
             </>

@@ -17,6 +17,8 @@ import Image from "next/image";
 import { useRouter } from "next/router";
 import { SyntheticEvent, useState } from "react";
 import { PageTitle } from "@/components/pageTitle";
+import { LoginLanguageSwitch } from "@/sections/settings/loginLanguageSwitch";
+import { tx } from "@/lib/i18n";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -32,7 +34,12 @@ export default function LoginPage() {
     e.preventDefault();
     setError(null);
     if (mode === "register" && password !== password2) {
-      setError("Die Passwörter stimmen nicht überein.");
+      setError(
+        tx(
+          "Die Passwörter stimmen nicht überein.",
+          "The passwords do not match."
+        )
+      );
       return;
     }
     setBusy(true);
@@ -52,7 +59,7 @@ export default function LoginPage() {
 
   return (
     <Box px={3} pt={6} pb={4}>
-      <PageTitle title={`${APP_NAME} – Anmelden`} />
+      <PageTitle title={`${APP_NAME} – ${tx("Anmelden", "Sign in")}`} />
       <Stack alignItems="center" gap={1.5} mb={4}>
         <Image
           src="/logo.png"
@@ -66,8 +73,12 @@ export default function LoginPage() {
           {APP_NAME}
         </Typography>
         <Typography color="text.secondary" textAlign="center">
-          Analysiere deine chess.com-Partien – kostenlos, direkt auf dem Handy.
+          {tx(
+            "Analysiere deine chess.com-Partien – kostenlos, direkt auf dem Handy.",
+            "Analyse your chess.com games – free, right on your phone."
+          )}
         </Typography>
+        <LoginLanguageSwitch />
       </Stack>
 
       <Box sx={{ backgroundColor: COLORS.surface, borderRadius: 3, p: 2.5 }}>
@@ -80,13 +91,13 @@ export default function LoginPage() {
           variant="fullWidth"
           sx={{ mb: 2 }}
         >
-          <Tab value="login" label="Anmelden" />
-          <Tab value="register" label="Registrieren" />
+          <Tab value="login" label={tx("Anmelden", "Sign in")} />
+          <Tab value="register" label={tx("Registrieren", "Register")} />
         </Tabs>
 
         <Stack component="form" gap={2} onSubmit={submit} noValidate>
           <TextField
-            label="Benutzername"
+            label={tx("Benutzername", "Username")}
             value={username}
             onChange={(e) => setUsername(e.target.value)}
             autoComplete="username"
@@ -95,7 +106,7 @@ export default function LoginPage() {
             spellCheck={false}
           />
           <TextField
-            label="Passwort"
+            label={tx("Passwort", "Password")}
             type="password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
@@ -103,12 +114,14 @@ export default function LoginPage() {
               mode === "login" ? "current-password" : "new-password"
             }
             helperText={
-              mode === "register" ? "Mindestens 8 Zeichen" : undefined
+              mode === "register"
+                ? tx("Mindestens 8 Zeichen", "At least 8 characters")
+                : undefined
             }
           />
           {mode === "register" && (
             <TextField
-              label="Passwort wiederholen"
+              label={tx("Passwort wiederholen", "Repeat password")}
               type="password"
               value={password2}
               onChange={(e) => setPassword2(e.target.value)}
@@ -118,8 +131,10 @@ export default function LoginPage() {
           {error && <Alert severity="error">{error}</Alert>}
           {mode === "register" && (
             <Typography variant="caption" color="text.secondary">
-              Es gibt keine E-Mail-Adresse und daher kein Zurücksetzen per Mail.
-              Merke dir dein Passwort gut.
+              {tx(
+                "Es gibt keine E-Mail-Adresse und daher kein Zurücksetzen per Mail. Merke dir dein Passwort gut.",
+                "There is no email address and therefore no reset by email. Remember your password well."
+              )}
             </Typography>
           )}
           <Button
@@ -128,7 +143,9 @@ export default function LoginPage() {
             size="large"
             disabled={busy || !username || !password}
           >
-            {mode === "login" ? "Anmelden" : "Konto erstellen"}
+            {mode === "login"
+              ? tx("Anmelden", "Sign in")
+              : tx("Konto erstellen", "Create account")}
           </Button>
         </Stack>
       </Box>

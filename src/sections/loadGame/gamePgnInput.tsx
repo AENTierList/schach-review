@@ -1,6 +1,7 @@
 import { FormControl, TextField, Button } from "@mui/material";
 import { Icon } from "@iconify/react";
 import React from "react";
+import { tx } from "@/lib/i18n";
 
 interface Props {
   pgn: string;
@@ -24,7 +25,7 @@ export default function GamePgnInput({ pgn, setPgn }: Props) {
   return (
     <FormControl fullWidth>
       <TextField
-        label="PGN hier einfügen …"
+        label={tx("PGN hier einfügen …", "Enter PGN here...")}
         variant="outlined"
         multiline
         value={pgn}
@@ -37,7 +38,7 @@ export default function GamePgnInput({ pgn, setPgn }: Props) {
         component="label"
         startIcon={<Icon icon="material-symbols:upload" />}
       >
-        PGN-Datei wählen
+        {tx("PGN-Datei wählen", "Upload PGN File")}
         <input type="file" hidden accept=".pgn" onChange={handleFileChange} />
       </Button>
     </FormControl>

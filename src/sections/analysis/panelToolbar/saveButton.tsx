@@ -4,6 +4,7 @@ import { useRouter } from "next/router";
 import { boardAtom, gameAtom, gameEvalAtom } from "../states";
 import { getGameToSave } from "@/lib/chess";
 import { ToolbarButton } from "@/components/ToolbarButton";
+import { tx } from "@/lib/i18n";
 
 export default function SaveButton() {
   const game = useAtomValue(gameAtom);
@@ -38,7 +39,9 @@ export default function SaveButton() {
   return (
     <ToolbarButton
       tooltip={
-        gameFromUrl ? "Partie in der Datenbank gespeichert" : "Partie speichern"
+        gameFromUrl
+          ? tx("Partie in der Datenbank gespeichert", "Game saved in database")
+          : tx("Partie speichern", "Save game")
       }
       icon={gameFromUrl ? "ri:folder-check-line" : "ri:save-3-line"}
       onClick={handleSave}

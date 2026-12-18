@@ -6,14 +6,18 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import ReviewBoard from "./reviewBoard";
 import { useElementWidth } from "./useElementWidth";
 import PlayerStrip from "./playerStrip";
+import { tx } from "@/lib/i18n";
 
 const TIPS = [
-  "Stockfish 19 rechnet jeden Zug durch …",
-  "Suche nach brillanten Opfern …",
-  "Prüfe die Eröffnungstheorie …",
-  "Finde die verpassten Chancen …",
-  "Zähle Patzer und Glanzzüge …",
-  "Berechne die Genauigkeit …",
+  tx(
+    "Stockfish 19 rechnet jeden Zug durch …",
+    "Stockfish 19 is checking every move …"
+  ),
+  tx("Suche nach brillanten Opfern …", "Looking for brilliant sacrifices …"),
+  tx("Prüfe die Eröffnungstheorie …", "Checking opening theory …"),
+  tx("Finde die verpassten Chancen …", "Finding missed chances …"),
+  tx("Zähle Patzer und Glanzzüge …", "Counting blunders and brilliancies …"),
+  tx("Berechne die Genauigkeit …", "Calculating accuracy …"),
 ];
 
 interface Props {
@@ -145,10 +149,10 @@ export default function AnalyzingScreen({
       <Box mt={2.5} textAlign="center">
         <Typography variant="h6" fontWeight={800}>
           {downloading
-            ? "Engine wird geladen"
+            ? tx("Engine wird geladen", "Loading engine")
             : starting
-              ? "Engine wird gestartet"
-              : "Partie wird analysiert"}
+              ? tx("Engine wird gestartet", "Starting engine")
+              : tx("Partie wird analysiert", "Analysing game")}
         </Typography>
         <Typography
           color="text.secondary"
@@ -163,9 +167,15 @@ export default function AnalyzingScreen({
           }}
         >
           {downloading && download
-            ? `Einmalig ${Math.round(download.loaded / 1e6)} von ${Math.round(download.total / 1e6)} MB – danach geht es sofort.`
+            ? tx(
+                `Einmalig ${Math.round(download.loaded / 1e6)} von ${Math.round(download.total / 1e6)} MB – danach geht es sofort.`,
+                `One-time download: ${Math.round(download.loaded / 1e6)} of ${Math.round(download.total / 1e6)} MB – instant after that.`
+              )
             : starting
-              ? "Stockfish 19 wärmt sich auf …"
+              ? tx(
+                  "Stockfish 19 wärmt sich auf …",
+                  "Stockfish 19 is warming up …"
+                )
               : TIPS[tip]}
         </Typography>
         <Box mt={2} position="relative">
@@ -199,7 +209,7 @@ export default function AnalyzingScreen({
           onClick={onCancel}
           sx={{ mt: 2, color: "text.secondary" }}
         >
-          Abbrechen
+          {tx("Abbrechen", "Cancel")}
         </Button>
       </Box>
     </Box>

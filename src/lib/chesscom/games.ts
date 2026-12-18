@@ -1,5 +1,6 @@
 /** Umwandlung der chess.com-Partien in das Format der Partieliste + Statistiken. */
 import { ChessComRawGame } from "./api";
+import { locale, tx } from "@/lib/i18n";
 
 export type TimeClass = "bullet" | "blitz" | "rapid" | "classical" | "daily";
 export type GameSource = "chesscom" | "lichess" | "pgn";
@@ -39,23 +40,25 @@ const DRAW_RESULTS = new Set([
 ]);
 
 const REASON_TEXT: Record<string, string> = {
-  checkmated: "Schachmatt",
-  resigned: "Aufgabe",
-  timeout: "Zeit",
-  abandoned: "Abbruch",
-  agreed: "Einigung",
-  repetition: "Wiederholung",
-  stalemate: "Patt",
-  insufficient: "Material",
-  "50move": "50 Züge",
-  timevsinsufficient: "Zeit/Material",
+  checkmated: tx("Schachmatt", "Checkmate"),
+  resigned: tx("Aufgabe", "Resignation"),
+  timeout: tx("Zeit", "Timeout"),
+  abandoned: tx("Abbruch", "Abandoned"),
+  agreed: tx("Einigung", "Agreement"),
+  repetition: tx("Wiederholung", "Repetition"),
+  stalemate: tx("Patt", "Stalemate"),
+  insufficient: tx("Material", "Insufficient material"),
+  "50move": tx("50 Züge", "50-move rule"),
+  timevsinsufficient: tx("Zeit/Material", "Timeout vs. material"),
 };
 
 /** "600" → "10 min", "180+2" → "3|2", "1/86400" → "1 Tag" */
 export const formatTimeControl = (tc: string): string => {
   if (tc.includes("/")) {
     const days = Math.round(Number(tc.split("/")[1]) / 86400);
-    return days === 1 ? "1 Tag" : `${days} Tage`;
+    return days === 1
+      ? tx("1 Tag", "1 day")
+      : tx(`${days} Tage`, `${days} days`);
   }
   const [base, inc] = tc.split("+").map(Number);
   if (!base) return tc;
@@ -158,17 +161,17 @@ export const formSummary = (games: GameSummary[], count = 20): FormSummary => {
   };
 };
 
-const rtf = new Intl.RelativeTimeFormat("de", { numeric: "auto" });
+const rtf = new Intl.RelativeTimeFormat(locale(), { numeric: "auto" });
 
 export const relativeDate = (ms: number, nowMs = Date.now()): string => {
   const diffMin = Math.round((ms - nowMs) / 60_000);
-  if (Math.abs(diffMin) < 1) return "gerade eben";
+  if (Math.abs(diffMin) < 1) return tx("gerade eben", "just now");
   if (Math.abs(diffMin) < 60) return rtf.format(diffMin, "minute");
   const diffH = Math.round(diffMin / 60);
   if (Math.abs(diffH) < 24) return rtf.format(diffH, "hour");
   const diffD = Math.round(diffH / 24);
   if (Math.abs(diffD) < 7) return rtf.format(diffD, "day");
-  return new Date(ms).toLocaleDateString("de-DE", {
+  return new Date(ms).toLocaleDateString(locale(), {
     day: "2-digit",
     month: "2-digit",
     year: "2-digit",

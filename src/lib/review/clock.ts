@@ -1,3 +1,4 @@
+import { decSep } from "@/lib/i18n";
 /** Uhrzeiten aus der PGN ([%clk h:mm:ss]) → Bedenkzeit je Halbzug. */
 
 export interface ClockData {
@@ -48,7 +49,7 @@ const de = (x: number, digits: number): string =>
   x
     .toFixed(digits)
     .replace(/\.?0+$/, "")
-    .replace(".", ",") || "0";
+    .replace(".", decSep()) || "0";
 
 /**
  * Bedenkzeit genau anzeigen (Bullet: 0,4 s statt „0 s“).

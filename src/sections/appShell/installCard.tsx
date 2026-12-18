@@ -10,6 +10,7 @@ import {
   isStandalone,
   updateReadyAtom,
 } from "./usePwa";
+import { tx } from "@/lib/i18n";
 
 const DISMISS_KEY = "installDismissed";
 
@@ -27,13 +28,16 @@ export default function InstallCard() {
 
   if (update)
     return (
-      <Card icon="mdi:update" title="Neue Version verfügbar">
+      <Card
+        icon="mdi:update"
+        title={tx("Neue Version verfügbar", "New version available")}
+      >
         <Button
           size="small"
           variant="contained"
           onClick={() => update.postMessage("SKIP_WAITING")}
         >
-          Aktualisieren
+          {tx("Aktualisieren", "Update")}
         </Button>
       </Card>
     );
@@ -47,11 +51,17 @@ export default function InstallCard() {
   return (
     <Card
       icon="mdi:cellphone-arrow-down"
-      title="Als App installieren"
+      title={tx("Als App installieren", "Install as app")}
       text={
         prompt
-          ? "Startet im Vollbild, funktioniert offline und benachrichtigt dich."
-          : "Tippe unten auf „Teilen“ und dann auf „Zum Home-Bildschirm“."
+          ? tx(
+              "Startet im Vollbild, funktioniert offline und benachrichtigt dich.",
+              "Opens full screen, works offline and notifies you."
+            )
+          : tx(
+              "Tippe unten auf „Teilen“ und dann auf „Zum Home-Bildschirm“.",
+              "Tap “Share” below and then “Add to Home Screen”."
+            )
       }
       onClose={dismiss}
     >
@@ -66,7 +76,7 @@ export default function InstallCard() {
             setShow(false);
           }}
         >
-          Installieren
+          {tx("Installieren", "Install")}
         </Button>
       )}
       {!prompt && (
@@ -121,7 +131,7 @@ const Card = ({
     {children}
     {onClose && (
       <IconButton
-        aria-label="Schließen"
+        aria-label={tx("Schließen", "Close")}
         size="small"
         onClick={onClose}
         sx={{ minWidth: 36, minHeight: 36 }}

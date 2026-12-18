@@ -29,9 +29,10 @@ import {
 import { ReactNode, useMemo, useState } from "react";
 import AchievementBadge from "./achievementBadge";
 import WeeklyView, { weekLabel } from "./weeklyView";
+import { decSep, pctUnit, tx } from "@/lib/i18n";
 
 const pct = (v: number | null | undefined) =>
-  v == null ? "–" : `${v.toFixed(1).replace(".", ",")} %`;
+  v == null ? "–" : `${v.toFixed(1).replace(".", decSep())}${pctUnit()}`;
 
 export function Section({
   title,
@@ -118,7 +119,7 @@ export function PhaseSection({ games }: { games: AnalyzedGame[] }) {
   if (!p.games) return null;
   return (
     <Section
-      title="Stärken & Schwächen"
+      title={tx("Stärken & Schwächen", "Strengths & weaknesses")}
       icon="mdi:chart-timeline-variant"
       testId="phase-section"
     >
@@ -135,21 +136,33 @@ export function PhaseSection({ games }: { games: AnalyzedGame[] }) {
       {p.weakest && p.strongest && (
         <Typography mt={0.75} fontSize={14}>
           {p.weakest === "endgame"
-            ? "Dein Endspiel ist deine größte Baustelle – "
+            ? tx(
+                "Dein Endspiel ist deine größte Baustelle – ",
+                "Your endgame needs the most work – "
+              )
             : p.weakest === "opening"
-              ? "In der Eröffnung verlierst du am meisten – "
-              : "Im Mittelspiel unterlaufen dir die meisten Fehler – "}
-          am stärksten bist du{" "}
+              ? tx(
+                  "In der Eröffnung verlierst du am meisten – ",
+                  "You lose the most in the opening – "
+                )
+              : tx(
+                  "Im Mittelspiel unterlaufen dir die meisten Fehler – ",
+                  "You make the most mistakes in the middlegame – "
+                )}
+          {tx("am stärksten bist du", "you are strongest")}{" "}
           {p.strongest === "opening"
-            ? "in der Eröffnung"
+            ? tx("in der Eröffnung", "in the opening")
             : p.strongest === "middlegame"
-              ? "im Mittelspiel"
-              : "im Endspiel"}
+              ? tx("im Mittelspiel", "in the middlegame")
+              : tx("im Endspiel", "in the endgame")}
           .
         </Typography>
       )}
       <Typography fontSize={11.5} color="text.secondary" mt={0.5}>
-        Ø Genauigkeit je Partiephase aus {p.games} Analysen
+        {tx(
+          `Ø Genauigkeit je Partiephase aus ${p.games} ${p.games === 1 ? "Analyse" : "Analysen"}`,
+          `Avg. accuracy per game phase from ${p.games} ${p.games === 1 ? "analysis" : "analyses"}`
+        )}
       </Typography>
     </Section>
   );
@@ -186,14 +199,21 @@ const OpeningRow = ({
             backgroundColor: o.color === "w" ? "#f2f2f2" : "#1d1c1a",
             border: `1px solid ${COLORS.border}`,
           }}
-          title={o.color === "w" ? "mit Weiß" : "mit Schwarz"}
+          title={
+            o.color === "w"
+              ? tx("mit Weiß", "as White")
+              : tx("mit Schwarz", "as Black")
+          }
         />
         <Box flex={1} minWidth={0}>
           <Typography fontWeight={700} fontSize={14} noWrap>
             {o.name}
           </Typography>
           <Typography fontSize={12} color="text.secondary" noWrap>
-            {o.count} Partien · {o.win} S {o.draw} R {o.loss} N · Ø{" "}
+            {tx(
+              `${o.count} ${o.count === 1 ? "Partie" : "Partien"} · ${o.win} S ${o.draw} R ${o.loss} N · Ø `,
+              `${o.count} ${o.count === 1 ? "game" : "games"} · ${o.win} W ${o.draw} D ${o.loss} L · avg. `
+            )}
             {pct(o.avgAccuracy)}
           </Typography>
         </Box>
@@ -208,17 +228,23 @@ const OpeningRow = ({
                 : undefined
           }
         >
-          {Math.round(winRate * 100)} %
+          {Math.round(winRate * 100)}
+          {pctUnit()}
         </Typography>
       </ButtonBase>
       <Collapse in={open} unmountOnExit>
         <Box pb={1}>
           {o.avgBookPly !== null && (
             <Typography fontSize={13} color="text.secondary" mb={0.5}>
-              Du verlässt die Theorie im Schnitt nach Zug{" "}
-              {Math.ceil(o.avgBookPly / 2)}
+              {tx(
+                `Du verlässt die Theorie im Schnitt nach Zug ${Math.ceil(o.avgBookPly / 2)}`,
+                `On average you leave theory after move ${Math.ceil(o.avgBookPly / 2)}`
+              )}
               {o.earliestExit
-                ? ` – am frühesten nach Zug ${Math.ceil(o.earliestExit.ext!.lastBookPly / 2)} gegen ${o.earliestExit.opponent}.`
+                ? tx(
+                    ` – am frühesten nach Zug ${Math.ceil(o.earliestExit.ext!.lastBookPly / 2)} gegen ${o.earliestExit.opponent}.`,
+                    ` – earliest after move ${Math.ceil(o.earliestExit.ext!.lastBookPly / 2)} vs. ${o.earliestExit.opponent}.`
+                  )
                 : "."}
             </Typography>
           )}
@@ -239,7 +265,7 @@ const OpeningRow = ({
                   : g.outcome === "loss"
                     ? "❌"
                     : "➖"}{" "}
-                gegen {g.opponent}
+                {tx("gegen", "vs.")} {g.opponent}
               </span>
               <span style={{ color: COLORS.textMuted }}>
                 {pct(g.accuracy)} ›
@@ -266,7 +292,7 @@ export function OpeningSection({
   const shown = list.filter((o) => o.color === color);
   return (
     <Section
-      title="Eröffnungen"
+      title={tx("Eröffnungen", "Openings")}
       icon="mdi:book-open-page-variant"
       testId="opening-section"
     >
@@ -274,7 +300,11 @@ export function OpeningSection({
         {(["w", "b"] as const).map((c) => (
           <Chip
             key={c}
-            label={c === "w" ? "Mit Weiß" : "Mit Schwarz"}
+            label={
+              c === "w"
+                ? tx("Mit Weiß", "As White")
+                : tx("Mit Schwarz", "As Black")
+            }
             onClick={() => setColor(c)}
             sx={{
               fontWeight: 700,
@@ -287,8 +317,15 @@ export function OpeningSection({
       </Box>
       {shown.length === 0 && (
         <Typography fontSize={14} color="text.secondary">
-          Noch keine analysierten Partien mit{" "}
-          {color === "w" ? "Weiß" : "Schwarz"}.
+          {color === "w"
+            ? tx(
+                "Noch keine analysierten Partien mit Weiß.",
+                "No analysed games as White yet."
+              )
+            : tx(
+                "Noch keine analysierten Partien mit Schwarz.",
+                "No analysed games as Black yet."
+              )}
         </Typography>
       )}
       {(all ? shown : shown.slice(0, 5)).map((o) => (
@@ -296,7 +333,10 @@ export function OpeningSection({
       ))}
       {!all && shown.length > 5 && (
         <Button size="small" onClick={() => setAll(true)} sx={{ mt: 0.5 }}>
-          Alle {shown.length} Eröffnungen
+          {tx(
+            `Alle ${shown.length} Eröffnungen`,
+            `All ${shown.length} openings`
+          )}
         </Button>
       )}
     </Section>
@@ -314,7 +354,7 @@ export function MotifSection({ games }: { games: AnalyzedGame[] }) {
   );
   return (
     <Section
-      title="Taktik-Motive"
+      title={tx("Taktik-Motive", "Tactical motifs")}
       icon="mdi:lightning-bolt"
       testId="motif-section"
     >
@@ -329,12 +369,17 @@ export function MotifSection({ games }: { games: AnalyzedGame[] }) {
           }}
         >
           <Typography fontWeight={800} fontSize={14.5}>
-            🎯 Du übersiehst oft {MOTIF_PLURAL[m.weakness as Motif]}
+            🎯{" "}
+            {tx(
+              `Du übersiehst oft ${MOTIF_PLURAL[m.weakness as Motif]}`,
+              `You often miss ${MOTIF_PLURAL[m.weakness as Motif]}`
+            )}
           </Typography>
           <Typography fontSize={12.5} color="text.secondary">
-            {m.missed[m.weakness as Motif]}× selbst verpasst,{" "}
-            {m.allowed[m.weakness as Motif]}× dem Gegner erlaubt. Im Training
-            kommen solche Stellungen öfter.
+            {tx(
+              `${m.missed[m.weakness as Motif]}× selbst verpasst, ${m.allowed[m.weakness as Motif]}× dem Gegner erlaubt. Im Training kommen solche Stellungen öfter.`,
+              `Missed ${m.missed[m.weakness as Motif]}× yourself, allowed ${m.allowed[m.weakness as Motif]}× to the opponent. Training shows such positions more often.`
+            )}
           </Typography>
         </Box>
       )}
@@ -347,10 +392,10 @@ export function MotifSection({ games }: { games: AnalyzedGame[] }) {
       >
         <Box flex={1} />
         <Box width={90} textAlign="center">
-          gespielt
+          {tx("gespielt", "played")}
         </Box>
         <Box width={90} textAlign="center">
-          übersehen
+          {tx("übersehen", "missed")}
         </Box>
       </Box>
       {rows.map((k) => (
@@ -406,25 +451,32 @@ export function TimeSection({ games }: { games: AnalyzedGame[] }) {
   if (!t.games) return null;
   return (
     <Section
-      title="Zeitmanagement"
+      title={tx("Zeitmanagement", "Time management")}
       icon="mdi:timer-outline"
       testId="time-section"
     >
-      <Bar label="Schnell" value={t.fast} />
-      <Bar label="Normal" value={t.normal} />
-      <Bar label="Lange überlegt" value={t.slow} />
+      <Bar label={tx("Schnell", "Fast")} value={t.fast} />
+      <Bar label={tx("Normal", "Normal")} value={t.normal} />
+      <Bar label={tx("Lange überlegt", "Long think")} value={t.slow} />
       <Typography fontSize={13.5} mt={0.75}>
-        {t.rushedErrors} Fehler nach zu schnellem Ziehen · {t.troubleErrors} in
-        Zeitnot
+        {tx(
+          `${t.rushedErrors} Fehler nach zu schnellem Ziehen · ${t.troubleErrors} in Zeitnot`,
+          `${t.rushedErrors} ${t.rushedErrors === 1 ? "mistake" : "mistakes"} after moving too fast · ${t.troubleErrors} in time trouble`
+        )}
       </Typography>
       {t.fast !== null && t.normal !== null && t.normal - t.fast > 5 && (
         <Typography fontSize={13} color="text.secondary" mt={0.5}>
-          Wenn du schnell ziehst, spielst du deutlich ungenauer – nimm dir in
-          kritischen Stellungen mehr Zeit.
+          {tx(
+            "Wenn du schnell ziehst, spielst du deutlich ungenauer – nimm dir in kritischen Stellungen mehr Zeit.",
+            "When you move fast, you play much less accurately – take more time in critical positions."
+          )}
         </Typography>
       )}
       <Typography fontSize={11.5} color="text.secondary" mt={0.5}>
-        Genauigkeit nach Bedenkzeit aus {t.games} Partien mit Uhrdaten
+        {tx(
+          `Genauigkeit nach Bedenkzeit aus ${t.games} ${t.games === 1 ? "Partie" : "Partien"} mit Uhrdaten`,
+          `Accuracy by thinking time from ${t.games} ${t.games === 1 ? "game" : "games"} with clock data`
+        )}
       </Typography>
     </Section>
   );
@@ -439,7 +491,7 @@ export function AchievementSection() {
   const unlocked = list.filter((x) => x.progress >= 1).length;
   return (
     <Section
-      title="Erfolge"
+      title={tx("Erfolge", "Achievements")}
       icon="mdi:trophy"
       testId="achievement-section"
       action={
@@ -455,7 +507,7 @@ export function AchievementSection() {
       </Box>
       {!all && list.length > 8 && (
         <Button size="small" onClick={() => setAll(true)} sx={{ mt: 1 }}>
-          Alle Erfolge zeigen
+          {tx("Alle Erfolge zeigen", "Show all achievements")}
         </Button>
       )}
     </Section>
@@ -478,7 +530,7 @@ export function WeeklySection({
   );
   return (
     <Section
-      title="Wochenrückblick"
+      title={tx("Wochenrückblick", "Weekly review")}
       icon="mdi:calendar-week"
       testId="weekly-section"
       action={
@@ -487,19 +539,19 @@ export function WeeklySection({
             size="small"
             sx={{ minWidth: 32, minHeight: 32 }}
             onClick={() => setOffset((o) => o + 1)}
-            aria-label="Vorherige Woche"
+            aria-label={tx("Vorherige Woche", "Previous week")}
           >
             ‹
           </Button>
           <Typography fontSize={12} color="text.secondary">
-            {offset === 0 ? "diese Woche" : weekLabel(report)}
+            {offset === 0 ? tx("diese Woche", "this week") : weekLabel(report)}
           </Typography>
           <Button
             size="small"
             sx={{ minWidth: 32, minHeight: 32 }}
             disabled={offset === 0}
             onClick={() => setOffset((o) => o - 1)}
-            aria-label="Nächste Woche"
+            aria-label={tx("Nächste Woche", "Next week")}
           >
             ›
           </Button>
@@ -508,7 +560,10 @@ export function WeeklySection({
     >
       {report.games === 0 ? (
         <Typography fontSize={14} color="text.secondary">
-          In dieser Woche keine Partien in deiner Liste.
+          {tx(
+            "In dieser Woche keine Partien in deiner Liste.",
+            "No games in your list this week."
+          )}
         </Typography>
       ) : (
         <WeeklyView report={report} />
@@ -546,7 +601,10 @@ export function ShareButton({
             const m = motifStats(analyzed);
             const blob = await renderShareImage({
               name,
-              subtitle: `${profile.count} analysierte Partien`,
+              subtitle: tx(
+                `${profile.count} analysierte Partien`,
+                `${profile.count} analysed games`
+              ),
               ratings: ratings.slice(0, 3).map((r) => {
                 const tc = TIME_CLASSES.find((t) => t.key === r.timeClass);
                 return {
@@ -572,19 +630,30 @@ export function ShareButton({
             });
             const r = await shareOrDownload(
               blob,
-              `${safeFilename(name)}-statistik.png`,
-              "Meine Schach-Statistik"
+              `${safeFilename(name)}-${tx("statistik", "stats")}.png`,
+              tx("Meine Schach-Statistik", "My chess stats")
             );
-            setMsg(r === "downloaded" ? "Bild heruntergeladen." : null);
+            setMsg(
+              r === "downloaded"
+                ? tx("Bild heruntergeladen.", "Image downloaded.")
+                : null
+            );
           } catch {
-            setMsg("Das Bild konnte nicht erstellt werden.");
+            setMsg(
+              tx(
+                "Das Bild konnte nicht erstellt werden.",
+                "The image could not be created."
+              )
+            );
           } finally {
             setBusy(false);
           }
         }}
         data-testid="share-profile"
       >
-        {busy ? "Bild wird erstellt …" : "Profil als Bild teilen"}
+        {busy
+          ? tx("Bild wird erstellt …", "Creating image …")
+          : tx("Profil als Bild teilen", "Share profile as image")}
       </Button>
       {msg && (
         <Typography

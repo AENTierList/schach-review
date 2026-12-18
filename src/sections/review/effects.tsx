@@ -7,6 +7,7 @@
 import { MoveClassification as C } from "@/types/enums";
 import { Box, Typography } from "@mui/material";
 import { memo, ReactNode, useEffect, useMemo, useState } from "react";
+import { tx } from "@/lib/i18n";
 
 const TEAL = "#1baca6";
 
@@ -1161,7 +1162,11 @@ function BrilliantEffect({
     return (
       <>
         <Flash color="rgba(38,224,216,0.4)" />
-        <Banner text="Brillant!!" gradient={TEAL_GRADIENT} glow={TEAL_GLOW} />
+        <Banner
+          text={tx("Brillant!!", "Brilliant!!")}
+          gradient={TEAL_GRADIENT}
+          glow={TEAL_GLOW}
+        />
       </>
     );
   }
@@ -1192,7 +1197,7 @@ function BrilliantEffect({
             />
             <Sparkles boardSize={boardSize} seed={effectKey} color="#7ff5ee" />
             <Banner
-              text="Brillant!!"
+              text={tx("Brillant!!", "Brilliant!!")}
               gradient={TEAL_GRADIENT}
               glow={TEAL_GLOW}
             />
@@ -1229,7 +1234,7 @@ function BrilliantEffect({
           />
           <Sparkles boardSize={boardSize} seed={effectKey} color="#7ff5ee" />
           <Banner
-            text="Brillant!!"
+            text={tx("Brillant!!", "Brilliant!!")}
             gradient={TEAL_GRADIENT}
             glow={TEAL_GLOW}
             style="slide"
@@ -1284,7 +1289,7 @@ function BrilliantEffect({
           <Shockwave x={x} y={y} color="#ffffff" size={squareSize * 0.7} />
           <Sparkles boardSize={boardSize} seed={effectKey} color="#26e0d8" />
           <Banner
-            text="Brillant!!"
+            text={tx("Brillant!!", "Brilliant!!")}
             gradient={TEAL_GRADIENT}
             glow={TEAL_GLOW}
             style="slide"
@@ -1318,7 +1323,7 @@ function BrilliantEffect({
             delay={0.05}
           />
           <Banner
-            text="Brillant!!"
+            text={tx("Brillant!!", "Brilliant!!")}
             gradient={TEAL_GRADIENT}
             glow={TEAL_GLOW}
             style="drop"
@@ -1348,7 +1353,7 @@ function BrilliantEffect({
             />
           ))}
           <Banner
-            text="Brillant!!"
+            text={tx("Brillant!!", "Brilliant!!")}
             gradient={TEAL_GRADIENT}
             glow={TEAL_GLOW}
             style="letters"
@@ -1385,7 +1390,11 @@ function BrilliantEffect({
             seed={effectKey + 7}
             colors={["#ffffff", "#7ff5ee"]}
           />
-          <Banner text="Brillant!!" gradient={TEAL_GRADIENT} glow={TEAL_GLOW} />
+          <Banner
+            text={tx("Brillant!!", "Brilliant!!")}
+            gradient={TEAL_GRADIENT}
+            glow={TEAL_GLOW}
+          />
         </>
       );
   }
@@ -1438,7 +1447,7 @@ function BlunderEffect({
         <>
           <Siren color="rgba(250,65,45,0.85)" />
           <Smoke x={x} y={y} size={squareSize * 0.9} seed={effectKey} />
-          <Stamp text="Patzer??" color="#ff5a45" />
+          <Stamp text={tx("Patzer??", "Blunder??")} color="#ff5a45" />
         </>
       );
     // Erdbeben: Wackeln, roter Rand, „?“-Splitter
@@ -1493,7 +1502,7 @@ export function MoveEffect({
       <>
         <Flash color="rgba(20,20,20,0.75)" vignette />
         <Banner
-          text="Schachmatt"
+          text={tx("Schachmatt", "Checkmate")}
           gradient="linear-gradient(100deg,#9a9794 20%,#ffffff 45%,#7a7774 65%)"
           glow="rgba(0,0,0,0.9)"
         />
@@ -1516,7 +1525,7 @@ export function MoveEffect({
           />
         )}
         <Banner
-          text="Schachmatt!"
+          text={tx("Schachmatt!", "Checkmate!")}
           gradient="linear-gradient(100deg,#ffe08a 20%,#fff 40%,#ffb938 60%)"
           glow="rgba(255,200,60,0.8)"
         />

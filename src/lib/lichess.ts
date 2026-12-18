@@ -1,3 +1,4 @@
+import { locale } from "@/lib/i18n";
 import { LineEval, PositionEval } from "@/types/eval";
 import { sortLines } from "./engine/helpers/parseResults";
 import {
@@ -142,7 +143,9 @@ const formatLichessGame = (data: LichessGame): LoadedGame => {
     },
     result: getGameResult(data),
     timeControl: `${Math.floor(data.clock?.initial / 60 || 0)}+${data.clock?.increment || 0}`,
-    date: new Date(data.createdAt || data.lastMoveAt).toLocaleDateString(),
+    date: new Date(data.createdAt || data.lastMoveAt).toLocaleDateString(
+      locale()
+    ),
     movesNb: data.moves?.split(" ").length || 0,
     url: `https://lichess.org/${data.id}`,
   };

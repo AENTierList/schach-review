@@ -24,6 +24,7 @@ import { useLocalStorage } from "@/hooks/useLocalStorage";
 import LichessInput from "./lichessInput";
 import { useSetAtom } from "jotai";
 import { boardOrientationAtom } from "../analysis/states";
+import { tx } from "@/lib/i18n";
 
 interface Props {
   open: boolean;
@@ -48,7 +49,10 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
     try {
       if (splitPgnGames(pgn).length > 1) {
         throw new Error(
-          "Das sind mehrere Partien. Nutze dafür „PGN importieren“ auf der Startseite"
+          tx(
+            "Das sind mehrere Partien. Nutze dafür „PGN importieren“ auf der Startseite",
+            "These are several games. Use “Import PGN” on the home screen for that"
+          )
         );
       }
       const gameToAdd = getGameFromPgn(pgn);
@@ -71,7 +75,7 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
       setParsingError(
         error instanceof Error
           ? `${error.message} !`
-          : "Das ist keine gültige PGN!"
+          : tx("Das ist keine gültige PGN!", "Invalid PGN: unknown error !")
       );
 
       parsingErrorTimeout.current = setTimeout(() => {
@@ -107,7 +111,12 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
       }}
     >
       <DialogTitle marginY={1} variant="h5">
-        {setGame ? "Partie laden" : "Partie zur Datenbank hinzufügen"}
+        {setGame
+          ? tx("Partie laden", "Load a game")
+          : tx(
+              "Partie zur Datenbank hinzufügen",
+              "Add a game to your database"
+            )}
       </DialogTitle>
       <DialogContent sx={{ padding: { xs: 2, md: 3 } }}>
         <Grid
@@ -118,12 +127,14 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
           rowGap={2}
         >
           <FormControl sx={{ my: 1, mr: 2, width: 150 }}>
-            <InputLabel id="dialog-select-label">Quelle</InputLabel>
+            <InputLabel id="dialog-select-label">
+              {tx("Quelle", "Game origin")}
+            </InputLabel>
             <Select
               labelId="dialog-select-label"
               id="dialog-select"
               displayEmpty
-              input={<OutlinedInput label="Quelle" />}
+              input={<OutlinedInput label={tx("Quelle", "Game origin")} />}
               value={gameOrigin ?? ""}
               onChange={(e) => {
                 setGameOrigin(e.target.value as GameOrigin);
@@ -164,7 +175,7 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
       </DialogContent>
       <DialogActions sx={{ m: 2 }}>
         <Button variant="outlined" onClick={handleClose}>
-          Abbrechen
+          {tx("Abbrechen", "Cancel")}
         </Button>
         {gameOrigin === GameOrigin.Pgn && (
           <Button
@@ -174,7 +185,7 @@ export default function NewGameDialog({ open, onClose, setGame }: Props) {
               handleAddGame(pgn);
             }}
           >
-            {setGame ? "Analysieren" : "Hinzufügen"}
+            {setGame ? tx("Analysieren", "Analyse") : tx("Hinzufügen", "Add")}
           </Button>
         )}
       </DialogActions>

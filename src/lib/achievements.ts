@@ -1,5 +1,6 @@
 /** Erfolge: werden aus den analysierten Partien (und dem Training) berechnet. */
 import { AnalyzedGame } from "./profileStats";
+import { tx } from "@/lib/i18n";
 
 export interface AchievementInput {
   games: AnalyzedGame[];
@@ -34,40 +35,49 @@ const longestWinStreak = (games: AnalyzedGame[]) => {
 export const ACHIEVEMENTS: Achievement[] = [
   {
     id: "first_brilliant",
-    title: "Erster Geniestreich",
-    description: "Spiele deinen ersten brillanten Zug.",
+    title: tx("Erster Geniestreich", "First Stroke of Genius"),
+    description: tx(
+      "Spiele deinen ersten brillanten Zug.",
+      "Play your first brilliant move."
+    ),
     icon: "mdi:diamond-stone",
     color: "#1baca6",
     progress: ({ games }) => ratio(count(games, "brilliant"), 1),
   },
   {
     id: "brilliant_10",
-    title: "Brillanz-Sammler",
-    description: "Sammle 10 brillante Züge.",
+    title: tx("Brillanz-Sammler", "Brilliance Collector"),
+    description: tx("Sammle 10 brillante Züge.", "Collect 10 brilliant moves."),
     icon: "mdi:diamond",
     color: "#1baca6",
     progress: ({ games }) => ratio(count(games, "brilliant"), 10),
   },
   {
     id: "great_10",
-    title: "Großartig!",
-    description: "Finde 10 großartige Züge.",
+    title: tx("Großartig!", "Great!"),
+    description: tx("Finde 10 großartige Züge.", "Find 10 great moves."),
     icon: "mdi:exclamation-thick",
     color: "#5c8bb0",
     progress: ({ games }) => ratio(count(games, "great"), 10),
   },
   {
     id: "acc_90",
-    title: "Präzisionsarbeit",
-    description: "Erreiche 90 % Genauigkeit in einer Partie.",
+    title: tx("Präzisionsarbeit", "Precision Work"),
+    description: tx(
+      "Erreiche 90 % Genauigkeit in einer Partie.",
+      "Reach 90% accuracy in a game."
+    ),
     icon: "mdi:bullseye-arrow",
     color: "#81b64c",
     progress: ({ games }) => (games.some((g) => g.accuracy >= 90) ? 1 : 0),
   },
   {
     id: "acc_95",
-    title: "Fast wie die Engine",
-    description: "Erreiche 95 % Genauigkeit (mind. 20 Züge).",
+    title: tx("Fast wie die Engine", "Almost an Engine"),
+    description: tx(
+      "Erreiche 95 % Genauigkeit (mind. 20 Züge).",
+      "Reach 95% accuracy (at least 20 moves)."
+    ),
     icon: "mdi:robot-happy",
     color: "#81b64c",
     progress: ({ games }) =>
@@ -75,8 +85,8 @@ export const ACHIEVEMENTS: Achievement[] = [
   },
   {
     id: "clean_10",
-    title: "Sauberes Spiel",
-    description: "10 Partien ohne Patzer.",
+    title: tx("Sauberes Spiel", "Clean Play"),
+    description: tx("10 Partien ohne Patzer.", "10 games without a blunder."),
     icon: "mdi:shield-check",
     color: "#96bc4b",
     progress: ({ games }) =>
@@ -84,9 +94,11 @@ export const ACHIEVEMENTS: Achievement[] = [
   },
   {
     id: "flawless",
-    title: "Fehlerfrei",
-    description:
+    title: tx("Fehlerfrei", "Flawless"),
+    description: tx(
       "Eine Partie (mind. 20 Züge) ohne Fehler, Patzer oder verpasste Chance.",
+      "A game (at least 20 moves) without a mistake, blunder or miss."
+    ),
     icon: "mdi:check-decagram",
     color: "#96bc4b",
     progress: ({ games }) =>
@@ -102,8 +114,11 @@ export const ACHIEVEMENTS: Achievement[] = [
   },
   {
     id: "upset",
-    title: "David gegen Goliath",
-    description: "Besiege jemanden mit mind. 200 Punkten mehr.",
+    title: tx("David gegen Goliath", "David vs. Goliath"),
+    description: tx(
+      "Besiege jemanden mit mind. 200 Punkten mehr.",
+      "Beat someone rated at least 200 points higher."
+    ),
     icon: "mdi:sword-cross",
     color: "#e6912c",
     progress: ({ games }) =>
@@ -119,16 +134,22 @@ export const ACHIEVEMENTS: Achievement[] = [
   },
   {
     id: "streak_5",
-    title: "Siegesserie",
-    description: "5 analysierte Siege in Folge.",
+    title: tx("Siegesserie", "Winning Streak"),
+    description: tx(
+      "5 analysierte Siege in Folge.",
+      "5 analysed wins in a row."
+    ),
     icon: "mdi:fire",
     color: "#e2453b",
     progress: ({ games }) => ratio(longestWinStreak(games), 5),
   },
   {
     id: "endgame",
-    title: "Endspielkönner",
-    description: "5 Partien mit mind. 90 % Genauigkeit im Endspiel.",
+    title: tx("Endspielkönner", "Endgame Expert"),
+    description: tx(
+      "5 Partien mit mind. 90 % Genauigkeit im Endspiel.",
+      "5 games with at least 90% accuracy in the endgame."
+    ),
     icon: "mdi:chess-king",
     color: "#a88865",
     progress: ({ games }) =>
@@ -136,32 +157,38 @@ export const ACHIEVEMENTS: Achievement[] = [
   },
   {
     id: "analyst_10",
-    title: "Analytiker",
-    description: "Analysiere 10 Partien.",
+    title: tx("Analytiker", "Analyst"),
+    description: tx("Analysiere 10 Partien.", "Analyse 10 games."),
     icon: "mdi:magnify-scan",
     color: "#a7a6a2",
     progress: ({ games }) => ratio(games.length, 10),
   },
   {
     id: "analyst_100",
-    title: "Großmeister der Analyse",
-    description: "Analysiere 100 Partien.",
+    title: tx("Großmeister der Analyse", "Grandmaster of Analysis"),
+    description: tx("Analysiere 100 Partien.", "Analyse 100 games."),
     icon: "mdi:telescope",
     color: "#f7c631",
     progress: ({ games }) => ratio(games.length, 100),
   },
   {
     id: "training_25",
-    title: "Fleißig trainiert",
-    description: "Löse 25 Übungen aus deinen Fehlern.",
+    title: tx("Fleißig trainiert", "Hard Worker"),
+    description: tx(
+      "Löse 25 Übungen aus deinen Fehlern.",
+      "Solve 25 exercises from your mistakes."
+    ),
     icon: "mdi:school",
     color: "#7f5af0",
     progress: ({ trainingSolved }) => ratio(trainingSolved, 25),
   },
   {
     id: "both",
-    title: "Zweigleisig",
-    description: "Analysiere Partien von chess.com und Lichess.",
+    title: tx("Zweigleisig", "Two Tracks"),
+    description: tx(
+      "Analysiere Partien von chess.com und Lichess.",
+      "Analyse games from chess.com and Lichess."
+    ),
     icon: "mdi:source-branch",
     color: "#5c8bb0",
     progress: ({ games }) =>
@@ -172,8 +199,11 @@ export const ACHIEVEMENTS: Achievement[] = [
   },
   {
     id: "friend",
-    title: "Nicht allein",
-    description: "Füge deinen ersten Freund hinzu.",
+    title: tx("Nicht allein", "Not Alone"),
+    description: tx(
+      "Füge deinen ersten Freund hinzu.",
+      "Add your first friend."
+    ),
     icon: "mdi:account-heart",
     color: "#e273a8",
     progress: ({ friends }) => ratio(friends, 1),

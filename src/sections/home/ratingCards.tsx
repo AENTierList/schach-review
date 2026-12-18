@@ -9,6 +9,7 @@ import { LichessUser, lichessPerfFor } from "@/lib/lichessUser";
 import { COLORS } from "@/sections/appShell/theme";
 import { Box, Skeleton, Typography } from "@mui/material";
 import TimeClassIcon from "./timeClassIcon";
+import { tx } from "@/lib/i18n";
 
 export interface TimeClassInfo {
   key: TimeClass;
@@ -28,7 +29,7 @@ export const TIME_CLASSES: TimeClassInfo[] = [
   { key: "rapid", label: "Rapid", icon: "mdi:timer-outline", color: "#5596f2" },
   {
     key: "classical",
-    label: "Klassisch",
+    label: tx("Klassisch", "Classical"),
     icon: "mdi:chess-rook",
     color: "#c79c6b",
   },
@@ -136,7 +137,10 @@ export default function RatingCards({
                     variant="body2"
                     fontWeight={700}
                     color={delta > 0 ? COLORS.win : COLORS.loss}
-                    title="Veränderung in den letzten 30 Tagen"
+                    title={tx(
+                      "Veränderung in den letzten 30 Tagen",
+                      "Change over the last 30 days"
+                    )}
                   >
                     {delta > 0 ? `+${delta}` : delta}
                   </Typography>
@@ -145,11 +149,16 @@ export default function RatingCards({
             )}
             {record ? (
               <Typography variant="caption" color="text.secondary">
-                {record.win} S · {record.draw} R · {record.loss} N
+                {tx(
+                  `${record.win} S · ${record.draw} R · ${record.loss} N`,
+                  `${record.win} W · ${record.draw} D · ${record.loss} L`
+                )}
               </Typography>
             ) : count ? (
               <Typography variant="caption" color="text.secondary">
-                {count} Partien
+                {count === 1
+                  ? tx("1 Partie", "1 game")
+                  : tx(`${count} Partien`, `${count} games`)}
               </Typography>
             ) : null}
           </Box>

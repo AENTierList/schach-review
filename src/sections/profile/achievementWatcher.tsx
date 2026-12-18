@@ -6,6 +6,7 @@ import { Box, Button, Dialog, Typography } from "@mui/material";
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 import AchievementBadge from "./achievementBadge";
+import { tx } from "@/lib/i18n";
 
 const CONFETTI = [
   "#81b64c",
@@ -115,7 +116,7 @@ export default function AchievementWatcher() {
             color={main.color}
             letterSpacing={1}
           >
-            ERFOLG FREIGESCHALTET
+            {tx("ERFOLG FREIGESCHALTET", "ACHIEVEMENT UNLOCKED")}
           </Typography>
           <Typography variant="h6" fontWeight={900}>
             {main.title}
@@ -154,8 +155,11 @@ export default function AchievementWatcher() {
             onClick={close}
           >
             {fresh.length > 1
-              ? `Super! (${fresh.length} neue Erfolge)`
-              : "Super!"}
+              ? tx(
+                  `Super! (${fresh.length} neue Erfolge)`,
+                  `Awesome! (${fresh.length} new achievements)`
+                )
+              : tx("Super!", "Awesome!")}
           </Button>
         </Box>
       )}

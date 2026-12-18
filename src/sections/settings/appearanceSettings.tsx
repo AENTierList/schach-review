@@ -15,6 +15,7 @@ import {
   ThemeMode,
   themeModeAtom,
 } from "@/lib/settings";
+import { LANGS, Lang, getLang, setLang, tx } from "@/lib/i18n";
 import { COLORS } from "@/sections/appShell/theme";
 import {
   Box,
@@ -86,14 +87,17 @@ export function AnalysisSettings() {
 
   return (
     <>
-      <Block title="Engine-Stufe" sub={ANALYSIS_LEVELS[level].hint}>
+      <Block
+        title={tx("Engine-Stufe", "Engine level")}
+        sub={ANALYSIS_LEVELS[level].hint}
+      >
         <ToggleButtonGroup
           exclusive
           fullWidth
           size="small"
           value={level}
           onChange={(_, v: AnalysisLevel | null) => v && setLevel(v)}
-          aria-label="Engine-Stufe"
+          aria-label={tx("Engine-Stufe", "Engine level")}
         >
           {(Object.keys(ANALYSIS_LEVELS) as AnalysisLevel[]).map((k) => (
             <ToggleButton key={k} value={k} sx={{ fontWeight: 700 }}>
@@ -103,22 +107,42 @@ export function AnalysisSettings() {
         </ToggleButtonGroup>
       </Block>
       <Line
-        title="Partien automatisch analysieren"
-        sub="Alle noch nicht analysierten Partien – im Hintergrund, solange die App offen ist und gerade nichts anderes rechnet"
+        title={tx(
+          "Partien automatisch analysieren",
+          "Analyse games automatically"
+        )}
+        sub={tx(
+          "Alle noch nicht analysierten Partien – im Hintergrund, solange die App offen ist und gerade nichts anderes rechnet",
+          "All games not analysed yet – in the background while the app is open and nothing else is running"
+        )}
       >
         <Switch
           checked={auto.enabled}
           onChange={(e) => setAuto({ ...auto, enabled: e.target.checked })}
-          inputProps={{ "aria-label": "Automatisch analysieren" }}
+          inputProps={{
+            "aria-label": tx(
+              "Automatisch analysieren",
+              "Analyse automatically"
+            ),
+          }}
         />
       </Line>
       <Line
-        title="Benachrichtigung nach der Analyse"
+        title={tx(
+          "Benachrichtigung nach der Analyse",
+          "Notification after the analysis"
+        )}
         sub={
           notifyMsg ??
           (supported
-            ? "„Deine Partie gegen X ist analysiert: 87,4 % …“"
-            : "Auf diesem Gerät nicht verfügbar (auf dem iPhone erst nach „Zum Home-Bildschirm“).")
+            ? tx(
+                "„Deine Partie gegen X ist analysiert: 87,4 % …“",
+                "“Your game against X is analysed: 87.4% …”"
+              )
+            : tx(
+                "Auf diesem Gerät nicht verfügbar (auf dem iPhone erst nach „Zum Home-Bildschirm“).",
+                "Not available on this device (on iPhone only after “Add to Home Screen”)."
+              ))
         }
       >
         <Switch
@@ -129,13 +153,49 @@ export function AnalysisSettings() {
             const ok = await requestNotificationPermission();
             setNotify(ok);
             setNotifyMsg(
-              ok ? null : "Benachrichtigungen wurden im Browser blockiert."
+              ok
+                ? null
+                : tx(
+                    "Benachrichtigungen wurden im Browser blockiert.",
+                    "Notifications were blocked in the browser."
+                  )
             );
           }}
-          inputProps={{ "aria-label": "Benachrichtigungen" }}
+          inputProps={{
+            "aria-label": tx("Benachrichtigungen", "Notifications"),
+          }}
         />
       </Line>
     </>
+  );
+}
+
+/** Sprachumschalter – Beschriftung in beiden Sprachen, damit man ihn immer findet */
+export function LanguageBlock() {
+  const lang = getLang();
+  return (
+    <Box px={2} py={1.5}>
+      <ToggleButtonGroup
+        exclusive
+        fullWidth
+        size="small"
+        value={lang}
+        onChange={(_, v: Lang | null) => v && v !== lang && setLang(v)}
+        aria-label="Sprache · Language"
+      >
+        {LANGS.map((l) => (
+          <ToggleButton
+            key={l.id}
+            value={l.id}
+            data-testid={`lang-${l.id}`}
+            sx={{ fontWeight: 700, gap: 0.75 }}
+          >
+            <span aria-hidden>{l.flag}</span>
+            {l.label}
+          </ToggleButton>
+        ))}
+      </ToggleButtonGroup>
+    </Box>
   );
 }
 
@@ -145,27 +205,27 @@ export function AppearanceSettings() {
 
   return (
     <>
-      <Block title="Design">
+      <Block title={tx("Design", "Theme")}>
         <ToggleButtonGroup
           exclusive
           fullWidth
           size="small"
           value={mode}
           onChange={(_, v: ThemeMode | null) => v && setMode(v)}
-          aria-label="Design"
+          aria-label={tx("Design", "Theme")}
         >
           <ToggleButton value="dark" sx={{ fontWeight: 700 }}>
-            Dunkel
+            {tx("Dunkel", "Dark")}
           </ToggleButton>
           <ToggleButton value="light" sx={{ fontWeight: 700 }}>
-            Hell
+            {tx("Hell", "Light")}
           </ToggleButton>
           <ToggleButton value="system" sx={{ fontWeight: 700 }}>
-            System
+            {tx("System", "System")}
           </ToggleButton>
         </ToggleButtonGroup>
       </Block>
-      <Block title="Brett">
+      <Block title={tx("Brett", "Board")}>
         <Box display="grid" gridTemplateColumns="repeat(3, 1fr)" gap={1}>
           {(Object.keys(BOARD_THEMES) as BoardThemeKey[]).map((k) => {
             const t = BOARD_THEMES[k];
@@ -173,7 +233,7 @@ export function AppearanceSettings() {
               <ButtonBase
                 key={k}
                 onClick={() => setBoard(k)}
-                aria-label={`Brett ${t.label}`}
+                aria-label={`${tx("Brett", "Board")} ${t.label}`}
                 aria-pressed={board === k}
                 sx={{
                   flexDirection: "column",

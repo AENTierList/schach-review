@@ -13,6 +13,7 @@ import { useDebounce } from "@/hooks/useDebounce";
 import { useQuery } from "@tanstack/react-query";
 import { useMemo, useState } from "react";
 import { GameItem } from "./gameItem";
+import { tx } from "@/lib/i18n";
 
 interface Props {
   onSelect: (pgn: string, boardOrientation?: boolean) => void;
@@ -120,7 +121,10 @@ export default function LichessInput({ onSelect }: Props) {
           renderInput={(params) => (
             <TextField
               {...params}
-              label="Lichess-Benutzername eingeben …"
+              label={tx(
+                "Lichess-Benutzername eingeben …",
+                "Enter your Lichess username..."
+              )}
               variant="outlined"
             />
           )}
@@ -140,11 +144,17 @@ export default function LichessInput({ onSelect }: Props) {
             <CircularProgress />
           ) : isError ? (
             <span style={{ color: "salmon" }}>
-              Benutzer nicht gefunden. Bitte prüfe den Namen.
+              {tx(
+                "Benutzer nicht gefunden. Bitte prüfe den Namen.",
+                "User not found. Please check the name."
+              )}
             </span>
           ) : !games?.length ? (
             <span style={{ color: "salmon" }}>
-              Keine Partien gefunden. Bitte prüfe den Namen.
+              {tx(
+                "Keine Partien gefunden. Bitte prüfe den Namen.",
+                "No games found. Please check the name."
+              )}
             </span>
           ) : (
             <List sx={{ width: "100%" }}>

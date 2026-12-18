@@ -3,6 +3,7 @@ import { boardAtom, gameAtom } from "../states";
 import { useChessActions } from "@/hooks/useChessActions";
 import { useCallback, useEffect } from "react";
 import { ToolbarButton } from "@/components/ToolbarButton";
+import { tx } from "@/lib/i18n";
 
 export default function NextMoveButton() {
   const { playMove: playBoardMove } = useChessActions(boardAtom);
@@ -51,7 +52,7 @@ export default function NextMoveButton() {
 
   return (
     <ToolbarButton
-      tooltip="Nächster Zug"
+      tooltip={tx("Nächster Zug", "Go to next move")}
       onClick={() => addNextGameMoveToBoard()}
       icon="ri:arrow-right-s-line"
       disabled={!isButtonEnabled}

@@ -1,7 +1,9 @@
-// Baut src/data/openingCourses.json aus drei Quellen:
-//  - chess-opening-coach (MIT, deutsch, PGN mit Tipps) – nur die Kurse aus COACH
-//  - OpenRep (CC BY-SA 4.0) und Opening Gym (MIT) – englisch, übersetzt über
-//    opening-courses/i18n/de.json (Schlüssel = sha1 des englischen Textes)
+// Baut src/data/openingCourses.json (deutsch) und openingCourses.en.json
+// (englische Texte als Überlagerung, gleiche IDs) aus drei Quellen:
+//  - chess-opening-coach (MIT, deutsch, PGN mit Tipps) – nur die Kurse aus COACH;
+//    englisch über opening-courses/i18n/coach-en.json (deutscher Text → englisch)
+//  - OpenRep (CC BY-SA 4.0) und Opening Gym (MIT) – englisch im Original,
+//    übersetzt über opening-courses/i18n/de.json (Schlüssel = sha1 des englischen Textes)
 // Doppelte Eröffnungen sind in opening-courses/selection.mjs aussortiert.
 import { readFileSync, writeFileSync } from "node:fs";
 import { Chess } from "chess.js";
@@ -15,17 +17,20 @@ const COACH_META = {
     file: "sicilian.pgn",
     title: "Gegen Sizilianisch",
     sub: "1. e4 c5 – mit d4 das Zentrum öffnen",
+    titleEn: "Against the Sicilian",
     aliases: "Sicilian Open Sicilian B20-B99",
   },
   franzoesisch: {
     file: "french.pgn",
     title: "Gegen Französisch",
+    titleEn: "Against the French",
     sub: "1. e4 e6 – Vorstoßvariante mit e5",
     aliases: "French Advance C02",
   },
   "caro-kann": {
     file: "caro-kann.pgn",
     title: "Gegen Caro-Kann",
+    titleEn: "Against the Caro-Kann",
     sub: "1. e4 c6 – Vorstoßvariante mit e5",
     aliases: "Caro-Kann Advance B12",
   },
@@ -92,12 +97,55 @@ const parseCoachGame = (raw) => {
   };
 };
 
+// Englische Fassung der Coach-Texte (deutscher Text → englisch)
+const coachEn = JSON.parse(
+  readFileSync(
+    new URL("./opening-courses/i18n/coach-en.json", import.meta.url),
+    "utf8"
+  )
+);
+const coachMissing = new Set();
+const ce = (s) => {
+  if (!s) return s;
+  const v = coachEn[s];
+  if (v === undefined) coachMissing.add(s);
+  return v;
+};
+
+/** Englische Texte je Kurs-ID (Überlagerung für openingCourses.en.json) */
+const EN = {};
+
+/** Zug-Texte kompakt: 0 = keine, sonst [Kommentar, Tipp 1, Tipp 2] */
+const moveTexts = (comment, hint1, hint2) => {
+  if (!comment && !hint1 && !hint2) return 0;
+  const a = [comment ?? 0, hint1 ?? 0, hint2 ?? 0];
+  while (a.length && a[a.length - 1] === 0) a.pop();
+  return a;
+};
+
 const coachCourses = COACH.map((id) => {
   const meta = COACH_META[id];
   const text = readFileSync(
     new URL(`./opening-courses/${meta.file}`, import.meta.url),
     "utf8"
   );
+  const lessons = parseGames(text).map(parseCoachGame);
+  EN[id] = {
+    t: meta.titleEn,
+    s: ce(meta.sub),
+    l: Object.fromEntries(
+      lessons.map((l) => [
+        l.id,
+        {
+          t: ce(l.title),
+          g: ce(l.goal),
+          m: l.moves.map((m) =>
+            moveTexts(ce(m.comment), ce(m.hint1), ce(m.hint2))
+          ),
+        },
+      ])
+    ),
+  };
   return {
     id,
     title: meta.title,
@@ -105,7 +153,7 @@ const coachCourses = COACH.map((id) => {
     side: "w",
     source: "coach",
     aliases: meta.aliases,
-    lessons: parseGames(text).map(parseCoachGame),
+    lessons,
   };
 });
 
@@ -128,7 +176,11 @@ const t = (s) => {
 const TITLE_OVERRIDE = {
   "e4-vs-everything-else": "1.e4 gegen Skandinavisch, Pirc und Aljechin",
 };
+const TITLE_OVERRIDE_EN = {
+  "e4-vs-everything-else": "1.e4 vs Scandinavian, Pirc and Alekhine",
+};
 const TAG = { trap: "Falle", warning: "Warnung", alternative: "Nebenvariante" };
+const TAG_EN = { trap: "Trap", warning: "Warning", alternative: "Sideline" };
 
 const PIECE = {
   p: "einem Bauern",
@@ -163,6 +215,39 @@ const autoHints = (move) => {
   };
 };
 
+const PIECE_EN = {
+  p: "a pawn",
+  n: "the knight",
+  b: "the bishop",
+  r: "the rook",
+  q: "the queen",
+  k: "the king",
+};
+const PIECE_NOM_EN = {
+  p: "pawn",
+  n: "knight",
+  b: "bishop",
+  r: "rook",
+  q: "queen",
+  k: "king",
+};
+
+/** Dieselben Tipps auf Englisch */
+const autoHintsEn = (move) => {
+  if (move.san.startsWith("O-O")) {
+    return {
+      hint1: "Bring your king to safety.",
+      hint2: move.san === "O-O-O" ? "Castle queenside." : "Castle kingside.",
+    };
+  }
+  return {
+    hint1: move.captured
+      ? `Capture with ${PIECE_EN[move.piece]}.`
+      : `Move ${PIECE_EN[move.piece]}.`,
+    hint2: `The ${PIECE_NOM_EN[move.piece]} on ${move.from} is the one to move.`,
+  };
+};
+
 const commonPrefix = (a, b) => {
   let i = 0;
   while (i < a.length && i < b.length && a[i].uci === b[i].uci) i++;
@@ -192,17 +277,27 @@ const sideOf = (lessons) => {
 const importedCourses = selectedCourses().map((c) => {
   const prefix = c.source === "openrep" ? "or" : "og";
   const lessons = [];
+  const enLessons = {};
   for (const l of c.lessons) {
     const chess = new Chess();
     const learner = l.side === "w" ? 0 : 1;
+    const enMoves = [];
     const moves = l.moves.map((m, i) => {
       const mv = chess.move(m.san);
       const out = { san: m.san, uci: m.uci };
       const comment = t(m.comment);
       if (comment) out.comment = comment;
-      if (i % 2 === learner) Object.assign(out, autoHints(mv));
+      const mine = i % 2 === learner;
+      if (mine) Object.assign(out, autoHints(mv));
+      const en = mine ? autoHintsEn(mv) : {};
+      enMoves.push(moveTexts(comment ? m.comment : 0, en.hint1, en.hint2));
       return out;
     });
+    const enLesson = { t: l.title, g: l.goal ?? "", m: enMoves };
+    if (l.chapter) enLesson.c = l.chapter;
+    if (l.intro) enLesson.n = l.intro;
+    if (TAG_EN[l.kind]) enLesson.tag = TAG_EN[l.kind];
+    enLessons[l.id] = enLesson;
     const lesson = {
       id: l.id,
       title: t(l.title),
@@ -237,8 +332,24 @@ const importedCourses = selectedCourses().map((c) => {
   if (description) course.description = description;
   const ideas = (c.ideas ?? []).map(t).filter(Boolean);
   if (ideas.length) course.ideas = ideas;
+  const en = {
+    t: TITLE_OVERRIDE_EN[c.slug] ?? c.title,
+    s: c.summary ?? "",
+    l: enLessons,
+  };
+  if (description) en.d = c.description;
+  if (ideas.length) en.i = (c.ideas ?? []).filter((x) => t(x));
+  EN[course.id] = en;
   return course;
 });
+
+if (coachMissing.size) {
+  console.error(
+    `Englische Coach-Texte fehlen (${coachMissing.size}), z. B.:`,
+    [...coachMissing].slice(0, 5)
+  );
+  process.exit(1);
+}
 
 if (missing.size) {
   console.error(
@@ -267,6 +378,34 @@ writeFileSync(
   new URL("../src/data/openingCourses.json", import.meta.url),
   JSON.stringify(out) + "\n"
 );
+// Englische Überlagerung: gleiche Reihenfolge, jede Lektion und jeder Zug vorhanden
+for (const c of out) {
+  const en = EN[c.id];
+  if (!en?.t) throw new Error(`Englischer Titel fehlt: ${c.id}`);
+  for (const l of c.lessons) {
+    const el = en.l[l.id];
+    if (!el?.t) throw new Error(`Englische Lektion fehlt: ${l.id}`);
+    if (el.m.length !== l.moves.length)
+      throw new Error(`Zuganzahl passt nicht: ${l.id}`);
+    l.moves.forEach((m, i) => {
+      const e = el.m[i] || [];
+      for (const [k, j] of [
+        ["comment", 0],
+        ["hint1", 1],
+        ["hint2", 2],
+      ])
+        if (!!m[k] !== !!e[j])
+          throw new Error(
+            `Englischer Text fehlt/zu viel: ${l.id} Zug ${i} ${k}`
+          );
+    });
+  }
+}
+writeFileSync(
+  new URL("../src/data/openingCourses.en.json", import.meta.url),
+  JSON.stringify(Object.fromEntries(out.map((c) => [c.id, EN[c.id]]))) + "\n"
+);
+
 const lessons = out.reduce((n, c) => n + c.lessons.length, 0);
 console.log(`${out.length} Kurse, ${lessons} Lektionen`);
 for (const c of out)

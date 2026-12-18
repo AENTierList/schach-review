@@ -5,6 +5,7 @@ import { Color } from "@/types/enums";
 import { setGameHeaders } from "@/lib/chess";
 import { useGameDatabase } from "@/hooks/useGameDatabase";
 import { useRouter } from "next/router";
+import { tx } from "@/lib/i18n";
 
 export default function GameRecap() {
   const game = useAtomValue(gameAtom);
@@ -18,17 +19,28 @@ export default function GameRecap() {
   const getResultLabel = () => {
     if (game.isCheckmate()) {
       const winnerColor = game.turn() === "w" ? Color.Black : Color.White;
-      const winnerLabel = winnerColor === playerColor ? "Du" : "Stockfish";
-      return `${winnerLabel} gewinnt durch Schachmatt!`;
+      return winnerColor === playerColor
+        ? tx("Du gewinnst durch Schachmatt!", "You won by checkmate !")
+        : tx(
+            "Stockfish gewinnt durch Schachmatt!",
+            "Stockfish won by checkmate !"
+          );
     }
     if (game.isInsufficientMaterial())
-      return "Remis durch ungenügendes Material";
-    if (game.isStalemate()) return "Remis durch Patt";
+      return tx(
+        "Remis durch ungenügendes Material",
+        "Draw by insufficient material"
+      );
+    if (game.isStalemate()) return tx("Remis durch Patt", "Draw by stalemate");
     if (game.isThreefoldRepetition())
-      return "Remis durch dreifache Stellungswiederholung";
-    if (game.isDraw()) return "Remis durch die 50-Züge-Regel";
+      return tx(
+        "Remis durch dreifache Stellungswiederholung",
+        "Draw by threefold repetition"
+      );
+    if (game.isDraw())
+      return tx("Remis durch die 50-Züge-Regel", "Draw by fifty-move rule");
 
-    return "Du hast aufgegeben";
+    return tx("Du hast aufgegeben", "You resigned");
   };
 
   const handleOpenGameAnalysis = async () => {
@@ -53,7 +65,7 @@ export default function GameRecap() {
       </Grid>
 
       <Button variant="outlined" onClick={handleOpenGameAnalysis}>
-        Partie analysieren
+        {tx("Partie analysieren", "Open game analysis")}
       </Button>
     </Grid>
   );

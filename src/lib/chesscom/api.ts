@@ -7,6 +7,7 @@
  * kein Fehler dieser App.
  */
 import { sleep } from "@/lib/helpers";
+import { tx } from "@/lib/i18n";
 
 const BASE = "https://api.chess.com/pub";
 
@@ -135,12 +136,24 @@ export const chesscomErrorText = (error: unknown): string => {
   const code = error instanceof ChessComError ? error.code : "network";
   switch (code) {
     case "not_found":
-      return "Diesen chess.com-Account gibt es nicht.";
+      return tx(
+        "Diesen chess.com-Account gibt es nicht.",
+        "This chess.com account doesn't exist."
+      );
     case "gone":
-      return "Dieser chess.com-Account ist nicht mehr verfügbar.";
+      return tx(
+        "Dieser chess.com-Account ist nicht mehr verfügbar.",
+        "This chess.com account is no longer available."
+      );
     case "rate_limited":
-      return "chess.com bremst gerade Anfragen. Bitte gleich nochmal versuchen.";
+      return tx(
+        "chess.com bremst gerade Anfragen. Bitte gleich nochmal versuchen.",
+        "chess.com is limiting requests right now. Please try again in a moment."
+      );
     default:
-      return "chess.com ist gerade nicht erreichbar. Prüfe deine Verbindung.";
+      return tx(
+        "chess.com ist gerade nicht erreichbar. Prüfe deine Verbindung.",
+        "chess.com can't be reached right now. Check your connection."
+      );
   }
 };

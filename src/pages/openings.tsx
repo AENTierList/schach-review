@@ -35,6 +35,7 @@ import { Chess } from "chess.js";
 import { useRouter } from "next/router";
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import { Arrow } from "react-chessboard/dist/chessboard/types";
+import { tx } from "@/lib/i18n";
 
 const useBoardWidth = () => {
   const ref = useRef<HTMLDivElement>(null);
@@ -98,11 +99,11 @@ const solvedCount = (course: Course, progress: ProgressMap) =>
   course.lessons.filter((l) => progress[l.id]?.done).length;
 
 const GROUPS: { side: CourseSide; title: string; swatch: string }[] = [
-  { side: "w", title: "Mit Weiß", swatch: "#f4f4f2" },
-  { side: "b", title: "Mit Schwarz", swatch: "#1f1e1c" },
+  { side: "w", title: tx("Mit Weiß", "With White"), swatch: "#f4f4f2" },
+  { side: "b", title: tx("Mit Schwarz", "With Black"), swatch: "#1f1e1c" },
   {
     side: "both",
-    title: "Beide Farben",
+    title: tx("Beide Farben", "Both colours"),
     swatch: "linear-gradient(135deg, #f4f4f2 50%, #1f1e1c 50%)",
   },
 ];
@@ -154,7 +155,7 @@ function CourseCard({
           <ProgressBar value={solved / c.lessons.length} />
         </Box>
         <Typography fontSize={12} color="text.secondary">
-          {solved}/{c.lessons.length} Lektionen
+          {solved}/{c.lessons.length} {tx("Lektionen", "lessons")}
         </Typography>
       </Box>
     </ButtonBase>
@@ -179,14 +180,21 @@ function SearchResults({
         mt={2.5}
         textAlign="center"
       >
-        Nichts gefunden. Versuch es mit dem Namen der Eröffnung (z. B.
-        „Spanisch“, „Ruy Lopez“, „Najdorf“) oder einem Zug wie „Nf3“.
+        {tx(
+          "Nichts gefunden. Versuch es mit dem Namen der Eröffnung (z. B. „Spanisch“, „Ruy Lopez“, „Najdorf“) oder einem Zug wie „Nf3“.",
+          "Nothing found. Try the name of the opening (e.g. “Ruy Lopez”, “Najdorf”, “French”) or a move like “Nf3”."
+        )}
       </Typography>
     );
   return (
     <Box data-testid="opening-search-results" mt={2}>
       <Typography fontSize={13} color="text.secondary" mb={1}>
-        {results.length} {results.length === 1 ? "Kurs" : "Kurse"} gefunden
+        {results.length === 1
+          ? tx("1 Kurs gefunden", "1 course found")
+          : tx(
+              `${results.length} Kurse gefunden`,
+              `${results.length} courses found`
+            )}
       </Typography>
       <Box display="flex" flexDirection="column" gap={1.25}>
         {results.map(({ course, lessons }) => (
@@ -220,7 +228,10 @@ function SearchResults({
             ))}
             {lessons.length > 4 && (
               <Typography fontSize={12} color="text.secondary" ml={4} mt={0.5}>
-                + {lessons.length - 4} weitere Lektionen
+                {tx(
+                  `+ ${lessons.length - 4} weitere Lektionen`,
+                  `+ ${lessons.length - 4} more lessons`
+                )}
               </Typography>
             )}
           </Box>
@@ -239,21 +250,26 @@ function Overview() {
       <PageTitle title={`${APP_NAME} – Openings`} />
       <Typography variant="h5">Openings</Typography>
       <Typography color="text.secondary" fontSize={14} mt={0.5}>
-        {COURSES.length} Eröffnungskurse mit {lessons} Lektionen: Du spielst
-        deine Züge selbst, jeder Zug wird erklärt – mit Tipps, wenn du hängst.
+        {tx(
+          `${COURSES.length} Eröffnungskurse mit ${lessons} Lektionen: Du spielst deine Züge selbst, jeder Zug wird erklärt – mit Tipps, wenn du hängst.`,
+          `${COURSES.length} opening courses with ${lessons} lessons: you play the moves yourself, every move is explained – with hints when you get stuck.`
+        )}
       </Typography>
 
       <TextField
         fullWidth
         size="small"
-        placeholder="Eröffnung suchen, z. B. Spanisch, Najdorf, Gambit"
+        placeholder={tx(
+          "Eröffnung suchen, z. B. Spanisch, Najdorf, Gambit",
+          "Search openings, e.g. Ruy Lopez, Najdorf, Gambit"
+        )}
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         sx={{ mt: 2 }}
         slotProps={{
           htmlInput: {
             "data-testid": "opening-search",
-            "aria-label": "Eröffnung suchen",
+            "aria-label": tx("Eröffnung suchen", "Search openings"),
             enterKeyHint: "search",
           },
           input: {
@@ -266,7 +282,7 @@ function Overview() {
               <InputAdornment position="end">
                 <IconButton
                   size="small"
-                  aria-label="Suche löschen"
+                  aria-label={tx("Suche löschen", "Clear search")}
                   onClick={() => setQuery("")}
                 >
                   <Icon icon="mdi:close" width={18} />
@@ -297,7 +313,7 @@ function Overview() {
                   {g.title}
                 </Typography>
                 <Typography fontSize={13} color="text.secondary">
-                  {list.length} Kurse
+                  {tx(`${list.length} Kurse`, `${list.length} courses`)}
                 </Typography>
               </Box>
               <Box display="flex" flexDirection="column" gap={1.25}>
@@ -310,9 +326,10 @@ function Overview() {
         })}
 
       <Typography fontSize={12} color="text.secondary" mt={3}>
-        Kursinhalte (übersetzt): OpenRep (CC BY-SA 4.0), Opening Gym
-        (MIT-Lizenz) und chess-opening-coach von Sacha Storz (MIT-Lizenz). Die
-        übersetzten OpenRep-Kurse stehen ebenfalls unter CC BY-SA 4.0.
+        {tx(
+          "Kursinhalte (übersetzt): OpenRep (CC BY-SA 4.0), Opening Gym (MIT-Lizenz) und chess-opening-coach von Sacha Storz (MIT-Lizenz). Die übersetzten OpenRep-Kurse stehen ebenfalls unter CC BY-SA 4.0.",
+          "Course content: OpenRep (CC BY-SA 4.0), Opening Gym (MIT License) and chess-opening-coach by Sacha Storz (MIT License, translated from German). Adapted OpenRep courses are also licensed under CC BY-SA 4.0."
+        )}
       </Typography>
     </Box>
   );
@@ -332,7 +349,7 @@ function CourseView({ course }: { course: Course }) {
         onClick={() => router.push("/openings")}
         startIcon={<Icon icon="mdi:chevron-left" />}
       >
-        Alle Kurse
+        {tx("Alle Kurse", "All courses")}
       </Button>
       <Typography variant="h5" mt={0.5}>
         {course.title}
@@ -365,7 +382,9 @@ function CourseView({ course }: { course: Course }) {
         sx={{ mt: 2, height: 52, fontSize: 17, fontWeight: 800 }}
         startIcon={<Icon icon="mdi:play" width={24} />}
       >
-        {solvedCount(course, progress) ? "Weiterlernen" : "Kurs starten"}
+        {solvedCount(course, progress)
+          ? tx("Weiterlernen", "Continue")
+          : tx("Kurs starten", "Start course")}
       </Button>
 
       <Box display="flex" flexDirection="column" gap={1} mt={2}>
@@ -421,7 +440,7 @@ function CourseView({ course }: { course: Course }) {
                           verticalAlign: "middle",
                           backgroundColor: COLORS.surfaceRaised,
                           color:
-                            l.tag === "Nebenvariante"
+                            l.tag === "Nebenvariante" || l.tag === "Sideline"
                               ? "text.secondary"
                               : COLORS.loss,
                         }}
@@ -488,7 +507,8 @@ function LessonView({
         kind: "info",
         title: lesson.title,
         text:
-          lesson.intro ?? (lesson.goal ? `Ziel: ${lesson.goal}` : undefined),
+          lesson.intro ??
+          (lesson.goal ? tx("Ziel: ", "Goal: ") + lesson.goal : undefined),
       };
     const intro = lesson.moves
       .slice(0, start)
@@ -519,7 +539,8 @@ function LessonView({
       const c = new Chess(fenAt(lesson, ply));
       playSoundFromMove(c.move(m.san));
       setReply({
-        title: `Antwort: ${numberedSan(ply, toDisplaySan(m.san))}`,
+        title:
+          tx("Antwort: ", "Reply: ") + numberedSan(ply, toDisplaySan(m.san)),
         text: m.comment,
       });
       setLastOk(false);
@@ -552,20 +573,27 @@ function LessonView({
         setHint(level);
         setFeedback({
           kind: "wrong",
-          title: `${toDisplaySan(m.san)} ist hier nicht der Kurszug`,
+          title: tx(
+            `${toDisplaySan(m.san)} ist hier nicht der Kurszug`,
+            `${toDisplaySan(m.san)} is not the course move here`
+          ),
           text:
             level === 1
-              ? (expected.hint1 ?? "Versuch es noch einmal.")
+              ? (expected.hint1 ?? tx("Versuch es noch einmal.", "Try again."))
               : level === 2
                 ? (expected.hint2 ?? expected.hint1)
-                : `Spiele ${toDisplaySan(expected.san)} – der Pfeil zeigt den Zug.`,
+                : tx(
+                    `Spiele ${toDisplaySan(expected.san)} – der Pfeil zeigt den Zug.`,
+                    `Play ${toDisplaySan(expected.san)} – the arrow shows the move.`
+                  ),
         });
         return false;
       }
       playSoundFromMove(m);
       setFeedback({
         kind: "ok",
-        title: `Richtig: ${numberedSan(ply, toDisplaySan(m.san))}`,
+        title:
+          tx("Richtig: ", "Correct: ") + numberedSan(ply, toDisplaySan(m.san)),
         text: expected.comment,
       });
       setHint(0);
@@ -583,10 +611,13 @@ function LessonView({
     setHint(level);
     setFeedback({
       kind: "info",
-      title: level >= 3 ? "Lösung" : "Tipp",
+      title: level >= 3 ? tx("Lösung", "Solution") : tx("Tipp", "Hint"),
       text:
         level >= 3
-          ? `Spiele ${toDisplaySan(expected.san)} – der Pfeil zeigt den Zug.`
+          ? tx(
+              `Spiele ${toDisplaySan(expected.san)} – der Pfeil zeigt den Zug.`,
+              `Play ${toDisplaySan(expected.san)} – the arrow shows the move.`
+            )
           : level === 2
             ? (expected.hint2 ?? expected.hint1)
             : expected.hint1,
@@ -625,7 +656,7 @@ function LessonView({
           onClick={() => router.push(`/openings?c=${course.id}`)}
           startIcon={<Icon icon="mdi:close" />}
         >
-          Beenden
+          {tx("Beenden", "Quit")}
         </Button>
         <Box flex={1}>
           <ProgressBar value={ply / total} />
@@ -680,16 +711,25 @@ function LessonView({
           <>
             <Typography fontWeight={900} fontSize={17} color={COLORS.win}>
               {mistakes === 0
-                ? "🏆 Lektion fehlerfrei geschafft!"
-                : "✅ Lektion geschafft!"}
+                ? tx(
+                    "🏆 Lektion fehlerfrei geschafft!",
+                    "🏆 Lesson completed without mistakes!"
+                  )
+                : tx("✅ Lektion geschafft!", "✅ Lesson completed!")}
             </Typography>
             <Typography fontSize={14} mt={0.5}>
               {(reply ?? feedback).text}
             </Typography>
             <Typography fontSize={13} color="text.secondary" mt={0.5}>
               {mistakes === 0
-                ? "Alle Züge auf Anhieb richtig."
-                : `${mistakes} ${mistakes === 1 ? "Fehlversuch" : "Fehlversuche"} – wiederhole die Lektion, bis sie sitzt.`}
+                ? tx(
+                    "Alle Züge auf Anhieb richtig.",
+                    "Every move right the first time."
+                  )
+                : tx(
+                    `${mistakes} ${mistakes === 1 ? "Fehlversuch" : "Fehlversuche"} – wiederhole die Lektion, bis sie sitzt.`,
+                    `${mistakes} ${mistakes === 1 ? "wrong try" : "wrong tries"} – repeat the lesson until it sticks.`
+                  )}
             </Typography>
           </>
         ) : (
@@ -722,7 +762,10 @@ function LessonView({
             )}
             {yourTurn && feedback.kind !== "wrong" && (
               <Typography fontSize={13} color="text.secondary" mt={0.5}>
-                Du bist am Zug – welcher Zug passt zum Plan?
+                {tx(
+                  "Du bist am Zug – welcher Zug passt zum Plan?",
+                  "Your move – which move fits the plan?"
+                )}
               </Typography>
             )}
           </>
@@ -741,7 +784,7 @@ function LessonView({
                 router.replace(`/openings?l=${lesson.id}&r=${Date.now()}`)
               }
             >
-              Nochmal
+              {tx("Nochmal", "Again")}
             </Button>
             <Button
               variant="contained"
@@ -754,7 +797,7 @@ function LessonView({
               }
               endIcon={<Icon icon="mdi:chevron-right" width={24} />}
             >
-              {next ? "Weiter" : "Zum Kurs"}
+              {next ? tx("Weiter", "Next") : tx("Zum Kurs", "Back to course")}
             </Button>
           </>
         ) : (
@@ -767,7 +810,9 @@ function LessonView({
             startIcon={<Icon icon="mdi:lightbulb-on-outline" />}
             sx={{ height: 52 }}
           >
-            {hint >= 2 ? "Lösung zeigen" : "Tipp"}
+            {hint >= 2
+              ? tx("Lösung zeigen", "Show solution")
+              : tx("Tipp", "Hint")}
           </Button>
         )}
       </Box>

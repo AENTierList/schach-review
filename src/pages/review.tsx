@@ -18,6 +18,7 @@ import {
 import { useQuery } from "@tanstack/react-query";
 import { useRouter } from "next/router";
 import { useMemo, useState } from "react";
+import { tx } from "@/lib/i18n";
 
 /** Avatar eines chess.com-Spielers (geteilter Cache mit der Startseite). */
 const useAvatar = (name?: string) => {
@@ -79,7 +80,7 @@ export default function ReviewPage() {
       pt={0.5}
       height={48}
     >
-      <IconButton aria-label="Zurück" onClick={back}>
+      <IconButton aria-label={tx("Zurück", "Back")} onClick={back}>
         <Icon icon="mdi:arrow-left" width={24} />
       </IconButton>
       <Typography fontWeight={800} fontSize={18} flex={1} noWrap>
@@ -91,8 +92,10 @@ export default function ReviewPage() {
   if (stage === "error") {
     return (
       <Box>
-        <PageTitle title={`${APP_NAME} – Partie-Review`} />
-        {header("Partie-Review")}
+        <PageTitle
+          title={`${APP_NAME} – ${tx("Partie-Review", "Game Review")}`}
+        />
+        {header(tx("Partie-Review", "Game Review"))}
         <Box p={4} textAlign="center">
           <Icon
             icon="mdi:alert-circle-outline"
@@ -105,7 +108,7 @@ export default function ReviewPage() {
             sx={{ mt: 3 }}
             onClick={() => router.replace("/")}
           >
-            Zur Partieliste
+            {tx("Zur Partieliste", "Back to game list")}
           </Button>
         </Box>
       </Box>
@@ -115,7 +118,9 @@ export default function ReviewPage() {
   if (stage === "loading" || !game) {
     return (
       <Box minHeight="80dvh" display="grid" sx={{ placeItems: "center" }}>
-        <PageTitle title={`${APP_NAME} – Partie-Review`} />
+        <PageTitle
+          title={`${APP_NAME} – ${tx("Partie-Review", "Game Review")}`}
+        />
         <CircularProgress />
       </Box>
     );
@@ -124,7 +129,9 @@ export default function ReviewPage() {
   if (stage === "analyzing" || !review) {
     return (
       <>
-        <PageTitle title={`${APP_NAME} – Analyse läuft`} />
+        <PageTitle
+          title={`${APP_NAME} – ${tx("Analyse läuft", "Analysing")}`}
+        />
         <AnalyzingScreen
           pgn={game.pgn}
           userColor={game.userColor}
@@ -140,10 +147,12 @@ export default function ReviewPage() {
 
   return (
     <Box>
-      <PageTitle title={`${APP_NAME} – Partie-Review`} />
+      <PageTitle
+        title={`${APP_NAME} – ${tx("Partie-Review", "Game Review")}`}
+      />
       {header(
         view === "summary"
-          ? "Partie-Review"
+          ? tx("Partie-Review", "Game Review")
           : `${review.white.name} – ${review.black.name}`
       )}
       {view === "summary" ? (

@@ -4,6 +4,7 @@ import { opponentOf } from "@/lib/gamePayload";
 import { COLORS } from "@/sections/appShell/theme";
 import { Icon } from "@iconify/react";
 import { Box, ButtonBase, LinearProgress, Typography } from "@mui/material";
+import { decSep, tx } from "@/lib/i18n";
 
 /** Zeigt die laufende Hintergrund-Analyse bzw. das letzte Ergebnis. */
 export default function AutoAnalysisBanner({
@@ -31,11 +32,16 @@ export default function AutoAnalysisBanner({
         <Box display="flex" alignItems="center" gap={1} mb={0.75}>
           <Icon icon="mdi:cog-sync" width={18} color={COLORS.green} />
           <Typography fontSize={13} fontWeight={700} noWrap flex={1}>
-            Analysiere gegen {opponentOf(current).username} …
+            {tx(
+              `Analysiere gegen ${opponentOf(current).username} …`,
+              `Analysing vs. ${opponentOf(current).username} …`
+            )}
           </Typography>
           <Typography fontSize={12} color="text.secondary">
             {Math.round(progress)} %
-            {queued > 1 ? ` · ${queued - 1} weitere` : ""}
+            {queued > 1
+              ? tx(` · ${queued - 1} weitere`, ` · ${queued - 1} more`)
+              : ""}
           </Typography>
         </Box>
         <LinearProgress
@@ -46,7 +52,7 @@ export default function AutoAnalysisBanner({
       </Box>
     );
 
-  const acc = lastDone!.accuracy.toFixed(1).replace(".", ",");
+  const acc = lastDone!.accuracy.toFixed(1).replace(".", decSep());
   return (
     <ButtonBase
       data-testid="auto-analysis-done"
@@ -70,12 +76,17 @@ export default function AutoAnalysisBanner({
       />
       <Box flex={1} minWidth={0}>
         <Typography fontSize={14} fontWeight={800} noWrap>
-          Fertig analysiert: {acc} %
+          {tx(`Fertig analysiert: ${acc} %`, `Analysis done: ${acc}%`)}
         </Typography>
         <Typography fontSize={12} color="text.secondary" noWrap>
-          gegen {opponentOf(lastDone!.game).username}
-          {lastDone!.brilliant ? ` · ${lastDone!.brilliant}× brillant!` : ""} –
-          antippen für die Review
+          {tx("gegen", "vs.")} {opponentOf(lastDone!.game).username}
+          {lastDone!.brilliant
+            ? tx(
+                ` · ${lastDone!.brilliant}× brillant!`,
+                ` · ${lastDone!.brilliant}× brilliant!`
+              )
+            : ""}{" "}
+          – {tx("antippen für die Review", "tap for the review")}
         </Typography>
       </Box>
       <Icon icon="mdi:chevron-right" width={22} />

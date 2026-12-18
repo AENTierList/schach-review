@@ -9,6 +9,7 @@ import { Icon } from "@iconify/react";
 import { Box, IconButton, Typography } from "@mui/material";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useMemo, useState } from "react";
+import { tx } from "@/lib/i18n";
 
 const KEY = "weeklyDismissed";
 
@@ -45,14 +46,14 @@ export default function WeeklyCard({ games }: { games: GameSummary[] }) {
         <Icon icon="mdi:calendar-week" width={22} color={COLORS.green} />
         <Box flex={1}>
           <Typography fontWeight={900} fontSize={15} lineHeight={1.2}>
-            Dein Wochenrückblick
+            {tx("Dein Wochenrückblick", "Your week in review")}
           </Typography>
           <Typography fontSize={11.5} color="text.secondary">
             {weekLabel(report)}
           </Typography>
         </Box>
         <IconButton
-          aria-label="Wochenrückblick ausblenden"
+          aria-label={tx("Wochenrückblick ausblenden", "Hide weekly review")}
           size="small"
           onClick={() => {
             localStorage.setItem(KEY, weekKey(start));

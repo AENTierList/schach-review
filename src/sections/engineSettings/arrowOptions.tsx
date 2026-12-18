@@ -4,6 +4,7 @@ import {
   showPlayerMoveIconAtom,
 } from "../analysis/states";
 import { useAtomLocalStorage } from "@/hooks/useAtomLocalStorage";
+import { tx } from "@/lib/i18n";
 
 export default function ArrowOptions() {
   const [showBestMove, setShowBestMove] = useAtomLocalStorage(
@@ -30,7 +31,10 @@ export default function ArrowOptions() {
             onChange={(_, checked) => setShowBestMove(checked)}
           />
         }
-        label="Pfeil für den besten Engine-Zug zeigen"
+        label={tx(
+          "Pfeil für den besten Engine-Zug zeigen",
+          "Show engine best move arrow"
+        )}
         sx={{ marginX: 0 }}
       />
       <FormControlLabel
@@ -40,7 +44,10 @@ export default function ArrowOptions() {
             onChange={(_, checked) => setShowPlayerMoveIcon(checked)}
           />
         }
-        label="Symbol für den gespielten Zug zeigen"
+        label={tx(
+          "Symbol für den gespielten Zug zeigen",
+          "Show played move icon"
+        )}
         sx={{ marginX: 0 }}
       />
     </Grid>

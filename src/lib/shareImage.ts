@@ -1,5 +1,6 @@
 /** Profil-Statistik als teilbares Bild (Story-Format 1080×1920). */
 import { PALETTES } from "@/sections/appShell/theme";
+import { tx } from "@/lib/i18n";
 
 export interface ShareData {
   name: string;
@@ -73,7 +74,7 @@ export const renderShareImage = async (d: ShareData): Promise<Blob> => {
   ctx.fillText("ChessCheck", 236, 160);
   ctx.fillStyle = P.textMuted;
   ctx.font = font(32, 500);
-  ctx.fillText("Meine Schach-Statistik", 236, 210);
+  ctx.fillText(tx("Meine Schach-Statistik", "My chess stats"), 236, 210);
 
   ctx.fillStyle = "#fff";
   ctx.font = font(96, 900);
@@ -104,23 +105,26 @@ export const renderShareImage = async (d: ShareData): Promise<Blob> => {
   ctx.fill();
   ctx.fillStyle = P.green;
   ctx.font = font(40, 800);
-  ctx.fillText("Ø GENAUIGKEIT", 140, 840);
+  ctx.fillText(tx("Ø GENAUIGKEIT", "AVG. ACCURACY"), 140, 840);
   ctx.fillStyle = "#fff";
   ctx.font = font(170, 900);
   ctx.fillText(d.avgAccuracy, 130, 1010);
   ctx.fillStyle = P.textMuted;
   ctx.font = font(36, 500);
   ctx.fillText(
-    `Beste Partie: ${d.bestAccuracy} · Ø Partie-Rating ${d.estElo}`,
+    tx(
+      `Beste Partie: ${d.bestAccuracy} · Ø Partie-Rating ${d.estElo}`,
+      `Best game: ${d.bestAccuracy} · avg. game rating ${d.estElo}`
+    ),
     140,
     1070
   );
 
   // Kacheln
   const tiles: [string, string, string][] = [
-    [String(d.games), "Analysen", "#fff"],
-    [String(d.brilliants), "Brillant", "#26c2b9"],
-    [String(d.greats), "Großartig", "#749bbf"],
+    [String(d.games), tx("Analysen", "Analyses"), "#fff"],
+    [String(d.brilliants), tx("Brillant", "Brilliant"), "#26c2b9"],
+    [String(d.greats), tx("Großartig", "Great"), "#749bbf"],
   ];
   const tw = (W - 180 - 60) / 3;
   tiles.forEach(([v, l, col], i) => {
@@ -140,21 +144,39 @@ export const renderShareImage = async (d: ShareData): Promise<Blob> => {
   let y = 1460;
   if (d.strength) {
     ctx.fillStyle = "#fff";
-    ctx.fillText(`💪 Stärke: ${d.strength}`, 90, y);
+    ctx.fillText(
+      tx(`💪 Stärke: ${d.strength}`, `💪 Strength: ${d.strength}`),
+      90,
+      y
+    );
     y += 70;
   }
   if (d.weakness) {
     ctx.fillStyle = "#fff";
-    ctx.fillText(`🎯 Daran arbeite ich: ${d.weakness}`, 90, y);
+    ctx.fillText(
+      tx(`🎯 Daran arbeite ich: ${d.weakness}`, `🎯 Working on: ${d.weakness}`),
+      90,
+      y
+    );
   }
 
   ctx.fillStyle = P.textMuted;
   ctx.font = font(32, 500);
-  ctx.fillText("Kostenlose Partieanalyse mit Stockfish 19", 90, H - 120);
+  ctx.fillText(
+    tx(
+      "Kostenlose Partieanalyse mit Stockfish 19",
+      "Free game analysis with Stockfish 19"
+    ),
+    90,
+    H - 120
+  );
 
   return new Promise<Blob>((resolve, reject) =>
     c.toBlob(
-      (b) => (b ? resolve(b) : reject(new Error("Bild fehlgeschlagen"))),
+      (b) =>
+        b
+          ? resolve(b)
+          : reject(new Error(tx("Bild fehlgeschlagen", "Image failed"))),
       "image/png"
     )
   );

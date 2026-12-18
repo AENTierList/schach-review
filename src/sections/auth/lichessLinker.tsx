@@ -18,12 +18,13 @@ import {
   Typography,
 } from "@mui/material";
 import { SyntheticEvent, useState } from "react";
+import { formatNumber, tx } from "@/lib/i18n";
 
 const MODES: { key: TimeClass; label: string }[] = [
   { key: "bullet", label: "Bullet" },
   { key: "blitz", label: "Blitz" },
   { key: "rapid", label: "Rapid" },
-  { key: "classical", label: "Klassisch" },
+  { key: "classical", label: tx("Klassisch", "Classical") },
 ];
 
 /** Lichess-Benutzername eingeben → „Bist du das?“ → verknüpfen (oder Verknüpfung lösen). */
@@ -71,7 +72,7 @@ export default function LichessLinker({
     <Stack gap={2}>
       <Stack component="form" gap={2} onSubmit={search} noValidate>
         <TextField
-          label="Lichess-Benutzername"
+          label={tx("Lichess-Benutzername", "Lichess username")}
           value={name}
           onChange={(e) => {
             setName(e.target.value);
@@ -91,7 +92,7 @@ export default function LichessLinker({
                 disabled={busy}
                 onClick={() => save("")}
               >
-                Lösen
+                {tx("Lösen", "Unlink")}
               </Button>
             )}
             <Button
@@ -101,7 +102,7 @@ export default function LichessLinker({
               size="large"
               disabled={busy || name.trim().length < 2}
             >
-              Suchen
+              {tx("Suchen", "Search")}
             </Button>
           </Stack>
         )}
@@ -114,7 +115,7 @@ export default function LichessLinker({
           sx={{ backgroundColor: COLORS.surfaceRaised, borderRadius: 3, p: 2 }}
         >
           <Typography fontWeight={700} mb={1.5}>
-            Bist du das?
+            {tx("Bist du das?", "Is this you?")}
           </Typography>
           <Stack direction="row" gap={2} alignItems="center">
             <Avatar
@@ -142,8 +143,10 @@ export default function LichessLinker({
                 {found.username}
               </Typography>
               <Typography color="text.secondary" variant="body2" noWrap>
-                {found.count?.all?.toLocaleString("de-DE") ?? 0} Partien auf
-                Lichess
+                {tx(
+                  `${formatNumber(found.count?.all ?? 0)} Partien auf Lichess`,
+                  `${formatNumber(found.count?.all ?? 0)} games on Lichess`
+                )}
               </Typography>
             </Box>
           </Stack>
@@ -166,7 +169,7 @@ export default function LichessLinker({
               color="inherit"
               onClick={() => setFound(null)}
             >
-              Nein
+              {tx("Nein", "No")}
             </Button>
             <Button
               fullWidth
@@ -174,7 +177,7 @@ export default function LichessLinker({
               onClick={() => save(found.username)}
               disabled={busy}
             >
-              Ja, verknüpfen
+              {tx("Ja, verknüpfen", "Yes, link")}
             </Button>
           </Stack>
         </Box>

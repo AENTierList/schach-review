@@ -15,6 +15,7 @@ import { GameEval } from "@/types/eval";
 import { useOpenPgnReview } from "@/hooks/useOpenPgnReview";
 import { fetchLichessGame } from "@/lib/lichess";
 import { loadAnalysis, readStashedGame } from "@/lib/analysisStore";
+import { tx } from "@/lib/i18n";
 
 export default function LoadGame() {
   const router = useRouter();
@@ -106,7 +107,11 @@ export default function LoadGame() {
 
   return (
     <LoadGameButton
-      label={isGameLoaded ? "Andere Partie laden" : "Partie / PGN laden"}
+      label={
+        isGameLoaded
+          ? tx("Andere Partie laden", "Load another game")
+          : tx("Partie / PGN laden", "Load game")
+      }
       size="small"
       setGame={async (pgn, orientation) => {
         // chess.com-/Lichess-Auswahl kennt die Seite, bei PGN entscheidet der Name

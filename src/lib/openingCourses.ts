@@ -1,10 +1,14 @@
 /**
  * Eröffnungskurse aus chess-opening-coach (MIT), OpenRep (CC BY-SA 4.0) und
- * Opening Gym (MIT), ins Deutsche übersetzt – siehe scripts/opening-courses.
+ * Opening Gym (MIT) – siehe scripts/opening-courses. Deutsch kommt aus
+ * openingCourses.json, Englisch als Überlagerung aus openingCourses.en.json
+ * (OpenRep/Opening Gym im Original, chess-opening-coach übersetzt).
  * Der Fortschritt liegt nur auf dem Gerät.
  */
 import { Chess, Color } from "chess.js";
 import data from "@/data/openingCourses.json";
+import dataEn from "@/data/openingCourses.en.json";
+import { isEnglish } from "@/lib/i18n";
 
 export interface CourseMove {
   san: string;
@@ -52,7 +56,68 @@ export interface Course {
   lessons: Lesson[];
 }
 
-export const COURSES = data as Course[];
+/** Zug-Texte: 0 = keine, sonst [Kommentar, Tipp 1, Tipp 2] (0 = fehlt) */
+type MoveTextsEn = 0 | (string | 0)[];
+
+interface LessonEn {
+  t: string;
+  g: string;
+  c?: string;
+  n?: string;
+  tag?: string;
+  m: MoveTextsEn[];
+}
+
+interface CourseEn {
+  t: string;
+  s: string;
+  d?: string;
+  i?: string[];
+  l: Record<string, LessonEn>;
+}
+
+/** Englische Texte über die deutschen Kurse legen (Züge bleiben gleich) */
+export const toEnglish = (
+  courses: Course[],
+  en: Record<string, CourseEn>
+): Course[] =>
+  courses.map((c) => {
+    const e = en[c.id];
+    if (!e) return c;
+    return {
+      ...c,
+      title: e.t,
+      sub: e.s,
+      description: e.d,
+      ideas: e.i,
+      // deutsche Titel bleiben suchbar
+      aliases: [c.aliases, c.title].filter(Boolean).join(" | "),
+      lessons: c.lessons.map((l) => {
+        const el = e.l[l.id];
+        if (!el) return l;
+        return {
+          ...l,
+          title: el.t,
+          goal: el.g,
+          chapter: el.c,
+          intro: el.n,
+          tag: el.tag,
+          moves: l.moves.map((m, i) => {
+            const t = el.m[i] || [];
+            const out: CourseMove = { san: m.san, uci: m.uci };
+            if (t[0]) out.comment = t[0];
+            if (t[1]) out.hint1 = t[1];
+            if (t[2]) out.hint2 = t[2];
+            return out;
+          }),
+        };
+      }),
+    };
+  });
+
+export const COURSES: Course[] = isEnglish()
+  ? toEnglish(data as Course[], dataEn as Record<string, CourseEn>)
+  : (data as Course[]);
 
 export const findLesson = (id: string | undefined) => {
   for (const course of COURSES) {

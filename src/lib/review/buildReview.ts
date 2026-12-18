@@ -23,6 +23,7 @@ import {
   ReviewData,
   ReviewMove,
 } from "./types";
+import { tx } from "@/lib/i18n";
 
 export const emptyCounts = (): ClassificationCounts =>
   Object.fromEntries(
@@ -75,7 +76,10 @@ export const buildReview = ({
   const history = game.history({ verbose: true });
   if (gameEval.positions.length !== history.length + 1) {
     throw new Error(
-      `Analyse passt nicht zur Partie (${gameEval.positions.length} Stellungen, ${history.length} Züge)`
+      tx(
+        `Analyse passt nicht zur Partie (${gameEval.positions.length} Stellungen, ${history.length} Züge)`,
+        `Analysis does not match the game (${gameEval.positions.length} positions, ${history.length} moves)`
+      )
     );
   }
 
@@ -97,8 +101,8 @@ export const buildReview = ({
     ? computeAccuracy(gameEval.positions, firstMover)
     : gameEval.accuracy;
   const names: Record<Color, string> = {
-    w: headers.White || "Weiß",
-    b: headers.Black || "Schwarz",
+    w: headers.White || tx("Weiß", "White"),
+    b: headers.Black || tx("Schwarz", "Black"),
   };
 
   const clock = extractClocks(pgn, history.length, headers.TimeControl);

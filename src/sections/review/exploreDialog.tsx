@@ -22,6 +22,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { Arrow } from "react-chessboard/dist/chessboard/types";
 import EvalBar from "./evalBar";
 import ReviewBoard from "./reviewBoard";
+import { tx } from "@/lib/i18n";
 
 export type ExploreMode = "retry" | "explore";
 
@@ -42,10 +43,10 @@ interface Verdict {
 }
 
 const BAD_PHRASE: Partial<Record<C, string>> = {
-  [C.Inaccuracy]: "eine Ungenauigkeit",
-  [C.Mistake]: "ein Fehler",
-  [C.Blunder]: "ein Patzer",
-  [C.Miss]: "eine verpasste Chance",
+  [C.Inaccuracy]: tx("eine Ungenauigkeit", "an inaccuracy"),
+  [C.Mistake]: tx("ein Fehler", "a mistake"),
+  [C.Blunder]: tx("ein Patzer", "a blunder"),
+  [C.Miss]: tx("eine verpasste Chance", "a miss"),
 };
 
 const evalText = (e?: PositionEval) => {
@@ -126,7 +127,10 @@ export default function ExploreDialog({
         setVerdict({
           cls: move.classification ?? C.Good,
           san: sanDe,
-          text: "Das war dein Partiezug. Finde etwas Besseres!",
+          text: tx(
+            "Das war dein Partiezug. Finde etwas Besseres!",
+            "That was your game move. Find something better!"
+          ),
         });
         return;
       }
@@ -148,15 +152,32 @@ export default function ExploreDialog({
       const motifs = detectMotifs(move.fenBefore, uci).filter(
         (m) => m !== "mate"
       );
-      const motifText = motifs.length ? ` Mit ${MOTIF_NAME[motifs[0]]}!` : "";
+      const motifText = motifs.length
+        ? tx(
+            ` Mit ${MOTIF_NAME[motifs[0]]}!`,
+            ` Motif: ${MOTIF_NAME[motifs[0]]}.`
+          )
+        : "";
       const text =
         cls === C.Best
-          ? `Stark! ${sanDe} ist der beste Zug.${motifText}`
+          ? tx(
+              `Stark! ${sanDe} ist der beste Zug.`,
+              `Strong! ${sanDe} is the best move.`
+            ) + motifText
           : cls === C.Excellent
-            ? `Sehr gut! ${sanDe} ist fast so stark wie der beste Zug ${move.bestSanDe ?? ""}.${motifText}`
+            ? tx(
+                `Sehr gut! ${sanDe} ist fast so stark wie der beste Zug ${move.bestSanDe ?? ""}.`,
+                `Very good! ${sanDe} is almost as strong as the best move ${move.bestSanDe ?? ""}.`
+              ) + motifText
             : cls === C.Good
-              ? `Ordentlich – besser als in der Partie, aber ${move.bestSanDe ?? "ein anderer Zug"} war noch stärker.`
-              : `${sanDe} ist leider auch ${BAD_PHRASE[cls] ?? "nicht besser"}. Versuch's nochmal oder lass dir die Lösung zeigen.`;
+              ? tx(
+                  `Ordentlich – besser als in der Partie, aber ${move.bestSanDe ?? "ein anderer Zug"} war noch stärker.`,
+                  `Decent – better than in the game, but ${move.bestSanDe ?? "another move"} was even stronger.`
+                )
+              : tx(
+                  `${sanDe} ist leider auch ${BAD_PHRASE[cls] ?? "nicht besser"}. Versuch's nochmal oder lass dir die Lösung zeigen.`,
+                  `Unfortunately ${sanDe} is also ${BAD_PHRASE[cls] ?? "no better"}. Try again or show the solution.`
+                );
       setVerdict({ cls, san: sanDe, text });
     },
     [move, engine]
@@ -234,22 +255,29 @@ export default function ExploreDialog({
         data-testid="explore-dialog"
       >
         <Box display="flex" alignItems="center" gap={1}>
-          <IconButton aria-label="Schließen" onClick={onClose}>
+          <IconButton aria-label={tx("Schließen", "Close")} onClick={onClose}>
             <Icon icon="mdi:arrow-left" width={24} />
           </IconButton>
           <Typography variant="h6" flex={1}>
-            {mode === "retry" ? "Selbst probieren" : "Erkunden"}
+            {mode === "retry"
+              ? tx("Selbst probieren", "Try it yourself")
+              : tx("Erkunden", "Explore")}
           </Typography>
           {engine === null && (
             <Typography variant="caption" color="text.secondary">
-              Engine lädt …
+              {tx("Engine lädt …", "Engine loading …")}
             </Typography>
           )}
         </Box>
 
         {mode === "retry" && move && !verdict && (
           <Typography fontSize={14} color="text.secondary">
-            Statt <b>{move.sanDe}</b>: Welcher Zug ist besser? Ziehe eine Figur.
+            {tx("Statt ", "Instead of ")}
+            <b>{move.sanDe}</b>
+            {tx(
+              ": Welcher Zug ist besser? Ziehe eine Figur.",
+              ": which move is better? Move a piece."
+            )}
           </Typography>
         )}
 
@@ -289,7 +317,10 @@ export default function ExploreDialog({
           {mode === "retry" ? (
             checking ? (
               <Typography color="text.secondary">
-                Engine prüft deinen Zug …
+                {tx(
+                  "Engine prüft deinen Zug …",
+                  "Engine is checking your move …"
+                )}
               </Typography>
             ) : verdict ? (
               <>
@@ -315,20 +346,25 @@ export default function ExploreDialog({
                 </Typography>
                 {showSolution && move?.bestSanDe && (
                   <Typography mt={0.5} fontSize={13.5} color="text.secondary">
-                    Lösung: <b>{move.bestSanDe}</b>
+                    {tx("Lösung: ", "Solution: ")}
+                    <b>{move.bestSanDe}</b>
                   </Typography>
                 )}
               </>
             ) : (
               <Typography color="text.secondary" fontSize={14}>
-                Tipp: Schau zuerst, was dein Gegner droht – und welche Figuren
-                ungeschützt sind.
+                {tx(
+                  "Tipp: Schau zuerst, was dein Gegner droht – und welche Figuren ungeschützt sind.",
+                  "Hint: first look at what your opponent is threatening – and which pieces are unprotected."
+                )}
               </Typography>
             )
           ) : (
             <>
               <Typography fontWeight={800} fontSize={15}>
-                {gameOver ? "Partie zu Ende" : `Bewertung ${evalText(live)}`}
+                {gameOver
+                  ? tx("Partie zu Ende", "Game over")
+                  : tx("Bewertung ", "Evaluation ") + evalText(live)}
                 {live?.lines[0] && !gameOver && (
                   <Typography
                     component="span"
@@ -336,17 +372,21 @@ export default function ExploreDialog({
                     color="text.secondary"
                     ml={1}
                   >
-                    Tiefe {live.lines[0].depth}
+                    {tx("Tiefe", "Depth")} {live.lines[0].depth}
                   </Typography>
                 )}
               </Typography>
               {bestLine.length > 0 && (
                 <Typography mt={0.5} fontSize={14} color="text.secondary">
-                  Beste Fortsetzung: <b>{bestLine.join(" ")}</b>
+                  {tx("Beste Fortsetzung: ", "Best line: ")}
+                  <b>{bestLine.join(" ")}</b>
                 </Typography>
               )}
               <Typography mt={0.5} fontSize={12.5} color="text.secondary">
-                Ziehe beliebige Figuren – für beide Seiten.
+                {tx(
+                  "Ziehe beliebige Figuren – für beide Seiten.",
+                  "Move any pieces – for both sides."
+                )}
               </Typography>
             </>
           )}
@@ -381,7 +421,7 @@ export default function ExploreDialog({
                 startIcon={<Icon icon="mdi:restart" />}
                 sx={{ flex: 1 }}
               >
-                Nochmal
+                {tx("Nochmal", "Again")}
               </Button>
               <Button
                 variant="contained"
@@ -390,7 +430,7 @@ export default function ExploreDialog({
                 startIcon={<Icon icon="mdi:lightbulb-on" />}
                 sx={{ flex: 1 }}
               >
-                Lösung
+                {tx("Lösung", "Solution")}
               </Button>
               <Button
                 variant="contained"
@@ -401,7 +441,7 @@ export default function ExploreDialog({
                 startIcon={<Icon icon="mdi:compass" />}
                 sx={{ flex: 1 }}
               >
-                Erkunden
+                {tx("Erkunden", "Explore")}
               </Button>
             </>
           ) : (
@@ -414,7 +454,7 @@ export default function ExploreDialog({
                 startIcon={<Icon icon="mdi:undo" />}
                 sx={{ flex: 1 }}
               >
-                Zurück
+                {tx("Zurück", "Back")}
               </Button>
               <Button
                 variant="contained"
@@ -424,7 +464,7 @@ export default function ExploreDialog({
                 startIcon={<Icon icon="mdi:restart" />}
                 sx={{ flex: 1 }}
               >
-                Anfang
+                {tx("Anfang", "Start")}
               </Button>
               <Button
                 variant="contained"
@@ -432,7 +472,7 @@ export default function ExploreDialog({
                 startIcon={<Icon icon="mdi:keyboard-return" />}
                 sx={{ flex: 1.4 }}
               >
-                Zur Partie
+                {tx("Zur Partie", "Back to game")}
               </Button>
             </>
           )}

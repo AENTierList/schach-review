@@ -25,6 +25,7 @@ import {
 } from "@mui/material";
 import { useRouter } from "next/router";
 import { useMemo, useState } from "react";
+import { tx } from "@/lib/i18n";
 
 export default function ImportPage() {
   const router = useRouter();
@@ -47,9 +48,12 @@ export default function ImportPage() {
       return { ok: parsePgn(text) };
     } catch (e) {
       return {
-        error: (e as Error).message.includes("keine Züge")
+        error: /keine Züge|no moves/.test((e as Error).message)
           ? (e as Error).message
-          : "Das ist keine gültige PGN. Prüfe die Züge.",
+          : tx(
+              "Das ist keine gültige PGN. Prüfe die Züge.",
+              "This is not a valid PGN. Check the moves."
+            ),
       };
     }
   }, [text]);
@@ -82,14 +86,21 @@ export default function ImportPage() {
       }
       await queryClient.invalidateQueries({ queryKey: ["imported"] });
     } catch {
-      setSaveError("Speichern fehlgeschlagen – bitte nochmal versuchen.");
+      setSaveError(
+        tx(
+          "Speichern fehlgeschlagen – bitte nochmal versuchen.",
+          "Saving failed – please try again."
+        )
+      );
       setSaving(null);
     }
   };
 
   return (
     <Box>
-      <PageTitle title={`${APP_NAME} – PGN importieren`} />
+      <PageTitle
+        title={`${APP_NAME} – ${tx("PGN importieren", "Import PGN")}`}
+      />
       <Box
         display="flex"
         alignItems="center"
@@ -98,23 +109,28 @@ export default function ImportPage() {
         pt={0.5}
         height={48}
       >
-        <IconButton aria-label="Zurück" onClick={() => router.back()}>
+        <IconButton
+          aria-label={tx("Zurück", "Back")}
+          onClick={() => router.back()}
+        >
           <Icon icon="mdi:arrow-left" width={24} />
         </IconButton>
         <Typography fontWeight={800} fontSize={18}>
-          PGN importieren
+          {tx("PGN importieren", "Import PGN")}
         </Typography>
       </Box>
       <Box px={2} pb={4}>
         <Typography color="text.secondary" fontSize={14} mb={1.5}>
-          Partie aus einem Turnier oder von einer anderen Seite einfügen – du
-          bekommst dieselbe Review wie bei chess.com-Partien.
+          {tx(
+            "Partie aus einem Turnier oder von einer anderen Seite einfügen – du bekommst dieselbe Review wie bei chess.com-Partien.",
+            "Paste a game from a tournament or another site – you get the same review as for chess.com games."
+          )}
         </Typography>
         <TextField
           multiline
           minRows={7}
           maxRows={14}
-          label="PGN einfügen"
+          label={tx("PGN einfügen", "Paste PGN")}
           value={text}
           onChange={(e) => setText(e.target.value)}
           inputProps={{
@@ -130,7 +146,7 @@ export default function ImportPage() {
             color="secondary"
             startIcon={<Icon icon="mdi:file-upload-outline" />}
           >
-            Datei wählen
+            {tx("Datei wählen", "Choose file")}
             <input
               type="file"
               accept=".pgn,text/plain,application/x-chess-pgn"
@@ -149,7 +165,7 @@ export default function ImportPage() {
               setText(await navigator.clipboard.readText().catch(() => text))
             }
           >
-            Einfügen
+            {tx("Einfügen", "Paste")}
           </Button>
         </Box>
 
@@ -168,16 +184,21 @@ export default function ImportPage() {
             data-testid="pgn-multi"
           >
             <Typography fontWeight={800}>
-              {allGames.length} Partien gefunden
+              {tx(
+                `${allGames.length} Partien gefunden`,
+                `${allGames.length} games found`
+              )}
             </Typography>
             <Typography fontSize={13} color="text.secondary" mt={0.5}>
-              Sie werden in deiner Partieliste gespeichert und können dort
-              einzeln analysiert werden.
+              {tx(
+                "Sie werden in deiner Partieliste gespeichert und können dort einzeln analysiert werden.",
+                "They are saved to your game list, where you can analyse each one."
+              )}
             </Typography>
             <TextField
               sx={{ mt: 1.5 }}
               size="small"
-              label="Dein Name in den Partien"
+              label={tx("Dein Name in den Partien", "Your name in the games")}
               value={player}
               onChange={(e) => setPlayerName(e.target.value)}
               inputProps={{ "data-testid": "pgn-player" }}
@@ -194,9 +215,15 @@ export default function ImportPage() {
                   sx={{ mt: 1.5 }}
                   data-testid="pgn-saved"
                 >
-                  {saving.added} neue Partien gespeichert
+                  {tx(
+                    `${saving.added} neue Partien gespeichert`,
+                    `${saving.added} new games saved`
+                  )}
                   {saving.added < allGames.length
-                    ? ` (${allGames.length - saving.added} waren schon da)`
+                    ? tx(
+                        ` (${allGames.length - saving.added} waren schon da)`,
+                        ` (${allGames.length - saving.added} were already there)`
+                      )
                     : ""}
                   .
                 </Alert>
@@ -207,7 +234,7 @@ export default function ImportPage() {
                   sx={{ mt: 1.5, height: 52, fontWeight: 800 }}
                   onClick={() => router.push("/")}
                 >
-                  Zu meinen Partien
+                  {tx("Zu meinen Partien", "Go to my games")}
                 </Button>
               </>
             ) : (
@@ -220,8 +247,14 @@ export default function ImportPage() {
                 onClick={saveAll}
               >
                 {saving
-                  ? `Speichere … ${saving.done}/${allGames.length}`
-                  : `Alle ${allGames.length} Partien hinzufügen`}
+                  ? tx(
+                      `Speichere … ${saving.done}/${allGames.length}`,
+                      `Saving … ${saving.done}/${allGames.length}`
+                    )
+                  : tx(
+                      `Alle ${allGames.length} Partien hinzufügen`,
+                      `Add all ${allGames.length} games`
+                    )}
               </Button>
             )}
           </Box>
@@ -239,13 +272,13 @@ export default function ImportPage() {
               {game.white} – {game.black}
             </Typography>
             <Typography fontSize={13} color="text.secondary">
-              {game.result} · {Math.ceil(game.moves / 2)} Züge
+              {game.result} · {Math.ceil(game.moves / 2)} {tx("Züge", "moves")}
               {game.headers.Event && game.headers.Event !== "?"
                 ? ` · ${game.headers.Event}`
                 : ""}
             </Typography>
             <Typography mt={1.5} fontSize={14} fontWeight={700}>
-              Welche Seite hast du gespielt?
+              {tx("Welche Seite hast du gespielt?", "Which side did you play?")}
             </Typography>
             <ToggleButtonGroup
               exclusive
@@ -264,7 +297,7 @@ export default function ImportPage() {
               sx={{ mt: 2, height: 52, fontWeight: 800 }}
               onClick={() => openReview(game.pgn, { side, own: true })}
             >
-              Analysieren
+              {tx("Analysieren", "Analyse")}
             </Button>
           </Box>
         )}

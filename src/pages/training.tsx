@@ -25,6 +25,7 @@ import { Chess } from "chess.js";
 import { useRouter } from "next/router";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Arrow } from "react-chessboard/dist/chessboard/types";
+import { tx } from "@/lib/i18n";
 
 type Answer = { correct: boolean; uci: string; san: string } | null;
 
@@ -138,8 +139,10 @@ export default function TrainingPage() {
         <PageTitle title={`${APP_NAME} – Training`} />
         <Typography variant="h5">Training</Typography>
         <Typography color="text.secondary" fontSize={14} mt={0.5}>
-          Deine eigenen Fehler aus analysierten Partien – finde diesmal den
-          besseren Zug. Was du falsch machst, kommt öfter wieder.
+          {tx(
+            "Deine eigenen Fehler aus analysierten Partien – finde diesmal den besseren Zug. Was du falsch machst, kommt öfter wieder.",
+            "Your own mistakes from analysed games – find the better move this time. What you get wrong comes back more often."
+          )}
         </Typography>
 
         {finished && (
@@ -155,20 +158,25 @@ export default function TrainingPage() {
               {sessionScore.wrong === 0 ? "🏆" : "💪"}
             </Typography>
             <Typography fontWeight={900} fontSize={18}>
-              Runde geschafft: {sessionScore.right} von{" "}
-              {sessionScore.right + sessionScore.wrong} richtig
+              {tx(
+                `Runde geschafft: ${sessionScore.right} von ${sessionScore.right + sessionScore.wrong} richtig`,
+                `Round complete: ${sessionScore.right} of ${sessionScore.right + sessionScore.wrong} correct`
+              )}
             </Typography>
             <Typography color="text.secondary" fontSize={14}>
-              Falsch gelöste Stellungen kommen bald noch einmal.
+              {tx(
+                "Falsch gelöste Stellungen kommen bald noch einmal.",
+                "Positions you got wrong will come back soon."
+              )}
             </Typography>
           </Box>
         )}
 
         <Box display="grid" gridTemplateColumns="repeat(3, 1fr)" gap={1} mt={2}>
           {[
-            ["Fällig", overview.due, COLORS.green],
-            ["Gemeistert", overview.mastered, "#1baca6"],
-            ["Gelöst", overview.solved, COLORS.textMuted],
+            [tx("Fällig", "Due"), overview.due, COLORS.green],
+            [tx("Gemeistert", "Mastered"), overview.mastered, "#1baca6"],
+            [tx("Gelöst", "Solved"), overview.solved, COLORS.textMuted],
           ].map(([label, value, color]) => (
             <Box
               key={label as string}
@@ -206,18 +214,20 @@ export default function TrainingPage() {
           >
             <Icon icon="mdi:target" width={40} color={COLORS.textMuted} />
             <Typography fontWeight={800} mt={1}>
-              Noch keine Übungen
+              {tx("Noch keine Übungen", "No exercises yet")}
             </Typography>
             <Typography color="text.secondary" fontSize={14}>
-              Analysiere ein paar Partien – deine Fehler, Patzer und verpassten
-              Chancen landen automatisch hier.
+              {tx(
+                "Analysiere ein paar Partien – deine Fehler, Patzer und verpassten Chancen landen automatisch hier.",
+                "Analyse a few games – your mistakes, blunders and misses end up here automatically."
+              )}
             </Typography>
             <Button
               variant="contained"
               sx={{ mt: 2 }}
               onClick={() => router.push("/")}
             >
-              Zu meinen Partien
+              {tx("Zu meinen Partien", "Go to my games")}
             </Button>
           </Box>
         ) : (
@@ -232,15 +242,19 @@ export default function TrainingPage() {
               startIcon={<Icon icon="mdi:play" width={26} />}
             >
               {overview.due === 0
-                ? "Alles erledigt für heute"
+                ? tx("Alles erledigt für heute", "All done for today")
                 : finished
-                  ? "Nächste Runde"
-                  : `Training starten (${Math.min(10, overview.due)})`}
+                  ? tx("Nächste Runde", "Next round")
+                  : tx(
+                      `Training starten (${Math.min(10, overview.due)})`,
+                      `Start training (${Math.min(10, overview.due)})`
+                    )}
             </Button>
             <Typography mt={2} fontSize={13} color="text.secondary">
-              {overview.total} Übungsstellungen aus deinen Partien ·{" "}
-              {overview.started} schon geübt. Richtig gelöste Stellungen kommen
-              nach {BOX_DAYS.slice(1, 4).join(", ")} … Tagen wieder.
+              {tx(
+                `${overview.total} Übungsstellungen aus deinen Partien · ${overview.started} schon geübt. Richtig gelöste Stellungen kommen nach ${BOX_DAYS.slice(1, 4).join(", ")} … Tagen wieder.`,
+                `${overview.total} practice positions from your games · ${overview.started} already practised. Positions you solve come back after ${BOX_DAYS.slice(1, 4).join(", ")} … days.`
+              )}
             </Typography>
           </>
         )}
@@ -249,7 +263,8 @@ export default function TrainingPage() {
   }
 
   // ---------- Aufgabe ----------
-  const userSide = item.color === "w" ? "Weiß" : "Schwarz";
+  const userSide =
+    item.color === "w" ? tx("Weiß", "White") : tx("Schwarz", "Black");
   const moveNo = Math.floor((item.ply - 1) / 2) + 1;
   return (
     <Box px={1.5} pt={1.5} pb={3}>
@@ -260,7 +275,7 @@ export default function TrainingPage() {
           onClick={() => setQueue(null)}
           startIcon={<Icon icon="mdi:close" />}
         >
-          Beenden
+          {tx("Beenden", "Quit")}
         </Button>
         <Box
           flex={1}
@@ -280,11 +295,20 @@ export default function TrainingPage() {
       </Box>
 
       <Typography fontWeight={900} fontSize={18}>
-        {userSide} am Zug – finde den besseren Zug
+        {tx(
+          `${userSide} am Zug – finde den besseren Zug`,
+          `${userSide} to move – find the better move`
+        )}
       </Typography>
       <Typography fontSize={13} color="text.secondary" mb={1}>
-        {summary ? `Gegen ${summary.opponent} · ` : ""}Zug {moveNo} · du
-        spieltest {toDisplaySan(item.playedSan)} (
+        {summary
+          ? tx(`Gegen ${summary.opponent} · `, `vs ${summary.opponent} · `)
+          : ""}
+        {tx(
+          `Zug ${moveNo} · du spieltest ${toDisplaySan(item.playedSan)}`,
+          `Move ${moveNo} · you played ${toDisplaySan(item.playedSan)}`
+        )}{" "}
+        (
         <span style={{ color: CLASSIFICATION_COLORS[item.cls as C] }}>
           {CLASSIFICATION_LABELS[item.cls as C] ?? item.cls}
         </span>
@@ -333,33 +357,56 @@ export default function TrainingPage() {
         {answer ? (
           answer.correct ? (
             <Typography fontWeight={800} color={COLORS.win}>
-              Richtig!{" "}
+              {tx("Richtig!", "Correct!")}{" "}
               {answer.uci === item.best
-                ? `${toDisplaySan(item.bestSan)} ist der beste Zug.`
-                : `Auch stark – die Engine nennt ${toDisplaySan(item.bestSan)}.`}
+                ? tx(
+                    `${toDisplaySan(item.bestSan)} ist der beste Zug.`,
+                    `${toDisplaySan(item.bestSan)} is the best move.`
+                  )
+                : tx(
+                    `Auch stark – die Engine nennt ${toDisplaySan(item.bestSan)}.`,
+                    `Also strong – the engine suggests ${toDisplaySan(item.bestSan)}.`
+                  )}
             </Typography>
           ) : (
             <>
               <Typography fontWeight={800} color={COLORS.loss}>
-                Leider nicht. Besser war {toDisplaySan(item.bestSan)}.
+                {tx(
+                  `Leider nicht. Besser war ${toDisplaySan(item.bestSan)}.`,
+                  `Not quite. ${toDisplaySan(item.bestSan)} was better.`
+                )}
               </Typography>
               <Typography fontSize={13} color="text.secondary">
-                Diese Stellung kommt bald noch einmal.
+                {tx(
+                  "Diese Stellung kommt bald noch einmal.",
+                  "This position will come back soon."
+                )}
               </Typography>
             </>
           )
         ) : hint === 0 ? (
           <Typography color="text.secondary" fontSize={14}>
-            Ziehe eine Figur. Brauchst du Hilfe? Nimm einen Tipp.
+            {tx(
+              "Ziehe eine Figur. Brauchst du Hilfe? Nimm einen Tipp.",
+              "Move a piece. Need help? Take a hint."
+            )}
           </Typography>
         ) : (
           <Typography fontSize={14}>
             💡{" "}
             {item.missed.length
-              ? `Achte auf: ${(item.missed as Motif[]).map((m) => MOTIF_NAME[m]).join(", ")}. `
+              ? tx("Achte auf: ", "Look for: ") +
+                `${(item.missed as Motif[]).map((m) => MOTIF_NAME[m]).join(", ")}. `
               : ""}
-            {hint >= 1 ? "Die markierte Figur zieht." : ""}
-            {hint >= 2 ? " Der Pfeil zeigt die Lösung." : ""}
+            {hint >= 1
+              ? tx("Die markierte Figur zieht.", "The highlighted piece moves.")
+              : ""}
+            {hint >= 2
+              ? tx(
+                  " Der Pfeil zeigt die Lösung.",
+                  " The arrow shows the solution."
+                )
+              : ""}
           </Typography>
         )}
       </Box>
@@ -374,7 +421,7 @@ export default function TrainingPage() {
                 router.push(`/review?cc=${encodeURIComponent(item.gameId)}`)
               }
             >
-              Zur Partie
+              {tx("Zur Partie", "Go to game")}
             </Button>
             <Button
               variant="contained"
@@ -383,7 +430,7 @@ export default function TrainingPage() {
               sx={{ height: 52, fontSize: 17, fontWeight: 800 }}
               endIcon={<Icon icon="mdi:chevron-right" width={24} />}
             >
-              Weiter
+              {tx("Weiter", "Next")}
             </Button>
           </>
         ) : (
@@ -396,7 +443,11 @@ export default function TrainingPage() {
               startIcon={<Icon icon="mdi:lightbulb-on-outline" />}
               sx={{ height: 52 }}
             >
-              {hint === 0 ? "Tipp" : hint === 1 ? "Lösung zeigen" : "Lösung"}
+              {hint === 0
+                ? tx("Tipp", "Hint")
+                : hint === 1
+                  ? tx("Lösung zeigen", "Show solution")
+                  : tx("Lösung", "Solution")}
             </Button>
             <Button
               variant="contained"
@@ -410,7 +461,7 @@ export default function TrainingPage() {
                 next();
               }}
             >
-              Überspringen
+              {tx("Überspringen", "Skip")}
             </Button>
           </>
         )}

@@ -33,6 +33,7 @@ import {
 import PlayerStrip from "./playerStrip";
 import ReviewBoard, { squareCenter } from "./reviewBoard";
 import { useElementWidth } from "./useElementWidth";
+import { tx } from "@/lib/i18n";
 
 const NO_ARROW = new Set([C.Best, C.Book, C.Forced, C.Brilliant, C.Great]);
 const STRIP_ICON = new Set([
@@ -536,7 +537,7 @@ export default function StepScreen({
                   color={CLASSIFICATION_COLORS[C.Best]}
                   fontSize={15}
                 >
-                  Beste Fortsetzung
+                  {tx("Beste Fortsetzung", "Best line")}
                 </Typography>
               </Box>
               <Typography mt={0.5} fontSize={13} lineHeight={1.38}>
@@ -557,7 +558,10 @@ export default function StepScreen({
                 ))}
               </Typography>
               <Typography mt={0.5} fontSize={13} color="text.secondary">
-                Statt {move.sanDe} – so hätte die Engine weitergespielt.
+                {tx(
+                  `Statt ${move.sanDe} – so hätte die Engine weitergespielt.`,
+                  `Instead of ${move.sanDe} – this is how the engine would have continued.`
+                )}
               </Typography>
             </>
           ) : move ? (
@@ -625,7 +629,7 @@ export default function StepScreen({
                       <Tag
                         key={`x${m}`}
                         icon="mdi:eye-off-outline"
-                        text={`Verpasst: ${MOTIF_NAME[m]}`}
+                        text={tx("Verpasst: ", "Missed: ") + MOTIF_NAME[m]}
                         color="#e6912c"
                       />
                     ))}
@@ -651,7 +655,7 @@ export default function StepScreen({
                         fontSize: 12,
                       }}
                     >
-                      Selbst probieren
+                      {tx("Selbst probieren", "Try it yourself")}
                     </Button>
                   )}
                 </Box>
@@ -694,13 +698,16 @@ export default function StepScreen({
                   height={22}
                 />
                 <Typography fontWeight={800} fontSize={15}>
-                  Los geht&apos;s!
+                  {tx("Los geht's!", "Let's go!")}
                 </Typography>
               </Box>
               <Typography mt={0.5} fontSize={13} lineHeight={1.38}>
-                Tippe auf <b>Weiter</b> oder wische nach links, um die Partie
-                Zug für Zug durchzugehen. Zu jedem Zug bekommst du eine
-                Bewertung und eine Erklärung.
+                {tx("Tippe auf ", "Tap ")}
+                <b>{tx("Weiter", "Next")}</b>
+                {tx(
+                  " oder wische nach links, um die Partie Zug für Zug durchzugehen. Zu jedem Zug bekommst du eine Bewertung und eine Erklärung.",
+                  " or swipe left to go through the game move by move. Every move gets a rating and an explanation."
+                )}
               </Typography>
             </>
           )}
@@ -723,7 +730,9 @@ export default function StepScreen({
           <Box display="flex">
             <IconButton
               size="small"
-              aria-label={sound ? "Ton aus" : "Ton an"}
+              aria-label={
+                sound ? tx("Ton aus", "Sound off") : tx("Ton an", "Sound on")
+              }
               onClick={toggleSound}
             >
               <Icon
@@ -733,14 +742,14 @@ export default function StepScreen({
             </IconButton>
             <IconButton
               size="small"
-              aria-label="Stellung erkunden"
+              aria-label={tx("Stellung erkunden", "Explore position")}
               onClick={() => setExplore("explore")}
             >
               <Icon icon="mdi:compass-outline" width={18} />
             </IconButton>
             <IconButton
               size="small"
-              aria-label="Brett drehen"
+              aria-label={tx("Brett drehen", "Flip board")}
               onClick={() =>
                 setOrientation((o) => (o === "white" ? "black" : "white"))
               }
@@ -835,7 +844,7 @@ export default function StepScreen({
             color="secondary"
             onClick={prev}
             disabled={ply === 0 && !bestLine}
-            aria-label="Zurück"
+            aria-label={tx("Zurück", "Back")}
             sx={{ minWidth: 56, height: 52 }}
           >
             <Icon icon="mdi:chevron-left" width={30} />
@@ -864,7 +873,9 @@ export default function StepScreen({
                   />
                 }
               >
-                {bestLine ? "Zur Partie" : "Bester Zug"}
+                {bestLine
+                  ? tx("Zur Partie", "Back to game")
+                  : tx("Bester Zug", "Best move")}
               </Button>
             )}
           <Button
@@ -878,7 +889,11 @@ export default function StepScreen({
               />
             }
           >
-            {ply === 0 ? "Start" : atEnd ? "Fertig" : "Weiter"}
+            {ply === 0
+              ? tx("Start", "Start")
+              : atEnd
+                ? tx("Fertig", "Done")
+                : tx("Weiter", "Next")}
           </Button>
         </Box>
       </Box>

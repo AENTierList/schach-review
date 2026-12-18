@@ -3,6 +3,7 @@ import { boardAtom, gameAtom } from "../states";
 import { useChessActions } from "@/hooks/useChessActions";
 import { useEffect } from "react";
 import { ToolbarButton } from "@/components/ToolbarButton";
+import { tx } from "@/lib/i18n";
 
 export default function GoToLastPositionButton() {
   const { setPgn: setBoardPgn } = useChessActions(boardAtom);
@@ -31,7 +32,7 @@ export default function GoToLastPositionButton() {
 
   return (
     <ToolbarButton
-      tooltip="Zur Endstellung"
+      tooltip={tx("Zur Endstellung", "Go to final position")}
       onClick={() => {
         if (isButtonDisabled) return;
         setBoardPgn(game.pgn());

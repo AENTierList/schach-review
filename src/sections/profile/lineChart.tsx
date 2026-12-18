@@ -2,6 +2,7 @@ import { COLORS } from "@/sections/appShell/theme";
 import { Box, Typography } from "@mui/material";
 import { useElementWidth } from "@/sections/review/useElementWidth";
 import { useMemo, useRef, useState } from "react";
+import { locale, tx } from "@/lib/i18n";
 
 export interface ChartPoint {
   t: number;
@@ -9,7 +10,7 @@ export interface ChartPoint {
 }
 
 const dateText = (t: number) =>
-  new Date(t).toLocaleDateString("de-DE", {
+  new Date(t).toLocaleDateString(locale(), {
     day: "2-digit",
     month: "2-digit",
     year: "2-digit",
@@ -23,7 +24,7 @@ export default function LineChart({
   color = COLORS.green,
   height = 150,
   format = (v: number) => String(Math.round(v)),
-  emptyText = "Noch keine Daten",
+  emptyText = tx("Noch keine Daten", "No data yet"),
   testId,
 }: {
   points: ChartPoint[];

@@ -22,6 +22,7 @@ import GraphTab from "@/sections/analysis/panelBody/graphTab";
 import { PageTitle } from "@/components/pageTitle";
 import { useAnalysisEngine } from "@/sections/analysis/hooks/useAnalysisEngine";
 import { useCurrentPosition } from "@/sections/analysis/hooks/useCurrentPosition";
+import { tx } from "@/lib/i18n";
 
 export default function GameAnalysis() {
   const theme = useTheme();
@@ -43,7 +44,7 @@ export default function GameAnalysis() {
 
   return (
     <Grid container gap={4} justifyContent="space-evenly" alignItems="start">
-      <PageTitle title={`${APP_NAME} – Analyse`} />
+      <PageTitle title={`${APP_NAME} – ${tx("Analyse", "Game Analysis")}`} />
 
       <Board />
 
@@ -100,12 +101,12 @@ export default function GameAnalysis() {
             <Tabs
               value={tab}
               onChange={(_, newValue) => setTab(newValue)}
-              aria-label="Ansicht"
+              aria-label={tx("Ansicht", "View")}
               variant="fullWidth"
               sx={{ minHeight: 0 }}
             >
               <Tab
-                label="Analyse"
+                label={tx("Analyse", "Analysis")}
                 id="tab0"
                 icon={<Icon icon="mdi:magnify" height={15} />}
                 iconPosition="start"
@@ -118,7 +119,7 @@ export default function GameAnalysis() {
               />
 
               <Tab
-                label="Züge"
+                label={tx("Züge", "Moves")}
                 id="tab1"
                 icon={<Icon icon="mdi:format-list-bulleted" height={15} />}
                 iconPosition="start"
@@ -132,7 +133,7 @@ export default function GameAnalysis() {
               />
 
               <Tab
-                label="Verlauf"
+                label={tx("Verlauf", "Graph")}
                 id="tab2"
                 icon={<Icon icon="mdi:chart-line" height={15} />}
                 iconPosition="start"

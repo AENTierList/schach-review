@@ -8,6 +8,7 @@ import { useAtom, useAtomValue } from "jotai";
 import { gameAtom, isGameInProgressAtom } from "./states";
 import { useEffect } from "react";
 import UndoMoveButton from "./undoMoveButton";
+import { tx } from "@/lib/i18n";
 
 export default function GameInProgress() {
   const game = useAtomValue(gameAtom);
@@ -38,7 +39,7 @@ export default function GameInProgress() {
         gap={2}
         size={12}
       >
-        <Typography>Partie läuft</Typography>
+        <Typography>{tx("Partie läuft", "Game in progress")}</Typography>
         <CircularProgress size={20} color="info" />
       </Grid>
 
@@ -48,7 +49,7 @@ export default function GameInProgress() {
 
       <Grid container justifyContent="center" alignItems="center" size={12}>
         <Button variant="outlined" onClick={handleResign}>
-          Resign
+          {tx("Aufgeben", "Resign")}
         </Button>
       </Grid>
     </Grid>

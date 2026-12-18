@@ -1,6 +1,7 @@
 import { Button, Typography } from "@mui/material";
 import { useState } from "react";
 import NewGameDialog from "./loadGameDialog";
+import { tx } from "@/lib/i18n";
 
 interface Props {
   /** Partie übernehmen; `orientation`: true = Weiß, undefined = unbekannt (PGN) */
@@ -20,7 +21,7 @@ export default function LoadGameButton({ setGame, label, size }: Props) {
         size={size}
       >
         <Typography fontSize="0.9em" fontWeight="500" lineHeight="1.4em">
-          {label || "Partie hinzufügen"}
+          {label || tx("Partie hinzufügen", "Add game")}
         </Typography>
       </Button>
 

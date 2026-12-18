@@ -1,3 +1,4 @@
+import { tx } from "@/lib/i18n";
 import { EngineWorker } from "@/types/engine";
 import { isIosDevice, isMobileDevice } from "./shared";
 
@@ -28,7 +29,9 @@ export const getEngineWorker = (enginePath: string): EngineWorker => {
   worker.onerror = (event) => {
     event.preventDefault?.();
     engineWorker.failed = true;
-    engineWorker.onFail?.(new Error(event.message || "Engine abgestürzt"));
+    engineWorker.onFail?.(
+      new Error(event.message || tx("Engine abgestürzt", "Engine crashed"))
+    );
   };
 
   worker.onmessage = (event) => {

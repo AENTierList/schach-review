@@ -1,5 +1,6 @@
 import { Box, Typography } from "@mui/material";
 import { Icon } from "@iconify/react";
+import { tx } from "@/lib/i18n";
 
 /** Hinweis oben, solange keine Verbindung besteht. */
 export default function OfflineBanner() {
@@ -27,7 +28,10 @@ export default function OfflineBanner() {
     >
       <Icon icon="mdi:wifi-off" width={16} />
       <Typography variant="caption" fontWeight={700}>
-        Offline – gespeicherte Analysen funktionieren weiter
+        {tx(
+          "Offline – gespeicherte Analysen funktionieren weiter",
+          "Offline – saved analyses still work"
+        )}
       </Typography>
     </Box>
   );

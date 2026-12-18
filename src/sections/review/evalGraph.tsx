@@ -3,6 +3,7 @@ import { MoveClassification } from "@/types/enums";
 import { Box } from "@mui/material";
 import { useMemo, useRef } from "react";
 import { ReviewMove } from "@/lib/review/types";
+import { tx } from "@/lib/i18n";
 
 const MARKED = new Set([
   MoveClassification.Brilliant,
@@ -68,7 +69,7 @@ export default function EvalGraph({
         height={height}
         style={{ display: "block" }}
         role="img"
-        aria-label="Bewertungsverlauf"
+        aria-label={tx("Bewertungsverlauf", "Evaluation graph")}
       >
         <path d={path} fill="#f1f1f1" />
         <line

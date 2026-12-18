@@ -10,6 +10,7 @@ import EngineSettingsDialog from "@/sections/engineSettings/engineSettingsDialog
 import {
   AnalysisSettings,
   AppearanceSettings,
+  LanguageBlock,
 } from "@/sections/settings/appearanceSettings";
 import {
   Alert,
@@ -27,6 +28,7 @@ import { Icon } from "@iconify/react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useRouter } from "next/router";
 import { PropsWithChildren, ReactNode, useState } from "react";
+import { tx } from "@/lib/i18n";
 
 const Section = ({ title, children }: PropsWithChildren<{ title: string }>) => (
   <Box mb={2.5}>
@@ -127,9 +129,9 @@ export default function SettingsPage() {
 
   return (
     <Box px={2} pt={3} pb={2}>
-      <PageTitle title={`${APP_NAME} – Einstellungen`} />
+      <PageTitle title={`${APP_NAME} – ${tx("Einstellungen", "Settings")}`} />
       <Typography variant="h5" component="h1" mb={2.5} px={0.5}>
-        Einstellungen
+        {tx("Einstellungen", "Settings")}
       </Typography>
 
       {error && (
@@ -138,12 +140,20 @@ export default function SettingsPage() {
         </Alert>
       )}
 
-      <Section title="Konto">
-        <Row icon="mdi:account" label="Benutzername" value={user?.username} />
+      <Section title="Sprache · Language">
+        <LanguageBlock />
+      </Section>
+
+      <Section title={tx("Konto", "Account")}>
+        <Row
+          icon="mdi:account"
+          label={tx("Benutzername", "Username")}
+          value={user?.username}
+        />
         <Row
           icon="mdi:link-variant"
           label="chess.com"
-          value={user?.chesscomUsername ?? "nicht verknüpft"}
+          value={user?.chesscomUsername ?? tx("nicht verknüpft", "not linked")}
           onClick={() => setEditChesscom((v) => !v)}
         />
         {editChesscom && (
@@ -162,15 +172,16 @@ export default function SettingsPage() {
         <Row
           icon="mdi:chess-knight"
           label="Lichess"
-          value={user?.lichessUsername ?? "hinzufügen"}
+          value={user?.lichessUsername ?? tx("hinzufügen", "add")}
           onClick={() => setEditLichess((v) => !v)}
         />
         {editLichess && (
           <Box p={2} borderTop={`1px solid ${COLORS.border}`}>
             <Typography variant="body2" color="text.secondary" mb={2}>
-              Deine Lichess-Partien erscheinen dann zusätzlich in der
-              Partieliste. Oben auf der Startseite kannst du zwischen den
-              Wertungen umschalten.
+              {tx(
+                "Deine Lichess-Partien erscheinen dann zusätzlich in der Partieliste. Oben auf der Startseite kannst du zwischen den Wertungen umschalten.",
+                "Your Lichess games will then also appear in the game list. At the top of the home screen you can switch between the ratings."
+              )}
             </Typography>
             <LichessLinker
               initialUsername={user?.lichessUsername ?? ""}
@@ -185,47 +196,54 @@ export default function SettingsPage() {
         )}
       </Section>
 
-      <Section title="Analyse">
+      <Section title={tx("Analyse", "Analysis")}>
         <AnalysisSettings />
         <Row
           icon="mdi:tune-variant"
-          label="Weitere Engine-Einstellungen"
+          label={tx("Weitere Engine-Einstellungen", "More engine settings")}
           onClick={() => setEngineOpen(true)}
         />
       </Section>
 
-      <Section title="Aussehen">
+      <Section title={tx("Aussehen", "Appearance")}>
         <AppearanceSettings />
       </Section>
 
-      <Section title="Weitere Werkzeuge">
+      <Section title={tx("Weitere Werkzeuge", "More tools")}>
         <Row
           icon="mdi:file-import-outline"
-          label="PGN importieren"
+          label={tx("PGN importieren", "Import PGN")}
           onClick={() => router.push("/import")}
         />
         <Row
           icon="mdi:target"
-          label="Training: Fehler nachspielen"
+          label={tx(
+            "Training: Fehler nachspielen",
+            "Training: replay your mistakes"
+          )}
           onClick={() => router.push("/training")}
         />
         <Row
           icon="mdi:robot"
-          label="Gegen Stockfish spielen"
+          label={tx("Gegen Stockfish spielen", "Play vs Stockfish")}
           onClick={() => router.push("/play")}
         />
         <Row
           icon="mdi:database"
-          label="Partiedatenbank"
+          label={tx("Partiedatenbank", "Game Database")}
           onClick={() => router.push("/database")}
         />
       </Section>
 
-      <Section title="Sitzung">
-        <Row icon="mdi:logout" label="Abmelden" onClick={logout} />
+      <Section title={tx("Sitzung", "Session")}>
+        <Row
+          icon="mdi:logout"
+          label={tx("Abmelden", "Log out")}
+          onClick={logout}
+        />
         <Row
           icon="mdi:delete-forever"
-          label="Konto löschen"
+          label={tx("Konto löschen", "Delete account")}
           onClick={() => setConfirmDelete(true)}
           danger
         />
@@ -238,7 +256,11 @@ export default function SettingsPage() {
           display="block"
           lineHeight={1.8}
         >
-          {APP_NAME} · Nicht mit Chess.com verbunden.
+          {APP_NAME} ·{" "}
+          {tx(
+            "Nicht mit Chess.com verbunden.",
+            "Not affiliated with Chess.com."
+          )}
         </Typography>
         <Typography
           variant="caption"
@@ -253,9 +275,9 @@ export default function SettingsPage() {
             rel="noopener noreferrer"
             color="inherit"
           >
-            Quellcode (AGPL-3.0)
+            {tx("Quellcode (AGPL-3.0)", "Source code (AGPL-3.0)")}
           </MuiLink>
-          {" · Basiert auf "}
+          {tx(" · Basiert auf ", " · Based on ")}
           <MuiLink
             href={UPSTREAM_URL}
             target="_blank"
@@ -264,9 +286,10 @@ export default function SettingsPage() {
           >
             Chesskit
           </MuiLink>
-          {
-            " · Engine: Stockfish 19 (GPLv3) · Motive: lichess-puzzler (AGPL-3.0) · Eröffnungskurse: OpenRep (CC BY-SA 4.0), Opening Gym (MIT), chess-opening-coach (MIT)"
-          }
+          {tx(
+            " · Engine: Stockfish 19 (GPLv3) · Motive: lichess-puzzler (AGPL-3.0) · Eröffnungskurse: OpenRep (CC BY-SA 4.0), Opening Gym (MIT), chess-opening-coach (MIT)",
+            " · Engine: Stockfish 19 (GPLv3) · Motifs: lichess-puzzler (AGPL-3.0) · Opening courses: OpenRep (CC BY-SA 4.0), Opening Gym (MIT), chess-opening-coach (MIT)"
+          )}
         </Typography>
       </Box>
 
@@ -276,20 +299,21 @@ export default function SettingsPage() {
       />
 
       <Dialog open={confirmDelete} onClose={() => setConfirmDelete(false)}>
-        <DialogTitle>Konto löschen?</DialogTitle>
+        <DialogTitle>{tx("Konto löschen?", "Delete account?")}</DialogTitle>
         <DialogContent>
           <Typography>
-            Dein Konto, die Verknüpfung mit chess.com und alle gespeicherten
-            Analysen werden endgültig gelöscht. Das kann nicht rückgängig
-            gemacht werden.
+            {tx(
+              "Dein Konto, die Verknüpfung mit chess.com und alle gespeicherten Analysen werden endgültig gelöscht. Das kann nicht rückgängig gemacht werden.",
+              "Your account, the chess.com link and all saved analyses will be deleted permanently. This cannot be undone."
+            )}
           </Typography>
         </DialogContent>
         <DialogActions sx={{ px: 3, pb: 2 }}>
           <Button color="inherit" onClick={() => setConfirmDelete(false)}>
-            Abbrechen
+            {tx("Abbrechen", "Cancel")}
           </Button>
           <Button variant="contained" color="error" onClick={deleteAccount}>
-            Endgültig löschen
+            {tx("Endgültig löschen", "Delete permanently")}
           </Button>
         </DialogActions>
       </Dialog>

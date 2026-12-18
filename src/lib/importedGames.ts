@@ -2,6 +2,7 @@
 import { Chess } from "chess.js";
 import { formatTimeControl, GameSummary, Outcome } from "@/lib/chesscom/games";
 import { pgnId, timeClassFor } from "@/lib/pgnImport";
+import { tx } from "@/lib/i18n";
 
 export interface ImportedRow {
   id: string;
@@ -116,19 +117,25 @@ export const importedToSummary = (r: ImportedRow): GameSummary | null => {
     timeControl: tc ? formatTimeControl(tc) : "–",
     rules: "chess",
     rated: /rated/i.test(h.Event ?? ""),
-    white: { username: h.White || "Weiß", rating: Number(h.WhiteElo) || 0 },
-    black: { username: h.Black || "Schwarz", rating: Number(h.BlackElo) || 0 },
+    white: {
+      username: h.White || tx("Weiß", "White"),
+      rating: Number(h.WhiteElo) || 0,
+    },
+    black: {
+      username: h.Black || tx("Schwarz", "Black"),
+      rating: Number(h.BlackElo) || 0,
+    },
     userColor: r.userColor,
     outcome,
     reason: c.isCheckmate()
-      ? "Schachmatt"
+      ? tx("Schachmatt", "Checkmate")
       : outcome === "draw"
         ? c.isStalemate()
-          ? "Patt"
-          : "Remis"
+          ? tx("Patt", "Stalemate")
+          : tx("Remis", "Draw")
         : h.Termination
           ? h.Termination
-          : "Beendet",
+          : tx("Beendet", "Finished"),
     moves: Math.ceil(plies / 2),
   };
 };

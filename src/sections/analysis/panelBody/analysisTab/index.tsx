@@ -10,6 +10,7 @@ import PlayersMetric from "./playersMetric";
 import MoveInfo from "./moveInfo";
 import Opening from "./opening";
 import EngineLines from "./engineLines";
+import { tx } from "@/lib/i18n";
 
 export default function AnalysisTab(props: GridProps) {
   const gameEval = useAtomValue(gameEvalAtom);
@@ -46,7 +47,7 @@ export default function AnalysisTab(props: GridProps) {
       >
         {gameEval && (
           <PlayersMetric
-            title="Genauigkeit"
+            title={tx("Genauigkeit", "Accuracy")}
             whiteValue={`${gameEval.accuracy.white.toFixed(1)} %`}
             blackValue={`${gameEval.accuracy.black.toFixed(1)} %`}
           />
@@ -54,7 +55,7 @@ export default function AnalysisTab(props: GridProps) {
 
         {gameEval?.estimatedElo && (
           <PlayersMetric
-            title="Partie-Elo"
+            title={tx("Partie-Elo", "Game Rating")}
             whiteValue={Math.round(gameEval.estimatedElo.white)}
             blackValue={Math.round(gameEval.estimatedElo.black)}
           />
@@ -66,7 +67,7 @@ export default function AnalysisTab(props: GridProps) {
 
         {isGameOver && (
           <Typography align="center" fontSize="0.9rem" noWrap>
-            Partie beendet
+            {tx("Partie beendet", "Game is over")}
           </Typography>
         )}
       </Stack>

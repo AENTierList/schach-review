@@ -2,16 +2,25 @@ import { BottomNavigation, BottomNavigationAction, Paper } from "@mui/material";
 import { Icon } from "@iconify/react";
 import { useRouter } from "next/router";
 import { COLORS } from "./theme";
+import { tx } from "@/lib/i18n";
 
 export const BOTTOM_NAV_HEIGHT = 64;
 
 const TABS = [
-  { label: "Start", href: "/", icon: "mdi:home-variant" },
-  { label: "Training", href: "/training", icon: "mdi:target" },
+  { label: tx("Start", "Home"), href: "/", icon: "mdi:home-variant" },
+  { label: tx("Training", "Training"), href: "/training", icon: "mdi:target" },
   { label: "Openings", href: "/openings", icon: "mdi:book-open-variant" },
-  { label: "Freunde", href: "/friends", icon: "mdi:account-group" },
-  { label: "Analyse", href: "/analysis", icon: "mdi:magnify-scan" },
-  { label: "Optionen", href: "/settings", icon: "mdi:cog" },
+  {
+    label: tx("Freunde", "Friends"),
+    href: "/friends",
+    icon: "mdi:account-group",
+  },
+  {
+    label: tx("Analyse", "Analysis"),
+    href: "/analysis",
+    icon: "mdi:magnify-scan",
+  },
+  { label: tx("Optionen", "Options"), href: "/settings", icon: "mdi:cog" },
 ];
 
 export default function BottomNav() {
@@ -49,7 +58,9 @@ export default function BottomNav() {
             key={t.href}
             label={t.label}
             icon={<Icon icon={t.icon} width={26} />}
-            aria-label={t.label === "Optionen" ? "Einstellungen" : t.label}
+            aria-label={
+              t.href === "/settings" ? tx("Einstellungen", "Settings") : t.label
+            }
             sx={{
               minWidth: 0,
               px: 0.5,

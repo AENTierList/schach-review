@@ -1,6 +1,7 @@
 import type { ImportedRow } from "./importedGames";
 /** Client für die eigene API unter /api/* (Worker + D1). */
 import { GameEval } from "@/types/eval";
+import { tx } from "@/lib/i18n";
 
 export interface AppUser {
   id: string;
@@ -218,27 +219,61 @@ export const api = {
 };
 
 const ERROR_TEXTS: Record<string, string> = {
-  invalid_username:
+  invalid_username: tx(
     "Benutzername: 3–24 Zeichen, nur Buchstaben, Zahlen, _ und -.",
-  invalid_password: "Das Passwort muss mindestens 8 Zeichen lang sein.",
-  username_taken: "Dieser Benutzername ist schon vergeben.",
-  wrong_credentials: "Benutzername oder Passwort ist falsch.",
-  too_many_attempts:
+    "Username: 3–24 characters, only letters, numbers, _ and -."
+  ),
+  invalid_password: tx(
+    "Das Passwort muss mindestens 8 Zeichen lang sein.",
+    "The password must be at least 8 characters long."
+  ),
+  username_taken: tx(
+    "Dieser Benutzername ist schon vergeben.",
+    "This username is already taken."
+  ),
+  wrong_credentials: tx(
+    "Benutzername oder Passwort ist falsch.",
+    "Wrong username or password."
+  ),
+  too_many_attempts: tx(
     "Zu viele Fehlversuche. Bitte warte 5 Minuten und versuche es erneut.",
-  invalid_chesscom_username: "Ungültiger chess.com-Benutzername.",
-  invalid_lichess_username: "Ungültiger Lichess-Benutzername.",
-  user_not_found: "Diesen Benutzer gibt es bei ChessCheck nicht.",
-  friend_self: "Du kannst dich nicht selbst hinzufügen.",
-  already_friends: "Ihr seid schon befreundet.",
-  too_many_friends: "Du hast die maximale Anzahl an Freunden erreicht.",
+    "Too many failed attempts. Please wait 5 minutes and try again."
+  ),
+  invalid_chesscom_username: tx(
+    "Ungültiger chess.com-Benutzername.",
+    "Invalid chess.com username."
+  ),
+  invalid_lichess_username: tx(
+    "Ungültiger Lichess-Benutzername.",
+    "Invalid Lichess username."
+  ),
+  user_not_found: tx(
+    "Diesen Benutzer gibt es bei ChessCheck nicht.",
+    "There is no ChessCheck user with this name."
+  ),
+  friend_self: tx(
+    "Du kannst dich nicht selbst hinzufügen.",
+    "You can't add yourself."
+  ),
+  already_friends: tx("Ihr seid schon befreundet.", "You are already friends."),
+  too_many_friends: tx(
+    "Du hast die maximale Anzahl an Freunden erreicht.",
+    "You have reached the maximum number of friends."
+  ),
 };
 
 export const errorText = (error: unknown): string => {
   if (error instanceof ApiError) {
     return (
       ERROR_TEXTS[error.code] ??
-      `Fehler (${error.status}). Bitte erneut versuchen.`
+      tx(
+        `Fehler (${error.status}). Bitte erneut versuchen.`,
+        `Error (${error.status}). Please try again.`
+      )
     );
   }
-  return "Keine Verbindung. Bitte prüfe dein Internet.";
+  return tx(
+    "Keine Verbindung. Bitte prüfe dein Internet.",
+    "No connection. Please check your internet."
+  );
 };

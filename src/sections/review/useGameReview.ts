@@ -28,6 +28,7 @@ import { useQueryClient } from "@tanstack/react-query";
 import { Color } from "chess.js";
 import { useAtomValue } from "jotai";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { tx } from "@/lib/i18n";
 
 export type ReviewStage = "loading" | "analyzing" | "ready" | "error";
 
@@ -125,7 +126,10 @@ export const useGameReview = (gameId: string | undefined) => {
     if (!game && !lookupDone) return;
     if (!game) {
       setError(
-        "Diese Partie ist nicht mehr geladen. Öffne sie bitte erneut aus deiner Partieliste."
+        tx(
+          "Diese Partie ist nicht mehr geladen. Öffne sie bitte erneut aus deiner Partieliste.",
+          "This game is no longer loaded. Please open it again from your game list."
+        )
       );
       setStage("error");
       return;
@@ -171,7 +175,10 @@ export const useGameReview = (gameId: string | undefined) => {
   useEffect(() => {
     if (!engineFailed) return;
     setError(
-      "Stockfish ließ sich auf diesem Gerät nicht starten. Schließe andere Apps und versuche es noch einmal."
+      tx(
+        "Stockfish ließ sich auf diesem Gerät nicht starten. Schließe andere Apps und versuche es noch einmal.",
+        "Stockfish could not start on this device. Close other apps and try again."
+      )
     );
     setStage("error");
   }, [engineFailed]);
@@ -224,7 +231,10 @@ export const useGameReview = (gameId: string | undefined) => {
       .catch((err) => {
         console.error(err);
         setError(
-          "Die Analyse ist fehlgeschlagen. Bitte versuche es noch einmal."
+          tx(
+            "Die Analyse ist fehlgeschlagen. Bitte versuche es noch einmal.",
+            "The analysis failed. Please try again."
+          )
         );
         setStage("error");
       });
@@ -239,7 +249,10 @@ export const useGameReview = (gameId: string | undefined) => {
     const t = setTimeout(() => {
       if (typeof WebAssembly === "undefined") {
         setError(
-          "Dein Browser unterstützt die Analyse-Engine nicht (WebAssembly fehlt)."
+          tx(
+            "Dein Browser unterstützt die Analyse-Engine nicht (WebAssembly fehlt).",
+            "Your browser does not support the analysis engine (WebAssembly missing)."
+          )
         );
         setStage("error");
       }

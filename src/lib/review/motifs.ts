@@ -1,6 +1,7 @@
 /** Einfache Erkennung taktischer Motive eines Zugs (für Etiketten und Profil). */
 import { Chess, Color, PieceSymbol, Square } from "chess.js";
 import { PIECE_VALUE, attackedTargets, loadLoose, opposite } from "./chessText";
+import { tx } from "@/lib/i18n";
 
 export type Motif =
   | "fork"
@@ -11,25 +12,26 @@ export type Motif =
   | "freepiece"
   | "mate";
 
+/** Englische Namen wie die Lichess-Puzzle-Themen */
 export const MOTIF_NAME: Record<Motif, string> = {
-  fork: "Gabel",
-  pin: "Fesselung",
-  skewer: "Spieß",
-  discovered: "Abzugsschach",
-  backrank: "Grundreihenmatt",
-  freepiece: "Freie Figur",
-  mate: "Matt",
+  fork: tx("Gabel", "Fork"),
+  pin: tx("Fesselung", "Pin"),
+  skewer: tx("Spieß", "Skewer"),
+  discovered: tx("Abzugsschach", "Discovered attack"),
+  backrank: tx("Grundreihenmatt", "Back rank mate"),
+  freepiece: tx("Freie Figur", "Hanging piece"),
+  mate: tx("Matt", "Mate"),
 };
 
 /** Mehrzahl für Sätze wie „Du übersiehst oft Gabeln“ */
 export const MOTIF_PLURAL: Record<Motif, string> = {
-  fork: "Gabeln",
-  pin: "Fesselungen",
-  skewer: "Spieße",
-  discovered: "Abzugsschachs",
-  backrank: "Grundreihenmatts",
-  freepiece: "freie Figuren",
-  mate: "Mattangriffe",
+  fork: tx("Gabeln", "forks"),
+  pin: tx("Fesselungen", "pins"),
+  skewer: tx("Spieße", "skewers"),
+  discovered: tx("Abzugsschachs", "discovered attacks"),
+  backrank: tx("Grundreihenmatts", "back rank mates"),
+  freepiece: tx("freie Figuren", "hanging pieces"),
+  mate: tx("Mattangriffe", "mating attacks"),
 };
 
 export const MOTIFS: Motif[] = Object.keys(MOTIF_NAME) as Motif[];

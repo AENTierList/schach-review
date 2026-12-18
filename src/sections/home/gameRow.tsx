@@ -6,6 +6,7 @@ import { Icon } from "@iconify/react";
 import TimeClassIcon from "./timeClassIcon";
 import { TIME_CLASSES } from "./ratingCards";
 import { OUTCOME_STYLE } from "./formCard";
+import { tx } from "@/lib/i18n";
 
 interface Props {
   game: GameSummary;
@@ -74,7 +75,7 @@ export default function GameRow({ game, analysis, isNew, onOpen }: Props) {
           to: { opacity: 1, transform: "none" },
         },
       }}
-      aria-label={`${out.label} gegen ${game.userColor === "white" ? game.black.username : game.white.username}`}
+      aria-label={`${out.label} ${tx("gegen", "vs.")} ${game.userColor === "white" ? game.black.username : game.white.username}`}
     >
       <Box
         width={40}
@@ -132,7 +133,7 @@ export default function GameRow({ game, analysis, isNew, onOpen }: Props) {
                 fontWeight: 700,
               }}
             >
-              Neu
+              {tx("Neu", "New")}
             </Box>
           )}
           {(game.source === "lichess" || game.source === "pgn") && (
@@ -150,7 +151,9 @@ export default function GameRow({ game, analysis, isNew, onOpen }: Props) {
               {game.source === "pgn" ? "PGN" : "Lichess"}
             </Box>
           )}
-          {game.moves} Züge · {relativeDate(game.endTime)}
+          {game.moves}{" "}
+          {game.moves === 1 ? tx("Zug", "move") : tx("Züge", "moves")} ·{" "}
+          {relativeDate(game.endTime)}
           {game.rules !== "chess" ? ` · ${game.rules}` : ""}
         </Typography>
       </Box>
@@ -204,14 +207,14 @@ export default function GameRow({ game, analysis, isNew, onOpen }: Props) {
             <Typography
               fontSize={13}
               fontWeight={game.userColor === "white" ? 800 : 400}
-              title="Genauigkeit Weiß"
+              title={tx("Genauigkeit Weiß", "Accuracy White")}
             >
               {fmt(analysis.accuracyWhite)}
             </Typography>
             <Typography
               fontSize={13}
               fontWeight={game.userColor === "black" ? 800 : 400}
-              title="Genauigkeit Schwarz"
+              title={tx("Genauigkeit Schwarz", "Accuracy Black")}
             >
               {fmt(analysis.accuracyBlack)}
             </Typography>
@@ -225,7 +228,7 @@ export default function GameRow({ game, analysis, isNew, onOpen }: Props) {
           >
             <Icon icon="mdi:magnify-scan" width={22} />
             <Typography fontSize={10} fontWeight={700} color={COLORS.green}>
-              Analyse
+              {tx("Analyse", "Review")}
             </Typography>
           </Box>
         )}

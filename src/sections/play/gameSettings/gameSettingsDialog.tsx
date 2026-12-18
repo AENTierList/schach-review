@@ -32,6 +32,7 @@ import { useEffect, useState } from "react";
 import { isEngineSupported } from "@/lib/engine/shared";
 import { DEFAULT_ENGINE, ENGINE_LABELS, STRONGEST_ENGINE } from "@/constants";
 import { getGameFromPgn } from "@/lib/chess";
+import { tx } from "@/lib/i18n";
 
 interface Props {
   open: boolean;
@@ -66,14 +67,14 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
         white: {
           name:
             playerColor === Color.White
-              ? "Du"
+              ? tx("Du", "You")
               : ENGINE_LABELS[engineName].small,
           rating: playerColor === Color.White ? undefined : engineElo,
         },
         black: {
           name:
             playerColor === Color.Black
-              ? "Du"
+              ? tx("Du", "You")
               : ENGINE_LABELS[engineName].small,
           rating: playerColor === Color.Black ? undefined : engineElo,
         },
@@ -84,7 +85,10 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
       setParsingError(
         error instanceof Error
           ? `${error.message} !`
-          : "Unknown error while parsing input !"
+          : tx(
+              "Unbekannter Fehler beim Lesen der Eingabe!",
+              "Unknown error while parsing input !"
+            )
       );
       return;
     }
@@ -108,14 +112,14 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
   return (
     <Dialog open={open} onClose={handleClose} maxWidth="md" fullWidth>
       <DialogTitle marginY={1} variant="h5">
-        Partie einstellen
+        {tx("Partie einstellen", "Set game parameters")}
       </DialogTitle>
       <DialogContent sx={{ paddingBottom: 0 }}>
         <Typography>
-          {ENGINE_LABELS[DEFAULT_ENGINE].small} ist die Standard-Engine, wenn
-          dein Gerät sie unterstützt. Sie bietet die beste Balance aus Tempo und
-          Spielstärke. {ENGINE_LABELS[STRONGEST_ENGINE].small} ist die stärkste
-          Engine; sie braucht einmalig einen Download von 75 MB.
+          {tx(
+            `${ENGINE_LABELS[DEFAULT_ENGINE].small} ist die Standard-Engine, wenn dein Gerät sie unterstützt. Sie bietet die beste Balance aus Tempo und Spielstärke. ${ENGINE_LABELS[STRONGEST_ENGINE].small} ist die stärkste Engine; sie braucht einmalig einen Download von ${ENGINE_LABELS[STRONGEST_ENGINE].sizeMb} MB.`,
+            `${ENGINE_LABELS[DEFAULT_ENGINE].small} is the default engine if your device support its requirements. It offers the best balance between speed and strength. ${ENGINE_LABELS[STRONGEST_ENGINE].small} is the strongest engine available, note that it requires a one time download of ${ENGINE_LABELS[STRONGEST_ENGINE].sizeMb}MB.`
+          )}
         </Typography>
         <Grid
           marginTop={4}
@@ -127,7 +131,9 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
         >
           <Grid container justifyContent="center" size={12}>
             <FormControl variant="outlined">
-              <InputLabel id="dialog-select-label">Bot's engine</InputLabel>
+              <InputLabel id="dialog-select-label">
+                {tx("Engine des Bots", "Bot's engine")}
+              </InputLabel>
               <Select
                 labelId="dialog-select-label"
                 id="dialog-select"
@@ -151,7 +157,7 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
           </Grid>
 
           <Slider
-            label="Elo des Bots"
+            label={tx("Elo des Bots", "Bot Elo rating")}
             value={engineElo}
             setValue={setEngineElo}
             min={1320}
@@ -175,15 +181,18 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
               }
               label={
                 playerColor === Color.White
-                  ? "Du spielst Weiß"
-                  : "Du spielst Schwarz"
+                  ? tx("Du spielst Weiß", "You play as White")
+                  : tx("Du spielst Schwarz", "You play as Black")
               }
             />
           </FormGroup>
 
           <FormControl fullWidth>
             <TextField
-              label="Optional starting position (FEN or PGN)"
+              label={tx(
+                "Startstellung, optional (FEN oder PGN)",
+                "Optional starting position (FEN or PGN)"
+              )}
               variant="outlined"
               multiline
               value={startingPositionInput}
@@ -206,10 +215,10 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
           sx={{ marginRight: 2 }}
           onClick={handleClose}
         >
-          Cancel
+          {tx("Abbrechen", "Cancel")}
         </Button>
         <Button variant="contained" onClick={handleGameStart}>
-          Partie starten
+          {tx("Partie starten", "Start game")}
         </Button>
       </DialogActions>
     </Dialog>

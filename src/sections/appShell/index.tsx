@@ -21,6 +21,7 @@ import BottomNav, { BOTTOM_NAV_HEIGHT } from "./bottomNav";
 import { useAuth } from "@/hooks/useAuth";
 import { APP_NAME } from "@/config/app";
 import Image from "next/image";
+import { getLang, tx } from "@/lib/i18n";
 
 /** Seiten ohne Anmeldung */
 const PUBLIC_ROUTES = new Set(["/login", "/info"]);
@@ -71,6 +72,15 @@ export default function AppShell({ children }: PropsWithChildren) {
   const showNav = !NO_NAV_ROUTES.has(route) && !!user;
   const mode = useResolvedMode();
   const { offline } = usePwa();
+
+  // Die Sprache steht erst im Browser fest (localStorage) – der statisch
+  // erzeugte HTML-Code ist immer deutsch. Bis zum Mounten nur den neutralen
+  // Ladebildschirm zeigen, sonst passt die Hydration nicht.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+    document.documentElement.lang = getLang();
+  }, []);
 
   // Statusleisten-Farbe an den Modus anpassen
   useEffect(() => {
@@ -130,13 +140,20 @@ export default function AppShell({ children }: PropsWithChildren) {
           "@supports not (overflow: clip)": { overflowX: "hidden" },
         }}
       >
-        {isError && !isPublic ? (
+        {!mounted ? (
+          <Splash>
+            <CircularProgress size={28} />
+          </Splash>
+        ) : isError && !isPublic ? (
           <Splash>
             <Typography color="text.secondary" textAlign="center" px={3}>
-              Server nicht erreichbar. Prüfe deine Internetverbindung.
+              {tx(
+                "Server nicht erreichbar. Prüfe deine Internetverbindung.",
+                "Server unreachable. Check your internet connection."
+              )}
             </Typography>
             <Button variant="contained" onClick={() => router.reload()}>
-              Erneut versuchen
+              {tx("Erneut versuchen", "Try again")}
             </Button>
           </Splash>
         ) : waiting ? (
@@ -163,7 +180,7 @@ export default function AppShell({ children }: PropsWithChildren) {
           pointerEvents: "none",
         }}
       />
-      {offline && <OfflineBanner />}
+      {mounted && offline && <OfflineBanner />}
       {user && <AchievementWatcher />}
       {user && <AutoAnalysisRunner />}
       {showNav && <BottomNav />}

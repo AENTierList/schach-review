@@ -39,6 +39,7 @@ import { Icon } from "@iconify/react";
 import { useQuery } from "@tanstack/react-query";
 import { useRouter } from "next/router";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { tx } from "@/lib/i18n";
 
 const LAST_SEEN_KEY = "lastSeenGameEnd";
 const SOURCE_KEY = "ratingSource";
@@ -50,9 +51,9 @@ type Filter =
   | { type: "source"; value: GameSource };
 
 const OUTCOME_FILTERS: { value: Outcome; label: string }[] = [
-  { value: "win", label: "Siege" },
-  { value: "loss", label: "Niederlagen" },
-  { value: "draw", label: "Remis" },
+  { value: "win", label: tx("Siege", "Wins") },
+  { value: "loss", label: tx("Niederlagen", "Losses") },
+  { value: "draw", label: tx("Remis", "Draws") },
 ];
 
 export default function HomePage() {
@@ -219,7 +220,7 @@ export default function HomePage() {
       <Box px={2} pt={2} display="flex" alignItems="center" gap={1.5}>
         <ButtonBase
           onClick={() => router.push("/profile")}
-          aria-label="Profil öffnen"
+          aria-label={tx("Profil öffnen", "Open profile")}
           sx={{ borderRadius: 2, flexShrink: 0 }}
         >
           <Avatar
@@ -265,7 +266,7 @@ export default function HomePage() {
         )}
         {!hasLichess && (
           <IconButton
-            aria-label="Aktualisieren"
+            aria-label={tx("Aktualisieren", "Refresh")}
             onClick={() => refresh()}
             disabled={isRefreshing}
           >
@@ -301,14 +302,14 @@ export default function HomePage() {
 
       <Box display="flex" alignItems="center" px={2} pt={3} pb={1}>
         <Typography variant="h6" flex={1}>
-          Partien
+          {tx("Partien", "Games")}
         </Typography>
         <Button
           size="small"
           onClick={() => router.push("/import")}
           startIcon={<Icon icon="mdi:file-import-outline" width={18} />}
         >
-          PGN importieren
+          {tx("PGN importieren", "Import PGN")}
         </Button>
       </Box>
       <Box
@@ -322,7 +323,9 @@ export default function HomePage() {
           "&::-webkit-scrollbar": { display: "none" },
         }}
       >
-        {chip("Alle", filter.type === "all", () => setFilter({ type: "all" }))}
+        {chip(tx("Alle", "All"), filter.type === "all", () =>
+          setFilter({ type: "all" })
+        )}
         {hasLichess &&
           (["chesscom", "lichess"] as GameSource[]).map((src) =>
             chip(
@@ -354,7 +357,7 @@ export default function HomePage() {
             severity="warning"
             action={
               <Button color="inherit" size="small" onClick={() => refresh()}>
-                Nochmal
+                {tx("Nochmal", "Retry")}
               </Button>
             }
           >
@@ -400,20 +403,23 @@ export default function HomePage() {
           <Box p={4} textAlign="center">
             <Icon icon="mdi:chess-knight" width={40} color={COLORS.textMuted} />
             <Typography mt={1} fontWeight={700}>
-              Noch keine Partien
+              {tx("Noch keine Partien", "No games yet")}
             </Typography>
             <Typography variant="body2" color="text.secondary">
-              Spiele eine Partie auf chess.com
-              {hasLichess ? " oder Lichess" : ""} – sie erscheint hier, sobald
-              sie bereitgestellt wird (bei chess.com manchmal mit einigen
-              Minuten Verzögerung).
+              {tx(
+                `Spiele eine Partie auf chess.com${hasLichess ? " oder Lichess" : ""} – sie erscheint hier, sobald sie bereitgestellt wird (bei chess.com manchmal mit einigen Minuten Verzögerung).`,
+                `Play a game on chess.com${hasLichess ? " or Lichess" : ""} – it will show up here as soon as it is available (on chess.com sometimes with a delay of a few minutes).`
+              )}
             </Typography>
           </Box>
         )}
 
         {!isLoading && !isEmpty && filtered.length === 0 && !hasOlder && (
           <Typography p={3} textAlign="center" color="text.secondary">
-            Keine Partien für diesen Filter.
+            {tx(
+              "Keine Partien für diesen Filter.",
+              "No games for this filter."
+            )}
           </Typography>
         )}
 

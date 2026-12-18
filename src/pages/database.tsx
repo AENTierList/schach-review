@@ -15,10 +15,11 @@ import LoadGameButton from "@/sections/loadGame/loadGameButton";
 import { useGameDatabase } from "@/hooks/useGameDatabase";
 import { useRouter } from "next/router";
 import { PageTitle } from "@/components/pageTitle";
+import { tx } from "@/lib/i18n";
 
 const gridLocaleText: GridLocaleText = {
   ...GRID_DEFAULT_LOCALE_TEXT,
-  noRowsLabel: "Keine Partien gefunden",
+  noRowsLabel: tx("Keine Partien gefunden", "No games found"),
 };
 
 export default function GameDatabase() {
@@ -30,7 +31,9 @@ export default function GameDatabase() {
   const handleDeleteGameRow = useCallback(
     (id: GridRowId) => async () => {
       if (typeof id !== "number") {
-        throw new Error("Partie konnte nicht gelöscht werden");
+        throw new Error(
+          tx("Partie konnte nicht gelöscht werden", "Unable to remove game")
+        );
       }
       await deleteGame(id);
     },
@@ -40,7 +43,9 @@ export default function GameDatabase() {
   const handleCopyGameRow = useCallback(
     (id: GridRowId) => async () => {
       if (typeof id !== "number") {
-        throw new Error("Partie konnte nicht kopiert werden");
+        throw new Error(
+          tx("Partie konnte nicht kopiert werden", "Unable to copy game")
+        );
       }
       await navigator.clipboard?.writeText?.(games[id - 1].pgn);
     },
@@ -51,54 +56,54 @@ export default function GameDatabase() {
     () => [
       {
         field: "event",
-        headerName: "Turnier",
+        headerName: tx("Turnier", "Event"),
         width: 150,
       },
       {
         field: "site",
-        headerName: "Ort",
+        headerName: tx("Ort", "Site"),
         width: 150,
       },
       {
         field: "date",
-        headerName: "Datum",
+        headerName: tx("Datum", "Date"),
         width: 150,
       },
       {
         field: "round",
-        headerName: "Runde",
+        headerName: tx("Runde", "Round"),
         headerAlign: "center",
         align: "center",
         width: 150,
       },
       {
         field: "whiteLabel",
-        headerName: "Weiß",
+        headerName: tx("Weiß", "White"),
         width: 200,
         headerAlign: "center",
         align: "center",
         valueGetter: (_, row) =>
-          `${row.white.name ?? "Unbekannt"} (${row.white.rating ?? "?"})`,
+          `${row.white.name ?? tx("Unbekannt", "Unknown")} (${row.white.rating ?? "?"})`,
       },
       {
         field: "result",
-        headerName: "Ergebnis",
+        headerName: tx("Ergebnis", "Result"),
         headerAlign: "center",
         align: "center",
         width: 100,
       },
       {
         field: "blackLabel",
-        headerName: "Schwarz",
+        headerName: tx("Schwarz", "Black"),
         width: 200,
         headerAlign: "center",
         align: "center",
         valueGetter: (_, row) =>
-          `${row.black.name ?? "Unbekannt"} (${row.black.rating ?? "?"})`,
+          `${row.black.name ?? tx("Unbekannt", "Unknown")} (${row.black.rating ?? "?"})`,
       },
       {
         field: "eval",
-        headerName: "Bewertung",
+        headerName: tx("Bewertung", "Evaluation"),
         type: "boolean",
         headerAlign: "center",
         align: "center",
@@ -108,7 +113,7 @@ export default function GameDatabase() {
       {
         field: "openEvaluation",
         type: "actions",
-        headerName: "Analysieren",
+        headerName: tx("Analysieren", "Analyze"),
         width: 100,
         cellClassName: "actions",
         getActions: ({ id }) => {
@@ -117,7 +122,7 @@ export default function GameDatabase() {
               icon={
                 <Icon icon="streamline:magnifying-glass-solid" width="20px" />
               }
-              label="Analyse öffnen"
+              label={tx("Analyse öffnen", "Open Evaluation")}
               onClick={() =>
                 router.push({ pathname: "/", query: { gameId: id } })
               }
@@ -130,7 +135,7 @@ export default function GameDatabase() {
       {
         field: "delete",
         type: "actions",
-        headerName: "Löschen",
+        headerName: tx("Löschen", "Delete"),
         width: 100,
         cellClassName: "actions",
         getActions: ({ id }) => {
@@ -139,7 +144,7 @@ export default function GameDatabase() {
               icon={
                 <Icon icon="mdi:delete-outline" color={red[400]} width="20px" />
               }
-              label="Löschen"
+              label={tx("Löschen", "Delete")}
               onClick={handleDeleteGameRow(id)}
               color="inherit"
               key={`${id}-delete-button`}
@@ -150,7 +155,7 @@ export default function GameDatabase() {
       {
         field: "copy pgn",
         type: "actions",
-        headerName: "PGN kopieren",
+        headerName: tx("PGN kopieren", "Copy pgn"),
         width: 100,
         cellClassName: "actions",
         getActions: ({ id }) => {
@@ -159,7 +164,7 @@ export default function GameDatabase() {
               icon={
                 <Icon icon="ri:clipboard-line" color={blue[400]} width="20px" />
               }
-              label="PGN kopieren"
+              label={tx("PGN kopieren", "Copy pgn")}
               onClick={handleCopyGameRow(id)}
               color="inherit"
               key={`${id}-copy-button`}
@@ -179,7 +184,9 @@ export default function GameDatabase() {
       gap={4}
       marginTop={6}
     >
-      <PageTitle title={`${APP_NAME} – Partiedatenbank`} />
+      <PageTitle
+        title={`${APP_NAME} – ${tx("Partiedatenbank", "Game Database")}`}
+      />
 
       <Grid container justifyContent="center" alignItems="center" size={12}>
         <LoadGameButton />
@@ -188,14 +195,20 @@ export default function GameDatabase() {
       <Grid container justifyContent="center" alignItems="center" size={12}>
         <Typography variant="subtitle2">
           {games.length === 1
-            ? "1 Partie in deiner Datenbank"
-            : `${games.length} Partien in deiner Datenbank`}
+            ? tx(
+                "1 Partie in deiner Datenbank",
+                "You have 1 game in your database"
+              )
+            : tx(
+                `${games.length} Partien in deiner Datenbank`,
+                `You have ${games.length} games in your database`
+              )}
         </Typography>
       </Grid>
 
       <Grid maxWidth="100%" minWidth="50px">
         <DataGrid
-          aria-label="Partieliste"
+          aria-label={tx("Partieliste", "Games list")}
           rows={games}
           columns={columns}
           disableColumnMenu

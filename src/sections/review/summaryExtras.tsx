@@ -25,6 +25,7 @@ import {
 import { Color } from "chess.js";
 import { useAtomValue } from "jotai";
 import { ReactNode, useState } from "react";
+import { decSep, locale, pctUnit, tx } from "@/lib/i18n";
 
 interface Props {
   review: ReviewData;
@@ -66,7 +67,7 @@ export const Card = ({
 );
 
 const pct = (v: number | null | undefined) =>
-  v == null ? "–" : `${v.toFixed(1).replace(".", ",")} %`;
+  v == null ? "–" : `${v.toFixed(1).replace(".", decSep())}${pctUnit()}`;
 
 const Stat = ({
   label,
@@ -128,7 +129,7 @@ const TimeChart = ({
         height={120}
         preserveAspectRatio="none"
         role="img"
-        aria-label="Bedenkzeit pro Zug"
+        aria-label={tx("Bedenkzeit pro Zug", "Time per move")}
       >
         <line
           x1={0}
@@ -176,7 +177,7 @@ const TimeChart = ({
         fontSize={10.5}
         color="text.secondary"
       >
-        Du
+        {tx("Du", "You")}
       </Typography>
       <Typography
         position="absolute"
@@ -185,7 +186,7 @@ const TimeChart = ({
         fontSize={10.5}
         color="text.secondary"
       >
-        Gegner
+        {tx("Gegner", "Opponent")}
       </Typography>
     </Box>
   );
@@ -278,7 +279,10 @@ export default function SummaryExtras({
       {/* Spielstärke */}
       {me.estimatedElo && (
         <Card
-          title="Deine Spielstärke in dieser Partie"
+          title={tx(
+            "Deine Spielstärke in dieser Partie",
+            "Your playing strength in this game"
+          )}
           icon="mdi:speedometer"
           testId="strength-card"
         >
@@ -292,14 +296,16 @@ export default function SummaryExtras({
                 color={me.estimatedElo >= me.rating ? COLORS.win : COLORS.loss}
               >
                 {me.estimatedElo >= me.rating ? "+" : ""}
-                {Math.round(me.estimatedElo - me.rating)} zu deiner Wertung
+                {Math.round(me.estimatedElo - me.rating)}{" "}
+                {tx("zu deiner Wertung", "vs your rating")}
               </Typography>
             )}
           </Box>
           <Typography mt={0.5} fontSize={13.5} color="text.secondary">
-            So stark hast du laut Engine gespielt (Genauigkeit{" "}
-            {pct(me.accuracy)}). Dein Gegner kam auf ~
-            {opp.estimatedElo ? Math.round(opp.estimatedElo / 10) * 10 : "–"}.
+            {tx(
+              `So stark hast du laut Engine gespielt (Genauigkeit ${pct(me.accuracy)}). Dein Gegner kam auf ~${opp.estimatedElo ? Math.round(opp.estimatedElo / 10) * 10 : "–"}.`,
+              `This is how strong you played according to the engine (accuracy ${pct(me.accuracy)}). Your opponent reached ~${opp.estimatedElo ? Math.round(opp.estimatedElo / 10) * 10 : "–"}.`
+            )}
           </Typography>
         </Card>
       )}
@@ -307,50 +313,62 @@ export default function SummaryExtras({
       {/* Zeit */}
       {t && (
         <Card
-          title="Zeit-Auswertung"
+          title={tx("Zeit-Auswertung", "Time analysis")}
           icon="mdi:timer-outline"
           testId="time-card"
         >
           <TimeChart review={review} userColor={userColor} onJump={onJump} />
           <Box display="grid" gridTemplateColumns="1fr 1fr" gap={0.75} mt={1}>
             <Stat
-              label="Ø Zeit pro Zug"
+              label={tx("Ø Zeit pro Zug", "Avg. time per move")}
               value={formatSeconds(t.avg)}
-              sub={ot ? `Gegner: ${formatSeconds(ot.avg)}` : undefined}
+              sub={
+                ot
+                  ? tx("Gegner: ", "Opponent: ") + formatSeconds(ot.avg)
+                  : undefined
+              }
             />
             <Stat
-              label="Längstes Nachdenken"
+              label={tx("Längstes Nachdenken", "Longest think")}
               value={longest ? formatSeconds(t.longest!.seconds) : "–"}
               sub={
                 longest
-                  ? `bei ${longest.moveNumber}${longest.color === "w" ? "." : "…"} ${longest.sanDe} ›`
+                  ? tx("bei ", "at ") +
+                    `${longest.moveNumber}${longest.color === "w" ? "." : "…"} ${longest.sanDe} ›`
                   : undefined
               }
               onClick={longest ? () => onJump(longest.ply) : undefined}
             />
             <Stat
-              label="Fehler nach schnellem Ziehen"
+              label={tx(
+                "Fehler nach schnellem Ziehen",
+                "Errors after moving fast"
+              )}
               value={String(t.rushedErrors)}
-              sub="unter ⅓ deiner üblichen Zeit"
+              sub={tx(
+                "unter ⅓ deiner üblichen Zeit",
+                "under ⅓ of your usual time"
+              )}
             />
             <Stat
-              label="Fehler in Zeitnot"
+              label={tx("Fehler in Zeitnot", "Errors in time trouble")}
               value={String(t.troubleErrors)}
               sub={
                 t.endClock != null
-                  ? `Restzeit am Ende: ${formatSeconds(t.endClock)}`
+                  ? tx("Restzeit am Ende: ", "Time left at the end: ") +
+                    formatSeconds(t.endClock)
                   : undefined
               }
             />
           </Box>
           <Typography mt={1.25} fontSize={12.5} color="text.secondary" mb={0.5}>
-            Genauigkeit nach Bedenkzeit
+            {tx("Genauigkeit nach Bedenkzeit", "Accuracy by thinking time")}
           </Typography>
           {(
             [
-              ["Schnell", t.accuracyBySpeed.fast],
-              ["Normal", t.accuracyBySpeed.normal],
-              ["Lange überlegt", t.accuracyBySpeed.slow],
+              [tx("Schnell", "Fast"), t.accuracyBySpeed.fast],
+              [tx("Normal", "Normal"), t.accuracyBySpeed.normal],
+              [tx("Lange überlegt", "Long think"), t.accuracyBySpeed.slow],
             ] as [string, number | null][]
           ).map(([label, v]) => (
             <Box
@@ -397,22 +415,25 @@ export default function SummaryExtras({
       {/* Motive */}
       {hasMotifs && (
         <Card
-          title="Taktische Motive"
+          title={tx("Taktische Motive", "Tactical motifs")}
           icon="mdi:lightning-bolt"
           testId="motif-card"
         >
           <MotifList
-            title="Von dir gespielt"
+            title={tx("Von dir gespielt", "Played by you")}
             counts={played}
             color={COLORS.green}
           />
           <MotifList
-            title="Verpasst (der bessere Zug hätte sie gehabt)"
+            title={tx(
+              "Verpasst (der bessere Zug hätte sie gehabt)",
+              "Missed (the better move had them)"
+            )}
             counts={missed}
             color="#e6912c"
           />
           <MotifList
-            title="Dem Gegner erlaubt"
+            title={tx("Dem Gegner erlaubt", "Allowed to the opponent")}
             counts={allowed}
             color={COLORS.loss}
           />
@@ -422,13 +443,19 @@ export default function SummaryExtras({
       {/* Gegner-Vergleich */}
       {h2h && (
         <Card
-          title={`Bilanz gegen ${h2h.opponent}`}
+          title={tx(
+            `Bilanz gegen ${h2h.opponent}`,
+            `Record vs ${h2h.opponent}`
+          )}
           icon="mdi:sword-cross"
           testId="h2h-card"
         >
           {h2h.win + h2h.draw + h2h.loss === 0 ? (
             <Typography fontSize={14} color="text.secondary">
-              Eure erste gemeinsame Partie in deiner Liste.
+              {tx(
+                "Eure erste gemeinsame Partie in deiner Liste.",
+                "Your first game against each other in your list."
+              )}
             </Typography>
           ) : (
             <>
@@ -448,15 +475,24 @@ export default function SummaryExtras({
                 ))}
               </Box>
               <Typography fontSize={14}>
-                Vorher: <b style={{ color: COLORS.win }}>{h2h.win} S</b> ·{" "}
-                <b>{h2h.draw} R</b> ·{" "}
-                <b style={{ color: COLORS.loss }}>{h2h.loss} N</b>
+                {tx("Vorher: ", "Before: ")}
+                <b style={{ color: COLORS.win }}>
+                  {h2h.win} {tx("S", "W")}
+                </b>{" "}
+                ·{" "}
+                <b>
+                  {h2h.draw} {tx("R", "D")}
+                </b>{" "}
+                ·{" "}
+                <b style={{ color: COLORS.loss }}>
+                  {h2h.loss} {tx("N", "L")}
+                </b>
               </Typography>
               <Box display="flex" gap={0.5} mt={0.75}>
                 {h2h.recent.map((g) => (
                   <Box
                     key={g.id}
-                    title={new Date(g.endTime).toLocaleDateString("de-DE")}
+                    title={new Date(g.endTime).toLocaleDateString(locale())}
                     sx={{
                       width: 26,
                       height: 26,
@@ -470,10 +506,10 @@ export default function SummaryExtras({
                     }}
                   >
                     {g.outcome === "win"
-                      ? "S"
+                      ? tx("S", "W")
                       : g.outcome === "loss"
-                        ? "N"
-                        : "R"}
+                        ? tx("N", "L")
+                        : tx("R", "D")}
                   </Box>
                 ))}
               </Box>
@@ -483,7 +519,10 @@ export default function SummaryExtras({
       )}
 
       {/* Export & Werkzeuge */}
-      <Card title="Teilen & Werkzeuge" icon="mdi:share-variant">
+      <Card
+        title={tx("Teilen & Werkzeuge", "Share & tools")}
+        icon="mdi:share-variant"
+      >
         <Box display="grid" gridTemplateColumns="1fr 1fr" gap={1}>
           <Button
             variant="contained"
@@ -494,13 +533,13 @@ export default function SummaryExtras({
               const r = await shareOrDownload(
                 new Blob([text], { type: "application/x-chess-pgn" }),
                 `${fileBase}.pgn`,
-                "Partie (PGN)"
+                tx("Partie (PGN)", "Game (PGN)")
               );
               setExportMsg(
                 r === "downloaded"
-                  ? "PGN heruntergeladen."
+                  ? tx("PGN heruntergeladen.", "PGN downloaded.")
                   : r === "shared"
-                    ? "PGN geteilt."
+                    ? tx("PGN geteilt.", "PGN shared.")
                     : null
               );
             }}
@@ -525,24 +564,29 @@ export default function SummaryExtras({
                 const r = await shareOrDownload(
                   blob,
                   `${fileBase}.gif`,
-                  "Partie als GIF"
+                  tx("Partie als GIF", "Game as GIF")
                 );
                 setExportMsg(
                   r === "downloaded"
-                    ? "GIF heruntergeladen."
+                    ? tx("GIF heruntergeladen.", "GIF downloaded.")
                     : r === "shared"
-                      ? "GIF geteilt."
+                      ? tx("GIF geteilt.", "GIF shared.")
                       : null
                 );
               } catch {
-                setExportMsg("Das GIF konnte nicht erstellt werden.");
+                setExportMsg(
+                  tx(
+                    "Das GIF konnte nicht erstellt werden.",
+                    "The GIF could not be created."
+                  )
+                );
               } finally {
                 setGifProgress(null);
               }
             }}
           >
             {gifProgress !== null
-              ? `${Math.round(gifProgress * 100)} %`
+              ? `${Math.round(gifProgress * 100)}${pctUnit()}`
               : "GIF"}
           </Button>
         </Box>
@@ -566,7 +610,10 @@ export default function SummaryExtras({
             startIcon={<Icon icon="mdi:magnify-plus-outline" />}
             onClick={() => onReanalyze(20)}
           >
-            Gründlich neu analysieren (Tiefe 20)
+            {tx(
+              "Gründlich neu analysieren (Tiefe 20)",
+              "Re-analyse thoroughly (depth 20)"
+            )}
           </Button>
         )}
         {meta?.url && (
@@ -578,13 +625,10 @@ export default function SummaryExtras({
             rel="noopener noreferrer"
             endIcon={<Icon icon="mdi:open-in-new" />}
           >
-            Partie auf{" "}
-            {meta.url?.includes("lichess.org")
-              ? "Lichess"
-              : meta.url?.includes("chess.com")
-                ? "chess.com"
-                : "der Quelle"}{" "}
-            öffnen
+            {tx(
+              `Partie auf ${meta.url?.includes("lichess.org") ? "Lichess" : meta.url?.includes("chess.com") ? "chess.com" : "der Quelle"} öffnen`,
+              `Open game on ${meta.url?.includes("lichess.org") ? "Lichess" : meta.url?.includes("chess.com") ? "chess.com" : "the source"}`
+            )}
           </Button>
         )}
         <Typography
@@ -593,8 +637,10 @@ export default function SummaryExtras({
           color="text.secondary"
           textAlign="center"
         >
-          Analysiert mit Stockfish 19
-          {analyzedDepth ? `, Tiefe ${analyzedDepth}` : ""}
+          {tx("Analysiert mit Stockfish 19", "Analysed with Stockfish 19")}
+          {analyzedDepth
+            ? tx(`, Tiefe ${analyzedDepth}`, `, depth ${analyzedDepth}`)
+            : ""}
         </Typography>
       </Card>
     </Box>

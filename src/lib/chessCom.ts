@@ -1,3 +1,4 @@
+import { locale } from "@/lib/i18n";
 import { ChessComGame } from "@/types/chessCom";
 import { getPaddedNumber } from "./helpers";
 import { LoadedGame } from "@/types/game";
@@ -82,8 +83,8 @@ const formatChessComGame = (data: ChessComGame): LoadedGame => {
     result,
     timeControl: getGameTimeControl(data),
     date: data.end_time
-      ? new Date(data.end_time * 1000).toLocaleDateString()
-      : new Date().toLocaleDateString(),
+      ? new Date(data.end_time * 1000).toLocaleDateString(locale())
+      : new Date().toLocaleDateString(locale()),
     movesNb: movesNb ? movesNb * 2 : undefined,
     url: data.url,
   };

@@ -3,6 +3,7 @@ import { Icon } from "@iconify/react";
 import { Button } from "@mui/material";
 import { useAtomValue } from "jotai";
 import { boardAtom, gameAtom } from "../states";
+import { tx } from "@/lib/i18n";
 
 /** Öffnet die Züge auf dem Brett (oder die geladene Partie) als volle Review */
 export default function ReviewButton() {
@@ -20,7 +21,7 @@ export default function ReviewButton() {
       disabled={!toReview.history().length}
       onClick={() => open(toReview.pgn())}
     >
-      Partie auswerten
+      {tx("Partie auswerten", "Review game")}
     </Button>
   );
 }

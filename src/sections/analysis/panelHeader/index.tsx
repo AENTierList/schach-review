@@ -3,6 +3,7 @@ import { Grid2 as Grid, Typography } from "@mui/material";
 import GamePanel from "./gamePanel";
 import LoadGame from "./loadGame";
 import ReviewButton from "./reviewButton";
+import { tx } from "@/lib/i18n";
 
 export default function PanelHeader() {
   return (
@@ -23,7 +24,7 @@ export default function PanelHeader() {
         <Icon icon="streamline:clipboard-check" height={24} />
 
         <Typography variant="h5" align="center">
-          Analysebrett
+          {tx("Analysebrett", "Game Analysis")}
         </Typography>
       </Grid>
 

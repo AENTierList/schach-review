@@ -1,5 +1,6 @@
-/** Sprach- und Brett-Hilfen für die deutschen Zugkommentare. */
+/** Sprach- und Brett-Hilfen für die Zugkommentare (Deutsch/Englisch). */
 import { Chess, Color, PieceSymbol, Square } from "chess.js";
+import { tx } from "@/lib/i18n";
 
 export const PIECE_VALUE: Record<PieceSymbol, number> = {
   p: 1,
@@ -12,35 +13,38 @@ export const PIECE_VALUE: Record<PieceSymbol, number> = {
 
 /** Nominativ mit Artikel: „der Springer“ */
 export const PIECE_NOM: Record<PieceSymbol, string> = {
-  p: "der Bauer",
-  n: "der Springer",
-  b: "der Läufer",
-  r: "der Turm",
-  q: "die Dame",
-  k: "der König",
+  p: tx("der Bauer", "the pawn"),
+  n: tx("der Springer", "the knight"),
+  b: tx("der Läufer", "the bishop"),
+  r: tx("der Turm", "the rook"),
+  q: tx("die Dame", "the queen"),
+  k: tx("der König", "the king"),
 };
 
 /** Akkusativ mit Artikel: „den Springer“ */
 export const PIECE_ACC: Record<PieceSymbol, string> = {
-  p: "den Bauern",
-  n: "den Springer",
-  b: "den Läufer",
-  r: "den Turm",
-  q: "die Dame",
-  k: "den König",
+  p: tx("den Bauern", "the pawn"),
+  n: tx("den Springer", "the knight"),
+  b: tx("den Läufer", "the bishop"),
+  r: tx("den Turm", "the rook"),
+  q: tx("die Dame", "the queen"),
+  k: tx("den König", "the king"),
 };
 
-/** Ohne Artikel, für Aufzählungen: „Springer“ */
+/** Ohne Artikel, für Aufzählungen: „Springer“ (englisch klein, steht mitten im Satz) */
 export const PIECE_NAME: Record<PieceSymbol, string> = {
-  p: "Bauer",
-  n: "Springer",
-  b: "Läufer",
-  r: "Turm",
-  q: "Dame",
-  k: "König",
+  p: tx("Bauer", "pawn"),
+  n: tx("Springer", "knight"),
+  b: tx("Läufer", "bishop"),
+  r: tx("Turm", "rook"),
+  q: tx("Dame", "queen"),
+  k: tx("König", "king"),
 };
 
-export const COLOR_NAME: Record<Color, string> = { w: "Weiß", b: "Schwarz" };
+export const COLOR_NAME: Record<Color, string> = {
+  w: tx("Weiß", "White"),
+  b: tx("Schwarz", "Black"),
+};
 
 /**
  * SAN in englischer Notation anzeigen (N, B, R, Q, K). Ältere gespeicherte Züge

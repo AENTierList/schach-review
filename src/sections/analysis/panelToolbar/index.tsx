@@ -9,6 +9,7 @@ import SaveButton from "./saveButton";
 import { useEffect } from "react";
 import { ToolbarButton } from "@/components/ToolbarButton";
 import { CopyPgnButton } from "./copyPgnButton";
+import { tx } from "@/lib/i18n";
 
 export default function PanelToolBar() {
   const board = useAtomValue(boardAtom);
@@ -48,14 +49,14 @@ export default function PanelToolBar() {
         {isSmOrGreater && <FlipBoardButton />}
 
         <ToolbarButton
-          tooltip="Brett zurücksetzen"
+          tooltip={tx("Brett zurücksetzen", "Reset board")}
           onClick={() => resetBoard()}
           icon="ri:skip-back-line"
           disabled={boardHistory.length === 0}
         />
 
         <ToolbarButton
-          tooltip="Vorheriger Zug"
+          tooltip={tx("Vorheriger Zug", "Go to previous move")}
           onClick={() => undoBoardMove()}
           icon="ri:arrow-left-s-line"
           disabled={boardHistory.length === 0}

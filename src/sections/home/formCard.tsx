@@ -1,14 +1,15 @@
 import { formSummary, GameSummary, Outcome } from "@/lib/chesscom/games";
 import { COLORS } from "@/sections/appShell/theme";
 import { Box, Typography } from "@mui/material";
+import { tx } from "@/lib/i18n";
 
 export const OUTCOME_STYLE: Record<
   Outcome,
   { color: string; sign: string; label: string }
 > = {
-  win: { color: COLORS.win, sign: "+", label: "Sieg" },
-  loss: { color: COLORS.loss, sign: "−", label: "Niederlage" },
-  draw: { color: COLORS.draw, sign: "=", label: "Remis" },
+  win: { color: COLORS.win, sign: "+", label: tx("Sieg", "Win") },
+  loss: { color: COLORS.loss, sign: "−", label: tx("Niederlage", "Loss") },
+  draw: { color: COLORS.draw, sign: "=", label: tx("Remis", "Draw") },
 };
 
 /** Bilanz der letzten 20 Partien + die letzten 10 Ergebnisse als Punkte. */
@@ -25,9 +26,14 @@ export default function FormCard({ games }: { games: GameSummary[] }) {
         alignItems="baseline"
         mb={1}
       >
-        <Typography fontWeight={700}>Letzte {total} Partien</Typography>
+        <Typography fontWeight={700}>
+          {tx(`Letzte ${total} Partien`, `Last ${total} games`)}
+        </Typography>
         <Typography variant="body2" color="text.secondary">
-          {Math.round((f.wins / total) * 100)} % gewonnen
+          {tx(
+            `${Math.round((f.wins / total) * 100)} % gewonnen`,
+            `${Math.round((f.wins / total) * 100)}% won`
+          )}
         </Typography>
       </Box>
 
@@ -46,11 +52,16 @@ export default function FormCard({ games }: { games: GameSummary[] }) {
 
       <Box display="flex" justifyContent="space-between" alignItems="center">
         <Typography variant="body2">
-          <b style={{ color: COLORS.win }}>{f.wins}</b> Siege ·{" "}
-          <b style={{ color: COLORS.draw }}>{f.draws}</b> Remis ·{" "}
-          <b style={{ color: COLORS.loss }}>{f.losses}</b> Niederl.
+          <b style={{ color: COLORS.win }}>{f.wins}</b> {tx("Siege", "wins")} ·{" "}
+          <b style={{ color: COLORS.draw }}>{f.draws}</b> {tx("Remis", "draws")}{" "}
+          · <b style={{ color: COLORS.loss }}>{f.losses}</b>{" "}
+          {tx("Niederl.", "losses")}
         </Typography>
-        <Box display="flex" gap={0.5} aria-label="Letzte Ergebnisse">
+        <Box
+          display="flex"
+          gap={0.5}
+          aria-label={tx("Letzte Ergebnisse", "Recent results")}
+        >
           {f.last.map((o, i) => (
             <Box
               key={i}

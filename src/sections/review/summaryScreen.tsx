@@ -9,6 +9,7 @@ import { useEffect, useState } from "react";
 import EvalGraph from "./evalGraph";
 import SummaryExtras from "./summaryExtras";
 import { OpenGamePayload } from "@/lib/analysisStore";
+import { tx } from "@/lib/i18n";
 
 const ROWS: C[] = [
   C.Brilliant,
@@ -24,9 +25,9 @@ const ROWS: C[] = [
 ];
 
 const PHASES: { key: keyof PhaseAccuracy; label: string }[] = [
-  { key: "opening", label: "Eröffnung" },
-  { key: "middlegame", label: "Mittelspiel" },
-  { key: "endgame", label: "Endspiel" },
+  { key: "opening", label: tx("Eröffnung", "Opening") },
+  { key: "middlegame", label: tx("Mittelspiel", "Middlegame") },
+  { key: "endgame", label: tx("Endspiel", "Endgame") },
 ];
 
 /** Note für eine Phasen-Genauigkeit, dargestellt mit einem Bewertungs-Icon. */
@@ -272,7 +273,7 @@ export default function SummaryScreen({
             fontWeight={700}
             fontSize={14}
           >
-            Genauigkeit
+            {tx("Genauigkeit", "Accuracy")}
           </Typography>
           <Box flex={1} display="flex" justifyContent="center">
             <AccuracyBox value={black.accuracy} light={false} />
@@ -354,7 +355,7 @@ export default function SummaryScreen({
               fontSize={14}
               textAlign="center"
             >
-              Partie-Rating
+              {tx("Partie-Rating", "Game Rating")}
             </Typography>
             <Typography
               flex={1}
@@ -450,7 +451,7 @@ export default function SummaryScreen({
             borderRadius: 2.5,
           }}
         >
-          Analyse starten
+          {tx("Analyse starten", "Start review")}
         </Button>
       </Box>
     </Box>

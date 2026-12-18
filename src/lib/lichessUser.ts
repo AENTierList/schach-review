@@ -10,6 +10,7 @@ import {
   Outcome,
   TimeClass,
 } from "@/lib/chesscom/games";
+import { tx } from "@/lib/i18n";
 
 const BASE = "https://lichess.org/api";
 
@@ -177,11 +178,20 @@ export const lichessErrorText = (error: unknown): string => {
   const code = error instanceof LichessUserError ? error.code : "network";
   switch (code) {
     case "not_found":
-      return "Diesen Lichess-Account gibt es nicht.";
+      return tx(
+        "Diesen Lichess-Account gibt es nicht.",
+        "This Lichess account doesn't exist."
+      );
     case "rate_limited":
-      return "Lichess bremst gerade Anfragen. Bitte gleich nochmal versuchen.";
+      return tx(
+        "Lichess bremst gerade Anfragen. Bitte gleich nochmal versuchen.",
+        "Lichess is limiting requests right now. Please try again in a moment."
+      );
     default:
-      return "Lichess ist gerade nicht erreichbar. Prüfe deine Verbindung.";
+      return tx(
+        "Lichess ist gerade nicht erreichbar. Prüfe deine Verbindung.",
+        "Lichess can't be reached right now. Check your connection."
+      );
   }
 };
 
@@ -195,15 +205,15 @@ const SPEED_TO_CLASS: Record<string, TimeClass> = {
 };
 
 const REASON_TEXT: Record<string, string> = {
-  mate: "Schachmatt",
-  resign: "Aufgabe",
-  outoftime: "Zeit",
-  timeout: "Abbruch",
-  draw: "Remis",
-  stalemate: "Patt",
-  cheat: "Regelverstoß",
-  noStart: "Nicht begonnen",
-  unknownFinish: "Unbekannt",
+  mate: tx("Schachmatt", "Checkmate"),
+  resign: tx("Aufgabe", "Resignation"),
+  outoftime: tx("Zeit", "Timeout"),
+  timeout: tx("Abbruch", "Abandoned"),
+  draw: tx("Remis", "Draw"),
+  stalemate: tx("Patt", "Stalemate"),
+  cheat: tx("Regelverstoß", "Cheat detected"),
+  noStart: tx("Nicht begonnen", "Not started"),
+  unknownFinish: tx("Unbekannt", "Unknown"),
 };
 
 const countMoves = (pgn: string): number => {
@@ -225,8 +235,10 @@ export const lichessToGameSummary = (
   if (["aborted", "created", "started", "noStart"].includes(raw.status))
     return null;
   const name = username.toLowerCase();
-  const whiteName = raw.players.white.user?.name ?? "Lichess KI";
-  const blackName = raw.players.black.user?.name ?? "Lichess KI";
+  const whiteName =
+    raw.players.white.user?.name ?? tx("Lichess KI", "Lichess AI");
+  const blackName =
+    raw.players.black.user?.name ?? tx("Lichess KI", "Lichess AI");
   const isWhite = raw.players.white.user?.id === name;
   if (!isWhite && raw.players.black.user?.id !== name) return null;
   const myColor = isWhite ? "white" : "black";

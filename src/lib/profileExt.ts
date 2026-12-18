@@ -2,6 +2,7 @@
 import { AnalyzedGame } from "./profileStats";
 import { GameSummary, TimeClass, userRating } from "./chesscom/games";
 import { Motif, MOTIFS } from "./review/motifs";
+import { tx } from "@/lib/i18n";
 
 const mean = (xs: number[]) =>
   xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
@@ -73,9 +74,9 @@ export const phaseStats = (games: AnalyzedGame[]) => {
 };
 
 export const PHASE_NAME: Record<string, string> = {
-  opening: "Eröffnung",
-  middlegame: "Mittelspiel",
-  endgame: "Endspiel",
+  opening: tx("Eröffnung", "Opening"),
+  middlegame: tx("Mittelspiel", "Middlegame"),
+  endgame: tx("Endspiel", "Endgame"),
 };
 
 export const motifStats = (games: AnalyzedGame[]) => {

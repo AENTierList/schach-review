@@ -2,6 +2,7 @@
 import { Chess } from "chess.js";
 import { OpenGamePayload } from "./analysisStore";
 import { parseTimeControl } from "./review/clock";
+import { tx } from "@/lib/i18n";
 
 export const pgnId = (pgn: string) => {
   let h1 = 0x811c9dc5;
@@ -41,12 +42,15 @@ export const parsePgn = (text: string): ParsedPgn => {
   // Mehrere Partien: nur die erste nehmen
   const first = text.trim().split(/\n\s*\n(?=\[Event )/)[0];
   c.loadPgn(first);
-  if (!c.history().length) throw new Error("Die PGN enthält keine Züge.");
+  if (!c.history().length)
+    throw new Error(
+      tx("Die PGN enthält keine Züge.", "The PGN contains no moves.")
+    );
   const h = c.getHeaders();
   return {
     pgn: first,
-    white: h.White || "Weiß",
-    black: h.Black || "Schwarz",
+    white: h.White || tx("Weiß", "White"),
+    black: h.Black || tx("Schwarz", "Black"),
     result: h.Result || "*",
     moves: c.history().length,
     headers: h,

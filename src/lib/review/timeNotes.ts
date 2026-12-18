@@ -7,6 +7,7 @@ import { Color } from "chess.js";
 import { ClockData, formatSeconds, median } from "./clock";
 import { pick } from "./chessText";
 import { PlayerTime, ReviewMove } from "./types";
+import { tx } from "@/lib/i18n";
 
 const BAD = new Set([C.Blunder, C.Mistake, C.Miss]);
 const GREAT = new Set([C.Brilliant, C.Great]);
@@ -61,8 +62,14 @@ export const applyTimeNotes = (
       const lowClock = left < Math.max(10, base * 0.06);
       if (cls && BAD.has(cls) && lowClock && base >= 60) {
         m.timeNote = isUser
-          ? `Zeitnot: Nur noch ${formatSeconds(left)} auf der Uhr – da passiert so etwas schnell. Versuche, früher in der Partie Zeit zu sparen.`
-          : `${name} war in Zeitnot (noch ${formatSeconds(left)}) – das erklärt den Fehler.`;
+          ? tx(
+              `Zeitnot: Nur noch ${formatSeconds(left)} auf der Uhr – da passiert so etwas schnell. Versuche, früher in der Partie Zeit zu sparen.`,
+              `Time trouble: only ${formatSeconds(left)} left on the clock – that's when this happens. Try to save time earlier in the game.`
+            )
+          : tx(
+              `${name} war in Zeitnot (noch ${formatSeconds(left)}) – das erklärt den Fehler.`,
+              `${name} was in time trouble (${formatSeconds(left)} left) – that explains the mistake.`
+            );
         m.timeTag = "trouble";
         continue;
       }
@@ -71,11 +78,23 @@ export const applyTimeNotes = (
       if (cls && BAD.has(cls) && t <= Math.max(2, med * 0.35) && base >= 60) {
         m.timeNote = isUser
           ? pick(seed, [
-              `Nur ${formatSeconds(t)} für diesen Zug – ein zweiter Blick hätte ${m.bestSanDe ?? "den besseren Zug"} gefunden.`,
-              `Hier hast du nach ${formatSeconds(t)} gezogen, normal brauchst du ${formatSeconds(med)}. Bei kritischen Stellungen lohnt sich die Extra-Zeit.`,
-              `Zu schnell gezogen (${formatSeconds(t)}). Vor jedem Zug kurz prüfen: Was droht mein Gegner?`,
+              tx(
+                `Nur ${formatSeconds(t)} für diesen Zug – ein zweiter Blick hätte ${m.bestSanDe ?? "den besseren Zug"} gefunden.`,
+                `Only ${formatSeconds(t)} for this move – a second look would have found ${m.bestSanDe ?? "the better move"}.`
+              ),
+              tx(
+                `Hier hast du nach ${formatSeconds(t)} gezogen, normal brauchst du ${formatSeconds(med)}. Bei kritischen Stellungen lohnt sich die Extra-Zeit.`,
+                `You moved here after ${formatSeconds(t)}; you normally take ${formatSeconds(med)}. Critical positions are worth the extra time.`
+              ),
+              tx(
+                `Zu schnell gezogen (${formatSeconds(t)}). Vor jedem Zug kurz prüfen: Was droht mein Gegner?`,
+                `Moved too fast (${formatSeconds(t)}). Before every move, quickly check: what is my opponent threatening?`
+              ),
             ])
-          : `${name} hat hier schnell gezogen (${formatSeconds(t)}) – und das rächt sich.`;
+          : tx(
+              `${name} hat hier schnell gezogen (${formatSeconds(t)}) – und das rächt sich.`,
+              `${name} moved quickly here (${formatSeconds(t)}) – and pays for it.`
+            );
         m.timeTag = "rushed";
         continue;
       }
@@ -84,10 +103,19 @@ export const applyTimeNotes = (
       if (cls && GREAT.has(cls) && t >= Math.max(med * 2.5, med + 10, 12)) {
         m.timeNote = isUser
           ? pick(seed, [
-              `Du hast dir hier ${formatSeconds(t)} Zeit genommen – deutlich länger als sonst (${formatSeconds(med)}) – und genau das hat sich ausgezahlt.`,
-              `${formatSeconds(t)} Bedenkzeit, die sich gelohnt hat: So findet man solche Züge.`,
+              tx(
+                `Du hast dir hier ${formatSeconds(t)} Zeit genommen – deutlich länger als sonst (${formatSeconds(med)}) – und genau das hat sich ausgezahlt.`,
+                `You took ${formatSeconds(t)} here – much longer than usual (${formatSeconds(med)}) – and it paid off.`
+              ),
+              tx(
+                `${formatSeconds(t)} Bedenkzeit, die sich gelohnt hat: So findet man solche Züge.`,
+                `${formatSeconds(t)} of thinking that paid off: that's how you find moves like this.`
+              ),
             ])
-          : `${name} hat hier ${formatSeconds(t)} nachgedacht – die Zeit war gut investiert.`;
+          : tx(
+              `${name} hat hier ${formatSeconds(t)} nachgedacht – die Zeit war gut investiert.`,
+              `${name} thought for ${formatSeconds(t)} here – time well spent.`
+            );
         m.timeTag = "invested";
         continue;
       }
@@ -98,10 +126,19 @@ export const applyTimeNotes = (
         const seen = family && ctx.openingCount ? ctx.openingCount(family) : 0;
         m.timeNote =
           isUser && seen >= 3
-            ? `Für einen Theoriezug hast du lange überlegt (${formatSeconds(t)}) – dabei hast du ${family} schon ${seen}-mal gespielt. Diese Züge kannst du schneller spielen und die Zeit für später sparen.`
+            ? tx(
+                `Für einen Theoriezug hast du lange überlegt (${formatSeconds(t)}) – dabei hast du ${family} schon ${seen}-mal gespielt. Diese Züge kannst du schneller spielen und die Zeit für später sparen.`,
+                `You thought long about a theory move (${formatSeconds(t)}) – and you have already played the ${family} ${seen} times. You can play these moves faster and save the time for later.`
+              )
             : isUser
-              ? `${formatSeconds(t)} für einen bekannten Eröffnungszug – lerne die ersten Züge deiner Eröffnung, dann bleibt mehr Zeit fürs Mittelspiel.`
-              : `${name} hat für diesen Buchzug ungewöhnlich lange gebraucht (${formatSeconds(t)}).`;
+              ? tx(
+                  `${formatSeconds(t)} für einen bekannten Eröffnungszug – lerne die ersten Züge deiner Eröffnung, dann bleibt mehr Zeit fürs Mittelspiel.`,
+                  `${formatSeconds(t)} for a known opening move – learn the first moves of your opening and you'll have more time for the middlegame.`
+                )
+              : tx(
+                  `${name} hat für diesen Buchzug ungewöhnlich lange gebraucht (${formatSeconds(t)}).`,
+                  `${name} took unusually long for this book move (${formatSeconds(t)}).`
+                );
         m.timeTag = "slowBook";
       }
     }

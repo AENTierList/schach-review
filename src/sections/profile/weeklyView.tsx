@@ -5,13 +5,14 @@ import { COLORS } from "@/sections/appShell/theme";
 import { TIME_CLASSES } from "@/sections/home/ratingCards";
 import { Box, ButtonBase, Typography } from "@mui/material";
 import { useRouter } from "next/router";
+import { decSep, locale, pctUnit, tx } from "@/lib/i18n";
 
 const pct = (v: number | null) =>
-  v === null ? "–" : `${v.toFixed(1).replace(".", ",")} %`;
+  v === null ? "–" : `${v.toFixed(1).replace(".", decSep())}${pctUnit()}`;
 
 export const weekLabel = (r: WeeklyReport) => {
   const f = (ms: number) =>
-    new Date(ms).toLocaleDateString("de-DE", {
+    new Date(ms).toLocaleDateString(locale(), {
       day: "numeric",
       month: "short",
     });
@@ -27,13 +28,13 @@ export default function WeeklyView({ report }: { report: WeeklyReport }) {
       : null;
 
   const tiles: { label: string; value: string; color?: string }[] = [
-    { label: "Partien", value: String(r.games) },
+    { label: tx("Partien", "Games"), value: String(r.games) },
     {
-      label: "S / R / N",
+      label: tx("S / R / N", "W / D / L"),
       value: `${r.win} / ${r.draw} / ${r.loss}`,
     },
     {
-      label: "Ø Genauigkeit",
+      label: tx("Ø Genauigkeit", "Avg. accuracy"),
       value: pct(r.avgAccuracy),
       color:
         accDelta === null
@@ -42,7 +43,11 @@ export default function WeeklyView({ report }: { report: WeeklyReport }) {
             ? COLORS.win
             : COLORS.loss,
     },
-    { label: "Brillant", value: String(r.brilliants), color: "#1baca6" },
+    {
+      label: tx("Brillant", "Brilliant"),
+      value: String(r.brilliants),
+      color: "#1baca6",
+    },
   ];
 
   return (
@@ -94,24 +99,38 @@ export default function WeeklyView({ report }: { report: WeeklyReport }) {
       <Box mt={1} display="flex" flexDirection="column" gap={0.5}>
         {accDelta !== null && (
           <Typography fontSize={13} color="text.secondary">
-            {accDelta >= 0 ? "📈" : "📉"} Genauigkeit {accDelta >= 0 ? "+" : ""}
-            {accDelta.toFixed(1).replace(".", ",")} Punkte gegenüber der
-            Vorwoche
+            {accDelta >= 0 ? "📈" : "📉"}{" "}
+            {tx(
+              `Genauigkeit ${accDelta >= 0 ? "+" : ""}${accDelta.toFixed(1).replace(".", decSep())} Punkte gegenüber der Vorwoche`,
+              `Accuracy ${accDelta >= 0 ? "+" : ""}${accDelta.toFixed(1)} points compared with the previous week`
+            )}
           </Typography>
         )}
         {r.weakness && (
           <Typography fontSize={13} color="text.secondary">
-            🎯 Häufigster Fehler: übersehene {MOTIF_PLURAL[r.weakness]}
+            🎯{" "}
+            {tx(
+              `Häufigster Fehler: übersehene ${MOTIF_PLURAL[r.weakness]}`,
+              `Most common mistake: missed ${MOTIF_PLURAL[r.weakness]}`
+            )}
           </Typography>
         )}
         {r.rushedErrors > 0 && (
           <Typography fontSize={13} color="text.secondary">
-            ⏱️ {r.rushedErrors} Fehler nach zu schnellem Ziehen
+            ⏱️{" "}
+            {tx(
+              `${r.rushedErrors} Fehler nach zu schnellem Ziehen`,
+              `${r.rushedErrors} mistake${r.rushedErrors === 1 ? "" : "s"} after moving too fast`
+            )}
           </Typography>
         )}
         {r.blunders > 0 && (
           <Typography fontSize={13} color="text.secondary">
-            ⚠️ {r.blunders} Patzer in {r.analyzed} analysierten Partien
+            ⚠️{" "}
+            {tx(
+              `${r.blunders} Patzer in ${r.analyzed} analysierten Partien`,
+              `${r.blunders} blunder${r.blunders === 1 ? "" : "s"} in ${r.analyzed} analysed games`
+            )}
           </Typography>
         )}
       </Box>
@@ -135,10 +154,13 @@ export default function WeeklyView({ report }: { report: WeeklyReport }) {
           <Typography fontSize={18}>🏆</Typography>
           <Box flex={1} minWidth={0}>
             <Typography fontSize={13} fontWeight={800} noWrap>
-              Beste Partie: {pct(r.best.accuracy)} gegen {r.best.opponent}
+              {tx(
+                `Beste Partie: ${pct(r.best.accuracy)} gegen ${r.best.opponent}`,
+                `Best game: ${pct(r.best.accuracy)} vs. ${r.best.opponent}`
+              )}
             </Typography>
             <Typography fontSize={11.5} color="text.secondary">
-              Antippen für die Review
+              {tx("Antippen für die Review", "Tap for the review")}
             </Typography>
           </Box>
         </ButtonBase>

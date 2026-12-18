@@ -7,13 +7,16 @@ import GameSettingsButton from "@/sections/play/gameSettings/gameSettingsButton"
 import { isGameInProgressAtom } from "@/sections/play/states";
 import { Grid2 as Grid } from "@mui/material";
 import { useAtomValue } from "jotai";
+import { tx } from "@/lib/i18n";
 
 export default function Play() {
   const isGameInProgress = useAtomValue(isGameInProgressAtom);
 
   return (
     <Grid container gap={4} justifyContent="space-evenly" alignItems="start">
-      <PageTitle title={`${APP_NAME} – Gegen Stockfish spielen`} />
+      <PageTitle
+        title={`${APP_NAME} – ${tx("Gegen Stockfish spielen", "Play vs Stockfish")}`}
+      />
 
       <Board />
 

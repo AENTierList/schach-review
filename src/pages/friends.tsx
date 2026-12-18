@@ -21,9 +21,10 @@ import {
 } from "@mui/material";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
+import { decSep, pctUnit, tx } from "@/lib/i18n";
 
 const pct = (v: number | null | undefined) =>
-  v == null ? "–" : `${v.toFixed(1).replace(".", ",")} %`;
+  v == null ? "–" : `${v.toFixed(1).replace(".", decSep())}${pctUnit()}`;
 
 const Section = ({
   title,
@@ -63,14 +64,21 @@ const FriendStats = ({ friend }: { friend: Friend }) => {
   if (theirs.isLoading) return <CircularProgress size={20} sx={{ m: 1 }} />;
   if (theirs.error)
     return (
-      <Typography color="text.secondary">Statistik nicht verfügbar.</Typography>
+      <Typography color="text.secondary">
+        {tx("Statistik nicht verfügbar.", "Stats not available.")}
+      </Typography>
     );
   const a = aggregateProfile(theirs.data ?? []);
   const b = aggregateProfile(mine.data ?? []);
   const rows: [string, string, string, boolean | null][] = [
-    ["Analysierte Partien", String(b.count), String(a.count), null],
     [
-      "Ø Genauigkeit",
+      tx("Analysierte Partien", "Analysed games"),
+      String(b.count),
+      String(a.count),
+      null,
+    ],
+    [
+      tx("Ø Genauigkeit", "Avg. accuracy"),
       pct(b.avgAccuracy),
       pct(a.avgAccuracy),
       b.avgAccuracy != null && a.avgAccuracy != null
@@ -78,27 +86,31 @@ const FriendStats = ({ friend }: { friend: Friend }) => {
         : null,
     ],
     [
-      "Beste Partie",
+      tx("Beste Partie", "Best game"),
       pct(b.best?.accuracy),
       pct(a.best?.accuracy),
       b.best && a.best ? b.best.accuracy >= a.best.accuracy : null,
     ],
     [
-      "Brillante Züge",
+      tx("Brillante Züge", "Brilliant moves"),
       String(b.totals.brilliant),
       String(a.totals.brilliant),
       b.totals.brilliant >= a.totals.brilliant,
     ],
     [
-      "Patzer pro Partie",
-      b.count ? (b.totals.blunder / b.count).toFixed(2) : "–",
-      a.count ? (a.totals.blunder / a.count).toFixed(2) : "–",
+      tx("Patzer pro Partie", "Blunders per game"),
+      b.count
+        ? (b.totals.blunder / b.count).toFixed(2).replace(".", decSep())
+        : "–",
+      a.count
+        ? (a.totals.blunder / a.count).toFixed(2).replace(".", decSep())
+        : "–",
       b.count && a.count
         ? b.totals.blunder / b.count <= a.totals.blunder / a.count
         : null,
     ],
     [
-      "Ø Partie-Rating",
+      tx("Ø Partie-Rating", "Avg. game rating"),
       b.avgEstimatedElo ? String(Math.round(b.avgEstimatedElo)) : "–",
       a.avgEstimatedElo ? String(Math.round(a.avgEstimatedElo)) : "–",
       null,
@@ -109,7 +121,7 @@ const FriendStats = ({ friend }: { friend: Friend }) => {
       <Box display="flex" fontSize={12} color="text.secondary" mb={0.5}>
         <Box flex={1} />
         <Box width={78} textAlign="center" fontWeight={800}>
-          Du
+          {tx("Du", "You")}
         </Box>
         <Box width={78} textAlign="center" fontWeight={800}>
           {friend.username}
@@ -199,8 +211,8 @@ export default function FriendsPage() {
         ok: true,
         text:
           r.status === "accepted"
-            ? "Ihr seid jetzt befreundet!"
-            : "Anfrage gesendet.",
+            ? tx("Ihr seid jetzt befreundet!", "You are now friends!")
+            : tx("Anfrage gesendet.", "Request sent."),
       });
       setName("");
       refresh();
@@ -219,10 +231,13 @@ export default function FriendsPage() {
   const data = friends.data;
   return (
     <Box px={2} pt={2} pb={4}>
-      <PageTitle title={`${APP_NAME} – Freunde`} />
-      <Typography variant="h5">Freunde</Typography>
+      <PageTitle title={`${APP_NAME} – ${tx("Freunde", "Friends")}`} />
+      <Typography variant="h5">{tx("Freunde", "Friends")}</Typography>
       <Typography color="text.secondary" fontSize={14} mt={0.5}>
-        Vergleicht eure Statistik und seht die brillanten Züge eurer Freunde.
+        {tx(
+          "Vergleicht eure Statistik und seht die brillanten Züge eurer Freunde.",
+          "Compare your stats and see your friends' brilliant moves."
+        )}
       </Typography>
 
       <Box
@@ -237,7 +252,7 @@ export default function FriendsPage() {
       >
         <TextField
           size="small"
-          label="ChessCheck-Benutzername"
+          label={tx("ChessCheck-Benutzername", "ChessCheck username")}
           value={name}
           onChange={(e) => setName(e.target.value)}
           inputProps={{
@@ -252,7 +267,11 @@ export default function FriendsPage() {
           disabled={!name.trim() || add.isPending}
           sx={{ flexShrink: 0 }}
         >
-          {add.isPending ? <CircularProgress size={20} /> : "Hinzufügen"}
+          {add.isPending ? (
+            <CircularProgress size={20} />
+          ) : (
+            tx("Hinzufügen", "Add")
+          )}
         </Button>
       </Box>
       {msg && (
@@ -272,7 +291,10 @@ export default function FriendsPage() {
       )}
 
       {!!data?.incoming.length && (
-        <Section title="Anfragen an dich" icon="mdi:account-clock">
+        <Section
+          title={tx("Anfragen an dich", "Requests to you")}
+          icon="mdi:account-clock"
+        >
           {data.incoming.map((f) => (
             <Box key={f.id} display="flex" alignItems="center" gap={1} py={0.5}>
               <Avatar sx={{ width: 34, height: 34 }}>
@@ -286,10 +308,13 @@ export default function FriendsPage() {
                 variant="contained"
                 onClick={() => accept.mutate(f.id)}
               >
-                Annehmen
+                {tx("Annehmen", "Accept")}
               </Button>
               <IconButton
-                aria-label={`Anfrage von ${f.username} ablehnen`}
+                aria-label={tx(
+                  `Anfrage von ${f.username} ablehnen`,
+                  `Decline request from ${f.username}`
+                )}
                 onClick={() => remove.mutate(f.id)}
               >
                 <Icon icon="mdi:close" />
@@ -301,13 +326,18 @@ export default function FriendsPage() {
 
       {data && (
         <Section
-          title={`Deine Freunde (${data.friends.length})`}
+          title={tx(
+            `Deine Freunde (${data.friends.length})`,
+            `Your friends (${data.friends.length})`
+          )}
           icon="mdi:account-group"
         >
           {data.friends.length === 0 && (
             <Typography color="text.secondary" fontSize={14}>
-              Noch keine Freunde. Gib oben den Benutzernamen ein, mit dem sich
-              dein Freund bei ChessCheck anmeldet.
+              {tx(
+                "Noch keine Freunde. Gib oben den Benutzernamen ein, mit dem sich dein Freund bei ChessCheck anmeldet.",
+                "No friends yet. Enter the username your friend uses to sign in to ChessCheck above."
+              )}
             </Typography>
           )}
           {data.friends.map((f) => (
@@ -353,14 +383,14 @@ export default function FriendsPage() {
                   sx={{ mt: 1, mb: 1 }}
                   onClick={() => remove.mutate(f.id)}
                 >
-                  Freund entfernen
+                  {tx("Freund entfernen", "Remove friend")}
                 </Button>
               </Collapse>
             </Box>
           ))}
           {!!data.outgoing.length && (
             <Typography mt={1} fontSize={12.5} color="text.secondary">
-              Wartet auf Bestätigung:{" "}
+              {tx("Wartet auf Bestätigung:", "Waiting for confirmation:")}{" "}
               {data.outgoing.map((f) => f.username).join(", ")}
             </Typography>
           )}
@@ -368,11 +398,17 @@ export default function FriendsPage() {
       )}
 
       {!!data?.friends.length && (
-        <Section title="Highlights deiner Freunde" icon="mdi:diamond-stone">
+        <Section
+          title={tx("Highlights deiner Freunde", "Your friends' highlights")}
+          icon="mdi:diamond-stone"
+        >
           {feed.isLoading && <CircularProgress size={20} />}
           {feed.data?.length === 0 && (
             <Typography color="text.secondary" fontSize={14}>
-              Noch keine brillanten Züge oder Top-Partien bei deinen Freunden.
+              {tx(
+                "Noch keine brillanten Züge oder Top-Partien bei deinen Freunden.",
+                "No brilliant moves or top games from your friends yet."
+              )}
             </Typography>
           )}
           {feed.data?.map((item) => {
@@ -403,17 +439,26 @@ export default function FriendsPage() {
                   <Typography fontSize={14} lineHeight={1.3}>
                     <b>{item.username}</b>{" "}
                     {bril
-                      ? `spielte ${bril === 1 ? "einen brillanten Zug" : `${bril} brillante Züge`}${s.ext?.brilliants?.[0] ? ` (${toDisplaySan(s.ext.brilliants[0].san)})` : ""}`
-                      : `spielte mit ${pct(s.accuracy)} Genauigkeit`}{" "}
-                    gegen {s.opponent}
+                      ? tx(
+                          `spielte ${bril === 1 ? "einen brillanten Zug" : `${bril} brillante Züge`}`,
+                          `played ${bril === 1 ? "a brilliant move" : `${bril} brilliant moves`}`
+                        ) +
+                        (s.ext?.brilliants?.[0]
+                          ? ` (${toDisplaySan(s.ext.brilliants[0].san)})`
+                          : "")
+                      : tx(
+                          `spielte mit ${pct(s.accuracy)} Genauigkeit`,
+                          `played with ${pct(s.accuracy)} accuracy`
+                        )}{" "}
+                    {tx("gegen", "against")} {s.opponent}
                   </Typography>
                   <Typography fontSize={12} color="text.secondary">
                     {pct(s.accuracy)} ·{" "}
                     {s.outcome === "win"
-                      ? "Sieg"
+                      ? tx("Sieg", "Win")
                       : s.outcome === "loss"
-                        ? "Niederlage"
-                        : "Remis"}{" "}
+                        ? tx("Niederlage", "Loss")
+                        : tx("Remis", "Draw")}{" "}
                     · {relativeDate(s.endTime)}
                   </Typography>
                 </Box>

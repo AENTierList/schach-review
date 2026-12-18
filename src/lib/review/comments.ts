@@ -1,5 +1,5 @@
 /**
- * Regelbasierte deutsche Kommentare zu jedem Zug.
+ * Regelbasierte Kommentare zu jedem Zug (Deutsch oder Englisch, siehe lib/i18n).
  *
  * Grundlage sind nur Fakten, die wir sicher kennen: die Engine-Bewertung vor/nach dem
  * Zug, der beste Zug, die beste Antwort des Gegners und einfache Brettmerkmale
@@ -25,6 +25,7 @@ import {
 } from "./chessText";
 import { MoveComment, ReviewMove } from "./types";
 import { allowedText, missedText, playedText, Tactic } from "./tagger/explain";
+import { tx } from "@/lib/i18n";
 
 type BareMove = Omit<ReviewMove, "comment">;
 type Eval = { cp?: number; mate?: number };
@@ -44,34 +45,37 @@ export interface CommentContext {
 }
 
 const TITLE: Record<C, (san: string) => string> = {
-  [C.Brilliant]: (s) => `${s} ist brillant!!`,
-  [C.Great]: (s) => `${s} ist ein großartiger Zug!`,
-  [C.Best]: (s) => `${s} ist der beste Zug`,
-  [C.Excellent]: (s) => `${s} ist exzellent`,
-  [C.Good]: (s) => `${s} ist gut`,
-  [C.Book]: (s) => `${s} ist ein Buchzug`,
-  [C.Forced]: (s) => `${s} ist erzwungen`,
-  [C.Inaccuracy]: (s) => `${s} ist ungenau`,
-  [C.Mistake]: (s) => `${s} ist ein Fehler`,
-  [C.Miss]: (s) => `${s} verpasst eine Chance`,
-  [C.Blunder]: (s) => `${s} ist ein Patzer??`,
+  [C.Brilliant]: (s) => tx(`${s} ist brillant!!`, `${s} is brilliant!!`),
+  [C.Great]: (s) =>
+    tx(`${s} ist ein großartiger Zug!`, `${s} is a great move!`),
+  [C.Best]: (s) => tx(`${s} ist der beste Zug`, `${s} is best`),
+  [C.Excellent]: (s) => tx(`${s} ist exzellent`, `${s} is excellent`),
+  [C.Good]: (s) => tx(`${s} ist gut`, `${s} is good`),
+  [C.Book]: (s) => tx(`${s} ist ein Buchzug`, `${s} is a book move`),
+  [C.Forced]: (s) => tx(`${s} ist erzwungen`, `${s} is forced`),
+  [C.Inaccuracy]: (s) => tx(`${s} ist ungenau`, `${s} is an inaccuracy`),
+  [C.Mistake]: (s) => tx(`${s} ist ein Fehler`, `${s} is a mistake`),
+  [C.Miss]: (s) => tx(`${s} verpasst eine Chance`, `${s} is a miss`),
+  [C.Blunder]: (s) => tx(`${s} ist ein Patzer??`, `${s} is a blunder??`),
 };
 
 const BAD = new Set([C.Inaccuracy, C.Mistake, C.Blunder, C.Miss]);
 const PRONOUN_ACC: Record<PieceSymbol, string> = {
-  p: "ihn",
-  n: "ihn",
-  b: "ihn",
-  r: "ihn",
-  q: "sie",
-  k: "ihn",
+  p: tx("ihn", "it"),
+  n: tx("ihn", "it"),
+  b: tx("ihn", "it"),
+  r: tx("ihn", "it"),
+  q: tx("sie", "it"),
+  k: tx("ihn", "it"),
 };
 
 const cap = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s);
 const sentence = (s: string) => {
   const t = s.trim();
   if (!t) return "";
-  return /[.!?]$/.test(t) ? cap(t) : `${cap(t)}.`;
+  // Bauernzüge wie „d3“ am Satzanfang nicht großschreiben
+  const c = /^[a-h](?:[1-8]|x[a-h])/.test(t) ? t : cap(t);
+  return /[.!?]$/.test(c) ? c : `${c}.`;
 };
 
 /** Bewertung aus Sicht einer Farbe: >0 gut für diese Farbe */
@@ -115,26 +119,43 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
   const seed = move.ply * 7 + move.from.charCodeAt(0) + move.to.charCodeAt(1);
   const me = move.color;
   const isUser = ctx.userColor === me;
-  const stand = (adj: string) =>
-    isUser ? `du stehst ${adj}` : `${COLOR_NAME[me]} steht ${adj}`;
+  const stand: Stand = (de, en) =>
+    isUser
+      ? tx(`du stehst ${de}`, `you are ${en}`)
+      : tx(`${COLOR_NAME[me]} steht ${de}`, `${COLOR_NAME[me]} is ${en}`);
 
   if (move.isMate && ctx.userColor && ctx.userColor !== me) {
     return {
-      title: `${move.sanDe} – Schachmatt`,
+      title: tx(`${move.sanDe} – Schachmatt`, `${move.sanDe} – checkmate`),
       text: pick(seed, [
-        `Schachmatt. Diese Partie geht an ${ctx.names[me]}.`,
-        `Matt – diesmal hat ${ctx.names[me]} zugeschlagen. Die Review zeigt, wo es noch besser ging.`,
+        tx(
+          `Schachmatt. Diese Partie geht an ${ctx.names[me]}.`,
+          `Checkmate. This game goes to ${ctx.names[me]}.`
+        ),
+        tx(
+          `Matt – diesmal hat ${ctx.names[me]} zugeschlagen. Die Review zeigt, wo es noch besser ging.`,
+          `Mate – ${ctx.names[me]} struck this time. The review shows where you could have done better.`
+        ),
       ]),
     };
   }
 
   if (move.isMate) {
     return {
-      title: `${move.sanDe} – Schachmatt!`,
+      title: tx(`${move.sanDe} – Schachmatt!`, `${move.sanDe} – checkmate!`),
       text: pick(seed, [
-        "Schachmatt! Die Partie ist entschieden.",
-        "Matt! Ein sauberer Abschluss der Partie.",
-        "Das ist Schachmatt – Spiel, Satz und Sieg.",
+        tx(
+          "Schachmatt! Die Partie ist entschieden.",
+          "Checkmate! The game is over."
+        ),
+        tx(
+          "Matt! Ein sauberer Abschluss der Partie.",
+          "Mate! A clean finish to the game."
+        ),
+        tx(
+          "Das ist Schachmatt – Spiel, Satz und Sieg.",
+          "That's checkmate – game, set and match."
+        ),
       ]),
     };
   }
@@ -156,17 +177,28 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
       parts.push(
         move.opening
           ? pick(seed, [
-              `Ein bekannter Eröffnungszug – ${move.opening}`,
-              `Theorie: ${move.opening}`,
-              `Bekanntes Terrain – ${move.opening}`,
+              tx(
+                `Ein bekannter Eröffnungszug – ${move.opening}`,
+                `A well-known opening move – ${move.opening}`
+              ),
+              tx(`Theorie: ${move.opening}`, `Theory: ${move.opening}`),
+              tx(
+                `Bekanntes Terrain – ${move.opening}`,
+                `Familiar territory – ${move.opening}`
+              ),
             ])
-          : "Ein bekannter Eröffnungszug aus der Theorie"
+          : tx(
+              "Ein bekannter Eröffnungszug aus der Theorie",
+              "A well-known move from opening theory"
+            )
       );
       parts.push(does);
       break;
 
     case C.Forced:
-      parts.push("Es war der einzige legale Zug");
+      parts.push(
+        tx("Es war der einzige legale Zug", "It was the only legal move")
+      );
       parts.push(does);
       parts.push(outlook(evalMe, winAfterMe, stand, seed, "neutral"));
       break;
@@ -177,17 +209,29 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
         (a, b) => PIECE_VALUE[b.type] - PIECE_VALUE[a.type]
       )[0];
       const sac = !main
-        ? "Ein mutiges Opfer"
+        ? tx("Ein mutiges Opfer", "A bold sacrifice")
         : move.sacrifice?.movedPiece && main.square === move.to
           ? move.captured
-            ? `Für ${PIECE_ACC[main.type]} gibt es nur ${PIECE_ACC[move.captured]} – ein echtes Opfer`
-            : `${cap(PIECE_NOM[main.type])} wird auf ${main.square} geopfert`
-          : `${cap(PIECE_NOM[main.type])} auf ${main.square} bleibt absichtlich ungedeckt stehen – ein Opfer`;
+            ? tx(
+                `Für ${PIECE_ACC[main.type]} gibt es nur ${PIECE_ACC[move.captured]} – ein echtes Opfer`,
+                `${cap(PIECE_ACC[main.type])} goes for just ${PIECE_ACC[move.captured]} – a real sacrifice`
+              )
+            : tx(
+                `${cap(PIECE_NOM[main.type])} wird auf ${main.square} geopfert`,
+                `${cap(PIECE_NOM[main.type])} is sacrificed on ${main.square}`
+              )
+          : tx(
+              `${cap(PIECE_NOM[main.type])} auf ${main.square} bleibt absichtlich ungedeckt stehen – ein Opfer`,
+              `${cap(PIECE_NOM[main.type])} on ${main.square} is left hanging on purpose – a sacrifice`
+            );
       parts.push(
         pick(seed, [
-          "Was für ein Zug!",
-          "Mutig und stark!",
-          "Ein Opfer, das man erst einmal sehen muss!",
+          tx("Was für ein Zug!", "What a move!"),
+          tx("Mutig und stark!", "Bold and strong!"),
+          tx(
+            "Ein Opfer, das man erst einmal sehen muss!",
+            "A sacrifice that takes some finding!"
+          ),
         ])
       );
       parts.push(sac);
@@ -197,10 +241,19 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
         sacPieces.some((p) => p.square === reply.to)
       ) {
         const side = isUser
-          ? "deiner Seite"
-          : `der Seite von ${COLOR_NAME[me]}`;
+          ? tx("deiner Seite", "with you")
+          : tx(`der Seite von ${COLOR_NAME[me]}`, `with ${COLOR_NAME[me]}`);
+        const replySan = toDisplaySan(reply.san);
         parts.push(
-          `Nimmt der Gegner mit ${toDisplaySan(reply.san)} an, ${winAfterMe >= 90 ? "bricht seine Stellung zusammen" : `bleibt die Initiative auf ${side}`}`
+          winAfterMe >= 90
+            ? tx(
+                `Nimmt der Gegner mit ${replySan} an, bricht seine Stellung zusammen`,
+                `If the opponent accepts with ${replySan}, their position collapses`
+              )
+            : tx(
+                `Nimmt der Gegner mit ${replySan} an, bleibt die Initiative auf ${side}`,
+                `If the opponent accepts with ${replySan}, the initiative stays ${side}`
+              )
         );
       }
       parts.push(outlook(evalMe, winAfterMe, stand, seed, "strong"));
@@ -214,14 +267,29 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
       parts.push(
         turned
           ? pick(seed, [
-              "Dieser Zug dreht die Partie",
-              "Genau der richtige Moment – die Stellung kippt",
-              "Damit wendet sich das Blatt",
+              tx(
+                "Dieser Zug dreht die Partie",
+                "This move turns the game around"
+              ),
+              tx(
+                "Genau der richtige Moment – die Stellung kippt",
+                "Exactly the right moment – the position tips over"
+              ),
+              tx("Damit wendet sich das Blatt", "The tables have turned"),
             ])
           : pick(seed, [
-              "Der einzige wirklich starke Zug in dieser Stellung",
-              "Nur dieser Zug hält den Vorteil – alles andere wäre deutlich schwächer",
-              "Präzise gefunden: Die Alternativen waren klar schlechter",
+              tx(
+                "Der einzige wirklich starke Zug in dieser Stellung",
+                "The only really strong move in this position"
+              ),
+              tx(
+                "Nur dieser Zug hält den Vorteil – alles andere wäre deutlich schwächer",
+                "Only this move keeps the advantage – everything else is clearly weaker"
+              ),
+              tx(
+                "Präzise gefunden: Die Alternativen waren klar schlechter",
+                "Precisely found: the alternatives were clearly worse"
+              ),
             ])
       );
       parts.push(played ?? does);
@@ -237,27 +305,54 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
           does ||
           (cls === C.Best
             ? pick(seed, [
-                "Genau das, was die Engine auch gespielt hätte",
-                "Der stärkste Zug in dieser Stellung",
-                "Volltreffer – die beste Fortsetzung",
+                tx(
+                  "Genau das, was die Engine auch gespielt hätte",
+                  "Exactly what the engine would have played"
+                ),
+                tx(
+                  "Der stärkste Zug in dieser Stellung",
+                  "The strongest move in this position"
+                ),
+                tx(
+                  "Volltreffer – die beste Fortsetzung",
+                  "Spot on – the best continuation"
+                ),
               ])
             : cls === C.Excellent
               ? pick(seed, [
-                  "Ein sehr guter Zug, kaum schwächer als der beste",
-                  "Fast perfekt – die Stellung bleibt in Ordnung",
-                  "Solide gespielt",
+                  tx(
+                    "Ein sehr guter Zug, kaum schwächer als der beste",
+                    "A very good move, hardly weaker than the best"
+                  ),
+                  tx(
+                    "Fast perfekt – die Stellung bleibt in Ordnung",
+                    "Almost perfect – the position stays fine"
+                  ),
+                  tx("Solide gespielt", "Solidly played"),
                 ])
               : pick(seed, [
-                  "Ein brauchbarer Zug, auch wenn es etwas Besseres gab",
-                  "In Ordnung, aber nicht ganz das Optimum",
-                  "Spielbar – es gab allerdings eine stärkere Idee",
+                  tx(
+                    "Ein brauchbarer Zug, auch wenn es etwas Besseres gab",
+                    "A decent move, although there was something better"
+                  ),
+                  tx(
+                    "In Ordnung, aber nicht ganz das Optimum",
+                    "Fine, but not quite the best"
+                  ),
+                  tx(
+                    "Spielbar – es gab allerdings eine stärkere Idee",
+                    "Playable – but there was a stronger idea"
+                  ),
                 ]))
       );
       if (cls === C.Good && best)
         parts.push(
           ctx.tactics?.missed
-            ? `Noch besser: ${missedText(ctx.tactics.missed)}`
-            : `Noch besser war ${best.san}`
+            ? tx(
+                `Noch besser: ${missedText(ctx.tactics.missed)}`,
+                `Even better: ${missedText(ctx.tactics.missed)}`
+              )
+            : tx(`Noch besser war ${best.san}`, `${best.san} was even better`)
         );
       parts.push(outlook(evalMe, winAfterMe, stand, seed, "neutral"));
       break;
@@ -269,31 +364,53 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
         parts.push(
           winBeforeMe >= 60
             ? pick(seed, [
-                "Der Gegner hatte gerade gepatzt – diese Chance bleibt ungenutzt",
-                "Hier lag mehr in der Luft: Der Fehler des Gegners wird nicht bestraft",
-                "Eine gute Gelegenheit zieht vorbei",
+                tx(
+                  "Der Gegner hatte gerade gepatzt – diese Chance bleibt ungenutzt",
+                  "The opponent had just blundered – this chance goes unused"
+                ),
+                tx(
+                  "Hier lag mehr in der Luft: Der Fehler des Gegners wird nicht bestraft",
+                  "There was more here: the opponent's mistake goes unpunished"
+                ),
+                tx(
+                  "Eine gute Gelegenheit zieht vorbei",
+                  "A good opportunity slips by"
+                ),
               ])
-            : "Hier gab es eine deutlich stärkere Fortsetzung"
+            : tx(
+                "Hier gab es eine deutlich stärkere Fortsetzung",
+                "There was a much stronger continuation here"
+              )
         );
       } else if (cls === C.Inaccuracy) {
         parts.push(
           pick(seed, [
-            "Nicht ganz präzise",
-            "Eine kleine Ungenauigkeit – es ging besser",
-            "Etwas ungenau",
+            tx("Nicht ganz präzise", "Not quite precise"),
+            tx(
+              "Eine kleine Ungenauigkeit – es ging besser",
+              "A small inaccuracy – there was better"
+            ),
+            tx("Etwas ungenau", "Slightly inaccurate"),
           ])
         );
       } else if (cls === C.Mistake) {
         parts.push(
           pick(seed, [
-            "Das ist ein Fehler",
-            "Dieser Zug gibt Vorteil ab",
-            "Hier geht einiges verloren",
+            tx("Das ist ein Fehler", "That's a mistake"),
+            tx(
+              "Dieser Zug gibt Vorteil ab",
+              "This move gives away the advantage"
+            ),
+            tx("Hier geht einiges verloren", "A lot is lost here"),
           ])
         );
       } else {
         parts.push(
-          pick(seed, ["Autsch!", "Ein schwerer Patzer.", "Das tut weh!"])
+          pick(seed, [
+            tx("Autsch!", "Ouch!"),
+            tx("Ein schwerer Patzer.", "A serious blunder."),
+            tx("Das tut weh!", "That hurts!"),
+          ])
         );
       }
 
@@ -310,9 +427,15 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
       if (!consequence && winBeforeMe >= 60 && winAfterMe < 55 && swing >= 15) {
         parts.push(
           pick(seed, [
-            "Damit ist der Vorteil dahin",
-            "Der ganze Vorteil ist verspielt",
-            "Der Vorsprung schmilzt dahin",
+            tx(
+              "Damit ist der Vorteil dahin",
+              "With that, the advantage is gone"
+            ),
+            tx(
+              "Der ganze Vorteil ist verspielt",
+              "The whole advantage is thrown away"
+            ),
+            tx("Der Vorsprung schmilzt dahin", "The lead melts away"),
           ])
         );
       } else {
@@ -331,9 +454,14 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
     evalBeforeMe.mate !== undefined &&
     evalBeforeMe.mate > 0 &&
     (evalMe.mate === undefined || evalMe.mate <= 0) &&
-    !parts.some((p) => p.includes("Matt in") || p.includes("matt in"))
+    !parts.some((p) => /\b(matt|mate) in\b/i.test(p))
   ) {
-    parts.push(`Es gab sogar ein Matt in ${evalBeforeMe.mate}`);
+    parts.push(
+      tx(
+        `Es gab sogar ein Matt in ${evalBeforeMe.mate}`,
+        `There was even a mate in ${evalBeforeMe.mate}`
+      )
+    );
   }
 
   const text = parts.filter(Boolean).map(sentence).join(" ");
@@ -358,18 +486,37 @@ const describeMove = (
   if (move.isCastle) {
     return sentence(
       neutral
-        ? "Rochiert"
+        ? tx("Rochiert", "Castles")
         : pick(seed, [
-            "Die Rochade bringt den König in Sicherheit und aktiviert den Turm",
-            "Der König geht in Sicherheit, der Turm kommt ins Spiel",
-            "Rochiert – König sicher, Turm verbunden",
+            tx(
+              "Die Rochade bringt den König in Sicherheit und aktiviert den Turm",
+              "Castling brings the king to safety and activates the rook"
+            ),
+            tx(
+              "Der König geht in Sicherheit, der Turm kommt ins Spiel",
+              "The king gets to safety and the rook comes into play"
+            ),
+            tx(
+              "Rochiert – König sicher, Turm verbunden",
+              "Castles – king safe, rooks connected"
+            ),
           ])
     );
   }
 
   if (move.promotion) {
+    const extra = neutral
+      ? ""
+      : ` – ${pick(seed, [
+          tx("neue Power auf dem Brett", "new power on the board"),
+          tx("das verändert alles", "that changes everything"),
+          tx("eine frische Figur", "a fresh piece"),
+        ])}`;
     return sentence(
-      `Der Bauer wird ${move.promotion === "q" ? "zur" : "zum"} ${PIECE_NAME[move.promotion]}${neutral ? "" : ` – ${pick(seed, ["neue Power auf dem Brett", "das verändert alles", "eine frische Figur"])}`}`
+      tx(
+        `Der Bauer wird ${move.promotion === "q" ? "zur" : "zum"} ${PIECE_NAME[move.promotion]}${extra}`,
+        `The pawn promotes to a ${PIECE_NAME[move.promotion]}${extra}`
+      )
     );
   }
 
@@ -379,10 +526,16 @@ const describeMove = (
     if (recapture) {
       out.push(
         neutral
-          ? `Schlägt auf ${move.to} zurück`
+          ? tx(`Schlägt auf ${move.to} zurück`, `Recaptures on ${move.to}`)
           : pick(seed, [
-              "Schlägt zurück und stellt das Materialgleichgewicht wieder her",
-              `Der logische Rückschlag auf ${move.to}`,
+              tx(
+                "Schlägt zurück und stellt das Materialgleichgewicht wieder her",
+                "Recaptures and restores the material balance"
+              ),
+              tx(
+                `Der logische Rückschlag auf ${move.to}`,
+                `The logical recapture on ${move.to}`
+              ),
             ])
       );
     } else if (
@@ -391,10 +544,18 @@ const describeMove = (
       move.piece !== "k"
     ) {
       out.push(
-        `${cap(piece)} schlägt ${PIECE_ACC[move.captured]} – ein guter Tausch`
+        tx(
+          `${cap(piece)} schlägt ${PIECE_ACC[move.captured]} – ein guter Tausch`,
+          `${cap(piece)} takes ${PIECE_ACC[move.captured]} – a good trade`
+        )
       );
     } else {
-      out.push(`Schlägt ${PIECE_ACC[move.captured]} auf ${move.to}`);
+      out.push(
+        tx(
+          `Schlägt ${PIECE_ACC[move.captured]} auf ${move.to}`,
+          `Takes ${PIECE_ACC[move.captured]} on ${move.to}`
+        )
+      );
     }
   }
 
@@ -410,17 +571,32 @@ const describeMove = (
     const [a, b] = fork.targets.map((t) => PIECE_ACC[t.piece]);
     out.push(
       fork.check
-        ? `${move.captured ? "Dazu " : ""}Schach und gleichzeitig ein Angriff auf ${a} – eine Gabel`
-        : `${move.captured ? "Und jetzt " : ""}eine Gabel: ${piece} greift ${a} und ${b} gleichzeitig an`
+        ? tx(
+            `${move.captured ? "Dazu " : ""}Schach und gleichzeitig ein Angriff auf ${a} – eine Gabel`,
+            `${move.captured ? "Plus " : ""}check and an attack on ${a} at the same time – a fork`
+          )
+        : tx(
+            `${move.captured ? "Und jetzt " : ""}eine Gabel: ${piece} greift ${a} und ${b} gleichzeitig an`,
+            `${move.captured ? "And now " : ""}a fork: ${piece} attacks ${a} and ${b} at the same time`
+          )
     );
   } else if (move.isCheck && !move.captured) {
     out.push(
       neutral
-        ? "Gibt Schach"
+        ? tx("Gibt Schach", "Gives check")
         : pick(seed, [
-            "Gibt Schach und hält den Gegner beschäftigt",
-            "Schach! Der König muss reagieren",
-            "Ein Schachgebot setzt den König unter Druck",
+            tx(
+              "Gibt Schach und hält den Gegner beschäftigt",
+              "Gives check and keeps the opponent busy"
+            ),
+            tx(
+              "Schach! Der König muss reagieren",
+              "Check! The king has to respond"
+            ),
+            tx(
+              "Ein Schachgebot setzt den König unter Druck",
+              "A check puts the king under pressure"
+            ),
           ])
     );
   }
@@ -430,10 +606,16 @@ const describeMove = (
     out.push(
       move.piece === "k"
         ? pick(seed, [
-            "Der König weicht dem Schach aus",
-            "Bringt den König aus dem Schach",
+            tx(
+              "Der König weicht dem Schach aus",
+              "The king steps out of check"
+            ),
+            tx("Bringt den König aus dem Schach", "Gets the king out of check"),
           ])
-        : `${cap(PIECE_NOM[move.piece])} stellt sich dazwischen und deckt das Schach`
+        : tx(
+            `${cap(PIECE_NOM[move.piece])} stellt sich dazwischen und deckt das Schach`,
+            `${cap(PIECE_NOM[move.piece])} steps in between and blocks the check`
+          )
     );
   }
 
@@ -448,11 +630,23 @@ const describeMove = (
     ) {
       out.push(
         neutral
-          ? `Entwickelt ${PIECE_ACC[move.piece]}`
+          ? tx(
+              `Entwickelt ${PIECE_ACC[move.piece]}`,
+              `Develops ${PIECE_ACC[move.piece]}`
+            )
           : pick(seed, [
-              `Entwickelt ${PIECE_ACC[move.piece]} und bringt eine weitere Figur ins Spiel`,
-              `${piece} kommt ins Spiel – gute Entwicklung`,
-              `Die Entwicklung geht weiter: ${piece} verlässt die Grundreihe`,
+              tx(
+                `Entwickelt ${PIECE_ACC[move.piece]} und bringt eine weitere Figur ins Spiel`,
+                `Develops ${PIECE_ACC[move.piece]} and brings another piece into play`
+              ),
+              tx(
+                `${piece} kommt ins Spiel – gute Entwicklung`,
+                `${piece} comes into play – good development`
+              ),
+              tx(
+                `Die Entwicklung geht weiter: ${piece} verlässt die Grundreihe`,
+                `Development continues: ${piece} leaves the back rank`
+              ),
             ])
       );
     } else if (
@@ -462,18 +656,26 @@ const describeMove = (
     ) {
       out.push(
         neutral
-          ? "Zieht den Bauern ins Zentrum"
+          ? tx("Zieht den Bauern ins Zentrum", "Pushes the pawn to the centre")
           : pick(seed, [
-              "Besetzt das Zentrum",
-              "Kämpft um das Zentrum",
-              "Ein Bauernzug ins Zentrum – Raum gewinnen",
+              tx("Besetzt das Zentrum", "Occupies the centre"),
+              tx("Kämpft um das Zentrum", "Fights for the centre"),
+              tx(
+                "Ein Bauernzug ins Zentrum – Raum gewinnen",
+                "A pawn move to the centre – gaining space"
+              ),
             ])
       );
     } else if (
       move.piece === "p" &&
       move.to[1] === (move.color === "w" ? "7" : "2")
     ) {
-      out.push("Der Bauer steht kurz vor der Umwandlung");
+      out.push(
+        tx(
+          "Der Bauer steht kurz vor der Umwandlung",
+          "The pawn is about to promote"
+        )
+      );
     } else {
       const big = worthyTargets(
         attackedTargets(move.fenAfter, move.to, move.color),
@@ -482,13 +684,23 @@ const describeMove = (
         .filter((t) => PIECE_VALUE[t.piece] >= 3)
         .sort((a, b) => PIECE_VALUE[b.piece] - PIECE_VALUE[a.piece])[0];
       if (big && !isHanging(move.fenAfter, move.to, move.color))
-        out.push(`Greift ${PIECE_ACC[big.piece]} an`);
+        out.push(
+          tx(
+            `Greift ${PIECE_ACC[big.piece]} an`,
+            `Attacks ${PIECE_ACC[big.piece]}`
+          )
+        );
       else if (
         move.piece === "k" &&
         !neutral &&
         nonPawnMaterial(move.fenBefore) <= 13
       )
-        out.push("Der König wird im Endspiel aktiv");
+        out.push(
+          tx(
+            "Der König wird im Endspiel aktiv",
+            "The king becomes active in the endgame"
+          )
+        );
     }
   }
 
@@ -506,7 +718,13 @@ const describeBest = (
   const before = forSide(ctx.evalBefore, move.color);
 
   if (before.mate !== undefined && before.mate > 0) {
-    return { san, text: `Mit ${san} gab es Matt in ${before.mate}` };
+    return {
+      san,
+      text: tx(
+        `Mit ${san} gab es Matt in ${before.mate}`,
+        `${san} was mate in ${before.mate}`
+      ),
+    };
   }
   if (bestMove?.captured) {
     const capturerHangs = isHanging(
@@ -520,10 +738,19 @@ const describeBest = (
     return {
       san,
       text: !capturerHangs
-        ? `Besser war ${san} – das hätte ${PIECE_ACC[bestMove.captured]} gewonnen`
+        ? tx(
+            `Besser war ${san} – das hätte ${PIECE_ACC[bestMove.captured]} gewonnen`,
+            `${san} was better – it would have won ${PIECE_ACC[bestMove.captured]}`
+          )
         : gain >= 2
-          ? `Besser war ${san} mit Materialgewinn`
-          : `Besser war ${san}, das Schlagen auf ${bestMove.to}`,
+          ? tx(
+              `Besser war ${san} mit Materialgewinn`,
+              `${san} was better, winning material`
+            )
+          : tx(
+              `Besser war ${san}, das Schlagen auf ${bestMove.to}`,
+              `${san} was better, the capture on ${bestMove.to}`
+            ),
     };
   }
   if (bestMove) {
@@ -537,17 +764,26 @@ const describeBest = (
     if (fork)
       return {
         san,
-        text: `Besser war ${san} mit einer Gabel gegen ${PIECE_ACC[fork.targets[0].piece]}`,
+        text: tx(
+          `Besser war ${san} mit einer Gabel gegen ${PIECE_ACC[fork.targets[0].piece]}`,
+          `${san} was better, forking ${PIECE_ACC[fork.targets[0].piece]}`
+        ),
       };
     if (bestMove.san.includes("+"))
-      return { san, text: `Stärker war ${san} mit Schach` };
+      return {
+        san,
+        text: tx(
+          `Stärker war ${san} mit Schach`,
+          `${san} with check was stronger`
+        ),
+      };
   }
   return {
     san,
     text: pick(move.ply, [
-      `Besser war ${san}`,
-      `Stärker war ${san}`,
-      `Die Engine empfiehlt ${san}`,
+      tx(`Besser war ${san}`, `${san} was better`),
+      tx(`Stärker war ${san}`, `${san} was stronger`),
+      tx(`Die Engine empfiehlt ${san}`, `The engine recommends ${san}`),
     ]),
   };
 };
@@ -565,12 +801,24 @@ const describeConsequence = (
 
   if (evalMe.mate !== undefined && evalMe.mate < 0) {
     const n = -evalMe.mate;
+    const withReply = reply ? toDisplaySan(reply.san) : "";
     return n === 1
-      ? `Jetzt droht sofort Matt${reply ? ` mit ${toDisplaySan(reply.san)}` : ""}`
-      : `Das erlaubt ${them} ein Matt in ${n}`;
+      ? tx(
+          `Jetzt droht sofort Matt${withReply ? ` mit ${withReply}` : ""}`,
+          `Now mate is threatened at once${withReply ? ` with ${withReply}` : ""}`
+        )
+      : tx(
+          `Das erlaubt ${them} ein Matt in ${n}`,
+          `This allows ${them} a mate in ${n}`
+        );
   }
   if (!reply)
-    return winAfterMe < 15 ? "Die Stellung ist jetzt kaum noch zu halten" : "";
+    return winAfterMe < 15
+      ? tx(
+          "Die Stellung ist jetzt kaum noch zu halten",
+          "The position is now hard to hold"
+        )
+      : "";
 
   const replySan = toDisplaySan(reply.san);
   if (reply.captured) {
@@ -584,10 +832,19 @@ const describeConsequence = (
     if (hung && !fairTrade) {
       return reply.to === move.to
         ? pick(seed, [
-            `${cap(PIECE_NOM[move.piece])} auf ${move.to} hängt – ${replySan} schlägt ${PRONOUN_ACC[move.piece]}`,
-            `Nach ${replySan} geht ${PIECE_NOM[move.piece]} verloren`,
+            tx(
+              `${cap(PIECE_NOM[move.piece])} auf ${move.to} hängt – ${replySan} schlägt ${PRONOUN_ACC[move.piece]}`,
+              `${cap(PIECE_NOM[move.piece])} on ${move.to} is hanging – ${replySan} takes ${PRONOUN_ACC[move.piece]}`
+            ),
+            tx(
+              `Nach ${replySan} geht ${PIECE_NOM[move.piece]} verloren`,
+              `After ${replySan}, ${PIECE_NOM[move.piece]} is lost`
+            ),
           ])
-        : `Danach gewinnt ${replySan} ${PIECE_ACC[lostPiece]}`;
+        : tx(
+            `Danach gewinnt ${replySan} ${PIECE_ACC[lostPiece]}`,
+            `Then ${replySan} wins ${PIECE_ACC[lostPiece]}`
+          );
     }
   }
 
@@ -602,52 +859,84 @@ const describeConsequence = (
   if (fork) {
     const target = PIECE_ACC[fork.targets[0].piece];
     return fork.check
-      ? `${replySan} gibt Schach und greift gleichzeitig ${target} an`
-      : `Nach ${replySan} sind ${PIECE_NOM[fork.targets[0].piece]} und ${PIECE_NOM[fork.targets[1].piece]} gleichzeitig angegriffen`;
+      ? tx(
+          `${replySan} gibt Schach und greift gleichzeitig ${target} an`,
+          `${replySan} gives check and attacks ${target} at the same time`
+        )
+      : tx(
+          `Nach ${replySan} sind ${PIECE_NOM[fork.targets[0].piece]} und ${PIECE_NOM[fork.targets[1].piece]} gleichzeitig angegriffen`,
+          `After ${replySan}, ${PIECE_NOM[fork.targets[0].piece]} and ${PIECE_NOM[fork.targets[1].piece]} are both attacked`
+        );
   }
 
   if (reply.san.includes("+") && winAfterMe < 30)
-    return `Nach ${replySan} wird es sehr unangenehm`;
-  if (winAfterMe < 15) return "Die Stellung ist jetzt kaum noch zu halten";
+    return tx(
+      `Nach ${replySan} wird es sehr unangenehm`,
+      `After ${replySan}, things get very uncomfortable`
+    );
+  if (winAfterMe < 15)
+    return tx(
+      "Die Stellung ist jetzt kaum noch zu halten",
+      "The position is now hard to hold"
+    );
   return "";
 };
+
+type Stand = (de: string, en: string) => string;
 
 /** Ein Satz zur Lage nach dem Zug (oder leer). */
 const outlook = (
   evalMe: Eval,
   winMe: number,
-  stand: (adj: string) => string,
+  stand: Stand,
   seed: number,
   tone: "strong" | "neutral" | "weak"
 ): string => {
   if (evalMe.mate !== undefined && evalMe.mate > 0) {
     return evalMe.mate === 1
-      ? "Matt im nächsten Zug ist nicht mehr aufzuhalten"
-      : `Matt in ${evalMe.mate} ist jetzt nicht mehr aufzuhalten`;
+      ? tx(
+          "Matt im nächsten Zug ist nicht mehr aufzuhalten",
+          "Mate next move can no longer be stopped"
+        )
+      : tx(
+          `Matt in ${evalMe.mate} ist jetzt nicht mehr aufzuhalten`,
+          `Mate in ${evalMe.mate} can no longer be stopped`
+        );
   }
   if (evalMe.mate !== undefined && evalMe.mate < 0) {
     return tone === "weak"
       ? ""
-      : "Das Matt ist allerdings nicht mehr abzuwenden";
+      : tx(
+          "Das Matt ist allerdings nicht mehr abzuwenden",
+          "The mate, however, can no longer be avoided"
+        );
   }
+  const winning = () => stand("auf Gewinn", "winning");
+  const clearlyBetter = () => stand("deutlich besser", "clearly better");
   if (winMe >= 92)
-    return tone === "neutral"
-      ? pick(seed, ["", stand("auf Gewinn")])
-      : stand("auf Gewinn");
+    return tone === "neutral" ? pick(seed, ["", winning()]) : winning();
   if (winMe >= 67)
     return tone === "neutral"
-      ? pick(seed, ["", stand("deutlich besser")])
-      : stand("deutlich besser");
+      ? pick(seed, ["", clearlyBetter()])
+      : clearlyBetter();
   if (winMe >= 57)
     return tone === "weak"
-      ? stand("aber immer noch etwas besser")
-      : pick(seed, ["", stand("etwas besser")]);
+      ? stand("aber immer noch etwas besser", "still slightly better, though")
+      : pick(seed, ["", stand("etwas besser", "slightly better")]);
   if (winMe >= 43)
     return tone === "weak"
-      ? "Die Stellung ist jetzt ungefähr ausgeglichen"
+      ? tx(
+          "Die Stellung ist jetzt ungefähr ausgeglichen",
+          "The position is now roughly equal"
+        )
       : "";
   if (winMe >= 33)
-    return tone === "weak" ? stand("jetzt etwas schlechter") : "";
-  if (winMe >= 10) return tone === "weak" ? stand("jetzt klar schlechter") : "";
-  return tone === "weak" ? stand("jetzt auf Verlust") : "";
+    return tone === "weak"
+      ? stand("jetzt etwas schlechter", "now slightly worse")
+      : "";
+  if (winMe >= 10)
+    return tone === "weak"
+      ? stand("jetzt klar schlechter", "now clearly worse")
+      : "";
+  return tone === "weak" ? stand("jetzt auf Verlust", "now losing") : "";
 };

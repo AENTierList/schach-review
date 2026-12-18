@@ -11,6 +11,7 @@ import {
   TypographyProps,
 } from "@mui/material";
 import { MouseEvent, useState } from "react";
+import { tx } from "@/lib/i18n";
 
 export interface Props {
   value: number;
@@ -68,7 +69,10 @@ export default function Slider({
                 onMouseEnter={handleOpenPopover}
                 onMouseLeave={handleClosePopover}
                 sx={{ ml: 1, padding: 0 }}
-                aria-label="Hilfe zur Anzahl der Threads"
+                aria-label={tx(
+                  "Hilfe zur Anzahl der Threads",
+                  "Help about number of threads"
+                )}
               >
                 <Icon icon="mdi:info-outline" width="1.1rem" />
               </IconButton>

@@ -31,7 +31,7 @@ npm run dev
 
 - Code: AGPL-3.0-only (siehe `LICENCE`, Ausnahmen in `COPYING.md`).
 - Motiv-Erkennung für die Zugkommentare (`src/lib/review/tagger`): Port des Puzzle-Taggers aus [ornicar/lichess-puzzler](https://github.com/ornicar/lichess-puzzler) (AGPL-3.0), inklusive der dortigen Testfälle.
-- Eröffnungskurse (`scripts/opening-courses`, `src/data/openingCourses.json`), ins Deutsche übersetzt:
+- Eröffnungskurse (`scripts/opening-courses`, `src/data/openingCourses.json` deutsch, `openingCourses.en.json` englisch):
   - [mje07/openrep](https://github.com/mje07/openrep): CC BY-SA 4.0. Die übersetzten Kurstexte stehen ebenfalls unter CC BY-SA 4.0.
   - [Amansome/opening-gym](https://github.com/Amansome/opening-gym): © 2026 Opening Gym contributors, MIT-Lizenz.
   - [scmstorz/chess-opening-coach](https://github.com/scmstorz/chess-opening-coach): © 2026 Sacha Storz, MIT-Lizenz.

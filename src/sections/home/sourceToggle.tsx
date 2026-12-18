@@ -1,6 +1,7 @@
 import { GameSource } from "@/lib/chesscom/games";
 import { COLORS } from "@/sections/appShell/theme";
 import { Box, ButtonBase } from "@mui/material";
+import { tx } from "@/lib/i18n";
 
 const OPTIONS: { value: GameSource; label: string }[] = [
   { value: "chesscom", label: "chess.com" },
@@ -19,7 +20,7 @@ export default function SourceToggle({
   return (
     <Box
       role="tablist"
-      aria-label="Wertungen von"
+      aria-label={tx("Wertungen von", "Ratings from")}
       sx={{
         position: "relative",
         display: "grid",

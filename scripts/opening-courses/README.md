@@ -1,7 +1,9 @@
 # Eröffnungskurse
 
 `node scripts/build-opening-courses.mjs` liest drei Quellen, prüft jeden Zug mit
-chess.js und schreibt `src/data/openingCourses.json`, das die App lädt.
+chess.js und schreibt `src/data/openingCourses.json` (deutsch) und
+`src/data/openingCourses.en.json` (nur die englischen Texte, gleiche IDs und
+Züge), die die App je nach Sprache lädt.
 
 | Quelle | Ordner | Lizenz |
 | --- | --- | --- |
@@ -19,8 +21,13 @@ SHA-1 des englischen Textes (erste 10 Zeichen, siehe `selected.mjs`). Fehlt eine
 Übersetzung, bricht der Build ab. Die übersetzten OpenRep-Texte stehen wie das
 Original unter **CC BY-SA 4.0**.
 
+Für die englische Fassung bleiben OpenRep und Opening Gym im Original.
+chess-opening-coach gibt es nur auf Deutsch; die englische Übersetzung steht in
+`i18n/coach-en.json` (deutscher Text → englischer Text). Fehlt dort ein Text,
+bricht der Build ebenfalls ab.
+
 Die Tipps (Stufe 1: welche Figur, Stufe 2: von welchem Feld) erzeugt das
-Build-Skript für diese Kurse automatisch.
+Build-Skript für diese Kurse automatisch, auf Deutsch und auf Englisch.
 
 ## Auswahl ohne Doppelungen
 

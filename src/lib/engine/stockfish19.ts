@@ -1,6 +1,7 @@
 import { EngineName } from "@/types/enums";
 import { UciEngine } from "./uciEngine";
 import { isWasmSupported } from "./shared";
+import { tx } from "@/lib/i18n";
 
 /**
  * Stockfish 19 aus dem npm-Paket `stockfish` (nmrugg/stockfish.js), Single-Thread-Builds.
@@ -61,7 +62,12 @@ const fetchPart = async (
 
   const res = await fetch(url);
   if (!res.ok || !res.body)
-    throw new Error(`Engine-Teil ${url} nicht ladbar (${res.status})`);
+    throw new Error(
+      tx(
+        `Engine-Teil ${url} nicht ladbar (${res.status})`,
+        `Could not load engine part ${url} (${res.status})`
+      )
+    );
 
   const reader = res.body.getReader();
   const chunks: BlobPart[] = [];
@@ -78,7 +84,10 @@ const fetchPart = async (
 
 const loadFullWasmUrl = async (): Promise<string> => {
   const manifestRes = await fetch(`${ENGINE_DIR}/manifest.json`);
-  if (!manifestRes.ok) throw new Error("Engine-Manifest nicht ladbar");
+  if (!manifestRes.ok)
+    throw new Error(
+      tx("Engine-Manifest nicht ladbar", "Could not load the engine manifest")
+    );
   const manifest = (await manifestRes.json()) as EngineManifest;
 
   const cache =
@@ -101,7 +110,12 @@ const loadFullWasmUrl = async (): Promise<string> => {
 
   if (blob.size !== manifest.size) {
     await caches?.delete(CACHE_NAME).catch(() => undefined);
-    throw new Error("Engine-Datei unvollständig, bitte neu laden");
+    throw new Error(
+      tx(
+        "Engine-Datei unvollständig, bitte neu laden",
+        "Engine file incomplete, please reload"
+      )
+    );
   }
 
   return URL.createObjectURL(blob);

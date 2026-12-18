@@ -28,6 +28,7 @@ import { useAtom } from "jotai";
 import { boardHueAtom } from "@/components/board/states";
 import { DEFAULT_ENGINE, ENGINE_LABELS, STRONGEST_ENGINE } from "@/constants";
 import { getRecommendedWorkersNb } from "@/lib/engine/worker";
+import { tx } from "@/lib/i18n";
 
 interface Props {
   open: boolean;
@@ -59,7 +60,7 @@ export default function EngineSettingsDialog({ open, onClose }: Props) {
   return (
     <Dialog open={open} onClose={onClose} maxWidth="md" fullWidth>
       <DialogTitle variant="h5" sx={{ paddingBottom: 1 }}>
-        Einstellungen
+        {tx("Einstellungen", "Settings")}
       </DialogTitle>
       <DialogContent sx={{ paddingBottom: 0 }}>
         <Grid
@@ -76,12 +77,10 @@ export default function EngineSettingsDialog({ open, onClose }: Props) {
             size={{ xs: 12, sm: 7, md: 8 }}
           >
             <Typography variant="body2">
-              {ENGINE_LABELS[DEFAULT_ENGINE].small} ist die Standard-Engine,
-              wenn dein Gerät sie unterstützt. Sie bietet die beste Balance aus
-              Tempo und Spielstärke. {ENGINE_LABELS[STRONGEST_ENGINE].small} ist
-              die stärkste Engine; sie braucht einmalig einen Download von{" "}
-              {ENGINE_LABELS[STRONGEST_ENGINE].sizeMb} MB und rechnet deutlich
-              aufwendiger.
+              {tx(
+                `${ENGINE_LABELS[DEFAULT_ENGINE].small} ist die Standard-Engine, wenn dein Gerät sie unterstützt. Sie bietet die beste Balance aus Tempo und Spielstärke. ${ENGINE_LABELS[STRONGEST_ENGINE].small} ist die stärkste Engine; sie braucht einmalig einen Download von ${ENGINE_LABELS[STRONGEST_ENGINE].sizeMb} MB und rechnet deutlich aufwendiger.`,
+                `${ENGINE_LABELS[DEFAULT_ENGINE].small} is the default engine if your device support its requirements. It offers the best balance between speed and strength. ${ENGINE_LABELS[STRONGEST_ENGINE].small} is the strongest engine available, note that it requires a one time download of ${ENGINE_LABELS[STRONGEST_ENGINE].sizeMb}MB and is much more compute intensive.`
+              )}
             </Typography>
           </Grid>
 
@@ -115,7 +114,7 @@ export default function EngineSettingsDialog({ open, onClose }: Props) {
           </Grid>
 
           <Slider
-            label="Maximale Tiefe"
+            label={tx("Maximale Tiefe", "Maximum depth")}
             value={depth}
             setValue={setDepth}
             min={10}
@@ -124,7 +123,7 @@ export default function EngineSettingsDialog({ open, onClose }: Props) {
           />
 
           <Slider
-            label="Anzahl der Varianten"
+            label={tx("Anzahl der Varianten", "Number of lines")}
             value={multiPv}
             setValue={setMultiPv}
             min={2}
@@ -141,7 +140,7 @@ export default function EngineSettingsDialog({ open, onClose }: Props) {
             size={{ xs: 12, sm: 8, md: 9 }}
           >
             <Slider
-              label="Farbton des Bretts"
+              label={tx("Farbton des Bretts", "Board hue")}
               value={boardHue}
               setValue={setBoardHue}
               min={0}
@@ -156,7 +155,7 @@ export default function EngineSettingsDialog({ open, onClose }: Props) {
             size={{ xs: 12, md: 11 }}
           >
             <Slider
-              label="Anzahl der Threads"
+              label={tx("Anzahl der Threads", "Number of threads")}
               value={engineWorkersNb}
               setValue={setEngineWorkersNb}
               min={1}
@@ -164,12 +163,10 @@ export default function EngineSettingsDialog({ open, onClose }: Props) {
               marksFilter={1}
               infoContent={
                 <>
-                  Mehr Threads analysieren schneller – aber nur, wenn dein Gerät
-                  sie schafft, sonst kann es sogar langsamer werden. Der
-                  geschätzte beste Wert für dein Gerät ist{" "}
-                  {getRecommendedWorkersNb()}. Wegen Datenschutzregeln mancher
-                  Browser kann dieser Wert zu niedrig sein. Probier ruhig
-                  verschiedene Werte aus.
+                  {tx(
+                    `Mehr Threads analysieren schneller – aber nur, wenn dein Gerät sie schafft, sonst kann es sogar langsamer werden. Der geschätzte beste Wert für dein Gerät ist ${getRecommendedWorkersNb()}. Wegen Datenschutzregeln mancher Browser kann dieser Wert zu niedrig sein. Probier ruhig verschiedene Werte aus.`,
+                    `More threads means faster analysis, but only if your device can handle them, otherwise it may have the opposite effect. The estimated optimal value for your device is ${getRecommendedWorkersNb()}. Due to privacy restrictions in some browsers, this value might be underestimated. Don't hesitate to try different values to find the best one for your device.`
+                  )}
                 </>
               }
             />
@@ -178,7 +175,7 @@ export default function EngineSettingsDialog({ open, onClose }: Props) {
       </DialogContent>
       <DialogActions sx={{ m: 1 }}>
         <Button variant="contained" onClick={onClose}>
-          Close
+          {tx("Schließen", "Close")}
         </Button>
       </DialogActions>
     </Dialog>

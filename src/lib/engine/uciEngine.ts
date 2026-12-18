@@ -17,6 +17,7 @@ import { computeEstimatedElo } from "./helpers/estimateElo";
 import { EngineWorker, WorkerJob } from "@/types/engine";
 import { getEngineWorker, sendCommandsToWorker } from "./worker";
 import { logMessageIfLocalhost } from "../helpers";
+import { tx } from "@/lib/i18n";
 
 /** Großzügig: das Übersetzen der großen Engine dauert auf alten Handys einige Sekunden */
 const ENGINE_START_TIMEOUT_MS = 30_000;
@@ -61,7 +62,15 @@ export class UciEngine {
         engine.addNewWorker(),
         new Promise<never>((_, reject) => {
           timer = setTimeout(
-            () => reject(new Error(`${engineName}: Start dauert zu lange`)),
+            () =>
+              reject(
+                new Error(
+                  tx(
+                    `${engineName}: Start dauert zu lange`,
+                    `${engineName}: start is taking too long`
+                  )
+                )
+              ),
             ENGINE_START_TIMEOUT_MS
           );
         }),

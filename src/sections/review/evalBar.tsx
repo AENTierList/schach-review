@@ -1,4 +1,5 @@
 import { Box, Typography } from "@mui/material";
+import { tx } from "@/lib/i18n";
 
 interface Props {
   /** Gewinnchance Weiß in % */
@@ -16,7 +17,7 @@ export default function EvalBar({ win, label, height, orientation }: Props) {
   const text = label.replace(/^[+-]/, "");
   return (
     <Box
-      aria-label={`Bewertung ${label}`}
+      aria-label={tx("Bewertung ", "Evaluation ") + label}
       role="img"
       sx={{
         position: "relative",

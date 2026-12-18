@@ -6,6 +6,7 @@ import { moveLineUciToSan } from "@/lib/chess";
 import { MoveClassification } from "@/types/enums";
 import Image from "next/image";
 import PrettyMoveSan from "@/components/prettyMoveSan";
+import { tx } from "@/lib/i18n";
 
 export default function MoveInfo() {
   const position = useAtomValue(currentPositionAtom);
@@ -80,7 +81,7 @@ export default function MoveInfo() {
             san={position.lastMove?.san ?? ""}
             color={position.lastMove?.color ?? "w"}
             additionalText={
-              " ist " + moveClassificationLabels[moveClassification]
+              tx(" ist ", " is ") + moveClassificationLabels[moveClassification]
             }
           />
         </Stack>
@@ -104,7 +105,7 @@ export default function MoveInfo() {
             }}
             san={bestMoveSan}
             color={position.lastMove?.color ?? "w"}
-            additionalText=" war der beste Zug"
+            additionalText={tx(" war der beste Zug", " was the best move")}
           />
         </Stack>
       )}
@@ -113,15 +114,15 @@ export default function MoveInfo() {
 }
 
 const moveClassificationLabels: Record<MoveClassification, string> = {
-  [MoveClassification.Book]: "ein Buchzug",
-  [MoveClassification.Forced]: "erzwungen",
-  [MoveClassification.Brilliant]: "brillant !!",
-  [MoveClassification.Great]: "großartig !",
-  [MoveClassification.Best]: "der beste Zug",
-  [MoveClassification.Excellent]: "exzellent",
-  [MoveClassification.Good]: "gut",
-  [MoveClassification.Inaccuracy]: "eine Ungenauigkeit",
-  [MoveClassification.Mistake]: "ein Fehler",
-  [MoveClassification.Miss]: "eine verpasste Chance",
-  [MoveClassification.Blunder]: "ein Patzer",
+  [MoveClassification.Book]: tx("ein Buchzug", "an opening move"),
+  [MoveClassification.Forced]: tx("erzwungen", "forced"),
+  [MoveClassification.Brilliant]: tx("brillant !!", "brilliant !!"),
+  [MoveClassification.Great]: tx("großartig !", "great !"),
+  [MoveClassification.Best]: tx("der beste Zug", "the best move"),
+  [MoveClassification.Excellent]: tx("exzellent", "excellent"),
+  [MoveClassification.Good]: tx("gut", "good"),
+  [MoveClassification.Inaccuracy]: tx("eine Ungenauigkeit", "an inaccuracy"),
+  [MoveClassification.Mistake]: tx("ein Fehler", "a mistake"),
+  [MoveClassification.Miss]: tx("eine verpasste Chance", "a miss"),
+  [MoveClassification.Blunder]: tx("ein Patzer", "a blunder"),
 };

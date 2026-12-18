@@ -18,6 +18,7 @@ import {
   Typography,
 } from "@mui/material";
 import { SyntheticEvent, useState } from "react";
+import { tx } from "@/lib/i18n";
 
 interface Props {
   onLinked: () => void;
@@ -81,7 +82,7 @@ export default function ChesscomLinker({
     <Stack gap={2}>
       <Stack component="form" gap={2} onSubmit={search} noValidate>
         <TextField
-          label="chess.com-Benutzername"
+          label={tx("chess.com-Benutzername", "chess.com username")}
           value={name}
           onChange={(e) => {
             setName(e.target.value);
@@ -98,7 +99,7 @@ export default function ChesscomLinker({
             size="large"
             disabled={busy || name.trim().length < 3}
           >
-            Suchen
+            {tx("Suchen", "Search")}
           </Button>
         )}
       </Stack>
@@ -110,7 +111,7 @@ export default function ChesscomLinker({
           sx={{ backgroundColor: COLORS.surfaceRaised, borderRadius: 3, p: 2 }}
         >
           <Typography fontWeight={700} mb={1.5}>
-            Bist du das?
+            {tx("Bist du das?", "Is this you?")}
           </Typography>
           <Stack direction="row" gap={2} alignItems="center">
             <Avatar
@@ -166,7 +167,7 @@ export default function ChesscomLinker({
               color="inherit"
               onClick={() => setFound(null)}
             >
-              Nein
+              {tx("Nein", "No")}
             </Button>
             <Button
               fullWidth
@@ -174,7 +175,7 @@ export default function ChesscomLinker({
               onClick={confirm}
               disabled={busy}
             >
-              Ja, verknüpfen
+              {tx("Ja, verknüpfen", "Yes, link")}
             </Button>
           </Stack>
         </Box>

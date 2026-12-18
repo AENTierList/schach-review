@@ -33,6 +33,7 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { atom, useAtomValue, useSetAtom } from "jotai";
 import { useRouter } from "next/router";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { decSep, tx } from "@/lib/i18n";
 
 /** Auf diesen Seiten rechnet schon eine Engine – dort pausiert der Hintergrund-Job */
 const BUSY_ROUTES = new Set([
@@ -198,12 +199,19 @@ export const useAutoAnalysis = () => {
           lastDone: { game, accuracy: me.accuracy, brilliant },
         }));
         if (notify && document.visibilityState !== "visible") {
-          const acc = me.accuracy.toFixed(1).replace(".", ",");
+          const acc = me.accuracy.toFixed(1).replace(".", decSep());
+          const opp = opponentOf(game).username;
           showNotification(
-            "Partie analysiert",
-            `Deine Partie gegen ${opponentOf(game).username}: ${acc} %` +
+            tx("Partie analysiert", "Game analysed"),
+            tx(
+              `Deine Partie gegen ${opp}: ${acc} %`,
+              `Your game against ${opp}: ${acc}%`
+            ) +
               (brilliant
-                ? ` – ${brilliant} brillante${brilliant > 1 ? "" : "r"} Zug${brilliant > 1 ? "e" : ""}!`
+                ? tx(
+                    ` – ${brilliant} brillante${brilliant > 1 ? "" : "r"} Zug${brilliant > 1 ? "e" : ""}!`,
+                    ` – ${brilliant} brilliant move${brilliant > 1 ? "s" : ""}!`
+                  )
                 : ""),
             `/review?cc=${encodeURIComponent(game.id)}`,
             game.id

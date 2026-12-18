@@ -3,6 +3,7 @@ import { useState } from "react";
 import GameSettingsDialog from "./gameSettingsDialog";
 import { gameAtom } from "../states";
 import { useAtomValue } from "jotai";
+import { tx } from "@/lib/i18n";
 
 export default function GameSettingsButton() {
   const [openDialog, setOpenDialog] = useState(false);
@@ -11,7 +12,9 @@ export default function GameSettingsButton() {
   return (
     <>
       <Button variant="contained" onClick={() => setOpenDialog(true)}>
-        {game.history().length ? "Neue Partie starten" : "Partie starten"}
+        {game.history().length
+          ? tx("Neue Partie starten", "Start new game")
+          : tx("Partie starten", "Start game")}
       </Button>
 
       <GameSettingsDialog

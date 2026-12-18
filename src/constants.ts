@@ -1,4 +1,5 @@
 import { EngineName, MoveClassification } from "./types/enums";
+import { tx } from "@/lib/i18n";
 
 export const MAIN_THEME_COLOR = "#3B9AC6";
 export const LINEAR_PROGRESS_BAR_COLOR = "#3B9AC6";
@@ -19,17 +20,17 @@ export const CLASSIFICATION_COLORS: Record<MoveClassification, string> = {
 };
 
 export const CLASSIFICATION_LABELS: Record<MoveClassification, string> = {
-  [MoveClassification.Brilliant]: "Brillant",
-  [MoveClassification.Great]: "Großartig",
-  [MoveClassification.Best]: "Bester Zug",
-  [MoveClassification.Excellent]: "Exzellent",
-  [MoveClassification.Good]: "Gut",
-  [MoveClassification.Book]: "Buchzug",
-  [MoveClassification.Forced]: "Erzwungen",
-  [MoveClassification.Inaccuracy]: "Ungenauigkeit",
-  [MoveClassification.Mistake]: "Fehler",
-  [MoveClassification.Miss]: "Verpasst",
-  [MoveClassification.Blunder]: "Patzer",
+  [MoveClassification.Brilliant]: tx("Brillant", "Brilliant"),
+  [MoveClassification.Great]: tx("Großartig", "Great"),
+  [MoveClassification.Best]: tx("Bester Zug", "Best"),
+  [MoveClassification.Excellent]: tx("Exzellent", "Excellent"),
+  [MoveClassification.Good]: tx("Gut", "Good"),
+  [MoveClassification.Book]: tx("Buchzug", "Book"),
+  [MoveClassification.Forced]: tx("Erzwungen", "Forced"),
+  [MoveClassification.Inaccuracy]: tx("Ungenauigkeit", "Inaccuracy"),
+  [MoveClassification.Mistake]: tx("Fehler", "Mistake"),
+  [MoveClassification.Miss]: tx("Verpasst", "Miss"),
+  [MoveClassification.Blunder]: tx("Patzer", "Blunder"),
 };
 
 export const DEFAULT_ENGINE: EngineName = EngineName.Stockfish19;
