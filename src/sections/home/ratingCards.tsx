@@ -26,7 +26,7 @@ export const TIME_CLASSES: TimeClassInfo[] = [
     icon: "mdi:lightning-bolt",
     color: "#f2c94c",
   },
-  { key: "rapid", label: "Rapid", icon: "mdi:timer-outline", color: "#5596f2" },
+  { key: "rapid", label: "Rapid", icon: "mdi:timer-outline", color: "#81b64c" },
   {
     key: "classical",
     label: tx("Klassisch", "Classical"),
