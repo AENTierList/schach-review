@@ -140,3 +140,36 @@ test("Openings: Suche findet Kurse und Lektionen", async ({ page }) => {
   await page.getByRole("button", { name: "Suche löschen" }).click();
   await expect(page.getByTestId("course-group-w")).toBeVisible();
 });
+
+test("Openings: Basic/Advanced-Umschalter mit Warnung", async ({ page }) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/openings");
+  const basic = page.getByTestId("level-basic");
+  const advanced = page.getByTestId("level-advanced");
+  await expect(basic).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByTestId("course-sizilianisch")).toBeVisible();
+  await expect(
+    page.getByText("Du spielst deine Züge selbst", { exact: false })
+  ).toBeVisible();
+  await expect(page.getByTestId("advanced-warning")).toHaveCount(0);
+
+  await advanced.click();
+  await expect(advanced).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByTestId("advanced-warning")).toContainText(
+    "Nicht anfängerfreundlich"
+  );
+  await expect(
+    page.getByText("Du spielst deine Züge selbst", { exact: false })
+  ).toHaveCount(0);
+  await expect(page.getByTestId("course-sizilianisch")).toHaveCount(0);
+  await expect(page.getByTestId("level-empty")).toBeVisible();
+
+  // Auswahl bleibt nach dem Neuladen erhalten
+  await page.reload();
+  await expect(page.getByTestId("level-advanced")).toHaveAttribute(
+    "aria-pressed",
+    "true"
+  );
+  await page.getByTestId("level-basic").click();
+  await expect(page.getByTestId("course-sizilianisch")).toBeVisible();
+});

@@ -2,17 +2,22 @@ import { PageTitle } from "@/components/pageTitle";
 import { APP_NAME } from "@/config/app";
 import { CLASSIFICATION_COLORS } from "@/constants";
 import {
+  COURSE_LEVELS,
   COURSES,
   Course,
+  CourseLevel,
+  courseLevel,
   CourseSide,
   fenAt,
   findLesson,
   isLearnerMove,
   Lesson,
+  loadCourseLevel,
   loadCourseProgress,
   nextLesson,
   numberedSan,
   ProgressMap,
+  saveCourseLevel,
   saveLessonResult,
   searchCourses,
 } from "@/lib/openingCourses";
@@ -29,6 +34,8 @@ import {
   IconButton,
   InputAdornment,
   TextField,
+  ToggleButton,
+  ToggleButtonGroup,
   Typography,
 } from "@mui/material";
 import { Chess } from "chess.js";
@@ -134,6 +141,7 @@ function CourseCard({
         <Box flex={1} minWidth={0}>
           <Typography fontWeight={900} fontSize={17}>
             {c.title}
+            {courseLevel(c) === "advanced" && <AdvancedBadge />}
           </Typography>
           <Typography
             fontSize={13}
@@ -159,6 +167,71 @@ function CourseCard({
         </Typography>
       </Box>
     </ButtonBase>
+  );
+}
+
+const LEVEL_LABEL: Record<CourseLevel, string> = {
+  basic: "Basic",
+  advanced: "Advanced",
+};
+
+const ADVANCED_COLOR = "#e5484d";
+
+function AdvancedBadge() {
+  return (
+    <Box
+      component="span"
+      sx={{
+        ml: 1,
+        px: 0.75,
+        py: 0.25,
+        borderRadius: 1,
+        fontSize: 11,
+        fontWeight: 800,
+        verticalAlign: "middle",
+        color: "#fff",
+        backgroundColor: ADVANCED_COLOR,
+      }}
+    >
+      Advanced
+    </Box>
+  );
+}
+
+function AdvancedWarning() {
+  return (
+    <Box
+      data-testid="advanced-warning"
+      role="note"
+      sx={{
+        mt: 1.5,
+        p: 1.5,
+        borderRadius: 2,
+        display: "flex",
+        gap: 1.25,
+        alignItems: "flex-start",
+        border: `1px solid ${ADVANCED_COLOR}`,
+        backgroundColor: "rgba(229, 72, 77, 0.1)",
+      }}
+    >
+      <Icon
+        icon="mdi:alert-outline"
+        width={24}
+        color={ADVANCED_COLOR}
+        style={{ flexShrink: 0 }}
+      />
+      <Box>
+        <Typography fontWeight={800} fontSize={14}>
+          {tx("Nicht anfängerfreundlich", "Not beginner-friendly")}
+        </Typography>
+        <Typography fontSize={13} color="text.secondary" mt={0.25}>
+          {tx(
+            "Komplette Masterclasses mit sehr langen Varianten, vielen Nebenlinien und tiefer Theorie. Nicht jeder Zug wird erklärt – die Ideen dahinter musst du teils selbst nachvollziehen. Du solltest die Grundlagen der Eröffnung schon können; fang sonst mit Basic an.",
+            "Complete masterclasses with very long lines, many sidelines and deep theory. Not every move is explained – sometimes you have to work out the ideas yourself. You should already know the basics of the opening; otherwise start with Basic."
+          )}
+        </Typography>
+      </Box>
+    </Box>
   );
 }
 
@@ -244,17 +317,49 @@ function SearchResults({
 function Overview() {
   const [progress] = useProgress();
   const [query, setQuery] = useState("");
-  const lessons = COURSES.reduce((n, c) => n + c.lessons.length, 0);
+  const [level, setLevelState] = useState<CourseLevel>(loadCourseLevel);
+  const setLevel = (l: CourseLevel) => {
+    setLevelState(l);
+    saveCourseLevel(l);
+  };
+  const courses = COURSES.filter((c) => courseLevel(c) === level);
+  const lessons = courses.reduce((n, c) => n + c.lessons.length, 0);
   return (
     <Box px={2} pt={2} pb={4}>
       <PageTitle title={`${APP_NAME} – Openings`} />
       <Typography variant="h5">Openings</Typography>
-      <Typography color="text.secondary" fontSize={14} mt={0.5}>
-        {tx(
-          `${COURSES.length} Eröffnungskurse mit ${lessons} Lektionen: Du spielst deine Züge selbst, jeder Zug wird erklärt – mit Tipps, wenn du hängst.`,
-          `${COURSES.length} opening courses with ${lessons} lessons: you play the moves yourself, every move is explained – with hints when you get stuck.`
-        )}
-      </Typography>
+
+      <ToggleButtonGroup
+        exclusive
+        fullWidth
+        size="small"
+        value={level}
+        onChange={(_, v: CourseLevel | null) => v && setLevel(v)}
+        aria-label={tx("Schwierigkeit", "Difficulty")}
+        sx={{ mt: 1.5 }}
+      >
+        {COURSE_LEVELS.map((k) => (
+          <ToggleButton
+            key={k}
+            value={k}
+            data-testid={`level-${k}`}
+            sx={{ fontWeight: 800 }}
+          >
+            {LEVEL_LABEL[k]}
+          </ToggleButton>
+        ))}
+      </ToggleButtonGroup>
+
+      {level === "basic" ? (
+        <Typography color="text.secondary" fontSize={14} mt={1.5}>
+          {tx(
+            `${courses.length} Eröffnungskurse mit ${lessons} Lektionen: Du spielst deine Züge selbst, jeder Zug wird erklärt – mit Tipps, wenn du hängst.`,
+            `${courses.length} opening courses with ${lessons} lessons: you play the moves yourself, every move is explained – with hints when you get stuck.`
+          )}
+        </Typography>
+      ) : (
+        <AdvancedWarning />
+      )}
 
       <TextField
         fullWidth
@@ -295,9 +400,31 @@ function Overview() {
 
       {query.trim() && <SearchResults query={query} progress={progress} />}
 
+      {!query.trim() && !courses.length && (
+        <Box
+          data-testid="level-empty"
+          mt={3}
+          p={2.5}
+          borderRadius={3}
+          textAlign="center"
+          sx={{ backgroundColor: COLORS.surface }}
+        >
+          <Icon icon="mdi:school-outline" width={36} />
+          <Typography fontWeight={800} mt={1}>
+            {tx("Noch keine Masterclasses", "No masterclasses yet")}
+          </Typography>
+          <Typography fontSize={13} color="text.secondary" mt={0.5}>
+            {tx(
+              "Hier kommen bald komplette Eröffnungs-Masterclasses dazu.",
+              "Complete opening masterclasses will be added here soon."
+            )}
+          </Typography>
+        </Box>
+      )}
+
       {!query.trim() &&
         GROUPS.map((g) => {
-          const list = COURSES.filter((c) => c.side === g.side);
+          const list = courses.filter((c) => c.side === g.side);
           if (!list.length) return null;
           return (
             <Box key={g.side} data-testid={`course-group-${g.side}`} mt={2.5}>

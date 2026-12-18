@@ -41,6 +41,11 @@ export type CourseSide = "w" | "b" | "both";
 
 export type CourseSource = "coach" | "openrep" | "opening-gym";
 
+/** basic = Eröffnungskurse für alle, advanced = komplette Masterclasses */
+export type CourseLevel = "basic" | "advanced";
+
+export const COURSE_LEVELS: CourseLevel[] = ["basic", "advanced"];
+
 export interface Course {
   id: string;
   title: string;
@@ -48,6 +53,8 @@ export interface Course {
   /** Mit welcher Farbe du in diesem Kurs spielst */
   side: CourseSide;
   source: CourseSource;
+  /** Fehlt = "basic" */
+  level?: CourseLevel;
   description?: string;
   /** Kernideen als Stichpunkte */
   ideas?: string[];
@@ -118,6 +125,28 @@ export const toEnglish = (
 export const COURSES: Course[] = isEnglish()
   ? toEnglish(data as Course[], dataEn as Record<string, CourseEn>)
   : (data as Course[]);
+
+export const courseLevel = (c: Course): CourseLevel => c.level ?? "basic";
+
+const LEVEL_KEY = "openingLevel";
+
+export const loadCourseLevel = (): CourseLevel => {
+  try {
+    return localStorage.getItem(LEVEL_KEY) === "advanced"
+      ? "advanced"
+      : "basic";
+  } catch {
+    return "basic";
+  }
+};
+
+export const saveCourseLevel = (level: CourseLevel) => {
+  try {
+    localStorage.setItem(LEVEL_KEY, level);
+  } catch {
+    // privater Modus o. Ä.: dann eben nur für diese Sitzung
+  }
+};
 
 export const findLesson = (id: string | undefined) => {
   for (const course of COURSES) {
