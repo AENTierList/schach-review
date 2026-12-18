@@ -70,7 +70,8 @@ export default function LoadGame() {
 
     if (gameFromUrl) {
       const orientation = !(
-        gameFromUrl.site === "Chesskit.org" && gameFromUrl.black.name === "You"
+        ["ChessCheck", "Chesskit.org"].includes(gameFromUrl.site ?? "") &&
+        ["Du", "You"].includes(gameFromUrl.black.name ?? "")
       );
       resetAndSetGamePgn(gameFromUrl.pgn, orientation, gameFromUrl.eval);
     } else if (typeof lichessGameId === "string" && !!lichessGameId) {

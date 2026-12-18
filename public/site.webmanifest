@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "drachiianalysis",
-  "short_name": "drachiianalysis",
+  "name": "ChessCheck",
+  "short_name": "ChessCheck",
   "description": "Kostenlose Partieanalyse für deine chess.com- und Lichess-Partien – direkt auf dem Handy.",
   "lang": "de",
   "dir": "ltr",

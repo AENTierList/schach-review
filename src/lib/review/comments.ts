@@ -495,7 +495,7 @@ const describeMove = (
   return out.map(sentence).join(" ");
 };
 
-/** Was der beste Zug gebracht hätte: „Besser war Sf3 – …“ */
+/** Was der beste Zug gebracht hätte: „Besser war Nf3 – …“ */
 const describeBest = (
   ctx: CommentContext
 ): { san: string; text: string } | null => {

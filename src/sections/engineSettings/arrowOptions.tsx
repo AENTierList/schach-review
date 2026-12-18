@@ -30,7 +30,7 @@ export default function ArrowOptions() {
             onChange={(_, checked) => setShowBestMove(checked)}
           />
         }
-        label="Show engine best move arrow"
+        label="Pfeil für den besten Engine-Zug zeigen"
         sx={{ marginX: 0 }}
       />
       <FormControlLabel
@@ -40,7 +40,7 @@ export default function ArrowOptions() {
             onChange={(_, checked) => setShowPlayerMoveIcon(checked)}
           />
         }
-        label="Show played move icon"
+        label="Symbol für den gespielten Zug zeigen"
         sx={{ marginX: 0 }}
       />
     </Grid>

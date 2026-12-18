@@ -117,7 +117,7 @@ export default function AnalyzingScreen({
                   right: 0,
                   height: "28%",
                   background:
-                    "linear-gradient(180deg, transparent, rgba(129,182,76,0.28) 70%, rgba(170,230,110,0.65) 100%)",
+                    "linear-gradient(180deg, transparent, rgba(85,150,242,0.28) 70%, rgba(140,190,250,0.65) 100%)",
                   borderBottom: "2px solid rgba(190,255,130,0.9)",
                   animation: "scan 2.2s ease-in-out infinite",
                 },

@@ -38,7 +38,7 @@ export default function GameInProgress() {
         gap={2}
         size={12}
       >
-        <Typography>Game in progress</Typography>
+        <Typography>Partie läuft</Typography>
         <CircularProgress size={20} color="info" />
       </Grid>
 

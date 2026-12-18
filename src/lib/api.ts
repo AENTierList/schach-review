@@ -227,7 +227,7 @@ const ERROR_TEXTS: Record<string, string> = {
     "Zu viele Fehlversuche. Bitte warte 5 Minuten und versuche es erneut.",
   invalid_chesscom_username: "Ungültiger chess.com-Benutzername.",
   invalid_lichess_username: "Ungültiger Lichess-Benutzername.",
-  user_not_found: "Diesen Benutzer gibt es bei drachiianalysis nicht.",
+  user_not_found: "Diesen Benutzer gibt es bei ChessCheck nicht.",
   friend_self: "Du kannst dich nicht selbst hinzufügen.",
   already_friends: "Ihr seid schon befreundet.",
   too_many_friends: "Du hast die maximale Anzahl an Freunden erreicht.",

@@ -121,7 +121,7 @@ export default function ChessComInput({ onSelect }: Props) {
           renderInput={(params) => (
             <TextField
               {...params}
-              label="Enter your Chess.com username..."
+              label="Chess.com-Benutzername eingeben …"
               variant="outlined"
             />
           )}
@@ -141,11 +141,11 @@ export default function ChessComInput({ onSelect }: Props) {
             <CircularProgress />
           ) : isError ? (
             <span style={{ color: "salmon" }}>
-              User not found. Please check your username.
+              Benutzer nicht gefunden. Bitte prüfe den Namen.
             </span>
           ) : !games?.length ? (
             <span style={{ color: "salmon" }}>
-              No games found. Please check your username.
+              Keine Partien gefunden. Bitte prüfe den Namen.
             </span>
           ) : (
             <List sx={{ width: "100%" }}>

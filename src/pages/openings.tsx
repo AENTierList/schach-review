@@ -14,6 +14,7 @@ import {
   numberedSan,
   ProgressMap,
   saveLessonResult,
+  searchCourses,
 } from "@/lib/openingCourses";
 import { toDisplaySan } from "@/lib/review/chessText";
 import { playSoundFromMove } from "@/lib/sounds";
@@ -21,7 +22,15 @@ import { COLORS } from "@/sections/appShell/theme";
 import ReviewBoard from "@/sections/review/reviewBoard";
 import { MoveClassification as C } from "@/types/enums";
 import { Icon } from "@iconify/react";
-import { Box, Button, ButtonBase, Typography } from "@mui/material";
+import {
+  Box,
+  Button,
+  ButtonBase,
+  IconButton,
+  InputAdornment,
+  TextField,
+  Typography,
+} from "@mui/material";
 import { Chess } from "chess.js";
 import { useRouter } from "next/router";
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
@@ -152,8 +161,78 @@ function CourseCard({
   );
 }
 
+function SearchResults({
+  query,
+  progress,
+}: {
+  query: string;
+  progress: ProgressMap;
+}) {
+  const router = useRouter();
+  const results = searchCourses(query);
+  if (!results.length)
+    return (
+      <Typography
+        data-testid="opening-search-empty"
+        color="text.secondary"
+        fontSize={14}
+        mt={2.5}
+        textAlign="center"
+      >
+        Nichts gefunden. Versuch es mit dem Namen der Eröffnung (z. B.
+        „Spanisch“, „Ruy Lopez“, „Najdorf“) oder einem Zug wie „Nf3“.
+      </Typography>
+    );
+  return (
+    <Box data-testid="opening-search-results" mt={2}>
+      <Typography fontSize={13} color="text.secondary" mb={1}>
+        {results.length} {results.length === 1 ? "Kurs" : "Kurse"} gefunden
+      </Typography>
+      <Box display="flex" flexDirection="column" gap={1.25}>
+        {results.map(({ course, lessons }) => (
+          <Box key={course.id}>
+            <CourseCard course={course} progress={progress} />
+            {lessons.slice(0, 4).map((l) => (
+              <ButtonBase
+                key={l.id}
+                data-testid={`search-lesson-${l.id}`}
+                onClick={() => router.push(`/openings?l=${l.id}`)}
+                sx={{
+                  display: "flex",
+                  justifyContent: "flex-start",
+                  gap: 1,
+                  width: "100%",
+                  textAlign: "left",
+                  mt: 0.5,
+                  ml: 2,
+                  px: 1.5,
+                  py: 1,
+                  borderRadius: 2,
+                  backgroundColor: COLORS.surface,
+                  maxWidth: "calc(100% - 16px)",
+                }}
+              >
+                <Icon icon="mdi:subdirectory-arrow-right" width={18} />
+                <Typography fontSize={14} fontWeight={700}>
+                  {l.title}
+                </Typography>
+              </ButtonBase>
+            ))}
+            {lessons.length > 4 && (
+              <Typography fontSize={12} color="text.secondary" ml={4} mt={0.5}>
+                + {lessons.length - 4} weitere Lektionen
+              </Typography>
+            )}
+          </Box>
+        ))}
+      </Box>
+    </Box>
+  );
+}
+
 function Overview() {
   const [progress] = useProgress();
+  const [query, setQuery] = useState("");
   const lessons = COURSES.reduce((n, c) => n + c.lessons.length, 0);
   return (
     <Box px={2} pt={2} pb={4}>
@@ -164,34 +243,71 @@ function Overview() {
         deine Züge selbst, jeder Zug wird erklärt – mit Tipps, wenn du hängst.
       </Typography>
 
-      {GROUPS.map((g) => {
-        const list = COURSES.filter((c) => c.side === g.side);
-        if (!list.length) return null;
-        return (
-          <Box key={g.side} data-testid={`course-group-${g.side}`} mt={2.5}>
-            <Box display="flex" alignItems="center" gap={1} mb={1}>
-              <Box
-                width={18}
-                height={18}
-                borderRadius={1}
-                border={`1px solid ${COLORS.border}`}
-                sx={{ background: g.swatch }}
-              />
-              <Typography fontWeight={900} fontSize={18}>
-                {g.title}
-              </Typography>
-              <Typography fontSize={13} color="text.secondary">
-                {list.length} Kurse
-              </Typography>
+      <TextField
+        fullWidth
+        size="small"
+        placeholder="Eröffnung suchen, z. B. Spanisch, Najdorf, Gambit"
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+        sx={{ mt: 2 }}
+        slotProps={{
+          htmlInput: {
+            "data-testid": "opening-search",
+            "aria-label": "Eröffnung suchen",
+            enterKeyHint: "search",
+          },
+          input: {
+            startAdornment: (
+              <InputAdornment position="start">
+                <Icon icon="mdi:magnify" width={22} />
+              </InputAdornment>
+            ),
+            endAdornment: query ? (
+              <InputAdornment position="end">
+                <IconButton
+                  size="small"
+                  aria-label="Suche löschen"
+                  onClick={() => setQuery("")}
+                >
+                  <Icon icon="mdi:close" width={18} />
+                </IconButton>
+              </InputAdornment>
+            ) : undefined,
+          },
+        }}
+      />
+
+      {query.trim() && <SearchResults query={query} progress={progress} />}
+
+      {!query.trim() &&
+        GROUPS.map((g) => {
+          const list = COURSES.filter((c) => c.side === g.side);
+          if (!list.length) return null;
+          return (
+            <Box key={g.side} data-testid={`course-group-${g.side}`} mt={2.5}>
+              <Box display="flex" alignItems="center" gap={1} mb={1}>
+                <Box
+                  width={18}
+                  height={18}
+                  borderRadius={1}
+                  border={`1px solid ${COLORS.border}`}
+                  sx={{ background: g.swatch }}
+                />
+                <Typography fontWeight={900} fontSize={18}>
+                  {g.title}
+                </Typography>
+                <Typography fontSize={13} color="text.secondary">
+                  {list.length} Kurse
+                </Typography>
+              </Box>
+              <Box display="flex" flexDirection="column" gap={1.25}>
+                {list.map((c) => (
+                  <CourseCard key={c.id} course={c} progress={progress} />
+                ))}
+              </Box>
             </Box>
-            <Box display="flex" flexDirection="column" gap={1.25}>
-              {list.map((c) => (
-                <CourseCard key={c.id} course={c} progress={progress} />
-              ))}
-            </Box>
-          </Box>
-        );
-      })}
+          );
+        })}
 
       <Typography fontSize={12} color="text.secondary" mt={3}>
         Kursinhalte (übersetzt): OpenRep (CC BY-SA 4.0), Opening Gym

@@ -62,7 +62,7 @@ export default function ReviewBoard({
 }: ReviewBoardProps) {
   const pieceSet = useAtomValue(pieceSetAtom);
   const boardTheme =
-    BOARD_THEMES[useAtomValue(boardThemeAtom)] ?? BOARD_THEMES.braun;
+    BOARD_THEMES[useAtomValue(boardThemeAtom)] ?? BOARD_THEMES.standard;
 
   const customPieces = useMemo(
     () =>

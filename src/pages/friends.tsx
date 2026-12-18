@@ -237,7 +237,7 @@ export default function FriendsPage() {
       >
         <TextField
           size="small"
-          label="drachiianalysis-Benutzername"
+          label="ChessCheck-Benutzername"
           value={name}
           onChange={(e) => setName(e.target.value)}
           inputProps={{
@@ -307,7 +307,7 @@ export default function FriendsPage() {
           {data.friends.length === 0 && (
             <Typography color="text.secondary" fontSize={14}>
               Noch keine Freunde. Gib oben den Benutzernamen ein, mit dem sich
-              dein Freund bei drachiianalysis anmeldet.
+              dein Freund bei ChessCheck anmeldet.
             </Typography>
           )}
           {data.friends.map((f) => (

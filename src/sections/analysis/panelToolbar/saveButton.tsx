@@ -37,7 +37,9 @@ export default function SaveButton() {
 
   return (
     <ToolbarButton
-      tooltip={gameFromUrl ? "Game saved in database" : "Save game"}
+      tooltip={
+        gameFromUrl ? "Partie in der Datenbank gespeichert" : "Partie speichern"
+      }
       icon={gameFromUrl ? "ri:folder-check-line" : "ri:save-3-line"}
       onClick={handleSave}
       disabled={!enableSave}

@@ -87,7 +87,7 @@ export default function EvalGraph({
             x2={x(current)}
             y1={0}
             y2={height}
-            stroke="#81b64c"
+            stroke="#5596f2"
             strokeWidth={2.5}
             vectorEffect="non-scaling-stroke"
           />

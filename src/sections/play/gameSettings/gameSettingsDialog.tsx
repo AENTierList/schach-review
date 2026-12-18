@@ -66,14 +66,14 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
         white: {
           name:
             playerColor === Color.White
-              ? "You"
+              ? "Du"
               : ENGINE_LABELS[engineName].small,
           rating: playerColor === Color.White ? undefined : engineElo,
         },
         black: {
           name:
             playerColor === Color.Black
-              ? "You"
+              ? "Du"
               : ENGINE_LABELS[engineName].small,
           rating: playerColor === Color.Black ? undefined : engineElo,
         },
@@ -108,15 +108,14 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
   return (
     <Dialog open={open} onClose={handleClose} maxWidth="md" fullWidth>
       <DialogTitle marginY={1} variant="h5">
-        Set game parameters
+        Partie einstellen
       </DialogTitle>
       <DialogContent sx={{ paddingBottom: 0 }}>
         <Typography>
-          {ENGINE_LABELS[DEFAULT_ENGINE].small} is the default engine if your
-          device support its requirements. It offers the best balance between
-          speed and strength. {ENGINE_LABELS[STRONGEST_ENGINE].small} is the
-          strongest engine available, note that it requires a one time download
-          of 75MB.
+          {ENGINE_LABELS[DEFAULT_ENGINE].small} ist die Standard-Engine, wenn
+          dein Gerät sie unterstützt. Sie bietet die beste Balance aus Tempo und
+          Spielstärke. {ENGINE_LABELS[STRONGEST_ENGINE].small} ist die stärkste
+          Engine; sie braucht einmalig einen Download von 75 MB.
         </Typography>
         <Grid
           marginTop={4}
@@ -152,7 +151,7 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
           </Grid>
 
           <Slider
-            label="Bot Elo rating"
+            label="Elo des Bots"
             value={engineElo}
             setValue={setEngineElo}
             min={1320}
@@ -176,8 +175,8 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
               }
               label={
                 playerColor === Color.White
-                  ? "You play as White"
-                  : "You play as Black"
+                  ? "Du spielst Weiß"
+                  : "Du spielst Schwarz"
               }
             />
           </FormGroup>
@@ -210,7 +209,7 @@ export default function GameSettingsDialog({ open, onClose }: Props) {
           Cancel
         </Button>
         <Button variant="contained" onClick={handleGameStart}>
-          Start game
+          Partie starten
         </Button>
       </DialogActions>
     </Dialog>

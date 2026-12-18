@@ -1,3 +1,4 @@
+import { needsOnboarding } from "@/lib/onboarding";
 import {
   CssBaseline,
   GlobalStyles,
@@ -51,10 +52,10 @@ export default function AppShell({ children }: PropsWithChildren) {
     if (!user && !isPublic) {
       router.replace("/login");
     } else if (user && route === "/login") {
-      router.replace(user.chesscomUsername ? "/" : "/onboarding");
+      router.replace(needsOnboarding(user) ? "/onboarding" : "/");
     } else if (
       user &&
-      !user.chesscomUsername &&
+      needsOnboarding(user) &&
       !isPublic &&
       route !== "/onboarding"
     ) {
@@ -66,7 +67,7 @@ export default function AppShell({ children }: PropsWithChildren) {
     !isPublic &&
     (isLoading ||
       (!user && !isError) ||
-      (user && !user.chesscomUsername && route !== "/onboarding"));
+      (user && needsOnboarding(user) && route !== "/onboarding"));
   const showNav = !NO_NAV_ROUTES.has(route) && !!user;
   const mode = useResolvedMode();
   const { offline } = usePwa();

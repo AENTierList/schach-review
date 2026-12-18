@@ -47,7 +47,7 @@ const getResultSpecs = (
     (result === "0-1" && perspectiveUserColor === "black")
   ) {
     return {
-      label: result === "1-0" ? "White won" : "Black won",
+      label: result === "1-0" ? "Weiß gewinnt" : "Schwarz gewinnt",
       color: theme.palette.success.main,
       bgColor: `${theme.palette.success.main}1A`,
     };
@@ -58,7 +58,7 @@ const getResultSpecs = (
     (result === "0-1" && perspectiveUserColor === "white")
   ) {
     return {
-      label: result === "1-0" ? "White won" : "Black won",
+      label: result === "1-0" ? "Weiß gewinnt" : "Schwarz gewinnt",
       color: theme.palette.error.main,
       bgColor: `${theme.palette.error.main}1A`,
     };
@@ -66,14 +66,14 @@ const getResultSpecs = (
 
   if (result === "1/2-1/2") {
     return {
-      label: "Draw",
+      label: "Remis",
       color: theme.palette.info.main,
       bgColor: `${theme.palette.info.main}1A`,
     };
   }
 
   return {
-    label: "Game in Progress",
+    label: "Partie läuft",
     color: theme.palette.text.secondary,
     bgColor: theme.palette.action.hover,
   };

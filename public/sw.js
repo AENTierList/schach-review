@@ -1,4 +1,4 @@
-/* drachiianalysis Service Worker: Offline-Modus, schnelle Starts, Benachrichtigungen. */
+/* ChessCheck Service Worker: Offline-Modus, schnelle Starts, Benachrichtigungen. */
 const VERSION = "v3";
 const STATIC = `static-${VERSION}`;
 const PAGES = `pages-${VERSION}`;

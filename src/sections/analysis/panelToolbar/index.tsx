@@ -48,14 +48,14 @@ export default function PanelToolBar() {
         {isSmOrGreater && <FlipBoardButton />}
 
         <ToolbarButton
-          tooltip="Reset board"
+          tooltip="Brett zurücksetzen"
           onClick={() => resetBoard()}
           icon="ri:skip-back-line"
           disabled={boardHistory.length === 0}
         />
 
         <ToolbarButton
-          tooltip="Go to previous move"
+          tooltip="Vorheriger Zug"
           onClick={() => undoBoardMove()}
           icon="ri:arrow-left-s-line"
           disabled={boardHistory.length === 0}

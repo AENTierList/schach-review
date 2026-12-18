@@ -47,7 +47,7 @@ test("Review: Zeit-Auswertung, Spielstärke, Bilanz, Motive, Export, Erkunden", 
   expect(file.suggestedFilename()).toMatch(/\.pgn$/);
   const text = await (await file.createReadStream()).toArray();
   const pgn = Buffer.concat(text).toString("utf8");
-  expect(pgn).toContain('[Annotator "drachiianalysis');
+  expect(pgn).toContain('[Annotator "ChessCheck');
   expect(pgn).toContain("Qb8+");
 
   // Längstes Nachdenken antippen → springt zu Qb8+
@@ -186,11 +186,9 @@ test("Freunde: Anfrage annehmen, Statistik vergleichen, Highlights", async ({
     "Ø Genauigkeit"
   );
   await expect(page.getByTestId("feed-item")).toContainText("Anna");
-  await page.getByLabel("drachiianalysis-Benutzername").fill("Niemand");
+  await page.getByLabel("ChessCheck-Benutzername").fill("Niemand");
   await page.getByRole("button", { name: "Hinzufügen" }).click();
-  await expect(
-    page.getByText(/gibt es bei drachiianalysis nicht/)
-  ).toBeVisible();
+  await expect(page.getByText(/gibt es bei ChessCheck nicht/)).toBeVisible();
   await noHorizontalScroll(page);
   await page.screenshot({
     path: shot("freunde", info.project.name),

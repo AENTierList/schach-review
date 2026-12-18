@@ -2,8 +2,8 @@
  * Zentrale App-Konstanten. Den App-Namen NUR hier ändern.
  * Manifest, Seitentitel und Texte lesen ihn von hier.
  */
-export const APP_NAME = "drachiianalysis";
-export const APP_SHORT_NAME = "drachiianalysis";
+export const APP_NAME = "ChessCheck";
+export const APP_SHORT_NAME = "ChessCheck";
 export const APP_DESCRIPTION =
   "Kostenlose Partieanalyse für deine chess.com- und Lichess-Partien – direkt auf dem Handy.";
 

@@ -47,6 +47,8 @@ export interface Course {
   description?: string;
   /** Kernideen als Stichpunkte */
   ideas?: string[];
+  /** Zusätzliche Suchbegriffe (englischer Name, ECO) */
+  aliases?: string;
   lessons: Lesson[];
 }
 
@@ -71,9 +73,52 @@ export const fenAt = (lesson: Lesson, ply: number): string => {
 export const isLearnerMove = (lesson: Lesson, ply: number) =>
   ply >= lesson.drillStartPly && (ply % 2 === 0 ? "w" : "b") === lesson.side;
 
-/** Halbzug in SAN mit Zugnummer: „3. Lc4“ / „3… Lc5“ */
+/** Halbzug in SAN mit Zugnummer: „3. Bc4“ / „3… Bc5“ */
 export const numberedSan = (ply: number, san: string) =>
   `${Math.floor(ply / 2) + 1}${ply % 2 === 0 ? "." : "…"} ${san}`;
+
+// --- Suche ----------------------------------------------------------------
+
+/** Kleinbuchstaben, ohne Akzente/Umlaut-Punkte, „ß“ → „ss“ */
+export const normalize = (s: string) =>
+  s
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/ß/g, "ss")
+    .replace(/[^a-z0-9.+#=]+/g, " ")
+    .trim();
+
+export interface CourseMatch {
+  course: Course;
+  /** Lektionen, deren Titel passt (leer, wenn der Kurs selbst passt) */
+  lessons: Lesson[];
+}
+
+/** Kurse und Lektionen zu einem Suchtext; alle Wörter müssen vorkommen */
+export const searchCourses = (query: string): CourseMatch[] => {
+  const words = normalize(query).split(" ").filter(Boolean);
+  if (!words.length) return [];
+  const hit = (text: string) => {
+    const t = normalize(text);
+    return words.every((w) => t.includes(w));
+  };
+  const out: CourseMatch[] = [];
+  for (const course of COURSES) {
+    const courseText = [
+      course.title,
+      course.sub,
+      course.description ?? "",
+      course.aliases ?? "",
+    ].join(" ");
+    const lessons = course.lessons.filter((l) =>
+      hit(`${l.title} ${l.chapter ?? ""} ${l.eco ?? ""} ${courseText}`)
+    );
+    if (hit(courseText)) out.push({ course, lessons: [] });
+    else if (lessons.length) out.push({ course, lessons });
+  }
+  return out;
+};
 
 // --- Fortschritt -----------------------------------------------------------
 

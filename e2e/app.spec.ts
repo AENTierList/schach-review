@@ -17,9 +17,7 @@ test("Registrierung → chess.com verknüpfen → Startseite", async ({
   await mockApis(page);
   await page.goto("/");
   await expect(page).toHaveURL(/\/login/);
-  await expect(
-    page.getByRole("heading", { name: "drachiianalysis" })
-  ).toBeVisible();
+  await expect(page.getByRole("heading", { name: "ChessCheck" })).toBeVisible();
   await page.screenshot({ path: shot("login", info.project.name) });
 
   await page.getByRole("tab", { name: "Registrieren" }).click();
@@ -36,9 +34,38 @@ test("Registrierung → chess.com verknüpfen → Startseite", async ({
   await page.screenshot({ path: shot("onboarding", info.project.name) });
   await page.getByRole("button", { name: "Ja, verknüpfen" }).click();
 
+  // Schritt 2: Lichess – hier überspringen
+  await expect(
+    page.getByRole("heading", { name: "Spielst du auch auf Lichess?" })
+  ).toBeVisible();
+  await expect(page.getByLabel("Lichess-Benutzername")).toBeVisible();
+  await page.getByTestId("skip-lichess").click();
+
   await expect(page).toHaveURL(/\/$/);
   await expect(page.getByText("Letzte 14 Partien")).toBeVisible();
   await noHorizontalScroll(page);
+});
+
+test("Registrierung: beide Konten überspringen", async ({ page }) => {
+  await mockApis(page);
+  await page.goto("/login");
+  await page.getByRole("tab", { name: "Registrieren" }).click();
+  await page.getByLabel("Benutzername").fill("Ohne");
+  await page.getByLabel("Passwort", { exact: true }).fill("geheim123");
+  await page.getByLabel("Passwort wiederholen").fill("geheim123");
+  await page.getByRole("button", { name: "Konto erstellen" }).click();
+
+  await expect(page).toHaveURL(/\/onboarding/);
+  await expect(page.getByText("Schritt 1 von 2")).toBeVisible();
+  await page.getByTestId("skip-chesscom").click();
+  await expect(page.getByText("Schritt 2 von 2")).toBeVisible();
+  await page.getByTestId("skip-lichess").click();
+
+  await expect(page).toHaveURL(/\/$/);
+  // bleibt auf der Startseite, auch nach dem Neuladen
+  await page.reload();
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.getByText("Noch keine Partien")).toBeVisible();
 });
 
 test("Startseite: Ratings, Form, Partieliste, Filter", async ({

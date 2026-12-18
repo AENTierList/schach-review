@@ -9,7 +9,7 @@ export default function EngineSettingsButton() {
   return (
     <>
       <Fab
-        title="Engine settings"
+        title="Engine-Einstellungen"
         color="secondary"
         size="small"
         sx={{

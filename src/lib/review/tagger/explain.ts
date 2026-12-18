@@ -196,13 +196,13 @@ const MATE_NAME: Partial<Record<TagKind, string>> = {
   dovetailMate: "ein Schwalbenschwanz-Matt",
 };
 
-/** Zug der Lösung an Index j (Puzzle-Index) als „14. Sf7+“ */
+/** Zug der Lösung an Index j (Puzzle-Index) als „14. Nf7+“ */
 const moveAt = (t: Tactic, j: number) => {
   const k = Math.max(0, j - 1);
   return t.san[k] ? `${t.numbers[k]} ${t.san[k]}` : "";
 };
 
-/** Kurzbeschreibung des Motivs, z. B. „eine Gabel: 14. Sf7+ greift König und Dame an“ */
+/** Kurzbeschreibung des Motivs, z. B. „eine Gabel: 14. Nf7+ greift König und Dame an“ */
 export const motifPhrase = (
   t: Tactic,
   nominative = false,
@@ -216,7 +216,7 @@ export const motifPhrase = (
 const motifPhraseAcc = (t: Tactic, short: boolean): string => {
   const { main, puzzle } = t;
   const full = moveAt(t, main.at);
-  // „mit 14. Sf7+“ – oder nichts, wenn der Zug schon genannt ist
+  // „mit 14. Nf7+“ – oder nichts, wenn der Zug schon genannt ist
   const withMove = short ? "" : ` mit ${full}`;
   const move = full;
   const pieceOn = (s: number) => puzzle.b(main.at).pieceAt(s);

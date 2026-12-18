@@ -246,7 +246,7 @@ export default function SummaryExtras({
   const opp = userColor === "w" ? review.black : review.white;
   const pieceSet = useAtomValue(pieceSetAtom);
   const board =
-    BOARD_THEMES[useAtomValue(boardThemeAtom)] ?? BOARD_THEMES.braun;
+    BOARD_THEMES[useAtomValue(boardThemeAtom)] ?? BOARD_THEMES.standard;
   const [gifProgress, setGifProgress] = useState<number | null>(null);
   const [exportMsg, setExportMsg] = useState<string | null>(null);
 

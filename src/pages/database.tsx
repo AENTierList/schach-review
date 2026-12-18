@@ -18,7 +18,7 @@ import { PageTitle } from "@/components/pageTitle";
 
 const gridLocaleText: GridLocaleText = {
   ...GRID_DEFAULT_LOCALE_TEXT,
-  noRowsLabel: "No games found",
+  noRowsLabel: "Keine Partien gefunden",
 };
 
 export default function GameDatabase() {
@@ -30,7 +30,7 @@ export default function GameDatabase() {
   const handleDeleteGameRow = useCallback(
     (id: GridRowId) => async () => {
       if (typeof id !== "number") {
-        throw new Error("Unable to remove game");
+        throw new Error("Partie konnte nicht gelöscht werden");
       }
       await deleteGame(id);
     },
@@ -40,7 +40,7 @@ export default function GameDatabase() {
   const handleCopyGameRow = useCallback(
     (id: GridRowId) => async () => {
       if (typeof id !== "number") {
-        throw new Error("Unable to copy game");
+        throw new Error("Partie konnte nicht kopiert werden");
       }
       await navigator.clipboard?.writeText?.(games[id - 1].pgn);
     },
@@ -51,54 +51,54 @@ export default function GameDatabase() {
     () => [
       {
         field: "event",
-        headerName: "Event",
+        headerName: "Turnier",
         width: 150,
       },
       {
         field: "site",
-        headerName: "Site",
+        headerName: "Ort",
         width: 150,
       },
       {
         field: "date",
-        headerName: "Date",
+        headerName: "Datum",
         width: 150,
       },
       {
         field: "round",
-        headerName: "Round",
+        headerName: "Runde",
         headerAlign: "center",
         align: "center",
         width: 150,
       },
       {
         field: "whiteLabel",
-        headerName: "White",
+        headerName: "Weiß",
         width: 200,
         headerAlign: "center",
         align: "center",
         valueGetter: (_, row) =>
-          `${row.white.name ?? "Unknown"} (${row.white.rating ?? "?"})`,
+          `${row.white.name ?? "Unbekannt"} (${row.white.rating ?? "?"})`,
       },
       {
         field: "result",
-        headerName: "Result",
+        headerName: "Ergebnis",
         headerAlign: "center",
         align: "center",
         width: 100,
       },
       {
         field: "blackLabel",
-        headerName: "Black",
+        headerName: "Schwarz",
         width: 200,
         headerAlign: "center",
         align: "center",
         valueGetter: (_, row) =>
-          `${row.black.name ?? "Unknown"} (${row.black.rating ?? "?"})`,
+          `${row.black.name ?? "Unbekannt"} (${row.black.rating ?? "?"})`,
       },
       {
         field: "eval",
-        headerName: "Evaluation",
+        headerName: "Bewertung",
         type: "boolean",
         headerAlign: "center",
         align: "center",
@@ -108,7 +108,7 @@ export default function GameDatabase() {
       {
         field: "openEvaluation",
         type: "actions",
-        headerName: "Analyze",
+        headerName: "Analysieren",
         width: 100,
         cellClassName: "actions",
         getActions: ({ id }) => {
@@ -117,7 +117,7 @@ export default function GameDatabase() {
               icon={
                 <Icon icon="streamline:magnifying-glass-solid" width="20px" />
               }
-              label="Open Evaluation"
+              label="Analyse öffnen"
               onClick={() =>
                 router.push({ pathname: "/", query: { gameId: id } })
               }
@@ -130,7 +130,7 @@ export default function GameDatabase() {
       {
         field: "delete",
         type: "actions",
-        headerName: "Delete",
+        headerName: "Löschen",
         width: 100,
         cellClassName: "actions",
         getActions: ({ id }) => {
@@ -139,7 +139,7 @@ export default function GameDatabase() {
               icon={
                 <Icon icon="mdi:delete-outline" color={red[400]} width="20px" />
               }
-              label="Delete"
+              label="Löschen"
               onClick={handleDeleteGameRow(id)}
               color="inherit"
               key={`${id}-delete-button`}
@@ -150,7 +150,7 @@ export default function GameDatabase() {
       {
         field: "copy pgn",
         type: "actions",
-        headerName: "Copy pgn",
+        headerName: "PGN kopieren",
         width: 100,
         cellClassName: "actions",
         getActions: ({ id }) => {
@@ -159,7 +159,7 @@ export default function GameDatabase() {
               icon={
                 <Icon icon="ri:clipboard-line" color={blue[400]} width="20px" />
               }
-              label="Copy pgn"
+              label="PGN kopieren"
               onClick={handleCopyGameRow(id)}
               color="inherit"
               key={`${id}-copy-button`}
@@ -187,14 +187,15 @@ export default function GameDatabase() {
 
       <Grid container justifyContent="center" alignItems="center" size={12}>
         <Typography variant="subtitle2">
-          You have {games.length} game{games.length !== 1 && "s"} in your
-          database
+          {games.length === 1
+            ? "1 Partie in deiner Datenbank"
+            : `${games.length} Partien in deiner Datenbank`}
         </Typography>
       </Grid>
 
       <Grid maxWidth="100%" minWidth="50px">
         <DataGrid
-          aria-label="Games list"
+          aria-label="Partieliste"
           rows={games}
           columns={columns}
           disableColumnMenu

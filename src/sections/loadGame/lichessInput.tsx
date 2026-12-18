@@ -120,7 +120,7 @@ export default function LichessInput({ onSelect }: Props) {
           renderInput={(params) => (
             <TextField
               {...params}
-              label="Enter your Lichess username..."
+              label="Lichess-Benutzername eingeben …"
               variant="outlined"
             />
           )}
@@ -140,11 +140,11 @@ export default function LichessInput({ onSelect }: Props) {
             <CircularProgress />
           ) : isError ? (
             <span style={{ color: "salmon" }}>
-              User not found. Please check your username.
+              Benutzer nicht gefunden. Bitte prüfe den Namen.
             </span>
           ) : !games?.length ? (
             <span style={{ color: "salmon" }}>
-              No games found. Please check your username.
+              Keine Partien gefunden. Bitte prüfe den Namen.
             </span>
           ) : (
             <List sx={{ width: "100%" }}>

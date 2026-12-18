@@ -399,7 +399,7 @@ export default function ProfilePage() {
         gap={2}
         sx={{
           background:
-            "radial-gradient(circle at 15% 40%, rgba(129,182,76,0.18), transparent 60%)",
+            "radial-gradient(circle at 15% 40%, rgba(85,150,242,0.18), transparent 60%)",
         }}
       >
         <Avatar

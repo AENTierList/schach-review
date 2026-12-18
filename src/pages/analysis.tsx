@@ -132,7 +132,7 @@ export default function GameAnalysis() {
               />
 
               <Tab
-                label="Graph"
+                label="Verlauf"
                 id="tab2"
                 icon={<Icon icon="mdi:chart-line" height={15} />}
                 iconPosition="start"

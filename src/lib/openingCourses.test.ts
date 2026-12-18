@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { Chess } from "chess.js";
-import { COURSES, fenAt, isLearnerMove } from "./openingCourses";
+import { COURSES, fenAt, isLearnerMove, searchCourses } from "./openingCourses";
 
 const lessons = COURSES.flatMap((c) =>
   c.lessons.map((l) => [l.id, l, c] as const)
@@ -30,7 +30,7 @@ describe("Eröffnungskurse", () => {
     expect(COURSES.filter((c) => /italienisch/i.test(c.title))).toHaveLength(1);
   });
 
-  it("ist auf Deutsch (keine englischen Figurenkürzel in Texten)", () => {
+  it("nutzt die klassische Notation N, B, R, Q, K (keine S, L, T, D)", () => {
     const texts = COURSES.flatMap((c) => [
       c.title,
       c.sub,
@@ -40,10 +40,10 @@ describe("Eröffnungskurse", () => {
         ...l.moves.map((m) => m.comment ?? ""),
       ]),
     ]);
-    const english = texts.filter((t) =>
-      /(^|[\s(.])(\d+\.+\s?)?[NBRQ][a-h]?[1-8]?x?[a-h][1-8]/.test(t)
+    const german = texts.filter((t) =>
+      /(^|[\s(.])(\d+\.+\s?)?[SLTD][a-h]?[1-8]?x?[a-h][1-8]/.test(t)
     );
-    expect(english).toEqual([]);
+    expect(german).toEqual([]);
   });
 
   it.each(lessons)(
@@ -68,4 +68,26 @@ describe("Eröffnungskurse", () => {
         expect(l.drillStartPly % 2).toBe(l.side === "w" ? 0 : 1);
     }
   );
+});
+
+describe("Kurssuche", () => {
+  const ids = (q: string) => searchCourses(q).map((m) => m.course.id);
+
+  it("findet deutsche und englische Namen, ohne Groß-/Kleinschreibung", () => {
+    expect(ids("spanisch")).toContain("og-ruy-lopez");
+    expect(ids("Ruy Lopez")).toContain("og-ruy-lopez");
+    expect(ids("NAJDORF")).toEqual(["og-sicilian-najdorf"]);
+    expect(ids("konigsgambit")).toContain("og-kings-gambit");
+  });
+
+  it("findet einzelne Lektionen über ihren Titel", () => {
+    const m = searchCourses("Elefantenfalle");
+    expect(m.length).toBeGreaterThan(0);
+    expect(m.some((x) => x.lessons.length > 0)).toBe(true);
+  });
+
+  it("liefert nichts für leere oder unpassende Suchen", () => {
+    expect(searchCourses("  ")).toEqual([]);
+    expect(searchCourses("xyzxyz")).toEqual([]);
+  });
 });

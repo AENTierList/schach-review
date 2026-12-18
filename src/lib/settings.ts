@@ -37,9 +37,9 @@ export type ThemeMode = "dark" | "light" | "system";
 export const themeModeAtom = atomWithStorage<ThemeMode>("themeMode", "dark");
 
 export const BOARD_THEMES = {
-  braun: { label: "Holz", light: "#f0d9b5", dark: "#b58863" },
+  standard: { label: "Standard", light: "#f2f6fa", dark: "#5596f2" },
   gruen: { label: "Turnier", light: "#eeeed2", dark: "#769656" },
-  blau: { label: "Eis", light: "#dee3e6", dark: "#8ca2ad" },
+  braun: { label: "Holz", light: "#f0d9b5", dark: "#b58863" },
   lila: { label: "Lila", light: "#e9e1f4", dark: "#9478b5" },
   marmor: { label: "Marmor", light: "#e8e6e1", dark: "#7c7a76" },
   niki: { label: "Niki", light: "#f3eef1", dark: "#eb93a3" },
@@ -47,5 +47,5 @@ export const BOARD_THEMES = {
 export type BoardThemeKey = keyof typeof BOARD_THEMES;
 export const boardThemeAtom = atomWithStorage<BoardThemeKey>(
   "boardTheme",
-  "braun"
+  "standard"
 );

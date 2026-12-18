@@ -15,16 +15,19 @@ const COACH_META = {
     file: "sicilian.pgn",
     title: "Gegen Sizilianisch",
     sub: "1. e4 c5 – mit d4 das Zentrum öffnen",
+    aliases: "Sicilian Open Sicilian B20-B99",
   },
   franzoesisch: {
     file: "french.pgn",
     title: "Gegen Französisch",
     sub: "1. e4 e6 – Vorstoßvariante mit e5",
+    aliases: "French Advance C02",
   },
   "caro-kann": {
     file: "caro-kann.pgn",
     title: "Gegen Caro-Kann",
     sub: "1. e4 c6 – Vorstoßvariante mit e5",
+    aliases: "Caro-Kann Advance B12",
   },
 };
 
@@ -34,13 +37,16 @@ const parseGames = (text) =>
     .map((g) => g.trim())
     .filter(Boolean);
 
-// Ein paar Coach-Texte enthalten englische Kürzel („...Nc6“) – auf Deutsch umstellen
-const GERMAN_PIECE = { N: "S", B: "L", R: "T", Q: "D", K: "K" };
-const germanSan = (text) =>
-  text?.replace(
-    /(^|[\s(.])((?:\d+\.+\s?)?)([NBRQK])([a-h]?[1-8]?x?[a-h][1-8])/g,
-    (_, pre, num, p, rest) => pre + num + GERMAN_PIECE[p] + rest
-  );
+// Die Coach-Texte nutzen deutsche Kürzel (Sf3, Lc4 …) – die App zeigt überall
+// die klassische Notation N, B, R, Q, K.
+const ENGLISH_PIECE = { S: "N", L: "B", T: "R", D: "Q", K: "K" };
+const englishSan = (text) =>
+  text
+    ?.replace(
+      /(^|[\s(.\-/„"…])((?:\d+\.+\s?)?)([SLTDK])([a-h]?[1-8]?x?[a-h][1-8])/g,
+      (_, pre, num, p, rest) => pre + num + ENGLISH_PIECE[p] + rest
+    )
+    .replace(/=([SLTD])/g, (_, p) => "=" + ENGLISH_PIECE[p]);
 
 const parseCoachGame = (raw) => {
   const headers = {};
@@ -61,9 +67,9 @@ const parseCoachGame = (raw) => {
         .replace(/\[%hint[12] [^\]]*\]/g, "")
         .replace(/\s+/g, " ")
         .trim();
-      last.comment = germanSan(c);
-      if (h1) last.hint1 = germanSan(h1[1].trim());
-      if (h2) last.hint2 = germanSan(h2[1].trim());
+      last.comment = englishSan(c);
+      if (h1) last.hint1 = englishSan(h1[1].trim());
+      if (h2) last.hint2 = englishSan(h2[1].trim());
     } else if (t[2] !== undefined) {
       continue;
     } else {
@@ -75,8 +81,8 @@ const parseCoachGame = (raw) => {
   }
   return {
     id: headers.LessonId,
-    title: germanSan(headers.LessonTitle),
-    goal: germanSan(headers.LessonGoal),
+    title: englishSan(headers.LessonTitle),
+    goal: englishSan(headers.LessonGoal),
     eco: headers.ECO,
     side: headers.TrainingSide === "Black" ? "b" : "w",
     drillStartPly: Number(headers.DrillStartPly) || 0,
@@ -98,6 +104,7 @@ const coachCourses = COACH.map((id) => {
     sub: meta.sub,
     side: "w",
     source: "coach",
+    aliases: meta.aliases,
     lessons: parseGames(text).map(parseCoachGame),
   };
 });
@@ -221,6 +228,11 @@ const importedCourses = selectedCourses().map((c) => {
     source: c.source,
     lessons,
   };
+  // Suchbegriffe: englischer Originalname und ECO-Codes
+  course.aliases = [c.title, c.slug.replace(/-/g, " "), c.eco]
+    .flat()
+    .filter(Boolean)
+    .join(" | ");
   const description = t(c.description);
   if (description) course.description = description;
   const ideas = (c.ideas ?? []).map(t).filter(Boolean);

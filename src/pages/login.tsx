@@ -1,4 +1,5 @@
 import { APP_NAME } from "@/config/app";
+import { needsOnboarding } from "@/lib/onboarding";
 import { useAuth } from "@/hooks/useAuth";
 import { api, errorText } from "@/lib/api";
 import { COLORS } from "@/sections/appShell/theme";
@@ -41,7 +42,7 @@ export default function LoginPage() {
           ? await api.login(username.trim(), password)
           : await api.register(username.trim(), password);
       setUser(user);
-      router.replace(user.chesscomUsername ? "/" : "/onboarding");
+      router.replace(needsOnboarding(user) ? "/onboarding" : "/");
     } catch (err) {
       setError(errorText(err));
     } finally {

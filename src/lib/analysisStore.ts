@@ -14,6 +14,7 @@ interface StoreSchema extends DBSchema {
 let dbPromise: Promise<IDBPDatabase<StoreSchema>> | null = null;
 const db = () => {
   if (!dbPromise) {
+    // Datenbankname bleibt (alter App-Name), sonst gingen gespeicherte Analysen verloren
     dbPromise = openDB<StoreSchema>("drachiianalysis", 1, {
       upgrade(d) {
         d.createObjectStore("analyses", { keyPath: "gameId" });

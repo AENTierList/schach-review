@@ -18,15 +18,17 @@ export default function GameRecap() {
   const getResultLabel = () => {
     if (game.isCheckmate()) {
       const winnerColor = game.turn() === "w" ? Color.Black : Color.White;
-      const winnerLabel = winnerColor === playerColor ? "You" : "Stockfish";
-      return `${winnerLabel} won by checkmate !`;
+      const winnerLabel = winnerColor === playerColor ? "Du" : "Stockfish";
+      return `${winnerLabel} gewinnt durch Schachmatt!`;
     }
-    if (game.isInsufficientMaterial()) return "Draw by insufficient material";
-    if (game.isStalemate()) return "Draw by stalemate";
-    if (game.isThreefoldRepetition()) return "Draw by threefold repetition";
-    if (game.isDraw()) return "Draw by fifty-move rule";
+    if (game.isInsufficientMaterial())
+      return "Remis durch ungenügendes Material";
+    if (game.isStalemate()) return "Remis durch Patt";
+    if (game.isThreefoldRepetition())
+      return "Remis durch dreifache Stellungswiederholung";
+    if (game.isDraw()) return "Remis durch die 50-Züge-Regel";
 
-    return "You resigned";
+    return "Du hast aufgegeben";
   };
 
   const handleOpenGameAnalysis = async () => {
@@ -51,7 +53,7 @@ export default function GameRecap() {
       </Grid>
 
       <Button variant="outlined" onClick={handleOpenGameAnalysis}>
-        Open game analysis
+        Partie analysieren
       </Button>
     </Grid>
   );

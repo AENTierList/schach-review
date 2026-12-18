@@ -67,7 +67,7 @@ test("Openings: Kurs öffnen, Lektion mit Fehlversuch und Tipp durchspielen", as
   });
 
   await page.getByRole("button", { name: "Weiter" }).click();
-  await expect(fb).toContainText("Sizilianisch gegen ...Sc6");
+  await expect(fb).toContainText("Sizilianisch gegen ...Nc6");
   await page.getByRole("button", { name: "Beenden" }).click();
   await expect(page.getByTestId("lesson-sicilian-white-d6")).toBeVisible();
   await page.getByRole("button", { name: "Alle Kurse" }).click();
@@ -113,4 +113,30 @@ test("Openings: Kurs mit Schwarz – Brett gedreht, Falle durchspielen", async (
   const a8 = await page.locator('[data-square="a8"]').first().boundingBox();
   const h1 = await page.locator('[data-square="h1"]').first().boundingBox();
   expect(a8!.y).toBeGreaterThan(h1!.y);
+});
+
+test("Openings: Suche findet Kurse und Lektionen", async ({ page }) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/openings");
+  const search = page.getByTestId("opening-search");
+  await search.fill("ruy lopez");
+  const results = page.getByTestId("opening-search-results");
+  await expect(results).toContainText("1 Kurs gefunden");
+  await expect(page.getByTestId("course-og-ruy-lopez")).toBeVisible();
+  await expect(page.getByTestId("course-group-w")).toHaveCount(0);
+
+  await search.fill("Elefantenfalle");
+  await expect(
+    page.locator('[data-testid^="search-lesson-"]').first()
+  ).toBeVisible();
+  await page.locator('[data-testid^="search-lesson-"]').first().click();
+  await expect(page.getByTestId("opening-feedback")).toContainText(
+    "Elefantenfalle"
+  );
+
+  await page.goto("/openings");
+  await page.getByTestId("opening-search").fill("xyzxyz");
+  await expect(page.getByTestId("opening-search-empty")).toBeVisible();
+  await page.getByRole("button", { name: "Suche löschen" }).click();
+  await expect(page.getByTestId("course-group-w")).toBeVisible();
 });

@@ -30,7 +30,7 @@ export const reviewToPgn = (
     Event: "?",
     Site: "?",
     ...headers,
-    Annotator: "drachiianalysis (Stockfish 19)",
+    Annotator: "ChessCheck (Stockfish 19)",
     WhiteAccuracy: review.white.accuracy.toFixed(1),
     BlackAccuracy: review.black.accuracy.toFixed(1),
   })

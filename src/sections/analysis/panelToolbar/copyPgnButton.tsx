@@ -7,7 +7,7 @@ export const CopyPgnButton = () => {
 
   return (
     <ToolbarButton
-      tooltip="Copy PGN"
+      tooltip="PGN kopieren"
       onClick={() => {
         navigator.clipboard?.writeText?.(game.pgn());
       }}

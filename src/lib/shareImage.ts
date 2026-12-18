@@ -70,7 +70,7 @@ export const renderShareImage = async (d: ShareData): Promise<Blob> => {
   if (logo) ctx.drawImage(logo, 90, 110, 120, 120);
   ctx.fillStyle = P.green;
   ctx.font = font(40, 900);
-  ctx.fillText("drachiianalysis", 236, 160);
+  ctx.fillText("ChessCheck", 236, 160);
   ctx.fillStyle = P.textMuted;
   ctx.font = font(32, 500);
   ctx.fillText("Meine Schach-Statistik", 236, 210);
@@ -100,7 +100,7 @@ export const renderShareImage = async (d: ShareData): Promise<Blob> => {
 
   // große Kennzahl
   roundRect(ctx, 90, 760, W - 180, 340, 36);
-  ctx.fillStyle = "rgba(129,182,76,0.16)";
+  ctx.fillStyle = "rgba(85,150,242,0.16)";
   ctx.fill();
   ctx.fillStyle = P.green;
   ctx.font = font(40, 800);
