@@ -62,3 +62,10 @@ public/piece/reillycraig | [Reilly Craig](https://instagram.com/fader_) |
 public/piece/symmetric | [Arcticpenguins](https://github.com/lichess-org/lichobile/issues/215) |
 public/sounds | [Lichess](https://github.com/lichess-org/lila) | [GNU AGPL v3](https://github.com/lichess-org/lila?tab=License-2-ov-file)
 public/piece/riohacha | |
+
+## Weitere Quellen
+
+Pfad | Quelle | Lizenz
+--- | --- | ---
+src/lib/review/tagger | [ornicar/lichess-puzzler](https://github.com/ornicar/lichess-puzzler) (tagger/cook.py, util.py, test.py) | AGPL-3.0
+scripts/opening-courses, src/data/openingCourses.json | [scmstorz/chess-opening-coach](https://github.com/scmstorz/chess-opening-coach), © 2026 Sacha Storz | MIT

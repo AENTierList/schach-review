@@ -15,6 +15,7 @@ import { nonPawnMaterial, toDisplaySan, uciLineToSan } from "./chessText";
 import { buildComment } from "./comments";
 import { extractClocks } from "./clock";
 import { detectMotifs } from "./motifs";
+import { findTactic, Tactic, tacticMotifs } from "./tagger/explain";
 import { applyTimeNotes } from "./timeNotes";
 import {
   ClassificationCounts,
@@ -102,6 +103,59 @@ export const buildReview = ({
 
   const clock = extractClocks(pgn, history.length, headers.TimeControl);
 
+  // Taktiken in den Engine-Varianten (Lichess-Tagger)
+  const BAD_CLS = new Set([
+    MoveClassification.Blunder,
+    MoveClassification.Mistake,
+    MoveClassification.Miss,
+    MoveClassification.Inaccuracy,
+  ]);
+  const tactics = history.map((m, i) => {
+    const cls = positions[i + 1].moveClassification;
+    const uci = m.from + m.to + (m.promotion ?? "");
+    const afterLine = positions[i + 1].lines[0]?.pv ?? [];
+    const beforeLine = positions[i].lines[0]?.pv ?? [];
+    const prev = history[i - 1];
+    const prevUci = prev ? prev.from + prev.to + (prev.promotion ?? "") : "";
+    const bad = !!cls && BAD_CLS.has(cls);
+    // Bewertung aus Sicht einer Farbe
+    const pov = (e: { cp?: number; mate?: number } | undefined, c: Color) =>
+      e && {
+        cp: e.cp === undefined ? undefined : c === "w" ? e.cp : -e.cp,
+        mate: e.mate === undefined ? undefined : c === "w" ? e.mate : -e.mate,
+      };
+    const them: Color = m.color === "w" ? "b" : "w";
+    const out: { allowed?: Tactic; missed?: Tactic; played?: Tactic } = {};
+    if (bad && cls !== MoveClassification.Miss && afterLine.length)
+      out.allowed =
+        findTactic(
+          m.before,
+          [uci, ...afterLine],
+          pov(positions[i + 1].lines[0], them)
+        ) ?? undefined;
+    if (bad && prev && beforeLine.length && beforeLine[0] !== uci)
+      out.missed =
+        findTactic(
+          prev.before,
+          [prevUci, ...beforeLine],
+          pov(positions[i].lines[0], m.color)
+        ) ?? undefined;
+    if (
+      prev &&
+      (cls === MoveClassification.Best ||
+        cls === MoveClassification.Excellent ||
+        cls === MoveClassification.Great ||
+        cls === MoveClassification.Brilliant)
+    )
+      out.played =
+        findTactic(
+          prev.before,
+          [prevUci, uci, ...afterLine],
+          pov(positions[i + 1].lines[0], m.color)
+        ) ?? undefined;
+    return out;
+  });
+
   const bare: Omit<ReviewMove, "comment">[] = history.map((m, i) => {
     const before = positions[i];
     const after = positions[i + 1];
@@ -160,14 +214,16 @@ export const buildReview = ({
       goodUcis: goodUcis.length ? goodUcis : bestUci ? [bestUci] : [],
       sacrifice: sacrificeOf(cls, m.before, uci),
       motifs: detectMotifs(m.before, uci),
-      missedMotifs:
-        isBad && bestUci && bestUci !== uci
+      missedMotifs: tactics[i].missed
+        ? tacticMotifs(tactics[i].missed!)
+        : isBad && bestUci && bestUci !== uci
           ? detectMotifs(m.before, bestUci)
           : [],
-      allowedMotifs:
-        (cls === MoveClassification.Blunder ||
-          cls === MoveClassification.Mistake) &&
-        replyUci
+      allowedMotifs: tactics[i].allowed
+        ? tacticMotifs(tactics[i].allowed!)
+        : (cls === MoveClassification.Blunder ||
+              cls === MoveClassification.Mistake) &&
+            replyUci
           ? detectMotifs(m.after, replyUci)
           : [],
       timeSpent: clock?.spent[i] ?? undefined,
@@ -186,6 +242,7 @@ export const buildReview = ({
         evalBefore: { cp: before.cp, mate: before.mate },
         userColor,
         names,
+        tactics: tactics[i],
       }),
     };
   });

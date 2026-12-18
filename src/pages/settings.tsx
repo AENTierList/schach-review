@@ -264,7 +264,9 @@ export default function SettingsPage() {
           >
             Chesskit
           </MuiLink>
-          {" · Engine: Stockfish 19 (GPLv3)"}
+          {
+            " · Engine: Stockfish 19 (GPLv3) · Motive: lichess-puzzler (AGPL-3.0) · Eröffnungskurse: chess-opening-coach (MIT)"
+          }
         </Typography>
       </Box>
 

@@ -24,6 +24,7 @@ import {
   toDisplaySan,
 } from "./chessText";
 import { MoveComment, ReviewMove } from "./types";
+import { allowedText, missedText, playedText, Tactic } from "./tagger/explain";
 
 type BareMove = Omit<ReviewMove, "comment">;
 type Eval = { cp?: number; mate?: number };
@@ -38,6 +39,8 @@ export interface CommentContext {
   /** Farbe des eingeloggten Spielers, falls bekannt → „du“-Ansprache */
   userColor?: Color;
   names: Record<Color, string>;
+  /** Taktiken aus den Engine-Varianten (Lichess-Tagger) */
+  tactics?: { allowed?: Tactic; missed?: Tactic; played?: Tactic };
 }
 
 const TITLE: Record<C, (san: string) => string> = {
@@ -145,6 +148,7 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
   const lostAnyway = evalMe.mate !== undefined && evalMe.mate < 0;
   const does = describeMove(ctx, seed, bad || lostAnyway);
   const best = describeBest(ctx);
+  const played = ctx.tactics?.played ? playedText(ctx.tactics.played) : null;
   const parts: string[] = [];
 
   switch (cls) {
@@ -187,7 +191,11 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
         ])
       );
       parts.push(sac);
-      if (reply?.captured && sacPieces.some((p) => p.square === reply.to)) {
+      if (played) parts.push(played);
+      else if (
+        reply?.captured &&
+        sacPieces.some((p) => p.square === reply.to)
+      ) {
         const side = isUser
           ? "deiner Seite"
           : `der Seite von ${COLOR_NAME[me]}`;
@@ -216,7 +224,7 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
               "Präzise gefunden: Die Alternativen waren klar schlechter",
             ])
       );
-      parts.push(does);
+      parts.push(played ?? does);
       parts.push(outlook(evalMe, winAfterMe, stand, seed, "strong"));
       break;
     }
@@ -225,7 +233,8 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
     case C.Excellent:
     case C.Good: {
       parts.push(
-        does ||
+        played ||
+          does ||
           (cls === C.Best
             ? pick(seed, [
                 "Genau das, was die Engine auch gespielt hätte",
@@ -244,7 +253,12 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
                   "Spielbar – es gab allerdings eine stärkere Idee",
                 ]))
       );
-      if (cls === C.Good && best) parts.push(`Noch besser war ${best.san}`);
+      if (cls === C.Good && best)
+        parts.push(
+          ctx.tactics?.missed
+            ? `Noch besser: ${missedText(ctx.tactics.missed)}`
+            : `Noch besser war ${best.san}`
+        );
       parts.push(outlook(evalMe, winAfterMe, stand, seed, "neutral"));
       break;
     }
@@ -283,15 +297,14 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
         );
       }
 
-      const consequence = describeConsequence(
-        ctx,
-        reply,
-        evalMe,
-        winAfterMe,
-        seed
-      );
+      const allowed = ctx.tactics?.allowed;
+      const missed = ctx.tactics?.missed;
+      const consequence = allowed
+        ? allowedText(allowed, me, isUser)
+        : describeConsequence(ctx, reply, evalMe, winAfterMe, seed);
       parts.push(consequence || does);
-      if (best) parts.push(best.text);
+      if (missed) parts.push(missedText(missed));
+      else if (best) parts.push(best.text);
 
       const swing = winBeforeMe - winAfterMe;
       if (!consequence && winBeforeMe >= 60 && winAfterMe < 55 && swing >= 15) {
@@ -318,7 +331,7 @@ export const buildComment = (ctx: CommentContext): MoveComment => {
     evalBeforeMe.mate !== undefined &&
     evalBeforeMe.mate > 0 &&
     (evalMe.mate === undefined || evalMe.mate <= 0) &&
-    !parts.some((p) => p.includes("Matt in"))
+    !parts.some((p) => p.includes("Matt in") || p.includes("matt in"))
   ) {
     parts.push(`Es gab sogar ein Matt in ${evalBeforeMe.mate}`);
   }
