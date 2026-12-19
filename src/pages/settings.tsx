@@ -6,6 +6,8 @@ import { clearLocalAnalyses } from "@/lib/analysisStore";
 import { COLORS } from "@/sections/appShell/theme";
 import ChesscomLinker from "@/sections/auth/chesscomLinker";
 import LichessLinker from "@/sections/auth/lichessLinker";
+import ProBadge from "@/components/proBadge";
+import ProActivation from "@/sections/settings/proActivation";
 import EngineSettingsDialog from "@/sections/engineSettings/engineSettingsDialog";
 import {
   AnalysisSettings,
@@ -101,6 +103,7 @@ export default function SettingsPage() {
   const { user, setUser } = useAuth();
   const [editChesscom, setEditChesscom] = useState(false);
   const [editLichess, setEditLichess] = useState(false);
+  const [editPro, setEditPro] = useState(false);
   const [engineOpen, setEngineOpen] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -148,8 +151,28 @@ export default function SettingsPage() {
         <Row
           icon="mdi:account"
           label={tx("Benutzername", "Username")}
-          value={user?.username}
+          value={
+            user && (
+              <>
+                {user.pro && <ProBadge size="sm" />}
+                {user.username}
+              </>
+            )
+          }
         />
+        <Row
+          icon="mdi:star-circle"
+          label={tx("Pro-Konto", "Pro account")}
+          value={
+            user?.pro ? tx("aktiv", "active") : tx("freischalten", "activate")
+          }
+          onClick={user?.pro ? undefined : () => setEditPro((v) => !v)}
+        />
+        {editPro && !user?.pro && (
+          <Box p={2} borderTop={`1px solid ${COLORS.border}`}>
+            <ProActivation onDone={() => setEditPro(false)} />
+          </Box>
+        )}
         <Row
           icon="mdi:link-variant"
           label="chess.com"

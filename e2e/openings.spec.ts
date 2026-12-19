@@ -191,7 +191,7 @@ test("Openings: Basic/Advanced-Umschalter mit Warnung", async ({ page }) => {
 test("Openings: Masterclass Hyperbeschleunigter Drache mit Studienpfeilen", async ({
   page,
 }, info) => {
-  await mockApis(page, { loggedIn: true, linked: true });
+  await mockApis(page, { loggedIn: true, linked: true, pro: true });
   await page.goto("/openings");
   await page.getByTestId("level-advanced").click();
   const card = page.getByTestId("course-mc-had");
@@ -236,5 +236,58 @@ test("Openings: Masterclass Hyperbeschleunigter Drache mit Studienpfeilen", asyn
   await page.goto("/openings?l=mc-had-421");
   await expect(
     page.locator('a[href="https://lichess.org/1hHP5gPt"]')
+  ).toBeVisible();
+});
+
+test("Pro: Advanced-Kurse gesperrt, Freischaltung per Lizenzcode", async ({
+  page,
+}) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/openings");
+  await page.getByTestId("level-advanced").click();
+  await expect(page.getByTestId("pro-hint")).toBeVisible();
+  await expect(
+    page.getByTestId("course-mc-had").getByTestId("course-locked")
+  ).toBeVisible();
+  await page.getByTestId("course-mc-had").click();
+  await expect(page.getByTestId("pro-locked")).toContainText(
+    "Nur für Pro-Konten"
+  );
+  // auch direkte Links auf Lektionen sind gesperrt
+  await page.goto("/openings?l=mc-had-001");
+  await expect(page.getByTestId("pro-locked")).toBeVisible();
+  // Basic-Kurse bleiben frei
+  await page.goto("/openings?c=sizilianisch");
+  await expect(page.getByTestId("pro-locked")).toHaveCount(0);
+
+  // Freischalten in den Einstellungen
+  await page.goto("/openings?c=mc-had");
+  await page.getByTestId("pro-locked-settings").click();
+  await expect(
+    page.getByRole("heading", { name: "Einstellungen" })
+  ).toBeVisible();
+  await expect(page.getByTestId("pro-badge")).toHaveCount(0);
+  await page.getByText("Pro-Konto").click();
+  await page.getByTestId("pro-code").fill("PRO-FALSCH-0000-0000");
+  await page.getByTestId("pro-submit").click();
+  await expect(page.getByTestId("pro-error")).toContainText("ungültig");
+  await page.getByTestId("pro-code").fill("pro-test-ab23-cd45");
+  await page.getByTestId("pro-submit").click();
+  await expect(page.getByTestId("pro-activation")).toHaveCount(0);
+  await expect(page.getByText("aktiv", { exact: true })).toBeVisible();
+  await expect(page.getByTestId("pro-badge").first()).toBeVisible();
+
+  // jetzt frei, Badge auch auf der Startseite
+  await page.getByRole("button", { name: "Kurse", exact: true }).click();
+  await page.getByTestId("level-advanced").click();
+  await expect(page.getByTestId("pro-hint")).toHaveCount(0);
+  await page.getByTestId("course-mc-had").click();
+  await expect(page.getByTestId("pro-locked")).toHaveCount(0);
+  await expect(
+    page.getByText("4. Nxd4-Variante", { exact: true }).first()
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Start", exact: true }).click();
+  await expect(
+    page.getByTestId("home-name").getByTestId("pro-badge")
   ).toBeVisible();
 });

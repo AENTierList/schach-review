@@ -8,6 +8,8 @@ export interface AppUser {
   username: string;
   chesscomUsername: string | null;
   lichessUsername: string | null;
+  /** Pro-Konto (per Lizenzcode freigeschaltet) */
+  pro: boolean;
 }
 
 export interface AnalysisSummary {
@@ -89,12 +91,14 @@ export interface Friend {
   username: string;
   chesscomUsername: string | null;
   lichessUsername: string | null;
+  pro?: boolean;
   since: number;
 }
 
 export interface FriendFeedItem {
   friendId: string;
   username: string;
+  pro?: boolean;
   gameId: string;
   summary: GameStatSummary | null;
 }
@@ -149,6 +153,11 @@ export const api = {
     }).then((d) => d.user),
   logout: () => request("/api/auth/logout", { method: "POST", json: {} }),
   deleteAccount: () => request("/api/me", { method: "DELETE", json: {} }),
+  activatePro: (code: string) =>
+    request<{ user: AppUser }>("/api/me/pro", {
+      method: "POST",
+      json: { code },
+    }).then((d) => d.user),
   setChesscom: (username: string) =>
     request<{ user: AppUser }>("/api/me/chesscom", {
       method: "PUT",
@@ -259,6 +268,10 @@ const ERROR_TEXTS: Record<string, string> = {
   too_many_friends: tx(
     "Du hast die maximale Anzahl an Freunden erreicht.",
     "You have reached the maximum number of friends."
+  ),
+  invalid_license_code: tx(
+    "Dieser Lizenzcode ist ungültig oder wurde schon benutzt.",
+    "This licence code is invalid or has already been used."
   ),
 };
 

@@ -41,6 +41,7 @@ interface UserRow {
   password_iterations: number;
   chesscom_username: string | null;
   lichess_username?: string | null;
+  pro_since?: number | null;
 }
 
 class HttpError extends Error {
@@ -67,7 +68,36 @@ const publicUser = (u: UserRow) => ({
   username: u.username,
   chesscomUsername: u.chesscom_username,
   lichessUsername: u.lichess_username ?? null,
+  pro: Boolean(u.pro_since),
 });
+
+/** Lizenzcodes: Groß/Klein und Leerzeichen egal, Bindestriche optional */
+const normalizeCode = (raw: string) => {
+  const c = raw.toUpperCase().replace(/[^A-Z0-9]/g, "");
+  return /^PRO[A-Z0-9]{12}$/.test(c)
+    ? `PRO-${c.slice(3, 7)}-${c.slice(7, 11)}-${c.slice(11, 15)}`
+    : null;
+};
+
+const activatePro = async (env: ApiEnv, request: Request) => {
+  const { user } = await requireUser(env, request);
+  if (user.pro_since) return json({ user: publicUser(user) });
+  const body = await readJson<{ code?: unknown }>(request);
+  const code = typeof body.code === "string" ? normalizeCode(body.code) : null;
+  if (!code) throw new HttpError(400, "invalid_license_code");
+  const at = now();
+  // Nur ein noch nie benutzter Code wird eingelöst (atomar über used_at IS NULL)
+  const res = await env.DB.prepare(
+    "UPDATE license_codes SET used_by = ?, used_at = ? WHERE code_hash = ? AND used_at IS NULL"
+  )
+    .bind(user.id, at, await hashToken(code))
+    .run();
+  if (!res.meta.changes) throw new HttpError(400, "invalid_license_code");
+  await env.DB.prepare("UPDATE users SET pro_since = ? WHERE id = ?")
+    .bind(at, user.id)
+    .run();
+  return json({ user: publicUser({ ...user, pro_since: at }) });
+};
 
 const now = () => Date.now();
 
@@ -423,6 +453,7 @@ interface FriendRow {
   username: string;
   chesscom_username: string | null;
   lichess_username: string | null;
+  pro_since: number | null;
   status: "pending" | "accepted";
   requester_id: string;
   created_at: number;
@@ -431,7 +462,7 @@ interface FriendRow {
 const friendRows = async (env: ApiEnv, userId: string) =>
   (
     await env.DB.prepare(
-      `SELECT u.id, u.username, u.chesscom_username, u.lichess_username,
+      `SELECT u.id, u.username, u.chesscom_username, u.lichess_username, u.pro_since,
               f.status, f.requester_id, f.created_at
        FROM friendships f
        JOIN users u ON u.id = CASE WHEN f.requester_id = ?1 THEN f.addressee_id ELSE f.requester_id END
@@ -447,6 +478,7 @@ const friendView = (r: FriendRow) => ({
   username: r.username,
   chesscomUsername: r.chesscom_username,
   lichessUsername: r.lichess_username,
+  pro: Boolean(r.pro_since),
   since: r.created_at,
 });
 
@@ -638,7 +670,7 @@ const friendStats = async (env: ApiEnv, request: Request, otherId: string) => {
 const friendFeed = async (env: ApiEnv, request: Request) => {
   const { user } = await requireUser(env, request);
   const { results } = await env.DB.prepare(
-    `SELECT u.id AS friend_id, u.username, a.game_id, a.summary, a.created_at
+    `SELECT u.id AS friend_id, u.username, u.pro_since, a.game_id, a.summary, a.created_at
      FROM friendships f
      JOIN users u ON u.id = CASE WHEN f.requester_id = ?1 THEN f.addressee_id ELSE f.requester_id END
      JOIN analyses a ON a.user_id = u.id
@@ -650,11 +682,12 @@ const friendFeed = async (env: ApiEnv, request: Request) => {
      LIMIT 40`
   )
     .bind(user.id)
-    .all<{ friend_id: string; username: string; game_id: string; summary: string; created_at: number }>();
+    .all<{ friend_id: string; username: string; pro_since: number | null; game_id: string; summary: string; created_at: number }>();
   return json({
     feed: results.map((r) => ({
       friendId: r.friend_id,
       username: r.username,
+      pro: Boolean(r.pro_since),
       gameId: r.game_id,
       summary: publicSummary(r.summary),
     })),
@@ -679,6 +712,7 @@ export const handleApi = async (request: Request, env: ApiEnv): Promise<Response
       return json({ user: publicUser(user) });
     }
     if (path === "/api/me" && method === "DELETE") return await deleteAccount(env, request);
+    if (path === "/api/me/pro" && method === "POST") return await activatePro(env, request);
     if (path === "/api/me/chesscom" && method === "PUT") return await setChesscom(env, request);
     if (path === "/api/me/lichess" && method === "PUT") return await setLichess(env, request);
     if (path === "/api/stats" && method === "GET") return await listStats(env, request);

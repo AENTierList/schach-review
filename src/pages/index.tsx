@@ -1,4 +1,5 @@
 import { APP_NAME } from "@/config/app";
+import ProBadge from "@/components/proBadge";
 import { PageTitle } from "@/components/pageTitle";
 import { useAuth } from "@/hooks/useAuth";
 import { useAllGames } from "@/hooks/useAllGames";
@@ -248,6 +249,7 @@ export default function HomePage() {
             lineHeight={1.2}
             data-testid="home-name"
           >
+            {user?.pro && <ProBadge />}
             {user?.username ?? username}
           </Typography>
           <Typography

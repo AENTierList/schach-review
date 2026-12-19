@@ -246,6 +246,8 @@ export const mockApis = async (
     lichess?: boolean;
     autoAnalyze?: boolean;
     achievements?: boolean;
+    /** Pro-Konto (Advanced-Kurse frei) */
+    pro?: boolean;
   } = {}
 ) => {
   let user: {
@@ -253,12 +255,14 @@ export const mockApis = async (
     username: string;
     chesscomUsername: string | null;
     lichessUsername: string | null;
+    pro: boolean;
   } | null = opts.loggedIn
     ? {
         id: "u1",
         username: "Drachi",
         chesscomUsername: opts.linked ? USER : null,
         lichessUsername: opts.lichess ? "LichessDrachi" : null,
+        pro: Boolean(opts.pro),
       }
     : null;
   const analyses: Record<string, unknown> = {};
@@ -354,8 +358,16 @@ export const mockApis = async (
         username,
         chesscomUsername: null,
         lichessUsername: null,
+        pro: false,
       };
       return json({ user }, p.endsWith("register") ? 201 : 200);
+    }
+    if (p === "/api/me/pro") {
+      const code = String(req.postDataJSON().code).trim().toUpperCase();
+      if (code !== "PRO-TEST-AB23-CD45")
+        return json({ error: "invalid_license_code" }, 400);
+      user = { ...user!, pro: true };
+      return json({ user });
     }
     if (p === "/api/me/chesscom") {
       user = { ...user!, chesscomUsername: req.postDataJSON().username };

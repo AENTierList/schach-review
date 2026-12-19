@@ -1,4 +1,5 @@
 import { APP_NAME } from "@/config/app";
+import ProBadge from "@/components/proBadge";
 import { CLASSIFICATION_COLORS, CLASSIFICATION_LABELS } from "@/constants";
 import { PageTitle } from "@/components/pageTitle";
 import { useAuth } from "@/hooks/useAuth";
@@ -441,6 +442,7 @@ export default function ProfilePage() {
               noWrap
               data-testid="profile-name"
             >
+              {user?.pro && <ProBadge />}
               {user?.username ?? displayName}
             </Typography>
           </Box>

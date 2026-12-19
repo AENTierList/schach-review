@@ -1,4 +1,5 @@
 import { toDisplaySan } from "@/lib/review/chessText";
+import ProBadge from "@/components/proBadge";
 /** Freunde: Anfragen, Statistik-Vergleich und Feed mit brillanten Zügen. */
 import { PageTitle } from "@/components/pageTitle";
 import { APP_NAME } from "@/config/app";
@@ -124,6 +125,7 @@ const FriendStats = ({ friend }: { friend: Friend }) => {
           {tx("Du", "You")}
         </Box>
         <Box width={78} textAlign="center" fontWeight={800}>
+          {friend.pro && <ProBadge size="sm" />}
           {friend.username}
         </Box>
       </Box>
@@ -301,6 +303,7 @@ export default function FriendsPage() {
                 {f.username[0].toUpperCase()}
               </Avatar>
               <Typography flex={1} fontWeight={700}>
+                {f.pro && <ProBadge size="sm" />}
                 {f.username}
               </Typography>
               <Button
@@ -359,6 +362,7 @@ export default function FriendsPage() {
                 </Avatar>
                 <Box flex={1} minWidth={0}>
                   <Typography fontWeight={800} noWrap>
+                    {f.pro && <ProBadge size="sm" />}
                     {f.username}
                   </Typography>
                   <Typography fontSize={12} color="text.secondary" noWrap>
@@ -437,6 +441,7 @@ export default function FriendsPage() {
                 />
                 <Box flex={1} minWidth={0}>
                   <Typography fontSize={14} lineHeight={1.3}>
+                    {item.pro && <ProBadge size="sm" />}
                     <b>{item.username}</b>{" "}
                     {bril
                       ? tx(

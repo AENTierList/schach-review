@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { handleApi } from "./api";
 import { createFakeD1 } from "./testing/fakeD1";
+import { hashToken } from "./crypto";
 
 const ORIGIN = "https://app.test";
 
@@ -25,7 +26,7 @@ const setup = () => {
     if (setCookie) cookie = setCookie.split(";")[0];
     return { status: res.status, body: await res.json().catch(() => null), setCookie };
   };
-  return { call, clearCookie: () => (cookie = "") };
+  return { call, env, clearCookie: () => (cookie = "") };
 };
 
 describe("Auth-API", () => {
@@ -203,5 +204,49 @@ describe("Importierte Partien", () => {
     ).toBe(400);
     expect((await a.call("DELETE", "/api/imported/pgn-aa11", {})).status).toBe(200);
     expect((await a.call("GET", "/api/imported")).body.games).toHaveLength(1);
+  });
+});
+
+describe("Pro-Accounts", () => {
+  const CODE = "PRO-TEST-AB23-CD45";
+  const addCode = async (env: { DB: D1Database }) =>
+    env.DB.prepare("INSERT INTO license_codes (code_hash) VALUES (?)")
+      .bind(await hashToken(CODE))
+      .run();
+
+  it("neue Konten sind normal, ein gültiger Code macht Pro – nur einmal", async () => {
+    const { call, env, clearCookie } = setup();
+    await addCode(env);
+    await call("POST", "/api/auth/register", { username: "Drachi", password: "geheim123" });
+    expect((await call("GET", "/api/me")).body.user.pro).toBe(false);
+
+    const wrong = await call("POST", "/api/me/pro", { code: "PRO-XXXX-XXXX-XXXX" });
+    expect(wrong.status).toBe(400);
+    expect(wrong.body.error).toBe("invalid_license_code");
+    expect((await call("POST", "/api/me/pro", { code: "abc" })).status).toBe(400);
+
+    // Groß/Klein und Leerzeichen sind egal
+    const ok = await call("POST", "/api/me/pro", { code: " pro-test-ab23-cd45 " });
+    expect(ok.status).toBe(200);
+    expect(ok.body.user.pro).toBe(true);
+    expect((await call("GET", "/api/me")).body.user.pro).toBe(true);
+
+    // derselbe Code klappt bei einem anderen Konto nicht mehr
+    clearCookie();
+    await call("POST", "/api/auth/register", { username: "Zweiter", password: "geheim123" });
+    expect((await call("POST", "/api/me/pro", { code: CODE })).status).toBe(400);
+    expect((await call("GET", "/api/me")).body.user.pro).toBe(false);
+  });
+
+  it("braucht ein Login", async () => {
+    const { call } = setup();
+    expect((await call("POST", "/api/me/pro", { code: CODE })).status).toBe(401);
+  });
+
+  it("die echten Codes stehen nur gehasht in der Datenbank", async () => {
+    const { env } = setup();
+    const rows = (await env.DB.prepare("SELECT code_hash FROM license_codes").all<{ code_hash: string }>()).results;
+    expect(rows).toHaveLength(10);
+    expect(rows.every((r) => /^[0-9a-f]{64}$/.test(r.code_hash))).toBe(true);
   });
 });

@@ -1,4 +1,7 @@
 import { PageTitle } from "@/components/pageTitle";
+import ProBadge from "@/components/proBadge";
+import { useAuth } from "@/hooks/useAuth";
+import type { AppUser } from "@/lib/api";
 import { APP_NAME } from "@/config/app";
 import { CLASSIFICATION_COLORS } from "@/constants";
 import {
@@ -77,6 +80,10 @@ export default function OpeningsPage() {
     typeof router.query.c === "string" ? router.query.c : undefined;
   const found = findLesson(lessonId);
   const course = COURSES.find((c) => c.id === courseId);
+  const { user, isLoading } = useAuth();
+  const target = found?.course ?? course;
+  // Advanced-Kurse nur mit Pro-Konto
+  if (target && isLocked(target, user)) return isLoading ? null : <ProLocked />;
 
   if (found)
     return (
@@ -87,6 +94,74 @@ export default function OpeningsPage() {
     );
   if (course) return <CourseView course={course} />;
   return <Overview />;
+}
+
+// ---------- Pro-Sperre ----------
+
+const isLocked = (c: Course, user: AppUser | null) =>
+  courseLevel(c) === "advanced" && !user?.pro;
+
+function ProLocked() {
+  const router = useRouter();
+  return (
+    <Box px={2} pt={6} pb={4} textAlign="center" data-testid="pro-locked">
+      <PageTitle title={`${APP_NAME} – Pro`} />
+      <Icon icon="mdi:lock" width={56} color="#5596f2" />
+      <Typography variant="h5" mt={1.5}>
+        <ProBadge />
+        {tx("Nur für Pro-Konten", "Pro accounts only")}
+      </Typography>
+      <Typography color="text.secondary" fontSize={15} mt={1.5}>
+        {tx(
+          "Die Advanced-Kurse sind mit einem Pro-Konto verfügbar. Du kannst Pro in den Einstellungen mit einem Lizenzcode freischalten.",
+          "The Advanced courses are available with a Pro account. You can activate Pro in the settings with a licence code."
+        )}
+      </Typography>
+      <Button
+        variant="contained"
+        fullWidth
+        sx={{ mt: 3 }}
+        onClick={() => router.push("/settings")}
+        data-testid="pro-locked-settings"
+      >
+        {tx("Pro freischalten", "Activate Pro")}
+      </Button>
+      <Button fullWidth sx={{ mt: 1 }} onClick={() => router.push("/openings")}>
+        {tx("Zurück zu den Kursen", "Back to courses")}
+      </Button>
+    </Box>
+  );
+}
+
+function ProHint() {
+  const router = useRouter();
+  return (
+    <ButtonBase
+      data-testid="pro-hint"
+      onClick={() => router.push("/settings")}
+      sx={{
+        mt: 1.25,
+        p: 1.5,
+        width: "100%",
+        borderRadius: 2,
+        display: "flex",
+        gap: 1.25,
+        justifyContent: "flex-start",
+        textAlign: "left",
+        border: "1px solid #5596f2",
+        backgroundColor: "rgba(85, 150, 242, 0.1)",
+      }}
+    >
+      <Icon icon="mdi:lock" width={22} color="#5596f2" />
+      <Typography fontSize={13} flex={1}>
+        {tx(
+          "Advanced-Kurse brauchen ein Pro-Konto. Tippe hier, um Pro in den Einstellungen freizuschalten.",
+          "Advanced courses need a Pro account. Tap here to activate Pro in the settings."
+        )}
+      </Typography>
+      <Icon icon="mdi:chevron-right" width={22} />
+    </ButtonBase>
+  );
 }
 
 // ---------- Übersicht ----------
@@ -126,6 +201,8 @@ function CourseCard({
   progress: ProgressMap;
 }) {
   const router = useRouter();
+  const { user } = useAuth();
+  const locked = isLocked(c, user);
   const solved = solvedCount(c, progress);
   return (
     <ButtonBase
@@ -166,7 +243,12 @@ function CourseCard({
             {c.sub}
           </Typography>
         </Box>
-        <Icon icon="mdi:chevron-right" width={24} />
+        <Icon
+          icon={locked ? "mdi:lock" : "mdi:chevron-right"}
+          width={24}
+          color={locked ? COLORS.textMuted : undefined}
+          data-testid={locked ? "course-locked" : undefined}
+        />
       </Box>
       <Box display="flex" alignItems="center" gap={1} mt={1.25}>
         <Box flex={1}>
@@ -346,6 +428,7 @@ function SearchResults({
 }
 
 function Overview() {
+  const { user } = useAuth();
   const [progress] = useProgress();
   const [query, setQuery] = useState("");
   const [level, setLevelState] = useState<CourseLevel>(loadCourseLevel);
@@ -389,7 +472,10 @@ function Overview() {
           )}
         </Typography>
       ) : (
-        <AdvancedWarning />
+        <>
+          <AdvancedWarning />
+          {!user?.pro && <ProHint />}
+        </>
       )}
 
       <TextField
