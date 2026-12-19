@@ -40,7 +40,7 @@ test("Englisch in den Einstellungen: alle Seiten auf Englisch", async ({
   await page.getByTestId("lang-en").click();
   await expect(page.getByRole("heading", { name: "Settings" })).toBeVisible();
   // Tab-Leiste
-  for (const name of ["Home", "Training", "Openings", "Friends", "Analysis"])
+  for (const name of ["Home", "Training", "Courses", "Friends", "Analysis"])
     await expect(
       page.getByRole("button", { name, exact: true }).last()
     ).toBeVisible();

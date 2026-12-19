@@ -5,7 +5,9 @@ import {
   COURSE_LEVELS,
   COURSES,
   Course,
+  CourseKind,
   CourseLevel,
+  courseKind,
   courseLevel,
   CourseSide,
   fenAt,
@@ -142,7 +144,14 @@ function CourseCard({
         <Box flex={1} minWidth={0}>
           <Typography fontWeight={900} fontSize={17}>
             {c.title}
-            {courseLevel(c) === "advanced" && <AdvancedBadge />}
+            <CourseBadge
+              label={LEVEL_LABEL[courseLevel(c)]}
+              color={LEVEL_COLOR[courseLevel(c)]}
+            />
+            <CourseBadge
+              label={KIND_LABEL[courseKind(c)]}
+              color={KIND_COLOR[courseKind(c)]}
+            />
           </Typography>
           <Typography
             fontSize={13}
@@ -178,12 +187,29 @@ const LEVEL_LABEL: Record<CourseLevel, string> = {
 
 const ADVANCED_COLOR = "#e5484d";
 
-function AdvancedBadge() {
+const LEVEL_COLOR: Record<CourseLevel, string> = {
+  basic: "#3e9b5c",
+  advanced: ADVANCED_COLOR,
+};
+
+const KIND_LABEL: Record<CourseKind, string> = {
+  opening: "Opening",
+  repertoire: "Repertoire",
+};
+
+const KIND_COLOR: Record<CourseKind, string> = {
+  opening: "#5596f2",
+  repertoire: "#8e6bd8",
+};
+
+function CourseBadge({ label, color }: { label: string; color: string }) {
   return (
     <Box
       component="span"
+      data-testid={`badge-${label.toLowerCase()}`}
       sx={{
         ml: 1,
+        display: "inline-block",
         px: 0.75,
         py: 0.25,
         borderRadius: 1,
@@ -191,10 +217,10 @@ function AdvancedBadge() {
         fontWeight: 800,
         verticalAlign: "middle",
         color: "#fff",
-        backgroundColor: ADVANCED_COLOR,
+        backgroundColor: color,
       }}
     >
-      Advanced
+      {label}
     </Box>
   );
 }
@@ -327,8 +353,8 @@ function Overview() {
   const lessons = courses.reduce((n, c) => n + c.lessons.length, 0);
   return (
     <Box px={2} pt={2} pb={4}>
-      <PageTitle title={`${APP_NAME} – Openings`} />
-      <Typography variant="h5">Openings</Typography>
+      <PageTitle title={`${APP_NAME} – ${tx("Kurse", "Courses")}`} />
+      <Typography variant="h5">{tx("Kurse", "Courses")}</Typography>
 
       <ToggleButtonGroup
         exclusive

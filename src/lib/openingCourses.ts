@@ -53,6 +53,9 @@ export type CourseLevel = "basic" | "advanced";
 
 export const COURSE_LEVELS: CourseLevel[] = ["basic", "advanced"];
 
+/** opening = ein System/eine Eröffnung, repertoire = Komplettlösung für eine Farbe */
+export type CourseKind = "opening" | "repertoire";
+
 export interface Course {
   id: string;
   title: string;
@@ -62,6 +65,8 @@ export interface Course {
   source: CourseSource;
   /** Fehlt = "basic" */
   level?: CourseLevel;
+  /** Fehlt = "opening" */
+  kind?: CourseKind;
   description?: string;
   /** Kernideen als Stichpunkte */
   ideas?: string[];
@@ -140,6 +145,8 @@ export const COURSES: Course[] = [
 ].sort((a, b) => SIDE_ORDER[a.side] - SIDE_ORDER[b.side]);
 
 export const courseLevel = (c: Course): CourseLevel => c.level ?? "basic";
+
+export const courseKind = (c: Course): CourseKind => c.kind ?? "opening";
 
 const LEVEL_KEY = "openingLevel";
 

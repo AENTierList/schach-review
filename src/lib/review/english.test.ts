@@ -106,9 +106,11 @@ describe("English opening courses", () => {
       expect(c.sub, c.id).not.toMatch(GERMAN_WORDS);
       for (const l of c.lessons) {
         expect(l.title, l.id).not.toMatch(GERMAN_WORDS);
+        // Partie-Angaben („Bauer, Christian - …, https://lichess.org/…“) sind Namen
         for (const mv of l.moves)
           for (const t of [mv.comment, mv.hint1, mv.hint2])
-            if (t) expect(t, `${l.id} ${mv.san}`).not.toMatch(GERMAN_WORDS);
+            if (t && !/^[^,]+, [^,]+ - .*https:\/\/lichess\.org\//.test(t))
+              expect(t, `${l.id} ${mv.san}`).not.toMatch(GERMAN_WORDS);
       }
     }
     const coach = m.COURSES.find((c) => c.id === "sizilianisch")!;

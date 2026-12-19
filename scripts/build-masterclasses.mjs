@@ -123,6 +123,65 @@ const MASTERCLASSES = [
       ],
     ],
   },
+  {
+    file: "e4-repertoire",
+    id: "mc-e4",
+    kind: "repertoire",
+    title: { de: "1.e4 – Komplettes Repertoire", en: "1.e4 Full Repertoire" },
+    description: {
+      de: "Komplettes Weiß-Repertoire mit 1.e4 gegen alle wichtigen Antworten: Pirc und Modern, Caro-Kann, Aljechin, Skandinavisch, Französisch, Sizilianisch (2…Nc6, 2…d6, 2…e6 und Nebenvarianten), 1…e5 mit Spanisch (Hauptvariante, Berliner, Schliemann), Petrow und Nebenvarianten sowie seltene Züge wie 1…Nc6, 1…b6 und 1…a6. Mit Pfeilen, Bewertungen und Musterpartien aus der Studie.",
+      en: "Complete White repertoire with 1.e4 against every important reply: Pirc and Modern, Caro-Kann, Alekhine, Scandinavian, French, Sicilian (2…Nc6, 2…d6, 2…e6 and sidelines), 1…e5 with the Ruy Lopez (main line, Berlin, Schliemann), Petrov and sidelines, plus rare moves like 1…Nc6, 1…b6 and 1…a6. With the study's arrows, evaluations and model games.",
+    },
+    aliases:
+      "1.e4 | e4 | Repertoire | Weiß | White | Spanisch | Ruy Lopez | Sizilianisch | Sicilian | Französisch | French | Caro-Kann | Pirc | Aljechin | Alekhine | Skandinavisch | Scandinavian | Petrow | Petrov",
+    chapters: [
+      ["1.e4 d6", "1…d6 (Pirc)", "1…d6 (Pirc)"],
+      ["1.e4 g6", "1…g6 (Modern)", "1…g6 (Modern)"],
+      ["1.e4 c6", "1…c6 (Caro-Kann)", "1…c6 (Caro-Kann)"],
+      ["1.e4 Nf6", "1…Nf6 (Aljechin)", "1…Nf6 (Alekhine)"],
+      ["1.e4 d5", "1…d5 (Skandinavisch)", "1…d5 (Scandinavian)"],
+      ["1.e4 e6", "1…e6 (Französisch)", "1…e6 (French)"],
+      ["1.e4 c5 2.Nf3 Nc6", "Sizilianisch: 2…Nc6", "Sicilian: 2…Nc6"],
+      ["1.e4 c5 2.Nf3 d6", "Sizilianisch: 2…d6", "Sicilian: 2…d6"],
+      [
+        "1.e4 c5 2.Nf3 e6",
+        "Sizilianisch: 2…e6 (Kan / Taimanov)",
+        "Sicilian: 2…e6 (Kan / Taimanov)",
+      ],
+      [
+        "1.e4 c5",
+        "Sizilianisch: Nebenvarianten (2…a6, 2…g6, 2…Nf6)",
+        "Sicilian: sidelines (2…a6, 2…g6, 2…Nf6)",
+      ],
+      [
+        "1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6",
+        "Spanisch: Hauptvariante",
+        "Ruy Lopez: main line",
+      ],
+      [
+        "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6",
+        "Spanisch: Berliner Verteidigung",
+        "Ruy Lopez: Berlin Defence",
+      ],
+      [
+        "1.e4 e5 2.Nf3 Nc6 3.Bb5 f5",
+        "Spanisch: Schliemann",
+        "Ruy Lopez: Schliemann",
+      ],
+      ["1.e4 e5 2.Nf3 Nc6", "Spanisch: Nebenvarianten", "Ruy Lopez: sidelines"],
+      ["1.e4 e5 2.Nf3 Nf6", "1…e5: Petrow", "1…e5: Petrov"],
+      [
+        "1.e4 e5",
+        "1…e5: Nebenvarianten (Lettisch, Elefant, Philidor …)",
+        "1…e5: sidelines (Latvian, Elephant, Philidor …)",
+      ],
+      [
+        "1.e4",
+        "Seltene Antworten (1…Nc6, 1…b6, 1…a6)",
+        "Rare replies (1…Nc6, 1…b6, 1…a6)",
+      ],
+    ],
+  },
 ];
 
 /** Zugnummer + SAN: „7.Bf4“ bzw. „7…Nf6“ */
@@ -226,6 +285,7 @@ for (const mc of MASTERCLASSES) {
     title: mc.title,
     description: mc.description,
     aliases: mc.aliases,
+    kind: mc.kind ?? "opening",
     chapters: mc.chapters.map(([, d, e]) => [d, e]),
     // [parent, uci, san, text, nags, arrows, squares]
     nodes: nodes.slice(1).map((n) => {

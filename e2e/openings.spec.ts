@@ -14,11 +14,13 @@ test("Openings: Kurs öffnen, Lektion mit Fehlversuch und Tipp durchspielen", as
 }, info) => {
   await mockApis(page, { loggedIn: true, linked: true });
   await page.goto("/");
-  await page.getByRole("button", { name: "Openings", exact: true }).click();
-  await expect(page.getByRole("heading", { name: "Openings" })).toBeVisible();
-  await expect(page.getByTestId("course-sizilianisch")).toContainText(
-    "0/3 Lektionen"
-  );
+  await page.getByRole("button", { name: "Kurse", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Kurse" })).toBeVisible();
+  const sic = page.getByTestId("course-sizilianisch");
+  await expect(sic).toContainText("0/3 Lektionen");
+  // Badges: Stufe + Art des Kurses
+  await expect(sic.getByTestId("badge-basic")).toBeVisible();
+  await expect(sic.getByTestId("badge-opening")).toBeVisible();
   await page.screenshot({
     path: `docs/screenshots/openings-${info.project.name}.png`,
   });
@@ -121,8 +123,10 @@ test("Openings: Suche findet Kurse und Lektionen", async ({ page }) => {
   const search = page.getByTestId("opening-search");
   await search.fill("ruy lopez");
   const results = page.getByTestId("opening-search-results");
-  await expect(results).toContainText("1 Kurs gefunden");
+  // Basic-Kurs plus das 1.e4-Repertoire (enthält Spanisch)
+  await expect(results).toContainText("2 Kurse gefunden");
   await expect(page.getByTestId("course-og-ruy-lopez")).toBeVisible();
+  await expect(page.getByTestId("course-mc-e4")).toBeVisible();
   await expect(page.getByTestId("course-group-w")).toHaveCount(0);
 
   await search.fill("Elefantenfalle");
@@ -166,6 +170,13 @@ test("Openings: Basic/Advanced-Umschalter mit Warnung", async ({ page }) => {
   await expect(page.getByTestId("course-mc-nimzo")).toContainText(
     "Nimzo-Indisch"
   );
+  const rep = page.getByTestId("course-mc-e4");
+  await expect(rep).toContainText("1.e4 – Komplettes Repertoire");
+  await expect(rep.getByTestId("badge-advanced")).toBeVisible();
+  await expect(rep.getByTestId("badge-repertoire")).toBeVisible();
+  await expect(
+    page.getByTestId("course-mc-had").getByTestId("badge-opening")
+  ).toBeVisible();
 
   // Auswahl bleibt nach dem Neuladen erhalten
   await page.reload();

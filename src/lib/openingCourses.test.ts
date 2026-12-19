@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { Chess } from "chess.js";
 import {
   COURSES,
+  courseKind,
   courseLevel,
   fenAt,
   isLearnerMove,
@@ -69,6 +70,35 @@ describe("Eröffnungskurse", () => {
     expect(moves.some((m) => m.comment?.includes("[%"))).toBe(false);
     expect(
       moves.some((m) => m.comment?.startsWith("Warum spielen wir den Läufer"))
+    ).toBe(true);
+  });
+
+  it("hat das 1.e4-Repertoire als Advanced-Repertoire mit Lieblingslinie", () => {
+    const rep = COURSES.find((c) => c.id === "mc-e4")!;
+    expect(courseLevel(rep)).toBe("advanced");
+    expect(courseKind(rep)).toBe("repertoire");
+    expect(rep.side).toBe("w");
+    expect(rep.lessons).toHaveLength(836);
+    expect(new Set(rep.lessons.map((l) => l.chapter)).size).toBe(17);
+    // eingefügte Linie: 7…Be7 8.Re1 O-O 9.Nc3 d6 neben 8.Nc3
+    const fav = rep.lessons.find((l) =>
+      l.moves.some((m) => m.comment?.includes("Lieblingslinie"))
+    )!;
+    expect(fav.moves.slice(12).map((m) => m.san)).toEqual([
+      "d3",
+      "Be7",
+      "Re1",
+      "O-O",
+      "Nc3",
+      "d6",
+    ]);
+    // Bewertungen ([%eval]) landen nicht im Text, alle anderen Kurse sind „Opening“
+    const moves = rep.lessons.flatMap((l) => l.moves);
+    expect(moves.some((m) => m.comment?.includes("[%"))).toBe(false);
+    expect(
+      COURSES.filter((c) => c.id !== "mc-e4").every(
+        (c) => courseKind(c) === "opening"
+      )
     ).toBe(true);
   });
 
