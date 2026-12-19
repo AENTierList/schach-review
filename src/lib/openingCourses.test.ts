@@ -96,10 +96,15 @@ describe("Eröffnungskurse", () => {
     const moves = rep.lessons.flatMap((l) => l.moves);
     expect(moves.some((m) => m.comment?.includes("[%"))).toBe(false);
     expect(
-      COURSES.filter((c) => c.id !== "mc-e4").every(
-        (c) => courseKind(c) === "opening"
-      )
-    ).toBe(true);
+      COURSES.filter((c) => c.id !== "mc-e4" && courseKind(c) === "repertoire")
+    ).toHaveLength(0);
+    // Prinzipien und Fallen sind keine Eröffnungen
+    const kind = (id: string) => courseKind(COURSES.find((c) => c.id === id)!);
+    expect(kind("og-opening-principles")).toBe("principles");
+    expect(kind("og-opening-principles-black")).toBe("principles");
+    expect(kind("or-punish-bad-moves")).toBe("traps");
+    expect(kind("og-opening-traps")).toBe("traps");
+    expect(kind("or-italian")).toBe("opening");
   });
 
   it("sind nach Farbe sortiert: erst Weiß, dann Schwarz, dann beide", () => {

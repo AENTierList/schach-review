@@ -195,11 +195,15 @@ const LEVEL_COLOR: Record<CourseLevel, string> = {
 const KIND_LABEL: Record<CourseKind, string> = {
   opening: "Opening",
   repertoire: "Repertoire",
+  principles: "Principles",
+  traps: "Traps",
 };
 
 const KIND_COLOR: Record<CourseKind, string> = {
   opening: "#5596f2",
   repertoire: "#8e6bd8",
+  principles: "#2a9d8f",
+  traps: "#e08a1e",
 };
 
 function CourseBadge({ label, color }: { label: string; color: string }) {

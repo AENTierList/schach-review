@@ -54,7 +54,15 @@ export type CourseLevel = "basic" | "advanced";
 export const COURSE_LEVELS: CourseLevel[] = ["basic", "advanced"];
 
 /** opening = ein System/eine Eröffnung, repertoire = Komplettlösung für eine Farbe */
-export type CourseKind = "opening" | "repertoire";
+export type CourseKind = "opening" | "repertoire" | "principles" | "traps";
+
+/** Basic-Kurse, die keine Eröffnung im eigentlichen Sinn sind */
+const KIND_BY_ID: Record<string, CourseKind> = {
+  "og-opening-principles": "principles",
+  "og-opening-principles-black": "principles",
+  "or-punish-bad-moves": "traps",
+  "og-opening-traps": "traps",
+};
 
 export interface Course {
   id: string;
@@ -146,7 +154,8 @@ export const COURSES: Course[] = [
 
 export const courseLevel = (c: Course): CourseLevel => c.level ?? "basic";
 
-export const courseKind = (c: Course): CourseKind => c.kind ?? "opening";
+export const courseKind = (c: Course): CourseKind =>
+  c.kind ?? KIND_BY_ID[c.id] ?? "opening";
 
 const LEVEL_KEY = "openingLevel";
 
