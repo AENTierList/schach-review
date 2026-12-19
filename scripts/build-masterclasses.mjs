@@ -9,7 +9,7 @@
  * Baum in src/data/masterclasses/<name>.json, aus dem openingCourses.ts zur
  * Laufzeit die Lektionen baut.
  */
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseStudy, line } from "./opening-courses/masterclass-pgn.mjs";
@@ -72,6 +72,57 @@ const MASTERCLASSES = [
       ],
     ],
   },
+  {
+    file: "nimzo-indian",
+    id: "mc-nimzo",
+    title: { de: "Nimzo-Indisch", en: "Nimzo-Indian Defence" },
+    description: {
+      de: "Komplettes Repertoire mit Schwarz gegen 1.d4: ein Nimzo-/Damenindisch-Hybrid mit …b6, …Bb7, …Ne4 und …f5 (Holländisch-Idee) im Kampf um das Feld e4. Dazu 3.Nf3 (Damen- und Bogo-Indisch), 3.a3, sowie Antworten auf London (2.Bf4), Jobava-London/Veresov (2.Nc3), Colle/Torre (2.Nf3), Trompowsky (2.Bg5) und 1…d5 gegen das London-System. Mit Kommentaren und Pfeilen aus der Studie.",
+      en: "Complete repertoire for Black against 1.d4: a Nimzo/Queen's Indian hybrid with …b6, …Bb7, …Ne4 and …f5 (a Dutch twist) in the fight for the e4 square. Plus 3.Nf3 (Queen's and Bogo-Indian), 3.a3, and answers to the London (2.Bf4), Jobava London/Veresov (2.Nc3), Colle/Torre (2.Nf3), Trompowsky (2.Bg5) and 1…d5 against the London System. With the study's comments and arrows.",
+    },
+    aliases:
+      "Nimzo | Nimzoindisch | Nimzo-Indian | Damenindisch | Queen's Indian | Bogo-Indian | Bogoindisch | E20 | E40 | 1.d4",
+    chapters: [
+      [
+        "1.d4 Nf6 2.c4 e6 3.Nc3",
+        "Nimzo-Indisch: 4.Nf3 (Hauptlinie)",
+        "Nimzo-Indian: 4.Nf3 (main line)",
+      ],
+      [
+        "1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.Qb3",
+        "Nimzo-Indisch: 4.Qb3",
+        "Nimzo-Indian: 4.Qb3",
+      ],
+      [
+        "1.d4 Nf6 2.c4 e6 3.Nf3",
+        "3.Nf3 (Damen- / Bogo-Indisch)",
+        "3.Nf3 (Queen's / Bogo-Indian)",
+      ],
+      ["1.d4 Nf6 2.c4 e6 3.a3", "3.a3 (Horwitz)", "3.a3 (Horwitz)"],
+      [
+        "1.d4 Nf6 2.c4 b6",
+        "2…b6 (warum nicht sofort Damenindisch)",
+        "2…b6 (why not the immediate Queen's Indian)",
+      ],
+      [
+        "1.d4 Nf6 2.Bf4",
+        "2.Bf4 (Beschleunigtes London)",
+        "2.Bf4 (Accelerated London)",
+      ],
+      [
+        "1.d4 Nf6 2.Nc3",
+        "2.Nc3 (Jobava-London / Veresov)",
+        "2.Nc3 (Jobava London / Veresov)",
+      ],
+      ["1.d4 Nf6 2.Nf3", "2.Nf3 (Colle / Torre)", "2.Nf3 (Colle / Torre)"],
+      ["1.d4 Nf6 2.Bg5", "2.Bg5 (Trompowsky)", "2.Bg5 (Trompowsky)"],
+      [
+        "1.d4 d5",
+        "1…d5 gegen das London-System",
+        "1…d5 against the London System",
+      ],
+    ],
+  },
 ];
 
 /** Zugnummer + SAN: „7.Bf4“ bzw. „7…Nf6“ */
@@ -86,9 +137,10 @@ for (const mc of MASTERCLASSES) {
   const pgn = readFileSync(join(SRC, `${mc.file}.pgn`), "utf8");
   const de = JSON.parse(readFileSync(join(SRC, `${mc.file}.de.json`), "utf8"));
   // Tippfehler-Korrekturen für die englischen Kommentare (Züge bleiben 1:1)
-  const fixes = JSON.parse(
-    readFileSync(join(SRC, `${mc.file}.en-fixes.json`), "utf8")
-  );
+  const fixFile = join(SRC, `${mc.file}.en-fixes.json`);
+  const fixes = existsSync(fixFile)
+    ? JSON.parse(readFileSync(fixFile, "utf8"))
+    : [];
   const used = new Set();
   const fixEn = (en) =>
     fixes.reduce((t, [from, to], i) => {
@@ -197,7 +249,10 @@ for (const mc of MASTERCLASSES) {
   };
   const unused = fixes.filter((_, i) => !used.has(i));
   if (unused.length) {
-    console.error("Korrekturen ohne Treffer:", unused.map(([f]) => f));
+    console.error(
+      "Korrekturen ohne Treffer:",
+      unused.map(([f]) => f)
+    );
     process.exit(1);
   }
   if (missing.length) {

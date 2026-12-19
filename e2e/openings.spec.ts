@@ -163,6 +163,9 @@ test("Openings: Basic/Advanced-Umschalter mit Warnung", async ({ page }) => {
   ).toHaveCount(0);
   await expect(page.getByTestId("course-sizilianisch")).toHaveCount(0);
   await expect(page.getByTestId("course-mc-had")).toBeVisible();
+  await expect(page.getByTestId("course-mc-nimzo")).toContainText(
+    "Nimzo-Indisch"
+  );
 
   // Auswahl bleibt nach dem Neuladen erhalten
   await page.reload();

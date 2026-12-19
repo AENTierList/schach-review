@@ -5,6 +5,7 @@
  */
 import type { Course, CourseMove, Lesson } from "@/lib/openingCourses";
 import had from "@/data/masterclasses/hyperaccelerated-dragon.json";
+import nimzo from "@/data/masterclasses/nimzo-indian.json";
 
 /** [parent, uci, san, text, nags, arrows, squares] – hinten Fehlendes weggelassen */
 type NodeRow = (string | number)[];
@@ -22,7 +23,7 @@ interface MasterclassData {
   lessons: number[][];
 }
 
-export const MASTERCLASS_DATA = [had as unknown as MasterclassData];
+export const MASTERCLASS_DATA = [had, nimzo] as unknown as MasterclassData[];
 
 /** Pfeil- und Feldfarben wie auf Lichess */
 export const STUDY_COLORS: Record<string, string> = {

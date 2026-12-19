@@ -24,7 +24,7 @@ const NAG = {
   146: "N",
 };
 
-/** Text aus einem Kommentar ohne [%cal]/[%csl], Pfeile und Felder getrennt */
+/** Text aus einem Kommentar ohne [%…]-Befehle, Pfeile und Felder getrennt */
 export const splitComment = (raw) => {
   const arrows = [];
   const squares = [];
@@ -34,6 +34,8 @@ export const splitComment = (raw) => {
         if (item) (kind === "cal" ? arrows : squares).push(item);
       return " ";
     })
+    // Andere Studien-Befehle ([%evp …], [%anno …], [%clk …]) sind kein Text
+    .replace(/\[%\w+[^\]]*\]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
   return { text, arrows, squares };

@@ -45,6 +45,33 @@ describe("Eröffnungskurse", () => {
     ).toBe(true);
   });
 
+  it("hat die Masterclass Nimzo-Indisch als Advanced-Kurs", () => {
+    const nimzo = COURSES.find((c) => c.id === "mc-nimzo")!;
+    expect(courseLevel(nimzo)).toBe("advanced");
+    expect(nimzo.side).toBe("b");
+    expect(nimzo.lessons).toHaveLength(71);
+    expect(new Set(nimzo.lessons.map((l) => l.chapter)).size).toBe(10);
+    expect(nimzo.lessons[0].moves.slice(0, 8).map((m) => m.san)).toEqual([
+      "d4",
+      "Nf6",
+      "c4",
+      "e6",
+      "Nc3",
+      "Bb4",
+      "Nf3",
+      "b6",
+    ]);
+    // 1…d5 gegen London kommt als letztes Kapitel
+    expect(nimzo.lessons.at(-1)!.moves[1].san).toBe("d5");
+    const moves = nimzo.lessons.flatMap((l) => l.moves);
+    expect(moves.some((m) => m.squares?.length)).toBe(true);
+    // Studien-Befehle wie [%evp …] und [%anno …] landen nicht im Text
+    expect(moves.some((m) => m.comment?.includes("[%"))).toBe(false);
+    expect(
+      moves.some((m) => m.comment?.startsWith("Warum spielen wir den Läufer"))
+    ).toBe(true);
+  });
+
   it("sind nach Farbe sortiert: erst Weiß, dann Schwarz, dann beide", () => {
     const order = { w: 0, b: 1, both: 2 };
     const sides = COURSES.map((c) => order[c.side]);

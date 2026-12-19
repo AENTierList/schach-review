@@ -1,0 +1,339 @@
+[Event "Masterclass - Nimzo-Indian"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[Variant "Standard"]
+[StudyName "Nimzo-Indian Defence: Complete Repertoire"]
+[Orientation "black"]
+
+{[%evp 0,28,19,19,24,10,10,18,22,8,26,26,26,12,12,12,12,7,23,22,20,20,24,9,13, 13,17,7,27,-54,26]}
+1. d4 Nf6 (1... d5 2. Nf3 Nf6 3. Bf4
+{The London System, a fail proof and bloody positional. I suggest the Alapin Defence to keep things imbalanced. The London System been really quite frustrating sometimes. But not with the Alapin Defence!}
+3... e6 4. e3 Nbd7
+{Nbd7 supports c5 in the near future. But in the meantime black should play something like b6 Bb7 and so on.}
+5. Nbd2 (5. c4
+{This would effectively transpose back to the Queen's Gambit. A bit of a twist on the London System but the same ideas applies. Carry on!}
+5... Be7 6. Bd3 O-O 7. O-O b6
+{Bb7 again I'm gonna stress this, black is fighting for the e4 square. Keep this in mind.}
+8. Nc3 Bb7 9. cxd5 exd5 10. Ne5 Nxe5 11. Bxe5 c6 12. Re1 Nd7 13. Bg3 Nf6) 5...
+Be7 6. Bd3 (6. Be2 O-O 7. O-O b6 8. Ne5 Bb7 9. c3 Ne4
+{Black's knight usually find play on the e4 square. White can counter this via f3. White can then exchange knights.}
+10. Nxd7 (10. f3 {Attempting to seize the e4 square.} 10... Nxd2 11. Qxd2 Nxe5
+12. Bxe5 c5 {Trying to break up white's spacious advantage.} 13. a4 a5 14. Rfd1
+Bd6 15. Bxd6 Qxd6 16. Bd3 Bc6) 10... Qxd7 11. Nxe4 dxe4 12. Bg3 Rfd8 13. Qb3 Bd6
+14. Bxd6 Qxd6 15. Rfd1 a5
+{Black shouldn't be worried of our extended e pawn. We can anchor this via f5.}
+16. a3 a4 17. Qc2 g6 18. c4 Qe7 19. Qc3 h5) 6... b6 7. c3
+{White's London System set up is almost complete. All what white can do now is play 0-0 and h3. Everything would have been fine by then.}
+7... Bb7 8. O-O Ne4 9. Ne5 Nxe5 10. Bxe5 f6
+{Now the e5 square is under our control.} 11. Bg3 h5 $1
+{Attacking white's kingside. Black is full of attacking chances in here.} 12. h3
+(12. f3 Nxg3 13. hxg3 Qd6 {Black has a strong counterplay on the kingside.})
+12... Nxg3 13. fxg3 Qd6 14. Qe1 O-O-O
+{Chapter #4 - London System - 1. d4 d5 2. Nf3 Nf6 3. Bf4, Alapin Defence: Beating 1.d4 System: Chapter #4 - London System - 1. d4 d5 2. Nf3 Nf6 3. Bf4,})
+2. c4
+{What makes this course different from the rest? Good question! Other courses with the Nimzo Indian and Queen's Indian have their own systems which correlates with the standard move order. They stick with their Nimzo Indian structure via d5 and c5 thrust instead of something like b6 and then Bb7, Ne4 and f5! This course is very flexible and as much as possible prevents white from expanding on the center via e4, d4, and c4. Once white achieves that pawn structure. It would be difficult for black to undermine white's spacious advantage. This course is a mix of both the Nimzo-Indian, Queen's Indian, and Dutch Defence! This opening system is very flexible. It also happens to be moderate on theory!}
+(2. Bf4
+{In here we are going to take a look at the Accelerated London System. The London System has been proven to be positional and aggressive. It is a trustworthy and a fail-proof opening (If played accurately) considering that it's broad theory isn't that heavy. However theres been an opening system which breaches the London System's main idea. This defence is quite devastating since this usually forces a sequence of move order which ends up less feasible for white.We are going to take a look at the Steinitz Countergambit.}
+2... d5
+{Just take the center, theres really no use in preserving and keeping the tension. White would most likely play the London System (If not then goes back to the Nimzo | Queen's Indian via c4, Bb4, b6, Bb7.) and it's quite frustrating sometimes considering the London System is failproof and doesn't really lead to a huge mess and complication in the opening.}
+3. Nf3 c5 $1
+{It would be really beneficial for black to exchange his wing pawn for white's center pawn. All what white can do is defend and react. However as the opportunity aligns with our destiny. Qb6! Gives black another chance to change the outcome of the game.}
+4. e3 (4. dxc5
+{Another alternative, I suggest playing Qa5 and then take back the c pawn. We've already achieved exchanging our wing pawn for white's center pawn. There's quite a hype for white since white gets the opportunity to harass black's queen for most of the opening stage. However white is powerless against white's rapid development.}
+4... Qa5+ 5. Nbd2 Qxc5 6. e3 Qb6 7. Nb3 Nc6 8. a4 e6 9. a5 Qd8 10. Bb5 Bd6 11.
+Bg3 {"You might want to consider bringing your king into safety, "} 11... O-O
+12. O-O Bxg3 13. hxg3 Bd7) 4... Nc6 5. c3
+{All what white can do is defend and react, one interesting move order is dxc5 which pretty much loosen up white's central control.}
+(5. Nbd2 Qb6 6. dxc5 Qxb2 7. Rb1 Qc3 8. Bb5 e6 9. O-O Be7 10. e4 O-O) 5... Qb6
+$1
+{White is forced to play Nb3 to protect the b pawn. Otherwise Qc2, Qc1 remains very uncomfortable and black can hold white's queen at gunpoint via Rc8 in the future.}
+6. Qb3 (6. Nbd2
+{An interesting gambit, but doesn't really give white enough counterplay for the pawn sacrifice.}
+6... Qxb2 7. Rb1 Qxc3 8. Rc1 Qa3 9. Bb5 e6 10. O-O c4
+{Theres no denying that white's sacrifice for two pawns in exchange of tempo is insufficient. Theres literally not much white can do in here.})
+6... c4 7. Qc2 (7. Qxb6
+{An endgame leading to a favorable position for black. Opens up the a file and shoving the b pawn right to white's queenside is unpleasant for white.}
+7... axb6 8. Na3 Bf5 9. Nb5
+{White tries to shut down the b6-b4 shove and at the same time threatens to fork black's king and rook. Ra5 is the only good defensive move which shuts down all tactical sequences.}
+9... Ra5 10. a4 e6 11. Be2 Be7 12. Ne5 Nxe5 13. dxe5 Ne4 14. f3 Nc5 15. e4 dxe4
+16. Bxc4 exf3 17. O-O fxg2 18. Rf2 O-O) 7... Bf5 $1
+{If white takes the bishop then queen takes b2 and white's rook is trapped!} 8.
+Qxf5 (8. Qc1
+{The only good move which makes white's position defendable and playable. But either ways black has an edge in here.}
+8... e6 9. Be2 Be7 10. O-O O-O 11. Nbd2 Rfc8) 8... Qxb2 9. Nbd2 Qxa1+
+{Winning a piece!}) (2. Nc3
+{The Chigorin, white has two major options in here. Either white plays the Jobava-London System (Rapport-Jobava System) or the Richter-Veresov Attack. (Both of which I play as white). Black can play d5 right away since theres really no use keeping the tension on the center (Due to the knight on c3).}
+2... d5 {The center is surrendered for free? Just play d5!} 3. Bf4
+{"I for one think that Bc8-f5 is a very logical continuation. However after Nb5! Things would become very uncanny for black in a haste. Forced to play Na6 a dreadful knight! Bf5 is not a good move."}
+(3. Bg5
+{The Richter-Veresov Attack, this opening is very strong and aggressive. It has some resemblence to the Jobava London System. White here wants to play e3, Bd3, followed by a massive assault via h3 and g4!}
+3... Nbd7
+{This is the best move, black plays Nbd7 to avoid having a messed up pawn structure on the kingside.}
+4. Nf3 h6 {Challenging the bishop right away. Two options, Bh4 or Bf4.} 5. Bf4
+{I don't really believe in Bf4 since this would only lose a tempo for white. But white has some reasons since theres a "Hook" on the h6 pawn. Could be used for attacking chances.}
+(5. Bh4
+{This is what I would have played in white's perspective. Keeping the target on black's knight on f6. Black can simply play e6 Be7 0-0 and move onwards.}
+5... e6 6. e3 a6 7. Be2 Be7 8. a4 b6 9. Nb1 c5 {Challenging white's center.} 10.
+O-O {"Bc8-b7 is a very logical choice."} 10... Bb7 11. c3
+{"0-0 is an obvious choice, don't you think?. I think not! a6 has been played, why not continue the attack via grob with g5!"}
+11... g5 12. Bg3 Ne4 13. c4 Nxg3 14. hxg3 dxc4 15. Nc3 Qc7 16. Nd2 Rd8 17. Bf3
+Bxf3 18. Qxf3 O-O) 5... a6
+{Don't allow white's Nb5 idea or otherwise suffer losing material.} 6. e3 e6 7.
+Bd3 c5 $1 {Challenging white's center.} 8. a4 b6 9. Ne5 Bb7
+{The e4 square is what black is fighting for in here. [%csl Ye4]} 10. O-O Be7
+11. Qf3 g5
+{How the tied has turned. Black now plays h6 and g5! with obvious reason on attacking white's kingside. White's pieces are fixated on the kingside. Surely enough castling on the queenside proves to be more safer than on the kingside.}
+12. Bg3 h5 13. h3 Rg8 14. Kh1 Nxe5 15. Bxe5 Nd7 16. Qxh5 Nxe5 17. dxe5 Qd7 18.
+e4 O-O-O {With a very good position for black.}) 3... e6
+{White in here wants to play Nb5! But we shouldn't be worried about this.} 4.
+Nb5 Bb4+ $1
+{Ins@ead of Na6!? Why not Bb4! (Thanks for îBossStephen's suggestion against the Jobava London System!) Point in here is black wants to play Ba5 to protect the c7 pawn.}
+5. c3 Ba5
+{Black in here can reinforce his bishop via c6 and Bc7. Don't worry about our light square bishop. This can be amended via 0-0, b6, Ba6!}
+6. e3 (6. Qa4
+{Nasty trick with a discovered check. "Now tell me , what can the white knight do?" "Nxc7! Losing material. Only one way to defend. Nc6!}
+6... Nc6 7. Nf3 a6 8. Na3 Ne4 9. Qc2 g5 $1
+{With white's pieces scattered both on the kingside and the queenside. Black has enough forces to manuever a kingside attack!}
+10. Be3 f5 11. g3 Qe7 12. h4 Nxc3 13. bxc3 Qxa3 14. Rc1 g4 15. Nd2 b5) (6. Nf3
+Ne4 {Taking advantage of the e4 square.} 7. Nd2 Nxd2 8. Qxd2 Nd7 9. e4 O-O 10.
+exd5 exd5 11. O-O-O Nf6 12. f3 c6 13. Na3 Bf5 14. Nc2 Bc7 15. Ne1 Bxf4 16. Qxf4
+Bg6) 6... Nbd7 7. Nf3 O-O 8. b4 Bb6 9. c4 c6 10. Nd6 Bc7 11. c5 Ne4 12. Nxc8
+Rxc8 {We have some sort of a Colle Koltonowski System in here.} 13. Bd3 f5 14.
+Bxc7 Qxc7 15. O-O e5) (2. Nf3 d5 3. e3
+{In here we are going to take a look at the Colle System. The Colle System is a positional and easy to learn opening. Many people tend to underestimate this opening. The Colle System is divided into two parts. The Colle Koltonowski and the Colle Zuckertort.}
+(3. Bg5
+{In here we are going to talk about the Torre Attack or the Trompowsky Attack. The Torre Attack starts with the move Nf3 before Bg5. However the Trompowsky Attack starts with Bg5 before Nf3.}
+3... Ne4 4. h4
+{In here, resemblence to the Raptor Variation. White wants to tempt black into exchanging pieces. Once the trade is settled the h file would have been open leaving black's kingside vulnerable.}
+(4. Bh4
+{Doesn't really make that much sense considering that white moves his bishop three times in the opening stage.}
+4... h5 5. h3 c6 6. e3 Qb6 7. Nbd2 Bf5 8. Be2 Nd7 9. O-O Ndf6) (4. Be3 c6 5.
+Nbd2 Qb6 6. Qc1 Nd7 7. g3 (7. Nxe4 dxe4 8. Nd2 f5
+{White wouldn't wanna exchange pieces in here since black could equalize pretty much easier. In here black has the spacious advantage. White wouldn't let black get the best of the position So he will fight for the center.}
+9. f3 e5 10. fxe4 exd4 11. Bf4 Bc5 12. exf5 O-O 13. g4 Nf6 14. g5 Nh5 15. Nc4
+Qd8) 7... Nxd2 8. Bxd2 g6 9. Bg2 Bg7 10. O-O O-O) 4... c6 5. e3 (5. Nc3 Nxc3 6.
+bxc3
+{Simply exchange, the more we exchange the more it is easier for us to exchange pieces.}
+6... Nd7 7. e3 Qa5 8. Qd2 h6 9. Bf4 Nf6 10. c4 Qa3 11. c3 Ne4) (5. Nbd2 Qb6)
+5... Qb6 6. Nbd2 Nxd2 7. Nxd2 Qxb2 8. Rb1 Qxa2 9. Bd3 Nd7 10. e4 Qa4 11. exd5
+cxd5 12. O-O a6) 3... Bf5
+{Bf5 the Anti-Colle gives white no advantage in the opening stage. Only way white can try and strive for advantage is if he plays c4! This "Anti-Colle" Effectively shuts down the Colle System (The Colle Zuckertort System is avoided).}
+4. c4 (4. Bd3
+{Proves no advantage for white. White has to play c4! To try and strive for advantage.}
+4... e6 5. O-O Bxd3 6. Qxd3 {", consider moving your pawn to c5"} 6... c5 7. c4
+cxd4 8. Nxd4 dxc4 9. Qxc4 Nbd7 10. Rd1 a6 11. Qe2
+{"You mustn't let your rook rot on the back rank, ."} 11... Rc8 12. h3 Bc5 13.
+Nf3 O-O) 4... c6 5. Nc3 e6
+{In here we have some sort of a "Inverted London System." This is very beneficial and good for black since black can now play e6! Without having to worry about black's bishop rotting in the back rank.}
+6. Nh4 Be4 7. f3 Bg6 8. Nxg6 hxg6 9. Qb3 Qb6 {Qb3 would be met with Qb6.} 10.
+Bd2 Nbd7 11. Bd3 dxc4 12. Bxc4 a5 13. Qxb6 Nxb6 14. Be2 Nfd7 15. f4 a4) (2. Bg5
+{This is the Trompowsky Attack, I suggest the move Ne4! Kicking away the bishop. If white plays something like h4 ot Bg4. Theres a different move order in contrast to the Torre Attack via Nf3. I suggest transposing into an "Inverted London System"}
+2... Ne4 3. h4
+{In here, the Raptor Variation: White wants to tempt black into exchanging pieces. Once the trade is settled the h file would have been open leaving black's kingside vulnerable.}
+(3. Bf4 d5 4. e3 (4. f3
+{Quite provacative but alright. White has ideas with e4!} 4... Nd6 5. Nc3 c6 6.
+e4 e6 7. Bd3 b5 8. Nge2 Be7 9. O-O Nc4 10. Qe1 O-O) 4... Bf5 5. h4 h6 6. f3 Nd6
+7. Nc3 e6 8. e4 dxe4 9. g4 Bg6 10. h5 Bh7 11. Qe2 exf3 12. Nxf3 Be7 13. O-O-O
+Nd7 14. Rg1 c6 15. Kb1 Nf6 16. Be5 Qb6 17. Qe1 a5) (3. Bh4 c6
+{In this position, Black would want to play Bb6. That is a staple of the "Slavic" defence. White usually has the upper hand via Qb3, so this move order is preferred over the immediate Slav.}
+4. Nd2 Nxd2 5. Qxd2 d5 6. e3 Bf5 7. O-O-O Nd7 8. Nf3 Qb6) 3... c6
+{I suggest playing c6, first of all it doesn't involve an immediate risk in the opening. Second it is preferable for black to transpose to a London System structure (for black). Black plays c6 with idea of d4 and then Bf5!}
+4. Nd2 Nxd2 5. Qxd2 d5 6. O-O-O Bf5
+{Black wants to play e3 Nd7 Nf6 Be7 and of course h6. It is much preferable for black to delay castling to due white's dangerous attacking chances on the kingside.}
+7. f3 h6 8. Bf4 e6 9. e4
+{White is willing to sacrifice a pawn for piece development. Quite dangerous I have to admit. Really dangerous.}
+9... dxe4 10. g4 Bh7 11. fxe4 Bxe4 12. Rh3 Be7 13. Re1 Bg6 14. h5 Bh7 15. Nf3
+Nd7 16. Bd3 Bxd3 17. Qxd3 Nf6) 2... e6
+{Welcome to my course on the Nimzo and Queen's Indian hybrid. This opening is dedicated for those who wants an imbalanced sophisticated game without having too much going around on white's spacious advantage. This would be my last chapter dedicated for the d4 and c4 move order. Everything else is covered from chapter one to chapter three. In here we are going to talk about a3.}
+(2... b6
+{I've tried experimenting and studying the Queen's Indian Defence. As it turns out is happens to be a very difficult opening to play, Black is going to face a long struggle on undermining white's spacious advantage.}
+3. Nc3 Bb7 4. d5
+{As soon as black plays the move Bb7 with intention of pressurizing the e4 pawn. White can play d5 to block off our light square bishop. This is the move order I'm dishearted about. Even with proper amends theres no denying that white's spacious advantage is suffocating. [%csl Rb7,Re4] [%cal Rb7e4]}
+4... e6 5. e4 {[%csl Rc4,Rd5,Re4] [%cal Rc4d5]} 5... exd5 6. cxd5 Bb4 7. f3 c6
+8. d6 Na6 9. Ne2 Qb8
+{As what've been mentioned, the Queen's Indian is a pretty difficult opening to play and this particular move order shows it all.}
+10. e5 Nd5 11. a3 Nxc3 12. Nxc3 Bxc3+ 13. bxc3 O-O 14. Be3 Qe8 15. f4 f6 16.
+Bc4+ Kh8 17. O-O) 3. Nc3
+{I've tried my best to combine both the Nimzo Indian and the Queen's Indian Defence. I've always been fascinated with the Nimzo and the Queen's Indian. But the thing is, with today's modern day theory its becoming more and more difficult to keep up with today's opening pace. I've decided to put an end against my long struggle against d4 by combining both the Nimzo-Indian and the Queen's Indian!}
+(3. Nf3
+{In here white delays Nc3 or most probably white may not even play Nc3 afterall.}
+3... b6 $1
+{I figured that since white delayed Nc3 Black should focus on fighting for the e4 square. This is the Queen's Indian Defence. (Note that Bb4+ Bogo-Indian is also an alternative and therefore happens to be covered in here..)}
+(3... Bb4+
+{This is the Bogo-Indian Defence. The Bogo-Indian is another alternative option which happens to be flexible and easily adaptable. Black wants white to play Nc3 and therefore transposing to our Nimzo-Queen's Indian. Other than that if Nd2 black wants to keep things imbalanced and ready to give up the bishop pair in any means of undermining and spoiling white's center .}
+4. Nbd2 (4. Bd2 Bxd2+ 5. Qxd2 Ne4
+{Black wants to play f5 transposing to the Dutch Defence. (Keep in mind that b6 is not possible due to g3 and Bg2 0-0.)}
+6. Qc2
+{"You must cover your knight, " "Here you have to take a close look at Qc2xe4." "f7-f5 would appear to be a very distinct possibility, effectively leading to the Dutch Defence"}
+6... f5 7. g3 O-O 8. Bg2 d6 9. Nc3 Nxc3 10. Qxc3 Qe7 11. b4 Nd7) (4. Nc3 b6
+{Nc3 transposes back to our Nimzo-Queen's Indian. Previously covered in the past chapter (In case you forgotten, please go back to chapter two.)})
+4... b6
+{Simply go back to your principled Nimzo and Queen's Indian hybrid. White in here may play something like a3 but either ways Bxd2 is always a very good idea.}
+5. e3 O-O 6. a3 Bxd2+ 7. Bxd2 {Now Ne4 followed by f5! Is quite a good idea.}
+7... Bb7 8. Bd3 Ne4 9. O-O f5 10. Qc2 d6
+{Refrain from playing d5 the Stonewall Dutch since this would leave a hole on the e5 square. Easily exploitable for white's knight.}
+11. b4 Nxd2 12. Nxd2 Nd7 13. Be2 Qe7 14. Rfe1 a6) 4. g3
+{The Catalan with a twist; white would pretty much delay Nc3 in here. I've come to the conclusion that Nc3 would have been obselete in the future. So better switch to the Queen's Indian Defence.}
+(4. Nc3 Bb4
+{Transposing back to the main line. (In case you've forgotten please go back to chapter two)})
+(4. Bf4
+{This is the Harwitz Attack structure. Similar to the London System except white's main objective is controlling the center.}
+4... Bb7 5. e3 Be7 6. Nc3 (6. Nbd2 {If Nbd2 then Ne4 followed by f5!} 6... Ne4
+7. Bd3 (7. Nxe4 Bxe4 8. Bd3 Bxd3 9. Qxd3 d6 10. O-O O-O) 7... Nxd2 8. Nxd2 f5
+{Again, black is fighting for the e4 sqquare.} 9. O-O O-O
+{The biggest upside in here is, we can take away the e5 square via d6 in case white ever tries something like Nf3 and then Ne5!})
+6... O-O 7. Qc2 Bb4 (7... d5 8. cxd5 Nxd5 9. Nxd5 Qxd5 10. Bd3 c5 $1
+{An attempt to breakup white's center. Don't worry about Bxh7+ since black's prize is on the d4 pawn. Black can play cxd4 just in case white ever tries to put the light square bishop out from being trapped via g6!}
+11. Bxh7+ Kh8 12. dxc5 Na6 $1
+{White cannot take the b pawn since Rc8 is a threat.} 13. O-O Nxc5 14. b4 Na6
+15. a3 Rac8 16. Qb1 Bf6) 8. Bd3 Bxc3+ 9. bxc3 d6 10. O-O Bxf3 11. gxf3 Nbd7 12.
+Kh1 Kh8 13. Rg1 Qe7 14. Rg2 e5 $1
+{Massive exchange, bishop pair for knight pair. But doesn't really matter. Black's main objective is to breakup white's center. In case black ever gets paranoid, you can try something like Nh5 to exchange knight for bishop.}
+15. Bg3 Nh5) 4... Bb7 5. Bg2 d5 $1
+{Once again black is fighting for the e4 square. Black isn't worried about getting his light square bishop pretty much stuck for much of the game. Black's light square bishop on b7 is concentrated on the e4 square.}
+(5... Ne4 $2
+{Ne4 is not possible in here since white has this crafty d5! Thrust. Effectively shutting of black's light square bishop.}
+6. O-O Be7 7. d5) 6. Ne5
+{I had a similar position before against a titled player. (I don't remember his name.) This was from a simul exibition. I lost in the span of 10 moves because of one simple mistake. Qa5 is the straight forward threat in here. I played Be7? Instead. I was terribly punished after Qa5!}
+(6. cxd5 Bb4+ 7. Bd2 Bxd2+ 8. Qxd2 exd5 9. O-O O-O 10. Nc3 Nbd7 11. Rac1 c6 12.
+Rfe1 Re8 13. Qc2 Qe7) 6... Nbd7 7. Qa4 (7. O-O c5 8. Bg5 Be7 9. Nc3 (9. dxc5
+Nxe5) (9. cxd5 Nxe5 10. dxe5 Nxd5 11. Bxe7 Qxe7 12. Bxd5 exd5 13. Qa4+
+{Black's center c and d pawn is much appreciated than white's extended e pawn. Black's play should be on the queenside. But be careful of white launching an attack on the kingside. The light square bishop via b7-h1 pretty much dislodges all out attempt from white to ever attacking black's kingside.}
+13... Kf8 14. f4 d4 {[%csl Ra8,Rb7,Rc6,Rd5,Re4,Rf3,Rg2,Rh1] [%cal Gb7h1,Ya8h1]})
+9... cxd4 10. Qxd4 O-O 11. cxd5 Nxe5 12. Qxe5 h6 13. Bxf6 Bxf6 14. Qe3 Re8) 7...
+c6 8. O-O (8. Nxc6 Bxc6 9. Qxc6 Rc8 10. Qb7 Rc7 11. Qa6 Rxc4 12. O-O Rxd4 13.
+Qxa7 Bd6 14. Nc3 O-O) 8... Nxe5 9. cxd5 Nxd5 10. dxe5 Qc7
+{Focusing on the e5 pawn. Black would then play Be7 and then 0-0.} 11. Nc3 Bc5
+12. Nxd5 exd5 13. e4 O-O) (3. a3 $1
+{This might look like a waste of tempo especially for those who doesn't even play the Nimzo-Indian but rather e6 and d5 the Horwitz Defence. But nevertheless it still fulfills it's primary purpose. Black can no longer play Bb4.}
+3... d5
+{In here the best move is d5. The Horwitz Defence. Black is again fighting for the e4 square and of course undermining white's center pawns}
+4. Nc3
+{"White's idea is Ng1-f3." "In this position it is possible to consider c7-c5."}
+4... c5
+{In here black plays c5 since black wants to undermine white's center and also pressurizes white to either give up the center or try and preserve it as much as his stamina can,}
+5. cxd5
+{Two options; either dxc pawn or cxd pawn. Both of which are covered and discussed in here.}
+(5. dxc5 {"Now wouldn't you say Black should play Bxc5"} 5... Bxc5 6. e3 O-O
+{Position is imbalanced. Black is setting up his "Small Center" defence in here. In a right time black can try to breakout (via d5, e5)}
+7. cxd5 Nxd5 8. Bd2 Nf6 9. b4 Bd6 10. Nf3 Nbd7 11. Be2 b6 12. Bc1 Be7 13. Bb2
+Bb7 {Setting up the Queen's Indian | English Defence structure.} 14. O-O Rc8) (5.
+e3 dxc4 6. Bxc4 cxd4 7. exd4 a6 8. Nf3 b5 9. Ba2 Bb7 10. Qe2 Be7 11. O-O O-O)
+5... exd5
+{The e pawn is gone, but black can use this as an opportunity to play Bd6 0-0 and then Re8! Taking advantage of the e file.}
+6. Nf3 Nc6 7. g3 c4 $1
+{Expanding on the queenside. Takes away the d3 square. Although white can try and play something like b3 black would pretty much just defend.}
+8. Bg5 (8. b3 {Black can simply exchange pawns in here.} 8... cxb3 9. Qxb3 Be7
+10. Bg2 O-O 11. O-O a6 12. Bg5 Na5
+{Black has to play Na5 in order to protect the d5 pawn.} 13. Qc2
+{"I would have thought that moving your pawn to h6 would be an excellent idea."}
+13... h6 14. Bxf6 Bxf6 15. e4 dxe4 16. Nxe4 Bf5 17. Nxf6+ Qxf6) 8... Be7 9. Bg2
+O-O 10. e3 Be6 11. h4 Re8 12. O-O h6 13. Bxf6 Bxf6 14. Nh2 Qd7 15. f4 Bd8
+{Black's dark square bishop doesn't really have a future staring at the d4 and h4 pawn. Better discharge it and reinforce it on c7. Waiting for the best opportunity to strike either on the kingside or the queenside.}
+16. g4 Qd6 17. Qf3 Ne7 18. f5 Bc7) 3... Bb4
+{[%anno "BossStephen", bossstephen] Why do we play bishop to b4? Well first of all black doesn't want to allow white to play e4! Which would have been a difficult position to handle. Instead black wants to keep white from expanding towards the center.}
+4. Nf3
+{In here we are going to take a look at Nf3 and then g3 Bg2 0-0. The fianchetto or Catalan transposition. Black has a couple of options in here. d5 thrust or Ne4 f5 and black would be fine. But first b6! Before everything else.}
+(4. Qb3
+{Qb3 is another alternative in here. White does not want to mess up his pawn structure.}
+4... Bxc3+ 5. Qxc3 Ne4 $1 {Leading to a Dutch Defence position.} 6. Qc2 f5 7.
+Nf3 O-O 8. g3 {a5 can be useful via Nc6 and Nb4!} 8... a5
+{[%csl Rb4] [%cal Rb8c6,Rc6b4]} 9. Bg2 d6 10. O-O Nc6 11. b3 Bd7 12. Bb2 Qe8 13.
+Nd2 Nf6 14. e4 e5 {A very promising position for black.}) 4... b6
+{The Queen's Indian and Nimzo-Indian hybrid. Why black plays b7! Well, black wants to occupy the e4 square and as much as possible try and pressurize it. This seals white's idea of ever expanding via e4! Black plays b6! To fianchetto his bishop on b7 and of course to prevent white from expanding with e4. We do not want to play e4 since this would give white a very comfortable spacious advantage. [%csl Rb7,Re4] [%cal Rc8b7] "Black wants to play Bb4xc3."}
+(4... Ne4 5. Qc2 f5 6. Bd2 Bxc3 (6... Nxd2
+{Another alternative white should consider. Pretty much seals white's pawn structure on the queenside.}
+7. Qxd2 {"Move your pawn to d6."} 7... d6 8. e3 b6 9. Be2 Nd7 10. O-O Bb7 11. a3
+Bxc3 12. Qxc3 {Castling is pretty much straight forward.} 12... O-O) 7. Bxc3 O-O
+8. e3 b6 9. Be2 Bb7 10. O-O d6 11. Rac1 Nd7 12. Rfe1 Ndf6) 5. e3 (5. Bd2
+{White can play Bd2 to avoid double pawns in here.} 5... O-O 6. e3 Bxc3 $1
+{We exchange our bishop for white's knight to loosen up white's central control and to also give us a little bit of an upper hand when it comes to undermining white's center.}
+7. Bxc3 Ne4 $1
+{Black wants to play f5 soon effectively transposing to the Dutch Defence.} 8.
+Bb4 c5 9. Ba3 Bb7 10. Bd3 f5) (5. g3
+{"It shouldn't do you any harm to capture the knight" "White's idea is Qd1-b3." "We must be courageous, ! Take the white knight"}
+5... Bxc3+ (5... Ne4
+{Ne4, Black wants to play Bb7, f5 to support the knight on e4. Let the battle for the e4 square begin!}
+6. Qc2 {Pressurizing the knight on e4, black has to play Bb7.} 6... Bb7 7. Bd2 (7.
+a3
+{"Your bishop is attacked. Move it away" "Bb4xc3 looks very nice, . You must give it due consideration."}
+7... Bxc3+ 8. bxc3
+{"f7-f6 would appear to be a very distinct possibility. The Dutch Defence! Keep in mind that black should bring his knight back on f6 as soon as white plays Bg2 to avoid complications."}
+8... f5 9. Bg2 Nf6 10. O-O
+{"Now let's see... Hmmm, yes, it's all becoming clear. Castling is pretty much straight forward. Black can play something like d6, Qe7-Qh5 followed by f4! And Ng4. Black would get a strong attacking chances on the kingside.}
+10... O-O) 7... Nxd2 {Gives black the bishop pair.} 8. Qxd2 O-O 9. Bg2 f5
+{[%csl Ge4] [%cal Gb7e4,Gf5e4]} 10. O-O Bxc3 11. Qxc3 d6 12. Nd2 Bxg2 13. Kxg2
+Nd7 14. e4 f4 15. Nf3
+{"You should develop your queen, ." "The idea here is Ra1-e1, which is good for your opponent." "You didn't think of playing Qd8-f6, did you, ?"}
+15... Qf6) 6. bxc3 Bb7 7. Bg2 (7. Bg5
+{"White intends Bf1-g2. Also dislodges black from playing something like Ne4 followed by f5!"}
+7... O-O 8. Bg2 {"Moving your pawn to d6 might be a good idea"} 8... d6 9. a4
+Nc6 10. Nd2
+{White has some intention of playing e4! White can do this via 0-0 Re1 and e4!}
+10... h6 11. Bxf6 Qxf6 12. O-O Qe7 13. Re1 Rae8 14. a5 Nxa5 15. Bxb7 Nxb7 16.
+Rxa7 Na5 17. Qa4 Rc8) (7. Bf4 Nc6 8. Bg2 Na5
+{Attacking the c4 pawn. White is pretty much forced to play c5!} 9. c5 d6 10. c4
+O-O 11. cxd6 cxd6 12. c5 dxc5 13. dxc5 Qxd1+
+{Black pretty much equalizes very easily.} 14. Rxd1 Rfc8 15. cxb6 axb6 16. O-O
+h6) (7. Qc2
+{"I would have thought that moving your bishop to e4 would be an excellent idea."}
+7... Be4 8. Qa4 Nc6 9. Bg5 h6 10. Bxf6 Qxf6 11. Bg2 O-O) 7... O-O 8. O-O Re8 9.
+Bg5 d6 10. Bxf6 (10. Re1
+{White is planning to play e4 in the future. One step ahead if white plays something like Nd2 and of course e4!}
+10... h6 11. Bxf6 Qxf6 12. e4 e5 13. Nh4 Nc6 14. Nf5 Na5 15. Qd3 Qe6 16. f4 Rad8
+17. d5 Qf6 18. Rf1 Bc8 19. Nh4 Bd7 20. f5 c6) 10... Qxf6 11. Qd3 Nd7 12. e4
+{"Moving the pawn to e5 might be a good idea. Fighting back against white's extended pawns. You wouldn't wanna suffocate under white's spacious advantage do you? "}
+12... e5 13. Rae1 Qe6 14. Nd2 Re7 15. f4 Qh6 16. f5 exd4 17. cxd4 Rae8 18. Rf4
+g5 19. Rff1 c5 20. d5 Ne5) 5... Bb7
+{Black has a strong grasp on the e4 square. Keep your eyes on the lookout for the e4 square. This is black's main target in here. Black wants to play Ne4 followed by f5! [%cal Rb7e4,Rf6e4]}
+6. Be2 (6. Qb3 a5 7. Be2 (7. a3
+{If a3 then simply exchange bishop for pawn followed by Ne4 and finally f5! The Dutch Defence!}
+7... Bxc3+ 8. Qxc3 Ne4 9. Qc2 f5 10. Bd3 O-O 11. O-O d6
+{One thing you should keep in mind is you should refrain from playng d5 the Stonewall Dutch since this would leave a massive hole for the e5 square.}
+12. b3 Nd7 13. Bb2 Ndf6) 7... Ne4 8. O-O O-O 9. Nb5 Be7
+{Black's bishop is of no use if white places his knight somewhere else. Besides white's king is already castled,}
+10. Rd1
+{White wants to play d5 which often becomes a big problem in the aspect of the Dutch. [%csl Yd1,Yd5] [%cal Yd4d5]}
+10... f5 11. d5 a4 12. Qc2 c6
+{Black of course doesn't wanna exchange pawns. This would terribly weaken black's pawn structure and the d file is quite a problem.}
+13. d6 (13. dxc6
+{White wants to win the d7 pawn via Qd2 double attack on the d7 pawn.} 13...
+Nxc6 14. Qd3 d6 {The only way to save the pawn.} 15. Rb1 (15. Ne1
+{Ne1 with clear intention of f3 giving white the opportunity to win the d6 pawn.}
+15... Bh4 $1
+{Tactical sequences of sacrifices going around white's kingside. Black should be ready to sacrifice for glory.}
+16. g3 Ne5 17. Qa3 Qf6 18. Ng2 {Black is ready to play Ng4 followed by Qh6!}
+18... Ng4 {The threat is pretty much straight forward. Nxf2!} 19. Nxh4 (19. f3
+$6 Nxg3 20. hxg3 Bxg3
+{Black's threat is pretty much straight forward. Mate or sacrifice material. [%cal Rh6h2,Rf6h6]}
+21. Qxd6 Bxd6 22. Rxd6 Qe5 23. Nf4 Nxe3) 19... g5 20. Nf3 Nexf2 21. Nxd6 Be4 22.
+Qc3 Qh6 23. h4 Nxd1
+{Black pretty much has a rook for two minor pieces. But the knight would soon fall either ways.}
+24. Bxd1 Rad8 {Black has a strong attack in here.}) (15. Nfd4
+{Attacking the f2 pawn.} 15... Bh4 $1 16. g3 Ne5 17. Qc2 Qf6 $1 18. Bf3 (18.
+gxh4 $2 Qxh4
+{Four pieces joining the party on black's assault on white's wobbly king. [%csl Rb7,Re4,Re5,Rh4]}
+19. Bf3 (19. Bf1 Ng5 20. Bg2 Bxg2 21. Kxg2 Qh3+ 22. Kh1 Nef3 23. Nxf3 Nxf3 24.
+a3 Qxh2#) 19... Nxf3+ 20. Nxf3 Qg4+ 21. Kf1 Qxf3 22. Nc3 Nxc3
+{White is pretty much forced to sacrifice more pieces to stay alive.} 23. Ke1
+Ne4 24. Qe2) 18... Qh6 19. Bh1 Ng4)) 13... Bh4 14. Nxh4 cxb5 15. Nf3 b4) (6. Qc2
+{Another alternative, white doesn't wanna mess up his pawn structure.} 6... O-O
+7. Bd2 d5 8. a3 Bd6 9. cxd5 exd5 10. Nb5 Ne4 11. Be2 Nxd2 12. Nxd2 c5 13. Nxd6
+Qxd6 {Position is roughly alright for black. White wants to play Nd2 Rad8 Rfe8}
+14. dxc5 bxc5 15. Rc1 Nd7 16. O-O Rfc8) 6... Ne4 $1
+{Black usually find a good outpost on the e4 square. Ne4 is an alternative and also possible in here. Black wants to play 0-0 followed by f5!}
+(6... Bxc3+ 7. bxc3 O-O 8. O-O c5 $1
+{The good thing about the move c5! Is that we do not have to worry about d5! Which usually occur if black plays something like c5.}
+9. Nd2 d6 10. f3 $1 {White wants to play f3 and then e4!} 10... Nc6 11. Nb3 h6
+12. e4 e5 13. a4 Qc7 14. Bd3 Rab8) 7. Qc2 (7. Bd2 Bxc3 8. Bxc3 O-O 9. Qc2 f5 10.
+O-O d6
+{One thing you should keep in mind is you should refrain from playng d5 the Stonewall Dutch since this would leave a massive hole for the e5 square. [%csl Ye5] [%cal Yf3e5]})
+7... f5 $1
+{Transposes into the Dutch Defence. This is the reason why black plays Ne4 in the very beginning. Black wants to play f5!}
+8. O-O Bxc3 9. bxc3 O-O 10. Nd2 Nxd2 11. Bxd2 d6
+{I've done my part in researching whether I should play the Queen's Indian or the Nimzo-Indian. I've had my struggles with both openings. After hours of constant bargaining, studying both openings from various sources, and this horrid "Feedback loop from hell." I've come to the final conclusion. Why not both? The NImzo-Indian have it's ups and downs when it comes to white's spacious central advantage. The Queen's Indian has it's struggle with the light square bishop. I've realized that if we merge them together and followed by a Dutch Defence twist. Pretty much the Nimzo and the Queen's Indian common problem can easily be amended!}
+*
