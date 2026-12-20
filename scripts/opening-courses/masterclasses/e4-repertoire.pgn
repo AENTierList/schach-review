@@ -783,10 +783,10 @@ axb5 20. Nf1 Bf5 21. Qd2 Bh3 22. Bd1 Qg6 23. Bf3 Qf5 24. Qd1 {[%cal Gh7h5]}
 24... h5 25. Bxh5 Rf6 {[%csl Rf2] [%cal Gd5e3]} 26. Qe2
 {[%cal Gf8e8,Gg7g6,Ge8e2]}) 6. Bb3 Bc5 (6... Bb7 7. d3
 {[%csl Rb7,Ge4,Gd3] [%cal Rb7e4]} (7. c3 Nxe4) 7... Bc5
-{[%csl Rd3] [%cal Rc2c3,Rd3d4]} (7... Be7 8. Nc3 (8. Re1 {this is my personal favourite line, not only in this position, but in all of chess} 8... O-O 9. Nc3 d6) 8... O-O 9. a3 (9. Nd5 Na5) 9... d6
+{[%csl Rd3] [%cal Rc2c3,Rd3d4]} (7... Be7 8. Nc3 8... O-O 9. a3 (9. Nd5 Na5) 9... d6
 (9... Nd4 {[%csl Ge5,Gd4]} 10. Nxe5 (10. Nxd4 exd4 11. Ne2 c5 12. Ng3 d5 13. e5)
 10... Nxb3 11. cxb3 d5) 10. Re1 Re8 {[%cal Gc3e2,Ge2g3]} 11. Ne2 Bf8
-{[%csl Gf7,Gg7,Gd1] [%cal Gb3g8,Ge2g3,Gg3f5,Gf3g5,Gf2f4]}) 8. Nc3 {[%cal Gc3d5]}
+{[%csl Gf7,Gg7,Gd1] [%cal Gb3g8,Ge2g3,Gg3f5,Gf3g5,Gf2f4]}) 8. Nc3 {[%cal Gc3d5]} (8. Re1 {this is my personal favourite line, not only in this position, but in all of chess} 8... O-O 9. Nc3 d6 10. Bg5 h6 11. Bh4 g5)
 8... O-O 9. Nd5 Na5 {[%csl Rc5] [%cal Ra5b3]} (9... Nxd5 10. Bxd5 {[%cal Gd5b7]}
 10... d6 11. c3 {[%cal Gd5b7,Gd3d4]}) 10. Bg5 {[%cal Gg5d8,Gd5f6]} 10... Bxd5
 11. Bxd5 c6 12. d4 Bxd4 (12... exd4 13. e5 cxd5 14. exf6 g6 (14... gxf6 15. Bh6

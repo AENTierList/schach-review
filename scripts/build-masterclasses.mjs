@@ -22,6 +22,7 @@ const MASTERCLASSES = [
   {
     file: "hyperaccelerated-dragon",
     id: "mc-had",
+    openingNames: true,
     title: { de: "Hyperbeschleunigter Drache", en: "Hyperaccelerated Dragon" },
     description: {
       de: "Komplette Masterclass zum Hyperbeschleunigten Drachen (1.e4 c5 2.Nf3 g6) mit Schwarz: alle Hauptlinien gegen 3.d4, dazu 3.c3, den Maróczy-Aufbau mit 3.c4, 3.Bc4, 3.g3 und die Abweichungen 2.d4, 2.c4, 2.Nc3 und 2…Nc6 3.Bb5. Mit Kommentaren, Pfeilen und Partiehinweisen aus der Studie.",
@@ -75,6 +76,7 @@ const MASTERCLASSES = [
   {
     file: "nimzo-indian",
     id: "mc-nimzo",
+    openingNames: true,
     title: { de: "Nimzo-Indisch", en: "Nimzo-Indian Defence" },
     description: {
       de: "Komplettes Repertoire mit Schwarz gegen 1.d4: ein Nimzo-/Damenindisch-Hybrid mit …b6, …Bb7, …Ne4 und …f5 (Holländisch-Idee) im Kampf um das Feld e4. Dazu 3.Nf3 (Damen- und Bogo-Indisch), 3.a3, sowie Antworten auf London (2.Bf4), Jobava-London/Veresov (2.Nc3), Colle/Torre (2.Nf3), Trompowsky (2.Bg5) und 1…d5 gegen das London-System. Mit Kommentaren und Pfeilen aus der Studie.",

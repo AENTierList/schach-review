@@ -73,13 +73,27 @@ describe("Eröffnungskurse", () => {
     ).toBe(true);
   });
 
+  it("benennt auch Drachen- und Nimzo-Lektionen nach Lichess", () => {
+    for (const id of ["mc-had", "mc-nimzo"]) {
+      const c = COURSES.find((x) => x.id === id)!;
+      expect(c.lessons.every((l) => /^[A-Z]/.test(l.title))).toBe(true);
+    }
+    const nimzo = COURSES.find((x) => x.id === "mc-nimzo")!;
+    expect(nimzo.lessons[0].title).toMatch(/^Nimzo-Indian Defense/);
+    const had = COURSES.find((x) => x.id === "mc-had")!;
+    expect(
+      had.lessons.some((l) => l.title.includes("Hyperaccelerated Dragon"))
+    ).toBe(true);
+  });
+
   it("benennt die 1.e4-Lektionen nach der Lichess-Eröffnungsdatenbank", () => {
     const rep = COURSES.find((c) => c.id === "mc-e4")!;
     const fav = rep.lessons.find((l) =>
       l.moves.some((m) => m.comment?.includes("Lieblingslinie"))
     )!;
     expect(fav.title).toBe("Ruy Lopez: Morphy Defense, Arkhangelsk Variation");
-    expect(fav.goal).toMatch(/^8\.Re1 O-O 9\.Nc3 · Linie bis 9…d6$/);
+    expect(fav.goal).toBe("8.Re1 O-O 9.Nc3 · Linie bis 11…g5");
+    expect(fav.id).toBe("mc-e4-583");
     expect(rep.lessons.every((l) => /^[A-Z]/.test(l.title))).toBe(true);
     // Warnung nur bei eigenen Fehlern (?, ??, ?!), nicht bei „!?“
     const warned = rep.lessons.filter((l) => l.tag === "Warnung");
@@ -96,18 +110,29 @@ describe("Eröffnungskurse", () => {
     expect(rep.side).toBe("w");
     expect(rep.lessons).toHaveLength(836);
     expect(new Set(rep.lessons.map((l) => l.chapter)).size).toBe(17);
-    // eingefügte Linie: 7…Be7 8.Re1 O-O 9.Nc3 d6 neben 8.Nc3
+    // eingefügte Linie: 7…Bc5 8.Re1 O-O 9.Nc3 d6 10.Bg5 h6 11.Bh4 g5 neben 8.Nc3
     const fav = rep.lessons.find((l) =>
       l.moves.some((m) => m.comment?.includes("Lieblingslinie"))
     )!;
     expect(fav.moves.slice(12).map((m) => m.san)).toEqual([
       "d3",
-      "Be7",
+      "Bc5",
       "Re1",
       "O-O",
       "Nc3",
       "d6",
+      "Bg5",
+      "h6",
+      "Bh4",
+      "g5",
     ]);
+    expect(fav.moves[14].comment).toContain("Lieblingslinie");
+    // die alte Einfügung nach 7…Be7 gibt es nicht mehr
+    expect(
+      rep.lessons.filter((l) =>
+        l.moves.some((m) => m.comment?.includes("Lieblingslinie"))
+      )
+    ).toHaveLength(1);
     // Bewertungen ([%eval]) landen nicht im Text, alle anderen Kurse sind „Opening“
     const moves = rep.lessons.flatMap((l) => l.moves);
     expect(moves.some((m) => m.comment?.includes("[%"))).toBe(false);
