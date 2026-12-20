@@ -87,7 +87,7 @@ test("Profil: Wertungen, Verlauf, Puzzles, eigene Analysen", async ({
   await expect(page.getByText("76.5")).toBeVisible(); // (91.7 + 74.2 + 63.5) / 3
   await expect(page.getByTestId("best-accuracy")).toContainText("91.7");
   await expect(page.getByTestId("best-accuracy")).toContainText("Gegner3");
-  await expect(page.getByTestId("total-brilliant")).toContainText("1");
+  await expect(page.getByTestId("total-brilliant")).toContainText("2");
   await expect(page.getByTestId("total-blunder")).toContainText("4");
   await expect(page.getByTestId("rating-chart").locator("svg")).toBeVisible();
   await page.waitForTimeout(900);

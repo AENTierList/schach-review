@@ -402,3 +402,37 @@ test("Offline-Hinweis und Navigation", async ({ page, context }) => {
     await expect(page.getByRole("heading", { name: tab })).toBeVisible();
   }
 });
+
+test("Wochenrückblick: Brilliants durchklicken", async ({ page }) => {
+  await mockApis(page, { loggedIn: true, linked: true });
+  await page.goto("/profile");
+  const section = page.getByTestId("weekly-section");
+  await section.scrollIntoViewIfNeeded();
+  const tile = section.getByTestId("weekly-brilliants");
+  await expect(tile).toBeVisible();
+  // Die Partie mit den Brilliants ist von gestern: Vorwoche oder diese Woche
+  if (await tile.isDisabled())
+    await section.getByRole("button", { name: "Nächste Woche" }).click();
+  await expect(tile).toContainText("2");
+  await tile.click();
+
+  const dialog = page.getByTestId("brilliants-dialog");
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByTestId("brilliant-counter")).toHaveText("1 / 2");
+  await expect(dialog.getByTestId("brilliant-move")).toHaveText("3. Bc4!!");
+  await expect(dialog).toContainText("Gegen Gegner3");
+  await expect(dialog.getByTestId("brilliant-board")).toBeVisible();
+  await expect(dialog.getByTestId("brilliant-prev")).toBeDisabled();
+
+  await dialog.getByTestId("brilliant-next").click();
+  await expect(dialog.getByTestId("brilliant-counter")).toHaveText("2 / 2");
+  await expect(dialog.getByTestId("brilliant-move")).toHaveText("4. Qxf7#!!");
+  await expect(dialog.getByTestId("brilliant-next")).toBeDisabled();
+
+  await page.keyboard.press("ArrowLeft");
+  await expect(dialog.getByTestId("brilliant-counter")).toHaveText("1 / 2");
+
+  await dialog.getByTestId("brilliant-next").click();
+  await dialog.getByTestId("brilliant-open").click();
+  await expect(page).toHaveURL(/\/review\?cc=uuid-2&ply=7/);
+});

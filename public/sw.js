@@ -1,5 +1,5 @@
 /* ChessCheck Service Worker: Offline-Modus, schnelle Starts, Benachrichtigungen. */
-const VERSION = "v20";
+const VERSION = "v21";
 const STATIC = `static-${VERSION}`;
 const PAGES = `pages-${VERSION}`;
 const DATA = `data-${VERSION}`;

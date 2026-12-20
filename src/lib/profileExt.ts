@@ -3,6 +3,7 @@ import { AnalyzedGame } from "./profileStats";
 import { GameSummary, TimeClass, userRating } from "./chesscom/games";
 import { Motif, MOTIFS } from "./review/motifs";
 import { tx } from "@/lib/i18n";
+import { BrilliantMove, collectBrilliants } from "./brilliants";
 
 const mean = (xs: number[]) =>
   xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
@@ -146,6 +147,8 @@ export interface WeeklyReport {
   prevAvgAccuracy: number | null;
   best: AnalyzedGame | null;
   brilliants: number;
+  /** gespeicherte Brilliants der Woche zum Durchklicken, älteste zuerst */
+  brilliantMoves: BrilliantMove[];
   blunders: number;
   /** häufigstes Problem (Motiv) der Woche */
   weakness: Motif | null;
@@ -207,6 +210,7 @@ export const weeklyReport = (
     prevAvgAccuracy: mean(aPrev.map((g) => g.accuracy)),
     best: [...aWeek].sort((a, b) => b.accuracy - a.accuracy)[0] ?? null,
     brilliants: aWeek.reduce((s, g) => s + (g.counts?.brilliant ?? 0), 0),
+    brilliantMoves: collectBrilliants(aWeek),
     blunders: aWeek.reduce((s, g) => s + (g.counts?.blunder ?? 0), 0),
     weakness: m.weakness,
     rushedErrors: timeStats(aWeek).rushedErrors,

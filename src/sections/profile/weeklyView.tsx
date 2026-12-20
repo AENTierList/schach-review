@@ -6,6 +6,8 @@ import { TIME_CLASSES } from "@/sections/home/ratingCards";
 import { Box, ButtonBase, Typography } from "@mui/material";
 import { useRouter } from "next/router";
 import { decSep, locale, pctUnit, tx } from "@/lib/i18n";
+import { useState } from "react";
+import BrilliantsDialog from "./brilliantsDialog";
 
 const pct = (v: number | null) =>
   v === null ? "–" : `${v.toFixed(1).replace(".", decSep())}${pctUnit()}`;
@@ -21,13 +23,20 @@ export const weekLabel = (r: WeeklyReport) => {
 
 export default function WeeklyView({ report }: { report: WeeklyReport }) {
   const router = useRouter();
+  const [showBrilliants, setShowBrilliants] = useState(false);
   const r = report;
   const accDelta =
     r.avgAccuracy !== null && r.prevAvgAccuracy !== null
       ? r.avgAccuracy - r.prevAvgAccuracy
       : null;
 
-  const tiles: { label: string; value: string; color?: string }[] = [
+  const tiles: {
+    label: string;
+    value: string;
+    color?: string;
+    onClick?: () => void;
+    testId?: string;
+  }[] = [
     { label: tx("Partien", "Games"), value: String(r.games) },
     {
       label: tx("S / R / N", "W / D / L"),
@@ -47,6 +56,9 @@ export default function WeeklyView({ report }: { report: WeeklyReport }) {
       label: tx("Brillant", "Brilliant"),
       value: String(r.brilliants),
       color: "#1baca6",
+      onClick:
+        r.brilliantMoves.length > 0 ? () => setShowBrilliants(true) : undefined,
+      testId: "weekly-brilliants",
     },
   ];
 
@@ -54,22 +66,43 @@ export default function WeeklyView({ report }: { report: WeeklyReport }) {
     <Box>
       <Box display="grid" gridTemplateColumns="repeat(4, 1fr)" gap={0.75}>
         {tiles.map((t) => (
-          <Box
+          <ButtonBase
             key={t.label}
+            disabled={!t.onClick}
+            onClick={t.onClick}
+            data-testid={t.testId}
+            aria-label={
+              t.onClick
+                ? tx(
+                    `${t.value} ${t.label} – antippen zum Ansehen`,
+                    `${t.value} ${t.label} – tap to view`
+                  )
+                : undefined
+            }
             sx={{
+              display: "block",
               backgroundColor: COLORS.surfaceRaised,
               borderRadius: 2,
               p: 0.75,
               textAlign: "center",
+              minWidth: 0,
+              border: t.onClick
+                ? `1px solid ${t.color ?? COLORS.border}66`
+                : "1px solid transparent",
             }}
           >
             <Typography fontWeight={900} fontSize={15} color={t.color} noWrap>
               {t.value}
+              {t.onClick && (
+                <Box component="span" fontSize={12} ml={0.25}>
+                  ›
+                </Box>
+              )}
             </Typography>
             <Typography fontSize={10.5} color="text.secondary" noWrap>
               {t.label}
             </Typography>
-          </Box>
+          </ButtonBase>
         ))}
       </Box>
 
@@ -165,6 +198,12 @@ export default function WeeklyView({ report }: { report: WeeklyReport }) {
           </Box>
         </ButtonBase>
       )}
+
+      <BrilliantsDialog
+        open={showBrilliants}
+        onClose={() => setShowBrilliants(false)}
+        moves={r.brilliantMoves}
+      />
     </Box>
   );
 }

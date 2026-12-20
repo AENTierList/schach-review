@@ -17,7 +17,7 @@ import {
 } from "@mui/material";
 import { useQuery } from "@tanstack/react-query";
 import { useRouter } from "next/router";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { tx } from "@/lib/i18n";
 
 /** Avatar eines chess.com-Spielers (geteilter Cache mit der Startseite). */
@@ -52,6 +52,17 @@ export default function ReviewPage() {
   } = useGameReview(router.isReady ? gameId : undefined);
   const [view, setView] = useState<"summary" | "steps">("summary");
   const [startPly, setStartPly] = useState(0);
+
+  // ?ply=N (z. B. aus dem Wochenrückblick): direkt zu diesem Zug springen
+  const plyApplied = useRef(false);
+  const queryPly = Number(router.query.ply);
+  useEffect(() => {
+    if (plyApplied.current || !review || stage !== "ready") return;
+    if (!Number.isInteger(queryPly) || queryPly < 1) return;
+    plyApplied.current = true;
+    setStartPly(Math.min(queryPly, review.moves.length));
+    setView("steps");
+  }, [review, stage, queryPly]);
 
   const names = useMemo(() => {
     if (!game) return null;

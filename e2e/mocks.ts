@@ -126,7 +126,7 @@ const STAT_SUMMARIES = [
     outcome: "draw",
     tc: "bullet",
     opp: "Gegner3",
-    br: 1,
+    br: 2,
     bl: 0,
   },
   {
@@ -220,7 +220,15 @@ const STAT_SUMMARIES = [
               },
             ]
           : [],
-      brilliants: x.br ? [{ ply: 25, san: "Lxf7+" }] : [],
+      brilliants: x.br
+        ? [
+            { ply: 5, san: "Lc4" },
+            { ply: 7, san: "Dxf7#" },
+          ]
+        : [],
+      pgn: x.br
+        ? '[White "drachi"]\n[Black "Gegner3"]\n\n1. e4 e5 2. Qh5 Nc6 3. Bc4 Nf6 4. Qxf7# 1-0'
+        : undefined,
     },
     counts: {
       brilliant: x.br,
