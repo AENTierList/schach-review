@@ -126,7 +126,11 @@ describe("Eröffnungskurse", () => {
       "Bh4",
       "g5",
     ]);
-    expect(fav.moves[14].comment).toContain("Lieblingslinie");
+    expect(fav.moves[20].san).toBe("Bh4");
+    expect(fav.moves[20].comment).toContain("Lieblingslinie");
+    expect(
+      fav.moves.filter((m) => m.comment?.includes("Lieblingslinie"))
+    ).toHaveLength(1);
     // die alte Einfügung nach 7…Be7 gibt es nicht mehr
     expect(
       rep.lessons.filter((l) =>
