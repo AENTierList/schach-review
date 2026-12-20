@@ -127,6 +127,8 @@ const MASTERCLASSES = [
     file: "e4-repertoire",
     id: "mc-e4",
     kind: "repertoire",
+    // Lektionen nach der Lichess-Eröffnungsdatenbank benennen
+    openingNames: true,
     title: { de: "1.e4 – Komplettes Repertoire", en: "1.e4 Full Repertoire" },
     description: {
       de: "Komplettes Weiß-Repertoire mit 1.e4 gegen alle wichtigen Antworten: Pirc und Modern, Caro-Kann, Aljechin, Skandinavisch, Französisch, Sizilianisch (2…Nc6, 2…d6, 2…e6 und Nebenvarianten), 1…e5 mit Spanisch (Hauptvariante, Berliner, Schliemann), Petrow und Nebenvarianten sowie seltene Züge wie 1…Nc6, 1…b6 und 1…a6. Mit Pfeilen, Bewertungen und Musterpartien aus der Studie.",
@@ -191,6 +193,17 @@ const num = (ply, san, first) =>
     : first
       ? `${(ply + 1) / 2}…${san}`
       : san;
+
+// Lichess Opening Database (CC0), liegt schon in src/data/openings.ts:
+// Stellung (nur Figurenstellung) → Name
+const OPENING_BY_FEN = new Map();
+{
+  const src = readFileSync(join(root, "src/data/openings.ts"), "utf8");
+  const re = /name: "((?:[^"\\]|\\.)*)",\s*fen: "([^"]+)"/g;
+  for (const [, name, fen] of src.matchAll(re))
+    OPENING_BY_FEN.set(fen, JSON.parse(`"${name}"`));
+  if (OPENING_BY_FEN.size < 3000) throw new Error("openings.ts nicht gelesen");
+}
 
 for (const mc of MASTERCLASSES) {
   const pgn = readFileSync(join(SRC, `${mc.file}.pgn`), "utf8");
@@ -259,6 +272,8 @@ for (const mc of MASTERCLASSES) {
   if (ordered.length !== leaves.length) throw new Error("Blätter verloren");
 
   const seen = new Set();
+  const names = [];
+  const nameIndex = new Map();
   const lessons = ordered.map((leaf) => {
     const p = path(leaf);
     let b = p.findIndex((id) => !seen.has(id));
@@ -273,9 +288,26 @@ for (const mc of MASTERCLASSES) {
       .some(
         (id, i) =>
           (branch + i) % 2 === learner &&
-          (nodes[id].nags ?? []).some((g) => g.includes("?"))
+          (nodes[id].nags ?? []).some((g) => ["?", "??", "?!"].includes(g))
       );
-    return [leaf, chapterOf(leaf), start, branch, warn ? 1 : 0];
+    // tiefster Name der Lichess-Datenbank entlang der Linie (auch bei Zugumstellung)
+    let name = 0;
+    if (mc.openingNames) {
+      for (const id of p) {
+        const hit = OPENING_BY_FEN.get(nodes[id].fen.split(" ")[0]);
+        if (hit) name = hit;
+      }
+      if (name) {
+        if (!nameIndex.has(name)) {
+          nameIndex.set(name, names.length + 1);
+          names.push(name);
+        }
+        name = nameIndex.get(name);
+      }
+    }
+    const row = [leaf, chapterOf(leaf), start, branch, warn ? 1 : 0];
+    if (name) row.push(name);
+    return row;
   });
 
   // Nur Knoten, die vorkommen (alle), kompakt als Arrays
@@ -304,7 +336,8 @@ for (const mc of MASTERCLASSES) {
       return row;
     }),
     texts,
-    // [Blatt, Kapitel, Drill-Start, Abzweig, Warnung]
+    ...(names.length ? { names } : {}),
+    // [Blatt, Kapitel, Drill-Start, Abzweig, Warnung, Name?]
     lessons,
   };
   const unused = fixes.filter((_, i) => !used.has(i));
@@ -326,7 +359,7 @@ for (const mc of MASTERCLASSES) {
     ([, d], i) => `${d}: ${lessons.filter((l) => l[1] === i).length}`
   );
   console.log(
-    `${mc.id}: ${nodes.length - 1} Züge, ${lessons.length} Lektionen, ${texts.length} Texte`
+    `${mc.id}: ${nodes.length - 1} Züge, ${lessons.length} Lektionen, ${texts.length} Texte, ${names.length} Namen, ${lessons.filter((l) => l[4]).length} Warnungen`
   );
   console.log("  " + perChapter.join("\n  "));
 }

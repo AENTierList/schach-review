@@ -262,7 +262,12 @@ test("Pro: Advanced-Kurse gesperrt, Freischaltung per Lizenzcode", async ({
 
   // Freischalten in den Einstellungen
   await page.goto("/openings?c=mc-had");
-  await page.getByTestId("pro-locked-settings").click();
+  await expect(page.getByTestId("pro-locked")).toBeVisible();
+  // direkt nach dem Laden kann Next.js den ersten Seitenwechsel noch verwerfen
+  await expect(async () => {
+    await page.getByTestId("pro-locked-settings").click({ timeout: 2000 });
+    await expect(page).toHaveURL(/\/settings/, { timeout: 2000 });
+  }).toPass();
   await expect(
     page.getByRole("heading", { name: "Einstellungen" })
   ).toBeVisible();

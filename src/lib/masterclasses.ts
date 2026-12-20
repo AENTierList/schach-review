@@ -21,7 +21,9 @@ interface MasterclassData {
   chapters: [string, string][];
   nodes: NodeRow[];
   texts: [string, string][];
-  /** [Blatt, Kapitel, Drill-Start, Abzweig, Warnung] */
+  /** Eröffnungsnamen aus der Lichess-Datenbank (nur bei manchen Kursen) */
+  names?: string[];
+  /** [Blatt, Kapitel, Drill-Start, Abzweig, Warnung, Name?] */
   lessons: number[][];
 }
 
@@ -117,22 +119,25 @@ export const buildMasterclass = (d: MasterclassData, en: boolean): Course => {
   });
 
   const lessons: Lesson[] = d.lessons.map(
-    ([leaf, chapter, start, branch, warn], k) => {
+    ([leaf, chapter, start, branch, warn, name], k) => {
       const path: number[] = [];
       for (let n = leaf; n > 0; n = d.nodes[n - 1][0] as number)
         path.unshift(n);
       const lm = path.map((n) => moves[n - 1]);
       const label = (i: number, first: boolean) =>
         numbered(i, lm[i].san + (lm[i].nag ?? ""), first);
-      const title = lm
+      const moveTitle = lm
         .slice(branch, branch + 3)
         .map((_, j) => label(branch + j, j === 0))
         .join(" ");
       const last = label(lm.length - 1, true);
+      const until = en ? `Line until ${last}` : `Linie bis ${last}`;
+      // Mit Eröffnungsname: Name als Titel, die Züge wandern in die Unterzeile
+      const opening = name ? d.names?.[name - 1] : undefined;
       const lesson: Lesson = {
         id: `${d.id}-${String(k + 1).padStart(3, "0")}`,
-        title,
-        goal: en ? `Line until ${last}` : `Linie bis ${last}`,
+        title: opening ?? moveTitle,
+        goal: opening ? `${moveTitle} · ${until}` : until,
         side: d.side,
         drillStartPly: start,
         weight: 0,

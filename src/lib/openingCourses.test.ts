@@ -73,6 +73,22 @@ describe("Eröffnungskurse", () => {
     ).toBe(true);
   });
 
+  it("benennt die 1.e4-Lektionen nach der Lichess-Eröffnungsdatenbank", () => {
+    const rep = COURSES.find((c) => c.id === "mc-e4")!;
+    const fav = rep.lessons.find((l) =>
+      l.moves.some((m) => m.comment?.includes("Lieblingslinie"))
+    )!;
+    expect(fav.title).toBe("Ruy Lopez: Morphy Defense, Arkhangelsk Variation");
+    expect(fav.goal).toMatch(/^8\.Re1 O-O 9\.Nc3 · Linie bis 9…d6$/);
+    expect(rep.lessons.every((l) => /^[A-Z]/.test(l.title))).toBe(true);
+    // Warnung nur bei eigenen Fehlern (?, ??, ?!), nicht bei „!?“
+    const warned = rep.lessons.filter((l) => l.tag === "Warnung");
+    expect(warned).toHaveLength(2);
+    expect(warned.map((l) => l.title)).not.toContain(
+      "Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Exchange Line"
+    );
+  });
+
   it("hat das 1.e4-Repertoire als Advanced-Repertoire mit Lieblingslinie", () => {
     const rep = COURSES.find((c) => c.id === "mc-e4")!;
     expect(courseLevel(rep)).toBe("advanced");

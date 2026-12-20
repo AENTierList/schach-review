@@ -66,7 +66,7 @@ export default function LoginPage() {
           alt=""
           width={84}
           height={84}
-          style={{ filter: "drop-shadow(0 6px 18px rgba(229,36,43,0.35))" }}
+          style={{ filter: "drop-shadow(0 6px 18px rgba(85,150,242,0.35))" }}
           priority
         />
         <Typography variant="h5" component="h1">
