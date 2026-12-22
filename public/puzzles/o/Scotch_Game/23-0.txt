@@ -1,0 +1,200 @@
+urkp1|r1b2rk1/ppp2ppp/1bn3q1/8/3N4/2P1NP2/PP1Q2PP/2KR1B1R b - -|f8d8 d4c6 d8d2 c6e7 g8f8 e7g6 h7g6 c1d2|2397|cmapaaaucr|Scotch_Game_Classical_Variation|game/M9ZQVXpK/black#26|2252
+zUrAE|r3k3/pp2brpp/1qp2n2/4R1B1/2QP2b1/8/PP1N1PPP/4R1K1 b q -|h7h6 g5f6 g7f6 e5e7 f7e7 c4g8 e8d7 g8g4|2327|cnaoapabasaucr|Scotch_Game_Benima_Defense|game/3YH4YbU3/black#34|6102
+KM2Yp|r1b2rk1/pppp1pp1/7p/2b1R1NQ/8/3B4/2P2PPP/1q2B1K1 b - -|d7d6 h5f7 f8f7 e5e8 f7f8 d3h7 g8h8 e8f8|2348|bcarbibmabaucr|Scotch_Game_Other_variations|game/JOJjXW0X/black#30|3948
+uyteI|r2qr1k1/ppp2ppp/2npb3/4P3/1bB2Q1P/5N2/PB3PP1/RN3K1R w - -|e5d6 d8d6 f4d6 e6c4|2320|cmbcaaaucp|Scotch_Game_Goring_Gambit|game/JGPA4czc#25|2515
+xH8o5|3r2k1/2p1bpp1/r1p2n1p/p2p4/P3P2B/5P2/1PP1N1PP/3R1RK1 w - -|e2g3 e7c5 g1h1 g7g5|2380|cmabcp|Scotch_Game_Lolli_Variation|game/D3Qbut8x#37|4721
+ck4fp|r2q1rk1/p1pb1ppp/1b2n3/3NP3/2p5/1N2BP2/PPPQ2PP/R4RK1 w - -|b3d4 b6d4 e3d4 d7c6|2385|cmcsabcp|Scotch_Game_Scotch_Gambit|game/9Hkt2Nbu#31|1102
+DQR85|r3kb1r/p1p1q1pp/b1p2p2/3pP3/1nP1Q3/P7/1P1N1PPP/R1B1KB1R w KQkq d6|e4f5 a6c8 f5h5 g7g6|2320|cmbbaacp|Scotch_Game_Mieses_Variation|game/UlGcw2Pb#23|3199
+cGQ4C|r3k1nr/ppBbbppp/8/8/4Q3/3B4/Pq3PPP/RN2R1K1 b kq -|b2a1 e4b7 a8c8 d3b5 e8f8 b5d7|2385|cncqab|Scotch_Game_Other_variations|game/R1iOn5UX/black#34|1884
+4zxli|r1b1k2r/pppqnppp/2np4/2bN4/2B1P3/1Q3N2/PP3PPP/R1B2RK1 b kq -|c6a5 b3c3 a5c4 c3g7 h8g8 d5f6|2348|cmcqaaau|Scotch_Game_Goring_Gambit|game/TkYJEPTK/black#18|1381
+Lc2zF|r1bk2nr/6pp/2Qp1p2/ppN1b3/8/1B6/P4PPP/q1B1R1K1 b - -|a8b8 c1d2 a1e1 d2e1 d6c5 e1a5|2395|cncqab|Scotch_Game_Other_variations|game/h8WAjLpT/black#34|1726
+CpaqU|r1b1kb1r/p2p1ppp/1p6/2pQP3/8/5Pq1/PPP1K3/RN3B1R b kq -|c8a6 e2d1 a6b7 d5b7|2377|cmbbabcp|Scotch_Game_Lolli_Variation|game/gVUM1Zaq/black#26|3072
+ihd1J|2k2b1r/p1p2ppp/2p2n2/8/4p3/4BbP1/PPK2P1P/RN1r1BR1 b - -|f6d5 f1h3 c8d8 g1d1 f3d1 c2d1|2335|cmamcqab|Scotch_Game_Scotch_Gambit|game/Xt1nFHGl/black#30|1024
+JgVWT|r1bq2k1/ppp2ppp/3p1n2/8/2B1r3/2BQ3P/PPP2PP1/4RRK1 b - -|c8f5 c3f6 e4e1 f6d8 e1f1 d3f1|2362|cncqab|Scotch_Game_Other_variations|game/lw2xPMaw/black#26|1445
+557V4|7r/pQ2nk1p/3pbqp1/6r1/3pP3/NP6/PBP2PPP/3R1RK1 w - -|b2d4 f6f3 g2g3 e6h3 e4e5 f3b7|2354|cncqabas|Scotch_Game_Scotch_Gambit|game/LBr9cyr9#33|4264
+6qpcD|r3r1k1/p1p2ppp/2p2q2/2bpB3/6b1/2PB1N2/PP3PPP/R2QR1K1 b - -|e8e5 e1e5 g4f3 d1e1 c5f2 e1f2|2363|cmcqabbf|Scotch_Game_Schmidt_Variation|game/fezoQSsU/black#30|3680
+CROPI|r3k2r/p1pb1p2/2pp2q1/7p/B1P1n1p1/6BP/P4PP1/2RQR1K1 b kq -|g4h3 d1d4 e8g8 d4e4|2334|cmabcp|Scotch_Game_Goring_Gambit|game/hQXmgnJC/black#38|3090
+3oSId|r4rk1/p1p2pp1/3bb2p/3N2q1/2P5/3B1QP1/P4P1P/1R2R1K1 w - -|b1b5 c7c6 f3e4 g7g6 h2h4 g5d8|2369|cnapcqabbf|Scotch_Game_Schmidt_Variation|game/fG6R8bLr#37|2529
+UkNNC|3r1r1k/p2b1ppp/1pp5/4n1q1/4P3/1BN2P2/PPP2QPP/3RR1K1 w - -|d1d6 e5f3 f2f3 g5c5 f3e3 c5d6|2301|cmayapcqabasau|Scotch_Game_Other_variations|game/hEW20U0Q#35|3361
+mlNk0|3rr1k1/p1p2pp1/1p3R1p/2q4b/1R2P3/3B3P/P1PB2P1/4Q2K b - -|g7f6 b4b5 c5b5 d3b5|2321|cmabcp|Scotch_Game_Schmidt_Variation|game/XPCGQvr6/black#38|8411
+cdytq|1rbqr1k1/p4pp1/2pb1n1p/3p4/7B/P1NB1Q2/1PP2PPP/1R3RK1 w - -|b2b4 g7g5 h4g3 c8g4 g3d6 g4f3|2338|cncqcsabaw|Scotch_Game_Schmidt_Variation|game/CI6QmJDl#29|2039
+SqHlk|r4r1k/np4pp/2pqb3/pP1BN1B1/P7/2P5/5bPP/RN1QR2K w - -|d5e6 f2e1 d1e1 d6e5 b1d2 e5g5|2357|cmcqab|Scotch_Game_Other_variations|game/sOX0wwzn#37|4012
+5orv9|r7/ppp3kp/3p2p1/4n1q1/4P3/1QN5/PPP3PP/5RK1 w - -|b3b7 g5e3 g1h1 a8f8 b7a6 e5d3 a6d3 e3d3|2358|cmaccr|Scotch_Game_Scotch_Gambit|game/EgEbw0l0#35|4718
+KZyJE|r2q2kr/pppbnpNp/5n1B/8/8/2N5/PPP1Q1PP/R5K1 b - -|e7f5 g7f5 d7f5 e2e5 d8d6 e5f5|2308|cmcqab|Scotch_Game_Benima_Defense|game/iao4xmT0/black#36|1487
+QvS9H|r2q1rk1/pppb1ppp/3b1n2/1B2Q1B1/8/2N5/PPP2PPP/3RK2R w K -|e5d4 d7b5 c3b5 d8e8|2314|cnabcp|Scotch_Game_Lolli_Variation|game/8ygDHtdW#23|4744
+mWrbo|r2k3r/pppb3p/5p2/4pp1Q/2q5/8/PP3PPP/3RR1K1 b - -|c4a2 h5f5 a2f7 d1d7 f7d7 f5f6 d8c8 f6h8|2323|cnbcapabascr|Scotch_Game_Goring_Gambit|game/pg2DT3YD/black#36|4512
+9nrw2|1rb1r1k1/2ppqpp1/2p2n1p/p1b1P3/7B/2N2P2/PPP1Q1PP/2KR1B1R w - -|e5f6 c5e3 d1d2 e7b4|2359|cmayaaascp|Scotch_Game_Schmidt_Variation|game/pcXrN8EX#25|1567
+5tFLu|r1bq1r2/pp2np1p/3p2p1/2p5/4k2P/4Q3/PPP1BPP1/R3K2R b KQ -|e4f5 e2g4 f5f6 e3c3|2353|bibkabcp|Scotch_Game_Other_variations|game/yNrtPb3F/black#36|4725
+6rH8I|r3k2r/ppp1npp1/1b1p1P2/4n3/4P1Nq/2N5/PPP3PP/R1BQ1R1K w kq -|g2g3 h4g4 d1g4 e5g4|2306|cmcsabcp|Scotch_Game_Classical_Variation|game/BlPiymnT#31|1220
+rAxMF|r6r/pp4p1/3qk3/4n1p1/Q7/6P1/PP3P1P/R1B2RK1 w - -|c1g5 e5f3 g1g2 h8h2 g2f3 d6d3 g5e3 a8f8|2336|cnapabasaucr|Scotch_Game_Haxo_Gambit|game/YiMBfImW#37|1461
+p9Dux|r1bqr1k1/1p3ppp/1pp5/3n4/1n2B3/1N6/PPP2PPP/R1BQR1K1 w - -|d1h5 d5f6 c1g5 f6h5|2373|cmaacp|Scotch_Game_Potter_Variation|game/IAprVnNK#27|2368
+6fBYW|r1b4r/pp2k1b1/3p1p1p/2p5/2BpPPq1/8/PPP3PP/R3QRK1 b - -|c8e6 c4e2 g4g6 f4f5|2366|cmabcp|Scotch_Game_Other_variations|game/kD5jfXBc/black#34|1539
+WVCOT|N4rk1/1p3ppp/1pnp2q1/8/4Pn2/2P2Q1b/PP1N1PPP/R4RK1 w - -|a8b6 c6e5 f3g3 f4e2 g1h1 e2g3|2377|cnapcqabas|Scotch_Game_Meitner_Variation|game/PlfCX7t9#33|1765
+MunC5|2b2rk1/1pppqppp/2n5/rQB1P3/4n3/2PB1N2/5PPP/RN3RK1 b - -|e7c5 a1a5 c6a5 b5b4 c5b4 c3b4|2303|cmcqcsab|Scotch_Game_Haxo_Gambit|game/nKjzb2xV/black#32|2218
+b8yPh|1r1qr1k1/1ppb1pbp/p2p1np1/8/PnPNP3/1PN1BP2/3QB1PP/R4RK1 w - -|e3h6 g7h6 d2h6 c7c5 d4b5 a6b5|2306|cmcqcsabaw|Scotch_Game_Other_variations|game/50VGHwWU#27|8026
+IZEpr|1r2k2r/2ppbppp/8/3RP3/4qB2/1P4Q1/P4PPP/2K2R2 w k -|d5d3 e4e2 f4d2 e2f1|2336|cncsabcp|Scotch_Game_Schmidt_Variation|game/ZQOpE5Rd#35|2355
+NTS7O|r1b1k2r/ppp1q1pp/2np1p1n/8/2B1P2B/2P2N2/P4PPP/R2QR1K1 b kq -|c8e6 e4e5 d6e5 f3e5 c6e5 e1e5|2375|cncqab|Scotch_Game_Goring_Gambit|game/xOv0zekN/black#22|2602
+PuM8k|r3k1nr/p1Qp1p2/1p3q1p/2b5/2B1b3/8/PPP2PPP/RNB2RK1 w kq -|c1e3 c5d6 c4f7 e8f7 c7c4 f6e6|2356|cmcqaa|Scotch_Game_Other_variations|game/98M5R7vG#21|3297
+8zKHc|r1bq1rk1/ppppnppp/2n5/2b3N1/2B1P3/2P5/P4PPP/RNBQ1RK1 b - -|h7h6 g5f7 f8f7 c4f7 g8f7 d1h5 f7g8 h5c5|2360|cmaxapaacr|Scotch_Game_Haxo_Gambit|game/h5BSScSJ/black#16|6431
+TfoBN|3r1knr/2p1bppp/p1B3b1/1p1N4/1B6/8/P4PPP/R3R1K1 b - -|d8d5 e1e7 g8e7 c6d5 a6a5 b4c5|2354|cmbecqabas|Scotch_Game_Steinitz_Variation|game/RGhE65kb/black#38|4189
+8y1b3|r1b2rk1/p1p1qppp/2p5/3p4/2B1n3/8/PPP2PPP/RN1QR1K1 w - -|c4d5 c6d5 d1d5 e4f6|2330|cnabcp|Scotch_Game_Schmidt_Variation|game/1e4nuyE2#21|3857
+M1Rmf|r1bq1rk1/ppp2ppp/6n1/3Nn3/3N4/3B4/PPP2PPP/R2QR1K1 w - -|c2c4 e5d3 d1d3 c7c6 d5c3 c6c5 c3d5 c5d4|2371|cnaacr|Scotch_Game_Other_variations|game/xr2J7prT#27|1716
+eGK5D|2kr3r/p6p/2pbp1pQ/5q2/8/4R3/PPP2PPP/R1B3K1 w - -|h6h3 d6c5 h3f3 f5f3|2334|cmabcp|Scotch_Game_Schmidt_Variation|game/7PDvY46T#35|1489
+vW937|r1b1k2r/ppp1nppp/7q/2bpn3/3N1P2/2P1B1P1/PP2Q1BP/RN2K2R b KQkq -|c8g4 f4e5 g4e2 e3h6|2335|cmamaqabcp|Scotch_Game_Other_variations|game/XASpabod/black#22|1219
+R6tOD|r2r2k1/p2q1pp1/1p1b1n1p/2p2N2/8/2PQ4/PP3PPP/R1BR2K1 b - -|d7e6 f5d6 f6e8 c1f4 e8d6 f4d6 d8d7 d3f3|2330|cnabcr|Scotch_Game_Scotch_Gambit|game/APomRu89/black#38|3088
+r2FOo|r2qr1k1/ppp2pPp/2n5/3N2B1/1bp3b1/5N2/PP3PPP/R2Q1RK1 b - -|g4f3 g5d8 f3d1 d5f6 g8g7 f6e8|2336|cmapcqab|Scotch_Game_Goring_Gambit|game/o0RqNl8F/black#24|2911
+agYQE|r3k2r/p1pbqppp/1bp2P2/3pP3/3B4/8/PPP3PP/RN1Q1RK1 b kq -|e7e5 d4b6 a7b6 f1e1|2336|cmabascp|Scotch_Game_Scotch_Gambit|game/eEmULIZN/black#30|2421
+qUMKm|r1b1k2r/ppp2pp1/2nP3p/8/2B5/BPP2N2/5PPP/4R1K1 b kq -|e8d7 e1e7 c6e7 f3e5 d7e8 c4f7 e8f8 d6e7|2301|ajakbibmabaucr|Scotch_Game_Scotch_Gambit|game/StTi8yB8/black#30|4568
+bU7bP|r1bq1rk1/pppnbppp/8/3pP3/8/3B2QP/PPP2PP1/RNB1K2R b KQ -|d7e5 g3e5 e7b4 e1d1|2362|cmbbaqcsaacp|Scotch_Game_Other_variations|game/5TU7EgU4/black#20|5672
+8NQzb|r1b1k2r/p1pp1ppp/2p2n2/2b5/4P2q/3B4/PPP2PPP/RNBQ1RK1 w kq -|b1d2 f6g4 d2f3 g4f2 f1f2 h4f2|2395|cmarcqaa|Scotch_Game_Classical_Variation|game/xvFe0Cnd#15|3038
+jxJSV|r2r2k1/p1p1qppp/2p2n2/4Qb2/4pP2/2N1B2P/PPP3P1/3R1RK1 b - -|e7e5 f4e5 d8d1 c3d1 f6d5 f1f5|2352|cncqab|Scotch_Game_Potter_Variation|game/40ChdC3L/black#34|1303
+hrEpd|r1bqrbk1/1n1p1ppp/p1pP4/8/1pB2N2/5N1P/PP3PP1/R2QR1K1 b - -|f8d6 e1e8 d8e8 f3g5 d6f4 c4f7 e8f7 g5f7|2355|cmapaaaucr|Scotch_Game_Other_variations|game/V3nWnugC/black#38|3775
+4CPoW|r2qr1k1/2pn4/b1p1N1p1/p1bp3p/5B2/2N4Q/PP3PPP/4RRK1 b - -|d8e7 e6c5 e7e1 c5a6|2370|cmabcp|Scotch_Game_Scotch_Gambit|game/z9IESLjB/black#34|1655
+pIpJf|r1bq3r/ppp1k1pp/2n2n2/4p1N1/1b6/1QN5/PP3PPP/R1B2RK1 b - -|b4c3 b3f7 e7d6 b2c3|2372|cmbeaacp|Scotch_Game_Goring_Gambit|game/r9kwmpu5/black#22|1103
+rZr3U|2br2k1/p1p1qppp/8/4P3/3nB3/2N1Q3/PrP2PPP/R4RK1 b - -|d4c2 e3c1 c2a1 c1b2|2356|cnabcp|Scotch_Game_Scotch_Gambit|game/OKMwHV1s/black#34|1945
+cDRfy|1r2k2r/pbppnppp/1p6/2b1Q1B1/2B1P3/2N5/PPP2qPP/R2K1R2 b k -|f7f6 g5f6 g7f6 e5h5 e7g6 f1f2|2370|cmaycqabau|Scotch_Game_Other_variations|game/wGGoYx1F/black#24|3191
+ju1OC|r1bq1r1k/pppp1BpN/2n4n/2b4Q/3pP3/8/PPP2PPP/RNB1K2R b KQ -|h8h7 c1h6 f8f7 h6g5 h7g8 g5d8|2332|cnambacqaa|Scotch_Game_Vitzthum_Attack|game/pi0pjbxU/black#16|5013
+vZpbw|r3k2r/2pb2pp/p1nb1p1q/1p6/3N4/2P1PQ2/PPBN2PP/4RRK1 w kq -|d4c6 h6h2 g1f2 h2h4 f2e2 d7g4|2323|cmarcqabas|Scotch_Game_Other_variations|game/moCvh0YK#31|1893
+1adhU|r1b2rk1/ppp2p1p/3b4/3P4/3B3R/1QN2qP1/PP3P2/R5K1 b - -|d6g3 c3e4 f3b3 e4f6 g8g7 h4h7 g7g6 a2b3|2327|cnarabaucr|Scotch_Game_Goring_Gambit|game/Sys5ykoC/black#38|2624
+sz2Q3|r2k2nr/1p3ppp/1pnQ4/5q2/8/4B1P1/PPP2P1P/R3K2R b KQ -|f5d7 d6f8 d7e8 e1c1|2361|chcnambaabcp|Scotch_Game_Classical_Variation|game/fwPo2Hgv/black#32|5391
+mtnFA|r4k2/ppp2ppp/8/3pPb2/3Nn2q/3Q4/P4PPP/R3R1K1 w - -|d4f5 h4f2 g1h1 f2e1 a1e1 e4f2 h1g1 f2d3|2330|cnapabaucr|Scotch_Game_Goring_Gambit|game/rdB50UhU#37|2745
+jBO9h|r2qkb1r/ppp2ppn/3pb2p/4P3/2BQ4/8/PPP2PPP/RNB1R1K1 w kq -|c1h6 d6d5 h6g7 f8g7|2379|cmaacp|Scotch_Game_Scotch_Gambit|game/pAErtiyE#19|1652
+wAXSU|r4rk1/ppp1qpb1/2n5/6Np/3N2bP/4P3/PPPQ4/2KR1B1R w - -|f1e2 g7d4 e3d4 e7e2 d2e2 g4e2|2325|cncqab|Scotch_Game_Other_variations|game/lEZC4RdV#31|5473
+EQFAj|r1b2rk1/pppp1pp1/2n4p/2b1P1q1/2Bp3N/6P1/PPPN1P1P/R2Q1RK1 b - -|c6e5 f2f4 d4d3 g1h1 g5g4 f4e5|2338|cmbbapcqaa|Scotch_Game_Scotch_Gambit|game/MDZsdNNy/black#22|1435
+qu2iN|2kr3r/ppp2p2/2p2n1p/2b5/3qP3/2NBB1Pb/PPP1Q2P/4RR1K b - -|h3f1 e2f1 d4e5 e3c5|2300|cmabcp|Scotch_Game_Classical_Variation|game/fCyrFlZa/black#36|2573
+mrkUB|1r1q1rk1/p1p2ppp/2B1b3/3pP3/P1nQ4/2N5/1PP2PPP/R4RK1 w - -|c3d5 c4a5 d4c5 a5c6|2352|cmcsabcp|Scotch_Game_Scotch_Gambit|game/E4h0plOh#31|1531
+ZZQ5S|r1bqk2r/p1p2ppp/2pb4/3pn3/3N1B2/8/PPP2PPP/RN1Q1RK1 b kq -|d8h4 f4e5 d6e5 d4f3|2301|cmaacp|Scotch_Game_Scotch_Gambit|game/sbA2WNkz/black#20|1679
+YghI7|4rr1k/pp4pp/5q2/2p2b2/3Pn3/2PBB3/P1Q2PPP/4RK1R w - -|d4c5 e4f2 d3f5 f2h1|2368|cncsabcp|Scotch_Game_Scotch_Gambit|game/FnjYz6OZ#37|3115
+rjRoo|r6r/pQpqk1p1/2npbn1p/8/4P3/2P2N2/PP3PPP/RNB1K2R w KQ -|b1d2 a7a6 f3d4 c6d4 c3d4 h8b8 b7a8 b8a8|2360|cmabbfawcr|Scotch_Game_Haxo_Gambit|game/d2vtcsgx#27|4608
+sSr8C|1rbqr1k1/p4pp1/2pb1n1p/3p4/7B/P1NB4/1PP2PPP/1R1Q1RK1 w - -|d1f3 g7g5 h4g3 c8g4 g3d6 g4f3|2324|cncqabaw|Scotch_Game_Schmidt_Variation|game/MfS2Onh7#29|2489
+aAV5v|5rk1/prpbqp2/2pp1bpp/8/4P3/1BN1Q3/PPP2PPP/1R2R1K1 w - -|e3h6 b7b3 a2b3 f6g5|2378|cmabaucp|Scotch_Game_Benima_Defense|game/qBr3dlWW#31|1686
+gUq8r|r1b1kbnr/pppp1ppp/8/4q1B1/4B3/5QP1/P4PKP/1N2R3 b kq -|e5g5 e4g6 e8d8 e1e8 d8e8 f3f7 e8d8 f7f8|2357|akaxbcambabibmabaucr|Scotch_Game_Scotch_Gambit|game/DNA21Y7Q/black#26|6216
+bY7gG|r1b1r3/1pp3kp/2n2qp1/p3P3/2Qp4/8/PPP3PP/RNB2RK1 b - -|f6e5 c4f7 g7h8 c1g5 c8e6 g5f6 e5f6 f7f6|2372|cnapabbfcr|Scotch_Game_Scotch_Gambit|game/XhjAfzjc/black#30|1851
+LLWGs|r1b1r1k1/2p1qppp/1pp2n2/8/4P3/2NQ3P/PPP3P1/1K1R1B1R b - -|f6e4 d3e4 e7e4 c3e4|2341|cmabcp|Scotch_Game_Classical_Variation|game/HrbHIJPx/black#30|2033
+br4Uu|r4rk1/ppp2ppp/2n2n2/q7/Nb1P2b1/4BN2/PP2BPPP/R2Q1RK1 b - -|f6d5 a2a3 d5e3 a3b4 e3d1 b4a5 d1b2 a4b2|2319|cmcsabawcr|Scotch_Game_Scotch_Gambit|game/wwQ2Og7v/black#22|4099
+B5vM5|r4r2/ppp2pkp/3b4/7q/2B5/1QN2P1b/PB3P2/6RK b - -|g7h8 c3e4 d6e5 g1g5 h3g2 h1g2|2393|cnambacqab|Scotch_Game_Goring_Gambit|game/C2vjD9mY/black#38|2576
+f5nJN|r1b1k2r/pp1pbppp/5nq1/2p5/8/3BQ3/PP1N1PPP/R1B2RK1 b kq -|f6d5 e3f3 g6c6 d3e4 c6f6 e4d5|2339|cmcqaa|Scotch_Game_Lolli_Variation|game/TmUas2Vs/black#24|2777
+kjmin|1k1r3r/pp2bQpp/3p4/3Pp3/q3n3/1N5P/P3BPP1/RR4K1 b - -|e7h4 b3a5 d8d7 b1b7|2370|cnamabatcp|Scotch_Game_Other_variations|game/i6iV0l3N/black#38|3377
+7AhJQ|r2qr1k1/1pp2pp1/p2pb2p/2bNn2B/4PQ1B/1P6/P4PPP/R3R1K1 b - -|d8d7 d5f6 g7f6 f4h6|2326|cmbcarabaucp|Scotch_Game_Other_variations|game/IKQjndNU/black#36|2309
+hVkb3|r4rk1/ppp2pp1/3p2bp/2b5/5Q2/2BB4/qPP3PP/2KRR3 b - -|a8e8 d3c4 e8e1 d1e1|2342|cmabcp|Scotch_Game_Classical_Variation|game/Q1txqwDw/black#36|5573
+rYNLJ|r1b2rk1/ppp2ppp/2p2n2/8/4P2q/2BQ4/PPP1BPPP/R3K2R b KQ -|f6e4 d3d4 h4f2 d4f2 e4f2 e1f2|2345|cmcqab|Scotch_Game_Modern_Defense|game/THDqA1xJ/black#20|1111
+yXMwv|r1bq1rk1/pppp1pp1/6np/6N1/4P2P/1BPn4/P2B1PP1/R2Q1K1R b - -|b7b6 g5f7 f8f7 b3f7 g8f7 d1f3|2324|cmaxarcqaa|Scotch_Game_Goring_Gambit|game/uK6OArF7/black#26|6465
+MUt0A|4rk2/ppp2p1p/2n2n2/2qp1P2/8/2N2P2/PPPQB1rP/2KR3R b - -|d5d4 d2h6 f8e7 h1e1|2329|cmbbapabcp|Scotch_Game_Classical_Variation|game/nw0pascD/black#30|1702
+DoGqO|3k3r/ppp2pp1/2b5/2p2n2/4PP2/N1PQ2P1/PP3KBq/5R2 b - -|d8c8 f1h1 h2h1 g2h1 h8h2 h1g2|2369|cmbbcqab|Scotch_Game_Classical_Variation|game/vXGhpX3X/black#38|2066
+Iihy9|r2q1rk1/p1p2ppp/1pp1bn2/8/3B1Q2/P2B4/2P2PPP/1R2R1K1 b - -|f6h5 f4e4 g7g6 e4e5 d8f6 e5f6 h5f6 d4f6|2322|cmabcr|Scotch_Game_Schmidt_Variation|game/4YtYFySa/black#32|1850
+oH2F5|r2q1rk1/ppp2p1p/2npb2p/6b1/2B1P3/2NQ1N1P/PP3PP1/1K1R3R b - -|c6e5 f3e5 d6e5 d3g3 d8f6 c4e6 f7e6 h3h4|2376|aycnabcr|Scotch_Game_Benima_Defense|game/sPm6s8Mb/black#24|3654
+3n0cU|r1bq1rk1/pp2bppp/3p1n2/2p3B1/2B1P3/2N5/PPP2PPP/R2Q1RK1 b - -|f6e4 g5e7 d8e7 d1e2|2388|cnaacp|Scotch_Game_Lolli_Variation|game/CHHjmi1x/black#20|3042
+EE4tb|r2q3r/ppp5/2n2n1p/2b2P2/4k3/2P2Q2/P5PP/RNB1K2R b KQ -|e4e5 f3f4 e5d5 c3c4|2372|bibkabcp|Scotch_Game_Other_variations|game/FNGSuJCj/black#32|1674
+awUl6|4r2r/pppk4/3p1qpp/3Pn3/8/6Q1/PP1B1PPP/R3R1K1 b - -|d7c8 f2f4 e5d7 d2c3 f6f5 c3h8|2351|cncqabav|Scotch_Game_Scotch_Gambit|game/cXCOZbtT/black#38|4384
+CTBrx|r1b3k1/p1p1qpp1/2p1rn1p/3p4/2B1P2B/2P2Q2/P1P2PPP/R3R1K1 w - -|c4d3 g7g5 e4e5 g5h4|2377|cnabcp|Scotch_Game_Schmidt_Variation|game/cm2GzwH9#29|1826
+M21VK|r3k2r/p1pb1ppp/2p5/2b1P3/2qNpP2/1R2B3/P1PQ2PP/5RK1 b kq -|e8g8 b3c3 c4d5 c3c5 d5c5 d4f5|2304|cncqabau|Scotch_Game_Scotch_Gambit|game/ggtZKbWE/black#34|1251
+5AFYY|r1bq3r/ppp3pp/1bn3k1/3pP1N1/8/2P3Q1/P4PPP/RNB2K2 b - -|d8d7 g5e6 g6f5 e6g7 d7g7 g3g7|2307|cnbcambaaocqab|Scotch_Game_Scotch_Gambit|game/SCVeklVT/black#30|3629
+62XFB|br2q1k1/p1p2ppp/2pprn2/6B1/4PP2/1RPB4/P1PQ2PP/4R1K1 b - -|f6e4 b3b8 e8b8 e1e4 e6e4 d3e4|2396|cnbecqabas|Scotch_Game_Schmidt_Variation|game/Q1JJPviY/black#32|3689
+6l60I|r1bq1bkr/ppp3pp/2n2n2/3P2N1/3p4/1QP5/PP3PPP/RNB1K2R b KQ -|g7g6 d5d6 g8g7 b3f7|2335|cnambaaraacp|Scotch_Game_Goring_Gambit|game/2oOKLrfj/black#18|3754
+gO4tt|r3k2r/1pp2Npp/p2p4/2b1P3/3pnPbq/1B3Q1P/PPP2RPK/RNB5 b kq -|e4f2 f3g3 h4g3 h2g3|2310|cmabcp|Scotch_Game_Scotch_Gambit|game/YsPlAJmg/black#30|1338
+BvUIo|r1bq1rk1/ppp1nppp/2np4/6N1/1bB1P3/2N5/PP3PPP/R1BQR1K1 b - -|e7g6 d1h5 h7h6 g5f7 f8f7 h5g6 c6e5 c4f7|2360|cmaxalaraaascr|Scotch_Game_Goring_Gambit|game/CQ4cUCAC/black#18|5603
+3NjtM|r1b2k1r/pppp1Bpp/2n4n/8/4q3/1QPpPN2/PP4PP/RN3RK1 b - -|h6f7 f3g5 e4e3 g1h1 c6d8 g5f7|2397|cncqaaas|Scotch_Game_Haxo_Gambit|game/ijsofLwB/black#22|1006
+PI8zV|r1br2k1/ppp2ppp/3q4/n1p5/4PP2/2P5/PPQN2PP/3R1RK1 b - -|d6d3 d2c4 d3f1 g1f1 d8d1 c2d1|2307|cncqab|Scotch_Game_Classical_Variation|game/3MO6Tmgy/black#32|4599
+spM87|2r4r/ppQbqkbp/6p1/3N4/5B2/8/PPP2PPP/2KR3R w - -|c7b7 c8c2 c1b1 c2b2 b7b2 d7f5 b1c1 g7b2|2321|cnapabaucr|Scotch_Game_Other_variations|game/pJGR38Ji#33|4003
+XR8Qa|r1b2rk1/ppppqNpp/2n5/3QP3/2B5/2N4P/PP5P/R1B3K1 b - -|e7f7 d5e4 d7d5 e5d6|2308|cnciabascp|Scotch_Game_Scotch_Gambit|game/4aq3TS8u/black#26|5346
+AKR8i|1r4k1/p1pbqppp/2pp4/5P1Q/4r2n/1BP1B3/P1P3PP/4RR1K b - -|g7g6 f5g6 h7g6 f1f7 g6h5 f7e7 b8b3 e7e4|2344|cnambaarcsabcr|Scotch_Game_Scotch_Gambit|game/XHpOabf5/black#36|4820
+etjXQ|r6r/p1pb1k2/Q2p2pp/8/4PPnq/2N5/PPP3PP/R1B2RK1 w - -|a6c4 d6d5 c4d5 d7e6 d5e6 f7e6|2339|cmbbcqab|Scotch_Game_Scotch_Gambit|game/I3MCmlAL#29|5530
+8oHHb|r3kbnr/ppp2ppp/2np1q2/8/2B1P3/1QN2P2/PP3P1P/R1B2RK1 b kq -|f6f3 c4e2 f3h3 b3b7|2378|cnaacp|Scotch_Game_Goring_Gambit|game/fB6vUhUs/black#18|3804
+WlOBK|r1b3k1/p1p2pp1/2p1q2p/3p4/8/2PB1Q2/P1P2PPP/R4K2 b - -|a7a5 a1e1 e6d7 f3f5 g7g6 f5f6|2395|cmaccq|Scotch_Game_Schmidt_Variation|game/5G1CW1LC/black#34|1842
+EFj3h|r2qr1k1/ppp2p2/1b5p/3p2p1/1n2P1bP/1NN3B1/PPPQ2P1/R3KB1R w KQ -|h4g5 b6e3 d2e3 b4c2 e1d2 c2e3|2382|cmaxbcaoapcqabau|Scotch_Game_Potter_Variation|game/SAwDROhW#31|1102
+i9ERx|r4rk1/1b3ppp/p4q2/b1pp4/8/P1NB4/1PP2PPP/1R1Q1RK1 w - -|c3d5 b7d5 d1h5 f8d8|2320|cmbbaqabcp|Scotch_Game_Schmidt_Variation|game/GjHclZrR#29|334
+v64BI|4k2r/1p3p2/2p1bp1p/8/rbBQ4/qP6/P1P1KPPP/3RR3 b k -|e6c4 e2f3 e8f8 e1e8 f8g7 d4g4|2339|cnambacqab|Scotch_Game_Other_variations|game/taBuNEnQ/black#36|967
+H0Soh|r2qk2r/ppp2pp1/3b1n1p/4p3/2BnN1b1/5N2/PP2QPPP/R1BR2K1 w kq -|e4d6 d8d6 d1d4 g4f3|2382|cmaacp|Scotch_Game_Scotch_Gambit|game/NLXqZW3K#23|579
+0SxGj|r1b1k2N/pppp3p/6p1/4n3/3Qnq2/8/PPP2PPP/RN2K2R w KQq -|f2f3 f4h4 g2g3 e5f3|2358|cnbcabcp|Scotch_Game_Scotch_Gambit|game/v0rrU4BE#25|1393
+v8iqC|r2q1rk1/pp2bppp/2p1bn2/4Q1B1/8/2N5/PPP1BPPP/3R1RK1 b - -|d8b6 c3a4 b6b4 d1d4 b4d4 e5d4|2333|cncqabaw|Scotch_Game_Other_variations|game/zieuGckf/black#24|487
+ENtRK|r1b4r/ppp1kBp1/2p2n1p/4P3/3Q4/4P3/P1qNK1PP/R4R2 b - -|c8g4 e2e1 e7f7 d4g4|2338|cmbbabascp|Scotch_Game_Scotch_Gambit|game/zGQkzROW/black#28|596
+Drx2w|r1bqk2r/1p3pp1/p1pp4/b6p/4PPn1/PBN4P/1PPB2P1/R2Q1RK1 w kq -|h3g4 a5b6 f1f2 d8h4 d2e1 h5g4|2354|cncqaaas|Scotch_Game_Other_variations|game/IJmQNOg2#29|315
+rIANM|r1b1kbnr/ppp2ppp/3p1q2/4n1N1/2BQP3/8/PPP2PPP/RNB1K2R w KQkq -|e1g1 h7h6 f2f4 e5c4|2308|cmcsaacp|Scotch_Game_Scotch_Gambit|game/8opZGPvq#13|3095
+py6Kb|r1b2rk1/pp1p1pp1/3b2qp/Q7/4N3/5P2/PP3P1P/R1B2R1K b - -|d6b8 f1g1 g6e6 a5h5 d7d5 c1h6|2350|cmcqabas|Scotch_Game_Goring_Gambit|game/jVPQEpxf/black#32|976
+7WBFD|r1bR1bkr/ppp3pp/6n1/2qp4/3p4/5Q1P/PPP2PP1/RNB3K1 b - -|c8g4 f3g4 h7h5 g4e6 g8h7 d8a8|2313|cmapaqcqaa|Scotch_Game_Scotch_Gambit|game/CYdIlFww/black#28|1949
+bNB39|r2qk2r/p1p2pp1/1p1b1n1p/4B3/2Q2P2/8/P5PP/RN2R1K1 b kq -|d6c5 c4c5 b6c5 e5f6|2335|cmambaabaucp|Scotch_Game_Scotch_Gambit|game/bAvDOO6i/black#30|4699
+NyyN3|r1b2rk1/p1p2ppp/2pb4/3P4/2B3nq/2N2Q1P/PPP2PP1/R1B2RK1 w - -|d5c6 g4e5 f3f4 h4f4 c1f4 e5c4|2399|cmalapcqaa|Scotch_Game_Classical_Variation|game/mA89npSv#23|2368
+D3PnT|1k1r1b1r/pp3pp1/2pp1q2/1P4p1/2Q5/2N5/P1P2PPP/R3R1K1 b - -|d8c8 b5c6 d6d5 c6c7 b8a8 e1e8|2362|ajcncqabat|Scotch_Game_Other_variations|game/ffNG9zsM/black#32|708
+rOlQW|r4rk1/ppq1bppp/5n2/2p5/6bQ/2NB4/PPP3PP/R1B2R1K b - -|c5c4 c3d5 c4d3 d5c7|2314|cmabcp|Scotch_Game_Other_variations|game/phJx0LcZ/black#30|987
+8fMrj|r1bq4/p1p2kpp/1p1b1nn1/6B1/4N3/8/PP3PPP/R2QR1K1 b - -|c8b7 d1b3 b7d5 g5f6 d6h2 g1h2|2335|cmcqab|Scotch_Game_Haxo_Gambit|game/0jydQOni/black#30|757
+w8O1k|r2qkr2/p1p1bpQN/2p5/3pPb2/2n5/8/PP3PPP/R1B1KB1R w KQq -|h7f8 e7b4 e1d1 d8h4|2327|cmayabcp|Scotch_Game_Mieses_Variation|game/Xc6f4A0r#27|425
+33erH|r3k2r/ppp2pp1/2np4/2b5/4P1pq/2NB4/PPPB2PP/R2Q1R1K w kq -|d2f4 h4h2 f4h2 g4g3|2309|cnarabasaucp|Scotch_Game_Lolli_Variation|game/DaPTHRU6#27|819
+Mn6Mo|r4rk1/ppp2p1p/6b1/6Q1/2B4P/2P5/P4PP1/qN2R1K1 b - -|g8h8 h4h5 f7f6 g5h6 a1b1 e1b1|2392|cncqab|Scotch_Game_Scotch_Gambit|game/F8HazEGY/black#34|488
+G3GRQ|r1bq1rk1/ppppnBpp/2n5/6N1/1b2P3/1Q6/Pp3PPP/RNB2RK1 b - -|g8h8 b3h3 h7h6 h3h6 g7h6 c1b2 b4c3 b2c3 c6d4 c3d4|2302|arbibnaaaucr|Scotch_Game_Scotch_Gambit|game/0NxTWS5A/black#18|1886
+ma1z0|r3kb1r/pp2qppp/2p1bn2/4N3/Q2P4/8/PP3PPP/RNB1R1K1 w kq -|e5c6 e7d7 f2f4 g7g6|2392|cnbbaacp|Scotch_Game_Goring_Gambit|game/ecf4CbXz#25|1262
+aBqoG|r1b1k2r/pppp1ppp/5n2/1q4B1/3P4/5B2/P1PQ1PPP/R3K2R b KQkq -|f6d5 c2c4 b5c4 a1c1|2373|cnabcp|Scotch_Game_Modern_Defense|game/oFcTqA96/black#24|3183
+Fupbt|r2q1k1r/1p3ppp/3pbb2/1Bp5/1p2P3/2N1BP2/1PPQ2PP/2KR3R w - -|d2d6 d8d6 d1d6 b4c3 b2c3 a8a1|2357|cmcqab|Scotch_Game_Other_variations|game/Re5ssGrc#29|1172
+z4hov|r4rk1/1pp1npp1/1pn1b1qp/3pP3/3N4/3B2B1/PP3PPP/R2QR1K1 b - -|g6g5 d4e6 f7e6 h2h4 g5f5 d3f5|2308|cmcqabaw|Scotch_Game_Haxo_Gambit|game/S47Nzhkt/black#34|1297
+nUZHI|r4rk1/pp3p2/3p2nB/2p1n3/4P1bq/P1P5/B2Q1PPP/R4RK1 w - -|h6f8 e5f3 g2f3 g4f3 a2f7 g8f8|2366|cncqabau|Scotch_Game_Goring_Gambit|game/j88HJZa1#35|673
+tAeij|r1b1r1k1/p1p2pp1/2p4p/3p2NQ/8/3B4/q4PPP/2B2RK1 b - -|h6g5 h5h7 g8f8 h7h8 f8e7 c1g5|2350|cnarcqab|Scotch_Game_Scotch_Gambit|game/q1O0rCDK/black#32|940
+eMoAx|r4rk1/ppp1qppp/4b3/3nP3/4N3/3B2QP/PPP3P1/2KR3R b - -|d5b4 e4f6 g8h8 d3h7 b4a2 c1b1|2333|cnamcqabas|Scotch_Game_Classical_Variation|game/VlW1ves1/black#34|892
+FTExn|r1b1k2r/3q2pp/p1p1p3/1p1N2Q1/6n1/1B6/PP3PPP/2R2RK1 b kq -|e6d5 f1e1 e8f8 c1c6|2342|cnabcp|Scotch_Game_Malaniuk_Variation|game/VGAws4qI/black#38|296
+6Z7cJ|r2r2k1/pp3ppp/8/2p3q1/2B1b3/1Q6/PPP2PPP/1K2R2R b - -|d8d7 e1e4 g5g2 e4e1|2367|cmbbabcp|Scotch_Game_Other_variations|game/8Oc1trjr/black#34|1666
+AaMrR|2kr2nQ/ppp2p1p/1q2b3/4p3/8/1PN4P/P1P1KbP1/R1B2B1R w - -|h8h7 g8f6 h7h6 f6g4|2382|cnabcp|Scotch_Game_Other_variations|game/sQZKsTMC#27|778
+LHZfG|r1b2rk1/p1p2ppp/1pp2n2/3q4/7Q/2PBB3/P1P2P1P/2KR3R b - -|c8f5 h1g1 f5g6 d3g6 h7g6 d1d5|2348|cmcqab|Scotch_Game_Modern_Defense|game/8TamAxyi/black#30|1002
+QzyH9|1rb1r1k1/p1p2ppp/2p5/2bp4/7q/2PB1QP1/PBP2P1P/1R3RK1 b - -|h4h6 b2c1 b8b1 c1h6 b1f1 d3f1|2333|cmcqab|Scotch_Game_Schmidt_Variation|game/tN2t4Yon/black#32|548
+dkJD0|r3kb1r/p1pp1ppp/2p5/8/2K1q3/8/PP4PP/RNBQ1B1R w kq -|d1d4 e4c2 b1c3 d7d5 d4d5 c6d5|2381|cnapcqabas|Scotch_Game_Schmidt_Variation|game/d6GKAgS0#23|521
+JhQpX|r1b2r2/ppp2B1k/2np1p1p/5P1Q/4q3/2P5/P1P3PP/R4RK1 b - -|c6e5 a1e1 e4g4 f7g6 g4g6 f5g6|2312|cmcqab|Scotch_Game_Schmidt_Variation|game/UTHmE7uK/black#32|265
+cY2iD|3rk2r/1pp1bppp/p3n3/3NPP2/2B1b1P1/4B3/PP2K2P/R6R b k -|e4h1 a1h1 d8d5 c4d5|2322|cmabcp|Scotch_Game_Benima_Defense|game/kSI3CI2X/black#36|270
+Dm8L9|r1bq1rk1/ppppnpp1/2n4p/8/2B1PN2/4PN2/PP4PP/R2Q1RK1 b - -|c6a5 c4f7 f8f7 f4e6 d8e8 e6c7 e8d8 c7a8|2342|cmapaaaucr|Scotch_Game_Scotch_Gambit|game/mwTPVVAn/black#22|3768
+HCLTk|r1b1k2r/ppp2ppp/8/2bpq3/2BPn3/5Q2/PP3PPP/RNB1R1K1 b kq -|c5d4 c4d5 e5d5 f3e4|2338|cnaacp|Scotch_Game_Haxo_Gambit|game/BsWwBRal/black#22|1514
+QqPqN|2r1k1r1/pp2Pp1p/4bB2/2Q5/2p5/8/P1q2PPP/RN3RK1 w - -|c5a7 g8g2 g1g2 e6d5 g2g3 c2g6|2351|axcnarcqabau|Scotch_Game_Benima_Defense|game/BxbxV6VL#33|587
+AS9Y4|r1bqr1k1/ppp3p1/1bn2p1p/4nP2/1P1NN3/2P1B1R1/P1B1Q1PP/R5K1 w - -|e3h6 c6d4 c3d4 d8d4 g1h1 d4a1|2300|cmapcqab|Scotch_Game_Classical_Variation|game/i3kjM6oj#35|398
+BKqxQ|r2qk1nr/ppp2ppp/2np4/2b1P3/2Bp2b1/5N2/PPP2PPP/RNBQR1K1 b kq -|c6e5 f3e5 g4d1 e5c6 g8e7 c6d8|2303|cmambacqaaau|Scotch_Game_Haxo_Gambit|game/y2MVvQIn/black#14|1182
+7apw9|r1b1rk2/pp4pp/5n2/3p2q1/2B5/2P1PQ2/PP1N2PP/R4RK1 w - -|c4d5 c8g4 d2e4 g4f3 e4g5 f3d5|2397|cmcqabas|Scotch_Game_Classical_Variation|game/bcsdWws2#31|444
+ZLA0h|r3kbnr/ppp2pp1/2n2q1p/3Qp3/2B1N1b1/5N2/PP3PPP/R1B2RK1 b kq -|f6e6 d5b5 e6d7 f3e5 c6e5 b5e5|2366|cmcqaa|Scotch_Game_Goring_Gambit|game/YalZiBVs/black#20|280
+K7yme|r1b2rk1/1pp2ppp/1pn2q1n/4N3/2B5/7P/PB2QPP1/3R1RK1 b - -|f8e8 e5f7 e8e2 f7h6 g8f8 b2f6|2384|cnbaanarcqabau|Scotch_Game_Goring_Gambit|game/lDKAZRlN/black#34|310
+8OXq6|r2q1rk1/ppp1bppp/3p1n2/4n1B1/2B1P3/2N4P/PP2QPP1/R3R1K1 b - -|f6e4 g5e7 e4c3 e2e5 d6e5 e7d8 a8d8 b2c3|2351|cnabcr|Scotch_Game_Scotch_Gambit|game/VqfJ5wVh/black#24|1204
+y199l|r1b1k2r/ppp2pp1/3p3p/4n3/1b3P1q/1BN4P/PP4P1/R1BQR1K1 b kq -|b4c5 c1e3 c5e3 e1e3 h4f4 c3d5 f4g5 d5c7|2305|cnbbaacr|Scotch_Game_Goring_Gambit|game/mK2GppN7/black#26|1515
+sHvQl|r4rk1/pp3ppp/3p4/4n2P/7q/1P2BP2/1PP4P/RN1QR1K1 w - -|a1a4 e5f3 g1f1 h4h3 f1f2 f3e1|2350|cmarcqab|Scotch_Game_Benima_Defense|game/nVUdOCVm#33|204
+ERDNX|2kr2nr/pp4pp/2pbp3/8/8/8/PPP2PPP/RNB1R1K1 w - -|e1e6 d6b4 c1d2 b4d2 b1d2 d8d2|2363|cmcqabbf|Scotch_Game_Other_variations|game/X6LH3RoV#29|2630
+i29w4|r1b2rk1/p1p2pp1/6np/n1pqp2Q/4N3/P2B4/1P3PPP/R1BR2K1 b - -|c5c4 e4f6 g7f6 d3g6 d5e6 c1h6|2359|cnamarcqab|Scotch_Game_Benima_Defense|game/MWEQ06nm/black#38|772
+KEO2j|r1bq1rk1/ppp1nppp/8/3N4/8/8/PPP1QPPP/R1B1KB1R b KQ -|d8d5 e2e7 c8g4 c1e3 a8d8 f1d3|2303|cmaqcqab|Scotch_Game_Schmidt_Variation|game/LXk7pfbf/black#20|1261
+b9N7v|r2r4/ppp1kppp/2n1b1q1/2Q5/8/2Pp1N2/PP3PPP/RN2R1K1 b - -|d8d6 f3h4 g6g4 h4f5 e7d7 f5d6|2326|cmapcqab|Scotch_Game_Scotch_Gambit|game/6deAprxi/black#28|3369
+jUdfe|Q4b1r/p1pkqppp/B7/8/4n3/8/PPPp1PPP/3R1RK1 w - -|f2f3 e7c5 g1h1 e4g3 h2g3 c5h5|2350|cnarcqabau|Scotch_Game_Other_variations|game/HheghlaC#29|857
+4wnn1|r1b2knr/ppQ2p1p/4p3/1B2b3/3q4/8/PPP2PPP/RNB1K2R w KQ -|c1e3 d4e3 f2e3 e5c7|2338|cmaacp|Scotch_Game_Benima_Defense|game/wZDFvMpb#25|230
+pGPsg|r1bq1rk1/ppp1nppp/2nP4/2b3N1/2B5/8/PB3PPP/RN1Q1RK1 b - -|c7d6 d1h5 c8f5 c4f7|2386|cmarcsaacp|Scotch_Game_Haxo_Gambit|game/FbSoXnGy/black#20|216
+H4S21|r4rk1/pbpp1pp1/1p4np/5N2/5P1q/2PBQ3/PP4PP/R3R1K1 b - -|h4f4 f5e7 g8h8 d3g6 f4e3 e1e3 f7g6 e7g6|2381|cmamarabcr|Scotch_Game_Other_variations|game/jQOiDBOh/black#38|2093
+0Rfb8|r4rk1/ppp3pp/2q1pn2/4p1B1/3bP3/1Q6/PP1N1PPP/2R2RK1 b - -|d4f2 g1f2 f6e4 f2g1 f8f1 d2f1|2368|cmcqab|Scotch_Game_Scotch_Gambit|game/UfBgVoRC/black#30|1088
+40Wog|4rrk1/p1p3pp/1bb2q2/2p3N1/8/2PQ4/PP3PPP/R1B2RK1 b - -|f6f2 f1f2 e8e1 d3f1 e1f1 g1f1|2335|cncqab|Scotch_Game_Scotch_Gambit|game/YK0cuCpi/black#36|589
+qTTz9|r2q1rk1/ppp2pp1/3p1b2/3P3Q/6PP/3nRN2/PB3P2/1R4K1 b - -|d3b2 f3g5 f6g5 h4g5 f8e8 e3h3|2315|cnbbcqab|Scotch_Game_Goring_Gambit|game/wYKCTYtw/black#38|225
+8JU34|r1bq1rk1/pp1p1ppp/3Q1n2/4n3/5B2/8/PPP2PPP/RN2KB1R b KQ -|f6e4 d6e5 f8e8 e5d4|2322|cmaqaacp|Scotch_Game_Alekhine_Gambit|game/ypNvkiqc/black#18|224
+TNnzW|r2qr1k1/pb3pp1/1p1b1n1p/2p3Q1/8/2NB3P/PPPB1PP1/R3R1K1 w - -|g5f5 e8e1 a1e1 g7g6|2313|cnabcp|Scotch_Game_Other_variations|game/x31tjWWV#31|327
+0mw6b|3rk2r/p1p2ppp/3bb3/4p3/8/1P3QPq/PBP2P1P/RN3RK1 b k -|d6c5 f3c6 d8d7 c6c5 e6d5 f2f3 d5f3 c5f2|2353|cmayapabbfcr|Scotch_Game_Mieses_Variation|game/7UUsU56c/black#30|2842
+VGfZ4|2r1kbnr/pQpq1pp1/3p3p/6N1/4PPb1/1BNn4/PP1K2PP/R1B4R b k -|d3c1 b3f7 e8d8 f4f5 h6g5 f7e6 d7e6 f5e6|2380|cmakabbfaucr|Scotch_Game_Goring_Gambit|game/3Dhvks8J/black#24|1499
+hZzzO|rr6/p4pkp/3pbnp1/qBp5/4P1P1/2N2P2/PPPQ3P/1K1R3R w - -|b5c6 a5b6 b2b3 b6c6|2328|cmabcp|Scotch_Game_Other_variations|game/gZaiomZ9#33|517
+l6wVC|r1bq1rk1/pp1p1ppp/1bp5/n3P3/4N3/1B1Q1N1P/PP4P1/R4K1R b - -|b6c7 e4f6 d8f6 e5f6|2350|cmarabcp|Scotch_Game_Goring_Gambit|game/GzBy6CVl/black#30|351
+0Ted4|r1b1k2r/ppppbp2/6p1/4q3/2Bn4/2NPB1P1/PP1N2P1/R2QR1K1 w kq -|e3d4 e5d4 g1f1 h8h1 f1e2 e7c5|2379|cmbbcqaa|Scotch_Game_Scotch_Gambit|game/oVYx9Aeo#31|263
+7Z9aN|2k2b1r/ppp1qppp/2pr4/5b2/4B3/2P5/PP2QPPP/RNB1R1K1 b - -|f5e4 b1d2 e4d5 e2e7 f8e7 e1e7|2355|cmcqab|Scotch_Game_Other_variations|game/rf09EZ3K/black#22|1450
+jqNcB|r4rk1/p2b1p2/2pq1n1p/2Np2p1/8/P2B1QPP/1PP3P1/R3R1K1 b - -|a8e8 c5b7 e8e1 a1e1|2359|cnabcp|Scotch_Game_Schmidt_Variation|game/ahHgS1pV/black#38|533
+NH73d|r2qk2r/pppnbppp/8/4Q1Bb/8/2N2P2/PPP3PP/2KR1B1R w kq -|e5g7 e7g5 c1b1 d8f6 d1e1 e8d8|2341|cmbbcqaa|Scotch_Game_Other_variations|game/GS01JPnh#23|1131
+MJtWN|r1b1rbk1/p1p2pp1/7p/2pP1P1Q/8/1R1B2N1/q1P3PP/5RK1 b - -|c5c4 f5f6 c8g4 h5g4 c4d3 f6g7 f8c5 g1h1|2378|ajcmbbabcr|Scotch_Game_Schmidt_Variation|game/nJqWUycq/black#36|755
+PLqsM|r1bqr1k1/2p2ppp/2p5/p1b5/4n3/P2B1P2/1PPBQ1PP/2KR3R w - -|d3e4 c8a6 e2e1 f7f5 e4c6 e8e1|2308|cmcqab|Scotch_Game_Schmidt_Variation|game/7BJT5xVs#27|476
+z0q1a|2kr1b1r/pbp2ppp/2p5/4P3/4nB2/P1N2QP1/1qP3BP/1R2K2R b K -|b2c2 b1c1 c2f2 f3f2 e4f2 e1f2|2358|cmcqab|Scotch_Game_Lolli_Variation|game/cuKEkiX7/black#34|953
+kxpPP|r1b1kr2/p3qpQp/2pp4/3n4/2B5/2P5/P1P2PPP/R1B1K2R w KQq -|c1e3 d5e3 f2e3 e7h4 g7g3 h4c4|2307|cmapcqab|Scotch_Game_Schmidt_Variation|game/s6SuWOsR#25|1269
+BlEQ6|r1bq1r2/ppp3kp/5b2/2Q2pp1/2B3PP/8/PPPN1P2/2KR3R b - -|f5g4 d2e4 d8e7 h4g5 f6g5 c5g5 e7g5 e4g5|2355|cnabcr|Scotch_Game_Benima_Defense|game/lJA5cZq5/black#36|1241
+t8LTK|r2qkB2/ppp1bp1p/4b3/3B3Q/4P3/5N2/Ppn2PPP/RN1K3R w q -|f8e7 d8e7 d1c2 b2a1q b1c3 a1h1|2327|ajcmcqabcjaw|Scotch_Game_Benima_Defense|game/5GyVXNOX#25|1182
+VLs5q|r1bq1bkr/ppp3p1/2np3p/4P3/2BP2n1/5Q2/PP3PPP/RNB1K2R b KQ -|g8h7 c4d3 g7g6 f3f7 f8g7 d3g6|2327|cqbiblab|Scotch_Game_Goring_Gambit|game/zUCu6iFy/black#20|274
+B2cwv|r1bqr1k1/ppp2ppp/1bn5/8/2BN4/N1P1nP2/PP3BPP/R2Q1RK1 w - -|d4c6 d8d1 a1d1 e3d1|2391|cmcsaacp|Scotch_Game_Malaniuk_Variation|game/pJYYynIX#25|341
+pQx5z|r1bk1q1r/pp1p2p1/1bpQ2p1/4P3/8/1NN3P1/PPP2PP1/R4RK1 w - -|d6g6 h8h6 g6g5 d8c7 g3g4 f8h8 g2g3 h6h1 g1g2 h8h3 g2f3 h1f1 a1f1 h3f1|2331|cmbbbcabbfcr|Scotch_Game_Other_variations|game/EpH7bluq#31|1202
+Ft1w6|1r2kb1r/ppp1qp2/3p4/3Pn2p/2B2B2/1Q6/PP3P1P/R3R1K1 b k -|f8h6 f4h6 h8h6 f2f4|2337|cnabcp|Scotch_Game_Goring_Gambit|game/vFDvtCU6/black#32|1817
+Fmefj|r1b1k2r/1q3Np1/5n1p/pp2p3/1b2P3/1QN1B3/PP4PP/3RK2R b Kkq -|b7e4 f7d6 b4d6 c3e4|2325|cnapabcp|Scotch_Game_Goring_Gambit|game/ALweAhWh/black#34|222
+wfjMq|2kr1bnr/pppb1ppp/3q4/3Np3/4Q3/4B3/PPP2PPP/R3KB1R b KQ -|b7b6 d5b6 c7b6 f1a6 c8b8 e4b7|2317|cqbiblaaatau|Scotch_Game_Other_variations|game/Kl6BdGqu/black#22|1153
+Yb9KR|r1bqr1k1/p1p2p2/2p2P1p/3p4/1b5p/2NB1Q2/PPPK1PPP/R6R b - -|e8e6 f3g4 g8f8 g4b4|2344|cnapabcp|Scotch_Game_Schmidt_Variation|game/D2A4HCx9/black#26|288
+5mfGV|r2q1k1r/p1p2ppp/b1B5/3pP3/2P1n3/8/PP3bPP/RNBQ1K1R w - -|b2b3 d5c4 d1d8 a8d8 c6e4 f2d4|2315|cmcqaaau|Scotch_Game_Scotch_Gambit|game/q3Yr4fKT#23|418
+MrJH5|3r3r/2pQn1kp/1p3qp1/p7/3PP3/8/PP3PPP/RNB2K2 w - -|d7c7 d8c8 c7f4 f6d4 b1c3 c8c3|2339|cmcqab|Scotch_Game_Scotch_Gambit|game/G9Gz0vod#33|986
+9HRVV|r1b2rk1/pp3ppp/3b4/2pn4/2B2P2/8/PPP3PP/RNB2RK1 b - -|c8e6 c4d5 e6d5 f1d1 d5c6 d1d6|2330|cncqab|Scotch_Game_Other_variations|game/1YEl8Fvh/black#30|916
+lSjnO|r1b2rk1/p2n1p1p/1qp3pQ/2bp2B1/5P2/2NB4/PPP3PP/R4R1K b - -|f8e8 c3a4 c5f8 a4b6|2392|cnabcp|Scotch_Game_Schmidt_Variation|game/UAnWdSVw/black#32|272
+Gcjym|2b1rk2/p1p1nrpp/1bpp4/5p1P/4P3/4BP1B/PPP1NPR1/2K3R1 w - -|e2d4 f5f4 h3e6 f4e3|2309|cncsabcp|Scotch_Game_Classical_Variation|game/84dUYnQ5#35|2876
+wWmbM|B2r2k1/p1p2ppp/b7/2n1P3/8/2p5/PPP2PPP/R3K2R w KQ -|a8f3 c3b2 a1b1 c5a4 f3e2 a4c3|2348|ajcmaccqbf|Scotch_Game_Scotch_Gambit|game/x7GgKqQw#29|439
+4XroN|r4rk1/2Bb1ppp/p1pp2n1/2b3q1/2B1P3/P1N2Q2/1PP2PPP/R4RK1 w - -|b2b4 g6e5 f3g3 g5g3 h2g3 c5d4|2338|cmapcqabas|Scotch_Game_Classical_Variation|game/BvLH3Kgm#27|240
+XJ8t5|r2qk2r/pb2bppp/2p5/p2n4/Q2N4/2PB4/PP3PPP/RN3RK1 w kq -|d4c6 d8d7 d3b5 a7a6|2373|cmaacp|Scotch_Game_Other_variations|game/3nZ72Pm0#25|913
+rrwle|1k1r1b1r/pppq1ppp/5n2/Q7/3n4/2N2B2/PP3PPP/R1BR2K1 b - -|f8e7 d1d4 d7d4 c1e3 d4b4 a5a7|2331|cmcqabau|Scotch_Game_Scotch_Gambit|game/RNLmu53r/black#26|1540
+62oYK|r2q1rk1/1p1nbppp/2p2n2/p3P1B1/8/1BN4P/PP2Q1P1/R3R1K1 b - -|f6e8 g5e7 d8e7 e5e6 f7e6 e2e6 e7e6 b3e6 g8h8 e6d7|2306|cmapabcr|Scotch_Game_Benima_Defense|game/BrtQHa1A/black#32|1100
+2vvSt|r3r1k1/p1p2ppp/2p2n2/3p4/3Bb1PP/2P5/P2KBP1R/R7 b - -|f6d7 f2f3 c6c5 d4g1 e4g6 h4h5|2379|cmaycqab|Scotch_Game_Mieses_Variation|game/xOkX5n4z/black#34|1088
+v2Ubi|r2qnrk1/ppp2ppp/3pb1n1/2b2P2/3N4/1BN5/PPP3PP/R1BQ1R1K b - -|c5d4 f5e6 f7e6 f1f8 g6f8 d1d4|2331|cmamarcqaaas|Scotch_Game_Benima_Defense|game/YgL8FBdv/black#26|617
+uF4M8|2kr3r/p1ppqp2/1p6/3P2pp/1P1b4/P2B4/1BP2nPP/R2Q1RK1 b - -|e7e3 d3a6 c8b8 d1d4 f2h3 g1h1 e3d4 b2d4|2376|cnamabcr|Scotch_Game_Lolli_Variation|game/QzQ3VLZx/black#34|558
+uarv9|r1k1r3/p1p1bppp/1pp1b3/3nP3/8/P1NB1P2/1PPB2PP/2KR3R w - -|d3h7 d5c3 d2c3 g7g6 h2h4 e8h8 h7g6 f7g6|2349|cmabbfawcr|Scotch_Game_Schmidt_Variation|game/wgqEqEKE#27|1438
+hz3lx|r1b2rk1/p1B2ppp/2q5/1Nb5/2P5/8/PP3pPP/R2Q1R1K w - -|c7d6 f8d8 d6c5 d8d1|2342|cnabascp|Scotch_Game_Schmidt_Variation|game/T6vVxUTo#33|1451
+ydD8e|3r1rk1/p1p1qppp/2p5/8/8/2N2R2/PPP3PP/R1KQ4 w - -|d1e2 e7g5 c1b1 f8e8 e2f1 g5d2 b2b3 e8e1 f1e1 d2e1|2305|cmapabcr|Scotch_Game_Classical_Variation|game/3e7wB7Be#31|622
+7nXrk|N1bkr3/pp3ppp/5n2/8/1P1n1B2/2pP4/1P2BP1P/R3K2R w KQ -|b2c3 e8e2 e1d1 c8g4|2331|cmbbcsabcp|Scotch_Game_Modern_Defense|game/CDukffyf#33|325

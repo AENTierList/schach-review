@@ -1,0 +1,24 @@
+UAfRI|r3k2r/pp2bppp/1qb5/3nP3/4N3/2PB2P1/PP2Q2P/R1B2R1K w kq -|e4d6 e7d6 e5d6 e8d8 d3e4 h8e8|2873|cmaycqab|Indian_Defense_Other_variations|game/GNCZlYYS#33|879
+1QdoL|rnb1r2k/ppp3pB/3p2Q1/3N2p1/1bPP4/5NPP/PP2q1P1/2KR4 b - -|e8e6 g6h5 e6h6 h5f7 e2c4 c1b1|2811|cmbbcqab|Indian_Defense_Budapest_Defense|game/Zxc1bkOh/black#34|608
+SzbUK|r4r2/pp4kp/2pQ1pp1/q3pb2/2B1Nn2/5P1P/PPP2P2/1K1R3R b - -|f5e4 d6e7 g7h6 d1d7 e4f3 h1g1|2844|aycncqab|Indian_Defense_Other_variations|game/wOFwXOhJ/black#36|449
+5vfVI|r1bq1rk1/pp2ppBp/3p1nP1/4n3/8/2N2p2/PPPQ2P1/R3KBNR b KQ -|f3g2 f1g2 g8g7 d2h6 g7g8 g6g7|2899|ajcncqaaau|Indian_Defense_Other_variations|game/rr4AYQmD/black#24|2568
+URGyE|r1b2rk1/ppq1p1b1/2n2pB1/3p4/3P1P2/2P5/P2B2PP/R2Q1RK1 b - -|g7h6 d1h5 g8g7 g6h7 e7e6 h5g6 g7h8 g6h6|2897|cmaybcaoarabbfcr|Indian_Defense_Omega_Gambit|game/gViVj8qS/black#28|280
+nd2bS|rn1qk3/pp4p1/1b4p1/3Bnp2/8/1N4Pr/PP2PP2/R1BQ1RK1 w q -|d5b7 h3g3 b7g2 d8h4 d1d5 b8c6|2837|cmbbcqaaasbf|Indian_Defense_Tartakower_Attack|game/RC0qa8FS#33|200
+Op4qf|r1bqnr1k/pp2bppB/4p3/4N1N1/2Pp4/8/PP4PP/R1BQK2R b KQ -|e7g5 e1g1 g5c1 f1f7|2820|cmchaaaucp|Indian_Defense_Normal_Variation|game/P9noKHWO/black#26|4580
+jsoid|rnb2rk1/b4p2/p3pp1p/qp1p4/NP6/2PBPN1P/P4PP1/R2QK2R b KQ -|a5a4 d1c1 b8c6 a2a3|2810|cmbbcsaabfcp|Indian_Defense_Reversed_Chigorin_Defense|game/7Qn7SvbO/black#26|311
+OJOzE|r1b2rk1/bppp1p1p/p5pQ/2P5/1P1N1B2/3BP3/P3KPPP/7q b - -|f8e8 f4g5 e8e3 f2e3 h1g2 e2e1 g2g1 d3f1 g1g5 h6g5|2894|cnabbfcr|Indian_Defense_London_System|game/G3gmpllq/black#38|3835
+8cdlM|r2qk2r/2p2ppp/p1p1p3/1Nb1P3/Q1P1n3/8/PP3PPP/3RKB1R b Kkq -|d8g5 b5d6 e8e7 d6e4 g5e5 f1d3|2826|cmbbapcqab|Indian_Defense_Normal_Variation|game/NJRE0VXU/black#28|561
+96mds|r1b4r/pp2kp2/3p1qp1/4p1Np/2PnPP2/8/PP1QB1P1/1K1R3R b - -|c8g4 e2g4 h5g4 h1f1|2899|cmbbcsabcp|Indian_Defense_West_Indian_Defense|game/bFTfCiJZ/black#36|373
+D2L90|q3r3/1p3pkp/2n3p1/2Pn1p2/1P6/1Q2P3/3N1PPP/4KB1R w K -|b3d5 a8a1 e1e2 a1b2|2872|cmabcp|Indian_Defense_Wade-Tartakower_Defense|game/wAPoVdCc#35|298
+VbEvT|r1b1k2r/1pp2pp1/p1n2n1p/2Pp4/3P4/P3qNP1/1P1NB1PP/R2Q1R1K b kq -|c6d4 f1e1 e3f2 d1a4|2876|cmaabfcp|Indian_Defense_Other_variations|game/2ato8Vm1/black#28|549
+QpTjg|r1b2rk1/1pbnqpp1/p3p3/3pP2Q/2pP3P/2P1PNB1/PP4P1/R3K2R b KQ -|f7f6 f3g5 f6g5 h4g5 f8f5 g3f4|2839|cmbbcqabau|Indian_Defense_Other_variations|game/OE23lX3c/black#32|337
+qkuiW|r5k1/2pb1r1p/p1np2pQ/1p2p1N1/3PPqP1/8/PPP5/1K1R1B1R b - -|f7g7 f1d3 d7g4 d1f1|2898|aycnabcp|Indian_Defense_Other_variations|game/va3HTTvi/black#38|496
+kg0BQ|2r2rk1/pQ3ppp/2p5/2q4n/2N3b1/4P3/PP3PPP/2R1KB1R w K -|f1d3 h5f4 e3f4 f8e8 e1f1 c8b8 b7b8 e8b8|2840|cmcsabaucr|Indian_Defense_Other_variations|game/ILS50r6r#33|706
+9LDVJ|r1b2rk1/1pp3pp/2n5/p1p4q/2P3n1/P2QPN2/1P2BPPP/R1B2RK1 w - -|b2b3 c6d4 e3d4 f8f3 h2h3 f3d3|2816|cncqab|Indian_Defense_Budapest_Defense|game/tswXoqFa#27|2197
+IfgMX|r2qrbk1/p4p1p/1p1p2p1/2pQ4/2P2P2/PP2PN2/1BbR2PP/5RK1 b - -|c2b3 f4f5 b6b5 f5g6 h7g6 f3e5|2852|cncqabas|Indian_Defense_Other_variations|game/qeq9mPDP/black#38|884
+JECA8|r2qr1k1/1bpnppbp/1p1p4/p5Np/2PP1B2/2NBP3/PP2QPP1/R3K3 b Q -|h7h6 g5f7 g8f7 e2h5 f7g8 f4h6|2895|cmaxarcqab|Indian_Defense_West_Indian_Defense|game/2rogbhSr/black#26|323
+fam7n|r1bq3r/p3n1k1/1p4p1/3p1PBp/2pP2nP/2P5/PPB3P1/R2Q1RK1 b - -|d8d6 g5f4 d6c6 f4e5 g4e5 f5f6 g7g8 f6e7|2884|ajcmapabaucr|Indian_Defense_Other_variations|game/j2QaLc0K/black#36|343
+PRkHG|r4rk1/pq1b1ppp/1p6/2b2N2/2P1n3/3BP3/PB2Q1PP/4RRK1 b - -|f7f6 f5g7 g8g7 f1f4 a8e8 e2f3 d7c6 d3e4 e8e4 f4f6 f8f6 f3f6|2861|cnarabaucr|Indian_Defense_Normal_Variation|game/8IQy0CNu/black#38|461
+IOwUV|3q1rk1/pp2bppp/3pbn2/1Nr1p3/8/P3P1B1/1PP1BPPP/R2Q1RK1 w - -|b5a7 d8b6 b2b4 c5c4 e2c4 e6c4|2846|cmcqabau|Indian_Defense_Other_variations|game/F9bxlWII#27|211
+l3FCE|2b1r1k1/Q4p1p/1p4p1/1q1n4/2N1p3/1P4P1/PbP1PP1P/R4RK1 w - -|c4b2 d5c3 a1e1 c3e2 e1e2 b5e2|2851|cmarcqab|Indian_Defense_Przepiorka_Variation|game/iKowR9PR#37|624
+oMOhN|r2q1rk1/pb1nbp2/1p2p2p/2ppN3/3PPp2/2P1P3/PPQN2PP/1BR2RK1 b - -|f4e3 e5c6 b7c6 e4e5 f7f5 e5f6 f8f7 c2g6|2895|cnciabbfaucr|Indian_Defense_London_System|game/fpVgE1o9/black#28|3539

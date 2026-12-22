@@ -1,0 +1,19 @@
+MeOpB|2r2k2/pp3pbp/4b1p1/q4n2/6P1/P1N2P2/1PPQn2P/1K1R1B1R w - -|f1e2 g7c3 b2c3 a5a3 c3c4 e6c4 e2c4 c8c4 g4f5 c4b4 d2b4 a3b4|2618|cnabatcr|Trompowsky_Attack_Edge_Variation|game/yB0mtmtN#35|415
+dDHaP|r3nr2/p4pkp/1p2p1p1/3p4/3P2Nq/2P4P/PP2QPP1/R4RK1 b - -|e8f6 e2e5 h7h6 f2f4 h6h5 g4h2|2643|cnbbcqabbf|Trompowsky_Attack_Other_variations|game/QkWJ8sGC/black#36|1553
+xTcJd|r3kb1r/pp1bpp1p/n7/qNpPB1p1/2P1p3/4P3/5PPP/1R1Q1KNR b kq -|f7f6 b1a1 a5b4 a1a4 b4a4 d1a4|2627|cmcqabaw|Trompowsky_Attack_Other_variations|game/DKggGrUn/black#26|287
+vSQat|rnb1k2r/pp3ppp/2p2p2/3p4/3P4/2qBP3/P1PN1PPP/R2QK2R b KQkq -|c8g4 d1g4 c3a1 e1e2 a1h1 g4c8 e8e7 c8h8 h1h2 h8c8 b8a6 c8a8 h2b8 a8b8|2661|cmcsabauavcr|Trompowsky_Attack_Other_variations|game/Z8dO524n/black#18|667
+g1oFM|rn1qrk2/pbp1nppQ/1p1pp3/4P1N1/3P1P2/2P5/PP4PP/RN3RK1 b - -|d6e5 h7h5 e7g6 f4e5|2651|cmbeaacp|Trompowsky_Attack_Classical_Defense|game/diEiiZjq/black#28|240
+4OkCW|2r1k2b/4pp2/pq1p2p1/2p5/2BnPBn1/2N5/PPPQN3/1R2K3 w - -|c3d5 d4f3 e1d1 b6d8|2639|cnbbapcsabcp|Trompowsky_Attack_Other_variations|game/1Zfw5VO6#37|82
+EakjB|rn1r2k1/pp2ppbp/3p4/2pP1QN1/q1P2P2/3B4/P3KPPP/7R b - -|b8d7 f5h7 g8f8 h7h5|2637|cnarcsabcp|Trompowsky_Attack_Other_variations|game/1R8HeLrf/black#36|2300
+WNr4H|r1bq1r2/pp2n1p1/2n1pPk1/3p2N1/3P2Q1/8/PP3PPP/RN3RK1 b - -|e6e5 g5e6 g6f6 f2f4 e5d4 f1e1|2697|cnbbambaapcqaaau|Trompowsky_Attack_Classical_Defense|game/IdtYBhsa/black#28|124
+H1IAk|2kr3r/pp1b1p1p/q4p2/3Np3/1b6/1N2PQ2/PP3PPP/2KR3R b - -|d7c6 f3g4 f6f5 g4f5|2652|cnapcsabcp|Trompowsky_Attack_Other_variations|game/lDK5IyAZ/black#32|2259
+E1MGC|rnbr1k2/pp3p1Q/4pbp1/8/2B5/2q1PR2/P2N2P1/3RK1N1 b - -|f6g7 g1e2 c3e5 h7g6|2673|cmabascp|Trompowsky_Attack_Other_variations|game/jr7HHZmS/black#38|240
+CXZHH|rnb2r2/ppp1q1p1/n3p2k/4ppNP/2PP4/P5Q1/1P3PP1/RN2K2R b KQ -|e5d4 g5e4 f8f6 g3g5 h6h7 h5h6 h7g8 h6g7|2643|ajcmayaoabbfcr|Trompowsky_Attack_Classical_Defense|game/w5YJRlyE/black#30|167
+uQ3xH|rn3r1k/pb3pbB/3qp3/1p6/3P4/2P2N1P/PP5P/RN1QK1R1 b Q -|b7f3 d1f3 h8h7 f3e4 f7f5 e4a8|2678|cmaoapcqaa|Trompowsky_Attack_Edge_Variation|game/9Q4hAcHt/black#32|154
+PphwQ|r1b1qr2/pppn1pbk/3p2p1/6B1/2BP4/4PQ2/PPPN1PP1/2KR4 b - -|h7g8 d2e4 b7b5 c4d5 c8b7 d5b7|2625|cmcqcsab|Trompowsky_Attack_Other_variations|game/DQbelDoz/black#28|663
+nkLzN|r3qrk1/pppb2b1/2n1p1p1/5pBP/3P4/2PQPB2/PP3PP1/R3K2R b KQ -|e6e5 d3c4 d7e6 d4d5 e5e4 d5e6|2662|cnapcqab|Trompowsky_Attack_Other_variations|game/SG9Hs8Je/black#30|162
+rLvEz|r1bqk3/pp1n1p2/2pb2p1/8/3PN1p1/3B4/PPP2P2/2KR2NQ b q -|d6e7 d1e1 d8a5 e4d6 e8d8 d6f7|2634|cnbccqcsabasbf|Trompowsky_Attack_Other_variations|game/BXsww11N/black#28|173
+4Skxc|r3r2k/1bqnbB2/p1pp1nQ1/1p2P3/8/P1p2N1P/1PP2PP1/R3R1K1 b - -|d6e5 e1e4 f6h7 e4g4|2696|cnbbcsabcp|Trompowsky_Attack_Other_variations|game/19FlaXU4/black#36|113
+SXSL0|r1b2rk1/1p1p3p/6p1/p2P1p2/2P5/2Q2P2/PP3q2/2K2R1R b - -|f2c5 h1h7 g8h7 f1h1 h7g8 c3e5|2620|axcncqabau|Trompowsky_Attack_Other_variations|game/8MBcLgiK/black#36|78
+iCinV|r3kb1r/pp3pp1/2p1p2p/3n4/3PQB1P/2q1PN2/P5P1/1R3RK1 b kq -|d5b6 f3e5 f7f5 e4f3|2686|cmaycsabcp|Trompowsky_Attack_Raptor_Variation|game/AAvTiuBR/black#36|1376
+PvjGK|3r1rk1/pp1nq1pp/3pp3/2p5/2P1P1n1/2N2N2/PP3PPP/R2Q1RK1 w - -|d1d2 f8f3 g2f3 d7e5 g1g2 g4h2|2622|cncqcsabau|Trompowsky_Attack_Classical_Defense|game/tj54ybne#25|617

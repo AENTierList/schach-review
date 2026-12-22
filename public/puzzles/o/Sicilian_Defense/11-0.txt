@@ -1,0 +1,200 @@
+v32Uc|r2q1r1k/1p2p1b1/p2p2pp/3Qn3/4P1b1/2N3B1/PPPR2PP/2K2B1R b - -|f8f6 g3e5 f6f1 h1f1|1110|cmabcp|Sicilian_Defense_Najdorf_Variation|game/chhfRjef/black#34|6461
+dI6P9|2r3r1/ppqpk2p/4pp1p/4n2Q/4P3/2PB3P/P1P2PP1/1R3RK1 w - -|h5h6 e5f3 g1h1 c7h2|1124|arbibkabascp|Sicilian_Defense_Taimanov_Variation|game/4uDZgsIu#33|4215
+JHMTH|r3k2r/5pp1/2nqbn1p/3pN3/2pP4/P7/1PPBQPPP/R4RK1 b kq -|c6e5 d4e5 d6d8 e5f6|1146|cmapabcp|Sicilian_Defense_OKelly_Variation|game/m9ocPeVS/black#36|3485
+z521H|r1b2k1r/2Nqbppp/pBnp4/1p1Qp3/4n3/1B6/PPP2PPP/RN2K2R b KQ -|c8b7 d5f7|1126|csbibjabco|Sicilian_Defense_Taimanov_Variation|game/sl7t4xkG/black#28|4095
+x21z0|1q2k2r/p4pbp/2rNpnp1/2p3N1/1Q2P3/8/PPP2PPP/3R1RK1 b k -|b8d6 d1d6 c5b4 d6c6|1100|cnabcp|Sicilian_Defense_Modern_Variations|game/PS12Nb3I/black#34|1387
+7oxVy|r2n1b1r/5Rpp/pk2Bpn1/1pp1p3/4P3/N1P1BP2/PP3P1P/2KR4 w - -|f7d7 d8e6 d7d6 f8d6|1103|cnaqabcp|Sicilian_Defense_Delayed_Alapin|game/esFSw3JW#33|1594
+NidBL|r1bqk2r/pp2bpp1/3ppn1p/4n3/2PNP3/2N1B1P1/PP3PBP/R2QK2R b KQkq -|e5c4 d1a4 c8d7 a4c4|1178|cmapaacp|Sicilian_Defense_Taimanov_Variation|game/0HwnFVjb/black#20|2030
+R2OAi|r4r1k/p3Np1p/3p2pQ/1pq5/2BnP3/1P6/P4P1P/2KR3R w - -|h6f4 d4e2 c1b1 e2f4|1154|cnabascp|Sicilian_Defense_Smith-Morra_Gambit|game/S1S2GKKk#35|1102
+PNCfu|r2qkb1r/1b3ppp/p2p1n2/1p2pP2/3nP3/P1NQ3P/1PPBB1P1/R3K1NR b KQkq -|b7e4 c3e4 f6e4 d3e4|1177|cmabcp|Sicilian_Defense_Smith-Morra_Gambit|game/wwPNxLAd/black#22|2099
+9zP0L|r1b2rk1/ppq2ppp/2n5/2p5/3p2n1/P2P1N1P/BPP1NPPb/R1BQR1K1 w - -|f3h2 c7h2 g1f1 h2h1 e2g1 g4h2|1172|cnarcqaa|Sicilian_Defense_French_Variation|game/bBytCW8X#25|1157
+MLn7y|1r1q1rk1/p4p1p/2np1npQ/2pNp1N1/2p1P3/3P2P1/PP2bPBP/R5KR b - -|c6d4 d5f6 d8f6 h6h7|1191|arbibkabcp|Sicilian_Defense_Old_Sicilian|game/HRrk8GYv/black#30|1865
+Gz0Mh|r1bqk2r/pp3ppp/3b4/3nn3/8/5N2/PP2BPPP/RNBQK2R w KQkq -|d1d5 d6b4 c1d2 d8d5|1150|cmamaacp|Sicilian_Defense_Old_Sicilian|game/Md9JQLW1#19|15269
+1uXdI|1r3rk1/p3ppbp/1qpp2p1/2n5/1NQ1PP2/8/PPPB2PP/1R3R1K w - -|d2e3 b6b4 c4b4 b8b4|1138|cmabcp|Sicilian_Defense_Dragon_Variation|game/E1oiJc3c#37|3347
+1w0kQ|r1b1k2r/p2p1ppp/2p1p3/8/q7/2PQB3/P1P1K1PP/R4B1R w kq -|e3c5 c8a6 e2d2 a6d3|1143|cmabascp|Sicilian_Defense_Pin_Variation|game/gBKpVYYj#25|4511
+UMHjn|r2qk1nr/pp1nbppp/4b3/1BppN3/8/5Q2/PPPP1PPP/RNB1K2R b KQkq -|a7a6 b5d7 d8d7 e5d7|1190|cmaacp|Sicilian_Defense_Bowdler_Attack|game/nW7dmyiU/black#16|2691
+BIIuS|rnb2rk1/1pq2pp1/p2p1b1p/4p3/3NPP2/1BN5/PPPQ2PP/2KR3R w - -|f4e5 f6g5 d2g5 h6g5|1193|cmabascp|Sicilian_Defense_Najdorf_Variation|game/a0veLn7S#25|23996
+fZeRT|r1b2r2/ppq1b1k1/2n5/2p1p2Q/4R3/2PP2P1/P1P2PBP/4R1K1 b - -|f8f5 e4g4 f5g5 g4g5|1162|cmabcp|Sicilian_Defense_Old_Sicilian|game/5Nfn3o4J/black#36|2748
+hqEDi|r1b2rk1/pp2ppbp/2q2np1/2p1p1B1/8/2NP1N1P/PPP1QPP1/R3K2R w KQ -|f3e5 c6g2 e1c1 g2g5|1166|cnapcsabcp|Sicilian_Defense_Nyezhmetdinov-Rossolimo_Attack|game/FQyA6wHa#21|2504
+udm4E|3r1bnr/1b3k2/p3pp1p/1pp5/4N3/P1B2N2/1PP2PPP/R3R1K1 w - -|a1d1 d8d1 e1d1 b7e4|1127|cnabcp|Sicilian_Defense_Nyezhmetdinov-Rossolimo_Attack|game/9IdaT2ag#33|2265
+1MexA|r1bq1rk1/pp3ppp/2n5/3ppN1Q/8/P1PB4/2P2PPP/R4RK1 b - -|d8f6 f5e7 g8h8 h5h7|1139|arbibkabcp|Sicilian_Defense_Pin_Variation|game/wu7Lp49T/black#26|4248
+Jz53z|r1bB1b1r/p1k2ppp/2p5/4p3/4n3/2P5/P1P1BPPP/3RK2R b K -|c7b7 d1b1 f8b4 b1b4|1175|bibkabcacp|Sicilian_Defense_Lowenthal_Variation|game/1cIYY2bG/black#26|2808
+7GBgI|r2q1r1k/pp4pp/4B3/1b1pP3/5P2/2P5/P5PP/R2Q1RK1 w - -|f1f3 d8b6 d1d4 b6e6|1171|cmapabcp|Sicilian_Defense_Old_Sicilian|game/pZXb8YMt#37|12733
+x2PEL|r1b1k2r/1p2bppp/p2q1n2/3pN3/8/2N3P1/PPP1BP1P/R2QR1K1 b kq -|d6e5 e2b5 a6b5 e1e5|1176|cmamaacp|Sicilian_Defense_OKelly_Variation|game/MTeEG41r/black#28|6311
+xCzJA|r1bq1rk1/p7/2p1pP2/3p2N1/2n3Q1/8/P1P2PPP/R4RK1 b - -|e6e5 g5e6 g8f7 e6d8|1145|cnambaapabcp|Sicilian_Defense_Four_Knights_Variation|game/zyXSZc4v/black#36|5943
+UVQjH|5rk1/1p2ppbp/1qnp1np1/8/P3P1P1/2N2P2/bBPQ3P/2KR1B1R w - -|c3a2 f6e4 b2g7 e4d2|1188|cmcsabcp|Sicilian_Defense_Closed|game/9cW802AP#29|3617
+A3XrU|r1bqk1nr/p4B1p/6p1/8/8/4B3/PbP2PPP/R2QK2R b KQkq -|e8f7 d1d8 b2c3 e3d2|1116|cmaqabcp|Sicilian_Defense_Accelerated_Dragon|game/eEIEeNh5/black#24|1473
+VK5Kc|r2q1rk1/pp3pb1/3p2p1/3Pp2p/3nP3/4B2b/PP1QNPP1/R2B1RK1 w - -|g2h3 d4f3 g1g2 f3d2|1117|cmapabcp|Sicilian_Defense_Old_Sicilian|game/zZ47SZV6#33|1106
+KpYMT|r2qnrk1/6bp/pp2ppP1/2p1p1B1/4P2Q/5N2/PPP3PP/R4RK1 b - -|f6g5 h4h7|1178|arcsbibjabco|Sicilian_Defense_Closed|game/te6s9j2a/black#36|1007
+S46fN|rnb2b1r/ppk3qN/2npp1p1/1B4N1/4P3/5Q2/PP3PPP/R1B1R1K1 w - -|f3f7 g7f7 g5f7 h8h7|1191|cmcsaacp|Sicilian_Defense_Nyezhmetdinov-Rossolimo_Attack|game/dWtJuEiV#33|1250
+uGSY8|rn2k2r/5ppp/2bpp3/1p4q1/8/1BPQ4/PP4PP/RN3RK1 w kq -|d3d6 g5g2|1127|arbibjabco|Sicilian_Defense_Bowdler_Attack|game/CybmRU9p#31|1031
+RKVNo|rnb2b1r/ppq1kPpp/5n2/6B1/4Q3/8/PpP2PPP/3RKBNR b K -|e7f7 f1c4 c7c4 e4c4|1135|cmaacp|Sicilian_Defense_Marshall_Gambit|game/GXVJvLhY/black#20|20580
+HZxDy|r1b1k2r/p2p1ppp/1p2p1n1/4P3/1b1N1P2/2NQ2P1/PPP2q1P/R2K1B1R w kq -|c3e4 f2e1|1177|bibjabco|Sicilian_Defense_Open|game/I0LcpKV2#27|9670
+rHGrq|r3r1k1/3n2pp/p2bqp2/2p1N3/2P2P2/1P6/PB2Q1PP/R3R1K1 w - -|e5d7 e6e2 e1e2 e8e2|1178|cmabcp|Sicilian_Defense_Bowdler_Attack|game/4ApAXlUJ#37|1818
+0RlUZ|r1b2rk1/pp3p2/2np3p/4p3/Q3P3/2NB1P2/PPP2qP1/2KR3R w - -|h1h6 f2e3 c1b1 e3h6|1190|cmapabcp|Sicilian_Defense_Smith-Morra_Gambit|game/lqLS7paa#33|1293
+dwAHU|2kr2r1/pp2np1Q/1q6/8/4n3/2N2N2/PPP2KPP/R1B4R w - -|f2f1 b6f2|1108|bibjabco|Sicilian_Defense_Marshall_Gambit|game/Y3iy2g3r#29|1387
+mkKsf|rn1q1rk1/3npp1p/3p2p1/2p5/1p2P1N1/1b1P1N2/P2BBPPP/Q4RK1 b - -|a8a2 g4h6|1151|bibjabco|Sicilian_Defense_Delayed_Alapin_Variation|game/mPhLm4FF/black#30|1688
+Ql6U3|r1bqr3/1p3pbk/p5pp/2Bnp3/8/3B4/PP1QNPPP/R2R2K1 b - -|d5f6 d3g6 h7g6 d2d8 e8d8 d1d8|1135|cmamcqab|Sicilian_Defense_Alapin_Variation|game/6vpB3kgH/black#36|1471
+7RDyv|1rbr2k1/p4ppp/2pQ1b2/q1P1p3/4P3/1PN5/P4PPP/2KR1B1R w - -|d6b8 a5c3 c1b1 d8d1|1100|bcaqbibkabatcp|Sicilian_Defense_Open|game/ES10z7KI#29|8793
+x6LT3|r4rk1/5ppp/p1Nb1n2/3p1b2/2pP4/2P1B3/PP1NKPPP/R6R w - -|e2f3 f5g4|1173|bibjabco|Sicilian_Defense_Bowdler_Attack|game/7fcPuOvl#29|1103
+oz7GQ|r1b4r/3pnkp1/p1q4p/1pp1R2Q/8/8/PPP2PPP/RN4K1 b - -|c6g6 e5e7 f7e7 h5g6|1188|cmbcabascp|Sicilian_Defense_Old_Sicilian|game/Q4gtJHyz/black#34|2629
+WIRN8|2kr1b1r/1b1qn2p/p1n2p2/1N1p2p1/Pp1P4/1P3NB1/1P3PPP/2RQR1K1 b - -|e7f5 b5a7|1114|bibjabcoas|Sicilian_Defense_Old_Sicilian|game/QfTnHwvG/black#36|1727
+Qsmgl|rnb3k1/1p3p1p/pq6/3R1rp1/5B2/1B3Q2/PPP3PP/5K1R b - -|f5f4 d5g5 g8f8 f3f4|1160|cnbearabcp|Sicilian_Defense_Najdorf_Variation|game/drAr7lwV/black#38|19595
+ltbub|r1b2rk1/1p1pqpp1/2n2n1p/p3p3/1b2P3/1NN1BP2/PPPQ2PP/2KR1B1R w - -|e3c5 b4c5 b3c5 e7c5|1187|cmaacp|Sicilian_Defense_Lowenthal_Variation|game/uSUi2Tzi#21|5385
+f7y6S|r2q1rk1/1b1p1pp1/p3pn1p/1p6/3PP2B/PB3Q2/2P2PPP/R4RK1 b - -|b7e4 h4f6 e4f3 f6d8 f8d8 g2f3|1156|cmcqab|Sicilian_Defense_Four_Knights_Variation|game/kMJDyhha/black#28|15423
+c7pnT|r1bq1rk1/pp3ppp/3p1b2/1BpN4/3pP3/3P3P/PPP2PP1/R2QK2R w KQ -|a2a3 d8a5 d1d2 a5b5 d5f6 g7f6|1182|cmapcqab|Sicilian_Defense_Nyezhmetdinov-Rossolimo_Attack|game/YOfuydkY#21|1543
+QbM4Z|r1b3k1/1p1p1p1p/p5p1/8/4n2P/qP6/P1PQ1PP1/1K1R1B1R w - -|d2c1 e4c3 b1a1 a3a2|1170|apbibkabcp|Sicilian_Defense_Taimanov_Variation|game/fDz6qZgz#33|2621
+Oy3R1|r4knr/1p1Q1ppp/pq2p3/3pP3/8/3B4/PP3PPP/2R1R1K1 b - -|a8d8 c1c8 d8c8 d7c8|1141|cncsabascp|Sicilian_Defense_OKelly_Variation|game/6I5TnDmv/black#34|2105
+6KPFm|rnbq3r/pp3Qpp/3kpb2/3pN3/3P4/2N5/PP3PPP/R3KB1R b KQ -|d8e7 c3b5|1101|bibjcoaa|Sicilian_Defense_Delayed_Alapin_Variation|game/nWryyOP5/black#24|1398
+w8GUS|2k2b1r/pp3ppp/1n2p3/1N2B3/8/1P6/P1P2PPP/2KR4 b - -|a7a6 b5a7|1188|accsbibjco|Sicilian_Defense_Modern_Variations|game/ZsKEIbTN/black#34|3342
+lXS9B|r4knr/pR3ppp/4p3/3pq3/1Q1n4/8/P2NBPPP/4K2R b K -|g8e7 b4e7 f8g8 e7f7|1150|bibkabcp|Sicilian_Defense_Alapin_Variation|game/4cgWoeix/black#32|2972
+ktVFK|r1b1r1k1/pp3pp1/4pb1p/2PP4/8/2N2QBP/Pq3PP1/R3R1K1 w - -|a1b1 b2c3 f3c3 f6c3|1146|cmabcp|Sicilian_Defense_Staunton-Cochrane_Variation|game/wjnRvd24#37|2639
+H8svy|r4rk1/p2qppb1/1p1p2pp/2p2b2/2P2PP1/P1P1BQ1P/1P1N4/4RRK1 b - -|f5e6 f4f5 g6f5 g4f5 e6f5 f3f5 d7f5 f1f5|1155|cmabcr|Sicilian_Defense_Modern_Variations|game/oYPFOEEy/black#38|6782
+duRFa|2rr2k1/2q1bppp/p1bppn2/8/1p2P3/1P2QN1P/PBP1NPP1/3RR1K1 b - -|c6e4 b2f6 e7f6 e3e4|1161|cmalbeabcp|Sicilian_Defense_Snyder_Variation|game/P4gf3PEf/black#34|2054
+hK17B|2kr1r2/pp1nQ1pp/1q6/4p1N1/4P1n1/2P5/PP4PP/RNB2R1K w - -|h2h3 f8f1|1191|aqarbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Declined|game/KWFXrKhC#31|10077
+GZ7nW|r3kbnr/ppNb2pp/4pp2/4N3/Q2Pq3/2P5/4BPPP/n1B2K1R b kq -|e8d8 a4d7|1173|bibjabco|Sicilian_Defense_Wing_Gambit|game/rPIbKFu0/black#30|8676
+B19Iq|r1b2qkr/p2pbNp1/1p2p1Q1/2p1P2p/3n4/8/PPPP2PP/RNB2RK1 w - -|f7h8 d4e2 g1h1 f8f1|1129|bcarbibkaacp|Sicilian_Defense_McDonnell_Attack|game/gPXtGls4#27|12124
+ZtJR3|r3kbnr/pp1bpppp/2n5/1B6/3p4/2P2N2/PP2KPPP/RNB4R w kq -|f3d4 c6d4 c3d4 d7b5|1131|cmamaacp|Sicilian_Defense_Old_Sicilian|game/0Gc3Vsxj#17|4033
+xcmkP|2k4r/pp3pp1/2nbq3/2p3Np/Q5b1/4B3/PP2BPPP/3R2K1 b - -|g4e2 g5e6 e2d1 a4d1|1168|cncsabcp|Sicilian_Defense_Old_Sicilian|game/zaYgZPGv/black#36|1455
+iD41O|r1bqk2r/1p1n1pp1/p3p2b/2ppP2p/7P/2PP2B1/PP2QPP1/RN2K1NR w KQkq -|e2h5 h6d2 b1d2 h8h5|1171|cnamaacp|Sicilian_Defense_Bowdler_Attack|game/J7T9zmtc#27|11292
+6WP09|r2qk1nr/1p2bp1p/p2p2p1/2pP1P2/3nN3/3P2Q1/PP1B2PP/4R1K1 b kq -|g8f6 e4f6 e8f8 d2h6|1131|bibkabascp|Sicilian_Defense_Canal_Attack|game/S1ehwUGV/black#38|18430
+yHFfD|3q1rk1/p3ppbp/3p2p1/6B1/4nP2/2N5/PrP1R1PP/1R1Q2K1 w - -|c3e4 d8b6 g1f1 b2b1 d1b1 b6b1|1182|cncqabas|Sicilian_Defense_Dragon_Variation|game/nQkHKnAo#33|2014
+3F2Cx|r1bqkb1r/pp3ppp/5n2/2p1p3/2B1P3/2N5/PPPP2PP/R1BQK2R w KQkq -|e1g1 d8d4 g1h1 d4c4|1150|cmapaacp|Sicilian_Defense_McDonnell_Attack|game/WuFZjVGt#15|16452
+3widb|r1b3k1/p4ppp/2p5/3p4/N2Q4/4qN2/PPP2nPP/R5K1 b - -|f2g4 d4e3 g4e3 a1e1 c8f5 e1e3|1135|cncqab|Sicilian_Defense_Bowdler_Attack|game/e92Ddp6F/black#36|13468
+hLzqh|r1bq1r1k/1p1p3p/pnnPppB1/6N1/8/5Q2/PP3PPP/R1B1R1K1 b - -|h7g6 f3h3 h8g7 h3h7|1116|bibkaacp|Sicilian_Defense_Alapin_Variation|game/TbEdtcfo/black#34|1038
+Aer2q|r1b1kb1r/p3pppp/1p6/2pq4/8/N1Pn1P2/PP4PP/R1BQ1KNR b kq -|c8a6 d1a4 d5d7 a4a6|1105|cmapaacp|Sicilian_Defense_Bowdler_Attack|game/YFs7Z1if/black#20|4727
+XRK6c|r3k2r/3bqppp/pnn1p3/1p1pP3/1P1P4/2PB1N2/5PPP/RN1Q1RK1 w kq -|d3b5 a6b5 a1a8 b6a8|1192|cmaqabcp|Sicilian_Defense_Wing_Gambit|game/flQ3WWpI#27|1781
+M42RY|r4rk1/pp2bppp/4pn2/5b2/3B4/1PP2B2/P4PPP/RN3RK1 b - -|f5e4 d4f6 g7f6 f3e4|1133|cmalabcp|Sicilian_Defense_Alapin_Variation|game/vbmSFz70/black#26|2886
+LpFlh|1rb1k2r/p1q1pp2/2pp2p1/7p/2BbPPn1/5R1P/PPP1Q1P1/R1BN3K w k -|h3g4 h5g4 f3h3 g4h3|1116|cmambaarabcp|Sicilian_Defense_Classical_Variation|game/osIkGRNB#29|2803
+4TWHT|r1bk1b1r/pp2pppp/2P5/1B6/5B2/2P2p2/P4PPP/R2K3R b - -|a7a6 c6c7|1144|ajcsbibjabco|Sicilian_Defense_Alapin_Variation|game/pU6e42Ht/black#26|1609
+JRFmz|r2k2nr/pp1n1ppp/6q1/1N1p4/5B2/5N2/PP4PP/R3R2K b - -|a7a6 f4c7 d8c8 e1e8|1175|bibkabcp|Sicilian_Defense_McDonnell_Attack|game/qdRktilZ/black#34|1417
+5aD0k|rn1qkbnr/pp1b3p/4pp2/3pP1P1/8/p7/2P4P/RNBQKBNR b KQkq -|f6e5 d1h5 e8e7 c1a3|1154|bdbibkaacp|Sicilian_Defense_Wing_Gambit|game/zPMreNmW/black#22|2281
+HdKVw|rn2kb1r/1b3ppp/p3pn2/1p2q3/3N1B2/2NB4/PPP3PP/R2Q1R1K b kq -|e5d4 d3b5 d4d7 b5d7|1130|cmabcp|Sicilian_Defense_Kan_Variation|game/vjDCwhIk/black#24|2514
+p4rnr|r2qk2r/1b1nbNpp/p2ppn2/1pp5/4P3/P2P3Q/BPP2PPP/RNB1K2R b KQkq -|e8f7 h3e6 f7f8 e6f7|1132|bibkabcp|Sicilian_Defense_Bowdler_Attack|game/3i4kpAgv/black#20|12892
+coZHB|2kr3r/1p2bppp/p2p2q1/2p1p3/2P1P1b1/2NPRN2/PP3PK1/R1BQ4 w - -|c3d5 g4f3 g2f3 g6h5 f3g2 h5d1|1141|axcnbaancqabav|Sicilian_Defense_Old_Sicilian|game/8YtrYC6n#33|1018
+FcNA2|2rqkb1r/pp1b1ppp/4pn2/3p4/3QPP2/1BN5/PPP3PP/R1B2RK1 w k -|e4d5 f8c5 d4c5 c8c5|1169|cncsaaascp|Sicilian_Defense_Bowdler_Attack|game/ChiyOH1B#21|9543
+CHoWm|r1bqkb1r/pp2np1p/2np2p1/1BpNp3/4P1P1/1P6/PBPP1P1P/R2QK1NR b KQkq -|a7a6 d5f6|1142|bibjabco|Sicilian_Defense_Snyder_Variation|game/eSszeuvl/black#14|1210
+Sui4J|r1bqkb1r/pp2pppp/2n5/3BN3/3Qn3/8/PPP2PPP/RNB1K2R b KQkq -|c6d4 d5f7|1144|akbibjcoaa|Sicilian_Defense_Bowdler_Attack|game/l7ayBSou/black#14|1747
+idDId|r1b2rk1/3p1ppp/pq2p1n1/1pb1P3/5B2/2N2QP1/PPPR1P1P/2K2B1R w - -|f3a8 c8b7 a8b7 b6b7|1185|cmapabcpaw|Sicilian_Defense_French_Variation|game/Q10Hd8On#31|17963
+jPUz0|r1b1k2r/pp3pp1/2p5/2p5/4P1qp/1P1P4/P1PNNPpb/R2QR1K1 w kq -|g1h2 g4h3 h2g1 h3h1|1110|bibkabcp|Sicilian_Defense_Snyder_Variation|game/FD3NXFgV#33|1081
+6P5RL|r3kb1r/1b1p1ppp/p2Pp3/1p2P3/5PPn/PqN5/1P2QB1P/2R1KB1R w Kkq -|h1g1 h4f3 e2f3 b7f3|1177|cmapabcp|Sicilian_Defense_Alapin_Variation|game/2Pi3Dxqb#35|1159
+q8sp4|r2qk2r/4n1bp/p1n1Q1p1/2p5/1p6/2NP1N2/PPPB1PPP/R3K2R w KQkq -|c3d5 d8d5 e6d5 e7d5|1106|cmabcp|Sicilian_Defense_Closed|game/F6FuDRDz#25|3396
+9Li5i|r1n2rk1/pb2qpp1/2pp3p/4PQ2/4N3/3B4/PPP3PP/R4RK1 b - -|e7e5 e4f6 g7f6 f5h7|1138|arbibkabaucp|Sicilian_Defense_Old_Sicilian|game/VwZhzzGz/black#36|2390
+TYyjo|r2qk2r/p2p1pb1/1p2p1pp/2p1B3/2P1b3/2P3Q1/PP2NPPP/R3K2R b KQkq -|e8g8 e5g7 g8g7 g3e5 d8f6 e5e4|1127|cmaxapcqab|Sicilian_Defense_Bowdler_Attack|game/h8XAgah8/black#28|2931
+fMtxo|3q1rk1/p4Rpp/3p4/2pB4/4P3/3P3P/P1r1n1P1/R4QK1 w - -|g1h1 e2g3 h1g1 g3f1 f7d7 g8h8 d7d8 f8d8|1182|cmapabcr|Sicilian_Defense_Bowdler_Attack|game/Ku7uGBUo#37|9567
+Kl4Gu|2rqk2r/1p1bnpbp/p3p1p1/2B5/4PP2/2PB1N2/PP4PP/R2Q1RK1 w k -|c5d6 d8b6 f1f2 b6d6|1126|cmapabcp|Sicilian_Defense_McDonnell_Attack|game/53uFAk3p#29|2103
+601LS|r3kb1r/4p1p1/p1p1q1p1/2p5/4pBn1/2P4P/PPQN1PK1/R3R3 w kq -|h3g4 e6g4 f4g3 g4h3 g2g1 h3h1|1129|apcqbiblab|Sicilian_Defense_Nyezhmetdinov-Rossolimo_Attack|game/JkdRc5OJ#35|1398
+yfvM2|2rr1k2/ppqp1pp1/4pn1p/2b5/4PPn1/2N3Q1/PPP1R1PP/R1B2B1K b - -|g4f2 e2f2 c5f2 g3f2|1168|cmcsabcp|Sicilian_Defense_Four_Knights_Variation|game/J3Vf0ZS4/black#34|1413
+BlIfe|rnbq1r2/1p2n1bk/p2p1N2/2p1p2p/2B1P1NP/3P1PpR/PPPQ2P1/R3K3 b Q -|g7f6 d2h6|1136|bibjabco|Sicilian_Defense_OKelly_Variation|game/d0PoaUKd/black#34|2026
+3xy1C|r4rk1/1p2b1pp/p2pp3/6B1/4n3/P1NQ4/1qP3PP/RR5K w - -|b1b2 e4f2 h1g1 f2d3 g5e7 d3b2|1184|cnapcqab|Sicilian_Defense_Najdorf_Variation|game/kagByC3n#35|1018
+pi6c4|r3k1nr/1p1b1ppp/4p3/p7/1b2P3/1Q1B4/P2N1PPP/qNB1K2R b Kkq -|g8e7 c1b2 a1b2 b3b2|1137|cmabcpaw|Sicilian_Defense_Portsmouth_Gambit|game/vVQt7MMM/black#24|2112
+MM0EW|r1bqk2r/p2p1pp1/2p4p/4p3/2B1n3/2B5/PPP2PPP/R2QK2R w KQkq -|c3e5 d8a5 c2c3 a5e5|1167|cmapabcp|Sicilian_Defense_Lowenthal_Variation|game/5FuepUna#21|13072
+toamG|r1bqk2r/pp1p1ppp/7n/1P2P3/2B5/2P1KN2/6PP/RN1Q3R w kq -|d1d6 h6f5 e3d3 f5d6|1155|cmapabcp|Sicilian_Defense_Mengarini_Variation|game/b4C9I6Rv#27|1438
+sJd9T|rnbqkbnr/1p3ppp/p3p3/4P3/3p4/5N2/PP1PBPPP/RNBQK2R w KQkq -|e1g1 d4d3 e2d3 d8d3|1132|cmaacpaw|Sicilian_Defense_Delayed_Alapin_Variation|game/s9iOLDMG#13|3331
+WRqR4|2r1kb1r/pR3ppp/2npp3/1B6/3P1Qb1/2q2N2/P4PPP/5K1R b k -|g4f3 f4f7 e8d8 b7d7|1195|akbibkabascp|Sicilian_Defense_Alapin_Variation|game/OgyN1O2w/black#34|4617
+2L0b2|r1b1k2r/1p1n1ppp/p1qbp3/4P3/5B2/3Q4/PPP3PP/3RKB1R w Kkq -|d3d6 c6e4 f1e2 e4f4|1156|ab|Sicilian_Defense_Najdorf_Variation|game/fMdEJMmk#29|1685
+Z7hQz|1rb1k2r/p2pnpbp/2p1p1p1/q1p5/4PP2/2NPBN2/PPPQ2PP/R3K2R w KQk -|a1b1 g7c3 d2c3 a5c3 b2c3 b8b1|1114|cnaocqabas|Sicilian_Defense_Grand_Prix_Attack|game/8wSTBg4G#19|2367
+9eyWv|q3k2r/3n1ppp/4p3/2b5/2P5/8/1B3PPP/1N1Q1RK1 w k -|b2g7 h8g8 g2g3 g8g7|1139|cmabcp|Sicilian_Defense_Bowdler_Attack|game/91hmRrBg#37|2579
+dn5bs|2kr3r/1p1qppb1/p1np1np1/2pN4/4P1p1/3P4/PPP1BPPP/R1BQ1RK1 b - -|c6d4 d5b6 c8c7 b6d7 d4e2 d1e2|1178|cmapcqab|Sicilian_Defense_Other_variations|game/gk9uRIhe/black#30|1184
+MnHen|r2q1rk1/1p1n1pbp/pn1p2p1/B2Pp3/P1N1P3/3B1Q2/1P3PPP/R4RK1 w - -|f3e3 b6c4 a5d8 c4e3|1171|cnabcp|Sicilian_Defense_Old_Sicilian|game/N9XsFRaT#35|1986
+Orocu|2kr1b1r/pp3p1p/3p1Q2/3N4/4q3/8/PPP2PPP/2KR3R w - -|f6h8 f8h6 c1b1 d8h8|1141|cmamabcp|Sicilian_Defense_Nimzowitsch_Variation|game/Sn4eWJjH#31|6487
+wHDxv|rnb1kb1r/pp2pp1p/5np1/q3N3/2BQ4/2N5/PPP2PPP/R1B1K2R b KQkq -|b8c6 c4f7|1171|akbibjcoaa|Sicilian_Defense_Modern_Variations|game/xQWBB5Cq/black#16|1370
+oFnZP|2rq1rk1/1p1bbppp/p3pn2/4P3/P2Q4/2N3P1/1PP3BP/R1B2RK1 w - -|e5f6 e7c5 d4c5 c8c5|1178|cmaaascp|Sicilian_Defense_Kan_Variation|game/MdL9mQvt#27|6589
+SVtvh|r1b2k2/pp2p1bp/2n1P1p1/2p3N1/3q2n1/2N5/PPPP2PP/R1B2Q1K b - -|f8g8 f1f7 g8h8 f7e8 g7f8 e8f8|1161|arcqbiblab|Sicilian_Defense_Grand_Prix_Attack|game/4YAO3cxP/black#28|9004
+ipZye|rn2k1nr/pbQp3p/4pqp1/1p6/3P4/P3p1P1/1P1B1PBP/R3K1NR w KQkq -|g2b7 f6f2 e1d1 f2d2|1137|akbibkabcp|Sicilian_Defense_Lasker-Dunne_Attack|game/0XYFpxhr#25|1271
+etsGU|r3k2r/p2p1ppp/b1p5/4P1q1/4n3/2P5/PP4PP/RN1Q1BKR w kq -|f1a6 g5e3 g1f1 e3f2|1158|arbibkabcp|Sicilian_Defense_Alapin_Variation|game/wZD7BmLJ#27|2928
+LNDFc|2r2k1r/1pq3pp/4p3/3pNp1Q/3P2P1/8/5P1P/5RK1 b - -|c7e7 e5g6 h7g6 h5h8 f8f7 h8c8|1127|cnaccqav|Sicilian_Defense_Old_Sicilian|game/VVWP6lcg/black#38|3712
+h8F1Y|r2qkbr1/1b4p1/p3p1Q1/1ppn3p/8/P2P4/1PP2PPP/RNB2RK1 b q -|e8e7 c1g5 d5f6 g5f6 g7f6 g6g8|1144|cmcqaa|Sicilian_Defense_Other_variations|game/s6BWSuSl/black#30|3759
+MdQr5|2rqk2r/pp2bppp/2np4/3Bp1P1/8/5N1P/PPPQ1P2/2KR3R b k -|d8a5 d5c6 c8c6 d2a5|1116|cnabcp|Sicilian_Defense_Modern_Variations|game/Wo3b73gC/black#32|1212
+QOy7m|r1b2r1k/pp3Pbp/1qn1p3/4P1N1/1Pp2Pn1/P1Pp4/2BPQ1P1/RNB1K2R b KQ -|d3e2 h1h7|1169|arbibjabcocc|Sicilian_Defense_Mengarini_Variation|game/SCPLOASj/black#30|1256
+zlkZC|r3kb1r/pp3ppp/1qn1p3/1B1nP3/8/1Q3b1P/PP1N1PP1/R1B1K2R w KQkq -|d2f3 f8b4 b3b4 d5b4|1136|cnaacp|Sicilian_Defense_Old_Sicilian|game/pHhN9w5q#23|1273
+Qgpia|2r1kb1r/1b1p1pp1/p1q1p3/1p2P2p/5P2/P1NBQ3/1PP3PP/R4RK1 w k -|d3e4 f8c5 e3c5 c6c5|1198|cnabascp|Sicilian_Defense_French_Variation|game/KewWL5mG#33|4687
+EvJRy|r1b1k1nr/pp1p1ppp/1b2p3/4P3/3n1q2/3B1N2/PBP2PPP/RN1QK2R w KQkq -|f3d4 b6d4 b2d4 f4d4|1157|cmaacp|Sicilian_Defense_Wing_Gambit|game/Ej0EK1T9#17|4471
+uEKN4|r1bqk2r/pp2bppp/3ppn2/8/2BQP3/2N5/PPP2PPP/R1B2RK1 w kq -|c1f4 e6e5 f4e5 d6e5|1118|cmapabcp|Sicilian_Defense_Closed|game/R2DU3HyB#17|1686
+yp7x1|r1bqr1k1/p3bp2/1pn1pn1Q/6N1/3P4/2NB4/PP3PPP/R4RK1 b - -|e7f8 d3h7 f6h7 h6h7|1141|arcsbibkabcp|Sicilian_Defense_Alapin_Variation|game/FXK2IfQB/black#32|2654
+F74PX|5rk1/p4ppp/1p3n2/6q1/3r4/Q4B2/PP3PPP/2R1R1K1 b - -|d4f4 a3f8 g8f8 c1c8 f6e8 e1e8|1104|axarcqbiblabau|Sicilian_Defense_Marshall_Gambit|game/4nR3iTEF/black#38|3788
+381NO|r2qk2r/pp2bppp/3p1nb1/4p1B1/2BpP1P1/P1NP3P/1PPQ1P2/R3K2R w KQkq -|c3d5 f6d5 c4b5 e8f8|1144|cnabcp|Sicilian_Defense_Modern_Variations|game/RZd4GT4D#23|1642
+nhan8|r2q1rk1/4ppbp/p1bp2pB/1p6/4N3/P7/1PPQBPPP/3R1RK1 b - -|c6e4 h6g7 g8g7 d2d4 g7g8 d4e4|1122|axcnapcqab|Sicilian_Defense_Accelerated_Dragon|game/B9gmrigd/black#28|2332
+Y3Z6t|r1bqk1nr/p4ppp/2ppp3/2b1P3/8/2N2Q2/PPP2PPP/R1B1KB1R b KQkq -|d6e5 f3c6 c8d7 c6c5|1130|cnapaacp|Sicilian_Defense_Taimanov_Variation|game/oQhzS7pH/black#16|8902
+YB88O|2r2rk1/1p1bppbp/3p2pB/3Pn3/3N2PP/pPq2P2/P1PQB3/2KR3R w - -|h6g7 c3a1|1106|bibjabco|Sicilian_Defense_Dragon_Variation|game/plztcFmV#37|1720
+BREXn|r1b1k2r/1pq2ppp/p1nbpn2/2p1N3/B1PP1B2/8/PP3PPP/RN1Q1RK1 w kq -|d4c5 d6e5 f4e5 c7e5|1161|cmaacp|Sicilian_Defense_Old_Sicilian|game/eZEz5SdF#23|1864
+HnbkC|r1bq2r1/4bkpQ/p1p1p3/2npPp2/5P2/2N3R1/PPPB2PP/R6K b - -|d8f8 h7g6|1197|csbibjabco|Sicilian_Defense_Taimanov_Variation|game/89FXEkXn/black#36|7957
+hbThq|r2q1rk1/p3np1p/4pQp1/1b1p4/8/2B5/PPP2PPP/1R2R1K1 b - -|e7f5 f6h8|1169|bibjabco|Sicilian_Defense_Taimanov_Variation|game/XbiuHmTf/black#30|1135
+s62iI|1r4k1/3bppbp/3p2p1/8/2q1P3/2N1QP2/PPP3PP/1R3RK1 w - -|e3a7 g7d4 a7d4 c4d4|1139|cnapabcp|Sicilian_Defense_Accelerated_Dragon|game/gkwGhudv#33|2282
+0i8TG|r1bq1rk1/1p2bpp1/p2p3p/4p3/PpB1P3/3PPN1P/1PPQ2P1/R4RK1 w - -|d2b4 d6d5 b4c3 d5c4|1155|cmabcp|Sicilian_Defense_Old_Sicilian|game/sTCAfoak#27|1114
+ayCpB|r1bRn1kr/pp3ppp/8/1q1Qp3/8/B1P5/P4PPP/5RK1 b - -|b5d5 d8e8|1107|bqaqbibjabco|Sicilian_Defense_Old_Sicilian|game/LVdH7RjW/black#34|1562
+ipRfW|r1bq1rk1/pp3pbp/2n1p1p1/3pP3/5P2/1N1B4/PPPP2PP/R1BQ1RK1 w - -|d3b5 d8b6 d2d4 b6b5|1180|cmapaacp|Sicilian_Defense_McDonnell_Attack|game/zbWo3B8w#25|1735
+nXyPN|r4rk1/pp2qppp/6b1/2p5/3n2P1/3P3P/PPP2PB1/R1BQ1RK1 w - -|c1f4 d4e2 g1h2 e2f4|1152|cmapcsabcp|Sicilian_Defense_Closed|game/sDqhBPrq#29|5571
+S033M|r1b1kb1Q/pp1n1p1p/4p1p1/3p4/3N4/8/PqPB1PPP/RN2K2R w KQq -|d2c3 b2c1 e1e2 c1h1|1189|cmaacpav|Sicilian_Defense_Modern_Variations|game/yUex2UeX#25|1167
+hNqE0|r1bQk2r/2q1ppb1/p1N2np1/1p2n2p/8/2N1B3/PPP1B1PP/2KR3R b kq -|c7d8 d1d8|1106|bibjabco|Sicilian_Defense_Dragon_Variation|game/kpS8KCVw/black#28|1014
+kvIVW|r3r1k1/1p3ppp/p4q2/3p4/PbpP2b1/2N1R3/1PPQ1PPP/R4BK1 b - -|f6h6 e3e8 a8e8 d2h6 g7h6 c3d5|1123|cnamarcqab|Sicilian_Defense_Old_Sicilian|game/gOZVyx1a/black#34|1788
+4z85z|2r4r/1p1kn1pp/p4pq1/1B1P1b2/5B2/2N1Q3/PPn2PPP/3KR3 b - -|a6b5 e3e7|1190|bibjabco|Sicilian_Defense_Lowenthal_Variation|game/s2TtnIRs/black#38|1202
+F4qre|1n2k1nr/3p2pp/4N3/1Bq5/4b3/2p5/5PPP/2BQK2R b Kk -|c5b5 e6c7 e8d8 c7b5|1108|cnapabcp|Sicilian_Defense_Alapin_Variation|game/tpeW0Gg5/black#34|3193
+1UTOg|r1bq1rk1/1p1p2bp/p4pn1/8/8/6B1/PPP1N1PP/R2Q1RK1 b - -|b7b5 d1d5 g8h8 d5a8 d8b6 g3f2|1158|cmapcqaa|Sicilian_Defense_Taimanov_Variation|game/zfyRDnOo/black#30|1768
+3sn9O|rnq3r1/1b2b1kp/pp1p1n1N/8/4P3/2N3Q1/PPP2PPP/R1B1R1K1 b - -|g7h8 h6f7|1143|bucsbibjabco|Sicilian_Defense_Najdorf_Variation|game/GgrM0ASF/black#30|5176
+7mKAS|rbbRk2r/ppP2ppp/5n2/1N2p3/2B5/2P1B3/4KP1P/8 b kq -|e8e7 e3c5|1191|bibjabcbco|Sicilian_Defense_Mengarini_Variation|game/tvdjgpNq/black#34|7928
+YaKVq|2r1k2r/2qbbppp/p7/1p1Qp1B1/3R1PP1/2P5/PP4BP/2K4R w k -|d5e5 c7e5 f4e5 e7g5|1171|cmalabcp|Sicilian_Defense_Najdorf_Variation|game/AR4Kkv2x#33|4414
+IXffX|rn1qk2r/1b1p2pp/p2bpB2/1pp1N3/8/3B4/PPP2PPP/RN1QK2R b KQkq -|g7f6 d1h5 e8e7 h5f7|1136|bibkaacp|Sicilian_Defense_Drazic_Variation|game/FNFQGi8W/black#20|3984
+slBGf|r3k2r/1b4pp/p1p1p3/1p2Np2/8/2P1P3/PP1R2PP/R5K1 b kq -|a8d8 d2d8 e8d8 e5f7 d8e7 f7h8|1118|axcnacaoapcq|Sicilian_Defense_Nyezhmetdinov-Rossolimo_Attack|game/LU0fSuat/black#30|3659
+J1D07|r2q3k/1b2b1pp/p1npBP2/1p2pr1Q/7P/PNN1B3/1PP2P2/R3K1R1 b Q -|f5h5 f6g7|1138|ajarbibjabco|Sicilian_Defense_Najdorf_Variation|game/g4chwOeB/black#36|1098
+sbXSe|r4nkr/3qb2p/pp1pNn2/2p2P2/P7/2NP1bQ1/1PP3PP/R1B3K1 b - -|g8f7 g3g7 f7e8 g7h8|1135|cnapabcp|Sicilian_Defense_Closed|game/5CbHOJFU/black#36|12591
+Z9QAC|r1b2rk1/pp3ppp/3Q4/6q1/P1B1Pp2/8/1PP3PP/3R1RK1 w - -|d6f4 g5c5 f1f2 c5c4|1115|cmapabcp|Sicilian_Defense_Sozin_Attack|game/LmjGc57E#35|7553
+O8XQA|r4rk1/1b1n1ppp/p3p3/N1p3q1/8/P2Pn3/BP2NPPP/2RQ1RK1 w - -|f2e3 g5g2|1145|arbibjabco|Sicilian_Defense_Mengarini_Variation|game/ARGbORiF#33|4395
+m520i|r1b2rk1/1p1pppbp/pq4p1/1B5n/3N4/2N1B2P/PPP2QP1/R3K2R w KQ -|d4b3 g7c3 b2c3 b6b5|1150|cmabcp|Sicilian_Defense_Accelerated_Dragon|game/Q3ZMbpRE#27|1900
+UOxMA|r1bq1rk1/pp2ppbp/2np1np1/2pN4/2B1P3/3P1Q2/PPP1NPPP/R1B1K2R b KQ -|c8g4 d5f6 e7f6 f3g4|1191|cnaraacp|Sicilian_Defense_Other_variations|game/PTdAumn4/black#16|1782
+zxb1M|rnb1k2r/1pq2ppp/p2ppn2/8/1b2PB2/1NNQ2P1/PPP2P1P/R3KB1R b KQkq -|f6e4 d3e4 b4c3 b2c3|1172|cmaqaacp|Sicilian_Defense_Kan_Variation|game/P1polcIj/black#18|1026
+OA1aV|r3k2r/pp3p1p/3p1qpn/2p5/2BbP3/3P1PBb/PPP1N2R/R2Q3K w kq -|h2h3 f6f3 h1h2 h6g4|1107|arbibkabcp|Sicilian_Defense_Closed|game/mEz0iSAX#31|4033
+x0ahZ|r1b1k2r/1p1p1p2/p2Qpq2/6p1/4PN2/1BN2P1p/PPP2P1B/R5RK w kq -|f4e2 f6f3 g1g2 f3g2|1133|arbibkabcp|Sicilian_Defense_OKelly_Variation|game/I7dzFPcu#37|1201
+Icj9z|r1b1k2r/pp2ppbp/1n1q2p1/8/3nN3/1B3N2/PP3PPP/R1BQ1RK1 b kq -|d4f3 d1f3 e8g8 e4d6|1199|cnaacp|Sicilian_Defense_Old_Sicilian|game/rje3pUMx/black#24|4089
+MJkEA|r4rk1/pp4pp/3p4/2pNp3/2PnN2q/3P4/PP3P1P/R2Q1R1K w - -|e4g3 d4f3 d1f3 f8f3|1155|cnabcp|Sicilian_Defense_Staunton-Cochrane_Variation|game/bDoFQmcU#35|1465
+OsM6I|r2q1rk1/1b2bppp/p1np4/1p1Bp3/P3P3/2P2N1P/1P1B1PP1/R2Q1RK1 w - -|f3h4 e7h4 a4b5 a6b5|1135|cmaqaacp|Sicilian_Defense_Modern_Variations|game/LMS2J4jZ#33|1618
+Nxw9h|r3k2r/1b1pbp1p/p3p2Q/1p2q3/4N3/3B4/PP3PPP/2R1R1K1 b kq -|e7d6 e4f6 e8e7 e1e5|1178|cnamcsabcp|Sicilian_Defense_OKelly_Variation|game/VIxRqoyG/black#30|1665
+04MdN|r1b1r1k1/pp2qp1p/2n1p1pQ/3p3N/3P4/2PB4/P4PPP/R4RK1 b - -|e7f8 h5f6 g8h8 h6h7|1160|apbibkabcp|Sicilian_Defense_Morphy_Gambit|game/0p6uARIs/black#34|5583
+PQNP8|r3k2r/1b1pppb1/p4npp/q7/1n1NP1P1/2N1BP2/1PPQB2P/2KR3R w kq -|h2h4 a5a1 c3b1 b4a2|1172|bibkabatcpcg|Sicilian_Defense_Accelerated_Dragon|game/MGln8qMK#27|1145
+VAHKG|r1b2rk1/p4p1p/1p1B2p1/q1b5/1n1p4/6Q1/PPP2PPP/1NKR1BNR w - -|d6f8 b4a2|1116|bibjabcoat|Sicilian_Defense_Marshall_Gambit|game/V4onDJCE#27|4010
+ZsHUE|r3r1k1/pp3pbp/2n1p1p1/qB1pP3/3P4/B1P2Q1P/P4PP1/1R2R1K1 w - -|b1b3 c6d4 c3d4 a5e1|1174|cmarcsabcp|Sicilian_Defense_Nyezhmetdinov-Rossolimo_Attack|game/ttHfnstI#31|4360
+DsELJ|r3kb1r/1pq1pppp/p2p4/4nb2/P2N2P1/2P4P/B1P5/R1BQK2R w KQkq -|g4f5 c7c3 e1e2 c3a1|1117|cmapaacp|Sicilian_Defense_Nyezhmetdinov-Rossolimo_Attack|game/zhAGNrEm#29|12366
+iHZRu|r2qkbnr/pp3ppp/2bp4/4p3/1Q2P3/2N5/PPP2PPP/R1B1KB1R w KQkq -|f1c4 d6d5 b4b3 d5c4|1139|cmaacp|Sicilian_Defense_Open|game/ATFb4JM5#17|2171
+0pbLj|r5k1/p2p1ppp/bq2r3/4p2n/2p1P3/P1B2P2/1PP3PP/1R1QRB1K w - -|d1d5 h5g3 h2g3 e6h6|1125|bibkabaucp|Sicilian_Defense_Lasker-Pelikan_Variation|game/qTW4zi5F#35|2106
+nMNgZ|r4rk1/p4ppp/2b1p3/3qP3/1b3PQ1/3p2N1/PP4PP/R1B3RK b - -|b4c5 g3h5 g7g6 h5f6|1178|cncsabcp|Sicilian_Defense_Pin_Variation|game/C2dWwwIC/black#38|18386
+BLcB3|r1b2rk1/p3bppp/2p1p3/4p3/2B1N3/8/PPP2PPP/3R1RK1 b - -|c8b7 d1d7 f8e8 d7b7|1188|cnapabcp|Sicilian_Defense_Bowdler_Attack|game/UOpTvqGG/black#28|17067
+b2CSH|rnbqkb1r/pp3ppp/3pp3/2p5/4n3/2P2NP1/PP1P1PBP/RNBQ1RK1 b kq -|f8e7 d1a4 b8c6 a4e4|1140|cmapaacp|Sicilian_Defense_Modern_Variations|game/MMePc7gW/black#12|2284
+se2RM|2r2rk1/4ppbp/pp2bnp1/2p5/P2qNP2/3P1BN1/1PP3PP/R1QR3K b - -|e6g4 e4f6 d4f6 f3g4|1123|cmarabcp|Sicilian_Defense_McDonnell_Attack|game/QJANVjL9/black#34|2561
+xF15H|rnb1kb1r/1p3pp1/p2ppq1p/8/3NP3/2NB4/PPP2PPP/R2Q1RK1 b kq -|f6d4 d3b5 a6b5 d1d4|1145|cnamaacp|Sicilian_Defense_Najdorf_Variation|game/tDBjiAFg/black#18|2198
+Vwq5o|2rq1rk1/1p2b1pp/3ppn2/p7/P3PB2/2Pn2N1/1P1N2PP/R2Q1RK1 b - -|f6g4 d1g4 d3f4 f1f4 f8f4 g4f4|1199|cmaqcqab|Sicilian_Defense_Other_variations|game/njzLEMVc/black#38|6256
+4P3We|r1bqkbnr/pp1p1ppp/8/2p1pP2/3nP3/2N5/PPPP2PP/R1BQKBNR w KQkq -|c3d5 d8h4 g2g3 h4e4|1126|cnaacp|Sicilian_Defense_Grand_Prix_Attack|game/oTuHKP0U#9|1772
+L1HyW|r2qr1k1/pp3pbp/2n1bnp1/3p2B1/3P4/1BN2N2/PP3PPP/R2QR1K1 w - -|c3d5 e6d5 e1e8 d8e8 b3d5 f6d5|1175|cmcqab|Sicilian_Defense_Bowdler_Attack|game/be6yorwH#31|8107
+lHmWC|r1b1k1nr/pp1pppbp/1q4p1/1B6/4PP2/1Qp5/PP1P2PP/RNB2R1K b kq -|a7a6 b5d7 c8d7 b3b6|1113|cmamaacp|Sicilian_Defense_Nyezhmetdinov-Rossolimo_Attack|game/zlxTw7gQ/black#18|1909
+PYoEa|r1b4r/4kp2/2p1pn1p/p1b1B1p1/8/2N2N2/PPP2PPP/R4RK1 b - -|h8d8 e5f6 e7f6 c3e4|1167|cmaxabcp|Sicilian_Defense_Marshall_Gambit|game/FRNADLpD/black#30|3753
+vskHf|r4rk1/ppq1ppbp/2p1b1p1/6N1/4P3/2N4P/PPP3P1/1RQ1R2K b - -|g7h6 g5e6 h6c1 e6c7|1165|cmabcp|Sicilian_Defense_Open|game/qnvGIwPg/black#34|2497
+hgXnz|r1b1k2r/1p1qppb1/p1np2p1/8/2BNP3/2N1PQ2/PPP3P1/R3K1R1 b Qkq -|c6d4 f3f7 e8d8 f7g7|1130|akcnapabcp|Sicilian_Defense_Other_variations|game/vR0oboYS/black#26|1145
+BoCvh|r3k2r/1bqp1pp1/pb2p2p/1p1nP3/4B3/P1P2N1P/2PBQPP1/R4RK1 b kq -|d5c3 d2c3 b7e4 e2e4|1107|cmabcp|Sicilian_Defense_Morphy_Gambit|game/yAEuRgRN/black#34|1012
+g94pV|rnb1k1nr/pp2ppbp/3p2p1/2q5/4P3/2N2N2/PPPQ1PPP/R1B1KB1R w KQkq -|d2d5 g7c3 b2c3 c5c3|1150|cnaacp|Sicilian_Defense_Other_variations|game/3PoF2pTm#13|1925
+PzMWK|r1b1kb1Q/pp2B3/5np1/q2pp3/3n4/8/R1PN1PPP/4K1NR b Kq -|a5a2 h8f8 e8d7 f8d8 d7c6 d8d6|1144|cnaoapcqab|Sicilian_Defense_Wing_Gambit|game/sBopZMCx/black#26|7212
+H8kZR|r1bk1bnr/1p1pqpp1/p1Q4p/1N2p3/2B1P3/5N2/PP1B1PPP/R3K2R b KQ -|b7c6 d2a5 d8e8 b5c7|1159|cnabcp|Sicilian_Defense_Smith-Morra_Gambit|game/7o0HMy8q/black#20|2441
+NV52b|rnb2rk1/pp3pbp/3p2p1/3Np3/2B1P2q/PN6/1PP3PP/R1BQK2R w KQ -|g2g3 h4e4 e1f2 e4c4|1146|cmapabcp|Sicilian_Defense_Modern_Variations|game/vH2PIIwu#23|1415
+7vj6W|5rk1/pp1b1pp1/2n4p/3pr3/7N/bNqB1Q1P/P1P2PP1/1R3RK1 b - -|c6b4 d3h7 g8h7 f3c3|1135|cnamabcp|Sicilian_Defense_Marshall_Counterattack|game/n9bMvaAA/black#34|3037
+RlI4W|r2qkbnr/1p2ppp1/p2p3p/2p1N3/2BnPPb1/2NP4/PPP3PP/R1BQ1RK1 b kq -|g4d1 c4f7|1106|akbibjabco|Sicilian_Defense_Closed|game/tS5UqaoO/black#16|1238
+eQWme|r1bqr1k1/pp2bppp/5n2/4Q3/4P3/1BN5/PPP3PP/R1B2RK1 w - -|c3d5 e7c5 g1h1 e8e5|1155|cnamaacp|Sicilian_Defense_Sozin_Attack|game/pj4Ut39K#25|20267
+T3mAa|r1b2Bk1/p4p1p/2p3p1/4p3/2B1P1P1/2N1b3/PPP2qP1/R2Q2K1 w - -|g1h1 f2h4|1184|bibjabco|Sicilian_Defense_Dragon_Variation|game/XVtFaKQJ#35|1731
+Ejxxs|r2qkb2/pp1bn1p1/3pnpPr/2p1pN1p/4P2P/P1P5/1P1PNP2/R1BQKBR1 b Qq -|h6g6 f5d6|1165|bibjcoaa|Sicilian_Defense_Closed|game/w3OSDCyR/black#28|1146
+VVD0n|r2qk2r/1b1nppbp/p2p2p1/1p1N4/3Nn3/1B2BQ2/PPP2PPP/R4RK1 b kq -|e4f6 d5f6 d7f6 f3b7|1141|cnamabcp|Sicilian_Defense_Dragon_Variation|game/rH39miVk/black#24|6544
+0jswR|r1bqk2r/pp2bppp/2n2n2/2p1p3/2B1P3/2N3N1/PPPP2PP/R1BQK2R w KQkq -|e1g1 d8d4 g1h1 d4c4|1158|cnapaacp|Sicilian_Defense_Closed|game/x4aZNZry#15|14371
+ks7V0|2kr3r/pp4pp/5n2/1b6/8/1QN1qB2/PP4PP/R4R1K b - -|b5f1 b3b7|1166|bibjabcoat|Sicilian_Defense_Alapin_Variation|game/bCq34ZXm/black#36|1687
+Sc6kS|r1b2rk1/p3ppbp/2p3p1/3q4/8/2P1B2P/PP2BPP1/R2QK2R b KQ -|d5g2 e2f3 g2h1 f3h1|1173|cmabcpaw|Sicilian_Defense_Accelerated_Dragon|game/Qj48bDp3/black#24|3759
+4z5vD|r2qkb1r/pp2pp1p/3p1p2/2p1N3/2BnP1b1/3P4/PPP2PPP/RN1Q1RK1 b kq -|g4d1 c4f7|1167|akbibjcoaa|Sicilian_Defense_Modern_Variations|game/0kvJMnUq/black#16|7335
+HTIj8|r2q1rk1/p6p/b2N1bp1/3pP3/P1p5/8/1PPQB1PP/R3K2R b KQ -|f6e5 d2d5 g8g7 d5e5|1191|cnapabcp|Sicilian_Defense_Accelerated_Dragon|game/VrJ63wZh/black#38|1980
+rPIFx|6k1/1p1q2pp/p1rppr2/2n1p3/2P1P3/P4N2/2P2PPP/1R1QR1K1 b - -|c5a4 f3e5 d7c7 e5c6|1172|cmabcp|Sicilian_Defense_OKelly_Variation|game/TN0pOe2C/black#36|8417
+pXyRd|1r2r1k1/p1q1pp2/5bp1/3N3p/Q5bP/6P1/PP3PB1/R3R1K1 b - -|c7c5 d5f6 e7f6 e1e8 b8e8 a4e8|1154|cnarcqab|Sicilian_Defense_Accelerated_Dragon|game/V1AcKvEU/black#38|1356
+olxYv|r1bq1rk1/p3bppp/2p2n2/3p4/3Q4/6P1/PPP2PBP/RNB1R1K1 b - -|d8b6 d4b6 a7b6 e1e7|1139|cmcsaacp|Sicilian_Defense_French_Variation|game/DqNIVYQc/black#22|1190
+8qrhq|r1b1k2r/pp2pBb1/3q2p1/4n2p/5B2/5QPP/PP3P2/RN3RK1 b kq -|e8f7 f4e5 d6f6 e5f6|1105|cnambaabcp|Sicilian_Defense_Open|game/LJnI24Ck/black#28|4395
+fXzSy|r1bq1rk1/pp1nbppp/3p1n2/2p1p1B1/2B1P3/2NP1N2/PPP2PPP/R2Q1RK1 w - -|c3d5 f6d5 c4d5 e7g5|1128|cmamaacp|Sicilian_Defense_Modern_Variations|game/abSFCnuN#15|1906
+bV0AY|3r2k1/pp1r2pp/3bpn2/2p5/8/2P1BN2/PP3PPP/3R1RK1 w - -|a2a3 d6h2 g1h2 d7d1 f1d1 d8d1|1190|cnamarcqab|Sicilian_Defense_Modern_Variations|game/58VWP979#35|4290
+6Myi0|r2q1rk1/pp2bppp/2b2n2/2p1p3/4P3/2NP1N2/PPP3PP/R1B1QRK1 w - -|f3e5 d8d4 c1e3 d4e5|1122|cnapaacp|Sicilian_Defense_McDonnell_Attack|game/Vl8tCVXm#21|4557
+58r1N|r4k2/1p3ppp/pqn5/3b4/5Q2/1N6/PPP1B1PP/R4K2 b - -|a8e8 f4d6 e8e7 d6d5|1153|cmapabcp|Sicilian_Defense_Najdorf_Variation|game/v2gfZ9p5/black#38|15168
+wnJoY|r2qr1k1/pp1b1ppp/2nb1n2/2p5/4NN2/2PP2P1/P3QPBP/R1B2RK1 b - -|d7g4 e4f6 d8f6 e2g4|1197|cmarcsabcp|Sicilian_Defense_Closed|game/1otDpeDX/black#30|14643
+kWtGD|r4rk1/2qnbpp1/p2pbn1p/1p1Np3/4P3/1N1B1QB1/PPP2PPP/R2R2K1 b - -|f6d5 e4d5 e6d5 f3d5|1126|cmabcpaw|Sicilian_Defense_Najdorf_Variation|game/f8XIkNSw/black#28|5735
+3ekPI|r1b1kb1r/3pnppp/pqp1p3/6B1/4P3/P1N5/1PP2PPP/R2QKB1R w KQkq -|c3a4 b6a5 d1d2 a5a4|1120|cmapaacp|Sicilian_Defense_Taimanov_Variation|game/UVkcRH8w#17|6819
+dDrhx|r2q1rk1/1p1bbppp/p4n2/3N4/P1BQ1P2/1P6/1BP3PP/R4RK1 b - -|f6d5 d4g7|1162|arbibjabco|Sicilian_Defense_Bowdler_Attack|game/A7bSZbDl/black#28|1085
+XhFqX|r3nrk1/2qbbppp/2npp1PB/p6P/1p1NP3/5P2/PPPQN3/2KR1B1R b - -|g7h6 d2h6 e7g5 h6g5|1186|cnabcp|Sicilian_Defense_Scheveningen_Variation|game/HiBCGMdk/black#32|1728
+LeJcx|rn1qr1k1/1b2bp2/p2p1n1Q/1p1P2N1/2p5/2P5/PPB2PPP/RN3RK1 b - -|e7f8 c2h7 f6h7 h6h7|1199|arbibkaacp|Sicilian_Defense_Alapin_Variation|game/wfMaWTGD/black#34|4851

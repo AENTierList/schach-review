@@ -1,0 +1,55 @@
+gu5WN|r2q1rk1/pp3ppp/2n1pnB1/3pN3/3P3Q/2P5/PP1B2PP/R4RK1 b - -|h7g6 e5c6 b7c6 d2g5|2890|cmabcp|Queens_Pawn_Game_Other_variations|game/1G24eH4i/black#28|1657
+jt8a5|r2q1rk1/pp3p1R/2n2p2/5bPQ/2Bp4/2P5/PP3PP1/R3K3 b Q -|d8e7 e1d1 f5h7 g5g6 e7e1 d1e1|2802|cnbbcqabau|Queens_Pawn_Game_Zukertort_Variation|game/eVlIWJlW/black#32|2359
+1Vw9v|r1b1k1n1/pp3p1Q/2p4p/q1n5/8/1P2P3/PBPb1PPP/R3KB1R w KQq -|e1d1 c8g4 f1e2 a8d8 h7g8 e8e7|2841|cmaycqaabfau|Queens_Pawn_Game_Other_variations|game/JXp7q5Wq#31|612
+ICZG1|r2qr1k1/pp3p1p/2p1p1pB/4P3/8/2P2Q2/Pn2KPPP/R6R b - -|d8d5 f3f6 d5b5 c3c4 b5c4 e2e1|2805|cmbbcqab|Queens_Pawn_Game_Colle_System|game/djr7Np1h/black#36|702
+mV0nf|r4rk1/3b2b1/pqn1pnQ1/3pN1B1/3P4/2P5/P2N1PP1/2KR3R b - -|a8b8 h1h8 g8h8 d1h1 h8g8 g5h6 b6b2 c1d1 b2a1 d1e2|2822|cmaxbbaoabasaucr|Queens_Pawn_Game_Colle_System|game/0AtGVgZ6/black#36|995
+IEjST|rn2kb1r/pp2ppp1/2p5/3P4/3P2n1/2N2BP1/PP2PP1q/R1BQRK2 w kq -|c1e3 g4e3 f2e3 h8h3 c3e4 f7f5|2868|cncqaa|Queens_Pawn_Game_Symmetrical_Variation|game/yEJQZDMb#25|3975
+Q95VA|r2q1rk1/pp1nbpp1/2p5/6p1/3PN3/3Q1N2/PP3PP1/2KR3R w - -|e4g5 e7g5 c1b1 g7g6 f3e5 g8g7|2824|cmbbcqabbf|Queens_Pawn_Game_London_System|game/Q2NojzCz#33|2736
+RFy3s|r2q2k1/pp1nR1bp/2pp4/5rB1/2PP4/8/PP3PPP/R2Q2K1 b - -|d8c7 d1g4 f5f7 e7f7 g8f7 a1e1 d7f6 g4e6 f7g6 g5f6 g7f6 e1e3|2811|cmbbabasbfcr|Queens_Pawn_Game_Modern_Defense|game/1kEHQp5P/black#32|1563
+dJ20T|2r3k1/pp3ppp/4bn2/q7/1n6/P2PPN2/1P1QNPPP/2KR3R w - -|e2c3 b4a2 c1b1 a2c3 b2c3 c8c6 c3c4 a5a3 f3d4 c6b6|2823|cmabatcr|Queens_Pawn_Game_Other_variations|game/JQZwwRJ5#33|335
+QXrv6|r1r3k1/p4ppp/b1p1p3/q1PpN3/3Pn1P1/2N1PP2/P1Q3P1/2R1K2R b K -|e4c3 c2h7 g8f8 c1c3 a5c3 e1f2|2852|cnamcqab|Queens_Pawn_Game_Accelerated_London_System|game/5RLqfPEm/black#36|223
+CroVo|r6k/p4Qpp/1bp5/7n/3pP2q/5P2/PPP4P/R1B1K2R w KQ -|e1e2 h5g3 h2g3 h4h1 c1g5 d4d3|2854|cncqcsab|Queens_Pawn_Game_Levitsky_Attack|game/2JPIFKrn#37|942
+RFUE3|r3kb1r/pppb2pp/2B2n2/2qp4/3N4/2N1P3/PP4PP/R1BQ1RK1 b kq -|d7c6 f1f6 g7f6 d1h5 e8e7 c1d2|2877|cmbbaocqaaau|Queens_Pawn_Game_Mason_Attack|game/XLcQakNm/black#24|656
+NNky8|2r2rk1/ppp2ppp/2n1p3/3p1qPP/3P4/P3PNQ1/1P1R1P2/2K4R b - -|g7g6 f3h4 f5e4 f2f3 e4e3 h4g2 e3d2 c1d2|2808|cnabcr|Queens_Pawn_Game_Other_variations|game/RRW4HtFz/black#38|262
+j30tR|2kr3r/Qp1n1ppp/2pBp3/8/2pPb2q/2P5/P4PBP/5RK1 b - -|d7b6 d6g3 h4e7 g2e4 b6d5 e4d5|2884|ab|Queens_Pawn_Game_Zukertort_Variation|game/Gn3uFBJJ/black#32|216
+RYhr4|r1b2rk1/ppp2ppp/8/1R2pP2/3pP3/2bBqNP1/P1P3P1/3Q1K1R b - -|f7f6 d3c4 f8f7 b5d5 c8e6 f5e6|2802|cmcqab|Queens_Pawn_Game_Accelerated_London_System|game/FFnyWPNn/black#36|279
+Js0KL|r4rk1/pb3pb1/1p2p1p1/3pn2p/1P6/P2BPN1P/1BP2PPq/1R1QRK2 b - -|h2h1 f1e2 e5d3 c2d3 h1g2 e1g1 g2h3 g1g3 h3g3 f2g3|2802|cmabaucr|Queens_Pawn_Game_Colle_System|game/OvS5FMce/black#38|344
+J3SWR|r1b4r/pp2bk2/2n1P2p/q2p3p/2pP4/2P5/P1PB2PP/R2Q1RK1 b - -|f7g6 d1f3 h8f8 f3g3 g6h7 d2h6 h7h6 f1f8|2898|cnabcr|Queens_Pawn_Game_Hubsch_Gambit|game/YufDCGTe/black#30|183
+wMmG9|2k3r1/pp3p1p/2n2Qn1/3p4/4p3/2N1P1Pq/PPP2P1P/R1B2RK1 w - -|f6f7 g6e5 f7g8 c6d8 f2f4 e5f3 f1f3 e4f3 g8g4 h3g4|2889|cmbbarabaucr|Queens_Pawn_Game_Other_variations|game/Mgpbjuyd#29|1612
+C1naX|r3r2k/ppp2pp1/2n5/8/1P1q4/P1nB2P1/2QNPP1P/R3K2R w KQ -|a1c1 c3e2 d3e2 d4d5 e1g1 e8e2 c1d1 a8d8|2879|cnbbabaucr|Queens_Pawn_Game_Symmetrical_Variation|game/mOVYijr3#35|614
+mdEDE|r3k2r/p3nppp/1qpQpb2/8/2p1N3/5B2/PP3PPP/3R1RK1 b kq -|e7d5 e4f6 g7f6 f3h5 b6c7 d1d5 c7d6 d5d6|2826|cncsabcr|Queens_Pawn_Game_Levitsky_Attack|game/bvaTdOTH/black#30|270
+fKLNe|r3k2r/ppp2pp1/8/3p1Nq1/6np/2P1P1P1/PP3PP1/R2Q1RK1 w kq -|f5h4 h8h4 d1a4 e8e7 g3h4 g5h4 a4g4 h4g4|2821|cmabcr|Queens_Pawn_Game_Accelerated_London_System|game/z02Jusax#33|773
+LI9Am|r6k/1pp1q1pp/p3br2/3Q4/2B5/P3P3/P1P2PPP/R3K2R w KQ -|d5b7 e6c4 b7a8 f6f8 a8a7 e7f6 a7d4 f6f2 e1d1 c4f1 d4d2 f2f6 a1b1 f8d8 d1c1 d8d2 b1b8 d2d8 b8d8 f6d8|2866|cmakayabasaucr|Queens_Pawn_Game_Accelerated_London_System|game/cOMeiymF#31|280
+MBmXK|rn4r1/p3nQ1p/1ppk4/8/8/2P5/Pq1NKPPP/3R4 b - -|b2b5 d2c4 d6c5 f7e7 c5c4 e2e1 g8e8 e7e8|2888|cmbcbaanabcr|Queens_Pawn_Game_Chigorin_Variation|game/aiKYjrIR/black#38|681
+2FspI|r1b2rk1/pp1n2p1/1q1R3p/4Pp2/5P2/4p3/PPP1Q1BP/2K4R b - -|b6a5 g2d5 g8h7 e2e3|2816|cmabcp|Queens_Pawn_Game_Symmetrical_Variation|game/NKe1P1fM/black#36|840
+T09nZ|r3k2r/ppp2p1p/5n2/3qn3/1b6/4PP2/PP1B1P1P/RN1QKB1R w KQkq -|d2b4 e5f3 e1e2 d5b5 d1d3 b5h5 e2d1 a8d8 d1c2 d8d3|2886|cmapcsabascr|Queens_Pawn_Game_Colle_System|game/J8PyAxsE#21|571
+0Figb|r1b2rk1/ppp2ppp/4p3/4P3/3PB1Q1/2P5/P5PP/qN3RK1 b - -|h7h6 e4d3 c8d7 g4e4 f7f5 e5f6|2816|aycncicqabbf|Queens_Pawn_Game_Accelerated_London_System|game/LHaKx9u1/black#36|1523
+uZhZq|r2k1b1r/ppp2p1p/2q2N2/3Np3/6P1/3Q1P2/PPn2K1P/R6R b - -|f8c5 f2g2 c2a1 h1c1|2834|cmbbabaucp|Queens_Pawn_Game_Chigorin_Variation|game/iZaWggQ6/black#32|721
+sXS0I|rn1q2r1/pbp2k2/1p2p2p/7Q/3PpP2/4P3/PPPN1P1P/R4R1K b - -|g8g6 d2c4 b8d7 c4e5 d7e5 d4e5 d8e8 f1g1|2800|cmapabcr|Queens_Pawn_Game_Accelerated_London_System|game/CX2bhr40/black#28|924
+Lpmt0|r1b1k2r/pp3ppp/2n1p3/6q1/3Pp3/3BnK2/PP1BNPP1/RN1Q1R2 w kq -|f3e4 e6e5 f2f4 e5f4|2846|cnaacp|Queens_Pawn_Game_Stonewall_Attack|game/wEOfFpoO#25|319
+NFjIu|r3kb1r/5pp1/pqn1pn2/3pN2b/3P1B2/2N4P/PP1Q1PB1/R3K2R b KQkq -|c6d4 f4e3 f8c5 a1c1|2847|cmbbabcp|Queens_Pawn_Game_London_System|game/V2RuHD8R/black#30|503
+3qzM5|Q1b2b1r/p4k1p/5p2/8/1q6/4P3/PPP2PPP/RN2K2R w KQ -|e1e2 c8b7 a8d8 b4g4 f2f3 g4g2 e2d3 g2h1|2886|cnapabcr|Queens_Pawn_Game_Accelerated_London_System|game/ZS5TsEzu#27|1825
+XUcg4|3r1rk1/pQ3ppp/2pb3q/4n3/1P6/P1N1P1P1/1B3P1P/R4RK1 w - -|c3e4 e5g4 h2h4 d6g3 e4g3 h6h4 g1g2 d8d2|2869|alcnamabcr|Queens_Pawn_Game_Colle_System|game/9jl7OZhb#35|2033
+Qju2d|r2q1rk1/1p1bbppp/p3p3/4N3/1n1PpP2/4P2R/PP4PP/R1BBQ1K1 b - -|f7f6 e1h4 h7h6 e5g4 f6f5 g4h6 g8h7 h4e7 d8e7 h6f5 h7g6 f5e7|2821|axcnambaarabasaucr|Queens_Pawn_Game_Other_variations|game/wKvduHCI/black#32|232
+KQ2Wl|1r2kb1r/p1p2ppp/Q1p1pn2/N2p3q/3P4/2B1PbP1/PP3P1P/R4RK1 b k -|b8b6 a6c8 e8e7 c3b4 b6b4 a5c6 e7d6 c6e5|2810|cmbcapabaucr|Queens_Pawn_Game_Other_variations|game/J7bYrmPZ/black#28|726
+CAL7J|r3k1nr/pp3ppp/8/2b1P3/6b1/2P1qNP1/PP1NB2P/R1BQK2R w KQkq -|d2c4 e3f2 e1d2 e8c8 f3d4 d8d4 c3d4 c5b4 d2c2 g4e2 c4d6 b4d6|2818|chcnbcambaaoapaaasaucr|Queens_Pawn_Game_Other_variations|game/z68VL02j#27|197
+kHPMA|2r1kb1r/pQ1bpppp/2n5/1B6/3P4/4P1B1/P4PPP/qN3RK1 b k -|a1a2 b1c3 a2a5 d4d5 a5b6 d5c6 c8c6 b7a8|2819|cmabcr|Queens_Pawn_Game_Torre_Attack|game/uGIVoFT1/black#34|293
+UBXJQ|r4rk1/p1pqnppp/1p1b4/1B1Q4/3P4/P3PNP1/1P3PP1/1R2K2R w K -|d5a8 d7f5 e3e4 f5b5 a8b7 d6a3|2818|cmapcqab|Queens_Pawn_Game_London_System|game/LAKg6HvO#29|309
+82Jlv|r4r2/pbqn1ppk/1pp1pB1p/4P1N1/1b1Pp3/2N5/PPPQ1PPP/2KR3R b - -|h6g5 h2h4 g5g4 f6g7 h7g7 d2g5|2813|axcncqabau|Queens_Pawn_Game_London_System|game/oUeTD2E3/black#32|210
+fZh4C|rnQ4r/1pp1bk2/p7/6p1/P1P1P2p/2Nq2B1/1P3PP1/R3K2R w KQ -|c8b7 b8c6 a1d1 d3c4 g3c7 a8a7|2896|cncqabbf|Queens_Pawn_Game_Other_variations|game/Ut6a7ChF#35|344
+cMYDF|r1b1kb1r/ppp4p/2n2p2/3Q4/2B5/2N1PN2/P1P1KPPP/q6R b kq -|a1h1 d5f7 e8d8 f7f6 c6e7 f6d4|2815|cnaoapcqab|Queens_Pawn_Game_Accelerated_London_System|game/7DfUmcVe/black#24|295
+JjPzh|r2qk2r/pp4pp/2n2n2/4p3/1b6/2N3B1/PP2PPPP/R2QKB1R w KQkq -|d1a4 f6e4 a4c2 e4c3 b2c3 c6d4 c2b2 b4c3 b2c3 a8c8 g3h4 d8d7|2831|cnbbabasaucr|Queens_Pawn_Game_Krause_Variation|game/phuA5q93#21|145
+8kTBh|r2q1rk1/p1pb1pb1/2np3p/5n2/3P4/3B1N1P/P1N2RP1/1RBQ2K1 b - -|c6d4 f3d4 f5d4 d1h5 f7f5 c2d4|2800|cnbecqcsab|Queens_Pawn_Game_Other_variations|game/N0S6NyoT/black#38|2461
+fPkT9|r4rk1/pp3pp1/2p1pn1P/3p4/3PnQ2/3BP3/PqPNKP2/7R b - -|g7g6 f4e5 g8h7 d3e4 d5e4 e5f6|2880|alcncqab|Queens_Pawn_Game_Other_variations|game/NtAsefT3/black#38|2331
+A4bOe|r1bq1rk1/pp4p1/4p3/3pPpPQ/2p2B2/2PnP3/PP1K1PP1/R6R b - -|d3f4 e3f4 d8b6 d2e1 b6b2 a1d1|2820|cncqab|Queens_Pawn_Game_Accelerated_London_System|game/oBIXwd7h/black#34|433
+U44S2|r3k2r/1pqb1ppp/p2b4/3nn3/3p1P2/PP1B4/1BPNQ1PP/R4RK1 b kq -|e8g8 f4e5 d6e5 e2e4 g7g6 d2f3|2863|cmcqab|Queens_Pawn_Game_Colle_System|game/FudMudLU/black#28|457
+tBb9L|rn3r1k/ppp3p1/7P/8/1q5P/4QP1R/P1P2K2/5BN1 b - -|b4b2 h3g3 g7g6 h4h5 g6h5 e3g5 b2d4 f2g2|2865|cmbbabcr|Queens_Pawn_Game_Chigorin_Variation|game/6hRs1S4Q/black#38|672
+vQHAy|3r1rk1/ppp1qppp/2n1b3/1N2P3/1b3B2/2P2N2/P2QPPPP/2KR1B1R w - -|d2c2 b4a3 c1b1 c6b4 c2a4 d8d1|2892|cmcqabat|Queens_Pawn_Game_Chigorin_Variation|game/zSQ6u3r5#23|349
+xjDWH|r2q2k1/ppp3pp/8/8/3nBrb1/P7/1PPQ1PPP/RN3RK1 w - -|e4d3 d8g5 f2f3 d4f3 f1f3 g4f3|2809|cnarcqabasbf|Queens_Pawn_Game_Accelerated_London_System|game/3PicDsGA#27|481
+RiqSj|q3r3/ppQ2ppp/2n3k1/6P1/3p4/1PbK1N2/b1P1PP1P/3R1B1R w - -|h2h4 c6b4 d3c4 h7h5 f3d4 e8c8|2891|cmcqabasbf|Queens_Pawn_Game_Chigorin_Variation|game/YPvjhSkX#37|311
+sue4R|r1b1kb1r/pp3ppp/8/8/2B1PBn1/2P3Pq/PP3P1P/RN1Q1RK1 w kq -|d1a4 e8e7 f4g5 f7f6 a4b4 e7e8|2886|cmbbcqaa|Queens_Pawn_Game_Krause_Variation|game/nsxSiywl#25|215
+U6n7H|4rrk1/p5pp/1pp2q2/3pn3/3Q4/2P1R3/PP1N1PPP/5RK1 w - -|f1e1 f6f2 g1h1 e8e6 h2h3 f8f4|2832|cmcqcsabbf|Queens_Pawn_Game_London_System|game/0fGdtpbi#37|271
+yAxot|r1bqr3/pp3ppk/3b1n2/2N3B1/3n4/8/PP2NPPP/R2Q1RK1 w - -|d1d4 d6c5 d4c5 f6e4 c5b5 e4g5 a1d1 d8e7|2886|cmabcr|Queens_Pawn_Game_Stonewall_Attack|game/FIz0n0zl#27|296
+7ScmU|r1b2rk1/pp2bp2/2n1p1pP/q7/3PQB1P/2p1P3/PPP1BP2/2KR2NR w - -|h4h5 a5b4 b2c3 b4c3 h6h7 g8h8|2864|cncqcsab|Queens_Pawn_Game_Chigorin_Variation|game/9AyTXHAg#29|2157
+NFvli|r1bqkb1r/1p1n1ppp/p3pn2/8/2BN1B2/1QN1P3/PP3PPP/R3K2R b KQkq -|b7b5 c4e6 f7e6 b3e6 f8e7 e6c6 c8b7 c6b7|2848|cmabcr|Queens_Pawn_Game_Accelerated_London_System|game/d9fuK0Pn/black#18|1187
+HIBzV|r2qkb1r/ppp2p1p/2n1p3/3p1bP1/3Pn3/P3PN2/1PP1B1PP/RNBQ1RK1 b kq -|e4g5 f3g5 d8g5 e3e4 g5h4 f1f4|2835|cncqaa|Queens_Pawn_Game_Mason_Attack|game/ZrQF3lBs/black#16|234

@@ -1,0 +1,24 @@
+qDIXo|r1b1r1k1/ppp2ppp/3b4/3P4/2P3q1/2NB1nP1/PP2N2P/R1BQ1RK1 w - -|g1g2 g4h3 g2f3 d6c5|2801|cnbbaaaucp|Pirc_Defense_Other_variations|game/NXyirNei#27|860
+fnJnQ|r1b2rk1/ppqnpp1p/2pp2pQ/8/3PP2P/2N2N2/PPP2nP1/2KR1B1R b - -|f2h1 f3g5 d7f6 e4e5 d6e5 c3e4 f8d8 f1c4|2800|cnabcr|Pirc_Defense_Classical_Variation|game/7jtfqES6/black#24|653
+xsbV8|rn3rk1/pp3pb1/1qpP3p/5Qpn/2B5/2N3BP/PPP2PP1/R4RK1 w - -|a1e1 h5g3 c4f7 g8h8 f5g6 g3f1 c3e4 b6d8 e4c5 d8f6|2847|cmabasawcr|Pirc_Defense_Kholmov_System|game/kwjlmBIR#33|1670
+ixXaR|2kr1b1r/pppqppp1/3p1n2/8/3PP1bp/1PN2BP1/PBP2P1P/R2Q1RK1 w - -|f3g4 f6g4 h2h3 g4h2 g3g4 h2f1|2807|cmcqaa|Pirc_Defense_Other_variations|game/8w78DcBb#21|2706
+8l7fo|r4rk1/pp2bppp/1q1p1p2/5P2/4P3/2N4b/PPPQB1nP/2K3RR b - -|g2e3 c3a4 b6c6 d2e3 c6a4 e3h6 g7g5 f5g6 f7g6 g1g6|2855|cnciabascr|Pirc_Defense_Other_variations|game/W1TJYe3Z/black#34|233
+8dDTe|3q1r1k/1r2p1bp/4Qnp1/pp1pN1B1/8/P2B4/1PP2PPP/4R1K1 b - -|d8e8 e1e3 f6e4 e6d5 e4g5 d5b7|2833|cnapcqabbf|Pirc_Defense_Byrne_Variation|game/48InW3kH/black#38|1760
+8Jcyq|r1bq1rk1/1pp1p1bp/p1np1n2/4p1NR/3P4/2NBB3/PPP2PP1/R2QK3 b Q -|c8g4 d3c4 e7e6 d1g4 f6g4 c4e6|2828|alcnarcqcsabau|Pirc_Defense_Other_variations|game/QIL62Hfd/black#26|1797
+eLAmn|r2q1rk1/ppp2pb1/4b1p1/4p1N1/4P3/2NP1P2/PP1Q2P1/2KR3R w - -|h1h7 g7f6 g5e6 f7e6 h7h6 g8g7 d1h1 f6g5 h6h7 g7g8|2832|cmapabascr|Pirc_Defense_Classical_Variation|game/SXUzh6Dr#31|118
+KYIUF|3rk2r/2pb1pbp/pp2p1p1/3nP2q/8/PPN1BN1P/2P1QPPK/R4R2 w k -|g2g4 g7e5 h2g2 e5c3 g4h5 d7b5 e2d1 d5e3 f2e3 d8d1|2872|cmamapabaucr|Pirc_Defense_Other_variations|game/6SzjCJak#33|587
+PNLob|r1b2rk1/1p3pp1/p2p1b1p/q1p1n2Q/2B1P3/1P1PB2P/P1P3P1/RN3RK1 w - -|e3h6 a5d8 f1f6 d8f6 h6g5 e5f3|2804|cncqabbf|Pirc_Defense_Other_variations|game/K5JpUzVp#29|1828
+iQHxt|r1b1k1r1/pp2qp2/2pb1n1p/4p3/Q1N1Pp2/2P2N1P/PPB2PP1/3RR1K1 b q -|c8h3 c4d6 e8f8 f3h4 h3g2 d6f5 g2e4 g1f1|2828|cmbbabbfcr|Pirc_Defense_Other_variations|game/m64feyF8/black#34|584
+SYq6U|N4k1r/pp2bpp1/7p/4p3/3nP1n1/5NPq/PPP2P2/R1BQR1K1 w - -|a8c7 h6h5 c1e3 h5h4 f3d4 e5d4 c7e6 f7e6|2893|cmabbfcr|Pirc_Defense_Other_variations|game/7FaRDtNJ#31|484
+Gg4Ce|r1b2rk1/1p2bppp/1q1p1n2/2nP4/p3P3/2N2N1P/PPBQ2P1/R3K1BR w KQ -|c3a4 a8a4 g1c5 d6c5 c2a4 f6e4|2854|cncqaa|Pirc_Defense_Other_variations|game/hQciYWSH#31|1692
+t5CVE|r1bqr2k/3npp1P/p2p3Q/2pP4/1p2P3/5N2/PPP1N1P1/2KR1B1n b - -|d7f6 f3g5 e8f8 e2f4 d8e8 e4e5 f6g4 g5f7 e8f7 f4g6 f7g6 h6f8 h8h7 f1d3 c8f5 d1h1|2861|cnbcamaoapabasbfaucr|Pirc_Defense_Classical_Variation|game/teXhSxl5/black#34|405
+b9NRM|rnbq1r1k/pp1np1bp/3pB1p1/7P/3p4/2N2N2/PPP1QPP1/R1B1K2R b KQ -|d4c3 f3h4 f8f6 h4g6 f6g6 h5g6|2842|cnarcqcsaaas|Pirc_Defense_Kholmov_System|game/xCmfB3jW/black#22|623
+3gLvX|r1bq1rk1/pp2bp1p/4p2Q/2ppn3/2B1P3/2NP4/PPP1NPPP/R3K2R w KQ -|e4d5 e6d5 h6h5 e7f6 h2h3 d5c4|2837|cmcqabbf|Pirc_Defense_Other_variations|game/MLskiIns#23|413
+H7sua|r2qr1k1/pp2pp1p/2p1nbp1/8/6N1/2P2Q1P/PP4P1/R1B2RK1 b - -|e6g5 g4f6 e7f6 c1g5 d8b6 g1h2|2833|cnbbarcqab|Pirc_Defense_Classical_Variation|game/iLnG1Vfb/black#32|1796
+ryLL4|rn1q1r2/ppp2pk1/4b3/4p3/8/3p2Q1/PPP2PPP/R3R1K1 b - -|g7h8 e1e5 f7f5 e5e6 f8f6 a1e1 b8c6 c2d3|2867|cnabbfcr|Pirc_Defense_Other_variations|game/cGkTcqZJ/black#38|1680
+FtQtn|N1k4r/pp1nppb1/2p2np1/4q2p/P7/3B1Q2/2P2PPP/1R1R2K1 w - -|b1b7 c8b7 d3a6 b7a6 f3c6 a6a5 a8c7 h8b8|2867|cmbbaqabcr|Pirc_Defense_Classical_Variation|game/jpXBPs8L#35|545
+qpDRx|r1b1r1k1/pp3pbp/1q4p1/2Bpn3/3P4/2P3N1/PP4PP/RN1Q1RK1 b - -|b6b2 d4e5 b2a1 d1d2 b7b6 c5d4 c8a6 c3c4 a1d4 d2d4|2823|cmabauawcr|Pirc_Defense_Other_variations|game/th8YfUuy/black#28|1740
+A0kEI|r1b1r1k1/pp3ppp/3Q4/q2N4/2P5/8/PPP2PPP/R4RK1 w - -|a1e1 a5e1 d5c7 e1e2 c7e8 e2e8|2898|cncqab|Pirc_Defense_Other_variations|game/n254YG6O#33|2208
+3oe8j|rn2k2r/pp4bp/4Qnpq/3p4/8/2N2B1P/PPP2PP1/R5K1 b kq -|e8f8 e6d6 f8f7 f3d5 f6d5 d6d5|2813|cnaocqab|Pirc_Defense_Other_variations|game/XKVhXW41/black#34|360
+zesbO|r6r/pp2pQ1p/2p3p1/4b1Pk/8/1Pq5/P1P1BP1P/2KR3R b - -|h5g5 d1g1 g5h6 e2d3 h8g8 g1g3 c3a1 c1d2 e5g3 h1a1|2807|cnamabcr|Pirc_Defense_Roscher_Gambit|game/nnKFBeG6/black#38|2669
+Lawdg|1rb2rk1/N3ppbp/1q1p1npB/2p5/3PP2P/3P1N2/PP1Q1PP1/2KR3R w - -|a7c8 f8c8 h6g7 c5c4|2852|cmabcp|Pirc_Defense_Classical_Variation|game/7GVMrNoM#27|405

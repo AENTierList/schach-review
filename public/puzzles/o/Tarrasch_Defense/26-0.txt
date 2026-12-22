@@ -1,0 +1,13 @@
+nRA0S|5rk1/pp1q1ppp/2n2n2/5NB1/2P1p3/3BQ3/PP3PPP/3K3R w - -|f5g7 f6g4 e3d2 d7d3 d2d3 e4d3 g5h4 g8g7|2632|cmabascr|Tarrasch_Defense_Other_variations|game/UML4LK8u#35|302
+MCvap|2r1k2r/p4p1p/1pn3p1/1R3b2/8/4PN2/PP3PPP/1K3B1R w k -|b1a1 c6b4 f1e2 b4c2|2604|cmabcp|Tarrasch_Defense_Schara_Gambit|game/vbtfdcdu#35|202
+pg8IN|r2qkbnr/1p3ppp/p1n5/3p1b2/Q4B2/2N5/PP2PPPP/2KR1BNR w kq -|c3d5 b7b5 a4b3 a8c8|2600|cmbbaacp|Tarrasch_Defense_Schara_Gambit|game/Zi540a0m#17|154
+L1Zr2|r4k1r/p4p2/2pbRp2/3p3p/3P4/2NQ2P1/Pq3PBP/R5K1 b - -|f7e6 a1b1 b2a3 d3g6 d6e7 c3e2|2606|cnbbcqab|Tarrasch_Defense_Wagner_Variation|game/cljdufaE/black#34|52
+YVl97|r3r1k1/pp2qppp/8/b2p1b2/4n3/PQ2BNP1/1P2PPBP/R4K1R w - -|a1d1 e4f2 f1f2 f5c2 b3c2 e7e3 f2f1 a5b6|2676|aycnbbbccsabaucr|Tarrasch_Defense_Schara_Gambit|game/r0SSaTCI#33|1613
+wiQVv|3r1b1r/pp2k1pp/8/5p1n/B1b3K1/2N1PN2/PP3PPP/R1B1n2R w - -|g4h5 e1g2 f3e1 g7g6 h5g5 h7h6 g5g6 h8g8|2650|cnabcr|Tarrasch_Defense_von_Hennig_Gambit|game/EccoyMME#33|558
+w496L|r3k2r/pR3ppp/2n1b3/3p4/Q1pPnB1q/2P1P3/P3BPPP/5RK1 b kq -|e6d7 b7d7 e8d7 a4b5 h4f4 e3f4|2638|cmcqcsabau|Tarrasch_Defense_Two_Knights_Variation|game/D7WVZwsj/black#28|331
+mvTxR|r3kbnr/p4ppp/2p1b3/q7/8/5N2/PB3PPP/R2QR1K1 b kq -|h7h6 e1e6 f7e6 f3e5 g8f6 d1c2|2662|cmcqaaau|Tarrasch_Defense_Two_Knights_Variation|game/ygl9TBN1/black#26|266
+v7rdf|rn3rk1/pb4pp/1p2p3/5p2/2P3P1/3BB3/PPQ2P1q/2KRR3 b - -|f5g4 d3e4 b7e4 c2e4 h2c7 e1h1|2626|cmcqab|Tarrasch_Defense_Other_variations|game/kIVu36tX/black#32|946
+tU5YF|N2k3r/1p3ppp/4bb2/1p6/3P4/8/PP3PPP/R3K2R w KQ -|e1c1 d8d7 a8b6 d7c7|2605|cmbbaccp|Tarrasch_Defense_Two_Knights_Variation|game/g4h1BOWH#33|1291
+nVBUS|7r/p1k2ppp/Bp3n2/n1b5/1P6/K1NrPN2/P1b2PPP/R1B4R w - -|c1b2 b6b5 b4c5 h8b8|2623|cmbbabasbfaucp|Tarrasch_Defense_Other_variations|game/kov6Jgis#31|71
+wNwlH|r2qr1k1/5pp1/p1n4p/1p1b4/2pPN2R/6P1/PP1Q1PBP/4R1K1 b - -|c6e7 e4f6 g7f6 e1e7|2684|cnamarcsabcp|Tarrasch_Defense_Classical_Variation|game/qnuSvEUd/black#38|248
+Dw7iv|5r1k/1b2bBpp/pp3n2/2r1N1B1/Pn1q4/1QN4P/1P3PP1/R3R1K1 w - -|b3e6 b4d3 e5g4 f6g4|2682|cmcsabcp|Tarrasch_Defense_Symmetrical_Variation|game/SJK7x2FO#35|91

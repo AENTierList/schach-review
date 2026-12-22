@@ -1,0 +1,63 @@
+emZPp|2rq1rk1/4bppp/p4n2/1p1N1b2/3Q4/1P4P1/PB2PPBP/R4RK1 b - -|f6d5 d4g7|627|arcsbibjabco|Tarrasch_Defense_Classical_Variation|game/F8d3LR9z/black#32|767
+5RyOM|1r3rk1/ppb3pp/2nqpn2/3p4/1P1N4/P3P3/1BQ1BPPP/R4RK1 w - -|d4c6 d6h2|699|arbibjabco|Tarrasch_Defense_Other_variations|game/gRTAUbNQ#35|300
+ex21T|rnbqk1nr/pp3ppp/4p3/8/2Pb4/2N2N2/PP3PPP/R1BQKB1R b KQkq -|d4f2 e1f2 d8d1 c3d1|651|cmaqaacp|Tarrasch_Defense_Other_variations|game/T9Jt25Oe/black#14|828
+j60LD|rn2kb1r/pp4pp/5q2/5b2/2Pp1P2/4p3/PP1NPP1P/R1BQKB1R w KQkq -|f2e3 f6h4|666|bibjcoaa|Tarrasch_Defense_Other_variations|game/FeEVp1es#27|340
+Edr0Q|r1br4/pp4pk/3q4/3N1p2/4Q1n1/6N1/PP3PPP/2R2RK1 w - -|g3f5 d6h2|657|arbibjabco|Tarrasch_Defense_Other_variations|game/ac5dk2si#35|264
+ZBRBI|1brr2k1/pb3ppp/1p3n2/2Ppq3/1P6/P1N1B2P/3QBPP1/2R2RK1 w - -|e3d4 e5h2|676|bibjabco|Tarrasch_Defense_Symmetrical_Variation|game/ntWBGg6d#35|225
+K0LAN|r4rk1/pb3ppp/4pn2/2pq4/8/P1QBP3/1P3PPP/R1B2RK1 w - -|d3c4 d5g2|655|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/6qjfTQw0#27|1510
+KDcgl|2rr2k1/pb3ppp/2q1pn2/bN6/1PB5/P3P3/2Q2PPP/R1B2RK1 w - -|b5a7 c6g2|613|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/P7FabTbA#35|434
+bYzFK|2kr3r/p1q2ppp/b1p1p3/8/NbPB2n1/1P1BP3/P1Q2PPP/R4RK1 w - -|h2h3 c7h2|655|bibjabco|Tarrasch_Defense_Other_variations|game/mXFWedyy#29|331
+kpDoR|r4rk1/p4ppp/1bp2n2/8/3Nq3/5NPb/PP2PP1P/R1BQR1K1 w - -|f3g5 e4g2|635|bibjabco|Tarrasch_Defense_Dubov_Tarrasch|game/HIR5pAyf#33|345
+ETyrO|r4rk1/pb3ppp/1pq2n2/2b5/3p4/1PN1P3/PB2NPPP/2RQ1RK1 w - -|e3d4 c6g2|623|arbibjabco|Tarrasch_Defense_Other_variations|game/mOkvsZBX#27|248
+MNdzY|r1b3k1/1p2qppp/p3p3/3n4/1P6/P7/1BQ1BPPP/2R3K1 b - -|b7b6 c2c8 a8c8 c1c8|665|cnabcp|Tarrasch_Defense_Symmetrical_Variation|game/btYlj4L6/black#38|686
+l50KO|rn3rk1/pp3ppp/4b3/q2p2N1/2pP4/P1P1P3/2Q1BPPP/R4RK1 b - -|h7h6 c2h7|631|bibjabco|Tarrasch_Defense_Two_Knights_Variation|game/Vm8VjQog/black#34|216
+JBXtU|r4rk1/2b2ppp/p1nq1n2/1p1p2N1/4b3/P1N1P2P/1P1BBPP1/2RQ1RK1 w - -|g5e4 d6h2|696|bibjabco|Tarrasch_Defense_Schara_Gambit|game/2gcyEvGW#35|412
+CUo7Y|r1bq1rk1/p3bppp/1p2p3/3N4/1P1Q4/P3P3/1B3PPP/R3KB1R b KQ -|d8d5 d4g7|659|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/62eJM4Mf/black#24|339
+q0KxO|r4rk1/pp2qppp/2n1b3/8/3NQ3/3BP3/PP4PP/R3K2R b KQ -|c6d4 e4h7|613|arbibjabco|Tarrasch_Defense_Other_variations|game/Gg3MCI7s/black#36|346
+f0Ob8|r1b2rk1/ppq1bppp/5n2/3N4/1P1Q4/P3P3/1B3PPP/R3KB1R b KQ -|f6d5 d4g7|689|arbibjcoaa|Tarrasch_Defense_Symmetrical_Variation|game/6nDCsicD/black#24|211
+2rIlY|r3k2r/ppq1bpp1/2n1b3/1B1p2Bp/3N2n1/2N1P3/PP3PPP/2RQ1RK1 w kq -|g5e7 c7h2|680|arbibjabco|Tarrasch_Defense_Two_Knights_Variation|game/OBf2AuKo#25|297
+5s41q|1br2rk1/1p3ppp/p1Bq1n2/3p4/1P6/P3Pb2/1B2NPPP/2RQ1RK1 w - -|g2f3 d6h2|643|arbibjcoaa|Tarrasch_Defense_Two_Knights_Variation|game/E1kYDtQP#33|205
+sfQln|1k1r4/pp3ppp/8/3q4/1n2r3/1Q3N2/PP4PP/2RR2K1 b - -|d5b3 d1d8|672|aqbibjabcoat|Tarrasch_Defense_Other_variations|game/6EYGc4f2/black#36|1545
+Jl2OC|2rr2k1/pp3ppp/2n3N1/1Bb3P1/8/2n1P2P/PP3P2/R1B1K2R w KQ -|b5c6 d8d1|630|bibjabco|Tarrasch_Defense_Symmetrical_Variation|game/ftL3isAV#31|242
+uYz4I|2Rbk2r/1p3ppp/p3Bn2/1r6/N7/P3P3/5PPP/4K2R w Kk -|e6h3 b5b1 e1e2 b1h1|684|cncsctabcpav|Tarrasch_Defense_von_Hennig_Gambit|game/x5GscRrc#37|869
+AfVGU|r4rk1/pp3p1p/1qn3B1/3p3Q/1P6/P3P2P/1B1n1PP1/R4RK1 b - -|h7g6 h5h8|686|bibjabco|Tarrasch_Defense_Symmetrical_Variation|game/6VhleoYs/black#36|296
+xO3Sj|r1b2k1r/pp1n1ppp/8/1Bq5/8/8/P3QPPP/4RK1R b - -|d7f6 e2e8 f6e8 e1e8|674|bibkabccaucp|Tarrasch_Defense_Two_Knights_Variation|game/kXxyuDyj/black#32|299
+MGyiK|1b3rk1/1pqb1ppp/4pn2/1PPp4/8/2NBP3/5PPP/B2Q1RK1 w - -|c3a4 c7h2|605|arbibjabco|Tarrasch_Defense_Other_variations|game/OmUZ9IfZ#35|624
+hlf9l|r4rQk/pbq1b1pp/2p2p1N/2p5/3PpP2/4P3/PP1B2PP/R4RK1 b - -|f8g8 h6f7|641|bibjabcocg|Tarrasch_Defense_Symmetrical_Variation|game/LFCh0hP3/black#36|1084
+y4Dy3|r4rk1/1b3ppp/p2bpn2/n3N3/1p1PNP2/8/PPq3PP/R1B1QRK1 w - -|e4d6 c2g2|660|arbibjabco|Tarrasch_Defense_Other_variations|game/lwUcZ6N7#33|250
+Yg6nT|r1b2rk1/3n1pp1/p1n1pb1p/q1Pp4/Np1P4/1P1Q1NB1/P1B2PPP/R3K2R b KQ -|a5b5 d3h7|630|bibjabco|Tarrasch_Defense_Other_variations|game/sBWON3CR/black#32|485
+Ey7B9|rbb2rk1/p4pp1/2p1p2p/2Pp4/3P1q2/2N5/PP2BPPP/R2Q1RK1 w - -|d1a4 f4h2|657|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/IZrGc7jV#27|308
+7pl2X|r2qr1k1/p2b1ppp/2p5/3p4/3QN3/1P2P3/PB3PPP/2R2RK1 b - -|e8e4 d4g7|633|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/7VGcNCmR/black#30|470
+fMA5s|rb3rk1/1p3ppp/p1nq1n2/3p3b/1P1N4/P1N1P3/1B2BPPP/R2Q1RK1 w - -|e2h5 d6h2|665|arbibjcoaa|Tarrasch_Defense_Symmetrical_Variation|game/RhgbdYrk#29|244
+HQQvf|2r1k2r/4qpp1/p1nb2p1/1p1B4/2pP4/P3PQ1P/1P3PP1/R1B2RK1 w k -|d5f7 e7f7 f3f7 e8f7|601|cmabcp|Tarrasch_Defense_Symmetrical_Variation|game/hvSNawKt#35|285
+TjQFC|r2q1rk1/4bppp/p1R5/3p2n1/N2Q2b1/1P2PN2/PB3PPP/5RK1 b - -|g4f3 d4g7|678|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/qauov6MR/black#32|67
+OdUGx|2r2rk1/pb2bppp/1p2pn2/1N6/1PB1q3/PQ2P3/1B3PPP/2RR2K1 w - -|b5a7 e4g2|692|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/6qrpP7lO#35|227
+yLsRd|r1b1k2r/pp3ppp/4pn2/qN6/1nPp4/5N2/PP2PPPP/R2QKB1R w KQkq -|a2a3 b4c2|659|baanbibjabco|Tarrasch_Defense_Other_variations|game/R4vPBhMv#21|143
+jkCVL|r2q1rk1/1b3ppp/p7/3B4/1b1n4/1Q3N2/1P3PPP/R1B2RK1 w - -|d5f7 f8f7 f3d4 d8d4|679|cmaacp|Tarrasch_Defense_Symmetrical_Variation|game/HTQla1jM#33|139
+I26O4|r2q1rk1/4bppp/p4B2/1p6/2pP4/5b2/PPQ2PPP/RB2R1K1 b - -|e7f6 c2h7|668|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/YZShOVY1/black#36|692
+uMYsL|2r1r1k1/pb2bp1p/1p2p1p1/3qn3/3P1B2/P2Q4/1P3PPP/1B1RR1K1 w - -|e1e5 d5g2|692|arcsbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/5bgwd5V1#35|154
+Q8XHW|r2q1rk1/p3bppp/1p3n2/3N1b2/3Q4/PP4P1/1B2PPBP/2R2RK1 b - -|f6d5 d4g7|619|arbibjabco|Tarrasch_Defense_Classical_Variation|game/MMGmsLg6/black#30|1868
+Kkg6H|r2q1rk1/pp3ppp/2n2b2/4p3/2PpQ1b1/P2B1N2/1P3PPP/R1B2RK1 b - -|g4f3 e4h7|655|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/V7j1TLFT/black#26|504
+QKbg1|r2q1rk1/1b3ppp/3bpn2/p7/1ppP2N1/2B1P3/1PQ2PPP/RB3RK1 b - -|f6g4 c2h7|615|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/HpUFLYVY/black#36|160
+yMKbV|r4r1k/5ppp/p2b1N2/8/2qN2b1/4PQ2/PP3PP1/R1B2R1K w - -|f3e4 c4f1|608|aqarbibjabco|Tarrasch_Defense_Other_variations|game/QT26FBcw#35|157
+bMCDw|3r1rk1/1p3ppp/p2q1n2/3p4/1P1N2n1/P1N1P3/5PPP/R2Q1RK1 w - -|h2h3 d6h2|669|bibjabco|Tarrasch_Defense_Two_Knights_Variation|game/fILIrpVi#35|89
+OTmTK|2rq1rk1/1b2bppp/p1n1pn2/1p4N1/3P1B2/P1NQ4/BP3PPP/R3R1K1 b - -|f6h5 d3h7|639|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/j4xei3mu/black#28|76
+OC35B|r1b3k1/1p3ppp/p1q4r/6Q1/8/1P2P3/P4PP1/R1B2RK1 b - -|h6g6 g5d8 c6e8 d8e8|653|arbibkabcp|Tarrasch_Defense_Symmetrical_Variation|game/jXqoW924/black#36|67
+Iyggx|r1b1r1k1/4Nppp/p3p3/2p1P3/5B2/8/PP3PPP/3RR1K1 b - -|e8e7 d1d8 e7e8 d8e8|661|bqacbibkcp|Tarrasch_Defense_Symmetrical_Variation|game/ax0Gi6sM/black#36|51
+Yto5i|r1b1k1nr/pp3ppp/3q4/8/1n6/2B1pN2/P4PPP/2RQKB1R b Kkq -|e3f2 e1f2 d6d1 c1d1|644|cmabcp|Tarrasch_Defense_Two_Knights_Variation|game/G5739JAT/black#26|175
+BKDVQ|2rq1rk1/5ppp/p3bn2/1pPp4/3Q4/6P1/PB2PPBP/R4RK1 b - -|f6d7 d4g7|658|arbibjabco|Tarrasch_Defense_Prague_Variation|game/KKt6S336/black#32|665
+iIeTy|rnb1k2r/pp3ppp/8/2q3B1/4n3/2N2N2/PP2PbPP/R1KQ1B1R b kq -|e4c3 d1d8|673|bibjcoaa|Tarrasch_Defense_Other_variations|game/J47JkBqI/black#22|298
+8Dim7|1r2k2r/p2q1ppp/2R5/3p4/3Pn3/1P2PQ2/P3N1PP/5RK1 w k -|f3f7 d7f7 f1f7 e8f7|632|cmabcp|Tarrasch_Defense_Other_variations|game/m1BZ6cJs#35|107
+Hyyer|2rq1rk1/4bppp/p1p2nb1/3p4/N2Q4/1P4P1/PB2PPBP/2R2RK1 b - -|f6e4 d4g7|650|arbibjabco|Tarrasch_Defense_Classical_Variation|game/SH1LJpg4/black#32|249
+LEnXw|r2q1rk1/pb2bpp1/1p2p2p/n2n4/3P3B/P1NQ1N2/1P3PPP/1B1R1RK1 b - -|e7h4 d3h7|605|csbibjcoaa|Tarrasch_Defense_Other_variations|game/pAwASPod/black#30|165
+BMEvU|r2qkbnr/1p1b1ppp/p1n5/1BP5/4N3/8/PP2QPPP/R1B1K1NR b KQkq -|a6b5 e4f6|678|baanbxbibjcoaa|Tarrasch_Defense_Marshall_Gambit|game/rTjriS5E/black#18|161
+jpqHb|r3r1k1/p2Q1ppp/2p5/2b5/N5n1/P7/1P3pB1/R1B1R1K1 w - -|g1f1 f2e1q|675|ajbibjabcocj|Tarrasch_Defense_Two_Knights_Variation|game/w3zYlmf5#37|195
+DyaJC|r2r2k1/pp3p1p/3b1pn1/3Nq3/3NP1b1/8/PP2BPPP/R2Q1RK1 w - -|e2g4 e5h2|681|arbibjabco|Tarrasch_Defense_Schara_Gambit|game/xpMXizE3#35|147
+DSmv0|r2q1rk1/p4pp1/4pB1p/nb1p4/8/P4N1P/2Q2PP1/RB2K2R b KQ -|d8f6 c2h7|688|bibjabco|Tarrasch_Defense_Other_variations|game/Hk0CDoQR/black#36|368
+md3BU|rb2r1k1/1p3ppp/p2qbn2/3p4/1P1Q4/P1N1PB2/5PPP/R1B2RK1 w - -|c1b2 d6h2|618|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/XlrjCvxP#33|309
+GKfdw|r2q1rk1/pp3ppp/2n2b2/8/1P2Q3/P2BPN2/b4PPP/1RB1K2R b K -|a2b1 e4h7|674|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/8yasdk4T/black#30|1147
+lD0CL|r4rk1/5ppp/p7/1pb4n/4Q2q/P1N1PP1b/1PB2P1P/R1B1R2K b - -|h4f2 e4h7|683|arbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/bKS4T5OX/black#34|194
+ZJUga|1br2rk1/1pq2ppp/p1n2n2/2Np4/1P6/P3Pb1P/1B2BPP1/2RQ1RK1 w - -|e2f3 c7h2|620|bibjcoaa|Tarrasch_Defense_Symmetrical_Variation|game/JXXIhfAW#33|70
+PYXnl|r3kb1r/p4p1p/1qp1bp2/2pp4/Q2P4/2N1P3/PP3PPP/R3KB1R b KQkq -|b6b2 a4c6 e8d8 c6a8|689|cnapabcp|Tarrasch_Defense_Two_Knights_Variation|game/OYwU5bmG/black#22|244
+Zy6AY|rb2r1k1/ppq2pp1/7p/n2p4/3P4/P1PQBN1P/5PP1/1R3RK1 w - -|f3d2 c7h2|656|csbibjabco|Tarrasch_Defense_Symmetrical_Variation|game/vvdyqXjd#37|102
+Xamt3|r2qk2r/pp1b1ppp/3b4/3nn1N1/3p4/8/PPQ1BPPP/R1B1K2R b KQkq -|e8g8 c2h7|666|arbibjcoaa|Tarrasch_Defense_Symmetrical_Variation|game/QIfet45e/black#24|553

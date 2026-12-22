@@ -1,0 +1,200 @@
+eMfLO|1r2k2r/p1p3pp/2p2p2/2P1pb2/2Pq4/2Q5/PK1B1PPP/3R1B1R w k -|b2a3 d4c5 c3b4 b8b4|1477|cnabcp|Alekhine_Defense_Other_variations|game/KfnsACAI#35|1446
+eEFOG|rnb1kb1r/pppp2pp/4pq2/2P5/4B3/7N/PP1P1PPP/R1BQK2R b KQkq -|f8c5 d1h5 g7g6 h5c5|1444|cmapaacp|Alekhine_Defense_Two_Pawn_Attack|game/MWDZwin6/black#20|28829
+c0TZL|rnbqkb1r/pp3ppp/5n2/4N3/3p4/2NP4/PPP2PPP/R1BQKB1R w KQkq -|c3e2 d8a5 c1d2 a5e5|1419|cnapaacp|Alekhine_Defense_Maroczy_Variation|game/uFxn8y8P#13|13189
+Z4SIW|r1bqk2r/pp3ppp/1n2p3/2p1P3/2Nn4/1B3Q2/PPP2PPP/3RK1NR w Kkq -|c4d6 d8d6 e5d6 d4f3|1496|cmaacp|Alekhine_Defense_Balogh_Variation|game/FcEB6j9B#23|2625
+khGz4|rn1qkb1r/pb1ppppp/8/1B1nP3/3p4/2P2N2/PP3PPP/RNBQK2R w KQkq -|c3d4 d8a5 b1c3 d5c3 b2c3 a5b5|1432|cmalapcqaa|Alekhine_Defense_OSullivan_Gambit|game/uhqQ71Zs#13|28248
+heiPM|rnbqkb1r/ppp1pp1p/6p1/3nP3/2B5/5N2/PPP2PPP/RNBQK2R b KQkq -|d5b6 c4f7 e8f7 d1d8|1414|akcnbcaacp|Alekhine_Defense_Modern_Variation|game/KNr8AR5a/black#12|41463
+laiy0|rnbq1b1r/pp2p1pp/2k2n2/1Np5/P1Pp1B2/1Q1P1P2/1P4PP/R3K1NR b KQ -|b8a6 b5d4 d8d4 b3b5|1434|aybibkaaaucp|Alekhine_Defense_Krejcik_Variation|game/OAi5vVcB/black#28|6801
+kECAM|r2q1rk1/ppp2ppp/2nb2b1/4p3/2P3P1/P1NnRN1P/1P3PB1/R1BQ2K1 b - -|a7a6 e3d3 g6d3 d1d3|1425|cmabcp|Alekhine_Defense_Maroczy_Variation|game/EnLw5kCl/black#26|4345
+Gcihw|r1bqr1k1/pp3pBp/6p1/3n4/8/2N4P/PP1Q1PP1/RB2K2R w KQ -|e1f1 d5e3 d2e3 e8e3|1456|cmaacp|Alekhine_Defense_Exchange_Variation|game/XpDRwMcg#35|4570
+9M7k9|r1b1k2r/ppp2ppp/2n1p3/3qP3/8/5N2/PPPQ1PPP/R3KB1R b KQkq -|c6e5 d2d5 e6d5 f3e5|1421|cmalbeabcp|Alekhine_Defense_Other_variations|game/bAhbBEuS/black#20|1065
+ei8VT|r1bq1rk1/1p2bppp/pn2pn2/8/2PN4/2N3B1/PP2BPPP/R2QR1K1 w - -|d1b3 d8d4 a1d1 d4c5|1425|cmaqcsabcp|Alekhine_Defense_Modern_Variation|game/vOqVhemk#27|18979
+sC63f|r2qkb1r/1p3pp1/p1n1P3/3pP2p/3P4/3BnQ1P/PP4P1/RN3RK1 b kq -|f7e6 f3f7|1495|bibjabco|Alekhine_Defense_Other_variations|game/6fJJcarg/black#30|2189
+DSukX|r2qkb1r/pp2pppp/1n6/3P4/6Q1/2N5/PP3PPP/R1B1K2R b KQkq -|b6d5 g4a4 d8d7 a4d7 e8d7 c3d5|1410|cncqab|Alekhine_Defense_Two_Pawn_Attack|game/x5Hic6Ra/black#24|3931
+tyRcZ|r2q1b1r/ppp1p1pp/2npb1k1/8/7P/2N2Q2/PPP2PP1/R1B1K2R b KQ -|h7h6 h4h5 g6h7 f3e4 h7g8 e4e6|1462|cmapcqaa|Alekhine_Defense_Normal_Variation|game/XwZyymhL/black#26|1957
+Occ6b|r1b1kb1r/1pq2ppp/p3p1n1/3N4/3B4/8/PPP1BPPP/R2QR1K1 b kq -|e6d5 e2b5 e8d8 e1e8|1419|baanbibkaacccp|Alekhine_Defense_Scandinavian_Variation|game/ijbarMwe/black#26|8030
+uT3Tr|r4rk1/1p2p1bp/p1n2pp1/3q1bB1/3P4/5N2/PP1QBPPP/2RR2K1 b - -|f6g5 e2c4 d5c4 c1c4|1430|cmabascp|Alekhine_Defense_Maroczy_Variation|game/OQTSoGiv/black#38|1785
+tgBdy|1n3rk1/2p2pp1/1p5p/rQ1R1b2/p4q2/2P2N1P/PP2BPP1/K6R w - -|d5f5 f4f5 b5f5 a5f5|1433|cmabcpbg|Alekhine_Defense_Scandinavian_Variation|game/XvPZFhpU#37|5892
+rcFfu|r1bq1bkr/ppp1p1p1/1nnpP2p/6N1/8/5Q2/PPPP1PPP/RNB1K2R b KQ -|c6e5 f3f7 e5f7 e6f7|1439|ajarbibkaaaucp|Alekhine_Defense_Normal_Variation|game/j99KmC9w/black#18|4336
+VRSwb|rnbq1rk1/ppp2ppp/5n2/4p1B1/1b6/2NB2P1/PPP1QP1P/2KR2NR b - -|b4c3 d3h7 g8h7 d1d8|1453|cmamarcsaacp|Alekhine_Defense_Maroczy_Variation|game/Hl8Xx5PH/black#16|6108
+7BRvz|2r2rk1/pp2qppp/1n2p3/3pP3/3P4/1PR2N2/P2Q1PPP/2R3K1 b - -|e7b4 c3c8 b4d2 c8f8 g8f8 f3d2|1452|cnbecqab|Alekhine_Defense_Scandinavian_Variation|game/H7GN8Csz/black#38|3242
+udYni|r3kb1r/ppp1pp1p/5p2/7b/qBB5/3Q1P1P/PPP2P2/2KR3R b kq -|h5g6 c4b5 a4b5 d3b5|1419|cnapabcp|Alekhine_Defense_Scandinavian_Variation|game/riW910D2/black#28|4452
+hQfdF|2rqk2r/5p2/p4b1p/1p6/6Q1/P2P1B2/1P1N1PPP/R5K1 b k -|f6b2 a1e1 e8f8 g4b4 f8g7 b4b2|1438|cnapcqab|Alekhine_Defense_Scandinavian_Variation|game/ZpLWKlqf/black#38|28778
+rpjWY|r1bq1rk1/pp1n1ppp/1bp1p3/3n4/2BPN3/P4Q2/1PP1NPPP/R1B2RK1 b - -|d8h4 c1g5 h4g5 e4g5|1472|cncsaacpaw|Alekhine_Defense_Scandinavian_Variation|game/BMRIUX4c/black#20|1422
+9t1mi|r1bqr3/ppp2kbp/6p1/3pn3/8/2P2N2/PP2QPPP/RNB2RK1 b - -|c8g4 f3e5 e8e5 e2g4|1466|cmamapcsabcp|Alekhine_Defense_Krejcik_Variation|game/OUpTQ7KK/black#24|3846
+hCTow|r2qkb1r/pp2pppp/2np4/2p1n3/2P1b3/2NPB1PP/PP2NP2/R2QKBR1 w Qkq -|c3e4 e5f3|1410|bibjcoaa|Alekhine_Defense_Maroczy_Variation|game/tnPkeng7#19|5415
+3XuXx|r2q1rk1/pQpnppbp/6b1/8/8/2PB4/P1PP1PPP/R1B1K1NR w KQ -|g1f3 d7c5 b7c6 c5d3|1494|cmaacp|Alekhine_Defense_Scandinavian_Variation|game/Eynh0RWn#19|9748
+xn2Qy|2rq1rk1/pp3pbp/1n1p2p1/3Pp3/1nP5/1PN1BN1P/P3QPP1/R3K2R b KQ -|b4d5 c3d5 b6d5 c4d5|1484|cmabcp|Alekhine_Defense_Other_variations|game/Cb3QxGbD/black#30|1748
+8U8Qd|2kr3r/ppp2ppp/2N5/2bq3b/Q7/2P1B2P/PP3PP1/R3KB1R b KQ -|c5e3 c6e7 c8b8 e7d5|1409|cnapabcp|Alekhine_Defense_Scandinavian_Variation|game/4VH61VQC/black#24|9945
+63QfF|r2qk2r/pp2pp1p/1n4p1/2pP4/2P3b1/3B1N1P/Pb1N2P1/R2Q1RK1 b kq -|b2a1 d1a1 e8g8 h3g4|1456|cmabcp|Alekhine_Defense_Four_Pawns_Attack|game/isOjmXwF/black#28|1771
+SXQuC|r1bnk2r/2p1bppp/p3p3/1p2P3/2P1B3/4BN2/KP3PPP/3R3R b kq -|c8b7 d1d8 a8d8 e4b7|1484|cnabcp|Alekhine_Defense_Modern_Variation|game/gUfVOi8r/black#28|1338
+N6pBz|r4rk1/pbp5/1p1qp1p1/5p1p/3P1bn1/2PQ1NN1/PPB2PPP/R3R1K1 w - -|e1e6 d6e6 c2b3 b7d5 b3d5 e6d5|1450|cmaqcqab|Alekhine_Defense_Balogh_Variation|game/fGJmdMLz#35|25523
+NugDt|r1bq1rk1/pppp4/2n1pb1P/6N1/3PQ3/2N5/PPP2PP1/R3K2R b KQ -|f6g5 e4g6 g8h8 g6g7|1416|arcsbibkabcp|Alekhine_Defense_Krejcik_Variation|game/kTBGFOuC/black#28|5316
+En1jV|r1b1k2r/pp2qp1p/1n4p1/4n3/Pbp1Q3/2P5/BP2NPPP/RNB1K2R w KQkq -|c3b4 e5d3 e4d3 c4d3|1450|cnaacp|Alekhine_Defense_Kmoch_Variation|game/Ls2nCrNz#29|37696
+GwuQH|2kr1b1r/ppp2ppp/2n1q3/4p1Nb/2P5/1P5P/PB1PBPP1/R2QK2R b KQ -|h5e2 g5e6 e2d1 e6d8|1458|cmaacp|Alekhine_Defense_Scandinavian_Variation|game/MeQdZiSx/black#22|16414
+A379J|rn4k1/pp2p1bp/2pqN1p1/3n1r2/2B5/8/PPPPQPPP/R1B1K2R w KQ -|e6g7 f5e5 e1g1 e5e2|1447|cmcsabascp|Alekhine_Defense_Scandinavian_Variation|game/LP49IKke#25|3013
+DU1dL|r2qr1k1/ppp2ppp/5b2/n1PP4/2pN4/P1NbB2P/1P3PP1/R2QR1K1 b - -|a5b3 d4b3 f6c3 b2c3|1432|cnaacp|Alekhine_Defense_Exchange_Variation|game/2gjHuf3p/black#34|6116
+9IFIp|r2q1rk1/ppp1ppbp/2n5/8/2B5/2B2N2/PPb2PPP/R3QRK1 b - -|d8d6 c3g7 g8g7 e1c3 e7e5 c3c2|1423|axcnapcqcsab|Alekhine_Defense_Scandinavian_Variation|game/IebstUcu/black#22|25637
+nGAQI|rn1qr1k1/ppp2pp1/5b2/3B1b1Q/3P1P2/8/PP1K2P1/RNB4R b - -|g7g6 h5h7 g8f8 h7f7|1438|arbibkaacp|Alekhine_Defense_Other_variations|game/U6Bk0oJM/black#34|9873
+JxRCn|r1bqkb1r/pp3ppp/2n1p3/1B1nP3/2PQ4/4B3/PP3PPP/2KR2NR b kq -|d5e7 d4d8|1473|bibjcoaaas|Alekhine_Defense_Scandinavian_Variation|game/mRM2WtSl/black#20|1539
+oKgKE|r1bq1r1k/ppp3pp/1nn1p3/1N3p2/5N2/1B1P2Q1/PPP2PPP/R4RK1 b - -|e6e5 f4g6 h7g6 g3h3 d8h4 h3h4|1471|arcqbiblabau|Alekhine_Defense_Scandinavian_Variation|game/5U3wEBKh/black#26|21929
+NMG0t|4rb1r/pp1bk1pp/8/2pB4/8/1P6/P1PPKP1P/R1B2R2 w - -|c1a3 e7d6 e2f3 d6d5|1490|cmambaabcp|Alekhine_Defense_Scandinavian_Variation|game/uSC1wvgh#29|3336
+AnNoM|r3r1k1/p2q1ppp/1nR2b2/3p4/3P4/1P6/PB2NPPP/3Q1RK1 w - -|d1c2 e8e2 c2e2 d7c6|1494|cnbcabcp|Alekhine_Defense_Modern_Variation|game/idg3MXFv#35|9869
+PNfEB|r2qk2r/1b1p1p1p/1p2p1p1/pB2P3/3nN2P/P3bN2/1P4P1/R2Q1R1K w kq -|f3d4 d8h4|1407|arbibjabco|Alekhine_Defense_Other_variations|game/MUMGUXk9#33|1750
+y0fD9|2r2rk1/1p4pp/pnnRp3/2p1pbB1/2P5/5N2/PP2B1PP/5RK1 b - -|c6d4 f3d4 c5d4 d6b6|1457|cmcsabcp|Alekhine_Defense_Other_variations|game/1YLXO5HN/black#36|6011
+sDIgl|r4rk1/ppp2pp1/1n1p1q2/8/2P3Q1/P1P1BP2/5P1P/R4RK1 b - -|f6c3 e3d4 c3d4 g4d4|1486|cnabcp|Alekhine_Defense_Exchange_Variation|game/aIhZZz2U/black#34|25590
+gruRj|rn2Rbk1/pp3p1p/2pP2pB/3Q4/3P4/5N2/P2N1PPP/2q3K1 w - -|e8e1 c1e1 f3e1 c6d5 h6f8 g8f8|1455|cncqab|Alekhine_Defense_Normal_Variation|game/zue3NWGs#37|6357
+bi0LA|r4b2/1pk1pN1p/1n1p4/p1pP1p1Q/qnP1b3/N3B3/PP4PP/2KR1B1R w - -|f1e2 b4a2 c1d2 a4b4|1463|bibkabatcp|Alekhine_Defense_Four_Pawns_Attack|game/37sVgabf#35|39951
+MQnCa|2kr1b1r/ppp1nQp1/4N3/4p3/q7/2P3p1/PP1PBPP1/R1B2RK1 w - -|e6d8 h8h1 g1h1 a4h4 h1g1 h4h2|1470|axarcqbiblabau|Alekhine_Defense_Scandinavian_Variation|game/HVgepTdi#29|16487
+fmLVq|r3qrk1/pp1nb1pp/1n2p3/3pP1B1/2pP4/2P2N2/PPQ1N1PP/R4RK1 b - -|e7g5 f3g5 f8f1 a1f1 e8g6 c2g6|1494|cncqab|Alekhine_Defense_Scandinavian_Variation|game/X2x5OZXS/black#32|1769
+ycbgP|2k3rr/1pp2p2/p3b3/2b1p2p/3nP1pP/P1PB1P2/1P1B2PK/R5NR w - -|c3d4 g4g3|1432|bibjabco|Alekhine_Defense_Scandinavian_Variation|game/WcDmKuka#35|5286
+4XGuz|r1bq1rk1/ppp2pbp/2n1p1pB/3n4/4N3/1B5N/PPPQ1PPP/R4RK1 b - -|c6d4 h6g7 d4f3 g2f3|1455|cmabcp|Alekhine_Defense_Balogh_Variation|game/xk1roksO/black#28|2389
+WJKtL|r2qkb1r/pppn1ppp/1n1pp1b1/4P1N1/3P2P1/1QN4P/PP3PB1/R1B2RK1 b kq -|h7h6 g5e6 f7e6 b3e6 d8e7 e6g6|1497|cmapcqaa|Alekhine_Defense_Two_Pawns_Attack|game/T6jXy3aO/black#24|14757
+2zB8Z|2kr3r/ppp2ppp/2n5/2bqp3/6b1/P2P1N2/1PP1BPPP/R1BQR1K1 b - -|c6d4 f3d4 g4e2 d4e2|1404|cnabcp|Alekhine_Defense_Scandinavian_Variation|game/ZBUIJUhe/black#20|18681
+Xg0UU|r2q1rk1/1bpn1ppp/1pn1p3/3pP3/P2P1P2/2NB1N2/6PP/R2Q1RK1 b - -|c6b4 d3h7 g8h7 f3g5 d8g5 f4g5|1473|axcnarcqaaau|Alekhine_Defense_Mokele_Mbembe|game/0Ft0zQxW/black#34|1291
+aqXEL|r2qk2r/p2n1ppp/bb2p3/2PpP3/8/P1N1BN2/5PPP/R2QR1K1 b kq -|d7c5 e3c5 b6c5 d1a4 d8d7 a4a6|1416|cnapcqab|Alekhine_Defense_Other_variations|game/c4k0d8QG/black#32|14609
+waehH|r1bq1rk1/pp3Nbp/2np2p1/8/8/1Q2pN1P/PP4P1/RB3RK1 b - -|d8b6 f7h6 g8h8 b3g8 f8g8 h6f7|1476|anarcqbiblaaaucg|Alekhine_Defense_Exchange_Variation|game/n21lvDFT/black#34|5198
+up1zC|r2q1rk1/pp1nbppp/3pp3/8/2PPb2N/1P2B3/P2QBPPP/3RR1K1 w - -|e2d3 e4d3 d2d3 e7h4|1423|cmcsabcp|Alekhine_Defense_Modern_Variation|game/C4HFo5Xl#33|1153
+RPnuI|2kr3r/ppp2ppp/2n5/2b1p3/6B1/2Pq4/PP3PPP/R1BQR1K1 b - -|f7f5 d1d3 d8d3 g4f5|1465|cmalabcp|Alekhine_Defense_Scandinavian_Variation|game/EqYElPHA/black#24|7098
+CREt8|r7/3qnkpp/p2b1n2/1pp1p3/3pP1b1/1P1P2QP/PNP2PP1/R1B2RK1 b - -|f6h5 g3g4 d7g4 h3g4|1411|cnabcp|Alekhine_Defense_Scandinavian_Variation|game/nXl9s7uc/black#34|15646
+XTonc|r3k2r/ppp2ppp/3bp3/3q1b2/3B4/3P3P/PPP1BPP1/R1Q1K2R w KQkq -|d4g7 d5g2 g7h8 g2h1|1494|cnapabcp|Alekhine_Defense_Scandinavian_Variation|game/unGIErXD#25|1455
+pKTyk|rn1qk2r/ppp1ppbp/1n1pb1p1/4P3/2PP1P2/2N1B3/PP2B1PP/R2QK1NR b KQkq -|e6c4 e2c4 b6c4 d1a4|1425|cmaacp|Alekhine_Defense_Four_Pawns_Attack|game/8Ih8aTcq/black#16|1446
+kt6pY|r2q1rk1/pp3p1p/2nQbnp1/4p3/P3P3/2N2N2/1PP2PPP/2KR1B1R w - -|f3e5 d8d6 d1d6 c6e5|1499|cmalbeabcp|Alekhine_Defense_Other_variations|game/JHnbp3hh#27|5041
+vNbCJ|3r1rk1/pp3ppp/1q2bb2/3p4/3P4/P1N5/1P2BPPP/R2Q1RK1 b - -|f6d4 c3a4 d4f2 f1f2|1482|cmabcp|Alekhine_Defense_Maroczy_Variation|game/p20ZT6vd/black#36|3899
+xANbs|r3kb1r/p2ppppp/q1n5/1NP1P3/8/1Q2Bb2/PPP1NP1P/2KR4 b kq -|a6b7 b5d6 e7d6 b3b7|1427|cmamabcp|Alekhine_Defense_OSullivan_Gambit|game/4CbeLYBj/black#26|2427
+o1qjT|2k4r/p1p2p1p/1p2p3/4bb2/2B5/2P1B1P1/PP3P1P/3R2K1 b - -|h8d8 c4a6 c8b8 d1d8|1452|bcacbibkcaatcp|Alekhine_Defense_Scandinavian_Variation|game/77m51kZh/black#32|1336
+qvd5g|r5k1/1ppqb1pp/p1n1pr2/2PpR3/PP1P2B1/2N5/4QPPP/R5K1 w - -|g4e6 f6e6 e5e6 c6d4 e6e7 d4e2|1493|cmapcqab|Alekhine_Defense_Modern_Variation|game/a4x5RTTH#37|17449
+jxnz5|r1bq1r1k/pp1p2pB/1nn1p3/1Nb4Q/2P2p2/5N2/PP3PPP/R3K2R b KQ -|f8f6 h7g6 h8g8 h5h7 g8f8 h7h8 f8e7 h8g7 f6f7 g7f7|1410|bcambaarbibnabcr|Alekhine_Defense_Normal_Variation|game/I1lcQNa7/black#30|34853
+UXmAU|r2q1rk1/ppp2ppp/2n1p3/4P3/3PN1b1/2PQnN2/PPB3PP/2R2RK1 b - -|e3f1 e4f6 g7f6 d3h7|1468|amarbibkabaucp|Alekhine_Defense_Other_variations|game/qPWTDe4U/black#28|7622
+VrswA|r1b1k1r1/pp1nnp1Q/5qp1/2P1p3/1P6/P4N2/4BPPP/RN3RK1 w q -|b1c3 g8h8 c3e4 h8h7 e4f6 d7f6|1483|cmcqabaw|Alekhine_Defense_Two_Pawn_Attack|game/Me1XPllK#37|3851
+X3OLn|r1bqk2r/ppp1p1bp/2np4/P6Q/2PP4/3p4/1P3P1P/RNB1K1NR b KQkq -|e8d7 h5g4 d7e8 g4g7|1456|cmapabcp|Alekhine_Defense_Two_Pawns_Attack|game/zX1VgswT/black#26|6224
+khGoU|rn1qkb1r/ppp1pppp/3p4/3nP3/2BP2b1/5N2/PPP2PPP/RNBQK2R b KQkq -|d5b6 c4f7 e8f7 f3g5 f7g8 d1g4|1449|akaxcnamcqcsctaaau|Alekhine_Defense_Modern_Variation|game/SSuyCEnT/black#10|6124
+I3SBT|r1bq1rk1/pp2ppbp/6p1/2p1P3/2BP2n1/2N5/PPP3PP/R1BQ1RK1 w - -|f1f7 f8f7 c4f7 g8f7|1403|cnaacp|Alekhine_Defense_Other_variations|game/IIsmUp2l#21|1182
+uWfHH|r2q1rk1/p3ppbp/2Qpn1p1/2nN4/2P5/7P/PPB2PP1/1RB2RK1 b - -|a8c8 c6c8 d8c8 d5e7 g8h8 e7c8|1478|cmaxapcqaaau|Alekhine_Defense_Other_variations|game/MUL0H7Z1/black#32|7395
+iXXJS|r5k1/pp1n2p1/2pb2qp/3ppr1n/8/2PP2PP/PP3PB1/R1BQRNK1 b - -|f5f2 g1f2 a8f8 f2g1|1471|cmbbaqcsabcp|Alekhine_Defense_Maroczy_Variation|game/hXoLskX4/black#36|1091
+qQvHS|rn1qkb1r/ppp2ppp/1n1p4/8/2PP2b1/5N2/PP3PPP/RNBQKB1R w KQkq -|c1g5 g4f3 g5d8 f3d1|1445|cnaacp|Alekhine_Defense_Other_variations|game/dw4bxl3m#13|10833
+JCk35|rnbqkb1Q/ppp1pp1p/8/8/3P4/8/P1PB1PPP/4KBNR b Kq -|b8c6 d2h6 d8d4 h8f8|1443|cmcsctabascp|Alekhine_Defense_Scandinavian_Variation|game/wwYVbW0W/black#18|2841
+ZIHVI|r2qkb1r/ppp2ppp/3p4/4N3/2B3b1/2P5/PP3PPP/R1BQ1RK1 b kq -|g4d1 c4f7 e8e7 c1g5|1436|akbibkabcp|Alekhine_Defense_Two_Pawn_Attack|game/2tOOM4GN/black#22|29961
+qGQlw|r2q1rk1/1p2bppp/p1n5/3pP3/3P4/1Q2BN2/PP4PP/3R1RK1 w - -|b3b7 c6a5 b7a8 d8a8|1480|cmabcpaw|Alekhine_Defense_Other_variations|game/BCInqrQS#35|1930
+Ydplm|r4rk1/pb3ppp/2q1pn2/8/2PPn3/2P2N1P/P1Q1BPP1/R1B2R1K w - -|f3e5 e4g3 f2g3 c6g2|1444|amarbibkabaucp|Alekhine_Defense_Scandinavian_Variation|game/T4aACXck#31|8180
+fLHnR|r2q1rk1/ppp1bppp/3p4/3NpQn1/4PP2/2PP2N1/PP4PP/R4RK1 b - -|g7g6 d5e7 d8e7 f5g5 e7g5 f4g5|1445|cnarcqab|Alekhine_Defense_Maroczy_Variation|game/0XobOJ2d/black#28|11719
+zS5Id|r1bq1r2/pp4k1/1n1pp1p1/7p/2P2Pn1/1PN5/P3B1PP/2RQK1NR w K -|h2h3 d8h4 e1d2 g4f2|1474|cncsabcp|Alekhine_Defense_Exchange_Variation|game/F8khaMeO#31|12913
+vFOrW|r3k2r/pppq1ppp/4p3/2P1Pb2/1bnP4/2N1BN2/PP4PP/2RQK2R w Kkq -|e3f2 c4b2 d1b3 b2d3|1443|cncsabcp|Alekhine_Defense_Four_Pawns_Attack|game/PadkyCfa#27|3957
+OAzXh|3r1rk1/pR2pp1p/2n3p1/2q2b2/2P5/2P2N2/P3BPPP/3Q1RK1 w - -|d1b3 c6a5 b3b2 a5b7|1402|cnapabcp|Alekhine_Defense_Scandinavian_Variation|game/Je3ogwCa#31|13929
+EkdnL|r1b1kr2/pp4p1/1bnQp1qp/4N3/7B/2P5/PP3PPP/RN2R1K1 b q -|c6e5 d6e7|1486|bibjcoaa|Alekhine_Defense_Normal_Variation|game/LV1WBKij/black#34|4244
+meeXI|r1bqkb1r/ppp1pppp/1n6/n3P3/3P4/1B3N2/PPP3PP/RNBQK2R b KQkq -|c8g4 b3f7 e8f7 f3g5 f7e8 d1g4|1476|akaxcnamcqaaau|Alekhine_Defense_Normal_Variation|game/CWYp9cmJ/black#16|1776
+WDr9x|2kr3r/p4ppp/2pbpn2/q7/6b1/P1NP1N2/1PP2PPP/R1BQ1RK1 w - -|c1g5 g4f3 d1f3 a5g5|1413|cmalabcp|Alekhine_Defense_Scandinavian_Variation|game/UwwOncBO#21|2699
+wIZaH|r2q1rk1/pp2ppbp/1nnp2p1/3P4/2P2Bb1/5N2/PP1NBPPP/R2Q1RK1 b - -|c6d4 f3d4 g4e2 d4e2|1452|cnabcp|Alekhine_Defense_Modern_Variation|game/SO754XMb/black#22|4684
+i5ZvE|r1b1k2r/pp2ppb1/n1p3p1/4P1Np/3q4/P1N4P/1PP1QPP1/3R1RK1 b kq -|d4e5 d1d8 e8d8 g5f7 d8e8 f7e5|1464|cmaxbcapcqabau|Alekhine_Defense_Scandinavian_Variation|game/4cPSGrFt/black#34|5691
+seaBW|2kr3r/ppp1ppbp/4b3/2n5/5N2/2PB4/PP1B1PPP/R3K2R w KQ -|f4e6 c5d3 e1e2 f7e6|1409|cmaqbeabcp|Alekhine_Defense_Scandinavian_Variation|game/omnzNCtV#23|1044
+QmtG5|r1b1k1r1/pp2qp1p/4pbp1/2pp4/7Q/1PNP1N2/1PP2PPP/R1B1K2R w KQq -|h4h7 g8h8 h7h8 f6h8|1411|cmaacpaw|Alekhine_Defense_Krejcik_Variation|game/EN9deM9X#27|4830
+1sKst|rn2kb1r/pp1bqppp/8/1B1pp3/8/1Q1P4/PPP2PPP/R1B1K1NR w KQkq -|b3d5 e7b4 c1d2 b4b5 d5b5 d7b5|1444|cncqaa|Alekhine_Defense_Scandinavian_Variation|game/VtikOkXV#19|9205
+08s2r|r3k2r/ppp1qpp1/1n2p2p/n3P3/P1PP4/2PQ1N1P/6P1/R1B1K2R b KQkq -|a5c4 a4a5 c4a5 a1a5|1495|cnabcp|Alekhine_Defense_Four_Pawns_Attack|game/Q9TIdP6j/black#30|5851
+tQzfP|r2qk2r/ppp1bppp/1nnp4/8/3P4/2N2B2/PP2QPPP/R1B1R1K1 b kq -|e8g8 f3c6 b7c6 e2e7|1405|cmaacp|Alekhine_Defense_Two_Pawn_Attack|game/wiS4Qrh4/black#24|1568
+nLgOD|2kr1b1r/2p2ppp/2p5/8/6b1/4BN2/q3BPPP/4QRK1 b - -|f8b4 e1b4 a2e2 b4g4|1405|cnaqabcp|Alekhine_Defense_Scandinavian_Variation|game/qj6Ckrgu/black#30|25063
+MvSfV|rn2kb1r/pQpp1ppp/8/2pN4/2B5/2P1B1P1/P3KP1P/q7 b kq -|f8d6 b7c8|1462|bibjabco|Alekhine_Defense_Two_Pawns_Attack|game/dWmWqM8Q/black#34|1254
+UH214|r3kb1r/p1q2ppp/2p2n2/8/8/2N2Q2/PPPP1P1P/R1B1K1R1 w Qkq -|c3b5 c7e5 f3e3 e5e3 f2e3 c6b5|1407|cmapcqab|Alekhine_Defense_Scandinavian_Variation|game/45xaoORK#23|15068
+mUuew|2kr3r/pp3pp1/2p1p3/3pPb1p/qP5P/2P1BP2/1PPQ2P1/1K1R1B1R w - -|d2d4 a4c2 b1a1 c2a4|1477|bibkabatcp|Alekhine_Defense_Samisch_Attack|game/3hxjbcfP#35|2446
+ZNIbM|r3k1r1/pp3BBp/2nb4/2p1p3/8/3P4/PPP3PP/R2b1RK1 b q -|e8e7 f7g8 a8g8 g7f6 e7e6 a1d1|1461|cnaocqab|Alekhine_Defense_Scandinavian_Variation|game/5yaCWGKK/black#30|1264
+3lCjJ|2kr4/ppp2ppp/2n1p3/6Nb/6q1/1PP1QP2/P1P3PP/5RK1 b - -|g4h4 g2g3 h4g5 e3g5|1483|cmabcpaw|Alekhine_Defense_Samisch_Attack|game/Udszn30V/black#34|4526
+mw2O5|r1b1r2k/p4pbp/2p3p1/2p5/3n4/P1BP4/1PP2PPP/1R1QK2R w K -|e1d2 g7h6 f2f4 h6f4|1448|bibkabcp|Alekhine_Defense_Scandinavian_Variation|game/KXQTo7aM#35|10841
+3odvQ|r3k2r/1pq2ppp/2n5/2bQPp2/5B2/P1N5/5PPP/R3R1K1 b kq -|c6d4 e5e6 c7c6 e6f7|1411|ajakcnbaancsabcp|Alekhine_Defense_Brooklyn_Variation|game/02xJeTRy/black#36|17836
+9CtWO|r4rk1/2p1qpp1/p1Qpp2p/4P3/2PP2b1/5N2/Pn1N1PPP/1R3RK1 b - -|f8b8 b1b2 b8b2 c6a8|1468|cmbcabcp|Alekhine_Defense_Other_variations|game/KQe4a0eY/black#32|14086
+Gf46t|rnbqk2r/pp1n1ppp/4p3/2bpP3/5P2/3B1N2/PBP3PP/R2Q1R1K b kq -|e8g8 d3h7 g8h7 f3g5 d8g5 f4g5|1431|cmaxarcqaaau|Alekhine_Defense_Scandinavian_Variation|game/51XRbZKh/black#20|10253
+gr3sC|r1b2rk1/ppp2pb1/1n2p1p1/7p/5Qnq/1BNP4/PPPBNP2/2KR2R1 b - -|g7h6 g1g4 h6f4 g4h4|1448|cmabcp|Alekhine_Defense_Scandinavian_Variation|game/9ZHKnRyP/black#28|14000
+0Z5rN|r3kb1r/ppp1p1p1/7p/3p1p2/6b1/1BPPRQ2/PP1K1P2/RNB3q1 w kq -|f3d5 g1f2 e3e2 f2e2|1474|bibkabcp|Alekhine_Defense_Krejcik_Variation|game/raxDFF97#37|18395
+k6jl1|2r1k2r/pp1qppbp/n2p4/3P1p2/2Q5/P1N2N2/1P3PPP/R1B1K2R w KQk -|c4b5 g7c3 b2c3 d7b5|1441|cnabcp|Alekhine_Defense_Other_variations|game/F2prhEBS#31|10074
+wRW8D|rn1qkb1r/pppbpppp/8/1Q2P3/8/8/PPP2PPP/RNB1K1NR w KQkq -|b5b7 d7c6 b7b3 c6g2|1492|cmbdaacp|Alekhine_Defense_Balogh_Variation|game/gCmM7rVg#17|41080
+Bg5ZZ|rnbqk2r/pppp1pp1/4pn2/2b3Bp/2B1P3/2NP4/PPP2PPP/R2QK1NR b KQkq -|c5f2 e1f2 f6g4 d1g4 h5g4 g5d8|1486|cmaqcqcsaaaw|Alekhine_Defense_Other_variations|game/iSR9aUJM/black#10|4902
+1kVZm|rn1qk2r/pp3ppp/1n1bb3/2p5/2P5/5N2/PP2BPPP/RNBQK2R b KQkq -|e6c4 e2c4 b6c4 d1a4 b8d7 a4c4|1439|cnapcqaa|Alekhine_Defense_Two_Pawn_Attack|game/wVGJTPf2/black#18|1120
+j20vV|rn1q1r2/ppp3kp/1n1b2p1/3p4/3P2Q1/1BN3N1/PPP3PP/R1B3K1 b - -|d8f6 g3h5 g7h8 h5f6|1424|cncsabascp|Alekhine_Defense_Normal_Variation|game/4fTqQNz2/black#30|19453
+bJ0xM|r2qk2r/p3ppbp/1np3p1/1B2N3/8/8/PP4PP/1RBQ1RK1 b kq -|d8d1 b5c6 e8f8 f1d1|1477|cmapbeabcp|Alekhine_Defense_Four_Pawns_Attack|game/9uIRowHY/black#32|3201
+tChAC|rnbq1rk1/2p2ppN/p3p1n1/1p1pP3/3PN3/1BP5/PP3PPP/R2Q1RK1 b - -|g8h7 d1h5 h7g8 e4g5 d8g5 h5g5|1464|cncqab|Alekhine_Defense_Normal_Variation|game/jF2dYWHp/black#28|2395
+kNQre|r2q1b1r/ppp1pkpb/1n1p4/2P5/5PQN/2N4P/PP3KP1/n1B2B1R b - -|b6d7 f1c4 f7e8 g4h5 g7g6 h4g6|1487|cncqab|Alekhine_Defense_Four_Pawns_Attack|game/IeQtfPLu/black#32|1991
+Bw1rN|r4k2/pbp2p1p/1p1qp1p1/8/1b1n4/2P2QP1/P1P1NP1P/3RKB1R w K -|f3b7 d4c2|1435|bubibjabco|Alekhine_Defense_Other_variations|game/fewZvhf4#29|16869
+hltls|r3k2r/ppp1qpbp/2n5/8/4p1b1/2P2N1P/PP2QPP1/2BRKB1R b Kkq -|e4f3 e2e7 c6e7 h3g4 f3g2 f1g2|1447|cmcqab|Alekhine_Defense_Scandinavian_Variation|game/5xK13Tr5/black#24|33942
+vAYMU|3r1rk1/p1bn1ppp/2p5/8/3P3q/1P4N1/P1P2PPP/R1BQ1RK1 w - -|d1h5 c7g3 h5h4 g3h4|1436|cmabcp|Alekhine_Defense_Scandinavian_Variation|game/K9nrUIgY#29|1223
+S29OO|rn1q1rk1/pp2bppp/1npp4/7b/2PP4/2NBBN1P/PP3PP1/R2QK2R w KQ -|d3h7 g8h7 f3g5 e7g5 d1h5 g5h6|1476|cmaqcqaa|Alekhine_Defense_Exchange_Variation|game/5sgTvqfZ#21|1326
+vcXEd|r3k2r/1p3ppp/p3p3/3n1b1q/1b6/2NPB1PP/PPPQ1P2/2KR1B1R w kq -|g3g4 f5g4 h3g4 h5h1|1414|cmabcp|Alekhine_Defense_Scandinavian_Variation|game/uZu6BYgp#27|3793
+Nu5sC|1r1qk2r/1p3ppp/p3p3/3pP3/1QnP4/1P3B1P/P4PP1/2R2RK1 b k -|d8a5 c1c4 a5b4 c4b4|1467|cmabcp|Alekhine_Defense_Mokele_Mbembe|game/aEq3k0we/black#36|1212
+m7hOD|r2q1rk1/ppp1bppp/2n1bp2/8/2PP4/3B1N2/P1P2PPP/R1BQ1RK1 b - -|c6d4 f3d4 d8d4 d3h7 g8h7 d1d4|1462|cnamarcqaa|Alekhine_Defense_Scandinavian_Variation|game/GsUwjdCn/black#20|3948
+lPghn|rnb1k2r/ppp1ppbp/8/1Q6/8/2P5/PPqB1PPP/R3KBNR b KQkq -|b8c6 f1d3 c2d2 e1d2|1491|cncsaacpaw|Alekhine_Defense_Scandinavian_Variation|game/5FR0mhoY/black#20|9829
+t0xWK|r3qrk1/p1p2p1p/1p4pB/2bpn3/Q7/5P2/PPB2P1P/RN2R1K1 w - -|h6f8 e5f3 g1g2 f3e1|1419|cnapabcp|Alekhine_Defense_Balogh_Variation|game/YUmxS2SU#37|10133
+p9Xw4|2r1k2r/1p3ppp/2n1pn2/qB6/3B4/2b2Q2/PPP2PPP/2KR3R w k -|d4c3 a5b5 c3f6 g7f6|1433|cmaqabcp|Alekhine_Defense_Scandinavian_Variation|game/4vikcllP#27|2053
+dnErB|5rk1/pp3pp1/5q1p/8/3r4/P2B4/2P2PbP/RQ3RK1 w - -|g1g2 d4g4 g2h1 f6f3|1413|bibkabcp|Alekhine_Defense_Scandinavian_Variation|game/6HbRtnn5#35|26490
+PMUxu|r2q1r1k/1b1nbppB/1pn1p3/3p4/3P4/1P3N2/PBQN1PPP/R4RK1 w - -|h7d3 c6b4 c2b1 b4d3 b1d3 b7a6|1471|cmcqab|Alekhine_Defense_Other_variations|game/bRNR0C6m#31|9630
+bWXuE|r1bqkb1r/pp2pppp/2n5/1Bp1P3/3p1B2/2P2P2/PPP3PP/R2QK1NR w KQkq -|c3d4 d8a5 c2c3 a5b5|1494|cmapaacp|Alekhine_Defense_Scandinavian_Variation|game/NeSFK4iK#15|31438
+CeEi0|1rbq1rk1/p1p1pp1p/1p4pQ/8/3P4/2PBP3/PP1N2PP/R5K1 b - -|d8d6 d2e4 d6e6 e4g5|1478|cmcsabcp|Alekhine_Defense_Modern_Variation|game/vAn6WdJs/black#36|3208
+XR4Bz|r3kb1r/p2n1ppp/b3p3/q1ppP1N1/3B4/2N2Q2/PPP2PPP/R3K2R b KQkq -|c5d4 f3f7 e8d8 g5e6 d8c8 f7e8 c8b7 e8d7|1458|akcnbcabcr|Alekhine_Defense_Scandinavian_Variation|game/lO8WnnZO/black#26|1616
+FTx0h|r2qk2r/ppp2ppp/2n1p3/3BPb2/3P4/b1P2N2/PP4PP/R1BQ1RK1 b kq -|a3b2 d5c6 b7c6 c1b2|1406|cmbeaacp|Alekhine_Defense_Other_variations|game/Ek9d0aIm/black#22|14899
+5VWwG|1rbqkb1r/p1p2ppp/1p2p3/4P3/3nQ3/3B1N2/PPP2PPP/RN2K2R b KQk -|c8b7 e4d4 d8d4 f3d4|1474|cmaacp|Alekhine_Defense_Other_variations|game/o2Q1tRmv/black#22|1527
+gj3ei|r4rk1/p1p1qppp/4p3/2pn4/3PQ3/5N2/PPP2PPP/R3R1K1 b - -|c5d4 e4d5 e6d5 e1e7|1451|cnamcsabcp|Alekhine_Defense_Modern_Variation|game/cxnOsG6h/black#30|3353
+LTOxe|4rrk1/pppqbppp/2n5/1Q1p4/3Pb3/1BP2N2/PP3PPP/R1B1R1K1 w - -|f3e5 c6e5 b5d7 e5d7|1460|cmabcp|Alekhine_Defense_Scandinavian_Variation|game/r5ZN5g4m#27|3453
+DIZVN|r4bk1/ppp4p/2n2B2/3q4/3p4/2P4P/PP4P1/R2Q2K1 b - -|d5f5 d1b3 f5e6 b3e6|1469|bibkabcp|Alekhine_Defense_Normal_Variation|game/rJ6CuclK/black#38|28950
+trJoi|r1bq1rk1/ppp2ppp/4p3/4P3/2Q2n2/P4N2/1PP2RPP/RN4K1 b - -|d8d1 f2f1 d1e2 c4f4|1492|cmbbabcp|Alekhine_Defense_Balogh_Variation|game/kNck50vz/black#30|1245
+UjAAJ|r2q1rk1/p1p2ppp/1pbbp3/8/3P4/2P2N1P/PP3PP1/R1BQR1K1 w - -|c1g5 c6f3 g5d8 f3d1 d8c7 d6c7|1491|cncqab|Alekhine_Defense_Brooklyn_Variation|game/WUJ0yDh7#29|11613
+hUZUQ|r3qrk1/ppp1p1bp/1n4p1/3P1p2/2P1p3/1BN4P/PP2QPP1/R4RK1 b - -|c7c5 d5c6 b7c6 c4c5 g8h8 c5b6|1431|cmambacicqcsab|Alekhine_Defense_Two_Pawn_Attack|game/YmhC30jz/black#32|5412
+cBZFC|rn1qkb1r/ppp1pppp/8/3nPb2/2B5/5N2/PPP2PPP/RNBQK2R b KQkq -|d5b4 c4f7 e8f7 d1d8|1468|akcnbcaacp|Alekhine_Defense_Modern_Variation|game/ndt5vJ2e/black#12|38749
+A3phT|r2qr1k1/pp2bppp/1nn5/2pp3b/5B2/PB1P1N1P/1PPNQPP1/R3R1K1 b - -|e7d6 e2e8 d8e8 e1e8 a8e8 f4d6|1489|cmarcqab|Alekhine_Defense_Normal_Variation|game/LPzNHSAd/black#28|3894
+bq0tR|r1b1k2r/pp3ppp/1q2p3/3NP3/1b6/5B2/PP1B2PP/R2QK2R b KQkq -|e6d5 d1a4 c8d7 a4b4 b6b4 d2b4|1412|cmcqab|Alekhine_Defense_Other_variations|game/YJhv4TKP/black#26|5246
+mmzWU|r1bqnrk1/pp2b1p1/1n2p1N1/2p4Q/2PP1P2/4B3/PP5P/RN3RK1 b - -|f8f5 h5h8 g8f7 g6e5 f5e5 f4e5|1492|cnambaarcqaa|Alekhine_Defense_Two_Pawn_Attack|game/0RUWt5bG/black#32|4284
+3AXHg|r2q3r/pp2kppp/2nNp3/2n1P3/1b1NQ3/8/PP4PP/R1B2RK1 b - -|c5e4 f1f7|1432|bybibjabco|Alekhine_Defense_Four_Pawns_Attack|game/MbzFTSo6/black#32|3824
+1ISMA|rq2kb1r/pp4pp/2p1pp2/4n3/4NQ2/4B3/PP3PPP/R2R2K1 b kq -|b7b6 e4f6 g7f6 f4f6 b8c7 f6h8|1435|cmcqab|Alekhine_Defense_Modern_Variation|game/2pzg7GHG/black#32|1912
+qOhJP|r4bk1/pppq1ppp/1B4b1/4rN2/4N1Q1/1P1P4/1PP3PP/R4R1K b - -|g6f5 e4f6 g8h8 f6d7 f5g4 d7e5|1453|cnarcqabas|Alekhine_Defense_Scandinavian_Variation|game/34OG2Hqc/black#36|16679
+wH11Y|r2qk2r/pp2ppbp/1nnp2p1/8/3P4/2NBBP1P/PPPQ1P2/R3K2R b KQkq -|c6d4 e3d4 g7d4 d3b5 e8f8 d2d4|1403|cmamcqcsab|Alekhine_Defense_Samisch_Attack|game/dMbQbRJp/black#22|1852
+ewfEc|r3r1k1/pp1n1ppp/2pb4/3q4/B1PppP2/1P1P3P/P3QP2/R1B2RK1 b - c3|e4d3 e2e8 a8e8 c4d5|1461|cmarabcp|Alekhine_Defense_Scandinavian_Variation|game/xrVKNC9Z/black#30|2133
+GxrUA|2rq1rk1/pb3pb1/1p4pp/3np3/4B3/2P2N2/PP3PPP/R1BQ1RK1 b - -|d5c3 d1d8 c3e2 g1h1 f8d8 e4b7|1423|cmcqaa|Alekhine_Defense_Scandinavian_Variation|game/I6TaoJ6h/black#34|1370
+qJaID|rn1qkb1r/ppp1pppp/3p4/3nP3/2B2Pb1/5N2/PPPP2PP/RNBQK2R b KQkq -|d5b6 c4f7 e8f7 f3g5 f7e8 d1g4|1434|cmakaxamcqaaau|Alekhine_Defense_Normal_Variation|game/JRdLM43U/black#10|2106
+AieKH|r1bqk2r/pp3ppp/3bp3/3pN3/3P4/8/PPP1QPPP/RN3RK1 b kq -|f7f6 e2h5 g7g6 e5g6 h7g6 h5h8|1428|cmcqab|Alekhine_Defense_Balogh_Variation|game/lrYETtOc/black#22|7068
+9gx8m|r4rk1/p1p1qppp/2n1p3/2p1P1N1/3PN1b1/3Qn3/PP2B1PP/R4RK1 b - -|g4e2 e4f6 g7f6 d3h7|1439|amarbibkabaucp|Alekhine_Defense_Four_Pawns_Attack|game/phGJA10x/black#32|7514
+X2VeU|2kr1b1r/ppp2ppp/2n1p3/8/8/4BB2/PP3PPP/2RR2K1 b - -|c6e7 f3b7 c8b7 d1d8|1420|cmbcabatcp|Alekhine_Defense_Scandinavian_Variation|game/Z18zqFBx/black#34|31632
+pitSc|rnbq1rBk/ppp2pp1/4p3/6N1/3P1b2/2PQ4/PP3P1P/RN2K2R b KQ -|f7f5 d3h3 h8g8 h3h7|1490|bibkabaucp|Alekhine_Defense_Normal_Variation|game/YdPhJlGv/black#30|2465
+rDdEe|r2qkb1r/p1p2p1p/1p2p1p1/3nPnN1/6P1/8/PPP2Q1P/RNB2RK1 w kq -|g4f5 f8c5 f2c5 b6c5|1444|cmaaascp|Alekhine_Defense_Other_variations|game/IzH4tFAR#25|2702
+2aeoB|2rq1rk1/1pn1bppp/4p3/p2n4/P1pP1N2/2P2N1P/1P2QPP1/R1B2RK1 w - -|e2c4 d5f4 c1f4 c7d5 c4b5 d5f4|1420|cmcqaa|Alekhine_Defense_Scandinavian_Variation|game/Iu0tE9It#33|8289
+1bFfc|rnb1kb1r/ppp1pppp/5n2/6N1/3q4/2NB4/PPP2PPP/R1BQK2R b KQkq -|c8g4 d3b5 d4d7 b5d7|1475|cnaacp|Alekhine_Defense_Scandinavian_Variation|game/AkrQnysR/black#12|40334
+XNXgt|r3k2r/pbp1ppbp/1pn3p1/5qN1/5B2/3P2P1/PPP2PBP/R2Q1RK1 b kq -|e8c8 g2h3 f5h3 g5h3|1414|cnabascp|Alekhine_Defense_Other_variations|game/668SX3L7/black#22|7575
+hjY0z|rn1qkb1r/pp2pppp/2pp4/3nP3/2BP2b1/5N2/PPP2PPP/RNBQ1RK1 b kq -|d5b6 c4f7 e8f7 f3g5 f7g8 d1g4|1498|akaxcnamcqaaau|Alekhine_Defense_Normal_Variation|game/jZnD7cYn/black#12|1601
+cQ4Ys|r1bqkbnr/ppp1ppp1/3p4/4P1p1/8/1B6/PPP2PPP/RNBQK2R b KQkq -|d6e5 b3f7 e8f7 d1d8|1455|akcnbcaacp|Alekhine_Defense_Brooklyn_Variation|game/KQP8ATIR/black#16|42941
+o1JxZ|rn1qkb1r/ppp1pppp/3p4/3nP3/2BP2b1/5N2/PPP2PPP/RNBQK2R b KQkq -|d5b6 c4f7 e8f7 f3g5 f7g8 d1g4|1418|cmakaxamcqaaau|Alekhine_Defense_Modern_Variation|game/UAK8b3kZ/black#10|41668
+SLti4|2rr2k1/p3bppp/1pn5/1BP1P2b/2p5/B4N1P/P4PP1/R2R2K1 b - -|c6e5 d1d8 c8d8 f3e5|1471|cmbearabcp|Alekhine_Defense_Scandinavian_Variation|game/wyvzgceu/black#34|3942
+brbb9|rn1qk2r/ppp3bp/1n1pbpp1/8/2PP4/2N1BN1P/PP3PP1/R2QKB1R b KQkq -|e6c4 f1c4 b6c4 d1a4 c7c6 a4c4|1406|cnaoapcqab|Alekhine_Defense_Two_Pawn_Attack|game/Dwuppl9u/black#20|21593
+fH5Rh|r3kb1r/pp3ppp/4p3/1N2P3/8/4BP1n/PPP1KRqP/R2Q4 b kq -|h3f2 b5c7 e8e7 e3c5|1473|apbibkabcp|Alekhine_Defense_Other_variations|game/FG83m10q/black#38|28421
+MRQaZ|r2qk2r/pp1b1ppp/nn6/2bPP3/2p5/P1N2N2/1P2B1PP/R1BQK2R w KQkq -|f3d4 d8h4 g2g3 h4d4 d1d4 c5d4|1417|cncqaa|Alekhine_Defense_Four_Pawns_Attack|game/DHwkA9U6#25|1139
+bSARp|r3k2r/2p1qpp1/p3p3/1pbpP2P/1Pn5/2PQ1NB1/P1P2P2/2KR3R w kq -|b4c5 e7c5 d1g1 c5a3 c1d1 c4b2 d1e2 b2d3|1419|cmapabcr|Alekhine_Defense_Samisch_Attack|game/cAcRkKNr#35|4416
+yv3YK|r2qr1k1/pp3ppp/1n1p1b2/2pPn3/2P1QP2/2NB3P/PP1B2P1/R3K2R w KQ -|f4e5 e8e5 e1g1 e5e4|1401|cmabascp|Alekhine_Defense_Exchange_Variation|game/3hZwJFel#29|6934
+KPLbu|r2qkb1r/ppp2ppp/1nn1p3/7b/3P4/1BN2N1P/PPP2PP1/R1BQ1RK1 b kq -|c6d4 d1d4 h5f3 d4d8 a8d8 g2f3|1467|cncqaa|Alekhine_Defense_Scandinavian_Variation|game/jNpEoJUj/black#18|1612
+9fTbt|r2qk2r/ppp1nppp/2n1p3/4P3/3P2b1/P1N2N2/1PP3PP/R2QKB1R b KQkq -|c6d4 d1d4 g4f3 d4d8 a8d8 g2f3|1491|cmcqaa|Alekhine_Defense_Other_variations|game/nhrAbmdA/black#20|1657
+LmjnW|r1b4r/ppp2k1p/3bp1q1/3p1n2/8/2PQ1N2/PP1P1PP1/RNB1K2R b KQ -|g6g2 h1g1 g2g1 f3g1|1449|cmcsabcp|Alekhine_Defense_Krejcik_Variation|game/Oz40Cl3B/black#26|2482
+HVnLj|r1bq1rk1/1ppnb1p1/3p4/p4pNQ/PnPPN2P/4B3/1P3PP1/R3K2R b KQ -|d7f6 e4f6 f8f6 h5h7 g8f8 h7h8|1412|arcqbiblab|Alekhine_Defense_Other_variations|game/qxDv3Isv/black#30|1159
+y0U39|r1bq1bkr/ppp1p1pp/1nnpP3/6N1/8/5Q2/PPPP1PPP/RNB1K2R b KQ -|c6e5 f3f7 e5f7 e6f7|1470|ajarbibkaaaucp|Alekhine_Defense_Normal_Variation|game/tJBVi2oC/black#16|32847
+fwnIx|2kr1b1r/ppp1pppp/2n5/3q3b/8/3P1N1P/PPP1BPP1/R1BQ1RK1 b - -|c6d4 f3d4 h5e2 d4e2|1485|cnaacp|Alekhine_Defense_Scandinavian_Variation|game/LJbbx6w5/black#18|13795
+u0tNg|4r1k1/pp3ppp/5b2/8/8/2P4P/PP1P1PP1/R1B3K1 w - -|d2d4 e8e1 g1h2 f6g5 c1g5 e1a1|1432|cmaccq|Alekhine_Defense_Scandinavian_Variation|game/dSZurMVv#35|24660
+ZbhyG|3r1rk1/pp3ppp/n2bp3/2p5/2PP3q/P3B3/1P3PPP/R2QRNK1 w - -|d4c5 d6h2 f1h2 d8d1|1411|cmamarcsabcp|Alekhine_Defense_Modern_Variation|game/ATU7iXCD#37|13258
+x4PU3|r1bqk2r/pp2ppbp/1n1p2p1/3Pn3/2P2B2/2N2N1P/PP3PP1/R2QKB1R b KQkq -|e5c4 f1c4 b6c4 d1a4 b7b5 a4b5 d8d7 b5c4|1446|cnapaacr|Alekhine_Defense_Exchange_Variation|game/pSUkNmB0/black#20|21458
+zc6ww|rnb1kb1r/pp3ppp/1n6/2pNP3/2P1q3/6P1/PP2B2P/R1BQK1NR b KQkq -|e4h1 d5c7 e8e7 d1d6|1497|apbibkaacp|Alekhine_Defense_Four_Pawns_Attack|game/MbabnYGE/black#22|7804
+DIgDP|r3k2r/1ppb1p2/p1n1p3/3pP2p/3P2Pq/2P2Q2/PP1N2PP/R4RK1 b kq -|h4g4 f3f7 e8d8 f7f6 c6e7 f6h8|1415|akcnapcqab|Alekhine_Defense_Other_variations|game/u8b0jIjg/black#34|1030
+oUXLE|rnb2rk1/ppq1ppbp/6p1/2p5/3P4/2PBBN2/P1P2PPP/R2Q1RK1 w - -|d3c4 c5d4 c3d4 c7c4|1449|cmamcsaacp|Alekhine_Defense_Scandinavian_Variation|game/yJN0mIXb#19|20720
+yhF6W|r1q1k2r/ppp1ppb1/2n2n1p/4B1p1/6b1/2NP1N2/PPP1BPPP/R2QK2R w KQkq -|h2h3 g4f3 e5f6 f3e2 d1e2 g7f6|1492|cncqaa|Alekhine_Defense_Maroczy_Variation|game/3GaynCeo#21|34347
+7Gc5Z|rnb1k2r/3p1ppp/4p3/q1PpP3/8/5N2/P2N1PPP/R2QK2R b KQkq -|a5c5 a1c1 c5c1 d1c1|1427|cmcsabcp|Alekhine_Defense_Two_Pawns_Attack|game/RrSmu5PB/black#28|1080
+WdlDR|rnbqkb1r/ppp1pppp/8/3nP3/2B5/8/PPP2PPP/RNBQK1NR b KQkq -|d5b4 c4f7 e8f7 d1d8|1484|akcnbcaacp|Alekhine_Defense_Balogh_Variation|game/XT7KLIV9/black#10|2115
+2WPMe|2kr1b1r/pp3p1p/4p1p1/2p5/2R5/2P2P2/PP1P1P1P/R1B3K1 w - -|d2d4 b7b5 c4c5 f8c5|1475|cmaccpaw|Alekhine_Defense_Scandinavian_Variation|game/ERHKzW3r#29|3818
+ffWS9|3r1rk1/ppp2ppp/3b1q2/4n3/8/1PN3B1/1PP1QPPP/R3R1K1 b - -|a7a6 g3e5 d6e5 e2e5 f6e5 e1e5|1404|cncqab|Alekhine_Defense_Other_variations|game/D0juD4qR/black#34|3556
+aPDtT|r2qk2r/ppp2ppp/1nn1p3/4P3/1bPP4/2NBBQ2/PP4PP/R4RK1 b kq -|c6d4 f3f7|1471|akbibjabco|Alekhine_Defense_Two_Pawns_Attack|game/XnZDS8Cf/black#24|1538
+BkbbD|r1bq1b1r/p4k1p/2n1pNp1/1p2Pp2/2BP4/8/PP3PPP/R1BQK2R w KQ -|c4b5 d8a5 c1d2 a5b5|1417|cmapaacp|Alekhine_Defense_Other_variations|game/IMGltTx8#25|1789
+XC8NE|r2q1rk1/npp1bppB/4p3/p2nP2b/P2P4/2P1BN1P/1P1N2P1/R2Q1RK1 b - -|g8h7 f3g5 e7g5 d1h5 g5h6 e3h6|1482|cnamcqcsab|Alekhine_Defense_Other_variations|game/u0b0iMpR/black#30|4029
+5enEM|r2qr1k1/pppn1pp1/b6p/3NP2Q/4N3/8/PPP2PPP/3RK2R w K -|d5f6 d7f6 d1d8 f6h5 d8a8 e8a8|1484|cmcqcsab|Alekhine_Defense_Balogh_Variation|game/duafjv1R#33|1931
+YySzA|r3kb1r/p1pq4/1pn1pPp1/1B4Np/5Q2/2P5/P1P2P1P/R1B1K2b b Qkq -|f8h6 f6f7 e8e7 c1a3|1492|ajcnabcp|Alekhine_Defense_Other_variations|game/ShPE3dLa/black#32|29537
+laEO7|r1bqkb1r/p2ppppp/2n5/1p1nP3/3P4/5N2/PP3PPP/RNBQKB1R w KQkq -|f1b5 d8a5 b1c3 d5c3 b2c3 a5b5|1441|cmalapcqaa|Alekhine_Defense_Normal_Variation|game/MyjezjaK#13|2551
+IZEio|r1b2rk1/ppp1q1pp/4n3/8/3p1B2/3P1BKP/PPP3P1/R2Q1R2 w - -|f3d5 f8f4 f1f4 e7g5 d1g4 g5d5|1496|cnapcqabau|Alekhine_Defense_Scandinavian_Variation|game/FAoDHds8#37|1065
+L6337|r1b2b1r/pp2pppp/1kn5/8/5B2/2P5/P4PPP/1R2KBNR b K -|b6c5 b1b5|1466|bibjabcoccca|Alekhine_Defense_Two_Pawn_Attack|game/6Xicmsx1/black#24|8580
+38zgM|rnbqkb1r/pp1ppppp/1n6/2p1P3/8/1B6/PPPP1PPP/RNBQK1NR w KQkq -|d2d4 c5c4 b3c4 b6c4|1437|cmcsaacpaw|Alekhine_Defense_Normal_Variation|game/J7mClu6K#9|8174
+NlCsx|2kr1b1r/p1p2pp1/1p4p1/3n4/2B5/P3BP2/1P3P1P/1K1R3R b - -|d5e3 c4a6 c8b8 d1d8|1496|bcbibkabcaatcp|Alekhine_Defense_Scandinavian_Variation|game/ZbiPd1Df/black#34|13175
+6ROiz|r1bqr1k1/pp2bp1p/2np2pB/3P4/8/3B1N2/PPQ2PPP/R4RK1 b - -|c6b4 c2c3 e7f8 h6f8 e8f8 c3b4|1410|cncqab|Alekhine_Defense_Other_variations|game/tFTvY6vy/black#28|1033
+fmvT7|rnb1k2r/ppp2p1p/4p1p1/4P3/1b1qp1Q1/2N5/PPPB1PPP/R3K1NR w KQkq -|g4e4 b4c3 e4d4 c3d4|1481|cnaacp|Alekhine_Defense_Mokele_Mbembe|game/0xJOW02x#17|2009
+rGRXu|r4r1k/1pp1q1pp/np3b2/3P1b2/2B5/P1N2N2/1P4PP/2RQ1RK1 w - -|f1e1 e7c5 g1h1 c5c4|1420|cmapabcp|Alekhine_Defense_Four_Pawns_Attack|game/cXFevhfG#37|13260
+ILyPg|rnbqkb1r/ppp1p2p/4pnp1/2Pp4/3P4/3B3Q/PP3PPP/RNB1K1NR b KQkq -|e6e5 d3g6 h7g6 h3h8|1403|cmaacp|Alekhine_Defense_Other_variations|game/X6od5Q9i/black#18|36717
+nCtBB|r1b2rk1/ppp2ppp/2n1pq2/2b5/2B5/1QP2N2/PP1P1PPP/R1B2RK1 b - -|c6e5 f3e5 f6e5 d2d4 c5d4 c3d4|1470|cnapcqaa|Alekhine_Defense_Scandinavian_Variation|game/xvktkgQ7/black#20|18376
+5BUBu|r1b3k1/1p1n1p1p/pq2p1p1/2bpP3/8/2N2N1Q/PPP2PPP/R3R1K1 w - -|e1e2 b6b2 a1b1 b2c3|1484|cmapabcp|Alekhine_Defense_Scandinavian_Variation|game/5xzZPHrj#29|14383
+zoOAM|r2q1rk1/pp2bppp/2pnp3/7b/4N3/1P3N1P/PBPPQPP1/R3R1K1 b - -|d6f5 g2g4 h5g6 g4f5|1460|cmapabcp|Alekhine_Defense_Mokele_Mbembe|game/TTaVl8s3/black#28|2638
+ENtli|rnbq1rk1/pp1p2pp/2pPp3/3np3/2BP1P2/8/PP4PP/R1BQK1NR w KQ -|f4e5 d8h4 g2g3 h4e4 d1e2 e4h1|1421|cmaoapcqaaas|Alekhine_Defense_Two_Pawns_Attack|game/dv7VOOLi#23|2522
+qn8Gl|r3k2r/p1p1pp1p/2p2b2/8/Q7/2P1Bq2/PP3P1P/3RK1R1 b kq -|a7a6 g1g3 f3h1 e1e2|1450|cnbbabcp|Alekhine_Defense_Scandinavian_Variation|game/jEuEWZfu/black#30|2216

@@ -1,0 +1,43 @@
+DCgsw|r2qr1k1/3n3p/3QN1p1/2pnb3/P1b5/2N3P1/1P3PBP/R1B1K2R w KQ -|e6d8 e5c3 e1d1 c4b3|1968|baanbibkabcp|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/4vARZhJS#33|5675
+t7K24|rnbqkb1r/5ppp/pP1ppn2/2pP4/4P3/2N5/PP3PPP/R1BQKBNR b KQkq -|e6d5 c3d5 f6d5 d1d5 d8b6 d5a8|1940|cncqaaaw|Benko_Gambit_Accepted_Pawn_Return_Variation|game/6jEPBu9r/black#14|2435
+JFViu|Qn4k1/7p/P2pp1p1/2p1b3/P6q/2n4P/1P3KP1/R1B2B1R w - -|f2g1 h4d4 c1e3 d4e3|1947|arbibkabcp|Benko_Gambit_Accepted_Modern_Variation|game/UoPA18Mk#35|1199
+u629M|rn2kbnr/1b1pqppp/p7/1Pp1P3/3pN3/5P1N/PP2Q1PP/R1B1KB1R b KQkq -|e7e5 c1f4 e5e4 f3e4|1987|cnaacp|Benko_Gambit_Accepted_Dlugy_Variation|game/dcuAKsfN/black#22|3861
+fq6p4|1r1q1rk1/4ppbp/1n1p2p1/1N1P4/P1N1PP2/R5P1/1PQ3KP/2n4R w - -|h1c1 b6c4 c2c4 g7b2 a3a2 b2c1|1919|cmalapcqab|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/v4WE2Jwp#37|6779
+tY41p|r3kb1r/1b1n1ppp/3p4/2p1p2q/8/5N2/P1QBBPPP/RR4K1 b kq -|b7c6 f3d4 h5g6 c2g6 h7g6 d4c6|1971|cncqcsab|Benko_Gambit_Accepted_Modern_Variation|game/7zhOmOQR/black#34|1590
+9ZIcl|2r3k1/1rq1ppbp/b2p2p1/3Pn3/2p5/1P4PP/PBQNPPB1/R3R1K1 w - -|b3c4 b7b2 c2b2 e5f3 d2f3 g7b2|1973|cmamcqabau|Benko_Gambit_Accepted_Fianchetto_Variation|game/nkL1Bl6n#37|12381
+xVyvu|rnb2rk1/3pppbp/6p1/q1pP4/8/1Q1BP3/PB2NPPP/1R3RK1 b - -|a5a2 b3a2 a8a2 b2g7 g8g7 b1b8|1987|cmamcqab|Benko_Gambit_Accepted_Modern_Variation|game/7UUx8HvN/black#28|3807
+THZ7u|5rk1/r2p1pb1/b2Pp1p1/2p1n3/8/2q5/P1B1NPP1/1RBQ1K1R b - -|e5c4 e2c3 c4e3 f1g1 e3d1 c3d1|1980|cmcqab|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/JLb2nSRc/black#36|1325
+SY5PT|3k1b1r/5ppp/prp1b3/2p5/5B2/8/PP2PPPP/R3KB1R b KQ -|b6b2 e1c1 d8e8 c1b2|1938|cmchambacsabcp|Benko_Gambit_Accepted_Pawn_Return_Variation|game/zWdBZ1nl/black#32|1599
+bQOoa|r3k1r1/3pppbp/6p1/2pP4/1nP5/1Q2P3/q2B1PPP/1R2K1NR w Kq -|g1f3 a2b3 b1b3 a8a1 e1e2 a1h1|1908|aycncqabav|Benko_Gambit_Accepted_Modern_Variation|game/V0j1ICFL#31|15785
+CsZ87|2b1qrk1/r2pbppp/n7/1BpQN3/P7/4P3/1P3PPP/R1B1K2R w KQ -|e1g1 a6c7 d5d3 c7b5|1953|cmcsaacp|Benko_Gambit_Accepted_Modern_Variation|game/RcwwcGBx#27|2952
+Rrbe0|rr3k2/3nppbp/1q1p2p1/1PpP2B1/4P1n1/1QN2N2/1P3PPP/R4RK1 w - -|f3d2 a8a1 f1a1 c5c4|1982|cmcsabcp|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/tDc0baCE#33|1446
+BwGGS|r5k1/3nppbp/n2p2p1/3P4/Prp1P3/R4P2/NP1NK1PP/2B4R b - -|g7b2 a2b4 b2c1 h1c1|1912|cnabcp|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/TglAagwB/black#36|1944
+R4XuV|rn1qkb1r/1b1p2pp/pP2p3/2p5/4n3/2NB4/PP3PPP/R1BQK1NR b KQkq -|e4c3 d1h5 g7g6 d3g6 h7g6 h5g6|1944|cncqaa|Benko_Gambit_Accepted_Pawn_Return_Variation|game/ZgNipXml/black#18|712
+5p4AO|rn1qkb1r/3p1ppp/4p3/1Bpb4/4N3/8/PP3PPP/R1BQK1NR w KQkq -|f2f3 d5e4 f3e4 d8a5 d1d2 a5b5|1939|cmaoapcqaa|Benko_Gambit_Accepted_Modern_Variation|game/POd2wuQ3#19|1313
+PKDss|rn3r2/3pppkp/6p1/2p5/4P2P/3Q1N2/q4PP1/1R3RK1 b - -|d7d6 d3c3 f7f6 b1a1 b8c6 a1a2|1973|cmcqab|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/Fwp3kSlY/black#34|415
+Xq73y|r1b2rk1/3pbppp/pqn5/2pQ4/7P/3BPN2/PP3PP1/R1B1K2R b KQ -|c8b7 d3h7 g8h7 d5h5 h7g8 f3g5|1914|axcnarcqabau|Benko_Gambit_Accepted_Pawn_Return_Variation|game/5Cr4xNOr/black#24|215
+odBEL|rnb1kb1r/4ppp1/pq1p4/3P4/2p1P1p1/7B/PP5P/RNBQK1NR w KQkq -|h3g4 h8h2 h1h2 b6g1|1918|cmbcaacp|Benko_Gambit_Accepted_Other_variations|game/HTzDhslA#21|333
+KtfFD|3q1rk1/4pp1p/rn1p2p1/2pP4/4b3/1P3NP1/PB1QPPBP/5RK1 b - -|a6a2 d2h6 f7f6 f3g5|1997|cmcsabcp|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/VOa9j4ho/black#32|597
+ULNcv|rnb1k2r/3pppbp/P5p1/q1pP4/8/2n1PN2/PPQ2PPP/R1B1KB1R w KQkq -|b2c3 a5c3 c2c3 g7c3|1907|cnapcsaacp|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/ldb0QVNc#19|2064
+m7Ljf|r4rk1/1b1p1ppp/1q1P1b2/1Np1p3/2Bn4/P4N2/1P3PPP/R2QR1K1 w - -|f3e5 f6e5 e1e5 d4b5|1968|cnabcp|Benko_Gambit_Accepted_Modern_Variation|game/VP6svX4x#37|605
+kfXlP|rn1q1rk1/1b4bp/p3p1p1/1Ppnp3/P1B5/R1N2P2/1P1B2PP/3QK1NR w K -|g1e2 d8h4 e2g3 h4c4|1998|cmapcsabcp|Benko_Gambit_Accepted_Dlugy_Variation|game/2CYaMVcb#27|1566
+5cVXL|qr4k1/4ppbp/rn1p1np1/2pP4/4P3/P1N1BNPP/1PQ2PK1/R6R w - -|c3b5 b6d5 e4d5 b8b5|1927|cmamabcp|Benko_Gambit_Accepted_King_Walk_Variation|game/MMT8eGwh#31|2553
+MzQQC|r2q1rk1/1b1pnpp1/2n4B/2p1P3/1pB4Q/5P1N/PP4PP/R4RK1 b - -|g7h6 h4h6 e7f5 h6g6|1981|cnarcsabascp|Benko_Gambit_Accepted_Dlugy_Variation|game/DZwhxQaA/black#36|1123
+OscGR|r3r1k1/5pbp/1q1p1np1/2n5/2p1PNb1/P1N5/1PB2PPP/1RBQ1RK1 w - -|f2f3 c5e4 g1h1 e4f2 f1f2 b6f2|1970|cmambaapcqab|Benko_Gambit_Accepted_Modern_Variation|game/BdqCoYKN#33|297
+ceDhu|rnb1kb1r/2q3pp/3ppn2/2p5/1pN1PB2/3B1P2/PP4PP/R2QK1NR w KQkq -|c4d6 f8d6 d3b5 e8e7 f4d6 c7d6|1977|cncqab|Benko_Gambit_Accepted_Dlugy_Variation|game/S9XUvUVr#25|966
+m8Pva|r4rk1/4p1bp/1q1p2p1/1N1Pnp2/P1p1P1n1/6P1/1PQN1PKP/R1B2R2 w - -|h2h3 b6f2 f1f2 g4e3 g2h1 e3c2|1932|cmapcqabau|Benko_Gambit_Accepted_King_Walk_Variation|game/zFtSNPSA#33|1020
+4JtYF|1rb1nrk1/2q1ppbp/3p2p1/p1nPP3/2Q2B2/2N2N1P/PPB2PP1/1R3RK1 w - -|f1e1 b8b4 c4e2 b4f4|1961|cmcsabcpav|Benko_Gambit_Accepted_Pawn_Return_Variation|game/kjCMEwXc#35|320
+1DF9z|r4rk1/3nppbp/1q1p2p1/1N1P4/P1p1P1n1/2B2NP1/1P3PKP/R2Q3R w - -|c3g7 b6f2 g2h3 g4e3|1917|cmabcp|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/eRAd8EgV#31|724
+qZEUo|rn3rk1/1b1p1pb1/5qpp/1ppP4/P7/2N2N2/1P2BPPP/R2QK2R w KQ -|a4b5 f6c3 b2c3 g7c3 f3d2 a8a1 d1a1 c3a1|1968|cmapabasaucr|Benko_Gambit_Accepted_Modern_Variation|game/PdvoszMW#27|338
+NrUrH|1r1q3r/7p/bnkpB1p1/2p3N1/8/1Pb3P1/P3PP1P/1RBQ1K1R w - -|g5f7 d8e7 d1d6 e7d6|1930|cmcsabcp|Benko_Gambit_Accepted_Fianchetto_Variation|game/KT0guWw1#37|1378
+hVHKo|1nb2q1k/r5pp/p3p3/1P2P3/3pB3/8/PP4PP/R1BQ2K1 w - -|d1d4 a7d7 d4a4 f8c5 c1e3 c5e3|1964|cmcqab|Benko_Gambit_Accepted_Modern_Variation|game/8xFASYZT#35|777
+wIrcN|r3kb1r/3p1p2/bq3p1p/2p5/3n4/4B1PB/PP2PP1P/R2QK1NR w KQkq -|g1f3 a6e2 d1e2 d4e2|1972|cnabcp|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/y52qw6AD#25|2215
+uFOXU|r4rk1/3pppbp/5np1/2pP4/1n2P3/q1N2N2/P2BQPPP/R1R3K1 w - -|c3b5 a3d3 e2d3 b4d3|1967|cncsabcp|Benko_Gambit_Accepted_Fully_Accepted_Variation|game/T2BuAbfD#29|440
+DQsEp|1r1q1rk1/3nppbp/2B3p1/2pPn3/5B2/2N1Q2P/PP4P1/R4RK1 w - -|a1b1 e5c6 d5c6 g7d4|1969|cmayabascp|Benko_Gambit_Accepted_Modern_Variation|game/gJa1gQfj#37|478
+fkA0N|r4rk1/3p1ppp/n2Bp3/2pP4/4R1Q1/8/P1q2PPP/4R1K1 b - -|f8e8 d6e5 f7f6 e5f6|1997|cncsabascp|Benko_Gambit_Accepted_Modern_Variation|game/OJbaSX8Q/black#38|674
+oBOtP|br1r2k1/2qnppbp/pN1p1np1/P1pP4/4P3/R1N5/1P2BPPP/2BQ1RK1 w - -|e2b5 a6b5 c3b5 c7b7|1981|cnabcp|Benko_Gambit_Accepted_Pawn_Return_Variation|game/hMUlGMI2#35|408
+rfr8O|r3kb1r/3npppp/1q6/2pb4/4N3/8/PP1BQPPP/R3K1NR b KQkq -|b6b2 e4d6 e8d8 d2a5|1935|cnaaascp|Benko_Gambit_Accepted_Modern_Variation|game/JkrcgXOQ/black#24|83
+PNX68|1r2kb1r/3b1ppp/1n1p2N1/p1p5/5BPq/2P5/P4PBP/1R2R1K1 b k -|h4e7 g6e7 f8e7 f4d6|1939|cncsctabascp|Benko_Gambit_Accepted_Pawn_Return_Variation|game/GQLWFPvD/black#36|85
+gZ0Lu|r4rk1/1b1pbppp/p1n5/2p2Q2/1q3B2/1P2P3/P2R1PPP/4KBNR b K -|e7f6 f1d3 g7g6 f5f6|1972|cmcsabcp|Benko_Gambit_Accepted_Pawn_Return_Variation|game/4AxUXMT2/black#28|105
+qo8if|r4rk1/1q2ppbp/1n1p2p1/1Ppn2B1/8/6P1/1P1NPPBP/R2Q1RK1 w - -|d2c4 a8a1 d1a1 b6c4 a1a6 b7a6|1921|cmcqab|Benko_Gambit_Accepted_Fianchetto_Variation|game/TSOgvDQp#31|333
+t39kd|1nb2rk1/3ppp1p/6p1/q1pP4/2B5/1Qb1PN2/r4PPP/1RB2RK1 b - -|c8a6 b3a2 a5a2 c4a2|1995|cnabcp|Benko_Gambit_Accepted_Modern_Variation|game/tZPlojUx/black#28|89

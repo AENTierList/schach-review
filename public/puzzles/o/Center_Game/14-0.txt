@@ -1,0 +1,200 @@
+VmLs3|r1bqr1k1/pp3pp1/2p4p/3p2N1/5PnP/2QB4/PPP3P1/2KR3R b - -|g4f2 d3h7 g8f8 c3c5 e8e7 c5f2|1483|cmapcqab|Center_Game_Berger_Variation|game/UoAQTO5X/black#32|1950
+PwMR0|1rb2rk1/3q1ppp/p2P1b2/1p1Q4/2B1NBn1/8/PP3PPP/R2R2K1 w - -|e4f6 g4f6 d5d4 b5c4|1469|cmabcp|Center_Game_Kieseritzky_Variation|game/XsPhwS3w#33|3044
+o3d3v|r1b1r1k1/pp3ppp/8/4n3/1p2N2Q/8/PPP1q1PP/1K1RR3 b - -|e2c4 e4f6 g7f6 h4c4|1431|cmamabcp|Center_Game_von_der_Lasa_Gambit|game/6QQ5uHgq/black#38|4148
+6K9A5|rn2kbnr/ppp1q1pp/8/5Qp1/2BPp3/8/PP3PPP/RN3RK1 b kq -|g8f6 f5c8 e7d8 c4f7 e8f7 c8d8|1464|cmbcaocqaaas|Center_Game_Kieseritzky_Variation|game/JYS2smBL/black#22|7780
+nibK7|rnbq1bnr/pp3kpp/3p4/2pQ4/4P3/5N2/PB3PPP/RN2K2R b KQ -|c8e6 f3g5 d8g5 d5g5|1422|cmaacp|Center_Game_Kieseritzky_Variation|game/lauztBNf/black#16|1182
+syLKQ|r1b1Q3/ppp2pkp/2n2bp1/3q4/6P1/2B4P/PPP2P2/2KR2NR b - -|d5h1 c3f6 g7f6 e8h8|1464|cmaxabcp|Center_Game_Paulsen_Attack_Variation|game/PeQcssp6/black#30|1074
+5goTi|r3k1nr/1ppnbpQ1/p2p3p/3PpP1B/4N2q/4B2P/PPP2P2/R3K2R b KQkq -|h4e4 g7f7 e8d8 f7e8|1453|akbibkabcp|Center_Game_Other_variations|game/hzCq8Sbv/black#38|2399
+UGV9L|r1bq2k1/pp1n1rpp/2p4B/2bpP1N1/4p3/6Q1/PPP2PPP/RN3RK1 b - -|g7h6 g5e6 d8g5 e6g5|1460|cmambaaraacp|Center_Game_Other_variations|game/lCiQzntj/black#24|1658
+ATYvc|r1b1kb1r/pppq1ppp/3p1n2/6N1/2QP4/8/PP3PPP/RNB2RK1 b kq -|h7h6 f1e1 f8e7 c4f7|1407|akcnaacp|Center_Game_von_der_Lasa_Gambit|game/HozzTJdK/black#22|4670
+mBUVw|2kr2r1/Q1p1qppp/1pb2n2/8/N3P3/8/PPPN2PP/2KR3R b - -|f6e4 a4b6 c7b6 a7e7|1474|ab|Center_Game_Berger_Variation|game/8VeGFWS5/black#30|10681
+hbdaB|r4rk1/bpp2p2/p2p3p/4N2P/1P2P2q/P1PB4/5P2/RN1QK3 w Q -|e5f3 h4f2|1450|akbibjabco|Center_Game_Normal_Variation|game/C011N4TX#35|1169
+0vKHx|r1b1k1nr/pppp1ppp/3b4/3N4/8/P4P2/1qPBBP1P/R2QK2R b KQkq -|g8f6 d2c3 b2c3 d5c3|1493|cmaacpaw|Center_Game_Other_variations|game/Q0izqwVX/black#22|2933
+P1ARg|1r3N1k/ppp2pp1/8/1Q6/3n2q1/3B2Pn/PPP2PKP/RN3R2 w - -|b5d5 h3f4 g2g1 f4d5|1435|cnabascp|Center_Game_Hall_Variation|game/jXRuFOm3#37|2149
+WLvRO|r3k1nr/pppb1ppp/2np4/1B6/N3P2q/8/PPP2KPP/R1BQ2NR w kq -|f2e3 h4g5 e3f2 g5b5|1472|cmapaacp|Center_Game_Normal_Variation|game/WobRquRQ#17|1805
+l9Pi7|2kr3r/ppp2ppp/8/N3p2n/4P1b1/2PqQ3/PP3PPP/R1B2RK1 w - -|e3a7 d3f1 g1f1 d8d1|1405|axarbibkabcaaucp|Center_Game_Normal_Variation|game/FTWeuA5Y#29|32745
+KxX08|r2qk2r/1pp2ppp/p7/2b5/3p1Rn1/P2P2Q1/1P1B2PP/RN4K1 b kq -|g4f6 g3g7 h8g8 g7f6 d8f6 f4f6|1457|cmcqab|Center_Game_Halasz-McDonnell_Gambit|game/RloB4m2Y/black#30|1813
+T1SMd|r1b1qr1k/2pp1p1p/p1p5/6Q1/4p2N/2P5/P1P2PPP/R3K2R b KQ -|f8g8 g5f6 g8g7 h4f5|1436|cmabascp|Center_Game_Normal_Variation|game/am53GTbA/black#30|19324
+LvUBC|r1bq1rk1/5ppp/p2b2N1/2pN3n/5B2/8/PP1Q1PPP/R3R1K1 b - -|h7g6 f4d6 d8d6 d5e7 d6e7 e1e7|1498|cmarcqab|Center_Game_Kieseritzky_Variation|game/acNQEi69/black#32|6000
+FkEln|r1bq1rk1/ppp1nB2/3p1Qpp/4n1N1/3bP3/2N5/PPP2PPP/R1B2RK1 b - -|f8f7 g5f7 e5f7 f6d4|1452|cmaacp|Center_Game_Paulsen_Attack_Variation|game/uOopUnEn/black#24|5401
+DQJs9|r3k1nr/pppb1pp1/2n4p/3qP3/8/2PBBN1P/P4PP1/R2Q1K1R b kq -|c6e5 f3e5 d5e5 e3d4|1462|cmaacp|Center_Game_Other_variations|game/e4vkxuk4/black#32|3401
+wS5md|r1bq1r1k/1p3pnp/p2p1b1Q/3pP3/8/3B1P2/PPP2P1P/R3K1R1 b Q -|c8f5 e5f6 d8f6 h6f6|1468|cnabcp|Center_Game_Paulsen_Attack_Variation|game/bZGXM30U/black#34|1131
+SThHh|r2q1rk1/bpp3pp/p1npb3/8/1P1pBPP1/P3nN1P/1BPNQ3/2K3RR b - -|e6d5 e4d5 e3d5 e2e6 g8h8 e6d5|1401|cmayapcqab|Center_Game_Halasz-McDonnell_Gambit|game/PAlSKkfC/black#30|1797
+4laHp|r4rk1/p1p2ppp/1pnp1q2/5b1Q/2P5/3B4/PBP2PPP/1R2R1K1 b - -|f6g6 h5f5 g6f5 d3f5|1498|cmabcp|Center_Game_Other_variations|game/yrJiYUXs/black#32|1811
+chs3W|2kr3r/Qpp1bpp1/2qpbn2/8/2P1P3/1P5p/PB2NPPP/RN3RK1 w - -|e2d4 c6e4 f2f3 e4e3|1471|cnarabcp|Center_Game_Normal_Variation|game/FSQ906XF#31|3771
+8RMAd|r1bqk1nr/pppp1ppp/2n5/3Q4/1b2P3/2P5/PP3PPP/RNB1KBNR b KQkq -|b4e7 f1c4 c6e5 d5e5|1465|cnaabfcp|Center_Game_Normal_Variation|game/L5UCsuS6/black#10|22100
+fOdgi|r3k2r/ppp1bpp1/3p3p/7q/3NP1bP/5PQ1/PPPN2PK/R4R2 b kq -|e7h4 g3g4 h5g4 f3g4|1412|cmabcp|Center_Game_Other_variations|game/jpTlj3PH/black#32|2877
+VJVey|r2q1bnr/pp3kpp/2np4/2p1P3/6b1/2N2N2/PB3PPP/R2Q1RK1 b - -|c6e5 f3e5 d6e5 d1g4|1449|cmamabcp|Center_Game_Kieseritzky_Variation|game/bNgJOcBF/black#20|7176
+khLko|r1bqr3/pppp1k1p/2n2np1/2Q3B1/3pP3/5N2/PPP2PPP/RN3RK1 b - -|f6e4 c5d5 f7g7 g5d8|1484|cnaacp|Center_Game_von_der_Lasa_Gambit|game/aTayatej/black#18|2646
+8RWho|r2qk1nr/pbp2p1p/1pnp2p1/1B1N4/4PQ2/8/PPP2PPP/R3K1NR b KQkq -|g8e7 d5f6 e8f8 f4h6|1400|bibkaacp|Center_Game_Paulsen_Attack_Variation|game/RVKZXPYt/black#22|3083
+wgLkk|r1bq1r1k/ppp3p1/3p2Qp/7P/8/2P1b3/PP1N2P1/R2K1B1R b - -|e3d2 f1d3 c8f5 d3f5 f8f5 g6f5|1448|cmcqabbf|Center_Game_Paulsen_Attack_Variation|game/aDM3qw6W/black#36|20915
+vNWvr|rnb1k1nr/p1pp1ppp/1p6/2bN4/3QP2q/8/PPP2PPP/R1B1KBNR w KQkq -|d5c7 e8d8 g2g3 c5d4 g3h4 d8c7|1452|cmbbcqaa|Center_Game_Other_variations|game/idEb7mcD#11|24288
+DSxOD|r2qr1k1/p1p2pBp/1p1p2p1/8/4b3/2P2N1P/PP3PP1/R2QR1K1 b - -|g8g7 d1d4 d8f6 e1e4 f6d4 e4d4|1475|cmcqab|Center_Game_Normal_Variation|game/JwcPMhyn/black#32|3771
+LRRnw|r3kr2/pbp4p/1pnp2p1/1B2PqQ1/5B2/8/PPP2bPP/2KR2NR w q -|e5d6 f5f4 g5f4 f8f4|1402|cmabcp|Center_Game_Paulsen_Attack_Variation|game/bZqjljUs#31|1941
+9gxnq|rnbqk2r/1p2bpp1/p2p1n1p/3p4/1P2P2B/P1N2N2/2P2PPP/R2QKB1R w KQkq -|c3d5 f6d5 h4e7 d5e7|1483|cnabcp|Center_Game_Other_variations|game/C338Xrq3#23|20963
+ForCT|r1bqk2r/p1pp1ppp/2p5/2b4Q/4P3/8/PPP3PP/RNB1K2N b Qkq -|c5b6 c1g5 d8g5 h5g5|1466|cmabcpaw|Center_Game_Normal_Variation|game/5hhX4jxd/black#20|16520
+d2cmB|r1bk3r/pppp1Bpp/5n2/8/1n1Nq3/2N5/PPP2PPP/R2Q1K1R b - -|e4e7 d4e6 e7e6 f7e6|1469|cnaaascp|Center_Game_Kieseritzky_Variation|game/mnEdHP5Y/black#20|7023
+OaRFM|r2qr1k1/1pp1bppp/2n1bn2/p3p1B1/7Q/P1NB4/1PP2PPP/2KR2NR w - -|d3h7 f6h7 d1d8 e7g5 h4g5 h7g5 d8e8 a8e8|1470|cnamapaaaucr|Center_Game_Berger_Variation|game/SIWmcdsL#33|27700
+c6aWx|r1bqr1k1/ppp2ppp/2n2n2/3p2N1/2B2Q2/2B5/PPP2PPP/2KR3R w - -|c3f6 d8f6 f4f6 g7f6|1457|cmabcp|Center_Game_Berger_Variation|game/zlWdj0Gp#25|1199
+MrQlv|r4r1k/ppp1qpp1/2n5/2b1P3/8/3BpN1P/PPP1Q1P1/R4R1K b - -|c6e5 f3e5 e7e5 f1f5 e5f5 d3f5|1416|cmaycqab|Center_Game_Halasz-McDonnell_Gambit|game/AJnYWXzt/black#32|4494
+Liup2|r3k2r/p3np1p/1pn2Np1/2b4P/3p1B2/5N1P/PPP2P2/R3K2R b KQkq -|e8f8 f4h6|1456|bibjabco|Center_Game_Kieseritzky_Variation|game/IcIB6BsS/black#30|1794
+68VbE|r2q1rk1/pppnbppp/3p1n2/6B1/4P3/2N5/PPP1NPPP/R2Q1RK1 w - -|c3d5 f6d5 g5e7 d5e7|1487|cnaacp|Center_Game_Normal_Variation|game/993J4nzc#21|18274
+g2mNx|r2q1rk1/ppp2p1p/3pbp2/2b1n1B1/2B1P3/1Q5P/PPP2PP1/R3K1NR w KQ -|g5h6 e6c4 b3g3 e5g6|1402|cmbbaacp|Center_Game_Normal_Variation|game/mNB1EDYe#23|9950
+7B64o|r2qk1nr/pp3p1p/2n1bb2/2p5/4Q3/5N2/PPP2PPP/RNB1KB1R w KQkq -|f1b5 d8a5 b1c3 f6c3|1437|cmapaacp|Center_Game_Other_variations|game/eD0TtHZ4#19|2160
+5duuF|r2q1rk1/pp3pp1/2pp1n1p/4n3/4P3/2NBP2P/PPP3Q1/2KR2R1 b - -|f6h5 d3e2 g7g6 e2h5|1460|cmabascp|Center_Game_Normal_Variation|game/2yVKmhS3/black#32|15771
+OlfWb|r3kb1r/pb1p2qp/2n2p1p/1ppB4/3pP2P/5Q1N/PPPN1PP1/2KR3R b kq -|c6e5 f3h5 g7g6 h5g6 h7g6 d5b7|1460|cmcqab|Center_Game_Kieseritzky_Variation|game/fmr53Ilq/black#28|4327
+X6po6|r1b1kb1r/ppp2ppp/2Q3q1/3R2B1/2B5/5p2/PPP2PPP/2K4R b kq -|b7c6 d5d8|1478|bibjabcocc|Center_Game_Normal_Variation|game/ZW3z64Nl/black#24|1491
+dWHEZ|r3k2r/1pp3pp/p2q4/3np3/6b1/5N2/PPP2PPP/R1BQR1K1 w kq -|c1f4 d5f4 d1d6 c7d6|1459|cmaqabcp|Center_Game_Other_variations|game/uyNEVgGp#27|15520
+yuMMu|r1b1kb1r/ppp2ppp/2n5/3Q4/1q6/4B3/PPP2PPP/RN2KBNR w KQkq -|d5d2 b4b2 d2c1 b2a1|1410|cnaacpaw|Center_Game_Hall_Variation|game/XFKZs49l#17|2840
+X8t1I|r2qk1nr/pbppbppp/1pn5/8/4PP2/2N3Q1/PPPB2PP/R3KBNR w KQkq -|c3d5 e7h4 d5c7 e8f8|1406|cmbbaaascp|Center_Game_Paulsen_Attack_Variation|game/W9WAauiL#17|27701
+DkwMk|3rr1k1/Qpqnbppp/2p1b3/4p3/P3P3/1PNB3P/1BP2PP1/3R1RK1 w - -|a4a5 e7c5 a7c5 d7c5|1459|cnabcpaw|Center_Game_Paulsen_Attack_Variation|game/1zCp4aZn#31|6850
+9S3R4|r1b1k3/ppq4p/3b2p1/3QP3/8/8/PP3rPP/RNB2RK1 w q -|f1f2 c7c1 f2f1 d6c5 d5c5 c1c5|1430|cmaqcqab|Center_Game_Kieseritzky_Variation|game/J48aitWQ#31|2400
+m6nk0|rnb1k2r/pp1pqppp/8/2p1b3/4Q3/2N5/PPP3PP/R1B1KBNR w KQkq -|c3d5 e5g3 h2g3 e7e4|1484|cmamaacp|Center_Game_Other_variations|game/ZJ4mGcQG#19|10285
+ZjpKl|r1bqkb1r/pppp1ppp/2n5/8/4n3/2Q2P2/PPP3PP/RNB1KBNR w KQkq -|f3e4 f8b4 c1d2 b4c3|1435|cmaaascp|Center_Game_Normal_Variation|game/YWW6MJZC#15|1705
+jdzKG|r1bqr1k1/ppp2ppp/5n2/3pn3/4P3/P1B4P/1PP1QPP1/2KR1BNR b - -|f6e4 e2e4 d5e4 d1d8 e8d8 c3e5|1455|aa|Center_Game_Hall_Variation|game/5NWrvZOg/black#22|3066
+P4YLq|rnbk3r/ppp1b1pp/5n2/4pPB1/8/3B4/PPP2PPP/RN2K1NR w KQ -|g1f3 e5e4 d3e4 f6e4 g5e7 d8e7|1464|cmapcqaa|Center_Game_Other_variations|game/Q2uOObUG#15|1026
+C9Toq|r2q1rk1/ppp2ppp/5n2/3pn1B1/1b6/2N5/PPP1NPPP/R2Q1RK1 w - -|c3d5 d8d5 g5f6 d5d1 a1d1 g7f6|1409|cncqaa|Center_Game_Kieseritzky_Variation|game/xWeqQ4Gc#21|2694
+lThVa|3r1rk1/2p1q2p/4bpp1/4pn2/8/3BQ1R1/PPP2PPP/RN4K1 w - -|d3f5 d8d1 e3e1 d1e1|1423|bqbibkabcp|Center_Game_Normal_Variation|game/fS1N072v#35|6166
+NdPF8|r1b1kb1r/ppp2ppp/2n1q3/8/5Qn1/4BN1P/PPP2PP1/RN2KB1R b KQkq -|f8d6 f4g4 e6e3 f2e3 c8g4 h3g4|1425|cmcqaa|Center_Game_Berger_Variation|game/X4PC5d1V/black#18|2036
+Xg4rJ|rnb1k2r/ppp1bpQp/4q3/8/5P2/3B4/PPP3PP/RN2K1NR w KQkq -|g1e2 e7f6 g7g3 f6b2|1460|cmbdaacp|Center_Game_Other_variations|game/iwSunP1J#21|8020
+moIDu|r1b1kb1r/2ppqpp1/p6p/1p2n3/4Q3/2N4P/PPP2PP1/R1B1KB1R w KQkq -|e4a8 e5f3 e1d1 e7e1|1467|baanbibkaacp|Center_Game_Hall_Variation|game/UoSLcaEQ#23|2244
+TyMCu|N2r2k1/pp2qpp1/2n4p/8/6b1/4P3/PPP1Q1PP/2K2B1R w - -|e2g4 e7e3 c1b1 e3e1 g4d1 d8d1|1444|bqcqbiblab|Center_Game_Other_variations|game/N14rmdh2#37|4047
+OLKmO|5rk1/pppn2pp/8/3p3r/3P2Pq/4BPn1/PP1NQ2P/R4RK1 w - -|h2g3 h4h1 g1f2 h5h2 f2e1 h2e2|1407|cnaoarcqabav|Center_Game_Other_variations|game/sZY2uRPx#33|16083
+bwaUM|r1b2rk1/pp3ppp/1qpp4/4P3/6n1/2NB1N2/PPP1Q1PP/R3R1K1 w - -|g1h1 g4f2 e2f2 b6f2 c3e4 f2b6|1421|cmcqab|Center_Game_Normal_Variation|game/IfpeMrbm#31|4907
+1RXhh|1r2k1nr/pbQp1ppp/1pn3q1/2b5/4P3/2N2N2/PPPB1PPP/R3KB1R w KQk -|e1c1 c5d6 c7d6 g6d6|1431|cmaacpaw|Center_Game_Paulsen_Attack_Variation|game/mtC5IXru#19|15985
+L1n5e|rnb1k1nr/pppp1ppp/2q5/b3P3/3p4/P1NB1N2/1PP2PPP/R1BQK2R w KQkq -|f3d4 a5c3 b2c3 c6c3 c1d2 c3d4|1479|cmapcqaa|Center_Game_Other_variations|game/p1JxeTXT#15|39760
+8c0j1|rn2k2r/ppp1nppp/3b4/3b4/3Q4/2P2N2/P4PPP/RNB3K1 w kq -|d4g7 h8g8 g7h7 d5f3|1433|cmcsaaascp|Center_Game_Kieseritzky_Variation|game/yKzhtnoX#25|14788
+Zn9Dd|r1bqk2r/pp3ppp/3p1n2/4P1B1/1b6/2NQ4/1PP2PPP/R3K1NR b KQkq -|d6e5 d3b5 d8d7 b5b4|1420|cnapaacp|Center_Game_Paulsen_Attack_Variation|game/slcmh3GI/black#22|18456
+xPvFf|r2qk1nr/2pp1ppp/bp6/pNb1n3/4P3/3QB3/PPP2PPP/R3KBNR w KQkq -|d3c3 c5b4 e1c1 b4c3|1487|cnaaascp|Center_Game_Paulsen_Attack_Variation|game/E5rdpVMN#17|26538
+duLLI|r1b2rk1/1p3ppp/p1NQ4/6B1/8/8/Pq3PPP/3R1RK1 b - -|b7c6 d6f8 g8f8 d1d8|1448|axbibkabcaaucp|Center_Game_Other_variations|game/jXXJFfAf/black#32|2741
+GIJ5I|r1b1k2r/ppp1qppp/8/3pb2n/8/7P/PPPBNQP1/RN2KB1R w KQkq -|b1c3 e5g3 f2g3 h5g3|1446|cmaaascp|Center_Game_Berger_Variation|game/sjIj1w7M#25|2845
+rbFnO|r2qk1nr/p1pB1ppp/1p1p4/2bQ4/1n2P3/5N2/PPP2PPP/RNB1K2R b KQkq -|e8d7 f3e5 d7e8 d5f7|1470|akbibkaaascp|Center_Game_Paulsen_Attack_Variation|game/mDNbMt5n/black#20|37393
+9x8rK|rn3rk1/ppq2p1p/2p3p1/8/4NP2/2P4P/1R4P1/3Q1RK1 b - -|b8d7 d1d7 c7d7 e4f6 g8g7 f6d7|1477|cmaxapcqabau|Center_Game_Halasz-McDonnell_Gambit|game/Ta7FvzDu/black#38|25177
+AT1Cl|r1b1k2r/pp3pp1/1bpq3p/3Np3/QP6/2P2B2/P4PPP/R3R1K1 b kq -|e8g8 d5b6 a7b6 a4a8|1441|cmabcp|Center_Game_Normal_Variation|game/dMr6y7VG/black#34|1380
+JI5m9|r1b1kb1r/ppN2ppp/2n5/1B2P3/3Q1P2/5qn1/PPP4P/R1B1K2R b KQkq -|e8e7 d4d6|1440|bibjabco|Center_Game_Halasz-McDonnell_Gambit|game/2TA5WHoz/black#22|2880
+6ZcaA|r1bq1r1k/p1p4p/1pn2pPn/8/3pPB2/2N5/PPP2PP1/2KR1BNR b - -|h6g4 h1h7 h8g8 f1c4 c8e6 c4e6|1475|cnarcqab|Center_Game_Normal_Variation|game/vFidtc1a/black#30|3677
+kvzKs|r1b2rk1/ppppqpp1/2nb3p/4P3/4n3/1B3NB1/PPP2PPP/RN1Q1RK1 b - -|e4g3 e5d6 g3e2 g1h1|1487|cmaacp|Center_Game_Other_variations|game/ySucxcLg/black#18|4737
+q8l9z|rn1q1bkr/pp4pp/5n2/2p5/3p2N1/2P5/PP3PPP/RNBQ1RK1 b - -|f6g4 d1b3 c5c4 b3c4 d8d5 c4d5|1448|cqbiblaa|Center_Game_Kieseritzky_Variation|game/kyNgUSIp/black#20|11746
+X5szJ|5rk1/ppq2ppp/2p2n2/3p1NQ1/4r3/8/PPP2PPP/R3R1K1 b - -|e4g4 f5h6 g8h8 h6g4|1427|cnabascp|Center_Game_Other_variations|game/3leTgIKI/black#36|1645
+366wK|rnbqk2r/pp1pb1pp/2p2n2/4p1B1/2B1P3/5N2/PPP2PPP/RN1QK2R w KQkq -|f3e5 d8a5 b1c3 a5e5|1468|cmapaacp|Center_Game_Other_variations|game/ZWrKEP5B#13|1771
+PZTnB|r1b1kb1r/pp1pq1pp/5n2/4p3/2BnP3/P1N2N2/1PPQ2PP/R1B1K2R w KQkq -|e1g1 d4f3 f1f3 e7c5 g1h1 c5c4|1453|cmapcqaa|Center_Game_Other_variations|game/eE427p27#23|30076
+SLJ9i|rnb2rk1/1pp2ppp/pq1p3n/2bB2N1/4P3/1QN5/PPP2PPP/R1B1K2R w KQ -|c1e3 c5e3 b3b6 e3b6|1429|cmabcp|Center_Game_Other_variations|game/JKqNvbMm#21|1863
+GKPys|2kr1b1r/1ppb3p/p1p2pqp/4P3/2NP4/P1Q2N1P/1P3PP1/R3R1K1 b - -|d7h3 f3h4 g6g4 c3h3 g4h3 g2h3|1491|cmamcqabas|Center_Game_Other_variations|game/WY56rtRm/black#34|3841
+3QLeY|r1bq1r1k/ppppn1bp/2n3P1/8/2B1Pp2/2N1Q3/PPPB1PP1/2KR2NR b - -|f4e3 h1h7|1471|arbibjcoaa|Center_Game_Paulsen_Attack_Variation|game/iukwFbLn/black#22|1607
+EPXaO|rnbq1r1k/ppppnBpp/8/4N3/3bPB2/1Q6/PP3PPP/RN2K2R b KQ -|e7g6 e5g6 h7g6 b3h3 d8h4 h3h4|1444|arcqbiblaa|Center_Game_Kieseritzky_Variation|game/YZoBuY2P/black#20|16666
+udW8z|r1b1r3/ppp2kbQ/2nq1pN1/3p1P2/3p4/1B6/PPP2PPP/RN3RK1 w - -|b1d2 c8f5 h7h5 f5g6|1441|cmabcp|Center_Game_Other_variations|game/03YsxoDg#31|2292
+lfQR4|rnbk1b1r/pppp2pp/5q2/4pP1Q/3P4/8/PPP2PPP/RN2KBNR w KQ -|d4e5 f6e5 g1e2 e5b2|1483|cnaacp|Center_Game_Other_variations|game/Db8n5cxV#13|32577
+PSqgX|r1b4Q/ppp1kp2/3p4/2q1n1p1/4P2p/2NB4/PPPKn1P1/R1B4R w - -|d2e2 c8g4 e2f1 a8h8|1496|cnamabcp|Center_Game_Normal_Variation|game/bMyM2aTz#37|2890
+qUW18|2kr1br1/Q1p1q2p/1p3p2/8/8/5P2/PPP2P1P/3R1R1K b - -|d8d1 a7a8 c8d7 f1d1|1416|cnacbecp|Center_Game_Normal_Variation|game/LnkzVoRQ/black#34|5525
+Cnh4i|r1bqr1k1/2pn1pbp/p5p1/1p2p3/2n1NP2/2NQ3P/PPP3P1/1KBR1B1R b - -|c8b7 d3d7 d8d7 d1d7|1439|cmcsabcp|Center_Game_Other_variations|game/KUQAaa70/black#32|3049
+uZJjj|r1bq2k1/ppp2p2/5R2/4n1B1/8/2rB3P/P1P3P1/R2Q2K1 b - -|e5d3 f6g6 f7g6 g5d8|1445|cnamabcp|Center_Game_Normal_Variation|game/yGELlBA3/black#36|3414
+OZWiu|1k1rnb1r/2Bbqppp/Q1n5/1N6/4P3/5N2/PPP2PPP/2KR3R b - -|e8c7 a6b6 b8c8 b6c7|1450|csbibkabatcp|Center_Game_Kieseritzky_Variation|game/O3GT8y6m/black#30|4368
+QSYUY|1r1q1rk1/p1p1bppp/2B5/3b4/Q7/8/PPP2PPP/R1B1R1K1 w - -|e1d1 d5c6 d1d8 c6a4 d8b8 f8b8|1441|cmcqab|Center_Game_Other_variations|game/uqDITVFM#29|1777
+d7LgF|r1bqk3/pppp1p2/2n2n2/2b3Br/4P3/8/PPP3PP/RN1QKBNR w KQq -|g5f6 d8f6 d1h5 f6f2 e1d1 f2f1|1491|cmbcaocqaaau|Center_Game_Normal_Variation|game/rmp9GOND#19|4601
+SPucC|rnb2rk1/pppp1ppp/5n2/2b5/3N4/4B3/PPPNBPPP/R4RK1 b - -|b8c6 d4c6 c5e3 c6e7 g8h8 f2e3|1493|cnbecqab|Center_Game_Other_variations|game/bokgf2R3/black#18|1564
+d6ukk|r3k2r/p2qbppp/Q4n2/3p4/2n5/P1N1BP2/1PP3PP/2KR2NR w kq -|c3d5 f6d5 a6c4 d5e3 d1d7 e3c4|1474|cmapcqab|Center_Game_Normal_Variation|game/abhWBmu2#31|3081
+n5fRT|rn4k1/1pp2ppp/1p1p1rqn/8/1P2P3/2P2P2/P2NBRPP/R2Q3K w - -|d2b3 h6g4 f3g4 f6f2|1437|cmabcp|Center_Game_Kieseritzky_Variation|game/AOBg1HfU#31|2329
+aOpum|r2q1rk1/ppp2pp1/2n5/3pPbN1/1b3PPQ/1N2p3/PPP4P/R4RK1 b - -|b4e7 g4f5 e7g5 f4g5|1446|cmaqabcp|Center_Game_Halasz-McDonnell_Gambit|game/A9yj2p0D/black#32|9922
+2gkAd|2kr3r/pppb3p/1bn1qp2/8/1P6/P1NQ1N2/2PBBPPP/R3K2R w KQ -|a3a4 c6b4 d3e4 e6e4 c3e4 b4c2|1463|cmalcqab|Center_Game_Other_variations|game/7yZND7m4#29|1342
+eDaBq|r2qk2r/pp2npp1/2n1b2p/b2p4/2B5/PQ2BN2/1PP2PPP/RN1R2K1 w kq -|e3c5 d5c4 d1d8 a8d8|1411|cnaacp|Center_Game_Other_variations|game/IygoFVjl#27|2424
+Lusqf|r2qr1k1/1pp2ppp/1pn4n/4pbN1/2B2Q2/2N5/PPP2PPP/2KR3R w - -|c4f7 h6f7 f4f5 d8g5 f5g5 f7g5|1497|cncqab|Center_Game_Normal_Variation|game/mOLUEaNN#29|11780
+HmoNR|r2q1rk1/p3bpnp/1p1p3Q/2p1Pb2/4N3/3B4/PPP2PPP/R4RK1 b - -|d6d5 e4f6 e7f6 e5f6|1438|cmarabcp|Center_Game_Other_variations|game/UWZozZ4S/black#32|1695
+tmaje|r1bqk1r1/p1p2p1p/1pn2n1Q/3P4/8/2N5/PPP2bPP/R1BK1BNR b q -|f6d5 h6c6 c8d7 c6d5|1415|cnapaqbdaacp|Center_Game_Paulsen_Attack_Variation|game/FJirUBK1/black#20|20160
+8T64Y|r1b2rk1/pppp1ppp/1q2P3/2bQ4/5P2/3B1N2/P2RK1PP/7R b - -|d7e6 d3h7 g8h7 d5h5 h7g8 f3g5|1468|axcnarcqabau|Center_Game_Other_variations|game/abEtVXb2/black#34|17543
+Q089E|2kr3r/Qpp1n1bp/3p2p1/1q1Pnp2/8/6P1/PPPBNPBP/2KR3R w - -|a2a4 e5d3 c2d3 b5b2|1475|bibkabataucp|Center_Game_Hall_Variation|game/HfaylgbF#33|13063
+q79EE|r4rk1/ppp2ppp/8/4P2P/3p3b/P2B3q/1PP5/R1BQR1K1 w - -|d3f1 h3g3 g1h1 g3e1 d1e1 h4e1|1469|cmarcqab|Center_Game_Halasz-McDonnell_Gambit|game/u5UBbm8f#33|2231
+Hs97X|r1b2rk1/ppp2ppp/2n5/6q1/8/2PB4/P1P1NPPP/R2Q1RK1 b - -|c6e5 f2f4 g5f6 f4e5|1410|cnapabcp|Center_Game_Normal_Variation|game/6cCqyyv7/black#24|6815
+7TZkW|r3k2r/pQp2pp1/2npbq1p/8/4P3/2b5/PPP2PPP/2KR1BNR b kq -|a8b8 b7c6 e6d7 c6c3 f6c3 b2c3|1459|cnaqcqab|Center_Game_Normal_Variation|game/E63v6t8t/black#22|5304
+8ko5H|r2qk2r/p2nbpp1/7p/2p5/3pQ3/8/PPP2PPP/RNB1R1K1 b kq -|e8g8 e4e7 d8e7 e1e7 f8e8 e7e8|1476|cmarcqab|Center_Game_Kieseritzky_Variation|game/iUszdMxN/black#28|1504
+uAwZO|r2qkb1r/ppp2p1p/2bp1np1/4P1B1/8/2N3QP/PPP2PP1/R3K1NR b KQkq -|d6e5 g3e5 d8e7 g5f6 e7e5 f6e5|1428|cnapcqaa|Center_Game_Paulsen_Attack_Variation|game/0JSM6CvC/black#22|4316
+CaVZO|r1bqk2r/ppp1n1p1/1b4np/3pP1NQ/8/3BB3/PPP2PPP/R4RK1 b kq -|c8f5 d3f5 h6g5 f5g6 e7g6 h5g6|1489|cmaocqabas|Center_Game_Other_variations|game/it2rqAn7/black#28|8082
+oQPuO|r1bqk2r/3p1ppp/p1n2n2/1p6/1bp1P3/2N1BN2/PPPQ1PPP/R3KB1R w KQkq -|e4e5 f6e4 c3e4 b4d2|1480|cnaacp|Center_Game_Other_variations|game/ZciW1wgA#19|3009
+ZqE1V|r2qkb1r/1bpp1pp1/ppn2n1p/3BN3/4PQ2/8/PPP2PPP/RNB1K2R b KQkq -|c6e5 f4e5 d8e7 e5e7 f8e7 d5b7|1420|cncqaa|Center_Game_Paulsen_Attack_Variation|game/ew5A11ui/black#18|7228
+uvXP3|r1b1k2r/ppppqppp/2n5/8/4n3/2B1Q3/PPP2PPP/2K1RBNR b kq -|e4c3 e3c3 e8g8 e1e7|1421|cmamaaascp|Center_Game_Berger_Variation|game/6aCUtuE5/black#18|12015
+4W2fo|r2r2k1/p1q2pbp/1p1p2p1/2pQ4/P3P3/1P1R1N2/5PPP/4R1K1 b - -|d8d7 d5a8 d7d8 a8d5|1473|cmaqabcp|Center_Game_von_der_Lasa_Gambit|game/KVtG4HKP/black#36|3670
+49Mqe|r1bq1rk1/pp2bpp1/3p3p/3Nn2Q/2B1P3/8/PP3PPP/R1B2RK1 w - -|c4b3 c8g4 h5g4 e5g4|1496|cmaacpaw|Center_Game_Kieseritzky_Variation|game/gtx3olzP#27|8581
+1R2Q5|2k3r1/p1pp1p1p/1p3Q2/n3P3/4q2K/8/PPP3PP/RN3B1R w - -|h4h5 e4g4 h5h6 g8g6 f6g6 g4g6|1491|apcqbiblab|Center_Game_Paulsen_Attack_Variation|game/cKU41U07#37|26828
+eDHHc|r1b2rk1/ppp2ppp/1b1p2n1/6N1/NP1nP3/3BB3/P1P2PPP/R4RK1 b - -|g6e5 a4b6 a7b6 e3d4 e5d3 c2d3|1477|cmalcqab|Center_Game_Normal_Variation|game/tVnpRVCu/black#26|25488
+QoKlU|2kr3r/1ppqb1pp/p7/3pP3/8/4Q3/PPPB2PP/R4RK1 w - -|d2c3 d5d4 e3d4 d7d4 c3d4 d8d4|1403|cnapcqab|Center_Game_Paulsen_Attack_Variation|game/NfDxVWe4#33|1360
+HDZUn|r1b2rk1/p1p1nppp/1p1p1q2/8/4P3/2N1QB2/PPP2PPP/R3R1K1 b - -|c8b7 e4e5 d6e5 f3b7|1430|cmamabcp|Center_Game_Normal_Variation|game/dNDwKzYu/black#26|31167
+30oMY|r2q1rk1/pp4pp/3p1b2/2pNpP2/4P3/5P2/PPPB2QP/3K2R1 b - -|f8f7 d5f6 d8f6 d2g5 f6g5 g2g5|1445|cmarcqabasaw|Center_Game_Paulsen_Attack_Variation|game/I16d3T6e/black#38|9023
+K0MIa|r4rk1/ppp3b1/3p1q2/5p1p/3n1PnP/2N3Q1/PPPB1NP1/2KRR3 w - -|c3d5 d4e2 e1e2 f6b2|1474|ambibkabataucp|Center_Game_Berger_Variation|game/taTvGzeS#33|3919
+7ix2r|3r1bnr/Qpk2ppp/1Nq5/3p4/4P1b1/P2B4/1PP2PPP/R3K1NR w KQ -|a7a5 c6b6 a5b6 c7b6|1465|cmaacp|Center_Game_Other_variations|game/FP0XRkB2#29|4421
+YigbJ|r4b1r/pp1qk1pp/3p1n2/3P2N1/3p1P2/1Q6/PB4PP/5RK1 b - -|h7h6 f1e1 e7d8 g5e6 d8e8 e6c5|1481|cmambacqab|Center_Game_Kieseritzky_Variation|game/X9xBryIr/black#32|2212
+RQnxa|r5k1/ppp2pp1/3p3p/2bP4/4r3/2Q3N1/PPP2qPP/1K2R2R b - -|c5b4 g3e4 b4c3 e4f2 c3e1 h1e1|1415|cnaqcqab|Center_Game_Normal_Variation|game/YoyDtPTR/black#38|15611
+35qdf|r2qkbnr/pp4pp/2np1p2/2p1N2b/2B1P3/2N4P/PP3PP1/R1BQR1K1 b kq -|h5d1 c4f7 e8e7 c3d5|1489|bibkaacp|Center_Game_Kieseritzky_Variation|game/3RWyRPps/black#20|1549
+0gZqw|r6r/pp1kb1p1/2p2nqp/3p1b2/3PpB1Q/1BN2P2/PPP3PP/2K1R2R w - -|f3e4 f6e4 h4e7 d7e7|1404|cmabcpaw|Center_Game_Other_variations|game/Z5iLPOeU#35|2027
+VSd53|r4b1r/ppp1qkpp/2n2n2/4p3/3p1Pb1/1QP2N2/PP4PP/RNB2RK1 b - -|e7e6 f3g5 f7g8 g5e6|1438|cmapcsabcp|Center_Game_von_der_Lasa_Gambit|game/5XVsWgSo/black#20|1457
+f0a5F|r4rk1/ppp2p1p/3p1qp1/4n2n/4P3/2B2P1P/PPP1Q2P/1K1R1BR1 b - -|f6f3 c3e5 f3e2 f1e2 d6e5 e2h5|1452|cncqcsctabas|Center_Game_Normal_Variation|game/0IHBK8IJ/black#32|7462
+4nRkr|rn2k1nr/ppp2ppp/6q1/4p3/2B1P3/2P2Q2/P1P2PPP/R2R2K1 b kq -|g8e7 c4f7 g6f7 d1d8 e8d8 f3f7|1440|cmakbcapcqabau|Center_Game_Other_variations|game/yWwHdUjs/black#24|10758
+HtV1K|r1bqk1r1/p1p2p1p/1pn2n1Q/8/8/2N1B3/PPP2bPP/R1K2BNR b q -|f6g4 h6c6 c8d7 c6e4|1497|cmapaqaacp|Center_Game_Paulsen_Attack_Variation|game/R2yreQCX/black#24|2491
+U7aQc|r1bq1rk1/ppppbpp1/7p/8/1n2P1nB/2N1Q3/PPP2PPP/1K1R1BNR w - -|h4e7 g4e3 e7d8 e3d1 c3d1 f8d8|1472|cmcqaa|Center_Game_Normal_Variation|game/d9ZGGjnE#23|10029
+TsHbz|r4rk1/ppp2p1p/2nb2p1/7R/4qP2/2B3P1/PPP2Q1P/2K2BNR b - -|e4h1 f1g2 h1g1 f2g1|1401|ab|Center_Game_Other_variations|game/Qqvm4PM6/black#34|3896
+Us5Ta|rnbq1rk1/1pp2ppp/pb6/3Pp3/4N3/3B3P/PP3PP1/R1BQ1RK1 b - -|d8d5 e4f6 g7f6 d3h7 g8h7 d1d5|1423|cmamarcqaaau|Center_Game_von_der_Lasa_Gambit|game/ug1engOd/black#28|2835
+o19lt|r1b1r1k1/pp3p1p/5bp1/q1pN4/3pP3/1P3P2/PP4PP/1K1RQ1NR b - -|a5e1 d5f6 g8h8 d1e1|1468|cmapaqbecsabcp|Center_Game_Berger_Variation|game/WLqrWdhD/black#32|4423
+EMBqb|r1bqr1k1/ppp1bppp/2n5/8/8/4QN2/PPPN1PPP/2KR1B1R b - -|e7g5 e3g5 d8g5 f3g5|1465|cmaacp|Center_Game_Normal_Variation|game/hv9KQlgM/black#22|1974
+j8nSY|2rqr1k1/p4pbp/2pp4/1p3Pp1/6n1/1QP3P1/PP4B1/RNB2RK1 w - -|b3d1 d8b6 g1h1 g4f2 f1f2 b6f2|1432|cmaoapcqaa|Center_Game_Normal_Variation|game/Ih4M5NZA#37|23403
+wyYJy|r1b2r1k/p2p1p1n/1pnQ1N1p/2p1P2q/2B5/6R1/PP3PPP/R5K1 b - -|h5e5 d6f8 h7f8 g3g8|1496|bparbibkabaucp|Center_Game_Kieseritzky_Variation|game/G09o3snu/black#34|2032
+8Q916|r1bq3r/ppp1k1pp/2nb1n2/3B2Q1/3Pp3/8/PPP2PPP/RNB1K1NR b KQ -|c6d4 g5g7 e7e8 g7f7|1410|bibkaacp|Center_Game_Other_variations|game/cQYfNNjS/black#22|3873
+iIows|r1b1q1k1/pppp1pp1/7B/2b2B2/1n6/5P1Q/PPP3PP/1K1Rr1NR w - -|g1e2 e1d1 h1d1 e8e2|1485|cmabatcp|Center_Game_Berger_Variation|game/u6XNHocl#37|32035
+vMJnF|r1b2rk1/pppp1pp1/6n1/2b5/4Q3/3P1N2/Pq1NK1PR/7R b - -|d7d5 h2h8 g6h8 e4h7|1463|arbibkabaucp|Center_Game_Normal_Variation|game/TFGOhTip/black#34|29242
+Ma8cH|r1bqkbnr/5ppp/p7/1ppPp3/Q3P3/2N5/PP3PPP/R1B1KB1R w KQkq -|c3b5 c8d7 b5c7 d8c7|1419|cmaacp|Center_Game_Kieseritzky_Variation|game/ACZZsvI9#19|30604
+7iTgM|r1b1kbnr/2pp1ppp/p1nq4/1p1N4/Q3PB2/5N2/PPP2PPP/R3KB1R w KQkq -|d5c7 d6c7 f4c7 b5a4|1414|cmaacp|Center_Game_Normal_Variation|game/uoalvD6N#17|2909
+Zzxwp|r7/pp1k1qpp/2nP4/2bb4/4QB2/5N2/PPP2PPP/R3K2R w KQ -|f3e5 c6e5 e4e5 a8e8 e1c1 e8e5|1482|cmaxcqabas|Center_Game_Other_variations|game/jPSDANS4#29|1815
+XumHA|Qr2kb1r/2q1nppp/4bn2/8/2P5/2N5/PP1B1PPP/R3KBNR w KQk -|c3b5 c7e5 f1e2 b8a8|1477|cmaacp|Center_Game_Berger_Variation|game/0y7vkgks#25|13773
+4uoOb|4rrk1/pppb1qpp/3p2P1/4np2/5N1P/P1Q2P2/1PP5/2K1RB1R b - -|e5g6 f1c4 e8e1 h1e1 g6f4 c4f7|1420|cmcqabas|Center_Game_Berger_Variation|game/AyiFtkxI/black#36|2957
+QrIYo|r3k1nr/pbpq2Q1/1pnp1p2/2bN3B/4Pp1P/8/PPP2PP1/2KR2NR b kq -|h8h5 g7g8|1420|aqcsbibjabco|Center_Game_Paulsen_Attack_Variation|game/36N6Fd5r/black#28|4020
+DcVjq|1rb2rk1/p1p2ppp/2Q1n3/4P1q1/8/2B5/PPP1NPPP/3RK2R w K -|e1g1 c8b7 c6b7 b8b7|1465|cmabcp|Center_Game_Other_variations|game/Z987mSQA#27|2008
+vGmb4|rn2k1r1/ppq1np1Q/2pp4/2b3B1/4P3/2N2b2/PPP1BPPP/R4RK1 w q -|g5e7 g8g2 g1h1 g2g7 e2f3 g7h7|1429|cmambacqab|Center_Game_Other_variations|game/8yIMKK9S#27|3265
+BLuOw|r1bq2k1/pppnbr1p/2np2p1/6P1/2B1PP2/7Q/PPP5/RNB1K1NR b KQ -|d8f8 h3h7|1448|arbibjcoaaas|Center_Game_Other_variations|game/gGitUlBI/black#26|3535
+mNXN7|r4rk1/pp2qppp/5n2/2pNp3/3n1P2/3B3Q/PPPR2PP/2K4R b - -|e7e6 d5f6 g7f6 h3h7|1402|arbibkabcp|Center_Game_Berger_Variation|game/JUW0Rx87/black#30|1377
+JRsuo|rnbk1b1r/pp3Qpp/8/2p3q1/2Bp4/4P3/PPP3PP/RNBK3R w - -|e3d4 c8g4 c4e2 g4e2 d1e2 g5g2|1498|cmaxcqaa|Center_Game_Kieseritzky_Variation|game/e2FvEEB8#21|27142
+NvRa3|rnb3Q1/ppkp4/2p2rBB/2b1q3/6p1/2N5/PP3PPP/R4RK1 w - -|a1e1 c5f2 g1h1 f2e1 f1f6 e5f6|1408|cnapcqab|Center_Game_Lanc-Arnold_Gambit|game/ccbNCam5#35|4007
+1QA7e|2krr3/pp2qp2/8/2pp1b1p/5Qn1/1B5N/PPPN1PPP/R2K3R w - -|b3a4 e7e2 d1c1 e2e1 h1e1 e8e1|1478|cqbiblabau|Center_Game_Normal_Variation|game/btj2Jchs#35|1236
+k2LY5|r1bk2nr/ppN2ppp/2np4/2b5/4P3/2B3Q1/P1q2PPP/R3KBNR w KQ -|c7a8 c5f2 g3f2 c2c3 f2d2 c3a1|1450|akcnbcapcqaa|Center_Game_Paulsen_Attack_Variation|game/alz5VWIz#21|14824
+Iqzox|r2q1rk1/1pp2p1p/3p1pn1/p1b5/4P1bB/5N2/PPP1BPPP/R2QR1K1 w - -|h2h3 g4f3 e2f3 g6h4|1409|cmalaacp|Center_Game_Normal_Variation|game/T6FQcBcv#29|3761
+UWyp5|r5k1/ppp3pp/8/3pn1q1/3N4/7P/PPP4P/R4Q1K b - -|a8f8 f1f8 g8f8 d4e6 f8e7 e6g5|1404|cmaxacapcqau|Center_Game_Halasz-McDonnell_Gambit|game/v3GkXGnS/black#36|7216
+dbbUv|1rb1Qbk1/p1p2ppp/2p2q2/3pN3/8/P1P4P/1BP2PP1/1R4K1 b - -|f6e7 e8e7 f8e7 e5c6|1405|cnabcp|Center_Game_Normal_Variation|game/BIwk7hAZ/black#38|3311
+XoJs0|r1bq1rk1/1pp2p2/p1np1n1p/2bN2N1/Q3P2B/8/PPP2PPP/2KR1B1R b - -|h6g5 h4g5 f6d5 g5d8 d5b6 a4b3|1495|cmcqaa|Center_Game_Normal_Variation|game/38mISBox/black#22|2338
+hXbJP|r4rk1/pp2bppp/2b2n2/2p1N1B1/8/2N5/PP3PPP/3RR1K1 b - -|a8c8 e5c6 c8c6 e1e7|1472|cnamabcp|Center_Game_Kieseritzky_Variation|game/xXPMlz8x/black#28|31951
+bTp5y|r1bq1rk1/pppp2pp/1nn5/2b1Pp2/4Q3/3B1N2/PPP2PPP/RNB1K2R w KQ f6|e5f6 f8e8 f6f7 g8f7 e1g1 e8e4|1476|cncqaaas|Center_Game_Other_variations|game/0Kdb68zW#19|35390
+HlAar|r1b1k1nr/ppp2ppp/3p1q2/2b5/4P3/2PQ1PP1/PP2N2P/RNB1K2R w KQkq -|c1e3 f6f3 h1f1 f3e3 d3e3 c5e3|1464|cncqaa|Center_Game_Paulsen_Attack_Variation|game/ycy64nMe#21|1510
+4vQlH|r1b1kb1r/pppp1ppp/8/2n5/2q5/4BPP1/P1P1Q2P/RN2K1NR b KQkq -|c4b4 e3d2 c5e6 d2b4|1471|cmambaaacp|Center_Game_Other_variations|game/taGONrZY/black#20|5879
+vOAK1|r5k1/pp3pp1/1q2b2p/3p4/5P2/2NQr3/PPP3PP/3R1R1K w - -|c3d5 e3d3 d5b6 d3d1 f1d1 a7b6|1481|cmcqab|Center_Game_Other_variations|game/NQ0gARZ6#37|1042
+orwxA|3rk2r/ppp1bpp1/2b4p/8/2Q4B/2n5/PPP2PPP/2K3NR w k -|b2c3 e7a3 c1b1 d8d1|1403|bibkabcaatcp|Center_Game_Normal_Variation|game/WznYhUOh#27|18940
+C1Qmq|r1b2rk1/1ppp1pp1/2n2q1p/1B6/p3P3/P4P2/1PP3PP/2KRQ1NR w - -|g1e2 f6g5 e1d2 g5b5|1493|cmapabcp|Center_Game_Paulsen_Attack_Variation|game/cq24lJdF#31|1986
+4dUjY|3r2k1/pbp2ppp/1pn5/2b5/7P/2n2PQ1/PPP3P1/2K2BNR w - -|f1d3 c5e3|1406|csbibjabco|Center_Game_Paulsen_Attack_Variation|game/bQTBsgMn#31|6663
+ZCNpS|r2qr3/ppp3p1/3b1nkp/8/3p3Q/N7/PPP3PP/R1B2RK1 b - -|e8e4 f1f6 d8f6 h4e4|1411|cmabcp|Center_Game_Halasz-McDonnell_Gambit|game/XbLKNK8W/black#30|1334
+9Zlsg|r2q1rk1/p1p2ppp/1p1pb3/2b4n/3nP3/2N2P2/PPPBN1PP/2KRQB1R w - -|g2g4 d4f3 g4h5 f3e1|1492|cmcsaacpaw|Center_Game_Berger_Variation|game/2jI3LdEY#23|482
+Qdppp|1r1qr1k1/2p2ppp/p7/2bp4/3Nb3/2P1Q3/PP3PPP/R1B1R1K1 b - -|e4g2 e3e8 d8e8 e1e8 b8e8 g1g2 c5d4 c3d4|1448|cmarabcr|Center_Game_Normal_Variation|game/he5Zfc7n/black#34|509
+AkZ1A|rn3rk1/ppp2p1p/1b1q2P1/5b2/4Q3/3B1N2/PB4P1/RN3K1R b - -|f5e4 g6h7 e4h7 d3h7|1415|ajarbibkabcpbg|Center_Game_Lanc-Arnold_Gambit|game/fzjAY4Ov/black#30|675
+pWyXS|rnb1kb1r/ppp3pp/5q2/3p4/4n3/5N2/PPP1QPPP/RNB1KB1R w KQkq -|c1g5 f6b2 e2b5 b2b5|1438|cmaacp|Center_Game_Other_variations|game/BLant9Zl#13|2134
+QSSSj|2kr2r1/pppb1pp1/3p1n1p/2bN1PB1/2Bnq3/5NQ1/PPP3PP/2KR3R w - -|g5f6 e4c2|1488|bibjabcoat|Center_Game_Paulsen_Attack_Variation|game/qmPuN0LK#31|323
+S8OnJ|r1b2rk1/ppp1q2p/6BQ/4p1P1/3p4/8/PPP2PP1/R3K2R b KQ -|h7g6 h6h8 g8f7 h1h7 f7e8 h7e7|1403|cnaoarcqabav|Center_Game_Other_variations|game/Gj9tClQX/black#36|382
+xpBPY|r1b1kb1r/pppp1ppp/8/2q5/1n2n3/P7/1PP1BPPP/RNBQK1NR w KQkq -|a3b4 c5f2|1439|akbibjcoaa|Center_Game_Normal_Variation|game/F6MLeKZH#17|1207
+AZzwm|r2qr1k1/ppp2ppp/2n5/5b2/1b2N3/2NP3P/PP3PP1/R1BQ1RK1 b - -|d8h4 c1g5 h4g5 e4g5|1456|cmabcpaw|Center_Game_Berger_Variation|game/XdS2acCq/black#30|388
+m33Sw|r1bq2k1/ppp2ppp/3b4/4r2Q/8/2P5/P1P2PPP/2KR1B1R w - -|h5e5 d6a3 c1b1 d8d1|1415|bcambibkabatcp|Center_Game_Other_variations|game/36iqcSIT#25|2560
+SWsPN|2kr1bnr/Q1p2b2/p1q2p2/3p1P1p/4PNp1/2N5/PPP3PP/R1B2RK1 w - -|e4d5 f8c5 c1e3 c5a7 d5c6 a7e3|1443|cnapcqaa|Center_Game_Normal_Variation|game/fXHAWZ6k#33|347
+qMcdS|r3k2r/3pnppp/1p1Q4/p7/8/5q2/PPP2P1P/2KRR3 b kq -|f3f6 d6d7 e8f8 d7d8 a8d8 d1d8|1494|cqbiblabau|Center_Game_Normal_Variation|game/Mwj6cElE/black#38|214
+8mbCP|3r4/1ppk1ppp/3N1n2/4p3/4P3/8/PPq2PPP/R1BR2K1 w - -|d6b7 c2d1|1481|bqaqbibjabco|Center_Game_von_der_Lasa_Gambit|game/EzIovqZ7#33|2483
+PNwwY|r1b2rk1/pppp1p2/2n3p1/8/2B5/2Q5/PPP1Nq1P/1K4R1 b - -|d7d6 g1g6 g8h7 c3g7|1436|arbibkabascp|Center_Game_Berger_Variation|game/JOHRcQkh/black#30|354
+iKoVu|r1bqr2k/ppp2Bpp/2np4/8/5Q2/2n2N2/PPP2PPP/2KR3R w - -|f7e8 c3e2 c1b1 e2f4|1498|cnapcsabcp|Center_Game_Berger_Variation|game/bUaUUXDv#25|1332
+VoVLq|r1b2rk1/pp2bp1p/1q3N1p/2ppP1P1/1n1p4/1B3N1P/PPP1QP2/2KR3R b - -|e7f6 g5f6 b4a2 b3a2|1489|cnabcp|Center_Game_Kieseritzky_Variation|game/9tNP7zYS/black#32|711
+7ycLG|4r1k1/ppp2pb1/2n1bqpp/3r4/8/2PB1N1P/PPQN1PP1/R3R1K1 b - -|d5c5 d2e4 f6e7 e4c5|1411|ab|Center_Game_Normal_Variation|game/PCSXyy4e/black#32|3692
+qt6jn|rnbqk2r/pppp1ppp/5n2/3Q4/4P3/5N2/PPP2KPP/RNB2B1R w kq -|d5g5 f6e4 f2e2 e4g5 c1g5 f7f6|1458|cmapcqaa|Center_Game_Kieseritzky_Variation|game/LOsFsPNS#13|494
+YvuPh|r1bqr1k1/ppp2ppp/2n5/3n4/2BP1P2/3Q1N2/P5PP/R1B2RK1 b - -|g8h8 f3g5 d8g5 f4g5|1498|cnaacp|Center_Game_Halasz-McDonnell_Gambit|game/FKPzywo8/black#28|292
+Fl76K|r1bq1rk1/1pp3pp/p1n5/1Q1pP3/4p3/2P1B3/P1P3PP/2KR1BNR w - -|b5d5 d8d5 d1d5 f8f1|1447|cmaacp|Center_Game_Other_variations|game/sGIfAmU0#23|1231
+yS6le|r1bq1rk1/ppp1bppp/2np4/1B6/4P1n1/2N3Q1/PPPB1PPP/R3K1NR w KQ -|h2h3 e7h4 g3g4 c8g4|1484|cmaacp|Center_Game_Paulsen_Attack_Variation|game/DlSkAFRV#17|333
+QUk9X|r1b2r1k/ppp1b1pp/2n2n2/5pB1/2Bp4/5N2/PPP2PPP/RN2R1K1 w - -|f3d4 c6d4 e1e7 d4c2 b1d2 c2a1|1429|cncqaaaw|Center_Game_Ross_Gambit|game/MtMCDsjz#25|368
+LZu99|r1bq1rk1/pppnbpp1/5n1p/6B1/2N5/2NB4/PPP2PPP/R2QR1K1 w - -|c3d5 f6d5 g5e7 d5e7|1422|cmaqaacp|Center_Game_Kieseritzky_Variation|game/81GGMfk6#23|757
+KbZVZ|1r2kb1r/p1p1nppp/B5q1/4p1n1/3Pb3/N1P2N2/PP2QPPP/R1B2RK1 w k -|f3e5 g5h3 g1h1 g6g2|1478|amarbibkaaascp|Center_Game_Other_variations|game/21ohJWHU#27|366
+3inPf|rnb2bkr/pp1q2pp/4P3/2pn2N1/3p4/5Q2/PPP2PPP/RNB1K2R b KQ -|d7e7 f3f7 e7f7 e6f7|1416|ajarbibkaacp|Center_Game_Kieseritzky_Variation|game/Q2XVFr3C/black#20|325
+GxeOi|r4rk1/p2qbppp/Q2p1n2/2pN4/4P3/8/PPP2PPP/R1B1R1K1 w - -|c1g5 f6d5 g5e7 d5e7|1438|cnabcp|Center_Game_Normal_Variation|game/UH02bHOd#35|1232
+7dGka|2k1r3/Qpp2pp1/2bp3p/8/7B/5P2/PPP1q1PP/1K1nR3 b - -|e2b5 a7a8 c8d7 a8e8|1436|bibkabatcp|Center_Game_Other_variations|game/s6bTrMtJ/black#36|9940
+XaruY|2kr1bnr/pppB3p/5p2/3p4/Pn1N1q2/8/2P3PP/RN1QR2K b - -|d8d7 e1e8 d7d8 e8d8 c8d8 d4e6 d8c8 e6f4|1450|axcnapabcr|Center_Game_Halasz-McDonnell_Gambit|game/coB78olO/black#32|825
+l8Xag|r1b2rk1/pp3ppp/1q1p1b2/2p5/3nPPn1/2NQ2PN/PPPB3P/2KR1B1R w - -|c3d5 d4e2 f1e2 b6b2|1422|bibkabataucp|Center_Game_Berger_Variation|game/E54pMB03#27|233
+g0p7Z|r1bq1b1r/p1p1kB1p/1pnp1p1p/4p3/3PP3/1QP2N2/PP3PPP/RN2K2R w KQ -|e1g1 c6a5 b3d1 e7f7|1471|cmaacp|Center_Game_Other_variations|game/yiKC0pHz#17|973
+40tMz|r2q1rk1/ppp3pp/3pbpn1/4n3/4PN2/2NBQ3/PPP2PPP/R3K2R b KQ -|e5g4 f4e6 g4e3 e6d8 e3g2 e1f1|1401|cnapaqcqab|Center_Game_Normal_Variation|game/H9j0I3zT/black#26|870
+RmF38|r1b2k2/ppp2ppB/7p/2Npr3/7q/3Q4/PPP1nPPP/R1B2R1K w - -|c1e3 h4h2 h1h2 e5h5|1495|boaxarbibkabaucp|Center_Game_Normal_Variation|game/QaN1GGRS#35|2152
+9lILO|r1b1kb1r/ppppq1pp/5n2/4nPB1/8/5N2/PPP2PPP/RN1QKB1R w KQkq -|g5f6 e5f3|1431|baanbxbibjcoaa|Center_Game_Other_variations|game/kUmg8w31#13|461
+npZwd|rnb1k2r/ppppqpp1/5n1p/4b3/2B1P3/5N2/PPP2PPP/RNBQ1RK1 w kq -|c4f7 e8f7 f3e5 e7e5|1473|cmaqaacp|Center_Game_Other_variations|game/UtChT0P2#13|1189

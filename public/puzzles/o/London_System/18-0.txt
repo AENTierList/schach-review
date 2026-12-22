@@ -1,0 +1,77 @@
+DtkiC|rn2kb1r/1p1bpppp/p4n2/3p4/3N1B2/P1N1P3/1qPKBPPP/R2Q3R b kq -|b8c6 c3a4 f6e4 d2e1 e4c3 a4b2|1848|cmcqabaw|London_System_Poisoned_Pawn_Variation|game/hpvFu9Wf/black#18|3372
+2wT5d|rnb2rk1/1p2ppBp/1q1p2p1/2pP4/p7/P1n1QN2/1PP2PPP/2KR1B1R b - -|c3d1 e3h6 f7f6 g7f8|1885|cmabcp|London_System_Other_variations|game/6Ijk6DwI/black#24|2705
+QZQK7|r1bq1rk1/p3ppbp/1p1p2p1/8/1P2nB2/3BPN2/P1P2PPP/R2Q1RK1 b - -|g7a1 d3e4 a1g7 e4a8|1842|cmaqabcp|London_System_Other_variations|game/NT2BguRD/black#24|19493
+2BMP8|r1bqr1k1/pp1n2bp/2n3p1/2pNpp2/1PP5/P3PN1P/5PPB/1R1QKB1R b K -|e5e4 h2c7 e4f3 c7d8|1856|cmabcpaw|London_System_Other_variations|game/PUgul73J/black#26|15018
+Y3wSH|r1b2rk1/pp2Bp1p/2p5/q2p3Q/2P5/P1b1P3/1P3PPP/R4RK1 b - -|f8e8 h5g5 g8h8 b2c3|1865|cmabcp|London_System_Other_variations|game/AVlbSVvf/black#30|2335
+95N0H|2k2brr/pppbqn1p/3p1p2/3Pp2Q/2P2P1B/2N1P3/PP1N2PP/4RR1K w - -|f4e5 d7g4 h5g4 g8g4 h4f6 e7e8|1896|cmcqcsabaw|London_System_Other_variations|game/4XFrXuc1#35|11507
+AUfXg|r2Bk2r/pR2Pp1p/2n3p1/5b2/8/2b1PN2/Pn3PPP/2K2B1R b kq -|c6d8 f1b5 f5d7 b7d7|1835|cmabcp|London_System_Other_variations|game/SCMKplFm/black#32|1598
+8EOo1|r4rk1/pp1q2b1/2p3Q1/3p3p/6bR/2P1PNP1/PP3PP1/2K4R b - -|d7f7 h4g4 f7g6 g4g6|1869|cmabcp|London_System_Other_variations|game/dCkFpeQV/black#36|6930
+AB3N5|rn1q2k1/pp4b1/3pbp2/7Q/2B5/2P1r3/PP1N2PP/2KRR3 b - -|e3e1 d1e1 e6c4 e1e8 d8e8 h5e8|1830|cnaoapcqab|London_System_Other_variations|game/W0ymRO25/black#36|3103
+8nqpR|r1bq1rk1/2p2pbp/p1npp3/1p5p/3PPB2/2N2N2/PPPQ1PP1/2KR1B2 b - -|d8f6 f4g5 f6g6 f3h4|1872|cnabcp|London_System_Other_variations|game/dkDvv2tA/black#24|2778
+oZiCv|rn1q1rk1/pbp1p1bp/1p3n2/6QP/2pP1B2/2N1PN2/PP3PP1/R3K2R b KQ -|b7f3 h5h6 f8f7 g2f3|1833|cmbeabcp|London_System_Other_variations|game/owGpN9BI/black#26|2932
+ou6oh|r2q1rk1/1b2ppbp/pp1p1npB/8/4N3/1B3N2/PPPQ1PPP/R3R1K1 b - -|f6e4 e1e4 b7e4 h6g7 g8g7 d2d4 g7g8 d4e4|1853|cmaxapabaucr|London_System_Other_variations|game/Z2KQ5js7/black#26|6187
+wSlnV|rnbqk2r/p3ppbp/1p1p1np1/2p5/3P1B2/2P1PN1P/PP2BPP1/RN1QK2R b KQkq -|c8a6 e2a6 b8a6 d1a4 d8d7 a4a6|1823|cnapcqab|London_System_Other_variations|game/4iBerkm8/black#14|9181
+Y3buQ|r2qnrk1/1pp2p1p/p2p2p1/4b3/2P1PB2/2N5/PP2QPPP/R4RK1 w - -|f4h6 d8h4 g2g3 h4h6|1865|cnabcp|London_System_Other_variations|game/Cg7eqgtv#27|13773
+tkD7I|r3rk2/ppp1q1bp/1n2bpp1/6Nn/7B/1B2PN2/PPP2PPP/R2Q1RK1 b - -|f6g5 f3g5 e6b3 g5h7 f8g8 h4e7|1808|cmamaocqab|London_System_Other_variations|game/s630bJR7/black#32|14242
+OUffT|2r2rk1/pp1n1ppp/1q2pn2/3p4/3P4/P1NB2P1/1PP2PP1/R2QK2R b KQ -|b6b2 c3a4 b2a1 d1a1|1804|cmcsabcp|London_System_Poisoned_Pawn_Variation|game/mkXB4yeD/black#26|7978
+Lh55h|r1b1k2r/pp1pppbp/2n3pB/q7/3Pn3/2N2N2/PP2PPPP/R1Q1KB1R b KQkq -|g7d4 f3d4 c6d4 h6g7 e4c3 b2c3 f7f6 g7h8|1872|cmapaacr|London_System_Other_variations|game/sq3IhF4z/black#18|7863
+L6Drn|2r1r2k/ppp2p1p/6p1/8/2P2P2/7P/Pb2NPP1/3RKB1R w K -|g2g3 b2c3 d1d2 c8d8|1802|cnabascp|London_System_Other_variations|game/TOoJ0YbL#31|4875
+zwqji|r1b1qrk1/pp3pbp/2p3p1/2n5/2B1Pp2/5N1P/PPP2PPB/R2Q1RK1 w - -|h2f4 e8e4 f4d6 e4c4 d6f8 g7f8|1870|cmapcqaa|London_System_Other_variations|game/2UQ7ugkJ#29|1070
+r8iL0|r1bq1rk1/1pp1ppbp/p1n2npB/3p4/3P4/2N2N2/PPPQPPPP/2KR1B1R w - -|h2h4 g7h6 d2h6 f6g4 h6d2 g4f2|1842|cmcqaaas|London_System_Other_variations|game/QWmKorKs#15|14849
+jevQD|N1b4r/p3kNpp/p4n2/3p4/1b1q4/8/2PB1PPP/3QKB1R w K -|f7h8 f6e4 d2b4 d4b4 c2c3 b4c3|1860|cmcqcsab|London_System_Poisoned_Pawn_Variation|game/Zl6kFWmQ#35|1404
+WVQnP|r5k1/ppp2pbp/4qnp1/4p1B1/2N1P3/1QP1P2P/PP3P2/2KR4 b - -|f6e4 b3b7 a8e8 b7e4|1832|cmapabcp|London_System_Other_variations|game/HhwxgPbg/black#36|1206
+kPs0O|r1br2k1/pp3pbp/2nN1npq/1P6/4p2P/2P3B1/P3BPP1/R2QNRK1 b - -|c6e7 d6f7 d8d1 f7h6|1817|cmarcsabcp|London_System_Other_variations|game/vfFed1r5/black#36|2130
+RhVw4|r1b1r1k1/ppp2pbN/3p2B1/8/7R/2P1P1P1/qPQ2PP1/2KR4 b - -|f7g6 h7f6 g8f7 f6e8|1860|cnarabcp|London_System_Other_variations|game/FlLErdqN/black#36|1132
+JhGKS|r1bq1rk1/ppp2pbp/2np4/4P1Np/5B2/3BP3/PPP2PP1/RN1QK3 b Q -|c6e5 d3h7 g8h8 d1h5|1812|cmaraacp|London_System_Other_variations|game/osniBtEk/black#20|1079
+BCpC9|r1bqk2r/pp4bp/6p1/2pnN3/8/2NBP3/PPP2PPP/R2QK2R w KQkq -|e1g1 d5c3 b2c3 g7e5|1836|cmaacp|London_System_Other_variations|game/uVw90ymY#23|1760
+TFHFz|r1bq1rk1/p2n1pb1/1p4p1/3Q2Np/5B1P/2P1P3/PP3PP1/R3K2R b KQ -|d7f6 d5a8 d8d3 a1d1|1826|cmaqabcp|London_System_Other_variations|game/PDxRA8ik/black#32|4029
+m5Joh|rn3rk1/ppqb2b1/2p2nQ1/4p1Np/4N2P/2P1P1B1/PP3PP1/R3K2R b KQ -|d7e8 e4f6 f8f6 g6e8|1892|cnarabcp|London_System_Other_variations|game/9roTsWKP/black#30|6371
+BOyuN|3r1rk1/1b1nq1bp/ppp3p1/1P1npp2/P1B5/N1P1PN1P/3Q1PPB/1R3RK1 b - -|e7a3 b5c6 b7c6 c4d5 c6d5 d2d5|1823|cmcqabas|London_System_Other_variations|game/sim59HBk/black#38|2490
+mpXET|r1br4/pp3pkp/2nQ1np1/8/2N1P3/2N1q3/PPP3PP/1K1R1B1R b - -|f6e4 d6d8 e4c3 b2c3|1874|cnabcp|London_System_Other_variations|game/d9LG0jEg/black#30|5052
+qQepQ|r3r1k1/pp3pbp/3pbnp1/2p1n3/q4B1P/1NP1PN2/PPQ1BPP1/1K1R3R w - -|d1d6 e6f5 c2f5 g6f5|1866|cnabascp|London_System_Other_variations|game/PcWjw5GH#27|4649
+SfANk|r1b1r3/1pp1q1bk/1n4pp/4ppN1/p6P/1BP1P1N1/PPQ2PP1/2KR3R b - -|h6g5 h4g5 g7h6 h1h6 h7g7 d1h1|1808|cnbbambacqab|London_System_Other_variations|game/ullBDiKx/black#36|3585
+ZqYMz|r1b1rk2/ppBn2bp/5qp1/3Q3n/2B5/2P1P2P/PP3PP1/RN3RK1 b - -|d7b6 c7d6 e8e7 d5g8|1834|bibkaaascp|London_System_Other_variations|game/pvBVzs7o/black#28|6384
+bgAug|rn1q1r2/pbp1ppkp/1p1p2p1/6N1/3P1Q2/2P4P/PP3PP1/2KR1B1R b - -|h7h6 f4f7 f8f7 g5e6 g7f6 e6d8|1821|cmapcqabau|London_System_Other_variations|game/rKUtHDxK/black#28|2533
+LuR0f|rnb2r2/pp1npp1k/1q1p1bp1/2p5/2B1PB2/2P4Q/PP1N1PPP/2KR3R b - -|h7g7 h3h6 g7g8 h6g6|1837|cnbcabascp|London_System_Other_variations|game/KIHA4wKu/black#24|7363
+5ZQ5m|4k2r/pRBb1ppp/2n1pn2/2bp4/8/2qBPN2/P4PPP/3Q1RK1 w k -|c7e5 c6e5 b7b8 e8e7 b8h8 e5d3|1875|cmcqcsctab|London_System_Poisoned_Pawn_Variation|game/DqDq0Q8W#29|1918
+Qnwww|N1kr4/1p3p1p/2n3p1/p1Q5/2PbPB1P/8/Pq2bPP1/R4RK1 w - -|f1b1 b2b1 a1b1 d4c5|1874|cnabcp|London_System_Other_variations|game/td0VM7I6#33|5739
+aWjl0|r3r1k1/pbp2pbp/1p2pnp1/3qB3/3P4/2PB1P1P/PP1N2P1/R2Q1RK1 b - -|a8c8 e5f6 g7f6 d3e4|1873|cmabcp|London_System_Other_variations|game/5Mt37l7T/black#28|2359
+jwfiB|r1bqr1k1/pppn1pbp/6p1/4p2n/P1N5/4PN1P/1PP2PPB/R2QKB1R w KQ -|c4e5 d7e5 h2e5 d8d1 a1d1 g7e5|1835|cmamcqaa|London_System_Other_variations|game/XVtVpvgw#21|2508
+IzUZU|1r2r3/pp1n1pbk/1q1pp1pp/8/P1PP1B2/5B1P/1P1Q1PP1/1R2R1K1 b - -|g7d4 a4a5 d4f2 d2f2 b6f2 g1f2|1883|cncqab|London_System_Other_variations|game/a3qHolw9/black#36|8274
+tZPzT|rr4k1/3nppbp/3p1np1/pppP4/1q2PB2/1P1B1Q1P/P1P2PP1/1R1N1RK1 b - -|b4a3 f4c1 a3a2 d1c3 a2b1 c3b1|1811|cmcqabaw|London_System_Other_variations|game/N62NAn58/black#30|12475
+jXeJC|rn3rk1/4ppbp/1q4p1/1Bpn4/P4B2/4PN1P/1PQ2PP1/R3K2R w KQ -|f4h2 b6b5 a4b5 a8a1 e1e2 a1h1|1847|cmcqabav|London_System_Other_variations|game/aFIlnDHQ#29|1213
+5hB0k|r4rk1/p3q1b1/1p3nQ1/4B2p/4N2P/4P2b/PP2KP2/R5R1 b - -|f6e4 g6g7 e7g7 g1g7|1815|cmarabcp|London_System_Other_variations|game/sjBa5T5K/black#38|5342
+frZTZ|5r2/pp2ppkp/3p1np1/5b2/7P/2Q1PP2/qPP1B1P1/2KR3R w - -|g2g4 f8c8 g4f5 c8c3|1804|cmabcp|London_System_Other_variations|game/EtBxAulr#31|1082
+NZgq4|3rr1k1/pp2qpbp/2p3p1/3n1b2/8/2P1PN1P/PPQ1BPPB/3R1RK1 w - -|e2d3 d5e3 f2e3 e7e3|1890|cmarabcp|London_System_Other_variations|game/mxig5aUe#37|1328
+bVZg1|rBb1kb1r/pp2pppp/1q6/2pp4/3P4/2n1PN2/PPP2PPP/R2QKB1R w KQkq -|b8a7 b6b2 d1c1 b2c1|1862|cnaacp|London_System_Poisoned_Pawn_Variation|game/04hQ3gCq#13|13167
+B4af8|r1bqr1k1/1ppnppbp/p2p1np1/8/2BP1B2/2P1PN1P/PP1N1PP1/R2Q1RK1 b - -|b7b5 c4f7 g8f7 f3g5 f7g8 g5e6 c8b7 e6d8|1819|axcnaraaauawcr|London_System_Other_variations|game/XCl8fuIm/black#18|2631
+5Yifx|r1bq1rk1/1pp1n2p/p3p3/3pb2Q/P2P1p2/2P1P2P/1P1N1PPB/R4RK1 w - -|h5e5 f8f5 e5f4 f5f4|1872|cmabcpaw|London_System_Other_variations|game/uoZoW0IE#29|6058
+VAnHb|r1b2r1k/pp2Npb1/1q1p1n1p/2p3p1/3P4/2PBP1P1/PPQ2PP1/RN2K2R w KQ -|e7f5 c5c4 d3c4 c8f5 c2f5 b6b2|1821|cmbccqab|London_System_Other_variations|game/sroBeLSy#29|3468
+aafsQ|1r3rk1/p4pbp/p2p2p1/2q5/Q2N2b1/5NP1/PP4PP/2R2R1K b - -|c5d5 d4c6 g4f3 c6e7 g8h8 e7d5|1899|cmapcqabau|London_System_Other_variations|game/drEboR7O/black#36|5015
+1bgbS|r1br2k1/4ppbp/p4np1/np6/5B2/P1N1PN1P/BP3PP1/3R1RK1 b - -|c8b7 d1d8 a8d8 f4c7 a5c6 c7d8|1840|axcnapcqab|London_System_Other_variations|game/4WHyxdP0/black#28|8053
+PKdeT|2r2rk1/pbq1ppbp/1p4p1/2nnP1B1/2B5/5N2/PP1N1PPP/2RQR1K1 b - -|e7e6 c4d5 b7d5 b2b4 c7b7 b4c5|1811|cmcqab|London_System_Other_variations|game/t6HMqSGy/black#32|5715
+6W0zx|r2q1rk1/pppn1pb1/6Bp/3pp1N1/3P1BnP/2P1P3/PPQ2PP1/R3K2R b KQ -|e5f4 g6f7 f8f7 c2h7 g8f8 g5e6 f8e7 e6d8|1812|cmapabaucr|London_System_Other_variations|game/jCAJ8Tok/black#24|5949
+DOfQT|r1bq1rk1/pp1n1pbp/4pnpB/2pp4/3P3P/2N2N2/PPPQPPP1/2KR1B1R w - -|d4c5 g7h6 d2h6 f6g4 h6f4 g4f2|1865|cmcqaaas|London_System_Other_variations|game/Z3hqJ69e#17|14210
+tiUYD|r4rk1/p1pnqpbp/1p1p2p1/6B1/3Pb3/3B1N2/PP2QPPP/R3K2R b KQ -|f7f6 d3e4 a8e8 e4d5|1898|cmabcp|London_System_Other_variations|game/KOu405Ri/black#30|2818
+fwj0Z|rn2qrk1/ppp3b1/1n4pp/3p1b2/3P3B/1BP1PQ1P/PP1N3N/R3K2R b KQ -|f5e4 f3e4 e8e4 d2e4|1880|cnabascp|London_System_Other_variations|game/MUwg8nMp/black#32|5383
+Ltpfq|2r2rk1/1p2ppbp/pqnp2p1/8/1PBPnB2/P3PN1P/5PP1/R3QRK1 b - -|c6d4 e3d4 c8c4 e1e4|1852|cmamabcp|London_System_Other_variations|game/FJcLPmiL/black#34|222
+Ftrj8|1r1qrk2/p1p2pbp/1pQp2p1/8/P1PP4/2P3BP/5PP1/R3R1K1 b - -|a7a5 e1e8 d8e8 c6c7|1805|cnapcsabcp|London_System_Other_variations|game/RcezMypX/black#38|835
+hYshp|3r1rk1/4qpbp/1p3np1/pNp1p3/2P5/Q3PB1P/PP3PP1/3R1RK1 w - -|d1d3 d8d3 a3d3 e5e4 d3c2 e4f3|1820|cmapcqab|London_System_Other_variations|game/QUb2Qoak#37|1456
+HVcEN|r2qr3/pbp2pkp/1p3np1/4p3/2P1N3/3B1N2/PP1Q1PPP/3R1RK1 b - -|f6e4 d3e4 d8d2 f3d2 b7e4 d2e4|1857|cmcqab|London_System_Other_variations|game/a5r5bJSH/black#30|459
+LRtSG|r4rk1/ppp2pBp/6p1/5q2/2P1K3/1QN1P3/PP4PP/R6R w - -|e4d4 c7c5|1867|bibjabco|London_System_Other_variations|game/ksWKJ7Ov#31|402
+TP8gD|r2qr1k1/p1pn1pb1/1p4pp/2P5/6b1/1Q2PNP1/PP1N1PP1/1BR1K2R w K -|b1g6 g4e6 b3c2 f7g6|1881|cmabcp|London_System_Other_variations|game/Nytjaw6Y#33|447
+Mi3mV|2rq1rk1/1p3pbp/p1b1pnp1/6B1/PQpP2N1/2P4P/1P2BPP1/R3K2R w KQ -|e1g1 d8d5 e2f3 d5g5|1827|cmcsabcp|London_System_Other_variations|game/7FLUxhhV#33|478
+ShUep|r3kb1r/ppR1pppp/n4n2/1N1p4/b2P1B2/P4N2/4BPPP/4K2R b Kkq -|a4b5 e2b5 e8d8 c7b7|1810|cnabcp|London_System_Poisoned_Pawn_Variation|game/7cje9mbp/black#24|442
+qAouc|r1bqr1k1/pp3p1p/1n1B2p1/2pP4/2P1N3/PB5P/1b3PP1/R2QR1K1 b - -|b2a1 d1a1 e8e4 e1e4 c8f5 d6e7|1836|cmcqab|London_System_Other_variations|game/wF9NB8L1/black#36|260
+ktzKN|r1bqr2k/pp4bp/2p2nB1/4N3/7P/4P1B1/PPP1QPP1/R3K2R b KQ -|h7g6 e5f7 h8g8 f7d8|1816|cmapabcp|London_System_Other_variations|game/6Oazyuf4/black#30|546
+Omwc6|r2q2k1/p2nprb1/1p1p1nQB/7p/3P3P/2P2N2/PP3PP1/2KR3R b - -|f6g4 f3g5 g4h6 g6h7 g8f8 g5e6|1805|cmaoarcqabau|London_System_Other_variations|game/FZXJM41b/black#30|484
+K3wXL|2rqr1k1/4p1b1/p1npbnQ1/8/1p1P1B2/P1P2N2/1P1N1PP1/1K1R3R b - -|e6f7 h1h8 g8h8 g6f7|1840|cnbcarabasaucp|London_System_Other_variations|game/BuBcJfox/black#34|909
+PjJdO|r1bqr1k1/1p1nppbp/6p1/p1PpN3/P3nB2/1NP1P3/1P3PPP/R2QKB1R w KQ -|d1d5 d7e5 d5d8 e8d8 f4e5 g7e5|1804|cmcqcsab|London_System_Other_variations|game/Oxtne2so#21|494
+3OudJ|rnb1r3/ppp2pk1/3p2p1/4b1q1/8/2NBPQP1/PPP2PP1/R3K2R b KQ -|c7c6 h1h7 g7h7 f3f7|1855|axcnbcabaucp|London_System_Other_variations|game/dmHaFAqh/black#26|570
+2Na8s|rnbq1rk1/4ppbp/p2p1npB/7P/1p1NP3/2N5/PPPQ1PP1/R3KB1R w KQ -|h6g7 b4c3 b2c3 g8g7|1884|cmbeaacp|London_System_Other_variations|game/cKI2KKVr#21|254
+IePPq|2rqk2r/1b1np2p/3pN1p1/1p6/p2b4/P1P3P1/1PQ2PP1/RB2K2R b KQk -|d8b6 c2g6 h7g6 b1g6|1860|bibkabaucp|London_System_Other_variations|game/1LjK4fsf/black#36|716
+oISrx|3qk2r/1rp2p2/1n2pn1p/R2pN1p1/3P4/Q1P1P3/1P1N1PPP/5RK1 w k -|a5a8 d8a8 a3a8 b6a8|1863|cnabcp|London_System_Other_variations|game/ts1kgGtz#37|360
+nK3oF|r1b3k1/p4pbp/3q2p1/1p1nr3/8/2P4P/PP2BPPB/R1QR2K1 w - -|d1d5 d6d5 e2f3 e5e4|1806|cmbbaqabcp|London_System_Other_variations|game/SGlAJtfL#35|271
+gMKGF|r1bqr1k1/pppnppbp/6p1/4P3/2B5/2N2NP1/PPP3PP/R2Q1RK1 b - -|d7e5 f3e5 g7e5 c4f7|1823|cnaraacp|London_System_Other_variations|game/J9j4AjB3/black#22|1532
+NCkFO|r3k2r/pppq1p1p/3p2p1/8/3bP3/1Q1B2P1/PP3PP1/R3K2R b KQkq -|b7b6 b3d5 d4f2 e1f2|1810|cmapabcp|London_System_Other_variations|game/R6dCULx5/black#30|231
+H9X1J|r4rk1/ppp2qb1/3pb1pp/3Nn3/4P3/2P5/PP1NBPPP/R2Q1RK1 w - -|d2c4 e5c4 e2c4 c7c6|1819|cmabcp|London_System_Other_variations|game/fnIRpBwt#33|56

@@ -35,6 +35,7 @@ npm run dev
   - [mje07/openrep](https://github.com/mje07/openrep): CC BY-SA 4.0. Die übersetzten Kurstexte stehen ebenfalls unter CC BY-SA 4.0.
   - [Amansome/opening-gym](https://github.com/Amansome/opening-gym): © 2026 Opening Gym contributors, MIT-Lizenz.
   - [scmstorz/chess-opening-coach](https://github.com/scmstorz/chess-opening-coach): © 2026 Sacha Storz, MIT-Lizenz.
+- Puzzles (`public/puzzles`, erzeugt mit `scripts/build-puzzles.mjs`): offene [Lichess-Puzzle-Datenbank](https://database.lichess.org/#puzzles), CC0. Namen und Erklärungen der Themen (`src/data/puzzleThemes.json`) sowie Regeln und Wertungsgewichte nach [lichess-org/lila](https://github.com/lichess-org/lila), AGPL-3.0.
 - Stockfish 19 / stockfish.js: GPLv3, © The Stockfish developers; Quellcode: [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish), [nmrugg/stockfish.js](https://github.com/nmrugg/stockfish.js). Die Lizenz wird unter `/engines/sf-19.0.1/COPYING.txt` mit ausgeliefert.
 - Standard-Figurenset `eigen`: vom Projektinhaber bereitgestellt (`assets/pieces-src/`).
 - Weitere Figurensets: siehe `COPYING.md`.

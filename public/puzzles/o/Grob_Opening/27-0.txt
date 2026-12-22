@@ -1,0 +1,11 @@
+SHAD7|r2qr1k1/1pp2pp1/p1p4p/8/2N3Pb/3P4/PPP4P/RNBQ1K1R w - -|c1f4 d8d5 f1g1 e8e1 d1e1 h4e1|2771|cmaoapcqab|Grob_Opening_Other_variations|game/ID7ZW7Th#27|1303
+gjQlW|6nr/pQ2bppp/2n1k3/3qp3/6P1/3pPP2/PP1P3P/R1B1K1NR w KQ -|g1h3 d5f3 b7b3 e6d7 b3d3 c6d4 h1g1 e7h4|2782|cnapabcr|Grob_Opening_Spike|game/OajNIdTb#27|346
+07WtO|rn1q1rk1/3nbppp/b1p1P3/6PP/3P1B2/1Qp2N2/PP3PB1/R3K2R b KQ -|f7e6 b3e6 g8h8 f3h4 a6d3 h4g6 d3g6 h5g6|2735|cmarabbfcr|Grob_Opening_Other_variations|game/eBwPZ7Qx/black#32|747
+AwTvH|r4kn1/pp3pp1/2nN4/3P4/Q5bq/8/PP1BPP2/R5K1 b - -|c6e5 d6f5 h4h3 a4b4 g8e7 b4e7|2770|cmcqab|Grob_Opening_Other_variations|game/KXmEC1CS/black#30|412
+R0zaE|1n1qk2r/pQ3ppp/2p1p3/2bp4/2P1n1b1/8/PP1PPPBP/RNB1K1NR w KQk -|f2f3 d8h4 e1d1 e4f2 d1c2 g4f5 e2e4 e8g8 b1c3 d5e4|2723|cmchapaacr|Grob_Opening_Grob_Gambit|game/unQMUOBo#15|1876
+Fre0P|5k1r/p3ppbp/1r1p1np1/8/QNq5/P4P2/1P1P1P1P/R1B1K2R b KQ -|f6d5 a4a7 g7d4 d2d3 c4b3 c1h6 f8e8 a1c1|2744|cmaybbabcr|Grob_Opening_Other_variations|game/tRDGunDs/black#32|981
+jZr6C|r3kr2/ppp2q1p/2n2pn1/3NpQ2/3b3P/P1P4B/1P1P1P2/R1B1K1N1 b Qq -|d4c5 d5f6 e8d8 d2d4 e5d4 f5c5 f7e7 c5e7|2740|cmabcr|Grob_Opening_Other_variations|game/oHMpwKYD/black#30|784
+SyQP7|rn3rk1/2Q2ppp/1p3q2/3P1b2/p3p3/3P3P/PP2PPB1/R3K1NR w KQ -|d3e4 f8c8 c7f4 a4a3 f4f5 f6f5 e4f5 a3b2|2737|ajcmabaucr|Grob_Opening_Spike|game/5M26hw2P#29|124
+dE3Fi|1r1q1rk1/1pp2ppp/p1n5/P1bp1bPP/4pn2/2PP1B2/1PQ1PP2/RNB1K1NR w KQ -|d3e4 d5e4 f3e4 d8g5 e4f5 c5f2|2785|akcncqaa|Grob_Opening_Other_variations|game/CeuLNCid#25|877
+ANeq8|5rk1/2p1qppp/3b4/5b2/Qn4n1/1BN5/PP1PPP1P/R1B1K1NR w KQ -|d2d4 b4d3 e1f1 e7h4 c3d1 g4f2|2791|cncqabas|Grob_Opening_Grob_Gambit|game/CLjI6K39#25|197
+9UhuK|3nk2r/5ppp/2n5/3b4/2q2QPb/4PP2/PP2NKBP/R1B4R w k -|f2f1 c4d3 c1d2 d8e6|2783|cnabcp|Grob_Opening_Spike|game/vLMcr3G0#37|1424

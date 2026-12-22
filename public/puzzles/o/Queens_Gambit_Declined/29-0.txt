@@ -1,0 +1,15 @@
+unlIe|rnb2rk1/2p2p2/5p1R/p2p4/1q1p4/2RBP1P1/PP3PP1/3QK3 b - -|f8e8 d1h5 g8f8 h6f6 c8e6 h5h8 f8e7 f6e6 e7e6 h8e8|2907|cmaxbcarabcr|Queens_Gambit_Declined_Other_variations|game/xHvDqmmk/black#34|1387
+voq59|r4rk1/1p1b1ppp/2n1pb2/1B1q4/P2P4/4BN2/4QPPP/R4RK1 b - -|c6d4 f3d4 f6d4 b5c4 d5d6 e3d4 d6d4 a1d1 d4c3 d1d7|2989|cmabavcr|Queens_Gambit_Declined_Other_variations|game/gnqTVof1/black#32|1141
+kgFTE|2k2b1r/ppp1pQpp/2n5/r7/4q3/4B3/PP3P1P/R3KB1R b KQ -|e4h1 e1c1 c6d8 f1h3 c8b8 f7f3|2939|cmchcqab|Queens_Gambit_Declined_Chigorin_Defense|game/RWeecq23/black#28|1751
+r7u44|2k4r/ppp2pp1/2nrpn2/7p/3P4/P3PN1q/1P1BBP2/R2Q1RK1 w - -|f1e1 h8h6 e2d3 d6d5|2927|cncsabbfcp|Queens_Gambit_Declined_Chigorin_Defense|game/hgbN6zad#29|438
+dw31G|rnb1k2r/pp3pp1/1q3n1p/2bp4/4P2B/2N2P2/PP4PP/R2QKBNR w KQkq -|h4f6 c5f2 e1d2 b6b2 d1c2 b2a1 c3d1 g7f6|2935|cnbcaoaacr|Queens_Gambit_Declined_Other_variations|game/YKwNxyzN#19|641
+XscK8|2rb1rk1/p4ppp/1qn2n2/5N1P/Q2p4/P4N2/4PPP1/B1R1KB1R w K -|f5d4 c6d4 c1c8 b6b1 a4d1 d8a5 f3d2 a5d2 e1d2 b1a2 d2e1 f8c8 a1d4 a2a3 h1h3 a3a5 h3c3 c8c3 d4c3 a5c3|2901|cmaxayapabasaucr|Queens_Gambit_Declined_Tarrasch_Defense|game/xPRVz558#37|427
+R6J8F|2kr2r1/pp3p1p/2nq1p2/3p4/Q2P3N/P1PB3b/5PPP/1R3RK1 b - -|d6f4 d3a6 c8d7 b1b7 d7d6 c3c4 d5c4 d4d5 f4h4 a4c6|2909|cnabatcr|Queens_Gambit_Declined_Exchange_Variation|game/Oj2hHMiy/black#32|806
+ipWhi|3r1rk1/ppp2pp1/7p/5b2/1b1q4/PQN5/1P3PPP/R3KBNR w KQ -|a1d1 d4e4 g1e2 b4a5|2980|cmabascp|Queens_Gambit_Declined_Exchange_Variation|game/YY68gNiW#27|982
+KuvLf|r4rk1/pb3q2/1pn2bp1/3N4/3P4/5N2/PPQ2PP1/4RK1R b - -|f7d5 c2g6 f6g7 g6h7 g8f7 h1h4|2903|cmbbaoarcqcsctab|Queens_Gambit_Declined_Modern_Variation|game/pOWI1AUF/black#36|149
+i5nx4|2k2b1r/p1p2ppp/1qp4n/4P3/QPr5/P3B1PP/4PP2/R3K2R b KQ -|c6c5 a4e8 c8b7 a1b1 h6f5 e1g1 f5e3 b4c5|2900|cmchabasbfaucr|Queens_Gambit_Declined_Albin_Countergambit|game/BqNg5sQP/black#32|288
+ps1Yn|r3kbr1/1ppqpp2/p1n2p1p/8/2BPN1b1/4PN2/PP3PPP/R2QR1K1 w q -|d4d5 g4f3 d1f3 c6e5 f3e2 d7g4|2908|cmapcqabas|Queens_Gambit_Declined_Chigorin_Defense|game/nNYxGvpb#23|1052
+NvR9N|Qnr3k1/p4ppp/4bq2/b7/8/2N2N2/PP2PPPP/2R1KB1R w K -|e1d2 f6d8 d2e1 d8b6 c1c2 b8c6 a8c8 e6c8|2914|cmabbfawcr|Queens_Gambit_Declined_Semi-Tarrasch_Defense|game/hAaArwkI#27|412
+xMrXS|r2q3k/p3b1pp/2p5/7Q/2BPp3/4B2b/Pr5P/R5RK b - -|e7h4 e3f4 b2g2 g1g2 h3g2 h1g2|2920|cmcqabbf|Queens_Gambit_Declined_Semi-Tarrasch_Defense|game/LljaeyA4/black#38|1260
+5zEH5|r2qk2r/2nn4/p3ppQ1/bp5p/3P2p1/P3PN1P/4BPP1/2R2RK1 b kq -|e8e7 g6g7 e7d6 e3e4 g4f3 e2f3 d8g8 e4e5 d7e5 d4e5|2983|cnabbfaucr|Queens_Gambit_Declined_Queens_Knight_Variation|game/KIsMtIVL/black#38|1865
+rzQJm|3r3r/1Qp1kppp/3b4/1B2p3/8/4PPqP/PP4P1/R4RK1 w - -|e3e4 d6c5 g1h1 d8d2 f1g1 c5e3 a1c1 e7f6|2906|cmaybbabcr|Queens_Gambit_Declined_Chigorin_Defense|game/AFBxsBUW#37|410

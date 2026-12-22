@@ -1,0 +1,69 @@
+WnF20|2kr2nr/p1p2ppp/8/7P/1b1p4/2P4P/PP2NPq1/R2QK1R1 b Q -|d4c3 d1d8 c8d8 e1c1 d8c8 g1g2|2379|cmchambacqabau|Nimzowitsch_Defense_Declined_Variation|game/oRMGIv1w/black#32|817
+uMckl|1r3k1r/Q4p2/4p2p/3pq1p1/4P3/4P3/PP4PP/R3K2R b KQ -|b8b2 e1g1 b2g2 g1g2 e5e4 f1f3|2389|cmchaccq||game/BdnCrM19/black#42|131
+FCAJ9|3rkb1r/1p3p2/1pp2P2/4p1pP/2q5/P1N5/1PP2QP1/R3K2R w KQk -|f2b6 f8c5 b6b7 e8g8|2386|cmchbbcsabcp||game/xAg744x2#43|68
+tFI6M|r4knr/ppP1qp1p/2n5/8/1bQP1Bb1/2N5/PPP1B1PP/R3K2R b KQ -|c6d4 e1c1 d4e2 c3e2|2316|cmchabcp|Vienna_Game_Anderssen_Defense|game/u3bfVn9I/black#26|77
+BE72F|r3k2r/4n3/p3q2p/1P1pP1pb/3P4/1P3NB1/4QP2/R4RK1 w kq -|b5a6 e8g8 f3g5 e6g6|2308|cmchabcp||game/9pHjtgpz#49|88
+DPoeh|r1b1k2r/pppp2p1/7p/5p2/2nPP3/6q1/PP1N4/RNBQRK2 w kq -|d2c4 e8g8 f1e2 f5e4|2368|chcnbdabcp|Italian_Game_Anti-Fried_Liver_Defense|game/QUwpCcyv#29|190
+UYxv8|r1q1kb1r/2p1P1pp/p1N2p2/2pp4/4bB2/2P3Q1/PP4PP/R3K2R b KQkq -|f8e7 g3g7 e8d7 c6e7 c8f8 e7f5 f8g7 f5g7 h7h5 e1c1|2343|cmchbbambaaoabcr|Vienna_Game_Vienna_Gambit|game/HjAQUOnc/black#30|146
+VX2pH|r1b1k2r/1p1p1ppp/p1NBp3/q7/2P1n3/2PQ4/P4PPP/R3KB1R b KQkq -|d7c6 d6b4 a5e5 e1c1 e5g5 f2f4|2384|cmchbbcqcsab|Blumenfeld_Countergambit_Other_variations|game/Zs6NEzUr/black#22|156
+jTZQT|rn2k2r/ppQ1nppp/2bp1q2/8/2B5/2P3P1/PP1P1P1P/RNB2RK1 w kq -|f1e1 e8g8 d2d4 f6f3 d4d5 e7d5|2328|cmchcqaa|Saragossa_Opening_Other_variations|game/fsXi9X1T#21|172
+g1kEK|r2k1bnr/1p1b1ppp/p1n5/4P3/4q3/2N2N2/PPP1B1PP/R2QK2R b KQ -|f8b4 d1d7 d8d7 e1c1 d7c7 c3e4|2323|cmchambaaocqaaau|Kings_Gambit_Accepted_Kings_Knights_Gambit|game/6YLd8bQu/black#26|331
+55kwP|r2q1bnr/1Q2kppp/4p3/1p6/3p4/8/PPP2PPP/R1B1K2R b KQ -|e7d6 c1f4 e6e5 e1c1 d6e6 f4e5|2388|cmchcqab|Sicilian_Defense_Old_Sicilian|game/EAmZjlrM/black#26|113
+PgyKp|rn1qk2r/ppp1bppp/5B2/8/6b1/2NB1P1P/PPP2P2/R2QK2R b KQkq -|g4f3 d1f3 e7f6 e1c1|2396|cmchbbaacp|Van_Geet_Opening_Dunst-Perrenet_Gambit|game/SbVEDX2o/black#20|1194
+gxvHW|r3k2r/ppp2pp1/1b2b3/3P2B1/1nB3pN/6q1/P4PP1/RN1QR1K1 w kq -|d1e2 h8h4 g5h4 g3h4 d5e6 e8c8 e6e7 d8e8|2356|cmchayabasaucr|Italian_Game_Classical_Variation|game/vukxQntq#33|194
+x4his|r1b1k2r/p1p2ppp/2p5/2P1n2Q/1q2p3/8/PB1P1PPP/1R2KB1R b Kkq -|e5d3 f1d3 e4d3 e1g1|2353|chcnbbabcp|Three_Knights_Opening_Other_variations|game/kVvsg4PF/black#32|313
+HYdX7|r2k4/pp1bp1bp/2nN2p1/6B1/8/2p3P1/P1P1Q2P/R3KB1q b Q -|d8c7 d6b5 c7c8 e1c1|2341|cmchbbcsabcp||game/Re0OHiw8/black#38|110
+MRNxx|r2q1rk1/1b1ppp1p/p4npQ/6N1/1p2P3/1PN5/1PP2PPP/R3K2R b KQ -|b4c3 e4e5 f8e8 e1g1|2354|cmchbbcsabcp|Sicilian_Defense_Hyperaccelerated_Fianchetto|game/MDkquOdp/black#30|132
+1RxoL|1r2k2r/2p2ppp/b2q1n2/b2pN3/P7/2NP4/1BP2PPP/R2Q1RK1 w k -|f1e1 e8g8 c3b5 a6b5 b2a3 c7c5|2315|cmchbbcqab|Three_Knights_Opening_Other_variations|game/l1TYC2L0#31|127
+K0jBe|4rrk1/pp4pp/2n2np1/2qp4/6P1/PBPQB2P/1P3P2/R3K2R b KQ -|e8e3 f2e3 c6e5 d3e2 f6e4 e1c1|2310|cmchbbcqabbf||game/WIt0QELr/black#40|184
+uiZn4|r3kb1r/ppp3pp/2n2pq1/4p3/2BPb2P/1QP1BN2/P4PP1/R3K2R b KQkq -|g6g2 c4f7 e8d8 e1c1 f8a3 b3a3|2331|cmchcqab|Queens_Gambit_Declined_Marshall_Defense|game/yY94RDIx/black#24|1622
+i48kO|r3k2r/pb1n2p1/8/1Ppp4/4p1pq/1P2P3/PB1NB1P1/RN1Q1RK1 w kq -|e2g4 h4h2 g1f2 e8g8|2357|cmchambacsabcp|Horwitz_Defense_Other_variations|game/fHIDKz0k#33|134
+sTFow|r3k2r/pp4pp/3p1b2/q1pP1b2/1nP1n3/P1B2N2/1P2QP1P/RN2KBR1 w Qkq -|f3g5 e8g8 g5e4 f5e4|2396|cmchabcp|Sicilian_Defense_Franco-Sicilian_Variation|game/cDZgIQud#27|136
+8dH4S|r2qkbnr/pp2pppp/2p5/1B1P3b/4P3/5P2/PP3P1P/RNBQK2R w KQkq -|d5c6 d8d1 e1d1 h5f3 d1e1 e8c8|2339|cmaxchbbapcqaa|Queens_Gambit_Accepted_Central_Variation|game/wadvEUkE#17|75
+LfuxS|r3k2r/1b1R1ppp/p1pbp3/2p1N3/N3n3/8/PPP2PPP/R1B3K1 w kq -|d7f7 d6e5 f7b7 e8c8|2327|cmchabcp|Sicilian_Defense_Nyezhmetdinov-Rossolimo_Attack|game/VLDStAaU#25|1828
+td87E|r1b1k2r/p1p3pp/2pp4/8/4p3/B5P1/PPP1Q1BP/RNq1K2R w KQkq -|e1f2 e8g8 g2f3 c1h1|2354|chcnambaabascp|Scotch_Game_Classical_Variation|game/GmU4IWJd#27|175
+lvrRD|r1b2rk1/1p1p1pp1/pbnNp2p/4P2q/1P1P4/P2B1NR1/3Q1P2/R3K3 b Q -|b6d4 e1c1 d4e5 f3e5|2359|cmchabcp|Trompowsky_Attack_Classical_Defense|game/6oxg0qzr/black#36|846
+2LSGO|r3k2r/5p2/2p1q3/p1n1p3/1p2P3/4PB1P/P1K3P1/RQBR4 w kq -|c1b2 e6c4 c2d2 e8c8 d2e1 d8d1 f3d1 c5d3 e1f1 d3b2 d1e2 c4c3|2396|cmchambaaoabcr||game/RHsKc7zS#51|77
+qUb4Q|r2qk2r/ppp2ppp/2b1p3/4Q3/6n1/8/PPPP1PPP/RNB2RK1 w kq -|e5g7 d8h4 h2h3 e8c8|2300|cmchbbabcp|French_Defense_Steinitz_Attack|game/AJP2tlVL#21|449
+9PYPH|r1b1kbnr/ppp1qppp/8/1N2n3/2B1QB2/8/PPP2PPP/R3K2R b KQkq -|e5c4 b5c7 e8d8 e1c1 c4d6 d1d6|2330|chcnambaapcqab|Four_Knights_Game_Halloween_Gambit|game/XY9hZ3m3/black#24|170
+y1HMJ|r4rk1/ppp2ppp/2n5/8/1PB5/P1Q1P2b/1B3PqP/R3KR2 b Q -|a7a6 e1c1 a8d8 d1e1|2350|chaycnbbabcp|English_Opening_Kings_English_Variation|game/qmhwTeYX/black#30|143
+spAly|rnb1kr2/pp1pqpQp/7B/1P2Pp2/8/8/1PP2PPP/R3K2R b KQq -|d7d6 e1c1 d6e5 g7f8 e7f8 h6f8|2313|chcncqab|Sicilian_Defense_Pin_Variation|game/LixXI6IK/black#28|115
+n1fpK|r3k1r1/pbp2p2/1p2pP2/2n3BQ/2Pq3P/3B4/P1P2P2/2KR2R1 w q -|h5h7 e8c8 g5e3 c5d3 c2d3 d4a1 c1c2 a1a2|2392|chcnabatcr|French_Defense_Knight_Variation|game/wq6mHyTc#37|2802
+q3Epv|2r1k2r/3bqp1p/1p2pbp1/p7/P2pRP2/1B1P3Q/1PPB2PP/4R1K1 w k -|b3e6 f7e6 e4e6 e8g8 e6e7 d7h3|2394|cmchcqab||game/tz2tSJxt#39|58
+Isxwh|r3k2r/4nppp/p1pR4/q6b/2B1PB2/2P2P2/PQ3P1P/2K4R w kq -|b2b7 a5c3 c1b1 e8g8 h1c1 c3f3|2324|cmchapcqab|Italian_Game_Classical_Variation|game/r2EJrjfX#33|57
+oPDaW|r3k2r/pp3ppp/2n1pbb1/qB1NN3/3P2P1/7P/PPP1QP2/R3K2R w KQkq -|c2c3 f6e5 e2e5 e8g8 b5c6 e6d5|2385|cmchcqab|Caro-Kann_Defense_Other_variations|game/PnYnkvpi#27|131
+IyREh|r2qkb1r/pp3pp1/2n3p1/3n4/6P1/7P/PP3PB1/R1BQK2R w KQkq -|g2d5 d8a5 e1f1 e8c8|2363|chcnbbabcp|Caro-Kann_Defense_Exchange_Variation|game/MvsuLXaB#29|183
+GP21p|r3k2r/pp2qppp/8/2b1n3/6P1/2P2N2/PP2K1P1/R2Q1B1R w kq -|f3e5 e7e5 e2d2 e8c8 f1d3 d8d3 d2d3 h8d8|2358|axchcnambaaocsabcr|Kings_Gambit_Accepted_Mason-Keres_Gambit|game/LfzpVWH1#31|175
+DdwwM|2krr3/pp1b1pp1/1q2pn1p/2NpQ3/3P4/2PB2P1/PP3PP1/R3K2R b KQ -|b6b2 e1g1 d7c6 a1b1|2328|cmchabcp|Indian_Defense_Other_variations|game/MFn1MEzv/black#30|123
+V6KIk|r1b1k2r/pp1n1pbp/4P1p1/1BpP3n/7q/2N5/PP4PP/R1BQK1NR w KQkq -|e1f1 f7e6 g1f3 e8g8|2320|cmchbbaaascp|Benoni_Defense_Taimanov_Variation|game/2KuHucVu#23|86
+jYWN1|rnb3Br/pppkq3/3p2QP/8/4PB2/3P4/P1P3P1/bN2K2R b K -|b8c6 c2c3 c6e5 f4e5 e7e5 e1g1|2320|cmchbbcqabbf|Kings_Gambit_Accepted_Kings_Knights_Gambit|game/wrkBiVcB/black#26|88
+W3NmQ|r2q1rk1/pp2bpp1/3n2n1/2pP2N1/2P1PpQP/P1N3P1/8/1RB1K2R b K -|f4g3 g4h5 e7g5 h4g5 f8e8 h5h7 g8f8 e1g1|2357|cmchbbcsabcr|Benoni_Defense_Hromadka_System|game/MkbUlIZx/black#38|148
+oI6Fi|r1bqr1k1/pp3pB1/3p2p1/5pn1/7P/5N1R/PPP1B1P1/R1Q1K3 b Q -|g5h3 c1h6 f7f6 e1c1|2395|chcnbbabcp|Sicilian_Defense_Dragon_Variation|game/HHuQu40B/black#38|151
+OOzLI|r1b3nr/pppp1kpp/5q2/2P1n3/4P3/8/PPP2PPP/RNBQK2R b KQ -|b7b6 d1d5 f6e6 d5a8 g8f6 a8a7 e6g4 e1g1|2333|cmchbbapaacr|Italian_Game_Jerome_Gambit|game/sNAibIRf/black#14|343
+NyE9g|r1b1kb1r/pp3p2/2n2Q1p/qN2p3/8/2N5/P1P3PP/R3KB1R b KQkq -|a7a6 f1c4 a6b5 f6f7 e8d8 e1c1|2369|cmakchambacqcsctabau|Sicilian_Defense_Richter-Rauzer_Variation|game/UpkeQY6X/black#34|58
+P28KG|r1b1k2r/ppp2ppp/2p5/4q3/1b6/2N1BQ2/PPP2PPP/R3KB1R w KQkq -|f1c4 b4c3 e1f1 e8g8 e3f4 e5d4 b2c3 d4c4|2371|cmchabcr|Russian_Game_Stafford_Gambit|game/SjUlwqeM#21|103
+3vVDB|r2qk2r/1Q2b1pp/p3p3/4p1N1/3nP3/8/PP3PPP/R1B2RK1 w kq -|f2f4 e8g8 g5e6 d4e6|2309|cmchabcp|Sicilian_Defense_Morphy_Gambit|game/xLb5iZYw#27|146
+F19bw|r3k3/ppp5/3p4/3P4/2P2Q2/7P/PP2q2K/RN6 w q -|h2h1 e2e1 h1h2 e8c8 f4g4 c8b8|2332|cmchbbaccq||game/38eOuwqX#55|111
+OWVy2|r3k3/ppp3p1/2n5/5q2/1P2N3/P2K2p1/1BPP3n/R2Q2R1 w q -|d1e2 e8c8 d3c3 c6d4|2382|cmchambaabascp||game/Ez03xno8#45|65
+3g094|r3qrk1/pbpn1pp1/1pn1p3/3pP2Q/3P1B2/8/PPPN1P1P/R3K1R1 b Q -|f7f5 g1g7 g8g7 h5h6 g7g8 e1c1 c6e7 d1g1|2310|axchaycnarabaucr|Indian_Defense_London_System|game/R0zL8BJi/black#32|75
+6hdhj|r1b3kr/pp5p/4Pb1B/q1p1nB2/8/2P5/P2Q1PPP/R3K2R b KQ -|e5c4 e6e7 g8f7 d2d5 f7e8 e1g1|2377|ajcmchbbapcqab||game/ukgrDSfJ/black#38|238
+KdsIj|r3k2r/pp3ppp/3p1q2/2b5/4PB2/P1NQ1P1b/1PP2P1P/R2R2K1 w kq -|f4d6 e8c8 d3c4 d8d6 c4c5 d6c6 c5h5 f6g6 h5g6 c6g6 g1h1 h3g2|2370|cmchabcr|Englund_Gambit_Felbecker_Gambit|game/xnTS0roc#31|112
+G25F0|r1k4r/pp1b1ppp/2n2n2/8/5P2/3PNN2/PPP1Q2P/R3KB1q b Q -|d7g4 e3g4 f6g4 e1c1 c8c7 f1g2 h8e8 e2d2|2377|cmchbbabcr|Kings_Gambit_Declined_Queens_Knight_Defense|game/PinOrNgd/black#28|64
+OMvSZ|r2q1r1k/p7/1pb3Q1/2ppP3/8/2P1P2P/PP1N1nP1/R3K2R b KQ -|c6e8 g6h6 h8g8 e1g1|2304|chcnapabcp|Indian_Defense_Other_variations|game/UMVGQFVo/black#38|124
+OIKck|r1b1k2r/ppppqNpp/2n2n2/8/2B1PB2/2P5/P1P3PP/R2QK2R b KQkq -|f6e4 e1g1 e7c5 g1h1 c5c4 f7h8|2358|chcnbbcqaa|Kings_Gambit_Accepted_MacLeod_Defense|game/ATBWDLbB/black#20|1204
+f0idq|r3k2r/pb3ppp/8/4p3/1b6/8/PqPN1PPP/R2QKBNR w KQkq -|a1b1 b4d2 e1d2 e8c8|2315|cmchambaabcp|Scandinavian_Defense_Kadas_Gambit|game/CcfEugSG#25|90
+fF5fE|r1bqk2r/2p2pp1/p1p2n1p/3p4/Q1PP1P2/2P5/P5PP/R1B1KB1R w KQkq -|a4c6 c8d7 c6c5 f6e4 c5d5 e8g8 d5e4 f8e8|2306|cmchaybbabasaucr|French_Defense_La_Bourdonnais_Variation|game/6bcyfLgL#23|167
+ucFDg|r1b1k2r/p1pp1ppp/2p2n2/6B1/4q3/2Q5/PPP1BPPP/R3K2R b KQkq -|e4g2 c3e5 e8f8 e1c1|2388|cmchbbabcp|Four_Knights_Game_Scotch_Variation_Accepted|game/XZZhIwEG/black#20|108
+7qBBD|r2q1rk1/pp3pb1/2np2p1/3Bp3/3P4/2N1PQ2/PP4P1/R3K2R b KQ -|e5d4 f3h3 f8e8 h3h7 g8f8 e1g1|2331|cmchbbcqabbf|Alekhine_Defense_Exchange_Variation|game/uwPMYNJi/black#32|126
+7uiPs|r2q1r2/p3pp2/2p2kp1/3n4/2pP3Q/8/PPP2PP1/R3K2R b KQ -|g6g5 h4h6 f6f5 g2g4 f5e4 e1c1 f8h8 h6g5|2375|chcnabcr|Scandinavian_Defense_Modern_Variation|game/PlWf7BYQ/black#36|157
+dO4rh|r1b1k2r/ppp1n1pp/1b1p1p2/8/3P4/2P1BNP1/PP2Q2P/RN2KB1q b Qkq -|c8h3 b1d2 h3f1 d2f1 g7g5 e1c1 g5g4 f1d2|2385|cmchbbabbfcr|Kings_Gambit_Declined_Queens_Knight_Defense|game/MhevtZg0/black#24|85
+rqlej|4k2r/Q4pb1/3qpnp1/6p1/8/8/PPP2PPP/R3R1K1 w k -|a1d1 d6h2 g1f1 e8g8|2304|cmchbbabcp||game/96IrTsaS#39|121
+b3Ugu|r3kbnr/ppp2ppp/8/4P3/1n1PpPP1/8/PP1KNq1P/R1BQ1B1R w kq -|a2a3 e8c8 a3b4 d8d4|2392|chcnabasaucp|Kings_Pawn_Game_Macleod_Attack|game/rDWIQJsn#23|1529
+bTd8Y|r3k2r/1p1bnp1p/pq2p1pb/3pP1N1/1P1P4/P1NBP3/6PP/R2Q1RK1 w kq -|g5f7 h6e3 g1h1 e8g8 d1f3 b6d4|2343|cmchcqab|French_Defense_Advance_Variation|game/fFw7ofki#29|62
+zMUJ5|r2q1rk1/p4p1p/2p3p1/n3b3/4Q3/2N5/PPPB2PP/R3K2R b KQ -|e5g3 h2g3 f8e8 e1c1 e8e4 c3e4|2367|cmchaqcqab|Pirc_Defense_Austrian_Attack|game/P6CAjJgE/black#32|171
+cLLFB|rn2kbnr/p3ppp1/2p1P3/1p1p2Bp/3P3P/1Q6/P1P1NPP1/qN2K2R b Kkq -|a7a5 e1g1 a5a4 b3a3|2381|cmchabcp|Caro-Kann_Defense_Advance_Variation|game/dK39G3Yl/black#20|119
+KjEE1|r3k1r1/p1p2pPR/1p6/2p5/4P3/4Q3/qPP2PP1/2KR4 w q -|h7h8 a2a1 c1d2 e8c8 e3d3 d8d3 d2d3 a1d1|2333|axchcnambaacatcr||game/X20HS8df#39|3205
+bHygj|r1bqk2r/pp3pbp/2n1p1p1/2p1P1N1/2B3n1/2N5/PPPP2PP/R1BQ1RK1 w kq -|g5f7 d8d4 g1h1 e8g8|2358|cmchapabcp|Sicilian_Defense_McDonnell_Attack|game/a5Xj3MPp#19|83
+pjGzb|r3k2r/p2bqppp/8/1B1Q4/8/2P5/P4PPP/R3K2R w KQkq -|e1d2 a8d8 d2c2 e8g8 b5d7 d8d7|2397|cmchcqabbf|Sicilian_Defense_Old_Sicilian|game/mWeZMU32#29|77
+xVrte|r3k1nr/ppp2ppp/3q4/2b1n3/8/6Q1/PPPPN1PP/R1B1KB1R w KQkq -|g3g7 e8c8 g7h8 g8f6|2388|cmchbbaaaucp|Kings_Gambit_Declined_Falkbeer_Countergambit|game/dgX0sUdc#23|420
+kVYTz|r3kq1N/pppn2pp/8/3P4/Q2n3b/2P2P2/PP1P3P/RNB2K1R w q -|a4d4 f8f3 f1g1 e8c8 d4h4 d8f8|2300|chaycnapcqabau|Italian_Game_Two_Knights_Defense|game/XbgmuWeR#29|65

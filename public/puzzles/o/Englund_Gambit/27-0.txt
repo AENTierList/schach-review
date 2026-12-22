@@ -1,0 +1,40 @@
+Q29NR|2k5/pp3pp1/4q2p/2r5/1n6/4P1Q1/PPPN1PPP/2K4R w - -|d2b3 e6e4 c1b1 b4c2 g3g4 e4g4|2733|cnaccq|Englund_Gambit_Hartlaub-Charlick_Gambit|game/me2BE4T2#35|766
+kCrKP|r1bk1b1r/ppp2p2/2p2N1p/3nP3/6pP/4P1B1/PqP2PP1/R2QKB1R w KQ -|e3e4 b2c3 e1e2 b7b6|2733|cnbbabcp|Englund_Gambit_Other_variations|game/dXZGdMcL#25|1091
+ARsqJ|3r1r1k/p1p3pp/6n1/3Q1P2/5b1q/2N1P3/PPP1B1P1/R1B2RK1 w - -|f1f4 g6f4 d5f3 f4e2 f3e2 f8f5 e3e4 f5h5 c1f4 d8f8|2712|cmarabbfcr|Englund_Gambit_Other_variations|game/OlIAjJ6W#35|543
+yUR4X|2kr2nr/2q2pp1/Q2p4/4P3/5Pbp/1B6/P1P3PP/R4RK1 b - -|c8b8 b3e6 c7a7 a6a7 b8a7 e6g4|2703|cnaocqab|Englund_Gambit_Other_variations|game/tKNcrGpz/black#38|216
+wsIeF|2kr3r/ppp1qpp1/3b3p/4nb2/2P3n1/PQN1PN2/1P2BPPP/R1B2RK1 w - -|c3d5 e5f3 e2f3 d6h2 g1h1 d8d5|2715|cnamarcqab|Englund_Gambit_Hartlaub-Charlick_Gambit|game/nXS5tDAU#23|498
+hwptb|4rrk1/pp3ppp/3p4/4n3/5N1P/2P1q3/PP1N2PQ/R2K3R w - -|h1e1 e3e1 d1e1 e5g4 e1d1 g4h2|2700|cmamaocqabau|Englund_Gambit_Other_variations|game/itc8g2Do#33|300
+meJdv|r3kb1r/1p3p2/p1qp4/6p1/4n2p/4BNP1/PPP1PP1P/R2Q1RK1 w kq -|f3g5 h4g3 f2g3 e4g5 e3g5 c6c5 e2e3 c5g5|2754|cmapbeabcr|Englund_Gambit_Hartlaub-Charlick_Gambit|game/kLRrLorA#33|860
+UjPbh|N1bk3r/p2p1ppp/1p3n2/8/1b3B2/q3P3/P1P1KPPP/1R1Q1B1R w - -|d1d3 c8a6 c2c4 a3a2 e2d1 f6e4|2712|cmcqabas|Englund_Gambit_Main_Line|game/FX15yEZ1#25|304
+AELij|2kr2r1/1pp2p1p/1pbq4/5p2/3pP3/5N2/PPPBQPPP/R3R1K1 w - -|e4e5 g8g2 g1g2 d6g6 g2f1 g6g4|2747|axcnarcqabau|Englund_Gambit_Other_variations|game/OHuKp0X4#31|1662
+xjYcz|r3r1k1/1p2qppp/2p3b1/P1np4/P2Nn3/B1P1PB2/6PP/R2Q1RK1 w - -|d4b3 e7g5 b3c5 g5e3 g1h1 e4c5 a3c5 e3c5|2777|cmcsabaucr|Englund_Gambit_Other_variations|game/gaOm3CaO#37|1644
+O5F0p|rnb4r/ppN1Npkp/8/3R4/8/4B3/q3PKPP/5B1R b - -|b8c6 d5g5 g7f8 e7c6 f7f6 g5a5|2778|cmcqab|Englund_Gambit_Other_variations|game/SzLy3xjY/black#38|1171
+l6JZY|rnb4r/pp1k1ppp/2p3q1/8/3N1N2/4B3/PP2PKPP/3R1B1R b - -|g6f6 d4b5 d7e8 b5d6 e8e7 d6e4 f6f5 e3c5 f5c5 e4c5|2759|cnambaapabcr|Englund_Gambit_Other_variations|game/FuJMD2U7/black#24|139
+49ueM|3r1rk1/2p2ppp/p1b2q2/1p2N3/8/4P3/PPP1QP2/R1B2RK1 w - -|e5c6 f6g5 g1h2 d8d6 c6e7 g5e7 e2h5 d6h6 h5h6 g7h6 f1g1 g8h8|2755|cnabascr|Englund_Gambit_Other_variations|game/i0bBSmtl#35|158
+7xTMl|r1bq1rk1/ppp3pp/8/2bp2N1/1n3Pn1/2NBP3/PPP3PP/R1BQ1RK1 b - -|g4e3 d3h7 g8h8 c1e3 c5e3 g1h1 f8f4 f1f4 d8g5 f4b4|2720|cnbeabcr|Englund_Gambit_Other_variations|game/nCzhxZDW/black#20|501
+iRUkU|r2qr1k1/ppp3pp/2n3p1/1B6/6P1/2b1BN2/P3QP2/5K1R b - -|d8f6 f3g5 c6e5 b5c4 e5c4 e2c4|2755|cmcqab|Englund_Gambit_Other_variations|game/4GSFxyLX/black#34|123
+wGpac|r3k2r/pp1q1p2/3b4/4nN2/4P1np/P7/1P1N1PP1/R1BQ1RK1 w kq -|f5d6 d7d6 d1a4 e8e7 a4b4 d6b4|2701|cmcqab|Englund_Gambit_Other_variations|game/KtQXP4e9#35|109
+bDjF2|2krr3/ppp2ppp/3b3n/8/3q4/4BQ1P/PPP2PP1/RN2KB1R w KQ -|b1c3 d6g3 f1e2 e8e3 a1d1 e3f3|2759|cncqabas|Englund_Gambit_Other_variations|game/nTAarfDx#25|322
+SDBpl|1k1r1b1r/p1pbqppp/Bp2pn2/N7/8/1QP1P3/PP3PPP/3R1RK1 b - -|h7h5 b3c4 e7c5 a5c6 b8a8 c6d8 c5c4 a6c4|2791|cmapabcr|Englund_Gambit_Main_Line|game/WgzHM44v/black#34|310
+ju8Lx|2kr1bnr/ppp2ppp/3p4/5bN1/4Nq2/2PQ4/PP2BPPP/R4RK1 b - -|h7h6 g5f7 f5e4 d3h3 e4f5 h3e3 f4e3 f2e3|2715|cmapabaucr|Englund_Gambit_Other_variations|game/Kj5PoPci/black#26|149
+GQqdT|r1b2r1k/ppp3p1/3p3p/8/2B3Pq/2N1PP2/PPP2P2/R2Q1RK1 w - -|f1e1 c8g4 c4d5 f8f3 d5f3 a8f8|2794|cmaycqabau|Englund_Gambit_Soller_Gambit|game/rO75aO3o#29|302
+6v9YK|r1b2rk1/p1ppnppp/6q1/n1p1PPN1/2B1P2P/2B5/2P3P1/3QK2R b K -|g6b6 d1h5 b6b1 e1f2 b1c2 f2g1 h7h6 c4f7|2727|cnbbabcr|Englund_Gambit_Main_Line|game/XjlrjcDS/black#36|358
+x05IC|r3k2r/ppp2ppp/3b4/4n1q1/8/4P2P/PPP1BP2/RNBQ1RK1 w kq -|g1h2 e5f3 h2h1 g5f5|2711|cnbaanabcp|Englund_Gambit_Hartlaub-Charlick_Gambit|game/fTTIkp0m#21|103
+YbzKQ|q2r2k1/4bppp/5n2/1Bp5/8/3QB2P/1P3PP1/4R1K1 w - -|d3f5 a8a5 e3d2 a5b5 e1e7 g8f8 e7c7 d8d2|2772|cnapabcr|Englund_Gambit_Other_variations|game/6t0DtDsh#37|1233
+sq8zz|r2q1rk1/bp3ppp/p1np2n1/7b/1PB1P3/P1NQ1N1P/2P2PP1/R1B2RK1 w - -|c1g5 d8c8 c4d5 h5f3 d3f3 c6d4|2777|cmcqab|Englund_Gambit_Other_variations|game/nWm2tV31#25|1632
+mt2ik|r3kbnr/ppp2ppp/2nP1q2/8/5Bb1/5N2/PPP1PPPP/RN1QKB1R w KQkq -|d1d2 f8d6 f4d6 f6b2 d6a3 b2a1|2729|cmcqcsaaasaw|Englund_Gambit_Other_variations|game/lHmEqrK0#11|2678
+JtRA2|r4k2/ppp3pp/3q2n1/2b2p2/2Q1N3/P5P1/1PP2PP1/R3K2R b KQ -|f5e4 h1h5 c5d4 h5d5 d4f2 e1f2|2783|cncqab|Englund_Gambit_Other_variations|game/MhH30uoF/black#36|391
+MM95h|4rrk1/p4ppp/Qp1b1q2/8/3N4/4P1PP/PP1NKPn1/R6R w - -|a6d3 d6g3 d2e4 f6g6|2782|cncsabcp|Englund_Gambit_Other_variations|game/zEuQruS9#37|99
+7fPOq|3r1rk1/pp3pp1/1q2b2p/8/1n1N2n1/B3P3/PPP1QPPP/R3KB1R w KQ -|d4e6 f7e6 a3b4 b6b4 c2c3 b4b6|2774|cmcqab|Englund_Gambit_Hartlaub-Charlick_Gambit|game/Pn6TlrUH#27|151
+DS8Zx|2kr4/2pq1ppp/1p1b1n2/1p6/6b1/1N2P3/PPP2PPP/R1B1QRK1 w - -|c1d2 g4f3 b3d4 d6h2 g1h2 f3g2 f2f3 d7h3|2728|cmarabcr|Englund_Gambit_Hartlaub-Charlick_Gambit|game/qCEU1AvV#27|336
+3bzle|r2q1rk1/ppp1npp1/2n5/6NQ/1b4P1/2N5/PP3P1P/R1B1K2R b KQ -|b4c3 e1e2 f8e8 h5f7 g8h8 f7h5|2703|cmbbarcqaa|Englund_Gambit_Other_variations|game/a1b4fiKO/black#28|570
+TQeSA|r4r2/1ppq1p1k/p2b1p1p/4n3/2P1P2N/1P1B3b/P4PP1/R1BQ1RK1 w - -|c1f4 f8g8 d1h5 g8g5 f4g5 f6g5 h4f5 h3f5 e4f5 e5d3|2782|cmabasaucr|Englund_Gambit_Other_variations|game/tR06pgVZ#31|1705
+5IJ8q|1k1r1br1/ppp2ppp/3p1q2/3P4/1Q3B2/3B2P1/PPP2P1P/3K3R b - -|g7g6 d3a6 b7b6 b4a4 f6f5 a4c6|2702|cncqabasbf|Englund_Gambit_Main_Line|game/cLXGNIqN/black#32|196
+Jwtjy|2kr3r/ppp1qp1p/3b4/5b2/2PNn3/1PN1Pp2/PB3PPP/R1Q2RK1 w - -|d4f5 d6h2 g1h2 e7g5 g2g3 g5f5|2712|cnarcqabau|Englund_Gambit_Other_variations|game/iO5crqjJ#33|592
+2bPcN|1k1r3r/ppp2p2/2n2n1p/6p1/7B/2P2P1B/P1P1PP1P/2KR3R w - -|h4g3 d8d1 h1d1 h6h5|2779|cmbbabcp|Englund_Gambit_Other_variations|game/HdwJLH9k#29|260
+E5RyX|1k1r3r/ppp2p2/3bqB2/6p1/1PP4p/P3PbP1/2QN1P1P/R4RK1 w - -|f6d8 h4g3 d2f3 g3g2|2766|ajcmabaucp|Englund_Gambit_Hartlaub-Charlick_Gambit|game/gIHX6lHR#35|369
+LNQk1|3r1b1r/1Qpk1qpp/2n2n2/1B6/3p4/1P2Pb2/P1P2PPP/RNB2RK1 w - -|e3d4 f7g6 g2g3 f8d6 b1d2 d8b8|2725|cmcqabas|Englund_Gambit_Other_variations|game/csccGHuT#29|271
+i5H5j|2kr3r/ppp1qp2/2nb4/7p/6p1/1P2PQ1P/PBPN1PP1/R4RK1 w - -|h3g4 d6h2 g1h1 h2e5 f3f5 c8b8 b2e5 c6e5|2733|cmabcr|Englund_Gambit_Hartlaub-Charlick_Gambit|game/s1STiO4e#27|796
+PRHPF|r1b1k1nr/ppp2ppp/3p2n1/5P2/6Q1/2NBq1P1/PPP1N2P/R3K2R b KQkq -|c8d7 c3d5 e3c5 g4d4 g6e5 d4c5 d6c5 d5c7 e8d8 c7a8|2787|cmalapabcr|Englund_Gambit_Other_variations|game/jSWI4B2z/black#22|595
+Gd2go|2kr3r/ppp2pp1/2nb1nb1/3Nq3/4P2p/5B1P/PPPN1PP1/R1BQR1K1 w - -|d5f6 e5h2 g1f1 g7f6 f3g4 f6f5 d2f3 h2h1|2766|cmbeabcr|Englund_Gambit_Other_variations|game/3VkvFM5B#27|1610
+2trOW|r1b1k1nr/p1pp1ppp/1p6/q7/2B5/1P2P3/P1P2PPP/R2Q1RK1 b kq -|c8a6 d1f3 d7d5 b3b4 a6c4 b4a5|2783|cmcqab|Englund_Gambit_Other_variations|game/5TFwo1FT/black#26|624

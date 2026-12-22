@@ -1,0 +1,200 @@
+p3qIg|rnbqkbnr/pp3ppp/2p1p3/3p4/1P4P1/4P3/PBPP1P1P/RN1QKBNR b KQkq -|f8b4 b2g7 g8e7 g7h8|1282|cnaacpaw|Polish_Opening_Outflank_Variation|game/ouz8Qp1k/black#8|14713
+ItIJc|3rr1k1/p2q1p1p/1p1bbp2/2pn4/8/3PPN2/PQ1NBPPP/1R2RK2 b - -|e6f5 e3e4 d5f4 e4f5|1279|cnapcsabcp|Polish_Opening_Other_variations|game/XwSEGJFS/black#36|15021
+zLvXV|rnbqkb1r/ppp2ppp/5n2/3P4/1P2p3/4P3/PB1P1PPP/RN1QKBNR b KQkq -|f8b4 d1a4 c7c6 a4b4|1278|cmapaacp|Polish_Opening_Other_variations|game/fRRysJUL/black#10|4426
+asQC1|r1b2rk1/1p2bp1p/4pBp1/2p3N1/qn2N2P/P3P3/1Q1P1PP1/R3K2R w KQ -|f6e7 b4d3 e1f1 d3b2 e4f6 g8g7|1209|cmapcqab|Polish_Opening_Other_variations|game/Vk604p0h#33|5098
+MYcLN|rnb2rk1/ppp2pBp/6p1/8/1PP4q/P3P1n1/3P3P/RN1QKBNR w KQ -|h2g3 h4g3 e1e2 c8g4|1266|cncsaacp|Polish_Opening_Kings_Indian_Variation|game/wPg7dccR#21|25915
+Noy2A|rnbq1rk1/1p3ppp/4pn2/1P1p2N1/Pbp5/4P3/1BQP1PPP/RN2KB1R b KQ -|h7h6 b2f6 h6g5 f6d8|1280|cmaacp|Polish_Opening_Other_variations|game/K3ZwURzp/black#20|2677
+QlUQK|2r2b1r/ppp1kp1p/1n2pN2/1PQ5/5PP1/4P2P/P2P1K2/q5NR b - -|e7f6 c5g5|1273|bibjabco|Polish_Opening_Baltic_Defense|game/tf2ZNWJs/black#34|4160
+IVq2e|r3k2r/pp2ppbp/1q1p2p1/8/2PBP1b1/1N3N2/P3QPPP/R4R1K b kq -|g7d4 b3d4 b6d4 f3d4 g4e2 d4e2|1226|cmcqab|Polish_Opening_Birmingham_Gambit|game/M4IcbZO9/black#38|7725
+F3MCU|2kr1bnr/ppp1p3/2np1p2/8/1P1P4/P3PPp1/1BPN1KP1/RN1Q1R1q w - -|f2g3 h1h4|1202|bwbibjcoaa|Polish_Opening_Other_variations|game/DcTF9MQi#29|8147
+zaeSI|r3rbk1/1pp1qppp/p2p1n2/4n1N1/1PP5/P1N1P2P/1B2RPP1/1QR3K1 b - -|h7h6 c3d5 h6g5 d5e7|1287|cmarabcp|Polish_Opening_Czech_Defense|game/ikXGSPgq/black#38|2638
+KzSjj|r1bqkbnr/pp3ppp/2n5/3pN3/4p3/8/PBPPPPPP/RN1QKB1R b KQkq -|f8d6 e5c6 b7c6 b2g7 d8g5 g7h8|1238|cmamcqaaaw|Polish_Opening_Other_variations|game/UWkYcON6/black#12|4775
+NRcFG|r4rk1/2p2ppp/pp1b4/8/1P2b2q/PB2Pn2/1B2NPPP/2RQ1RK1 w - -|g2f3 h4h2|1210|arbibjabco|Polish_Opening_Bugayev_Attack|game/Z3Mn1cQY#33|1347
+j8U1P|2kr4/ppp1qpp1/2nb3r/3p3p/2PP3P/P3Pn2/1B1NBP2/R2Q1RK1 w - -|d2f3 h6g6 f3g5 g6g5 h4g5 e7g5|1292|cnarcqab|Polish_Opening_Other_variations|game/xWPGHexi#31|6538
+kgzLs|rn3rk1/3p1pp1/1q2pn1p/1bb5/P7/B3PN1P/3P1PP1/RN1Q1RK1 w - -|a3c5 b6c5 a4b5 a8a1|1216|cmabcp|Polish_Opening_Symmetrical_Variation|game/wrIKrUwF#29|1013
+GcSbV|r1bq1rk1/pp2bp1N/1np1p1p1/1P1p3n/2P5/4P3/PBQP1PP1/RN2KB1R b KQ -|g8h7 h1h5 h7g8 h5h8|1221|bibkaaascp|Polish_Opening_Other_variations|game/Lljt55qI/black#22|2288
+6b93B|rn2kb1r/pppq1ppp/3p1n2/1P2pb2/8/4PQ2/PBPP1PPP/RN2KBNR w KQkq -|f3b7 f5e4 b7a8 e4a8|1282|cmaacpaw|Polish_Opening_Other_variations|game/wuChEwAy#11|11552
+8B0xS|rnb2rk1/pp3ppp/3q4/1PpN4/P7/2PQP1P1/4NP1P/b3KB1R b K -|c8e6 d5f6 g7f6 d3d6|1241|cmamabcp|Polish_Opening_Other_variations|game/P2fiJnfC/black#28|23767
+1HlB4|rn2k2r/pp1q1ppp/2b2n2/b7/3p4/P4NP1/1B1PPPBP/RN1Q1RK1 w kq -|b2d4 c6f3 g2f3 d7d4|1244|cmalbeaacp|Polish_Opening_Other_variations|game/PqlTw2VB#23|1196
+t6l7R|rn1q1rk1/pp2ppbp/2p1b1p1/1P1n4/P2N4/1QN1P3/1B1PBPPP/R3K2R b KQ -|d5e3 d4e6 e3g2 e1f1|1241|cmabcp|Polish_Opening_Other_variations|game/Pa8EsU3C/black#24|1822
+Gp6yI|rnbqkb1r/ppp4p/5np1/1P3p2/3Np3/4P3/PBPPB1PP/RN1QK2R b KQkq -|b8d7 d4e6 d8e7 e6c7|1261|cnaacp|Polish_Opening_Other_variations|game/3SRh4vnc/black#18|18398
+pI8oR|r3r1k1/pp2qppp/1n3n2/8/3P2b1/2P2BP1/P1QNNP1P/R4KR1 w - -|f1g2 g4f3 d2f3 e7e2 c2e2 e8e2|1221|cmcqab|Polish_Opening_Other_variations|game/i0HjozEF#37|4032
+vL6eT|2b1kb1r/1pp2ppp/4pn2/3q4/1n6/2N1PN2/3P1PPP/B2QKB1R b Kk -|d5c6 f1b5 c8d7 b5c6|1218|cnaaascp|Polish_Opening_Other_variations|game/FTiUxlC8/black#20|1253
+ygGsK|r4rk1/ppp3pp/4bn2/3pq3/1P6/P1N1P3/2P1BPPP/R2QK2R w KQ -|d1d2 f6e4 d2d4 e5d4 e3d4 e4c3|1285|cmalcqab|Polish_Opening_Other_variations|game/VuDyMrOv#25|15475
+SkOZt|rnb2rk1/pp2bppp/2pqp3/1P1pN3/P3n3/4P2P/1BPP1PP1/RN1QKB1R w KQ -|d2d3 d6b4 c2c3 b4b2|1283|cmapaacp|Polish_Opening_Schiffler-Sokolsky_Variation|game/XcjUKP2d#17|2596
+RBDDC|r4rk1/2pb1ppp/p1nbpq2/1p1pn3/1P6/PB1PPN1P/1BPN1PP1/R2Q1RK1 w - -|d1e2 e5f3 d2f3 f6b2|1232|cmamabcp|Polish_Opening_Other_variations|game/Jf4MLs5j#25|23227
+69CAt|r4rk1/pp3ppp/2pbp3/3p4/1PBP2P1/P1N3q1/2P5/R1BQ1K1R b - -|d5c4 c3e4 f7f5 e4g3|1292|cmabcpaw|Polish_Opening_Other_variations|game/PJ83fb0q/black#36|1068
+xeKNc|r1b2qkr/p2n1pbp/1p3p2/1B1p1P1N/1P1p2QR/2P1P3/P5P1/RN2K3 b Q -|d7e5 h5f6|1236|arbibjabcoascg|Polish_Opening_Kings_Indian_Variation|game/WQTl3v8G/black#30|2658
+HmjIi|r3kbnr/p1p1pppp/1p6/1P2N3/2Q5/4P3/P2PKPPP/B6q b kq -|h1g2 c4f7 e8d8 f7f8|1244|akbcbibkabcp|Polish_Opening_Baltic_Defense|game/RNYaTQRk/black#30|36837
+dFsUA|rnbq1rk1/ppp2ppp/3b1n2/3p2N1/4p2Q/3BP3/PBPP1PPP/RN2K2R b KQ -|e4d3 b2f6 c8f5 f6d8|1276|cmaacp|Polish_Opening_Other_variations|game/2nP8JOTw/black#18|9057
+qnA9M|2kr1b1r/Q1p3pp/1pb2p1n/3Np3/6q1/1B6/PBP3PP/RN3RK1 b - -|c6d5 b3d5 d8d5 a7a8 c8d7 a8d5|1287|cmaxapcqab|Polish_Opening_Tartakower_Gambit|game/B9oNXdJ5/black#34|5684
+Qlfih|r1b1k3/pp5p/8/4Npq1/1p1p4/3P2K1/P1P1P1PP/RN2QB1R w q -|g3f2 g5e3|1253|bibjabco|Polish_Opening_Wolferts_Gambit|game/mrQu73sT#31|4463
+7GIk6|r1b1r1k1/ppp2ppp/8/1P4NQ/8/P2qp3/3P1PPP/R4RK1 b - -|e3d2 h5f7 g8h8 f7e8|1250|apbibkabcp|Polish_Opening_Other_variations|game/qMoVNyum/black#36|30789
+Dft4o|rnbqkbnr/1ppp2pp/5p2/4p3/1P6/P7/1B1PPPPP/RN1QKBNR b KQkq -|f8b4 a3b4 a8a1 b2a1|1221|cmaqaacp|Polish_Opening_Other_variations|game/zpDM3NxC/black#10|4278
+lkpED|rnb3k1/pp4pp/5q2/3p4/1P1P4/P2B4/1B1bQ1PP/R6K b - -|d2h6 e2e8 f6f8 d3h7 g8h7 e8f8|1257|cnbcapcqab|Polish_Opening_Czech_Defense|game/Bts4DqBB/black#38|3998
+LbO7D|r4rk1/1bpp1p1p/p3p1p1/6q1/BPPP1b2/P1N5/1BQ3PP/R4RK1 w - -|c2f2 f4e3 g1h1 e3f2|1293|cmabascp|Polish_Opening_Symmetrical_Variation|game/OE5L9iL1#33|1452
+4vv3T|5rk1/2q1bppp/1p1p1n2/1PnN4/2PQ4/5B2/5PPP/B4RK1 b - -|f6d5 d4g7|1284|arbibjabco|Polish_Opening_Bugayev_Attack|game/lTGI957n/black#36|5245
+pKFlL|r2q1rk1/2p2ppp/p1nbpn2/1p1pN3/1P1P2b1/P3P3/1BPNBPPP/R2Q1RK1 b - -|c6e5 d4e5 g4e2 d1e2 f6d7 e5d6|1226|cnapcqab|Polish_Opening_Other_variations|game/eleI2tdv/black#20|3110
+mlnkN|N1b3nB/p2p1k1p/1p2pp2/2b5/8/4PN2/Pq1PKPPP/n2Q1B1R w - -|g2g3 c8a6 e2e1 a1c2 d1c2 b2c2|1228|cmcqab|Polish_Opening_Birmingham_Gambit|game/tnWMRqCu#25|3838
+IR1sI|r1bq1rk1/pp3ppp/2p5/4P3/1b4n1/2NB4/PB3PPP/R2QR1K1 b - -|d8d4 d3h7 g8h7 d1d4|1219|cnamaraacp|Polish_Opening_Other_variations|game/AFQzRHbj/black#28|12200
+kmxCZ|bn3rk1/2pp2p1/4p1qp/5pn1/3P4/3BPNP1/1BP2P1P/3Q1RK1 w - -|f3e5 g5h3|1255|bibjabco|Polish_Opening_Other_variations|game/NtrET9Yk#33|1251
+svzx4|r4rk1/1bqnbppp/1p2p3/pPp5/N1B3n1/P3PN2/1B1P1PPP/2RQ1RK1 w - -|h2h3 b7f3 h3g4 f3d1|1293|cnabcp|Polish_Opening_Other_variations|game/hunkBLZA#27|1867
+XsMDM|rn1qkb1r/ppp2ppp/4p3/1P1p4/P1P1b1n1/4PP2/1B1PB2P/RN1QK1NR w KQkq -|f3e4 d8h4 e1f1 h4f2|1229|bibkaacp|Polish_Opening_Other_variations|game/ZspF9cDc#19|21474
+PF5xN|rn1q1rk1/pb3ppp/1p1bpn2/1Ppp2N1/2P5/P3P3/1BQP1PPP/RN2KB1R b KQ -|h7h6 b2f6 h6g5 f6d8|1233|cmaacp|Polish_Opening_Other_variations|game/SCsA91LA/black#18|5870
+TGQIy|r1r3k1/3qbppp/1pn1p3/pQ1n4/3P4/P3PN2/1B1N1PPP/2R2RK1 w - -|f3e5 c6e5 b5d7 e5d7 c1c8 a8c8|1288|cncqab|Polish_Opening_Other_variations|game/UBtNMbFu#33|2755
+N6HtC|rn1q1rk1/1p1bbp1N/2p1p1p1/pP5n/2p5/P3P3/1BQP1PP1/RN2KB1R b KQ -|g8h7 h1h5 h7g8 h5h8|1298|bibkaaccascp|Polish_Opening_Other_variations|game/qiyxOGv1/black#24|2412
+wsPOM|r2qkbnr/ppp2ppp/2npb3/8/1PPP4/8/PB3PPP/RN1QKBNR b KQkq -|c6b4 d1a4 b4c6 d4d5 e6d7 d5c6|1264|cmapcqaa|Polish_Opening_Czech_Defense|game/5P2bTQfP/black#12|1670
+C5XTF|r1bq1rk1/1p3ppp/3b1n2/1Pp1n3/4N3/P2pP2P/1BQPBPPN/R3K2R w KQ -|e4f6 d8f6 e2d3 e5d3 c2d3 f6b2|1228|cncqab|Polish_Opening_Other_variations|game/5NjCo67b#29|10044
+vZ9iz|r7/pbppkp2/1p1bp3/1P3np1/2P3Bp/3PP2P/P2N1Pq1/R2QRK2 w - -|f1e2 f5g3|1287|bibjabcoas|Polish_Opening_Grigorian_Variation|game/SGzGY3TQ#35|1293
+PNc05|3r1rk1/ppp1qpp1/3b3p/PPnQ4/2B5/4P2N/2PP1PPP/R3K2R w KQ -|d5d4 d6e5 d4g4 e5a1|1269|cnabcpav|Polish_Opening_Other_variations|game/iOheXP7k#35|5585
+nJzYH|r2qkb1r/ppp1pppp/1n3n2/1P6/2PBb1P1/P4N1P/3PPP2/RN1QKB1R w KQkq -|b1c3 e4f3 e2f3 d8d4|1238|cmalabcp|Polish_Opening_Other_variations|game/ia4EH4cn#19|6964
+QRCc5|2kr3r/pppqn1bp/5p2/1P3p1B/P6n/4p2Q/1BPPNPPP/R3K2R w KQ -|d2e3 d7d2 e1f1 d2d1 a1d1 d8d1|1227|cqbiblabau|Polish_Opening_Other_variations|game/hnWZU6AR#33|1668
+uaRxX|2kr1b1r/pp3ppp/2p5/4qb2/QP6/P3P3/3NBPPP/R4RK1 w - -|f1d1 d8d2 d1d2 e5a1|1279|cmbcabcp|Polish_Opening_Other_variations|game/EXDAufug#33|1351
+0clPH|rn1qkb1r/1ppb1ppp/p3p3/1P2N3/P1P1p3/4P3/1B1P1PPP/R2QKB1R b KQkq -|f7f6 d1h5 g7g6 e5g6|1289|cnaacp|Polish_Opening_Other_variations|game/zflEl3Vo/black#20|1228
+FviMf|rn1r2k1/p4ppp/1p3q2/1P3pQ1/P1B5/4P3/5P1P/RN2K1R1 b Q -|f6a1 g5d8|1296|aqbibjabco|Polish_Opening_Schiffler-Sokolsky_Variation|game/uiKcQXGt/black#36|1398
+ED8on|rn2k1nr/1p1q1pQp/p3b3/1p1p4/5P2/B3P3/P2N2PP/4KBNR b Kkq -|f7f6 g7f8|1255|bibjabco|Polish_Opening_Other_variations|game/8alZ0DuB/black#24|4498
+Cl5ma|rn1q1r1k/ppp1n1pp/4Bp2/1P3P1Q/3bPR2/7P/PB4P1/RN5K b - -|d4b2 h5h7 h8h7 f4h4|1216|axarbibkabcaaucp|Polish_Opening_Other_variations|game/XSBAFVH9/black#36|24853
+SeXCr|rn1qkb1r/2pp2pp/p4n2/1p6/1P2b3/P7/1BP1QPPP/RN2KBNR b KQkq -|f8e7 b2f6 e7f6 e2e4 d8e7 e4e7|1213|alcnapcqaa|Polish_Opening_Other_variations|game/CWObumtN/black#16|1639
+no8gp|rnb2rk1/pppp2p1/4pq2/5nPQ/3P4/P2B4/2P3P1/2K2R2 b - -|f6f7 g5g6 f7g6 h5g6|1249|cmabcp|Polish_Opening_Dutch_Defense|game/tnLIBb2B/black#38|2249
+gsFuY|r2q1rk1/pppbbppp/3p1nn1/1P1Np3/2B1P3/5Q2/PBPPNPPP/2KR3R b - -|d7g4 d5f6 e7f6 f3g4|1235|cnarabcp|Polish_Opening_Czech_Defense|game/Sg0biu6x/black#20|1025
+VgsHw|3rk2r/pbq2ppp/1p6/1Pbp4/P3n1n1/1QN1PN2/1B2BPPP/R4RK1 w k -|c3e4 d5e4 f3e5 g4e5|1291|cnabcp|Polish_Opening_Other_variations|game/Hi2OLdSY#29|5159
+WRhz3|rn1q1rk1/pbp2ppp/1p2pn2/1P1p2N1/1bP5/4P3/PBQP1PPP/RN2KB1R b KQ -|h7h6 b2f6 h6g5 f6d8|1285|cnaacp|Polish_Opening_Other_variations|game/mVZxC4Dt/black#16|3491
+FjbFc|r1b2rk1/1pp1b1pp/p7/2Nqpp2/8/3P1NP1/1B2PKBP/2RQ3R w - -|d1b3 e7c5 c1c5 d5b3|1271|cmabcp|Polish_Opening_Other_variations|game/Gp72zbPJ#33|2557
+gCQWY|1r2r1k1/pQp2pp1/3p3p/2b5/8/3BPN2/P2P1PPP/qN2K2R w K -|b7c7 b8b1 d3b1 a1b1 e1e2 b1h1|1241|cncqabav|Polish_Opening_Other_variations|game/NBSM0ndI#33|18600
+DCZ2a|r5k1/ppp1qppp/2n1b3/8/1b6/3Q1N2/PB1PB1nP/RN1K3R w - -|d3e4 e6b3 a2b3 e7e4|1271|cnamcsabcp|Polish_Opening_Other_variations|game/SdvoAvNT#27|6863
+zUV4G|rn1q3k/pp4p1/2p3Pp/1P2B3/PbB1p1b1/8/2PP1PP1/2KR3R b - -|g4d1 h1h6|1282|arbibjabcocaas|Polish_Opening_Other_variations|game/4ELfa82E/black#36|1891
+JmksE|rn2k2r/1p3ppp/4qn2/1Pb5/p1P3b1/P2p1PN1/1B1P1K1P/RN1Q1B1R w kq -|f2g2 g4h3|1269|bibjabco|Polish_Opening_German_Defense|game/2b5wPmX4#33|3821
+3bdsg|r4rk1/ppb2ppp/5n2/2P5/3P1qb1/2NB1N2/P4PPP/R2Q1RK1 w - -|c3e2 g4f3 e2f4 f3d1 f1d1 c7f4|1271|cmcqab|Polish_Opening_Birmingham_Gambit|game/9FA4o81U#29|1828
+AM0JA|rnb2rk1/pppp1ppp/8/3N4/1b1q4/8/P1PPPPPP/R2QKBNR w KQ -|d5c7 b4d2 d1d2 d4a1|1270|cnbcaacp|Polish_Opening_Other_variations|game/JZ4AWWYz#13|6811
+ZevKz|rn1qk2r/pbpp1ppp/1p2pn2/8/1bP5/2N1PN2/PB1P1PPP/R2QKB1R b KQkq -|d7d5 d1a4 b8d7 a4b4|1291|cmapaacp|Polish_Opening_Other_variations|game/jjMTjGNI/black#12|24581
+FHyCw|rnbqr3/pp3kpp/2p2n2/1P6/P1Pb1Q2/R4N2/3PBPPP/1N2K2R b K -|e8e4 f3g5 f7g8 g5e4|1255|cmapabcp|Polish_Opening_Bugayev_Advance_Variation|game/8dp862Sf/black#28|2354
+uDfsg|r1bq1r2/1pp1bppk/2n1p3/3n2N1/7P/N3P3/1B1P1PP1/R2QK2R b KQ -|h7g8 d1h5 d5f6 b2f6|1245|cnaacp|Polish_Opening_Other_variations|game/ipL5iy8x/black#24|1499
+Tca4e|r1bqkbr1/ppp2p1p/2n5/2P5/1P2pp2/P2pPP1N/1B1P2PP/R2QKB1R w KQq -|h3f4 d8h4 g2g3 g8g3|1293|cnaacp|Polish_Opening_Other_variations|game/JSZBiTXk#23|7075
+M5SOC|rnbq1bnr/pp1k2pp/2p5/3pQ3/1P6/4P1P1/P1PP1P1P/RN2KBNR b KQ -|g8f6 f1h3 f6g4 h3g4|1265|bibkaacp|Polish_Opening_Other_variations|game/NFH0KUv9/black#14|4924
+coIub|r2q2r1/ppp1b1kp/5pp1/3pP3/Pn1P4/B1N2Q2/5PPP/R4RK1 b - -|c7c6 e5f6 e7f6 a3b4|1290|cmcsabcp|Polish_Opening_Tartakower_Gambit|game/LI4JDDh2/black#32|16499
+YAP8x|r2qk2r/1bpnbppp/p1p1p3/3pN3/3P1P2/P3P3/1BPN2PP/R2QK2R b KQkq -|f7f6 d1h5 g7g6 e5g6 h7g6 h5h8|1257|cmcqaa|Polish_Opening_Other_variations|game/frHNhgle/black#22|12602
+SbocU|rn1q1rk1/p1p2p1p/1p2pbp1/1P1b4/8/3BPN2/PBQP1PPP/R3K2R w KQ -|a1c1 f6b2 c2b2 d5f3|1298|cmabcp|Polish_Opening_Queens_Indian_Variation|game/bcCjRZBf#23|3398
+uG1Ly|r1bq1rk1/1pp2ppp/p2b4/3p2n1/1P6/P2PPQ2/1BP2PPP/RN2KB1R w KQ -|f3d5 d6b4 a3b4 d8d5|1213|cnamaacp|Polish_Opening_Other_variations|game/ECC9XQN0#21|1615
+TB4pV|r1b1kbnr/p4ppp/2p1p3/q1Ppn3/8/P1N1P3/3P1PPP/R1BQKBNR w KQkq -|d2d4 a5c3 c1d2 e5d3 f1d3 c3d3|1201|cnapaqcqab|Polish_Opening_Grigorian_Variation|game/TgfzsUhM#23|13451
+8E7xj|r2q1rk1/2p1bppp/p4n2/1n1p1b2/3P4/2P1PN2/3BBPPP/RN1QK2R w KQ -|e2b5 a6b5 a1a8 d8a8|1264|cnabcp|Polish_Opening_Other_variations|game/ZQebzYo8#25|3025
+nWF5p|1n1q1rk1/2r1bppp/1p5n/pP1Bp3/P7/1Q2P3/1B3PPP/RN2K2R w KQ -|b2e5 c7c1 e1e2 c1h1|1260|cnaacpav|Polish_Opening_Czech_Defense|game/gthCl5eK#29|10386
+yHDlf|2rq1rk1/p4ppp/1p2pn2/2bb2N1/8/P1B1P3/2QPBPPP/R3K2R b KQ -|h7h6 c3f6 h6g5 f6d8|1235|cmabcp|Polish_Opening_Other_variations|game/XGhdMJxr/black#28|1518
+4BaHd|rn1q1rk1/3b1ppp/1pp1p3/1P1pP3/P3n3/4P3/1B2BPPP/RN1QK2R w KQ -|f2f3 d8h4 g2g3 e4g3 h2g3 h4h1|1213|cmcqaa|Polish_Opening_Other_variations|game/a9yNbYOW#25|1300
+jDbJ0|r4rk1/1bp1qppp/p1n1pn2/1p6/1b3P2/PQN1PN2/1B1PB1PP/3R1RK1 b - -|c6a5 b3b4 e7b4 a3b4|1289|cmabcp|Polish_Opening_Other_variations|game/MK4VLZMq/black#26|2628
+RyQiH|rnbqkbnr/ppp2ppp/4p3/3p4/PP6/8/1BPPPPPP/RN1QKBNR b KQkq -|f8b4 b2g7 g8f6 g7h8|1221|cmaacpaw|Polish_Opening_Other_variations|game/BxBPg7ad/black#6|1353
+KvaBm|rn1qk2r/ppp2pp1/4p1b1/3p2P1/6n1/2PP1N2/PB2PPBb/RN1QRK2 b kq -|h2f4 d1a4 d8d7 a4f4|1212|cmapcsaacp|Polish_Opening_Other_variations|game/lQaRv3VI/black#26|5662
+zJsZQ|rn1qr1k1/pp3p1p/6p1/1P6/P2bn1P1/4PN1P/3PB3/RN1QK2R w KQ -|f3d4 d8h4 e1f1 h4f2|1280|bibkaacp|Polish_Opening_Other_variations|game/2Eu1dE1V#33|3155
+pnEAX|r2qkbnr/1p1b1ppp/8/p2pB3/1P6/4P3/2PP1PPP/RN1QK1NR b KQkq -|f8b4 e5g7 d8g5 g7h8|1228|cnaacpaw|Polish_Opening_Bugayev_Attack|game/d86Pkf7C/black#16|2825
+JpNoz|r1b1kb1r/1p1nq1pp/2p1pn2/2Pp1pN1/3P4/P1N1P3/1B2BPPP/R2QK2R b KQkq -|h7h6 e2h5 f6h5 d1h5 e8d8 g5f7|1224|cnaocqaa|Polish_Opening_Dutch_Defense|game/piUMz3Ez/black#26|8188
+VaFKI|r4rk1/1p2qpp1/p1nb1n2/3pp1Np/1P5P/P1N1P3/1B1PQPP1/2R2RK1 b - -|e5e4 c3d5 f6d5 e2h5|1219|cnbcabcp|Polish_Opening_Bugayev_Attack|game/gMvdlFGK/black#28|7379
+GR3jD|r1bqk1nr/pp4pp/3bnp2/3p4/8/4P3/PBP2PPP/RN1QKBNR w KQkq -|d1d5 d6b4 d5d2 b4d2|1263|cnaacp|Polish_Opening_Other_variations|game/Eltm7A9w#19|1449
+TZ1lK|r2qr1k1/1bp2pbp/1p1p1np1/pP6/2PN1Pn1/2NQP3/P3B1PP/R1B2RK1 b - -|f6e4 e2g4 e4c3 d3c3|1228|cmaqcsabcp|Polish_Opening_Czech_Defense|game/rXzSB8vw/black#30|2493
+FZUW5|r4r1k/pppq1p1p/8/b2p1n2/3N2Q1/P3P2P/2PN1P2/R4RK1 w - -|d4f5 f8g8 g1h1 g8g4|1240|cnabascp|Polish_Opening_Other_variations|game/I9kSmDLg#35|2400
+h4KBG|r3k2r/1pp1n1pp/3b1p2/2n1p3/8/4PN2/PB1P1PPP/RN3RK1 b kq -|c5b3 a2b3 a8a1 b2a1|1257|cmaqabcp|Polish_Opening_Other_variations|game/QEMeQfoI/black#26|4821
+R3vZf|1r3rk1/p1p2ppp/3p2q1/8/1bPPnP1n/3BP3/PB4PP/RN1Q1RK1 w - -|f1f2 e4f2 d3g6 f2d1|1211|cnabcp|Polish_Opening_Other_variations|game/QxfT6hPU#35|5557
+S2IFO|r1bqkbnr/p1p2ppp/1p2p3/nP1pN3/8/4P3/PBPP1PPP/RN1QKB1R b KQkq -|f7f6 d1h5 g7g6 e5g6 h7g6 h5h8|1270|cncqaaaw|Polish_Opening_Other_variations|game/vogU4taf/black#12|3195
+Vaa7D|rn1qkbnr/1ppb1ppp/3p4/1P2p3/P7/8/1B1PPPPP/RN1QKBNR b KQkq -|d7b5 a4b5 a8a1 b2a1|1205|cnaqaacp|Polish_Opening_Czech_Defense|game/II3ZwLaq/black#12|3749
+7zqte|2kr2nr/pp4pp/5p2/b1p5/2BN4/P1N1P3/2PK1PPP/R6R w - -|a1b1 c5d4 e3d4 d8d4|1293|cmabcp|Polish_Opening_Other_variations|game/NpKiRYkV#33|17176
+yxAxy|r2q1rk1/pp2nppp/2nb4/8/3p1pQ1/3NP2P/PBPP1PB1/R3K1R1 b Q -|f7f5 g2d5 e7d5 g4g7|1235|arbibkabaucp|Polish_Opening_Other_variations|game/JMPHnCTO/black#30|1929
+x3lmv|rnbq1r2/p1p3k1/1p2p1pp/3p4/1P2pNQP/P3P1P1/2PP1P2/RN2K2R b KQ -|d8f6 f4h5 g7g8 h5f6|1203|cnabascp|Polish_Opening_Dutch_Defense|game/p8HJKwDt/black#28|2430
+I7IBB|rnbqkbnr/pp3ppp/2p5/3p4/PP2p3/4P3/1BPPNPPP/RN1QKB1R b KQkq -|f8b4 b2g7 g8f6 g7h8|1206|cnaacpaw|Polish_Opening_Other_variations|game/yOMt5JiJ/black#10|20662
+CZsS6|4kb1r/1p1b1ppp/1qn1pn2/1N1p4/8/1QP1PN2/3P1PPP/B3KB1R b Kk -|f8e7 b5d6 e7d6 b3b6|1232|cnamabcp|Polish_Opening_Other_variations|game/o9oC3lwz/black#24|10567
+viYql|2kr2nB/ppp1q3/3p1p2/2b4Q/3P4/2PnP3/P4PPP/RN2K1NR w KQ -|e1e2 d3f4 e2e1 f4h5|1272|cmabascp|Polish_Opening_Other_variations|game/Re97QKC5#27|3640
+1pnCJ|r1bq1r1b/ppp2pkP/2n2pp1/3p4/1P4p1/3P4/PBPQPP2/R3KBNR b KQ -|g6g5 d2g5|1235|bibjcoaaas|Polish_Opening_Kings_Indian_Variation|game/Emz45VNt/black#24|1937
+CZtgL|rn1q1rk1/1p4pp/p1p5/2Pp1n2/1P1P1b2/PNN1P3/6PP/R1BQ1RK1 b - -|f4e3 c1e3 f5e3 f1f8|1269|cmabcp|Polish_Opening_Other_variations|game/uQmPy0R0/black#36|3281
+J9rjh|r1bq1rk1/ppp2ppp/2n1pn2/6N1/1bB5/4P3/PBQP1PPP/RN2K2R b KQ -|h7h6 b2f6 h6g5 f6d8|1230|cmaacp|Polish_Opening_Other_variations|game/sRojQVLO/black#16|1464
+ylobx|r2qk2r/p4ppp/1p1b1n2/3b4/2NPp3/1P2P2P/1B3PP1/RN1Q1RK1 b kq -|e8g8 c4d6 d8d6 b2a3 d6e6 a3f8|1259|cmcqaaav|Polish_Opening_Czech_Defense|game/DtIhjAQv/black#32|1253
+R95RB|rn1q1rk1/pb3ppp/1p1bpn2/1Ppp2N1/2P5/P3P3/1BQP1PPP/RN2KB1R b KQ -|h7h6 b2f6 h6g5 f6d8|1253|cncsaacp|Polish_Opening_Other_variations|game/d6vIIlf6/black#18|824
+jcayy|r4rk1/pppnRppp/8/1P3b2/2B5/2KP4/P3N1PP/7R b - -|a8e8 c4f7 f8f7 e7e8|1207|ab|Polish_Opening_Other_variations|game/wHJSMvy2/black#34|451
+iDLHL|r4rk1/p4p1p/1p2pp2/1P1q4/4n3/1Q2PN2/3P1PPP/1R3RK1 b - -|e4d2 b3d5 e6d5 f3d2|1276|alcnbeabcp|Polish_Opening_Other_variations|game/fzGooSUO/black#36|832
+HD4CV|r1q1k2r/ppp1bpp1/3p1n1p/4p3/1P2Pn2/P2P1N2/1BPNBPbK/R2Q2R1 w kq -|g1g2 c8h3 h2g1 h3g2|1270|bibkabcp|Polish_Opening_Czech_Defense|game/VsO9x3Sw#29|728
+bk2rs|r3k2r/1pQ1bppp/p3p3/8/1P1q4/P2P2N1/5PPP/R4RK1 b kq -|b7b5 c7c6 d4d7 c6a8|1200|cmapabcp|Polish_Opening_Baltic_Defense|game/KfofpzmQ/black#32|438
+dGL9D|r4rk1/ppp2ppp/8/1P6/P1B4q/2Q1PP1b/1B1P1PK1/RN3R2 w - -|g2g1 h4g5 g1h1 g5g2|1276|arbibkabcp|Polish_Opening_Other_variations|game/UZ53EztR#35|963
+IrDDL|rn1qkb1r/3b2pp/5B2/p2N1p2/p3p3/P3P3/2P2PPP/R2QK1NR b KQkq -|g7f6 d1h5|1210|bibjabco|Polish_Opening_Czech_Defense|game/08BCSprK/black#26|697
+SV5wE|r2qk2r/pbpp1pb1/1p2p1pp/1P6/1PP3n1/4PP2/1B1PB2P/RN1QK1NR w KQkq -|b2g7 d8h4 e1f1 h4f2|1217|bibkabcp|Polish_Opening_Kings_Indian_Variation|game/1astFKSt#21|397
+FZlbY|rnbqkr2/1pp1n2Q/p5p1/4N3/1bB5/4P3/P1PP1PPP/RN2K2R b KQq -|b7b5 c4f7 f8f7 h7f7|1256|akbibkabcp|Polish_Opening_Other_variations|game/UUofFkoI/black#22|238
+R0GYZ|r3k2r/1pp2ppp/1p2qp2/1Nb5/2p5/4PQ2/P1PP1PPP/R3K2R b KQkq -|e6c6 f3c6 b7c6 b5c7 e8d7 c7a8|1264|cmapcqab|Polish_Opening_Other_variations|game/m0QOkXU3/black#28|243
+LdxGL|rn1q1bkr/pbpp2pp/1p3n2/4Q1N1/1PB5/P3P3/2PP1PPP/RN2K2R b KQ -|d7d5 e5e6|1254|bibjabco|Polish_Opening_Other_variations|game/8oIReYzG/black#20|361
+cMKfk|r4r2/pp2qpkp/2p3p1/2nn4/4P3/5QPP/P1BP4/RN3RK1 b - -|d5b4 f3c3 g7g8 c3b4|1295|cmapabcp|Polish_Opening_Other_variations|game/9y2x9P38/black#36|544
+Pvi1J|r1b2r2/ppp2pp1/6k1/3p4/PP6/2P1P1q1/3P4/RNBQ1R1K w - -|f1g1 f8h8 d1h5 h8h5|1204|bibkabcp|Polish_Opening_Other_variations|game/qQ1P0y3S#33|396
+S9cqp|rnb4r/ppNk1ppp/3p4/8/3q4/2b5/P2PPPPP/R2QKBNR w KQ -|c7b5 c3d2 d1d2 d4a1|1229|cnbcamaacp|Polish_Opening_Other_variations|game/pXTok2Z9#17|743
+5SxYU|2r2rk1/pb1qppbp/1pNp1np1/1Pn5/P1P5/4PB2/1B1N1PPP/R2QK2R w KQ -|a4a5 c5d3 e1e2 d3b2|1209|cmapabcp|Polish_Opening_Other_variations|game/ozD9XWee#27|281
+GX9gv|rnbqk2r/ppp2ppp/3p1n2/2b5/8/2P1P1B1/P2P1PPP/RN1QKBNR b KQkq -|f6e4 d1a4 e8f8 a4e4|1203|cmapaacp|Polish_Opening_Other_variations|game/M2kY1fUQ/black#12|2469
+r9A3X|r1br2k1/p1q2ppp/1p1b1n2/1P2n3/2PB4/2N2N2/P3BPPP/R2Q1RK1 w - -|d1c2 e5f3 e2f3 d6h2 g1h1 d8d4|1298|cnamarcqab|Polish_Opening_Other_variations|game/osMwtrcU#29|210
+NhgxH|5rk1/1bpnppbp/1p3np1/1P1p4/2PP4/q1BBPN2/3N1PPP/3QK2R w K -|d1b3 a3c1 b3d1 c1c3|1279|cnbccsabcp|Polish_Opening_Kings_Indian_Variation|game/zFVjkqei#27|690
+NCfTe|rn1q1r1k/pp1b2pp/5p2/1pPQ4/P7/4P3/1BP2PPP/RN3RK1 w - -|d5b7 d7c6 b7c6 b8c6|1205|cmabcpaw|Polish_Opening_Bugayev_Advance_Variation|game/Kms0tyOj#27|326
+TU8Uz|r4rk1/1pp2pp1/p1nb3p/3p4/1P4n1/P2PPN1q/1BP1BP2/RN1QR1K1 w - -|e2f1 d6h2 f3h2 h3h2|1288|arbibkabcp|Polish_Opening_Bugayev_Attack|game/ywjbK5fL#27|379
+DgZ00|2kr4/pp1b1pqp/2n1p1n1/1B6/8/2N2N2/P1PPQPPP/R3K2R w KQ -|e1g1 g6f4 g2g3 f4e2|1219|cmarabcp|Polish_Opening_Other_variations|game/HGTxPYWO#29|217
+PjX14|2r2rk1/p1q2ppp/bp2p3/3p4/8/P2PPR2/R1PQB1PP/6K1 b - -|c7e5 d3d4 a6e2 d4e5 e2f3 g2f3|1217|cmcqab|Polish_Opening_Other_variations|game/uFQiQ0a8/black#36|964
+eghxq|r2q1bnr/p1pb1Qp1/2nkpp1p/1p6/1PP1B3/B7/P2PNPPP/RN2K2R b KQ -|c6e5 c4c5|1232|bibjabco|Polish_Opening_Other_variations|game/XjRxPMUp/black#26|1156
+sWrFf|r1bqk2r/1pp2ppp/p3p3/3pP3/1P2n3/P3P3/2PP2PP/RN1QKB1R w KQkq -|d2d3 d8h4 g2g3 e4g3 h2g3 h4h1|1230|cmcqab|Polish_Opening_Other_variations|game/okFjth1x#19|785
+FekBl|5rk1/1p1bbppp/2p2n2/1P1pB3/8/q4N2/2PPPPPP/1Q2KB1R w K -|b1b3 a3c1|1219|bibjabco|Polish_Opening_Other_variations|game/yNf9Bvc8#27|375
+ivEi7|r2q1rk1/pp3pp1/2nb1n1p/4p2P/4N1b1/3BPN2/PBPP1PP1/R2QK2R b KQ -|g4h5 e4f6 d8f6 h1h5|1241|cnbearaacp|Polish_Opening_Other_variations|game/vvJqR6hw/black#26|1878
+xWKHP|r1b1k2r/1p3pb1/1N1p2p1/pq2p1P1/3Pn2P/4PBn1/PBP4R/R2QK1N1 w Qkq -|b6a8 b5f1|1288|csbibjabco|Polish_Opening_Kings_Indian_Variation|game/l3HfKZlW#35|728
+sWIpC|r1bqr1k1/pp1n1pbp/6p1/3pn3/PP6/1Q2PN1P/1B1N1PP1/R3KB1R w KQ -|b3d5 e5f3 g2f3 g7b2|1275|cnamabcp|Polish_Opening_Kings_Indian_Variation|game/btmmgB4u#25|1565
+SdYLZ|rn2k2r/1p1b1ppp/p7/1P6/2BPp1n1/4P3/1B1N2Pq/RN1QR1K1 w kq -|g1f1 h2h1 f1e2 h1g2|1205|bcbxbibkabcp|Polish_Opening_Other_variations|game/YtSBe7Bv#35|304
+z40Pn|r3k1r1/1pp2p2/3q1p2/P2pnQ2/4p2p/4P2P/P1PP1PP1/RN3RK1 w q -|b1c3 e5f3 f5f3 e4f3|1227|cnarabascp|Polish_Opening_Other_variations|game/t8kOLgTC#33|323
+ivoRy|r4rk1/ppq3pp/3b1p2/1P1p4/3Pn3/3NP3/1B3PPP/R2Q1RK1 w - -|f2f3 d6h2 g1h1 e4g3 h1h2 g3f1|1269|cnbaanapcqab|Polish_Opening_Schiffler-Sokolsky_Variation|game/iZv4mQwW#35|668
+O3ct8|rn1qkb1r/3b1ppp/1p2pn2/1Ppp4/P7/3PPN2/1B3PPP/RN1QKB1R b KQkq -|d7b5 a4b5 a8a1 b2a1|1245|cmaqaacp|Polish_Opening_Other_variations|game/dAX8asl3/black#18|322
+nHUyA|r2q1rk1/pp3ppp/2pb1n2/5b2/1P2pNP1/P1N1Pn1P/1BQPKP2/R4B1R b - -|f5g4 h3g4 f3d4 e3d4|1217|cmabcp|Polish_Opening_Bugayev_Attack|game/b58hnOD2/black#28|575
+r0bV5|r2q1rk1/ppp3pp/1n6/1P2p3/P3P2b/2Pp3P/1B3PP1/R1QB1RK1 b - -|b6c4 d1b3 g8h8 b3c4|1274|cnabascp|Polish_Opening_Other_variations|game/FqVnvGG1/black#38|224
+pcVPS|2rqr1k1/pp3p1p/2n2bpQ/2p5/4B3/P3P3/1BPP1PPP/R3K2R w KQ -|b2f6 d8f6 e1g1 e8e4|1245|cmabcp|Polish_Opening_Bugayev_Attack|game/J0o1li9c#33|1526
+zLtgb|r3r1k1/ppp2p1p/5p2/8/3n4/3Nq3/PQP2RPP/R5K1 b - -|d4e2 g1f1 e3h6 f2e2 e8e2 f1e2|1237|ab|Polish_Opening_Other_variations|game/DoiMPaQt/black#34|845
+LeK7r|r1bq1b1r/pppk2pp/5n2/3pQ3/1P6/4P1P1/P1PP1P1P/RN2KB1R b KQ -|c7c6 f1h3 f6g4 h3g4|1224|bibkaacp|Polish_Opening_Other_variations|game/0l57TMpv/black#18|1103
+xJVy5|r2q1rk1/1pp1bppp/p1n2nb1/3p4/1P5N/P1QBP3/1BPN1PPP/R4RK1 b - -|f6e4 c3g7|1270|arbibjabco|Polish_Opening_Czech_Defense|game/osxiqOce/black#24|321
+EsLEw|r2q1rk1/pp2bppp/2pp4/4p2n/1P1nP3/P1NP1P2/1BP2P1P/R2QKBR1 w Q -|c3e2 d4f3|1207|bibjcoaa|Polish_Opening_Czech_Defense|game/wwsXgedR#23|825
+lYfA1|rnbqk3/pp3p1p/8/2p5/2P1p1n1/N1B1P3/P2P2PP/R2QKBNR w KQq -|h2h3 d8h4 g2g3 h4g3 e1e2 g3f2|1264|cqbiblaa|Polish_Opening_Other_variations|game/FEVZqIUK#21|230
+3vSbp|2rqbrk1/1p2bppp/p1n1pn2/1N1pN3/1P6/P3P3/1BQPBPPP/2R2RK1 w - -|b5d4 c6d4 b2d4 c8c2|1219|cnamabcp|Polish_Opening_Other_variations|game/CQshJNFB#29|268
+nTQ9y|r4rk1/p1pqbpB1/p2p3p/3P1b2/1P2n3/P3PN2/2PN1PPP/R2Q1RK1 b - -|g8g7 d2e4 f5e4 d1d4 e7f6 d4e4|1289|cmayapcqab|Polish_Opening_Other_variations|game/Mbh137y0/black#26|1112
+EtXGc|r2q1rk1/pp1n1pp1/3b3p/3p4/1PpNb3/P1P1P1P1/1B1NBP1n/R2Q1RK1 w - -|g1h2 d8h4 h2g1 h4h1|1262|ab|Polish_Opening_Other_variations|game/lUWZkdkl#31|850
+a6WcI|r3kb1r/pppq2pp/3pbp2/1P6/2N1B3/4PP2/PB1Q1P1P/R3K2R b KQkq -|e6c4 e4b7 d7b5 b7a8|1246|cmabcp|Polish_Opening_Czech_Defense|game/sbquzJd3/black#28|815
+v89Ra|r1b4r/ppPn3p/4kpq1/1B1p1np1/4p3/2N1P2Q/PBPP1PPP/R3K2R w KQ -|c3a4 g5g4 h3g3 f5g3|1248|cnabcpaw|Polish_Opening_Other_variations|game/CuFKNyDu#35|783
+e160T|r1bq1rk1/pp3ppp/2nb1n2/3p2N1/8/P3P3/1BQP1PPP/RN2KB1R b KQ -|h7h6 b2f6 h6g5 f6d8|1239|cmaacp|Polish_Opening_Other_variations|game/flXkGpJN/black#20|813
+96Nex|r3k1nr/pp3ppp/2n1b3/1Bb1q3/N2p4/4PQ2/PBPP1PPP/R3K2R b KQkq -|e8c8 b5c6 b7c6 f3c6|1203|cmabatcp|Polish_Opening_Other_variations|game/DEFva3HK/black#20|2134
+f51yK|r1b1k2r/pppp1ppp/8/1P6/2P1n2q/3PP1b1/PB5P/RN1QKBNR w KQkq -|h2g3 h4g3 e1e2 g3f2|1265|bibkaacp|Polish_Opening_Other_variations|game/zMfIgOdW#21|575
+gw7KF|1n2k2r/1bpq1ppp/1p2pn2/1P2B3/2B3Q1/4P3/3P1PPP/1N3RK1 w k -|g4g7 h8g8 e5f6 g8g7|1228|cmabcp|Polish_Opening_Other_variations|game/POGinxFK#29|762
+h4kdG|2kr4/pp2p2p/2npq2b/2P5/5p2/2BP3N/P1PKQP1P/RN5R w - -|h3g1 f4f3 d2e1 f3e2|1224|ajcmambaabcp|Polish_Opening_Birmingham_Gambit|game/10ncixnJ#31|514
+109kS|r3r1k1/ppp2ppp/2nb3q/3p4/2PP4/P3PNPb/1B1NBn1P/R2QR1K1 w - -|g1f2 h6e3|1267|bibjabco|Polish_Opening_Other_variations|game/W8UVEVIn#29|727
+Etb3B|2kr1r2/pppq1ppp/5n2/1P6/P7/R4pPP/2PP1P2/1NQ1R1K1 w - -|a3f3 d7h3 f3f6 g7f6|1229|cmabcp|Polish_Opening_Czech_Defense|game/LN1EB2et#35|487
+ZEOe2|rn3rk1/1bppbppp/p5q1/1p2P3/3P1n2/PBP2NP1/1B1N1P1P/R2Q1RK1 w - -|f3h4 f4h3|1276|bibjcoaa|Polish_Opening_Other_variations|game/L2ijcfIG#31|903
+308zq|r1bqk1nr/1pp3pp/p1nb1p2/3p4/1P6/P3P3/1BP2PPP/RN1QKBNR w KQkq -|d1d5 d6b4 a3b4 d8d5|1203|cnamaacp|Polish_Opening_Other_variations|game/Tm0EWYrv#15|618
+hATy9|rn2k2r/pp3ppp/2pb1n2/3pq2b/1P1Np3/P1N1P2P/1BPPBPP1/R2Q1RK1 w kq -|e2h5 e5h2|1268|bibjcoaa|Polish_Opening_Bugayev_Attack|game/xGWZX0hg#21|286
+itWOL|rnb1k3/ppp2p1p/8/3p4/1B2pP1q/4Pr2/P1PP1KPR/RN1Q1B2 w q -|f2g1 h4f2 g1h1 f2f1 d1f1 f3f1|1291|bqbccqbiblab|Polish_Opening_Other_variations|game/t3tpCJfi#23|792
+7kIdR|r1bqk2r/pp1p1ppp/4p3/4n3/1b6/2P4P/3PBPP1/RNBQK2R b KQkq -|b4c5 d2d4 c5d6 d4e5|1256|cmapaacp|Polish_Opening_Other_variations|game/YpFO1ctx/black#20|575
+sJnb2|2r2r2/pppR1pkp/2n1p1p1/6N1/1P2P3/P5P1/2b2PBP/5RK1 b - -|c6e5 g5e6 g7g8 e6f8|1215|cmabascp|Polish_Opening_Other_variations|game/lzv2iQeE/black#32|3451
+g7nPD|2kr2nr/pppq2pp/2nbbp2/8/2BPp3/1Q2P1N1/PB3PPP/RN3RK1 b - -|c6a5 c4e6 a5b3 e6d7 d8d7 a2b3|1219|cmcqaaas|Polish_Opening_Other_variations|game/sLUxFodY/black#24|409
+Ufk9g|2kr3r/ppp4p/2n2ppQ/3q4/1b6/4PN2/PB1P1PPP/1R2K2R w K -|b2f6 b4d2 f3d2 d5d2|1202|cnabcp|Polish_Opening_Other_variations|game/DEakiksQ#27|256
+WVnBu|rn1q1rk1/1p1bppbp/3p1np1/1Pp5/P7/3PPN2/1B3PPP/RN1QKB1R b KQ -|d7b5 a4b5 a8a1 b2a1|1287|cmaqaacp|Polish_Opening_Other_variations|game/Lyv6d7Wb/black#20|598
+dhDbS|r2qkb1r/ppp2p1p/2n2p2/1Q1p1b2/2P5/N7/PB2PPPP/R3KBNR w KQkq -|b5b7 f8b4 b7b4 c6b4|1205|cmaacp|Polish_Opening_Czech_Defense|game/dYxmXt1k#19|702
+Ky3hf|rn2kb1r/1ppq4/5n1p/3p1bN1/1P1P1p2/PQN1pPP1/1B2P1BP/R4RK1 w kq -|g5h3 f5h3 g2h3 d7h3 c3d5 f6d5|1222|cmcqab|Polish_Opening_Other_variations|game/pAnnvyZs#31|549
+Tr8KE|r2q1r1k/ppp1bBpp/2bpN3/3n4/8/1QB1P3/P1P2PPP/R4RK1 b - -|d8d7 c3g7|1259|arbibjabco|Polish_Opening_Czech_Defense|game/oW2RPwxi/black#34|514
+0FeKv|r3kb1r/pp3ppp/2pqpn2/4Q3/1PB5/P3P3/1B1P1PPP/R3K2R w KQkq -|e5g5 f6e4 g5f4 d6d2|1201|cnabcp|Polish_Opening_Other_variations|game/ZyGfqaGB#25|2560
+JcHJM|2kr4/p1p1qp1p/1p1p3n/1b6/3QPP2/5N2/P1PN1KPP/B6R w - -|d4f6 h6g4 f2g3 g4f6|1227|cnapabcp|Polish_Opening_Czech_Defense|game/ryxsfH4F#33|587
+pIHxl|3qk2r/1b1pbpp1/2p1pn1p/8/1P2n3/1QN1PNP1/3P1PBP/B4RK1 w k -|f3e5 e4d2 b3d1 d2f1|1209|cnapabcp|Polish_Opening_Symmetrical_Variation|game/iUeUjMVw#33|1985
+mGo10|1r1nkb1r/ppp3pp/3p4/1P2np1P/2P4P/P2PP3/1B3P2/RN2KBR1 w Qk -|d3d4 e5f3 e1d1 f3g1|1214|cmapabcp|Polish_Opening_Czech_Defense|game/l49msJQX#35|1619
+YuP7T|r4rk1/pp1nq1bp/2pN2p1/4pp1n/1PP5/1Q1BPP1P/PB1P1P2/R3K2R b KQ -|e7d6 c4c5 d6d5 d3c4 d5c4 b3c4|1275|aycnambacqabas|Polish_Opening_Other_variations|game/BAqvetir/black#28|645
+mAqNQ|1n2kb1r/1p3p1p/r3pp2/2pp1b2/P7/3P2P1/1qPQPPBP/RN2K1NR w KQk -|d2c3 b2c1|1217|bibjabco|Polish_Opening_Baltic_Defense|game/JGOiVrrl#23|1082
+yNiYc|r3r1k1/ppp2ppp/2np4/8/6b1/1Q1BPN2/P1P1KPPP/R7 w - -|h2h3 c6d4 e2d2 d4b3|1214|cmabascp|Polish_Opening_Other_variations|game/2vuBhqP6#31|284
+HaPrV|r4rk1/1b2bppp/1p1qp3/pB6/6n1/P1N1PN2/1B1P1PPP/2RQ1RK1 w - -|h2h3 b7f3 h3g4 f3d1|1276|cmabcp|Polish_Opening_Other_variations|game/EGcdSEqT#29|391
+EwPW0|r2q1rk1/pp3bp1/1npb1p1p/3n1Q1P/1P1PNP2/P2BP3/1BP3P1/R3K2R b KQ -|d5e3 e4f6 g7f6 f5h7|1292|arbibkabaucp|Polish_Opening_Other_variations|game/y4EE8ukE/black#32|494
+qkJmr|r3k2r/ppp2ppp/5q2/8/1P4b1/P2P4/2P1PKPP/R2Q1B1R w kq -|f2g1 f6d4 e2e3 d4e3|1279|arbibkabcp|Polish_Opening_Other_variations|game/lm9qLBy3#25|495
+WDjbB|2b1kb1r/3p1ppp/r1n5/3n4/8/2BP1N1P/P1P2PP1/RN2KB1R w KQk -|f1e2 d5c3 b1c3 f8b4 e1g1 b4c3|1280|cmcqaaas|Polish_Opening_Birmingham_Gambit|game/5Oti4Q8o#29|733
+WyRMX|rnbqkbn1/ppppp1p1/5p1r/7p/1P4P1/3BP3/P1PP1P1P/RNBQK1NR b KQq -|h5h4 g4g5 e7e5 g5h6|1293|cnaacp|Polish_Opening_Other_variations|game/DuG6gT7y/black#8|635
+zS0TT|3q1rk1/3nbppp/2p5/r2Bp3/P7/4P3/2QP1PPP/RN2K2R w KQ -|d5c6 a5c5 b1c3 c5c6|1256|cmbdabcp|Polish_Opening_Czech_Defense|game/O7r1HqiS#33|546
+UwG64|r1bqr1k1/ppp2pp1/5n1p/b3p2P/3pN1P1/P3P3/1BPP1PB1/R2QK2R b KQ -|c8g4 e4f6 d8f6 d1g4|1206|cmbearaacp|Polish_Opening_Other_variations|game/zJvp7fCE/black#26|122
+4irTR|2rr2k1/pb3ppp/1p1bpn2/1Pn1N3/P7/2N1P3/1B2BPPP/R2R2K1 w - -|e2f3 d6e5 d1d8 c8d8|1267|cnaqabcp|Polish_Opening_Other_variations|game/KQ0sCOny#33|165
+xDwOa|r5k1/pp1b1ppp/3b4/1Ppp4/6P1/P2PrNqP/1BP1B3/R2Q1K1R w - -|d1e1 e3f3 e2f3 g3f3|1272|cnabcp|Polish_Opening_Other_variations|game/XptdWZV7#35|139
+teq7F|2r1kb1r/p1p2ppp/1p1p2q1/1P1N1n2/P2B4/4PQP1/2P2PKP/R3R3 w k -|d5f4 f5h4 g2h3 h4f3|1226|cmabascp|Polish_Opening_Other_variations|game/9g5UHr65#35|240
+aSL3j|r1q2rk1/1bp1bppp/pp3n2/1PnNp1N1/2P5/4P3/PBQ1BPPP/3R1RK1 b - -|f6d5 c2h7|1290|arbibjabco|Polish_Opening_Other_variations|game/0c4SpVHE/black#30|94
+naoS6|6r1/ppk2p1p/3p1q2/2b5/4N3/1QP1PnPb/P3BP1P/R4RK1 w - -|e2f3 f6f3 b3f7 f3f7|1232|cnabcp|Polish_Opening_Other_variations|game/tuzTX7tY#35|214
+xXdym|r2q1rk1/pbp2ppp/1p2p3/8/1P4n1/P1N1PP2/BB1P1P1K/2RQ1R2 w - -|f3g4 d8h4 h2g1 h4h1|1288|bibkabcp|Polish_Opening_Other_variations|game/nbqqVaf2#29|320
+RZeFz|4k2r/N3bppp/n3pn2/1p6/1P6/P3P3/1BrP1PPP/RN2K2R w KQk -|b2c3 c2c1 e1e2 c1h1|1268|cmabcpav|Polish_Opening_Other_variations|game/NyeIGKNK#29|133
+kaufF|rn1qkbr1/4pp1p/pp4p1/1Pp1RbP1/3pN2P/8/PBPPPP2/R2QK1N1 b Qq -|b8d7 e4d6|1251|bibjcoaaascg|Polish_Opening_Kings_Indian_Variation|game/0oZfuY1w/black#26|106
+Ev67Q|r4rk1/1pp2ppp/p1nb4/5P1P/1PBp4/P3pq2/1BPPN2P/R2Q2KR w - -|e2d4 f3f2|1285|bibjabco|Polish_Opening_Other_variations|game/jyMdIEoM#35|123
+6NDfu|rbb2rk1/ppqn2pp/2p2n2/1P1p4/P1PNp3/4P2P/1BQNBPP1/R4RK1 w - -|b5c6 c7h2|1299|bibjabco|Polish_Opening_Outflank_Variation|game/dsPDwLUz#31|169
+d8IKE|rnbqk1nr/pp4pp/2p2p2/1Pbpp3/8/4PN2/PBPP1PPP/RN1QKB1R w KQkq -|f3e5 f6e5|1255|cmcoaa|Polish_Opening_Bugayev_Advance_Variation|game/992k73xE#11|193
+Bamu5|5rk1/Bpb2ppp/3q1n2/1P1p4/5N2/2N2Q2/2PP1PPP/5RK1 w - -|f4d5 d6h2|1224|arbibjabco|Polish_Opening_Other_variations|game/4jAbaCZw#35|90
+qF8WS|rn2k2r/p4pp1/1qp4p/3P4/4P1b1/b4N2/1BPQ2PP/1R2KB1R w Kkq -|d2c3 a3b4 c3b4 b6b4|1262|cnaaascp|Polish_Opening_Other_variations|game/sS9pEa0B#37|57
+NxyPC|4k2r/2p1b2p/3p1p2/1q2p3/1n6/1Q2P3/3PNPPP/B3K2R w Kk -|e2c3 b4d3 e1f1 b5b3|1241|cnamabcp|Polish_Opening_Czech_Defense|game/gAfxqpV6#35|90
+JOvjh|r3k2r/ppp1bpp1/3p4/4p2p/1PPP2n1/P3P1qP/1B1NB3/R2Q1RNK w kq -|f1f3 g3h2|1211|bibjabco|Polish_Opening_Bugayev_Attack|game/JGYXKYPN#33|143
+IyYsF|rnbqkbnr/1pp2ppp/8/1p2B3/2p5/4P3/P2P1PPP/RN1QKBNR b KQkq -|f8d6 e5g7 g8f6 g7h8|1231|cmaacpaw|Polish_Opening_Other_variations|game/ASAwK6Tl/black#12|452

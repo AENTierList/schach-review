@@ -1,0 +1,25 @@
+2LFLG|r4rk1/ppp2ppp/2n5/4p1q1/1b4P1/1PNPn3/PBPQN1PP/R3KB1R w KQ -|g2g3 c6d4 e2d4 e5d4|1851|cnabcp|Kings_Pawn_Opening_Other_variations|game/w69Six5C#21|1780
+3iPJn|rn2k2r/ppp2ppp/5n2/3qp3/2B3b1/NP3N2/P1PP1PPP/R2QK2R b KQkq -|g4f3 c4d5 f3d1 d5b7|1802|cmaacp|Kings_Pawn_Opening_Other_variations|game/gkDeY7NK/black#14|19429
+PUVg7|r1b2rk1/2pp1ppp/q7/1p2p3/3bP3/1PBQ1N2/3P1PPP/1K1R1B1R w - -|d3c2 a6a1 c3a1 a8a1|1836|bibkabccataucp|Kings_Pawn_Opening_Other_variations|game/fi6sQb5H#31|8110
+TlpJG|2kr3r/pppq1p2/2n5/2p1p3/2P1P1pp/1P1P3P/PBQNKPP1/4RR2 w - -|f1h1 c6b4 c2b1 b4d3|1866|cmabcp|Kings_Pawn_Opening_Other_variations|game/ZT8CvzNv#33|2682
+ns8Ev|r1bqkb1r/ppp2ppp/2p5/4p3/4n3/1P6/PBPPQPPP/RN2K1NR b KQkq -|d8d5 c2c4 d5e6 e2e4|1801|cmaacp|Kings_Pawn_Opening_Other_variations|game/J8tjhreH/black#12|13851
+DJw8Z|r1bq1rk1/p1p2p1p/2ppn1p1/8/8/1P4RQ/PBP2PPP/RN4K1 b - -|d8e7 h3h7 g8h7 g3h3 e7h4 h3h4 h7g8 h4h8|1831|axarbibmabccaucr|Kings_Pawn_Opening_Other_variations|game/Hs0F8gSg/black#32|5219
+dLGR6|rn2k1nr/ppp2ppp/3p1q2/2b1p3/2P1P1b1/1P1P1NP1/P4P1P/RNBQKB1R w KQkq -|f1e2 g4f3 e2f3 c5d4|1865|cmaacp|Kings_Pawn_Opening_Other_variations|game/iDcUo1vz#13|6412
+kYxfb|r3k1r1/b1p2p1p/p1pp2b1/4P3/N6q/1P6/PBPQ2PP/R3K1NR w KQq -|g2g3 h4e4 d2e2 e4h1 e5d6 h1e4 e2e4 g6e4|1896|cmapabascr|Kings_Pawn_Opening_Other_variations|game/odFNm59S#31|8209
+OpUsn|r5k1/pppnb1pp/3p1r2/P3p3/3nPpBq/1PNP4/1BP2P1N/R2Q2RK w - -|c3e2 f6h6 g1g2 f4f3 g4f3 d4f3|1888|cnapcqabasbf|Kings_Pawn_Opening_Other_variations|game/GAGbMhcb#33|8532
+nPkWI|r2qkb1r/1pp2ppp/p1bp1n2/8/3QP3/1PN2N2/PBP2PPP/R3K2R b KQkq -|g7g6 c3d5 c6d5 d4f6 d8f6 b2f6|1871|cmcqab|Kings_Pawn_Opening_Other_variations|game/Om1XpayE/black#18|1866
+3l55T|r2qr1k1/2p2pbp/p1Q3p1/3pP3/4n3/1PB2N2/P1P2PPP/R3R1K1 w - -|a1d1 e8e6 c6d5 d8d5 d1d5 e4c3|1894|cmcqab|Kings_Pawn_Opening_Other_variations|game/poStFXRQ#35|8151
+kJIDp|rnb1k2r/pp2bppp/2pp4/4p3/4Pn2/1PNPqP2/PBP1N1PP/R2QKB1R w KQkq -|b2c1 f4g2 f1g2 e7h4 e1f1 e3f2|1824|aocqbiblaaau|Kings_Pawn_Opening_Other_variations|game/lkIrUNuN#19|3836
+bPDwJ|2krr3/ppp3pp/8/8/3nN2q/1P1P4/P1P4P/R1KQ1B1R w - -|h2h3 e8e4 d3e4 d4b3 a2b3 d8d1|1833|cmamcqabat|Kings_Pawn_Opening_Other_variations|game/oyD2QcRN#35|396
+r3Amj|rnbq1rk1/pppp1ppp/8/2b1B3/3Pn3/1P3N2/P1P2PPP/RN1QKB1R b KQ -|f7f6 d4c5 f6e5 d1d5 g8h8 d5e4|1842|aycnapcqaa|Kings_Pawn_Opening_Other_variations|game/qr4K55e4/black#12|647
+X4YWg|r2q1rk1/pp2b1p1/2p2nBp/4p3/3p3P/1PN5/PBPP1P2/R2QK2R w KQ -|c3e2 f6g4 e2g3 g4f2|1862|cmakaacp|Kings_Pawn_Opening_Other_variations|game/INvmoSlO#29|1719
+QeCxZ|r4rk1/2pp2pp/p2b4/5P1n/Pp2P2q/1P6/1BPPNP1P/R2Q1R1K w - -|e2g3 d6g3 d1h5 h4h5|1867|cnabascp|Kings_Pawn_Opening_Other_variations|game/4qmtWvzT#35|236
+IRpzU|r5k1/ppp1qpp1/6rn/4p1NQ/3nP2P/1PB3P1/P1PP1P2/2KR3R w - -|f2f4 e7a3 c3b2 a3a2 b2d4 e5d4|1893|cmcqabat|Kings_Pawn_Opening_Other_variations|game/dlNUO4rv#35|426
+OD6Ps|rn3rk1/2p1qppp/p2p1n2/2b5/1p1NP3/1P4Q1/PBPN1PPP/R3K2R b KQ -|f6e4 g3g7 g8g7 d4f5 g7g6 f5e7|1897|cmaxbaanapcqabau|Kings_Pawn_Opening_Other_variations|game/3m3lfWGL/black#30|422
+C9ovn|5rk1/1ppq1pp1/p2p1P1p/2b1r3/2B4R/1P3Q2/P1P2PPP/R5K1 b - -|e5f5 f3g4 c5f2 g1h1 f5f6 g4d7|1875|cncqabas|Kings_Pawn_Opening_Other_variations|game/hAEm3Ugx/black#36|914
+OANf0|2kr2nB/ppp4p/5p2/2P5/1n3pb1/NP3p2/P1P3PP/R3KB1R w - -|e1f2 d8d2 f2e1 f3g2 h1g1 g2f1q|1806|ajcmbcapcqabcj|Kings_Pawn_Opening_Other_variations|game/MgjmJUSo#25|179
+5IWI2|r1bqk1nr/ppp2ppp/2nb4/1B2p2Q/4p3/1P6/PBPP1PPP/RN2K1NR w KQkq -|b2e5 g7g6 b5c6 b7c6|1820|cnaacp|Kings_Pawn_Opening_Other_variations|game/ezn39oca#11|169
+5fVZD|r3k1nr/ppp2ppp/2np1q2/2b1p3/4P1b1/1P3NP1/PBPP1PBP/RN1QK2R w KQkq -|b1c3 c6d4 c3d5 d4f3 d1f3 f6f3 g2f3 g4f3|1897|cmaacr|Kings_Pawn_Opening_Other_variations|game/ZmBW8qdA#13|151
+gATcK|r3k2r/2p2pp1/p1pp1n2/2b1p2p/4P3/1P1P3q/PBP1QP1N/RN3RK1 w kq -|g1h1 f6g4 f2f4 g4h2 e2g2 h3g2|1846|cnarcqab|Kings_Pawn_Opening_Other_variations|game/ipCuJ4u8#25|224
+GNGi2|r2qkb1r/p1pp1ppp/1p1n4/1N1bp3/6Q1/1P1B4/P1PP1PPP/R1B1K2R b KQkq -|d8f6 b5c7 e8d8 c7d5|1892|cnapaacp|Kings_Pawn_Opening_Other_variations|game/ZoDmZL0I/black#20|141
+MvC2A|r5k1/ppp2ppp/2np3q/3P1b2/1bQ5/1PP4P/PB1NrPP1/2KR3R w - -|c4e2 c6e5 c3b4 e5d3 e2d3 f5d3|1863|cmaocqabatbfau|Kings_Pawn_Opening_Other_variations|game/1Cv7numc#35|85

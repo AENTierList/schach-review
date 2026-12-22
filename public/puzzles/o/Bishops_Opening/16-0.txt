@@ -1,0 +1,200 @@
+iDf6r|rnb1kb1r/ppppqppp/8/4P3/2B1n3/5N2/PPP2PPP/RNBQK2R b KQkq -|e4f2 e1f2 e7c5 d1d4 c5d4 f3d4|1647|cnaqcqaa|Bishops_Opening_Ponziani_Gambit|game/xcukw1xF/black#10|4128
+eP5Fr|rn3rk1/1b1p1pp1/2p3Np/1p4qn/p2QP3/P7/BPP2PPP/RN3RK1 w - -|g6f8 h5f4 g2g3 f4e2 g1g2 e2d4|1662|cmapcqab|Bishops_Opening_Other_variations|game/O7KymYTz#31|10954
+WBWq3|r2q1rk1/pp2b1p1/2p1p2p/3n4/4Q2B/2NP3P/PPP3P1/2KRR3 b - -|d5c3 e4e6 f8f7 h4e7|1664|cmarcsabcp|Bishops_Opening_Other_variations|game/0axHz5Rw/black#32|8549
+C7pm9|r1br2k1/2pp1p2/p6p/1p1N2q1/3nPp2/1B1P4/PPP2PP1/R2Q1RK1 w - -|c2c3 f4f3 d5e3 d4e2 d1e2 f3e2|1648|ajcnarcqabas|Bishops_Opening_Vienna_Hybrid|game/J803TG0A#35|16118
+mzk1v|r1b2rk1/5ppp/8/p1p1N3/3pR3/3P3P/PqP3P1/R2Q2K1 b - -|c8b7 a1b1 b2b1 d1b1 b7e4 d3e4|1621|cncqab|Bishops_Opening_Berlin_Defense|game/diAwIcwz/black#36|7028
+URv5h|r1bq1rk1/5pp1/p1pb3B/1p5n/8/1PNP1N1P/1PPQ2P1/4RRK1 b - -|g7h6 d2h6 d6c5 d3d4 c5d4 f3d4|1604|cmcqab|Bishops_Opening_Vienna_Hybrid|game/XE6EvcpV/black#32|1377
+jaujS|r4rk1/pb3ppp/3b1q2/2p5/3N2Q1/2P5/PPP2PPP/R1B1R1K1 w - -|d4f5 b7c8 g4g7 f6g7 f5g7 g8g7|1624|cmcqab|Bishops_Opening_Boden-Kieseritzky_Gambit|game/ZxWIW0j7#27|5463
+Fxzov|r2q1rk1/ppp2ppp/3pbn2/2b1p3/1n2P3/PBN2Q1P/1PPPNPP1/R1B2RK1 b - -|e6b3 a3b4 b3c2 b4c5|1638|cmaacp|Bishops_Opening_Berlin_Defense|game/MXku2YYT/black#18|3628
+p3UdW|r2q1rk1/pp3p1p/4n1p1/2bpp2n/2B5/2PPN2P/PP3PP1/R1BQ1RK1 w - -|c4d5 c5e3 d5e6 e3c1 d1c1 f7e6|1644|cncqaa|Bishops_Opening_Boi_Variation|game/W2ZcO9If#35|13003
+WUicc|2kr1b1r/ppp3pp/2nq4/6B1/6n1/1Q3N2/PPP2PPP/RN3RK1 w - -|g5d8 c6d4 b1d2 d4b3|1613|cmabcp|Bishops_Opening_Urusov_Gambit|game/522xTOuh#27|1141
+uK9y6|r1bq1rk1/1pp2ppp/p4n2/2b1p3/4P3/1PNP1N1P/1PP3P1/R1BQK2R w KQ -|f3e5 d8d4 d1f3 d4e5|1644|cmaacp|Bishops_Opening_Vienna_Hybrid|game/aHAOFlru#21|1182
+Zx00D|r1b1k2r/1pp1qppp/1p1p1n2/3Np2Q/2BnP3/3P4/PPP2PPP/2KR2NR w kq -|h5g5 f6d5 g5g7 e7f6 g7f6 d5f6|1632|cmaycqaa|Bishops_Opening_Boi_Variation|game/im3kX2UF#21|16042
+OsqIe|2kr3r/1pp2ppp/pP4q1/5b2/1P1pN3/P2P1Q2/4KP1P/R5NR w - -|e4c5 f5g4 f3g4 g6g4|1680|cnabascp|Bishops_Opening_Berlin_Defense|game/ienBbRMj#33|2238
+s2BLd|r1bq3r/ppp3k1/1b5p/4pp1n/2BP2n1/5NB1/PP1QNPP1/R4R1K w - -|f3e5 h5g3 f2g3 g4e5|1645|cmbearabcp|Bishops_Opening_Berlin_Defense|game/L5vJMsYy#37|16274
+uN80w|2rq1rk1/5ppp/p1b2b1B/Pp1ppP2/3pP1Q1/1B1P4/1PP3PP/R4RK1 b - -|d5e4 h6g7 f6g7 f5f6 d8f6 f1f6|1670|ab|Bishops_Opening_Other_variations|game/IhNCZLJ6/black#36|1838
+l6Eqj|r2qk1nr/ppp2p1p/3pb1p1/2b1p3/1n2P3/PBN2NQ1/1PPP1PPP/R1B1K2R b KQkq -|e6b3 a3b4 c5b4 c2b3|1628|cmbeaacp|Bishops_Opening_Other_variations|game/Iz9UQuQ7/black#16|19884
+Z5Uz8|rnbq1rk1/ppp3pp/3b1n2/3P4/2BNp3/2P5/PP3PPP/RNBQK2R w KQ -|e1g1 d6h2 g1h2 f6g4 h2g1 d8h4|1670|cmaxayarcqaaau|Bishops_Opening_Khan_Gambit|game/bxFvP7r4#17|15370
+OVOow|r2qr1k1/pp3p2/5n1p/2b2bB1/3Np3/1BPnQ2P/PP1N1PP1/1R3RK1 b - -|h6g5 e3g5 g8h8 d4f5|1699|cnapabcp|Bishops_Opening_Berlin_Defense|game/EnCqtI8J/black#38|2290
+V8kD5|rnb1r1k1/pp3pp1/7p/4N3/2P5/2NQ4/PqP2PPP/R4RK1 b - -|e8e5 d3d8 g8h7 d8c8 b2c3 c8b7 b8c6 b7a8|1671|cmapabawcr|Bishops_Opening_Berlin_Defense|game/nfsfBWUa/black#28|3049
+MJ7EK|r2q1r2/p1p1bkpp/2Qpbn2/2n5/1P1NP3/2P5/P4PPP/RNB2RK1 b - -|c5d7 d4e6 f7e6 c6c4 d6d5 e4d5|1688|cmaxcqab|Bishops_Opening_Other_variations|game/76bswpsD/black#24|2413
+CAg2D|rnbq1bkr/pppp2pp/8/4P3/3pn3/1Q6/PPP2PPP/RNB1K1NR b KQ -|d7d5 e5d6 c8e6 b3e6|1657|ambaciarbibkaacp|Bishops_Opening_Ponziani_Gambit|game/oEY2NCqx/black#14|1270
+gWYNr|r2q1rk1/pp1nbppp/2pp1n2/4p3/2B1P3/2NPBP2/PPPQ1P1P/R3K1R1 w Q -|g1g7 g8g7 e3h6 g7h8|1625|cmbbaqabcp|Bishops_Opening_Berlin_Defense|game/LRXJAHKF#19|2691
+uOFMs|r3k2r/pppb1p2/7p/2BPp1p1/1PP1n3/2P2NqP/P2N2P1/R2QK2R w KQkq -|e1e2 e4c3 e2f1 c3d1|1639|cnapabcp|Bishops_Opening_Berlin_Defense|game/g72COIZY#35|2625
+awsZx|rnbk1b1r/ppp4p/3p1qB1/4N2Q/3P4/2N5/PPP2PPP/R3K2R b KQ -|h7g6 h5h8 f6h8 e5f7 d8e8 f7h8|1640|cmaxapcqabau|Bishops_Opening_Boden-Kieseritzky_Gambit|game/0AbQ1N2w/black#22|3774
+1cbKv|r1bqr1k1/pppp1p2/2n5/2b3B1/2B1n3/2NP4/PPP3PP/R2QK2R w KQ -|g5d8 e4c3 e1d2 c3d1|1602|cmambaaacp|Bishops_Opening_Vienna_Hybrid|game/wUduOfka#23|1368
+3FQcj|r1bqk2r/ppp2pp1/2n4p/8/2B2N2/P1nP4/2P3PP/R1BQK2R w KQkq -|c4f7 e8f7 d1h5 f7g8|1617|cmbbaqabcp|Bishops_Opening_Vienna_Hybrid|game/iOUwIZ7F#21|1857
+HuGi4|rn3rk1/pp3qpp/3p1p1n/2b5/3p3B/1P1B1Q2/P1P2PPP/RN3RK1 b - -|b8d7 d3c4 d7e5 c4f7|1614|cnabascp|Bishops_Opening_Boi_Variation|game/fFEi7O4p/black#28|2113
+oAty8|r2qnrk1/ppp1bpp1/2npb1P1/4p3/2B1P3/2P2Q2/PP1P1P2/RNB1K1NR b KQ -|e6c4 h1h8 g8h8 f3h5 h8g8 h5h7|1624|axarcqbiblaaau|Bishops_Opening_Berlin_Defense|game/hEI2ZpiJ/black#20|1042
+7uC7I|1r1k3r/p2n2pp/5p2/8/5BQ1/3p1N2/PPP2qPP/RN2b2K w - -|f4b8 f2f1 f3g1 e1f2 b1c3 f1a1|1669|aycnamcqab|Bishops_Opening_Philidor_Counterattack|game/GJSPpWX4#37|6253
+LExWr|r3r1k1/2p3p1/p1npp2p/1p6/4P3/P3P2P/BPP3P1/R4RK1 b - -|e8f8 a2e6 g8h7 e6d5 c6e5 d5a8|1605|cmaccq|Bishops_Opening_Berlin_Defense|game/i1ZwdY9A/black#36|14244
+3OV6z|r3k2r/1p1n1ppp/1bP1bq2/p2np3/P1B5/2PP1Q2/4NPPP/RNB2RK1 b kq -|f6f3 c6d7 e6d7 g2f3|1613|ajcmbeabcp|Bishops_Opening_Berlin_Defense|game/7crhPULP/black#26|1026
+uBm6V|1rb1k2r/p1p2p2/2p5/4p3/4Pn2/qP1P1Q1P/P1PKNPP1/3R3R b k -|a3a2 d1a1 a2b2 h1b1 b2b1 a1b1|1630|aycncqabaw|Bishops_Opening_Boi_Variation|game/rLT11oWQ/black#36|4236
+lYRBV|r4rk1/1p3pp1/p1ppbq1p/b7/4Pp2/P2P3P/B1P1N1P1/R1BQ1R1K w - -|e2f4 f6a1 f4e6 f7e6|1640|cmaqabcp|Bishops_Opening_Vienna_Hybrid|game/mZXxCVUj#31|10203
+j1rzP|rnb1kb1r/ppp1qp1p/3p1np1/4p3/2B1P3/2NP1Q2/PPP2PPP/R1B1K1NR b KQkq -|a7a6 c1g5 f8g7 c3d5|1671|cmaacp|Bishops_Opening_Other_variations|game/8KMe6Wo3/black#12|14683
+upRec|2kr3r/ppp2ppp/4b3/1q1BR3/8/8/PPP3PP/RN1Q3K w - -|d5e6 f7e6 e5e1 d8d1|1653|cnabascp|Bishops_Opening_Ponziani_Gambit|game/I274BiLV#35|13852
+ITgmt|7r/1bp2kp1/p2p1q2/1pb1pP2/3nP1Qp/2NP3P/PPP5/R1B1K2R w KQ -|c1g5 f6g5 g4g5 d4f3 e1e2 f3g5|1651|axcnaoapcqcsabau|Bishops_Opening_Vienna_Hybrid|game/tXxeYqAZ#33|1255
+BOIjx|4kb1r/p1p1qpp1/3p3p/3bn3/3pP3/6Q1/PPP2PPP/R1B1K1NR w KQk -|e4d5 e5f3 e1d1 e7e1|1655|baanbibkabcp|Bishops_Opening_Other_variations|game/xgOqk2cQ#25|3814
+Xo7se|rnbq1knr/pppp1ppp/8/2b1p3/2B1P1Q1/8/PPPP1PPP/RNB1K1NR w KQ -|b1c3 d7d5 g4g3 d5c4|1650|cmaacp|Bishops_Opening_Boi_Variation|game/Iv935L9o#7|11832
+A9Erc|r3kbr1/pp1q1p1p/2n2Q2/3p4/4p3/3P4/PPP1NPPP/RN2K2R w KQq -|d3e4 f8g7 f6h4 g7b2 b1c3 b2a1|1681|cncqabavaw|Bishops_Opening_Berlin_Defense|game/7Sa9VTtb#23|13668
+0zVkn|r1b1k2r/4bpp1/n1pp1n1p/4p3/p3P3/P2P1NQ1/BqPBNPPP/R4RK1 w kq -|f1c1 f6h5 a2f7 e8f7|1620|cnabcp|Bishops_Opening_Philidor_Counterattack|game/tDuDTuDF#31|2821
+pX5je|r1bk3r/pppp1Qpp/2n5/4q3/2B5/2N5/PPP4B/R6K b - -|e5f6 h2c7 d8c7 c3d5 c7d6 d5f6|1668|axcnapcqabau|Bishops_Opening_Ponziani_Gambit|game/Xq8wh0KO/black#32|22966
+tC1xI|r1b3k1/ppp3p1/3p1q1p/3Pp2Q/8/2PPb2P/PP4P1/R4R1K b - -|f6g5 h5e8 g8h7 f1f8|1611|cnbbabcp|Bishops_Opening_Berlin_Defense|game/ImeZFwnf/black#34|30124
+p5OyW|r2qr1k1/ppp2p2/2n2p2/1Nb1p2b/2B1p3/2PP3P/PP1Q1PP1/R1B1R1K1 b - -|e4d3 d2h6 d3d2 c1d2|1672|cnaacp|Bishops_Opening_Berlin_Defense|game/sJkngoU8/black#28|2807
+sV6tc|1r3rk1/2p2pb1/p1qp3p/1p2p1pb/1P1nP3/P1NP1PB1/B1P3PP/R2Q1RK1 w - -|d1d2 c6c3 d2c3 d4e2 g1h1 e2c3|1673|axcnapcqabau|Bishops_Opening_Other_variations|game/Kj0ZqKZX#35|8936
+RGRTN|r1b1r1k1/ppp1B1pp/2n5/6N1/4Q3/8/P1P2PPP/qN2R1K1 b - -|e8e7 e4h7 g8f8 h7h8|1612|arbibkabcp|Bishops_Opening_Ponziani_Gambit|game/d4Ys6KtZ/black#30|9980
+ceIpl|r1b4r/pppp1Npp/5k2/2b1pN2/2B1P3/3P1KP1/PP3P2/1RB2n2 b - -|h8f8 c1g5 f6g6 f5h4 g6h5 g3g4|1639|cqbiblab|Bishops_Opening_Boi_Variation|game/aFT2Mjzv/black#34|4579
+PXmm6|r1b2rk1/ppp2p2/3p1q2/n3p2Q/4P1np/P1PP1PP1/B1P4P/R3K1NR b KQ -|f6h6 f3g4 h6h5 g4h5|1631|cmabcp|Bishops_Opening_Other_variations|game/YtRDPoRq/black#28|1950
+zkORn|rn3rk1/1pp2ppp/3p3n/pPbPp1B1/P3q1bP/2P2N2/3NBPP1/R2QK2R b KQ -|e4d5 e2c4 d5e6 c4e6|1679|cmabcpaw|Bishops_Opening_Other_variations|game/Ej33W4JG/black#32|16909
+pVwzZ|r4rk1/pp3ppp/1qpp1n2/4p1B1/1PBnPPb1/P1NP4/2PQ2PP/R4RK1 w - -|g5f6 d4f3 g1h1 f3d2|1615|cmbaanabcp|Bishops_Opening_Other_variations|game/L1xFp0UH#27|5795
+aTBlA|r1bq1rk1/2p1bp1n/p2p3Q/1p1N4/4P3/1P1P1N1P/1PP3P1/R4RK1 b - -|e7g5 f3g5 d8g5 d5f6 g5f6 f1f6|1669|cnarcqab|Bishops_Opening_Vienna_Hybrid|game/mQ2ZBBqF/black#30|9495
+ROVIw|rnbqkb1r/pp1p1ppp/2p5/4p3/2BPn3/5N2/PPP2PPP/RNBQK2R w KQkq -|c4f7 e8f7 f3e5 f7g8|1632|cmbbaacp|Bishops_Opening_Philidor_Counterattack|game/u9kglYXg#9|2056
+PeHqk|r3k2r/2p2pp1/p2p1qn1/1p2p2p/4P1b1/P1PPBN2/BP2QP2/R3K1R1 w Qkq -|e3g5 f6f3 e2f3 g4f3|1646|cmabcp|Bishops_Opening_Vienna_Hybrid|game/ivCEowJv#33|6460
+9OjKr|rn1q1rk1/2b2ppp/2p5/pp4N1/3p4/1B3Q1P/PPP2PP1/R3R1K1 b - -|d8g5 f3f7 f8f7 e1e8|1627|arbibkabasaucp|Bishops_Opening_Urusov_Gambit|game/MkW7Hvx2/black#32|19760
+xoqEi|rn1q1r1k/ppp1b1pp/3pQn2/6N1/5B2/1BN5/PP3PPP/R5K1 b - -|f6h5 e6g8 f8g8 g5f7|1628|arbibkabaucpcg|Bishops_Opening_Urusov_Gambit|game/cKfM9UFp/black#30|11944
+RSalN|r1bq1bk1/pp3ppp/2p2n2/4p1N1/2Q1P2B/1PN2P2/1PP3PP/5RK1 w - -|g5f7 d8d4 c4d4 e5d4 f7h6 g7h6 h4f6 d4c3|1673|cmabcr|Bishops_Opening_Other_variations|game/ZZdX76TS#35|16735
+HtUho|rn1qr1k1/5pp1/pb5p/1Q1p3b/3P4/P1P2N1P/1P1N1PP1/R1B2RK1 w - -|b5d3 h5g6 d3g6 f7g6|1605|cmaacpaw|Bishops_Opening_Berlin_Defense|game/KyYnezQc#33|1102
+40bh9|rnbqkb1r/pp1p2pp/2p2p2/4p3/2B5/2P2N2/PPP2PPP/R1BQR1K1 b kq -|f8e7 f3e5 d7d5 d1h5 g7g6 e5g6|1635|aycncqaa|Bishops_Opening_Boden-Kieseritzky_Gambit|game/thhTcPB8/black#14|19395
+KKCuO|r4rk1/1pp2pbp/3p2p1/3N2B1/p2nP3/P6q/1P1Q1P1N/R4RK1 w - -|g5f6 h3h2 g1h2 d4f3 h2g2 f3d2 f6g7 g8g7|1696|cmaxapabaucr|Bishops_Opening_Other_variations|game/JJteiaG7#35|2440
+BOvgQ|r2q1rk1/ppp1npp1/3p3p/3Pp2n/2B1P3/P2P1N2/1PP1Q1PP/R3K2R w KQ -|f3e5 h5f4 e2g4 d6e5|1672|cmbecsabcp|Bishops_Opening_Vienna_Hybrid|game/nGxEaxdV#25|1678
+Xg2ow|rnbq1rk1/ppp3pp/1n6/2b4Q/8/1N6/PPP2PPP/RNB2RK1 w - -|b3c5 f8f5 h5e2 f5c5|1618|cmbdaacp|Bishops_Opening_Urusov_Gambit|game/LkbDsXgN#21|10473
+fb9Tn|rnb2rk1/pp2q1pp/2pp4/2b1Np2/2B1Q3/2P5/PPP2PPP/R1B2RK1 b - -|g8h8 e5g6 h7g6 e4e7|1649|cnamaraacp|Bishops_Opening_Boden-Kieseritzky_Gambit|game/R4Q0TyYi/black#22|3897
+HLvGd|r1b2rk1/pppq1ppp/3p4/4n3/8/2P1P1Q1/PPB3PP/RN3RK1 b - -|e5c4 g3h4 g7g6 h4c4|1695|cmabcp|Bishops_Opening_Ponziani_Gambit|game/BybL8lGT/black#36|6246
+g5M8W|r1b1k2r/ppp2ppp/2np2q1/2b1p3/2B1P3/2NP1Q2/PPP2PPP/R3K1NR w KQkq -|h2h4 c6d4 c4f7 g6f7 f3f7 e8f7|1600|cncqab|Bishops_Opening_Vienna_Hybrid|game/YjXHnPu4#15|5689
+D7rer|r4rk1/2p1bppp/p2p1n2/1p4B1/4P3/1PNP2Nq/1PP5/R2Q1RK1 w - -|d1f3 f6g4 f3g2 h3g2 g1g2 e7g5|1634|cmaoarcqabbf|Bishops_Opening_Other_variations|game/Qh4W6mL5#35|3918
+KDVkB|r1bqk2r/pp3ppp/2n2n2/2b5/4p3/1B3N1P/PPP2PP1/RNBQ1RK1 w kq -|f1e1 d8d1 e1d1 e4f3|1623|cnaacp|Bishops_Opening_Berlin_Defense|game/awQaCJ4B#19|1285
+2mfjE|r1bqkb1r/pp2n1pp/2n5/3p1pB1/3Pp3/1NP5/PP2BPPP/RN1QK2R b KQkq -|h7h6 e2h5 g7g6 h5g6 e7g6 g5d8|1640|cmaocqaa|Bishops_Opening_Philidor_Counterattack|game/AwZdNMEO/black#20|19905
+lli8A|rn4k1/ppp3pp/3pP1q1/2b3N1/2B2p2/3P4/PPP2PPP/5RK1 b - -|g6g5 e6e7 d6d5 e7e8q c5f8 e8e6|1654|ajcmambaacarcqcj|Bishops_Opening_Boi_Variation|game/e3r9MArq/black#32|1840
+fVsRL|4rbk1/1ppq1pp1/p1npr2p/3Np3/1P2P1Q1/P2PB2P/2P2PP1/R4RK1 b - -|c6e7 d5f6 e6f6 g4d7|1635|cnabascp|Bishops_Opening_Berlin_Defense|game/rQILs1jy/black#32|22270
+AEmEC|r1b1k2r/ppppnppp/2n2q2/2b1p3/2B1P3/2N5/PPPPQPPP/R1B1K1NR w KQkq -|c3d5 e7d5 c4d5 c6d4|1604|cnaacp|Bishops_Opening_Boi_Variation|game/u1zOJZsD#11|3688
+UmNZR|r1bq1rk1/2p2pp1/2np1n1p/p2NP3/Pp2P3/1B2PN2/1PP3PP/R2Q1RK1 b - -|c6e5 f3e5 d6e5 d5f6|1639|cnarabcp|Bishops_Opening_Berlin_Defense|game/dEaeYSoj/black#26|1933
+3i5ov|Nnbk1r2/pp1p2p1/3q3p/8/2B1P1n1/3P2P1/PPP1N2P/R2QK2R w KQ -|h1f1 f8f1 e1f1 g4e3 f1e1 e3d1|1613|cmaxaoapcqaa|Bishops_Opening_Boi_Variation|game/ymglnehI#29|7473
+9PS7E|r3k2r/ppp1qp2/1n1pbn1p/2b1p1p1/4P3/1BNP1QBP/PPP2PP1/R3K1NR w KQkq -|g1e2 g5g4 h3g4 e6g4|1610|cnabcp|Bishops_Opening_Berlin_Defense|game/ldFcHP3X#21|19544
+oBo2x|r2qk2r/1pp2pp1/2bp3p/2n1pP2/2P1P1P1/pPB2N2/P1P1Q2P/2KR3R w kq -|f3e5 d8g5 c1b1 d6e5|1688|cnbecsabcp|Bishops_Opening_Vienna_Hybrid|game/w46b6h0k#35|2688
+kCgJx|r2qr2k/5pRp/1bp2n1B/p2n4/P1B5/2Pp2QP/5P1P/RN1K4 b - -|f6e4 g7h7 h8h7 g3g7|1605|axarbibkabaucp|Bishops_Opening_Other_variations|game/eMaUp795/black#36|1141
+B72tv|r2q1rk1/ppp1bppb/3p3p/8/8/1P5Q/PBPN1PPP/R4RK1 b - -|h7c2 h3c3 e7f6 c3c2 f6b2 c2b2|1699|cmcqab|Bishops_Opening_Berlin_Defense|game/A8UPXJCB/black#34|1240
+fZnVC|3rr1k1/pppq1pp1/2np1n1p/8/4Pp1N/1P1PQ3/1PPN2PP/R4RK1 w - -|f1f4 f6d5 e3g3 d5f4|1639|cnabcp|Bishops_Opening_Other_variations|game/xj0frx6k#33|13430
+kjAzW|r4rk1/pp3ppp/2pb1q2/3pn3/3Q1Nb1/1BN5/PPP2PPP/R1B1R1K1 w - -|h2h3 e5f3 g2f3 f6d4|1689|cmamabcp|Bishops_Opening_Ponziani_Gambit|game/Ik12Gj4B#27|18929
+jPTFB|r4rk1/pp2nppp/2p5/4Pq2/3N2b1/2N1P1P1/PP2B2P/R2Q2K1 b - -|g4e2 d4f5 e2d1 f5e7 g8h8 a1d1|1649|cmarcqab|Bishops_Opening_Philidor_Variation|game/NX2p5e6J/black#36|12837
+LVWMw|rnb2rk1/pp3p1p/1q3p2/2bpp3/7B/1B1P4/PPP2PPP/R2QK1NR w KQ -|d1f3 b6b4 c2c3 b4h4|1673|cmapaacp|Bishops_Opening_Vienna_Hybrid|game/3zcso0U3#21|11198
+GG1a9|r2q1r1k/1bp1bpp1/pp1p3p/4pP2/PnB1PnQ1/2NP1N2/1PP3PP/R1B2RK1 w - -|g2g3 h6h5 g4f4 e5f4|1673|cmabcpaw|Bishops_Opening_Vienna_Hybrid|game/TRyya57D#29|2656
+V2AVE|r2qr1k1/p4p1p/1pQ1b1p1/3N4/2B5/P1PP4/3K1PPP/R7 b - -|a8c8 c6e8 d8e8 d5f6 g8f8 f6e8|1643|cmaxapcqabau|Bishops_Opening_Other_variations|game/hC3M8caq/black#38|2901
+3ST2K|r2q1r2/ppp2pk1/3pb2p/2bBp1pQ/3nP2P/3P1NB1/PPP2PP1/2KR3R b - -|e6d5 h4g5 f8h8 g5h6|1656|cnabcp|Bishops_Opening_Vienna_Hybrid|game/e0RjyJHq/black#28|5861
+kiaXV|r2q1rk1/pppb1ppn/3p2QB/2bN4/2B1P3/P1NP4/1PP3PP/R4R1K b - -|f7g6 d5e7 g8h8 e7g6|1635|anarbibkabcp|Bishops_Opening_Vienna_Hybrid|game/iZvDZKZE/black#34|1786
+WuCSN|r2qk2r/ppp2ppp/3p1n2/2bNp1B1/2PnP3/5N1P/PPP2PP1/R2QK2R b KQkq -|d4f3 d1f3 f6d5 g5d8|1661|cnaacp|Bishops_Opening_Boi_Variation|game/3YJNJT6b/black#18|2762
+6Kec5|2kr3r/pppq1pb1/2np2p1/4p2p/2B1P1nP/2NPB3/PPP1Q1P1/2KR2NR w - -|c3b5 g4e3 e2e3 g7h6 e3h6 h8h6|1692|cmcqabas|Bishops_Opening_Vienna_Hybrid|game/0vQUASWC#25|21608
+R7TE1|r1bqk1nr/pppp1p1p/2n3p1/2b1p3/2B1P1Q1/2N5/PPPP1PPP/R1B1K1NR w KQkq -|g1f3 d7d5 g4g3 d5c4|1656|cmaacp|Bishops_Opening_Other_variations|game/4Bxkq1qc#9|1723
+C90W9|rnbq2nr/ppp2kp1/3p3p/4p3/3bP3/2P2N2/PP3PPP/RNBQ1RK1 b - -|d4b6 f3e5 f7e7 e5g6 e7f6 g6h8|1678|cmapcqaa|Bishops_Opening_Boi_Variation|game/qHB5iYNQ/black#14|4390
+3iuvK|3r1rk1/1pp2pp1/2n1bq1B/p1b1p2B/4P3/P1P3QP/1P3PP1/RN2K1NR w KQ -|h6g5 c5f2 g3f2 f6g5 b1d2 g5h5|1620|cmakbcapcqab|Bishops_Opening_Other_variations|game/zuKi1BfE#31|2657
+7uzvk|r1bk1b1r/ppp2Qpp/2np4/3Np3/2B1P3/3P4/PPP2PqP/R3K1NR b KQ -|g2h1 f7c7 d8e8 d5f6 g7f6 c4f7|1659|aycqbiblabau|Bishops_Opening_Other_variations|game/jZY0NJty/black#18|20128
+U36hY|rn5Q/pp2kp2/2pp3p/2b1p3/2B1P1n1/3P3N/PPP1qPPP/R1B2R1K w - -|h8g7 e2f1 h3g1 g4f2|1624|aqarbibkabcpcg|Bishops_Opening_Other_variations|game/P0hLmKy0#29|5603
+KA8cE|r1b2rk1/2q2ppp/p4nn1/3p4/8/3BNNPP/PP3P1K/R2Q1R2 b - -|f6e4 e3d5 c7d7 d3e4|1638|cmalabcp|Bishops_Opening_Boi_Variation|game/HiYHjV7A/black#36|1681
+Hjz1X|r1bq1rk1/1pp2pp1/1p1p3p/3Nn2Q/2B1P3/3P4/PPP2RPP/R5K1 w - -|c4b3 c8g4 d5f6 d8f6 f2f6 g4h5|1685|cmcqabaw|Bishops_Opening_Berlin_Defense|game/Ah7AZlWU#29|1510
+3EdOr|r3r3/1p1q1kp1/p1p2n1p/2bp1P2/P2p1BP1/1B3Q1P/1PPK1P2/R3R3 b - -|f6e4 e1e4 e8e4 f3e4|1609|cnabascp|Bishops_Opening_Lewis_Gambit|game/XoRSXNDs/black#38|12177
+M3L5f|r2q1rk1/ppp1bppp/3p1n2/4n1Bb/2B1PN2/2PP2Q1/PP4PP/RN3RK1 b - -|e5g6 g5f6 e7f6 f4h5|1648|alcnaacpaw|Bishops_Opening_Other_variations|game/5kixglE8/black#22|6830
+dZhwh|r1b2rk1/pp3p1p/2p3n1/7Q/1n1NNq2/8/PPP2PPP/3RR1K1 b - -|c8g4 h5g4 f4g4 e4f6 g8h8 f6g4|1640|cmaxapcqabau|Bishops_Opening_Philidor_Counterattack|game/uCktCdLR/black#38|2145
+Z28y4|r1bqr1k1/bpp2pp1/3p3p/p2B4/4PB2/P1PP1Q1P/1P4P1/R3K2R b KQ -|c7c6 d5f7 g8f7 f4g5 f7g8 g5d8|1626|cmambaarcqabau|Bishops_Opening_Vienna_Hybrid|game/qcwZb1k2/black#30|1680
+lQIFu|r4rk1/pppq1pp1/2np1n1p/2b1p1N1/2B1P1bP/2PP1PQ1/PP4P1/RNB1K2R b KQ -|f6h5 g3g4 d7g4 f3g4|1648|cmabcp|Bishops_Opening_Other_variations|game/yFvaBmNA/black#20|1488
+IkmxB|r4rk1/ppp1qppp/2npN3/8/2BbP1nP/1Q2B3/PP3PP1/RN2K2R b KQ -|f7e6 c4e6 g8h8 e6g4 e7e4 g4f3|1649|cmapcqab|Bishops_Opening_Berlin_Defense|game/5PrawpxQ/black#24|5627
+dfSQp|r2q1rk1/1p1b1pp1/p1p4B/4pN2/1b2P3/1PNP3P/1PP2QP1/5RK1 b - -|g7h6 f2g3 d8g5 f5h6 g8h7 g3g5|1669|cnbearcqabas|Bishops_Opening_Vienna_Hybrid|game/fMIyapaz/black#36|2261
+LrIN4|rn1q4/pp2bkpp/3pbn2/3Pp3/8/2N4P/PPP2PP1/R1BQK2R b KQ -|e6d5 c3d5 d8a5 d5c3|1622|cmbbabcp|Bishops_Opening_Other_variations|game/Blyr3CSm/black#22|2000
+FBPaz|r2qr1k1/ppp2p2/2n1Rn1Q/6N1/3p4/2PB4/P4PPP/5RK1 b - -|e8e6 d3h7 f6h7 h6h7 g8f8 h7f7|1636|arcqbiblab|Bishops_Opening_Urusov_Gambit|game/9FXZUQGw/black#34|1813
+8CkV3|r1bq1knr/pppp1ppp/2n5/2b1p3/2B1P1Q1/2N5/PPPP1PPP/R1B1K1NR w KQ -|d2d3 d7d5 g4g3 d5c4|1698|cmaacp|Bishops_Opening_Boi_Variation|game/keIgc99j#9|16804
+c3WWd|r2qk2r/ppp2ppp/2n1b3/3np3/8/1BNPP2P/PPP3P1/R2QK1NR w KQkq -|e3e4 d8h4 e1f1 d5e3|1604|cnaacp|Bishops_Opening_Vienna_Hybrid|game/jzVnGHyO#19|1777
+1kdyN|2kr3r/ppp5/2n3p1/2P1pp1p/P1B2nb1/2PP3P/3N1PP1/RNB2RK1 w - -|h3g4 f4e2 g1h1 h5g4|1677|ambabearbibkabcp|Bishops_Opening_Boi_Variation|game/fbbzJk2L#31|8422
+JZbxi|r2qk2r/ppp2pp1/8/3B4/4PBb1/2NP3P/PPP2KP1/R6R b kq -|d8h4 g2g3 h4f6 h3g4 h8h1 a1h1|1677|cmbbcqab|Bishops_Opening_Other_variations|game/yaArRNGo/black#26|2178
+OlMEy|r2q1rk1/ppp2pp1/3p1b1p/1P1Np3/3nP1b1/5N2/P1P1BPPP/R2Q1RK1 b - -|c7c6 d5f6 d8f6 f3d4|1681|cmarabcp|Bishops_Opening_Ponziani_Gambit|game/352n7ThV/black#26|13091
+7fW1h|r2qkb1r/ppp2ppp/3p4/4N2n/2B1Ppb1/P1NP4/1PP3PP/R1BQ1RK1 b kq -|g4d1 c4f7 e8e7 c3d5|1624|akbibkaacp|Bishops_Opening_Other_variations|game/Q4X0TEi1/black#18|28139
+05tgR|r2q1rk1/pp1n1pp1/2pb1n1p/3p4/7B/3B1P2/PPPQRP1P/3NR1K1 b - -|d7e5 e2e5 d6e5 e1e5|1669|cmabcp|Bishops_Opening_Urusov_Gambit|game/bLNn40o2/black#36|2080
+yTycT|rnb1kb1r/ppp2ppp/6q1/3Np3/8/3P1Q2/PPP2P1P/R1B1K1NR b KQkq -|c8g4 d5c7 e8d8 f3b7 g4c8 b7a8|1673|cmamapcqaaaw|Bishops_Opening_Berlin_Defense|game/JceYAFsf/black#16|7301
+2mlcn|r1q1r1k1/1pp2pp1/p2p3p/3Ppb2/1P1bN3/P2P4/2PBQPPP/4RRK1 w - -|c2c3 f5g4 e2g4 c8g4|1642|cmabcpaw|Bishops_Opening_Berlin_Defense|game/xRohtrHs#31|1050
+OBUxq|r2q2k1/p1p1b1pp/1pQ5/3pP3/2nP4/2P1Br2/P4PKP/R4R2 b - -|d8f8 c6d5 f3f7 d5c4|1634|cmapabcp|Bishops_Opening_Berlin_Defense|game/DjARLYFo/black#36|1575
+1ca8a|r2q1rk1/1b1p2p1/n1p3P1/1p6/p2P4/8/PP3PP1/RN1QK2R b KQ -|d8f6 h1h8 g8h8 d1h5 h8g8 h5h7|1661|axarcqbiblabau|Bishops_Opening_Philidor_Counterattack|game/dlEkQ2em/black#34|1403
+MKdVp|r2q1rk1/pbp1nppp/1p6/3np3/2B1P2N/P2PP2P/1PP3P1/R2Q1RK1 w - -|c4d5 e7d5 e4d5 d8h4|1663|cmamabcp|Bishops_Opening_Berlin_Defense|game/8apYOHly#25|3502
+C5bz1|r1bq1bkr/ppp3pp/3p4/4n1N1/3QPP2/8/PPPP3P/RNB1K2R b KQ -|d8g5 d4d5 e5f7 f4g5|1606|cnbearaacp|Bishops_Opening_Berlin_Defense|game/uMnoSFih/black#22|1367
+qexoQ|r2q1rk1/bpp2pp1/p2p1n1B/4pN2/P1P1P3/5Q1P/1P2NPP1/n4RK1 b - -|g7h6 f3g3 f6g4 g3g4 d8g5 f5h6 g8h7 g4g5|1688|cnarabascr|Bishops_Opening_Other_variations|game/RX5egdrR/black#34|1615
+MWanA|r1b2rk1/ppB1bppp/8/3q4/P2n4/3P1N1P/1PP3P1/RN1QK2R w KQ -|e1g1 d4f3 d1f3 d5c5 g1h1 c5c7|1689|cnapcqaa|Bishops_Opening_Other_variations|game/2pZ1VVrL#23|9746
+hyOT5|r3r1k1/ppp2ppp/8/3np1q1/2B5/P2PP2P/1PPQN3/R4RK1 w - -|g1h2 d5e3 f1f2 e3g4 h3g4 g5d2|1680|cmamcqab|Bishops_Opening_Vienna_Hybrid|game/fPhJyi2Z#29|2044
+RFijH|3r1rk1/ppp3pp/1b1p4/5p2/4P1n1/1P1P4/1PPQN1PP/5R1K w - -|e2c3 f5e4 f1f8 d8f8|1600|cmabcp|Bishops_Opening_Other_variations|game/YjJSKWSy#33|1671
+tHpjI|rnbq1rk1/ppp2ppp/8/2b1p3/2BN4/4B3/PPP2QPP/RN2K2R w KQ -|d4b3 c5e3 f2e3 d8h4 e3f2 h4c4|1679|cmaoapcqaa|Bishops_Opening_Urusov_Gambit|game/L2lMF5uD#19|25440
+8J8Zz|rn1qk2r/ppp1b3/3pp2p/6p1/4PnQ1/3P1N2/PPP2PPP/RNB2RK1 w kq -|g1h1 h6h5 g4g3 f4e2 g3g5 e7g5|1635|cmcqaa|Bishops_Opening_Other_variations|game/wLIofqcs#21|1082
+dg8IV|rnb1Rrk1/pppp1ppp/5q2/6N1/2B5/8/P4PPP/1N2Q1K1 b - -|d7d5 e8f8 g8f8 g5h7 f8g8 h7f6|1680|axcnapcqab|Bishops_Opening_Warsaw_Gambit|game/Nb7c7DuV/black#26|2502
+QkeHA|r2qkb1r/pp1b1p1p/5p2/1B1p4/8/1Q6/PPP2PPP/R3K1NR w KQkq -|b3d5 d8a5 c2c3 a5b5 d5b5 d7b5|1623|cncqab|Bishops_Opening_Ponziani_Gambit|game/cVhANvx9#25|6563
+iyNua|r3k2r/1pp2pp1/p2p3p/2b1p3/3nP1nq/PBNP2N1/1PP2PQ1/R1B2RK1 w kq -|c1e3 d4f3 g2f3 h4h2|1638|arbibkabaucp|Bishops_Opening_Other_variations|game/ErwYi6xi#29|21099
+6wvf1|r5kr/ppp2Npp/1n2b3/n7/4P3/3P1Q2/PPqNK1PP/R4R2 b - -|a5c4 f7h6 g7h6 f3g3 e6g4 g3g4|1630|arcqbiblabau|Bishops_Opening_Other_variations|game/u5iRkDpL/black#32|6285
+3Y89j|Nn2Qb1r/pp4pp/3p1k2/8/3pP1b1/1B1K4/PP1P1P1P/R1B2q2 w - -|d3c2 g4d1 c2b1 f1d3 b3c2 d3c2|1675|cqbiblab|Bishops_Opening_Other_variations|game/l2mCDXH1#35|10013
+edI7g|r2qk2r/ppp2ppp/3p4/2b4n/2BnPB2/2NP1P2/PPP3QP/R3K2R w KQkq -|f4g5 d8g5 g2g5 d4f3 e1e2 f3g5|1654|axcnbcaoapcqcsabau|Bishops_Opening_Vienna_Hybrid|game/4dq12jYX#21|12325
+AibyH|1rbq1rk1/pp3ppp/3b4/3p4/3P1B2/1QP5/PP4PP/RN3RK1 w - -|b3d5 d6f4 d5d8 f4e3 g1h1 f8d8|1634|cnbecqabau|Bishops_Opening_Other_variations|game/uf7Q31k4#29|12738
+B8n2M|r4rk1/2p2ppp/p1pqb3/3nN3/3b4/3P3P/PPPB1PP1/RN1QR1K1 w - -|d2c3 d5c3 b1c3 d4e5|1623|cmabcp|Bishops_Opening_Berlin_Defense|game/m4EVX0P7#25|11180
+9Tpr0|rnbr2k1/p4pp1/2p4p/1pb1p3/3qP3/3B1P1P/PPPK2P1/RNBQ2NR w - -|b1c3 d4e3|1619|bibjabco|Bishops_Opening_Berlin_Defense|game/LZFWoToB#31|1273
+0AzTR|r2q1rk1/ppp1bpp1/3pbn1p/4p3/4P2B/2PPNN2/PP3PPP/R2Q1RK1 b - -|e6g4 h4f6 g4f3 f6e7 f3d1 e7d8|1600|cncqaa|Bishops_Opening_Other_variations|game/9A0Dj5Pa/black#22|10117
+QIhDR|r1b2rk1/pp3p1p/2pp1qp1/4p3/2BnP3/2PP4/PP3PPP/R2QK1NR b KQ -|f6g5 c3d4 g5g2 d1f3 g2f3 g1f3|1625|cmcqab|Bishops_Opening_Other_variations|game/Je5z6Fiw/black#24|6474
+5EcaB|r1b2rk1/pp2qp2/2p2n1p/2b2Pp1/4P1NB/1PN5/1PP3PP/R2QK2R w KQ g6|f5g6 c8g4 d1g4 f6g4 h4e7 c5e7|1659|cmcqab|Bishops_Opening_Vienna_Hybrid|game/tqhGvfen#29|3252
+UeS6p|r4r2/1ppn1ppk/1p1p3p/1N2p3/2B1P1bq/2P5/PP1Q1PPP/R4RK1 w - -|b5c7 a8c8 f2f3 c8c7|1651|cmabcp|Bishops_Opening_Philidor_Variation|game/NUmhWh8S#27|17246
+k8jeA|rnb1k1nr/pppp1ppp/1b6/3QN3/2B1P3/8/PPP2qPP/RNBK3R b kq -|f2d4 d5d4 b6d4 e5f7 d7d5 c4d5|1676|akcncqaa|Bishops_Opening_Lewis_Gambit|game/FRGCchMs/black#14|14473
+TkvOr|r1b2r1k/pp4pp/5n2/3Pq3/8/1Q6/PP3PPP/RNB2RK1 w - -|b1c3 f6g4 f2f4 e5d4 g1h1 g4f2 f1f2 d4f2|1685|cmarabcr|Bishops_Opening_Boi_Variation|game/piEwlXvf#31|5228
+FcPyw|r1b1k2r/pppp1pp1/2n2q1p/8/2BbP3/2NP3P/PPP3P1/R1BQK2R w KQkq -|d1f3 d4c3 b2c3 f6c3|1626|cmaacp|Bishops_Opening_Other_variations|game/m98ygvOJ#17|31714
+n3cSB|rn1qk2r/pp1b1ppp/3b1n2/1B1pp3/8/2NP1N2/PPP2PPP/R1BQK2R w KQkq -|c1g5 d7b5 c3b5 d8a5|1667|cmaacp|Bishops_Opening_Berlin_Defense|game/TdHi2UIC#15|11182
+2QErf|r1bq1rk1/pp2nppp/8/8/5P2/1BN5/PPP1NbPP/R1B2Q1K b - -|d8b6 c3a4 b6d6 f1f2|1612|cmaacp|Bishops_Opening_Philidor_Counterattack|game/HCHpRqP3/black#30|9779
+dKxmQ|r2q1r1k/1bp3p1/p3Q3/1p2p3/4p3/P1PPP2P/1P4P1/RN3RK1 w - -|e6e5 f8f1 g1f1 d8d3|1668|axcnarabcp|Bishops_Opening_Berlin_Defense|game/ngMNZxi3#35|4028
+USjjr|r1b2rk1/1p1n1ppq/5n1p/p1bB4/P2Q1P2/2N1BN2/1PP3PP/R4R1K w - -|d4d3 h7d3 c2d3 c5e3|1613|alcnabcp|Bishops_Opening_Other_variations|game/gaO93p88#33|3872
+tg0uH|Q3n1k1/2pn2p1/3p3p/p1b1p3/3P4/2P3qP/PPB2r1N/RNB2RK1 w - -|g1h1 f2h2|1643|arbibjabco|Bishops_Opening_Berlin_Defense|game/kotllojf#33|5812
+HWl6C|r4rk1/1pp3p1/2nppq1p/4p3/4P3/bQ1P1N2/3B1PPP/R4RK1 b - -|a3c5 a1a8 f8a8 b3b7 a8a3 b7c6|1610|cmapcqab|Bishops_Opening_Other_variations|game/Nk7ZU4XM/black#30|3387
+C4meI|r4rk1/1p3pp1/p1pp3p/6q1/3nPR2/1P1PN2P/1PP3PN/R2Q2K1 w - -|d1g4 g5f4 g4f4 d4e2 g1f2 e2f4|1614|cmaxapcqabau|Bishops_Opening_Other_variations|game/b8E2dQ2D#35|5004
+0yaV8|r1b1k2r/ppp2ppp/3p4/4p3/2BnPPP1/P2P4/1PPKNqP1/R1BQ2R1 b kq -|d4e2 g1f1 f2g2 d1e2 g2e2 d2e2|1642|cmcqab|Bishops_Opening_Vienna_Hybrid|game/DJuzRCZB/black#22|12765
+tFIME|r1b2rk1/pppp1ppp/8/2q3B1/2Bp4/N4Q2/PPP2PPK/4R3 b - -|c5g5 f3f7 f8f7 e1e8|1698|arbibkabasaucp|Bishops_Opening_Ponziani_Gambit|game/kzvrMeIK/black#28|10954
+frhvA|r2q1rk1/pppnb2p/3pp1p1/4p1Bn/4PP2/2NP1QPN/PPP4P/R3K2R w KQ -|e1c1 e7g5 h3g5 d8g5 f4g5 f8f3|1685|cmcqab|Bishops_Opening_Other_variations|game/gvCHhySo#23|2734
+4vGP3|rnb2rk1/1pp2ppp/pn6/8/3q4/1BN2Q2/PP3PPP/R1B1R1K1 b - -|b8c6 f3f7 f8f7 e1e8|1682|arbibkaaasaucp|Bishops_Opening_Boi_Variation|game/0V7ldMdW/black#26|4637
+pYDio|2kr3r/1ppq2pp/2Npbb2/PB3p2/2P1p3/3P3P/5PP1/R1BQK2R b KQ -|b7c6 b5a6 c8b8 d1b3 b8a7 b3b7|1692|cqbiblabat|Bishops_Opening_Other_variations|game/4xMuFJHp/black#34|27420
+bkaEO|r2q1rk1/pp3p1p/3b1p1B/3pN3/3P4/8/PPP3PP/R2Q2K1 b - -|g8h8 d1g4 f6f5 g4g7|1647|bibkabbfcp|Bishops_Opening_Vienna_Hybrid|game/JOScPWub/black#32|1021
+LyPJf|rn2r2k/ppp2pbn/3p1q2/3Np2P/2P1P1Q1/5N2/PPP2PP1/R3K2R b KQ -|f6e6 g4e6 f7e6 d5c7|1698|cmabcp|Bishops_Opening_Vienna_Hybrid|game/GKsk5nuG/black#34|9694
+enxh4|2r1r1k1/p4ppp/1p1q1n2/8/4p3/1QP2N2/PP2RPPP/R5K1 w - -|a1d1 e4f3 e2e8 c8e8|1634|cnabcp|Bishops_Opening_Berlin_Defense|game/EP4uchMk#37|6855
+ip60n|2b2r1k/1ppp2pp/1p3pnN/6NQ/2q1P3/8/rPP3PP/R4R1K b - -|a2a1 h6f7 f8f7 h5h7|1621|amarbibkabaucp|Bishops_Opening_Lewis_Gambit|game/X3iTuyqT/black#36|3294
+WDJoe|r4rk1/pp2bpp1/2pp1n1p/4pP2/8/1qPPB3/1P2QPPP/RN3RK1 b - -|f6d5 a1a3 b3b5 c3c4|1625|cmabcp|Bishops_Opening_Berlin_Defense|game/vOfqDa6x/black#28|14962
+Vnuj3|r1br2k1/ppp2ppp/1bn5/3NP3/2B4q/5Q2/PPPB2PP/R2K2NR w - -|d5b6 c8g4 d1c1 g4f3|1633|cmaaascp|Bishops_Opening_Ponziani_Gambit|game/Q8VlqEUz#25|22235
+FgbPB|r1bq1rk1/1ppp1ppp/p1n5/6N1/2BP4/2P5/P1P3PP/R2Q1RK1 b - -|d7d5 d1h5 d8g5 h5g5|1604|cmabcp|Bishops_Opening_Vienna_Hybrid|game/ADUQ6VL6/black#24|5328
+5EFjH|r4br1/1pp3p1/p2kpn1p/4p2q/3BP3/2NP2Q1/PPP3PP/R4RK1 w - -|f1f5 e6f5 g3e5 d6d7 e5f5 h5f5|1629|cncqab|Bishops_Opening_Other_variations|game/xfJA4Xuw#31|24024
+0nQdO|r4rk1/ppp2ppp/3p4/4p3/4P3/PBPPbQPq/1P5P/R2K3R w - -|f3e3 h3g2 h1e1 g2b2 e3c1 b2b3|1697|cmapcqab|Bishops_Opening_Other_variations|game/6aTp1Zly#35|1626
+sTqQ0|r2q2k1/pp2brpp/4pn2/2p1p1B1/P2nP3/3P4/1PPQN1PP/R2N1R1K w - -|g5e3 f6e4 d3e4 f7f1|1688|cnamarabcp|Bishops_Opening_Vienna_Hybrid|game/CR1xwMSy#33|16284
+5x0Jb|r5k1/pppq2pp/2n2p2/2b5/4R3/3P4/PPP1Q1PP/5R1K b - -|g8f7 e2h5 f7g8 h5c5|1608|cnapcsabcp|Bishops_Opening_Vienna_Hybrid|game/9gMMTJeI/black#36|1546
+3xlxT|rn1q1rk1/ppp3p1/3bp2p/8/3P1BQ1/8/PPP3PP/RN3RK1 w - -|f4h6 f8f1 g1f1 d8f6 f1e2 f6h6|1667|cmaxapcqab|Bishops_Opening_Other_variations|game/WJWxisrW#25|25814
+4epc8|r1b2rk1/pp4pp/8/2qNpp2/3nQ3/1B4NP/PPPP2PK/R1B4R w - -|e4e5 d4f3 g2f3 c5f2|1655|aybxbibkabaucp|Bishops_Opening_Philidor_Counterattack|game/99aFUby7#33|3319
+jsH5h|2kr3r/ppp2ppp/4qn2/4p3/2N1P1b1/3P1N2/PPP1Q1PP/1K1R3R w - -|c4e5 e6e5 f3e5 g4e2|1614|cmabcp|Bishops_Opening_Other_variations|game/ybbYuI2i#27|2366
+jdMZy|r1b1k2r/ppp1bppp/2npq3/6B1/8/1PP1QN2/P2N1PPP/R3R1K1 b kq -|e7g5 e3g5 e8g8 e1e6|1640|cmamabascp|Bishops_Opening_Ponziani_Gambit|game/IefEgS6U/black#26|4613
+j2SiS|rn5r/ppp1k1pp/3pB3/2bQP3/7q/7P/PPP1Kn1P/RNB2R2 b - -|b8c6 e5d6 c7d6 c1g5 h4g5 d5g5|1609|cmapcqab|Bishops_Opening_Ponziani_Gambit|game/T9VTW1dV/black#22|3174
+oKkfx|r2q1rk1/1pp2pp1/3p1n1p/p1b5/1nb1PP1B/P1Q5/1PPN2PP/2KR2NR w - -|a3b4 a5b4 c3c4 a8a1|1639|cnabataucp|Bishops_Opening_Ponziani_Gambit|game/8D85kakQ#25|3149
+W1Uyh|rnbq1rk1/ppp2p2/3p1p1p/2b1P3/2Bp4/3Q1N2/PPP2PPP/RN3RK1 b - -|b8c6 d3g6 g8h8 g6h6|1678|cnaraaascp|Bishops_Opening_Urusov_Gambit|game/2COlFyHx/black#18|2170
+aPx1K|1k1r3r/p1p1q1pp/1pn2n2/2p3B1/4P3/2N5/PPP1QPPP/R4RK1 w - -|c3d5 d8d5 g5f6 g7f6|1651|cmabcp|Bishops_Opening_Boi_Variation|game/jISWwmXQ#27|18068
+ly65y|r3k2r/ppp2pp1/2n4p/4p3/7q/PP1P4/2P3PP/R1BQR1K1 b kq -|f7f6 e1e4 h4e4 d3e4|1628|cnabcpaw|Bishops_Opening_Berlin_Defense|game/YyAl3yYG/black#34|4370
+BRDb9|rnq2rk1/pb3ppp/3b1n2/4p3/NP1p4/P6P/B1PPNPP1/R1BQ1RK1 w - -|d2d3 c8c6 f2f3 c6a4|1633|cmaacp|Bishops_Opening_Philidor_Counterattack|game/OzLkzpxS#27|3868
+3qh4r|r1b2rk1/pp3pp1/1b3n1p/8/3np3/P1P3qP/BP1B1PPN/R2Q1RK1 w - -|f2g3 d4e2 g1h1 e2g3|1618|baanarbibkaacp|Bishops_Opening_Philidor_Counterattack|game/QduFe9Hb#35|1412
+56iSX|rnb1r1k1/ppq2pbp/5np1/3BN1B1/5P2/2NP4/PPP3PP/R2QK2R w KQ -|e1g1 f6d5 c3d5 c7c5 d3d4 c5d5|1662|cmapcqaa|Bishops_Opening_Berlin_Defense|game/NLTTMQEI#21|1111
+1CNHY|r1bqk2r/pppp1p1p/2n2np1/2b1p1B1/2B1P3/3P1Q2/PPP2PPP/RN2K1NR b KQkq -|c6d4 f3f6 d8f6 g5f6|1607|cmaacp|Bishops_Opening_Other_variations|game/5wD1gBUV/black#12|1012
+vT0V2|r1bqkb1r/pppp1p1p/2n2n2/6p1/2B1Pp2/3P1N2/PPP3PP/RNBQ1RK1 b kq -|g5g4 f3g5 f8c5 g1h1|1683|cmbbaacp|Bishops_Opening_Other_variations|game/FNmxr4rp/black#12|7038
+Zky2w|r1b1k2r/ppp2pp1/2np2qp/2b1p1B1/2B1P2P/3P1N2/PPP2PP1/R2QK2R w KQkq -|h4h5 h6g5 h5g6 h8h1|1667|cnamaacp|Bishops_Opening_Boi_Variation|game/BM9L4YTj#21|11604
+czhsA|r1b1k2r/2p2ppp/1pp5/4P3/6q1/3Q1N2/PPP1K1PP/RN5R w kq -|b1c3 c8a6 e2f2 a6d3|1667|cmabascp|Bishops_Opening_Ponziani_Gambit|game/ViDqFQbk#25|1129
+VMyks|r1b1r1k1/ppp2ppp/5q2/3pN3/3Q4/1B6/PPP2KPP/RN5R w - -|f2g1 e8e5 b1d2 e5e1 a1e1 f6d4|1626|cnamarcqab|Bishops_Opening_Ponziani_Gambit|game/tpiDlFxP#25|3033
+gD9P7|rnb1k1nQ/ppppbp1p/6p1/8/2q5/3P3N/PPP2P1P/RNB2K2 b q -|c4h4 h8g8 e7f8 h3g5 h4g5 c1g5|1601|cnaqcqaa|Bishops_Opening_Other_variations|game/u0GLQ2A5/black#18|3630
+1irMD|r2qk2r/ppp3p1/2np1P1p/2b5/Q7/8/PP3PbP/RNB1R1K1 b - -|e8d7 a4g4|1636|bibjabco|Bishops_Opening_Other_variations|game/Nx6O6cg3/black#30|3093
+4Talz|r2qr1k1/ppp2p1p/3bb1pB/3n4/2B5/2PP2Q1/PP1N1PPP/R4RK1 w - -|g3f3 d8h4 g2g3 h4h6|1697|cmabcp|Bishops_Opening_Berlin_Defense|game/IlJdqUkD#29|16805
+NkWEU|r3k1nr/ppp2p1p/6p1/2bNp3/2B1P1b1/8/PPQP1qPP/R1BK2NR w kq -|c4e2 f2f1|1615|bibjcoaaas|Bishops_Opening_Other_variations|game/93OAMKaF#21|2332
+iWDHy|2kr3r/ppp2ppp/3b1nb1/8/1n5N/2N1B2P/PPP1BPP1/2R1R1K1 b - -|b4c2 h4g6 h7g6 c1c2|1628|cmalbeabcp|Bishops_Opening_Ponziani_Gambit|game/VclnSRtB/black#32|12219
+7HJvF|r1bq1rk1/ppp2pp1/2np1n1p/8/2B1PB2/2PP1N2/P1P3PP/R3QRK1 w - -|e1g3 f6h5 g3h4 d8h4|1680|cmabcp|Bishops_Opening_Vienna_Hybrid|game/SAxOq2R2#21|2464
+Wzgdt|r4r2/1pp1qppk/p2b3p/4p3/4P1Q1/1P2B2P/P1P2PP1/3R1RK1 b - -|d6c5 d1d7 e7d7 g4d7|1673|cmabcp|Bishops_Opening_Other_variations|game/Ueq5FRhm/black#38|2415
+vbeb0|r1bq1rk1/ppn1b1pp/2p1Pp2/3pnB2/3N1P2/7P/PPP3P1/RNBQ1RK1 b - -|e5c4 d1h5 g7g6 f5g6 h7g6 h5g6|1647|cnarcqaa|Bishops_Opening_Ponziani_Gambit|game/RJiJSbzJ/black#26|3853
+ZngW0|r4rk1/pp1q1pp1/2n2b1p/4pN2/3p3N/1P1P3P/1PP2PP1/R2Q1RK1 b - -|f6h4 d1g4 d7f5 g4f5|1628|cmabcp|Bishops_Opening_Berlin_Defense|game/FmrFJSii/black#32|5497
+d1aOx|r1bqr1k1/ppp2pnp/3p1bpB/4n3/4P1P1/1B1PQN1P/PPP2P2/RN2K2R w KQ -|f3g5 f6g5 h6g5 d8g5 e3g5 e5f3 e1e2 f3g5|1618|cmaxapabaucr|Bishops_Opening_Other_variations|game/7Zlf10O2#25|1031
+cFUmO|r5k1/ppp1n1pp/2np4/2b5/3p4/2P3qP/PPB2RP1/RNBQ2K1 w - -|f2f3 d4d3 g1f1 d3c2|1678|ajcmambaabcp|Bishops_Opening_Other_variations|game/gan2XZPK#31|2332
+DoWU7|rnb1k2r/ppppqppp/5n2/8/2BQP3/8/PPP2PPP/RNB2RK1 b kq -|e7e4 d4e4 f6e4 f1e1 e8g8 e1e4|1606|cncqaaas|Bishops_Opening_Boi_Variation|game/gGnHXCGo/black#14|16198
+ycCci|rn3rk1/pp3ppp/1q6/3pb3/8/3P4/PPPN2PP/R1BQ1R1K b - -|e5b2 a1b1 b2c1 b1b6|1677|cmabcp|Bishops_Opening_Berlin_Defense|game/1QMBIJiJ/black#26|1590
+keJ5x|r3kbnr/ppp2ppp/3p2q1/4n1B1/2BQP3/5N2/PPP2PPP/2KR3R w kq -|f3e5 g6g5 c1b1 g5e5|1631|cmaqabcp|Bishops_Opening_Other_variations|game/kCZrYFLu#19|1968
+deVv0|2k4r/1pp3pp/p1n2b2/1N2p3/4PP2/8/PPP1N1PP/2KR4 w - -|f4e5 f6g5 c1b1 a6b5|1634|cnaccp|Bishops_Opening_Ponziani_Gambit|game/0nWlibgl#35|8905
+XLl2Y|r2q1rk1/1pp2ppp/1p1p4/4pP2/2BnP1b1/3P1N2/PPP5/R1BQ1RK1 w - -|c1g5 d4f3 d1f3 d8g5|1614|cmapabcp|Bishops_Opening_Vienna_Hybrid|game/QQJETe3D#27|1896
+ig069|rnbq1rk1/pp3p2/3b1n1p/3p2p1/3Pp3/1BN3BP/PPP2PP1/R2QK1NR w KQ -|c3d5 f6d5 g3d6 d8d6|1687|cmabcp|Bishops_Opening_Berlin_Defense|game/nUt7On2x#23|2402
+wQlWU|r4rk1/1pp1q2p/p1npp1pn/4p3/4P3/N1PP1Q2/PP3PPP/R3K1NR w KQ -|f3e3 h6g4 e3e2 g4f2|1654|cmakabcp|Bishops_Opening_Other_variations|game/xArkJZv7#25|5494
+GVT3i|rn2kbnr/p7/3p1p2/1pqP2N1/2pNP2p/2P1p2P/PP4P1/R2Q1RK1 b kq -|f6g5 f1f8 e8f8 d4e6|1688|axcnabaucp|Bishops_Opening_Other_variations|game/ZaWoWipB/black#36|25226
+kAMTP|rn2kb1r/ppp1qppp/3pbn2/4p3/2B1P2Q/2N5/PPPP1PPP/R1B1K1NR w KQkq -|c3d5 f6d5 h4e7 d5e7 c4e6 f7e6|1655|cncqaa|Bishops_Opening_Other_variations|game/oKq8IzzM#11|2005
+4HwbQ|rn1qk2r/ppp2pp1/3p1n2/2b1p2p/2B1P1b1/2NP2Q1/PPP2PPP/R1B1K1NR w KQkq -|f2f3 h5h4 g3g4 f6g4|1620|cmaacpaw|Bishops_Opening_Boi_Variation|game/nTQpqNbL#13|2613
+ZMkKK|r3k2B/ppp2p1p/8/2p1p3/2BnP3/3P3q/PPP2PbN/R2Q1RK1 w q -|d1g4 d4f3 g4f3 g2f3|1694|cmarabcp|Bishops_Opening_Other_variations|game/5o3UDCeb#27|1382
+Osl2p|r7/ppp1qkp1/2n1bn1p/1Q6/3b4/2N1B3/PP3PPP/3R1RK1 b - -|a7a6 b5b7 a8b8 b7c6 d4e3 f2e3|1673|cmapcqab|Bishops_Opening_Philidor_Variation|game/6oDibwuz/black#34|9132
+GS2C9|2kr1b1r/pppbqp2/2np1n1p/4p3/2B1P1P1/2NP1NQ1/PPP2PP1/R1B2RK1 b - -|d7g4 c3d5 f6d5 g3g4|1601|cmbcaacp|Bishops_Opening_Other_variations|game/WNWRaMyZ/black#22|32216

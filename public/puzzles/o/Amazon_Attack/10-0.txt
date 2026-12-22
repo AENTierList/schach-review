@@ -1,0 +1,9 @@
+vTqpc|rnbqkb1r/pp2pppp/2p2n2/8/3PN3/3Q4/PPP2PPP/R1B1KBNR b KQkq -|c8f5 e4f6 g7f6 d3f5|1000|cnamaacp|Amazon_Attack_Other_variations|game/B9vwlY1I/black#10|1116
+0ffEa|rnbqkb1r/2p1pppp/p4n2/1p6/3PN3/3Q1N2/PPP2PPP/R1B1KB1R b KQkq -|c8f5 e4f6 e7f6 d3f5|1036|cnamaacp|Amazon_Attack_Other_variations|game/TNaTR8yL/black#12|3733
+CDl5R|4k2r/p1p2pp1/1rnbpq1p/1B1b4/Q2P4/2P1P2N/P4PPP/RN2K2R w KQk -|b5c6 d5c6 a4c6 b6c6|1096|cnabcp|Amazon_Attack_Other_variations|game/KsZUIlkD#35|1120
+1SZvU|r4rk1/pppqp1b1/2n3p1/3NPpP1/3P2p1/1Q6/PPP1B1P1/2KR3R b - -|c6a5 d5e7|1022|anarbibjabco|Amazon_Attack_Siberian_Attack|game/EzpYVXWT/black#34|572
+UmPgH|r3k2r/ppq2pp1/4bn1p/n2p4/6P1/P4P2/1PPQ1B1P/2KR1BNR w kq -|d1e1 a5b3 c1d1 b3d2|1039|cnabasatcp|Amazon_Attack_Other_variations|game/wZrVXt7s#31|717
+WTx2A|2k2b1r/1pp1p2p/r3Ppp1/pN2n3/8/4B3/PPP2PPP/R2R2K1 b - -|a6e6 b5a7 c8b8 d1d8|1042|bibkabatcp|Amazon_Attack_Siberian_Attack|game/sQhYTGQB/black#36|397
+ODrWo|r1b1k2r/pp4bp/4ppp1/3p4/3Pn3/2P2Q2/Pq1NPPPP/R3KBNR w KQkq -|a1b1 b2d2|1061|bibjabco|Amazon_Attack_Other_variations|game/XcrgSRNr#25|826
+03GJ1|r2r2k1/pQn1pp1p/6p1/2qP2b1/4P3/P4P2/1P4PP/1K1R1BNR w - -|b7c6 c5c6 d5c6 d8d1|1077|cnabcp|Amazon_Attack_Siberian_Attack|game/0MDEbvLA#35|362
+YmeeC|rn2k2r/ppp1qppp/4p1b1/1B6/3P4/2Q5/PPP3PP/1K1R2NR b kq -|b8c6 b5c6 b7c6 c3c6 e7d7 c6a8|1053|cnapcqab|Amazon_Attack_Siberian_Attack|game/a7FEpj0o/black#24|1272

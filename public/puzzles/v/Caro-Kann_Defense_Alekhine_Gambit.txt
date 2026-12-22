@@ -1,0 +1,200 @@
+Odw7C|rnbqkb1r/pp2pppp/2p2n2/8/4N3/3B1N2/PPP2PPP/R1BQ1RK1 b kq -|c8f5 e4f6 g7f6 d3f5 d8d1 f1d1|1026|cmamcqaa|Caro-Kann_Defense_Alekhine_Gambit|game/n0OuklDu/black#14|1045
+VR9Sa|2kr3r/pp2pp1p/2p3p1/q5P1/3N4/2PB1Q2/b2R1PP1/3K3R b - -|a5c3 d3f5 g6f5 f3c3|1497|cnamabcp|Caro-Kann_Defense_Alekhine_Gambit|game/QAtSIBLH/black#38|30907
+YH47N|r1bq1rk1/pp1nbppp/2p1p3/6B1/3Pn3/3B1N2/PPPQ1PPP/2KR3R w - -|g5e7 e4d2 e7d8 d2f3|1559|cmabcp|Caro-Kann_Defense_Alekhine_Gambit|game/GQVktvDr#19|3279
+evomW|r2qr1k1/pp2bp1p/2p3BB/3bp3/7N/6Q1/PPP2PPP/3R2K1 b - -|e7h4 g6h7 g8h8 g3g7|1617|baanarbibkabcp|Caro-Kann_Defense_Alekhine_Gambit|game/FMSeGP22/black#36|6580
+x4ciz|rnb2rk1/pp3ppp/2pb1p2/3q4/8/P2B1N1P/1PP2PP1/R1BQ1RK1 b - -|c8f5 d3f5 d5f5 d1d6|892|cmamaacpav|Caro-Kann_Defense_Alekhine_Gambit|game/v2SCNz7s/black#20|1514
+XdQBh|rn2r1k1/ppq1bppB/2p2p2/7b/7P/4BN2/PPP1QP2/2K3RR b - -|g8h7 f3g5 h7g8 e2h5|1596|cnamabcp|Caro-Kann_Defense_Alekhine_Gambit|game/74uzrd9D/black#28|2071
+nAfEl|r3kb1r/pQ3ppp/4p3/8/5q2/7P/PPP2PP1/1K1R3R b kq -|a8b8 b7d7|1119|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/UDgzvXk1/black#34|2957
+9iDtM|rn1qQ1k1/pp1b1ppp/2p2p2/8/1b3B2/3B1N2/PPP2PPP/3RR1K1 b - -|d7e8 d3h7 g8h7 d1d8|1096|cnamarabcp|Caro-Kann_Defense_Alekhine_Gambit|game/gZ3QoPRa/black#26|10421
+5M29j|rn2k2r/pp2ppbp/2p3p1/q5B1/4B3/2PQ3P/PP3PP1/3RK2R b Kkq -|e7e6 d3d8 a5d8 d1d8|1231|bibkabcccp|Caro-Kann_Defense_Alekhine_Gambit|game/4sgnfcGP/black#26|5702
+KM19r|r2q1rk1/pp3pp1/2pbpn1p/5b2/3P3B/2P2B2/PP2NPPP/R2Q1RK1 w - -|e2g3 g7g5 g3f5 e6f5 h4g3 f5f4|1876|cmcqaa|Caro-Kann_Defense_Alekhine_Gambit|game/Hwe7Jipq#25|13518
+w1OUe|r3k2r/ppQ1bppp/5q2/2p5/8/2PB1P2/PP3P1P/R3R1K1 b kq -|a8d8 d3b5 e8f8 c7d8 e7d8 e1e8|1560|bccqbiblabccau|Caro-Kann_Defense_Alekhine_Gambit|game/rRG9TtLA/black#34|5017
+OGljp|rn1q1rk1/pp4pp/2pbpp2/8/8/5N2/PPP2PPP/R1BQR1K1 w - -|e1e6 d6h2 g1h2 d8d1|819|cmamarabcp|Caro-Kann_Defense_Alekhine_Gambit|game/ByTJ6JV6#23|1728
+tWrgw|r1b1k2r/pp2q2p/1np1pbB1/4N3/8/6Q1/PPP2PPP/3RR1K1 b kq -|h7g6 g3g6 e8f8 d1d8 e7d8 g6f7|1661|aocqbiblabau|Caro-Kann_Defense_Alekhine_Gambit|game/bNfJKq9R/black#34|6882
+4FRUO|rn1qkb1r/pp3ppp/2p1pn2/6N1/5Bb1/3B1N2/PPP2PPP/R2Q1RK1 b kq -|f8e7 g5f7 g4f3 f7d8 f3d1 d8e6 d1g4 e6c7|2186|cmakaacr|Caro-Kann_Defense_Alekhine_Gambit|game/xTApErWj/black#18|6736
+0QrbO|rn3rk1/pp3p1p/2pb2p1/P7/1PP1Q3/5N1q/1B3P2/R4RK1 b - -|b8d7 e4d4 f7f6 d4d6 h3f3 d6d7|1588|cmcqab|Caro-Kann_Defense_Alekhine_Gambit|game/wVOcejrO/black#38|20389
+ikDLp|r1b1k2r/pp2ppp1/2p1nn1p/B7/3P4/2NB4/q1P2PPP/1R2QRK1 b kq -|a2a3 a5b4 a3b4 b1b4|1531|cnaacpaw|Caro-Kann_Defense_Alekhine_Gambit|game/iiahKDo6/black#30|2631
+MJ83a|r2q1rk1/pp3ppp/2p1pn2/5b2/2PP3P/5B2/PP1QNPP1/R3K2R b KQ -|f6e4 f3e4 f5e4 f2f3 e4f5 g2g4 f5g6 h4h5|1716|cmabcr|Caro-Kann_Defense_Alekhine_Gambit|game/BBvmOOau/black#26|11376
+7x0eJ|3q1rk1/p2b1ppp/1p2pn2/2r5/2P5/1P3BN1/P2Q1PPP/2R1R1K1 b - -|d7c6 d2d8 f8d8 b3b4 c6f3 b4c5|1971|cmcqab|Caro-Kann_Defense_Alekhine_Gambit|game/lZC63EUl/black#34|1347
+P89OK|3r1rk1/pp2bppp/1qp1p3/3nB1PQ/8/3B3P/PPP2P2/R2R2K1 b - -|g7g6 h5h6 f7f6 d3g6 h7g6 h6g6|1959|cnarcqcsab|Caro-Kann_Defense_Alekhine_Gambit|game/ZgAO3QWG/black#36|1384
+s1N8W|r1b2rk1/ppqnbpp1/2p1p2p/2NnN3/PP1P4/2PB3P/2Q2PP1/R1B1R1K1 w - -|c1f4 d5f4 d3h7 g8h8 c5d7 c8d7|1162|cnaqcqab|Caro-Kann_Defense_Alekhine_Gambit|game/0HwQeUxg#31|2192
+UOdBw|rn2k1r1/pp3p1p/2p1pB2/2b5/2q1B1b1/5N2/P4PPP/R2Q2KR b q -|b8d7 d1d7 e8d7 f3e5 d7c8 e5c4|1702|cmaxapcqabau|Caro-Kann_Defense_Alekhine_Gambit|game/pIzUxwrl/black#30|4010
+LdOr4|rnbqkb1r/pp2pppp/2p2n2/6N1/8/3BB3/PPP2PPP/R2QK1NR b KQkq -|h7h6 g5f7 e8f7 d3g6 f7g6 d1d8|1570|akaxcnamcqaaau|Caro-Kann_Defense_Alekhine_Gambit|game/BKuO2E3j/black#14|13218
+8Qb1V|r3k2r/pQ2q1pp/2p2p2/8/8/2Pn4/PP3PPP/R1B3K1 w kq -|b7a8 e8f7 a8a7 e7a7|1599|cnbbaccscp|Caro-Kann_Defense_Alekhine_Gambit|game/tHoGOocv#33|3802
+pfPTL|rn2r1k1/ppq1bp1p/2p2ppB/8/8/1QPB4/PP3PPP/R3R1K1 b - -|b8d7 b3f7 g8f7 d3c4|2203|axarbibkabcbaucp|Caro-Kann_Defense_Alekhine_Gambit|game/Ht48VMzh/black#34|5463
+wM2rc|rn2k2r/pp3ppp/2p1p3/2b3qn/5N2/3B1P2/PPP3PP/R1BQR2K w kq -|f4e6 h5g3 h2g3 g5h5|1141|ayarbibkaaaucp|Caro-Kann_Defense_Alekhine_Gambit|game/IL8gfkHS#27|1338
+AFOHT|r4r2/pp3pkp/1qp2pp1/2b1nb2/7Q/1P6/P1P2PPP/R1B1RBK1 b - -|g7h8 h4f6 h8g8 c1h6 e5f3 g2f3|1887|cnapcqab|Caro-Kann_Defense_Alekhine_Gambit|game/xslioEvB/black#36|1843
+tGkw3|rnbq1rk1/pp3pp1/2pbp2p/8/3PB3/3Q1N2/PPP2PPP/R1B2RK1 w - -|c2c4 f7f5 d3e2 f5e4|1620|cmaacpaw|Caro-Kann_Defense_Alekhine_Gambit|game/NWD5A3d0#19|6047
+XP2sb|r4Nk1/pb3ppp/1p2p3/2b3q1/8/2PB3P/PP3PP1/R2Q1RK1 w - -|g2g3 g5g3|1594|arbibjabcoas|Caro-Kann_Defense_Alekhine_Gambit|game/6DmnfWoQ#33|6074
+s7LMZ|r2qk1nr/pp1bbppp/2p1p3/4N1P1/2PP3P/8/PP1BQP2/2KR3R b kq -|f7f6 e2h5 g7g6 e5g6|1311|cnabcp|Caro-Kann_Defense_Alekhine_Gambit|game/TEOfMI5q/black#32|8586
+CBUnF|r1bqkb1r/pp1n1ppp/2p1p3/8/3PB1Q1/8/PPP2PPP/R1B1K1NR w KQkq -|g1e2 f7f5 g4h5 g7g6 h5h3 f5e4|1897|cmapcqaa|Caro-Kann_Defense_Alekhine_Gambit|game/1dgBHbQ7#15|2329
+OnLDo|rnb1kb1r/pp2p1pp/2p5/4qpN1/2P1B3/8/PP2QPPP/R1B1K2R w KQkq -|e4c6 b8c6 e2e5 c6e5|1189|cnaqaacp|Caro-Kann_Defense_Alekhine_Gambit|game/DgRtaKL0#21|7074
+KOd1Z|2kr3r/pp3pp1/1qp1p2p/3n2b1/3P4/2PB1PB1/PPQ2P1P/1K1R3R b - -|d5f4 h2h4 f4d3 h4g5 b6b2 c2b2 d3b2 b1b2|1769|cmabcr|Caro-Kann_Defense_Alekhine_Gambit|game/R7MlgHtK/black#34|4396
+wMixP|r2q1k1r/pp1nb1pp/2p2pN1/4p2Q/8/3B4/PPP2PPP/R1B3K1 b - -|h7g6 h5h8 f8f7 d3c4|1427|aqbibkabcp|Caro-Kann_Defense_Alekhine_Gambit|game/qQz7cwtn/black#28|8512
+kj9pc|rnbkQb1r/ppq1p1p1/2pN1n1p/4N3/8/3B4/PPP2PPP/R1B1K2R b KQ -|f6e8 d6f7|1402|bibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/dOm5i83a/black#24|1837
+1WUOY|r5k1/pp2br2/n1p1ppN1/7P/5B2/8/PPP2PP1/3R2K1 b - -|a8d8 g6e7 g8f8 d1d8|1168|cnarabcp|Caro-Kann_Defense_Alekhine_Gambit|game/yWhS48gX/black#34|3305
+bcKUn|rn2kb1r/pp3pp1/2p1pq1p/8/3B4/5B2/P1P2PPP/R2Q1RK1 b kq -|e6e5 d4e5 f6e5 f1e1|1571|cmabasaucp|Caro-Kann_Defense_Alekhine_Gambit|game/UZeOdoIo/black#26|1574
+3urtZ|r2qk2r/pp1n1ppp/2pBpb2/8/4R3/3B1Q2/PPP2PPP/4R1K1 b kq -|f6e7 e4e6 f7e6 e1e6|1844|cmabaucp|Caro-Kann_Defense_Alekhine_Gambit|game/XJiLUJht/black#28|2352
+jv51v|r2qr1k1/pp1nbp1p/2p3pB/8/4B3/4R2Q/PPP2PPP/R5K1 b - -|e7g5 h6g5 d8g5 h3d7|1412|cmabcp|Caro-Kann_Defense_Alekhine_Gambit|game/kD13oaBD/black#34|3975
+TzBHO|rnb1kb1r/pp2p2p/1qp2Bp1/8/4B3/8/PPP1QPPP/3RK1NR b Kkq -|e7f6 e4g6|1374|baanbibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/1SzhguBL/black#24|2311
+DJyIG|r3k2r/1pq2pp1/2pbpnp1/p7/3P3P/1QP2BP1/PP1B1P2/R3K2R b KQkq -|d6g3 f2g3 c7g3 e1e2|1626|cmbbabcp|Caro-Kann_Defense_Alekhine_Gambit|game/i3h42Eiu/black#36|7998
+sBY18|r2q1r1k/pp1n2p1/2p1bpRp/7Q/8/3B4/PPP2PPP/R5K1 b - -|d7e5 g6h6 g7h6 h5h6 h8g8 h6h7|1427|arcqbiblabau|Caro-Kann_Defense_Alekhine_Gambit|game/QzKGQ5Oh/black#32|1732
+Q2Zi2|r2qk2r/1b2bppp/4pn2/ppp1N3/3PN1PP/2PB4/PP3P2/R2QK2R w KQkq -|d4c5 b7e4 d3b5 e8f8|1934|cmbbabcp|Caro-Kann_Defense_Alekhine_Gambit|game/efGsREen#25|4634
+OfTij|r2qkb1r/pp1nppp1/2p5/7p/3P4/5B1P/PPP2PP1/R1BQK2R w KQkq -|f3h5 d8a5 c1d2 a5h5 d1h5 h8h5|1381|cmcqab|Caro-Kann_Defense_Alekhine_Gambit|game/vFsD2naF#19|3021
+nNhxJ|3r1rk1/pp3pp1/n1p2ppB/2b5/4NQ2/q4P2/P1P3PP/R4R1K b - -|g6g5 e4f6 g7f6 f4f6 c5d4 f6g5|1369|cmarcqab|Caro-Kann_Defense_Alekhine_Gambit|game/Eqm9iGmF/black#34|1696
+yZFUN|rn2k2r/p3bppp/1pp1p3/8/4BB1q/1Q2R3/PPP4P/2K2R2 b kq -|e8g8 e3h3 h4h3 b3h3|1697|cnabcp|Caro-Kann_Defense_Alekhine_Gambit|game/QgWSObBp/black#34|3691
+Amnuk|1rk2b1r/pN3ppp/BNp2n2/7q/5B2/8/PPP1bPPP/R2R2K1 b - -|a7b6 d1d8|1798|bibjabcoca|Caro-Kann_Defense_Alekhine_Gambit|game/hyMeeU4C/black#32|2307
+OQzej|r1bqkb1r/pp1npppp/2p2n2/8/3PN3/3B4/PPP1QPPP/R1B1K1NR b KQkq -|b7b5 e4d6|1183|bibjcoaaascg|Caro-Kann_Defense_Alekhine_Gambit|game/GvrbIi3v/black#12|2067
+Zfgb4|r1bqk2r/pp2bpp1/2p2p1p/8/7Q/3B1N2/PPP2PPP/R3R1K1 b kq -|e8g8 h4e4 f6f5 e4e7 d8e7 e1e7|1618|cncqab|Caro-Kann_Defense_Alekhine_Gambit|game/01G4hsFG/black#26|1702
+YzHp6|rn3rk1/ppq2ppp/5p2/2p5/4QbbN/1P1B4/PBP2PP1/R3RK2 b - -|f6f5 h4f5 g4f5 e4f5 g7g6 f5f6|1543|cncqab|Caro-Kann_Defense_Alekhine_Gambit|game/bY1ZDSi2/black#32|14409
+QO2Iu|r4rk1/ppq2pp1/2pbp2B/3n4/3P4/2PB1Q1P/PP3PP1/R4RK1 w - -|f3g4 f7f5 g4h5 g7h6|1905|cmabcp|Caro-Kann_Defense_Alekhine_Gambit|game/Ugkw0lj3#31|2031
+dudR0|r3kb1r/pp2pppp/2p5/3n2B1/3q4/3B1Q2/P1P2PPP/3R1RK1 b kq -|h7h6 d3g6 f7g6 d1d4|1837|cnamabcp|Caro-Kann_Defense_Alekhine_Gambit|game/uOBLKCh3/black#28|2252
+dCYfS|r2qk2r/pp2ppbp/2p1bnp1/8/3PB3/2P2N1P/PP3PP1/R1BQR1K1 w kq -|e4g6 h7g6 e1e6 f7e6|1249|cmaqaacp|Caro-Kann_Defense_Alekhine_Gambit|game/kkP2HuO5#23|1781
+zPSNv|r3k2r/p2nbppp/1pp1q3/7b/2B1p3/1P2BN1P/P1PQ1PP1/2KR3R b kq -|e6d6 d2d6 e7d6 d1d6|1272|cnabcp|Caro-Kann_Defense_Alekhine_Gambit|game/eRycNRb0/black#30|11891
+Gwle0|2r2rk1/pb2qpp1/1p2pn1p/2p5/3P2N1/2PQ4/PPB2PPP/R3R1K1 b - -|c5c4 g4f6 g7f6 d3h7|1210|arbibkabcp|Caro-Kann_Defense_Alekhine_Gambit|game/prcoTpFl/black#34|2303
+o4qw6|rn2k2r/pp3ppp/2p1bp2/8/3q4/3B4/PPP2PP1/R1BQR1K1 b kq -|b8d7 e1e6 f7e6 d3g6 h7g6 d1d4|1549|cmamcqabau|Caro-Kann_Defense_Alekhine_Gambit|game/Z2kMyyqa/black#24|5494
+jzgj6|r3kb1r/pp2pppp/2p5/5q2/2P5/1P3P2/P2Q1P1P/R1BR1K2 b kq -|e7e6 d2d7|927|csbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/X3HcqpIM/black#32|1291
+KNrwT|3r1rk1/pp2bppp/2p1bp2/q1n5/8/1P1B1N1P/P1PBQPP1/3RR1K1 b - -|a5a2 d1a1 a2b2 e1b1 b2b1 a1b1|1683|cmaycqabaw|Caro-Kann_Defense_Alekhine_Gambit|game/VtdPgi9P/black#32|15632
+3EAHp|r3kb1r/pp2pppp/2p2n2/3q1b2/2B4Q/5N2/PPPB1PPP/R4RK1 b kq -|d5e4 c4f7 e8f7 f3g5 f7g8 g5e4|1668|cmakaxapcqabau|Caro-Kann_Defense_Alekhine_Gambit|game/2IcxmUaK/black#26|9245
+1kBJD|r3kb1r/pp1n1ppp/2p1pB2/8/4N1b1/5N2/PPP1BPPP/3R1RK1 b kq -|g7f6 d1d7 e8d7 e4f6 d7e7 f6g4|1590|cmaxalapbecqab|Caro-Kann_Defense_Alekhine_Gambit|game/yNJ4bOhH/black#22|9331
+NDgZp|r2qk2r/p4pp1/2pbpn1p/2p5/3P4/P2QBN2/1P3PPP/R4RK1 w kq -|d4c5 d6h2 f3h2 d8d3|1081|cmamarabcp|Caro-Kann_Defense_Alekhine_Gambit|game/nj8xIzEp#29|334
+QNNdy|2kr3r/pp1n2pp/5p2/2BP1q2/Q1P5/5p2/P4PPP/R3R1K1 w - -|a4a7 f5g4 a7a8 d7b8|1914|cnabcp|Caro-Kann_Defense_Alekhine_Gambit|game/K9vicNUy#35|563
+fAgJe|r2qk2r/pp2ppbp/2p2np1/4Nb2/2QP4/2P5/PPB2PPP/R1B1K2R b KQkq -|f5c2 c4f7|609|akbibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/WsnZZYkj/black#24|383
+36o5y|r2qkb1r/pp1npppp/2p2n2/6Bb/4N3/3B1N1P/PPP2PP1/R2QR1K1 b kq -|h7h6 e4d6|1301|bibjcoaaascg|Caro-Kann_Defense_Alekhine_Gambit|game/YaReFUxa/black#20|5706
+jXWBU|2rq1rk1/p4ppp/b3pn2/2p5/2PP2N1/3Q4/P1B2PPP/R4RK1 b - -|d8d4 g4f6 g7f6 d3h7|1287|arbibkabcp|Caro-Kann_Defense_Alekhine_Gambit|game/YP535Yrf/black#34|756
+xXsgA|r2qkb1r/pp1npppp/2p2n2/7b/4NB2/3B1N1P/PPP2PP1/R3QRK1 b kq -|h5f3 e4d6|1299|bibjcoaaascg|Caro-Kann_Defense_Alekhine_Gambit|game/2gNBik4s/black#20|2337
+FrahV|rn1qkb1r/pp2pppp/2p2n2/8/4N1b1/3B1N2/PPPBQPPP/R3K2R b KQkq -|b8d7 e4d6|1356|bibjabcoascg|Caro-Kann_Defense_Alekhine_Gambit|game/nR4fJrUN/black#16|1019
+RFGkr|r3k3/pp3pp1/1qpPp1p1/4Q1B1/3P4/2P5/PP4Pr/2KR3n b q -|h2h5 e5g7 h5g5 g7g8 e8d7 g8f7 d7d6 d1e1|2821|cmbcabaucr|Caro-Kann_Defense_Alekhine_Gambit|game/VaeU5AJM/black#36|1529
+ZZ9Gh|rn1qkb1r/pp2pppp/2p2n2/6B1/4N1b1/3B1N2/PPP1QPPP/R3K2R b KQkq -|b8d7 e4d6|1315|bibjabcoascg|Caro-Kann_Defense_Alekhine_Gambit|game/YOqyg51L/black#16|1161
+VPFBt|r1bq1rk1/pp2b1p1/2p1p2p/7P/3P2p1/3BB3/PPPQ1PP1/R3K2R w KQ -|e3h6 g7h6 d2h6 f8f7|1934|cmabcp|Caro-Kann_Defense_Alekhine_Gambit|game/Pm0aKWtD#31|265
+ZrXzR|rn2rkQ1/pp1q3p/2pbRp1p/8/2B5/8/PPP2PPP/R5K1 b - -|f8g8 e6e8 g8g7 e8g8|1894|baanarbibkabcccp|Caro-Kann_Defense_Alekhine_Gambit|game/M4Mf42rI/black#32|1614
+jMWVg|rnb1k2r/pp3ppp/2p1p3/4P1B1/4B3/8/PqP2PPP/R2Q1RK1 b kq -|b2e5 d1d8|1018|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/xKlzJN24/black#22|375
+nXsB9|rnb1k1r1/pp3p2/2p2p1p/b3p3/4B2B/2P2qP1/PP1Q1P1P/3RR1K1 b q -|f3g4 h4f6 b8d7 e4c6 b7c6 e1e5 g4e6 e5e6|2718|cnamabascr|Caro-Kann_Defense_Alekhine_Gambit|game/EVJcVK4m/black#32|2336
+ldlCK|rn1qr1k1/pp2bp1p/2p3pB/4Rp2/8/3B1Q1P/PPP2PP1/4R1K1 b - -|e7f6 e5e8 d8e8 e1e8|802|apbibkabcacp|Caro-Kann_Defense_Alekhine_Gambit|game/cob0GlrW/black#30|1045
+LR3Oh|r4rk1/ppq2pp1/2p1bp1p/3n4/PPPPNb2/3Q1PN1/2B3PP/R4RK1 b - -|d5b4 e4f6 g7f6 d3h7|722|ayarbibkabaucp|Caro-Kann_Defense_Alekhine_Gambit|game/kRKcLDex/black#36|384
+T4uVw|r2qkb1r/pp1npppp/2p2n2/8/4N1b1/3B1N1P/PPP1QPP1/R1B2RK1 b kq -|g4f3 e4d6|1370|bibjcoaaascg|Caro-Kann_Defense_Alekhine_Gambit|game/RYkFzaOX/black#18|2459
+8oTwl|r1bqk2r/pp1nbppp/2p2p2/8/7N/3B4/PPP2PPP/R1BQR1K1 b kq -|e8g8 d1h5 g7g6 h4g6 h7g6 d3g6 f7g6 h5g6|2242|cmaraaaucr|Caro-Kann_Defense_Alekhine_Gambit|game/akPRUnDe/black#20|988
+d5QEU|rn2kb1r/pp2pppp/2p5/6B1/8/5B1P/PPP2PP1/3RK2R b Kkq -|e7e6 d1d8|579|bibjabcocc|Caro-Kann_Defense_Alekhine_Gambit|game/6w0Hjb0m/black#22|306
+arQOI|1r2kb1r/pp1n1ppp/2p5/4p2q/8/3B1PBP/P1P2P2/1R1QR1K1 b k -|h5h3 g3e5 d7e5 e1e5|1763|cmabcp|Caro-Kann_Defense_Alekhine_Gambit|game/P1U4Kqts/black#32|1555
+OTX2T|r4rk1/pbq1bppp/2p1pn2/3n2B1/3PN3/3Q4/PPB1NPPP/1R3RK1 b - -|d5b4 e4f6 g7f6 d3h7|999|amarbibkabcp|Caro-Kann_Defense_Alekhine_Gambit|game/eUET0iSv/black#30|706
+fBY4s|rnb1k2r/pp3ppp/2pbp3/6N1/8/3B4/1RP2PqP/2BQKR2 b kq -|h7h6 d3e4 g2h2 g5f3 d6b4 b2b4|2468|cmcqaa|Caro-Kann_Defense_Alekhine_Gambit|game/tzRx71Yl/black#30|347
+haKHH|r1bqkb1r/pp1npppp/2p2n2/8/3PN3/3B4/PPP1QPPP/R1B1K1NR b KQkq -|h7h6 e4d6|1365|bibjcoaaascg|Caro-Kann_Defense_Alekhine_Gambit|game/mbl6tDee/black#12|663
+bBLMT|r4r1k/1bqnb1pp/p1p1Q3/1p1n4/1P1P3N/2PB2P1/P2B1PK1/R4R2 b - -|a8e8 h4g6 h7g6 f1h1 e7h4 h1h4|1887|arcqbiblabau|Caro-Kann_Defense_Alekhine_Gambit|game/xudamJth/black#36|545
+sbvrd|r3r1k1/pp2qppp/2p1p3/3n3b/3P4/2PB1N1P/PP2QPP1/R3R1K1 w - -|e2e4 h5g6 e4e2 d5f4 e2e3 f4d3|1827|cmcqab|Caro-Kann_Defense_Alekhine_Gambit|game/013UuzLH#31|965
+Vksbs|r1b2k1r/ppqn1pb1/2B3pp/8/8/5N2/PPP1QPPP/3RR1K1 b - -|d7f6 e2e8 f6e8 e1e8|934|bibkabccaucp|Caro-Kann_Defense_Alekhine_Gambit|game/kW6Pw6zU/black#30|233
+UJBVZ|rn3rk1/pp2bppp/2p1p3/q7/3B4/5PQ1/PPP3PP/3R1RK1 b - -|e7c5 g3g7|598|arbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/o0WzXuNx/black#30|222
+iaTJi|r3k2r/pp1nbppp/4qp2/1Bp5/8/2P5/PP3PPP/R1BQ1RK1 b kq -|a7a6 f1e1 a6b5 e1e6|1686|cmcsabcp|Caro-Kann_Defense_Alekhine_Gambit|game/CrsW9Wgm/black#28|299
+6REE5|rn5r/pp3kp1/1qp1Rp2/2b5/7p/2P2N2/PP3PPP/R1B1Q1K1 w - -|c1g5 c5f2 e1f2 b6f2 g1f2 f7e6|1771|cnapcqab|Caro-Kann_Defense_Alekhine_Gambit|game/yOhXvRAo#31|346
+1rjPi|r1b1kb1r/pp1np1p1/1qp1pnBp/8/3N4/8/PPPB1PPP/R2QK2R b KQkq -|e8d8 d4e6|812|bibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/a3Wsilt0/black#24|221
+kRslE|2kr1b1r/pp2p3/2p2pp1/2Rq3p/3Pb3/1P2QN2/PB3PPP/5RK1 b - -|f8h6 c5d5 h6e3 d5d8|1358|cmcsabatcp|Caro-Kann_Defense_Alekhine_Gambit|game/9q8uOlfW/black#34|2134
+dCPYj|2kr3r/pp1n1ppp/2NBbp2/8/8/2PB4/PP4PP/2K1R3 b - -|b7c6 d3a6|560|btbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/E4do2AdK/black#32|689
+15P30|r1k1nn1r/pp4p1/1qp3Bp/2b5/5BQ1/7P/PPP2PP1/3R2K1 b - -|f8e6 g4e6|666|aqbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/ELawc2xr/black#36|340
+txJNT|rn2kb1r/pp2pppp/2p5/3q4/3P2Q1/4B3/PPP2PPP/R3K1NR b KQkq -|d5c4 g4c8|724|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/3VgHKVW2/black#20|253
+T9UNg|r1b1r1k1/pp2qpp1/2pb1n1p/3n2B1/3P4/P2B2N1/1PQ1NPPP/R3R1K1 w - -|e2f4 e7e1 a1e1 e8e1|715|cmarabcp|Caro-Kann_Defense_Alekhine_Gambit|game/6o4KSqdE#31|640
+wyAsw|r2q1r1k/pp2pNbp/1np3p1/8/2QPpBb1/2P4P/PP3PP1/R4RK1 b - -|h8g8 f7h6 g8h8 c4g8 f8g8 h6f7|1351|baanapcqbiblabaucg|Caro-Kann_Defense_Alekhine_Gambit|game/mdBsmVZB/black#32|3061
+nhy6G|rn3rk1/pp2ppb1/2p4B/3q1p2/3P4/6Pp/PPPQNP1P/3R1RK1 w - -|h6g7 d5g2|800|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/xkcbcfov#29|758
+kZWdL|r1b1k2b/ppqn1P2/2p1p3/6p1/1P2B3/2P2N2/P3QPP1/3RK3 b q -|e8f7 f3g5 f7e7 e2h5|1918|cnabcp|Caro-Kann_Defense_Alekhine_Gambit|game/b8xfSrd0/black#34|467
+l6tA7|r1b1k2r/pp1nppbp/1qp3p1/6B1/4Q3/2PB1N2/PP3PPP/R4RK1 b kq -|d7c5 e4e7|497|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/bKhwwn1f/black#22|445
+AseD4|rn1qkb1r/pp2pppp/2p2n2/6B1/4N3/3B1P2/PPP1QP1P/R3K2R b KQkq -|b8d7 e4d6|1291|bibjabcoascg|Caro-Kann_Defense_Alekhine_Gambit|game/SQLngBwg/black#18|3968
+kmkd5|2krr3/pp1n1ppp/2p5/2b1p2q/Q5b1/5NB1/PPP1BPPP/R3R1K1 b - -|e5e4 a4c6 b7c6 e2a6|1422|btbibkabataucp|Caro-Kann_Defense_Alekhine_Gambit|game/x3ObVTKx/black#32|2316
+Z6Y32|r1bqkb1r/pp1nppp1/2p1Nn1p/8/8/3B1N2/PPP2PPP/R1BQ1RK1 b kq -|f7e6 d3g6|619|bibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/DgelFF2Q/black#18|378
+5d9pN|5rk1/pp1nbp1Q/2p1p1p1/q2rB3/3P4/2PB1R2/PP3PPP/R5K1 b - -|g8h7 f3h3 e7h4 h3h4 h7g8 h4h8|767|cqbiblabcc|Caro-Kann_Defense_Alekhine_Gambit|game/lKMYtghF/black#36|396
+EWyM7|r4rk1/pp1n1pp1/2pb1p2/3q3p/3P2QN/2P1B3/PP3PPP/R4RK1 w - -|g4d7 d6h2 g1h2 d5d7|1038|cnamcsabcp|Caro-Kann_Defense_Alekhine_Gambit|game/cUkAbF3l#27|364
+YIsKY|rn3rk1/pb2qppp/1pp1p3/8/3PQ2P/3B1N2/PPP2PP1/2KR3R b - -|b8d7 e4h7|559|arbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/JXvFHNao/black#24|214
+fddNy|r1bq1rk1/pp2bppp/2p1p3/3n4/3P4/2PQBN2/PPB2PPP/R4RK1 b - -|d5e3 d3h7|1081|arbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/PPI0yADS/black#24|274
+8oWfn|rn1qkb1r/pp2pppp/2p2n2/8/4N1b1/3B1P2/PPP1N1PP/R1BQ1RK1 b kq -|g4f5 e4f6 g7f6 d3f5 d8d1 f1d1|970|cnamcqaa|Caro-Kann_Defense_Alekhine_Gambit|game/ZCBRoxuO/black#16|1529
+pOWiL|r3k2r/ppqnpbb1/2p2pN1/8/3B4/3Q2P1/PPP2P1P/R3R1K1 b kq -|f7g6 d3g6 e8f8 e1e7 f8e7 g6g7|1710|axcnbcapcqab|Caro-Kann_Defense_Alekhine_Gambit|game/JlHovuj9/black#32|410
+mU7IP|rnbqkb1r/pp2pppp/2p2n2/8/4N3/3B1N2/PPP1QPPP/R1B1K2R b KQkq -|b8d7 e4d6|1281|bibjcoaaascg|Caro-Kann_Defense_Alekhine_Gambit|game/cZh6duam/black#14|5352
+ytrdZ|r1b1kb1r/pp2pppp/2p2n2/7q/4B3/3Q1N2/PPPB1PPP/2KR3R b kq -|f6e4 d3d8 e8d8 d2a5 d8e8 d1d8|1916|axbaancqbiblabccau|Caro-Kann_Defense_Alekhine_Gambit|game/3yzJ1rF5/black#22|689
+CdNqW|r1b2r1k/pp3ppB/2p1p3/6P1/1qnP3P/3Q1N2/PPP2P2/2KR3R w - -|b2b3 b4a3 c1b1 a3b2|1058|bibkabatcp|Caro-Kann_Defense_Alekhine_Gambit|game/1GYAcKLG#33|263
+ZHWCO|r1b2r2/pp2b2k/2p1p2p/4Pp1Q/1nP2N2/3q4/PP3PPP/R4RK1 b - -|d3e4 h5g6 h7h8 g6h6|989|cmbcabcp|Caro-Kann_Defense_Alekhine_Gambit|game/pSA10n8Z/black#36|1429
+l6UDU|rn5r/pp3kpp/2p1pn2/5b2/1bqB4/5N2/P1P2PPP/1R1Q2KR b - -|b8a6 f3e5 f7g8 e5c4|1397|cmapabcp|Caro-Kann_Defense_Alekhine_Gambit|game/8iQonHLE/black#28|484
+W91zU|r4k1r/1b5p/p1pqpPp1/1p1n4/7P/3B1R2/PPPQ1PP1/2KR4 b - -|c6c5 d2h6 f8e8 h6g7|2279|cnabcp|Caro-Kann_Defense_Alekhine_Gambit|game/InHxSyI3/black#36|2121
+TE8Xm|rn3r2/pp3pkB/2pb1p2/5bp1/7q/2P1B3/PPQ2PPP/R4RK1 w - -|h7f5 h4h2|717|arbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/u7W1Fdxe#29|279
+X9oKK|r4rk1/ppq2ppp/2p1p1B1/6b1/2PP2QP/8/PP3PK1/R6R b - -|c7f4 g6h7 g8h8 g4g5|2146|cmarabcp|Caro-Kann_Defense_Alekhine_Gambit|game/oDDHQ3YN/black#38|581
+5ClBR|1r2kb1r/p2npppp/1q3n2/8/Q7/2B2N1P/PPP2PP1/2KR3R b k -|e7e6 c3f6 b6b5 a4b5|1737|cmcsabascp|Caro-Kann_Defense_Alekhine_Gambit|game/NeU6M1O0/black#34|542
+zHAEV|rnb2rk1/pp3ppp/2p2p2/8/1b6/3BB3/PqPN1PPP/R2Q1RK1 b - -|f8e8 d2c4 b2a1 d1a1|1947|cnaacp|Caro-Kann_Defense_Alekhine_Gambit|game/QplKiNxn/black#20|311
+Vz2ti|rnbqkb1r/pp2pppp/2p2n2/8/4N3/3B1N2/P1PBQPPP/1R2K2R b Kkq -|b8d7 e4d6|1229|bibjabcoascg|Caro-Kann_Defense_Alekhine_Gambit|game/k6PJlTFA/black#20|541
+6SvtZ|r3k2r/pp2ppbp/1qB2np1/8/3P4/5P2/PPPBQP1P/2KRR3 b kq -|b6c6 e2e7|399|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/ISi8q4JA/black#28|500
+JknD4|r3kbr1/pp2pp1p/1qp2p2/7b/8/1P1B1PBP/P1P2P1K/R2QR3 b q -|e8c8 d3f5 e7e6 e1e6 b6f2 g3f2|2035|cncqab|Caro-Kann_Defense_Alekhine_Gambit|game/cIHgXNUl/black#32|484
+ujx7r|3r1rk1/pp3ppp/2pbp3/5q1b/2PPn3/2B2N1P/PP2BPP1/R2Q1RK1 w - -|f3d2 f5f4 g2g3 e4g3|1912|cnabcp|Caro-Kann_Defense_Alekhine_Gambit|game/UYeRh8XO#33|716
+6aCj2|rn2k2r/pp3ppp/3qpn2/8/8/2PBBP1P/PP3P2/R2Q1RK1 b kq -|e8g8 d3h7 f6h7 d1d6|660|cmamarabcp|Caro-Kann_Defense_Alekhine_Gambit|game/dLdPs5Tr/black#26|237
+lQqVU|rn3rk1/pp2b1p1/1qp1pp1B/8/2P5/1P1B1N2/P1Q2PPP/R5K1 b - -|g7h6 d3h7 g8h8 c2g6 b6c7 g6h6|1423|cmayarcqab|Caro-Kann_Defense_Alekhine_Gambit|game/sSxl0fyx/black#28|213
+U6VUh|r1b1kb1r/pp1np2p/1qp2p2/6pQ/4BN1B/8/PPP2PPP/R4RK1 b kq -|e8d8 f4e6|963|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/Ga8a2J9m/black#24|248
+IRcSx|r2qk2r/pp1nppbp/2p3p1/3b2N1/3PB3/2P2Q1P/PP3PP1/R1B2RK1 b kq -|d5e4 f3f7|583|akbibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/5PgL19B2/black#24|445
+9iMny|r1b1r1k1/pp3ppp/1qp2p2/4b3/2P5/1P1B1Q1P/PB3PP1/3RR1K1 b - -|e5b2 e1e8|775|aqarbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/jeTz78sZ/black#30|342
+CxhKl|r1b2rk1/pp1n1pp1/2pbpn1p/3q4/5P2/2BB2QN/PPP3PP/4RK1R b - -|d7c5 c3f6 d5d3 c2d3|1534|cnabascp|Caro-Kann_Defense_Alekhine_Gambit|game/5bRPIGwc/black#32|615
+Mu3Rn|rn1q1r1k/pp2b3/2p1bpQB/8/8/8/PPP2PPP/R3R1K1 b - -|e6f7 g6g7|964|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/dWnVGjb7/black#30|354
+2X0wD|r1bqk2r/pp3ppp/2pb1p2/8/3PB3/5N2/PPP2PPP/R2QK2R w KQkq -|d1d3 f6f5 e4c6 b7c6|1896|cnabcp|Caro-Kann_Defense_Alekhine_Gambit|game/4RYAznIk#19|1052
+UsqDv|rnb2rk1/ppq2p2/2p1p2Q/3n2N1/3P1b2/2PB1N2/PP3PPP/R4RK1 b - -|f7f6 d3h7 c7h7 h6h7|1588|arbibkabcp|Caro-Kann_Defense_Alekhine_Gambit|game/cyAYxBlD/black#28|414
+5VQAg|rn1qkb1r/pp2pppp/2p2n2/3b4/3PN3/3B1N2/PPP1QPPP/R1B1K2R b KQkq -|g7g6 e4f6|886|bibjcoaaas|Caro-Kann_Defense_Alekhine_Gambit|game/oGrx3uus/black#14|695
+5u0q7|r1b2r1k/pp3ppB/1qp1p2p/2n1R1NQ/5P2/P7/1PP3PP/2KR4 b - -|c5d7 g5f7 f8f7 h5f7|908|cnarabcp|Caro-Kann_Defense_Alekhine_Gambit|game/D7LFfqNb/black#36|220
+aldOp|r3kbr1/ppB1pp1p/n1p5/8/4q1P1/8/PPPQ1PP1/3R1RK1 b q -|e4g4 d2d8 a8d8 d1d8|1036|bibkabccaucp|Caro-Kann_Defense_Alekhine_Gambit|game/n4APOE1G/black#36|925
+w9SDx|rnbq1rk1/pp3pp1/2p1p3/6NQ/1b1P4/8/P1P2PPP/R1B2RK1 b - -|f7f6 h5h7|848|bibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/Gl5i2ZX1/black#24|246
+MV0Cg|rn1q4/ppk1r2p/2p2Q2/5B2/3P4/8/PPPK1PPP/R5NR w - -|f6h6 d8d4 f5d3 d4b4 c2c3 b4b2|2191|cmcqab|Caro-Kann_Defense_Alekhine_Gambit|game/splkXg98#29|529
+U7JDk|rnbq1rk1/pp2bppp/2p2p2/8/7N/3B4/PPP2PPP/R1BQR1K1 b - -|b8d7 d1h5 g7g6 h4g6 f7g6 d3g6 h7g6 h5g6|2405|cmaraaaucr|Caro-Kann_Defense_Alekhine_Gambit|game/N2C4CHzT/black#20|1055
+LNIGS|rn1R1Qqk/pp4pp/2p2p2/8/8/5N2/1PP2PPP/2K4R b - -|g8f8 d8f8|548|bqacbibjco|Caro-Kann_Defense_Alekhine_Gambit|game/0yI3RQSF/black#34|780
+YSqum|r1bqk2r/pp2ppbp/2p3p1/6B1/3PQ2N/8/PPP2PPP/R3K2R b KQkq -|d8d4 e4e7|890|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/aT5a2bsY/black#22|409
+9eihi|rn2k2r/pp2bppp/2p2p2/8/8/3B1P1P/PPP2P2/R1B1R1K1 b kq -|g7g6 c1f4 b8d7 f4d6 d7e5 d6e7|2340|cncqabas|Caro-Kann_Defense_Alekhine_Gambit|game/lrpP8FUs/black#24|547
+HJXzI|r2q1k1r/p2nb1p1/4RnBp/1p3Q2/3Nb3/2P5/PP3PPP/R1B3K1 w - -|e6f6 d7f6 f5e4 f6e4 d4e6 f8g8 e6d8 a8d8|1799|cmabcr|Caro-Kann_Defense_Alekhine_Gambit|game/tB3Cjm4m#33|327
+ExOgx|r1b1k2r/pp4pp/2p2p2/2n1p3/2P5/1PK2N2/P1B2PPP/4R2R b kq -|c8g4 f3e5 f6e5 e1e5|1626|cmabcp|Caro-Kann_Defense_Alekhine_Gambit|game/TNRkvuEN/black#30|1960
+y0A3W|3rkb1r/pR1npppp/2p5/7b/3Nq3/4BP2/2PQ2PP/1R4K1 b k -|e4g6 b7d7 e8d7 d4b5|2453|cmambaabaucp|Caro-Kann_Defense_Alekhine_Gambit|game/YkupfUQx/black#32|796
+VWjC5|rn3rk1/pp3ppp/2p1bp2/2q5/3N4/3B4/PPP2PPP/R2QR1K1 b - -|c5d4 d3h7 g8h7 d1d4|976|cmamarabcp|Caro-Kann_Defense_Alekhine_Gambit|game/ugx0f9f8/black#24|480
+PCS1E|1r3b1r/p3kppp/2B1pq2/8/1B4b1/5N2/P1P2PPP/3Q1RK1 b - -|b8b4 d1d7|671|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/UylGn4cW/black#28|361
+FsBRp|r3k2r/pp3pbp/2bRpnp1/2p1B1N1/P1B5/8/1PP2PPP/R5K1 b kq -|h7h6 g5e6 f7e6 d6e6|2094|cmabcp|Caro-Kann_Defense_Alekhine_Gambit|game/mcW4jBpH/black#34|961
+AJQoD|rn2kb1r/pp3ppp/2p1p1q1/5BB1/8/5N2/PPP2PPP/R2QK2R b KQkq -|g6f5 d1d8|573|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/UhSi5gaI/black#20|232
+goiOR|3r1rk1/2q1bpp1/1pn2p1p/p1p2B2/2P5/P3B2P/1P2QPP1/3RR1K1 b - -|c6d4 e3d4 c5d4 e2e7|1581|cmamabcp|Caro-Kann_Defense_Alekhine_Gambit|game/1wBtgUdM/black#38|352
+XF0ta|rnbq1rk1/pp2bppp/2p1p3/6B1/3Pn3/3B1Q2/PPP1NPPP/R3K2R w KQ -|f3e4 f7f5 g5e7 f5e4 e7d8 e4d3|1943|cmcqab|Caro-Kann_Defense_Alekhine_Gambit|game/AxEKWFdf#17|333
+IMzrg|r3k2r/pp1n1pp1/2p1pnp1/8/2PPN3/5PN1/PP1K2PP/R6R b kq -|e8c8 e4d6 c8b8 d6f7|762|cnabcp|Caro-Kann_Defense_Alekhine_Gambit|game/QycN0tfg/black#32|272
+4Fy3B|r2q1rk1/pp3p2/2p1p1p1/6b1/3P1B2/3Q4/PPP2PP1/2KR3R w - -|d3h3 g5f4 c1b1 g8g7|1551|cnbbaqabcp|Caro-Kann_Defense_Alekhine_Gambit|game/pK2O1dwc#35|648
+d3EZA|rnbqkb1r/pp2pppp/2p2n2/8/2P1N3/3B1N2/PP2QPPP/R1B1K2R b KQkq -|b8d7 e4d6|1289|bibjcoaaascg|Caro-Kann_Defense_Alekhine_Gambit|game/fCPGnCuT/black#16|1757
+7NecO|r1bq2rk/pp1n4/2p2BQ1/8/3pR3/8/PPPb1PPP/R5K1 b - -|d7f6 e4h4 f6h5 h4h5 d2h6 h5h6|1156|aoarcqbiblab|Caro-Kann_Defense_Alekhine_Gambit|game/Zp1r55IY/black#34|209
+Dkq1Q|3r1rk1/pp1n1ppp/1qp1bp2/7Q/1b3B1N/1P1B4/P1P2PPP/3RR1K1 b - -|g7g6 h4g6 f7g6 d3g6 f8f7 g6f7 e6f7 h5g4|2494|cmarabcr|Caro-Kann_Defense_Alekhine_Gambit|game/LqDlCTro/black#30|784
+uBgb6|rnb1kb1r/pp2pp1p/2pq2p1/4N1Q1/4B3/4B3/P1P2PPP/R4RK1 b kq -|f7f6 e4g6 e8d8 e5f7|1283|cnabcp|Caro-Kann_Defense_Alekhine_Gambit|game/VDZ6KH1h/black#24|434
+0pXfr|r3k2r/pp1n1ppp/2p1bp2/8/1Q6/3B1N2/P4PPP/q1B1R1K1 b kq -|a1a2 d3c4 a2c4 b4c4|2016|cmabascp|Caro-Kann_Defense_Alekhine_Gambit|game/ex09iu88/black#26|91
+p8CDo|rnb1kb1r/ppq1pppp/2p2n2/8/4N3/2BB1Q2/P1P2PPP/1R2K1NR b Kkq -|c8g4 e4f6 g7f6 f3g4|1135|cmaacp|Caro-Kann_Defense_Alekhine_Gambit|game/eRD9gKoZ/black#20|58
+c2Bbh|3r1rk1/pp2bppp/2p1pn2/6B1/1P6/2P2B2/P4PPP/3R1RK1 b - -|f6d5 d1d5 d8d5 g5e7|1889|cmalabcp|Caro-Kann_Defense_Alekhine_Gambit|game/JADR95Gs/black#36|132
+Hv1Z1|r1bq1rk1/pp1n3p/2p1p1B1/8/3P4/3Q1N2/PPP2PP1/R3K2R b KQ -|h7g6 d3g6|544|arbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/0MlLbt4W/black#30|165
+K6zJJ|r1b1kb1r/pp2pppp/2p5/q3P3/4B3/8/PPPBQ1PP/R3K2R b KQkq -|a5e5 e4c6 b7c6 e2e5|791|cnamcsabcp|Caro-Kann_Defense_Alekhine_Gambit|game/Pmpn5Wju/black#24|248
+qhza2|rn2kb1r/pp3ppp/2p1pq2/6B1/6b1/5N2/PPP1BPPP/R2QK2R b KQkq -|f6f5 d1d8|689|bibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/YjU4w6fM/black#18|699
+WuzI9|r2q2rk/pp3p1p/2p1p2b/4Np1P/3Pn3/2P3B1/PPQ2PP1/3RK2R b K -|f7f6 e5f7 h8g7 f7d8|789|cmapabcp|Caro-Kann_Defense_Alekhine_Gambit|game/6dRNHplp/black#36|361
+d94SA|3r1rk1/ppq1bppp/2p1p3/6B1/3P2n1/2P4P/PP2QPP1/3R1RK1 w - -|g5e7 c7h2|627|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/HwBZL7B8#35|196
+zNpMM|r1br2k1/pp3pp1/4pn1p/8/2Pq4/3B2B1/PPQ2PPK/3R1R2 b - -|d4c5 d3h7 f6h7 d1d8|928|cnamarabcp|Caro-Kann_Defense_Alekhine_Gambit|game/nzK61wn6/black#36|112
+D9zPm|r4rk1/1p1bqppp/2p1p3/p5N1/3PQ2P/2P5/PP3PP1/2KR3R b - -|h7h6 e4h7|560|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/dCQYrdnv/black#30|74
+8jYF2|r1b1qrk1/p3p1b1/2p2n2/1p2B1Np/3P3P/2PQ4/PP3PP1/R3K2R b KQ -|f6g4 d3h7|847|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/u4rqzsoa/black#34|141
+LDsup|rn3rk1/ppq2ppp/2p2p2/3bbN1Q/8/1P1B4/P1P2PPP/3RR1K1 b - -|g7g6 h5h6 g6f5 d3f5|1959|cmabaucp|Caro-Kann_Defense_Alekhine_Gambit|game/vul6L3EZ/black#32|117
+tNf43|r2qkb1r/pp1n1p1p/2p1p3/4Np1Q/3P1B2/8/PPP2PPP/R3K2R b KQkq -|d7f6 h5f7|810|akbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/Tn1iHG2j/black#22|118
+DXmsk|r3kb1r/pp1n1p1p/2p1ppb1/q7/3N1BP1/3B3P/PPP1QP2/1K1R3R b kq -|e8c8 d4c6 g6d3 e2d2 a5a4 c6d8|2814|cncqcsabau|Caro-Kann_Defense_Alekhine_Gambit|game/VOg6BQxa/black#28|1867
+VPARg|r1bqk2r/pp3pp1/2p1pb1p/8/2PP4/3Q1N2/PPB2PPP/R3K2R b KQkq -|e8g8 d3h7|458|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/M6x931P4/black#24|267
+oGPNa|rnbqk2r/pp3ppp/2p1p3/2b5/4QP2/3B4/PPP1N1PP/R1B2R1K b kq -|e8g8 e4h7|462|arbibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/8kLSSpJH/black#22|820
+ShraR|r2qkb1r/pp3ppp/2p1p1b1/3nN3/3P2P1/3BBQ1P/PPP2P2/R3K2R b KQkq -|g6d3 f3f7|808|akbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/pshAvIKo/black#26|167
+Dea41|rn1r1bk1/pp3ppp/1qp2p2/5N2/5B2/2PR3P/PPQ2PP1/3R2K1 b - -|b8a6 f5h6 g7h6 d3g3|2194|cnabaucp|Caro-Kann_Defense_Alekhine_Gambit|game/QZUrK18s/black#34|422
+Dcbn2|rn2k2r/pp2ppbp/2p2pb1/8/3B2Q1/q2B1N1P/P1P2PP1/R4RK1 b kq -|h8g8 g4c8|810|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/KkXqhkWz/black#28|144
+L63I5|r3k2r/ppb2ppp/2pqpn2/8/3P4/P1P2b1P/1P1BBPP1/R2Q1RK1 w kq -|e2f3 d6h2|496|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/8V8rpxq0#29|187
+xTiFZ|r1b1kb1r/pp3ppp/2p2q2/2n1p3/2PNBB2/6P1/PP3P1P/R2QR1K1 b kq -|e5d4 e4c6 e8d8 e1e8|1259|baanbibkaacccacp|Caro-Kann_Defense_Alekhine_Gambit|game/FWTduIGw/black#26|133
+hAflK|r1b1kb1r/ppBnpppp/2p5/8/4B3/8/PPP1NPPP/3RK2R b Kkq -|d7f6 d1d8|917|bibjabcocc|Caro-Kann_Defense_Alekhine_Gambit|game/TeZVGqMp/black#20|74
+RYT9n|r1bqk2r/pp2b1pp/2p1pp2/6nQ/3PN2N/2PB2P1/PP3PKP/R4R2 b kq -|g7g6 h4g6 h7g6 h5h8|1473|cmabcp|Caro-Kann_Defense_Alekhine_Gambit|game/ZDXKkW6B/black#32|93
+Yncyq|r1bq1rk1/1p2Bppp/p1p1p3/2Pn4/3P4/3Q1N2/PPB2PPP/R4RK1 b - -|d8e7 d3h7|399|arbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/rlwTgHx4/black#30|221
+kZogj|rn4kr/pp3p2/2p1p1RB/q7/1bPP4/3Q1P2/PP3P1P/1K1R4 b - -|f7g6 d3g6|453|arbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/cqHM5Ajj/black#36|489
+7WAES|r1bqkb1r/pp1nppp1/2p1Nn1p/8/8/3BBN2/PPP2PPP/R2QK2R b KQkq -|f7e6 d3g6|759|bibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/8WaqqKuS/black#18|110
+r4Rmf|r1b1kb1r/pp1n1ppp/4p3/q1p3N1/4Q3/1B2B3/P4PPP/2R2RK1 b kq -|d7f6 b3a4 c8d7 a4d7|1743|cmcsabcp|Caro-Kann_Defense_Alekhine_Gambit|game/z3Rv5OUf/black#34|128
+D3aoR|r3k2r/pp2bppp/2p1p3/q2n4/1PQ2B1P/2P2N2/P4PP1/3RR1K1 b kq -|a5b5 c4b5 c6b5 d1d5 e6d5 f4d6 e8d7 d6e7|1784|cmabasaucr|Caro-Kann_Defense_Alekhine_Gambit|game/esbs0g14/black#34|84
+pDB5w|rnb1kb1r/pp2pppp/5n2/2p3N1/6q1/3B1NP1/PPP2P1P/R1BQK2R b KQkq -|h7h6 g5f7 e8f7 f3e5|1995|cmakaxaaaucp|Caro-Kann_Defense_Alekhine_Gambit|game/eKbzn5NO/black#16|73
+jYfRU|rn2k2r/pp2bppp/2p1pq2/6B1/8/3Q1N2/PPP2PPP/2KR3R b kq -|f6g6 d3d8 e7d8 d1d8|1793|bibkabccaucp|Caro-Kann_Defense_Alekhine_Gambit|game/YqljC8Ua/black#22|123
+kzFgD|r4rk1/pp2bpp1/2p1pq1p/3nB3/4Q2P/2PB4/PP3PP1/R4RK1 b - -|f6h4 e4h7|695|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/i5i9Nt0A/black#36|196
+WzJEq|rn3rk1/pp3p1p/1qp1bpp1/2b5/8/2PB1N1P/PPQ2PP1/R1B1R1K1 b - -|c5f2 c2f2 b6f2 g1f2|1377|cmaacp|Caro-Kann_Defense_Alekhine_Gambit|game/BF0h4XVR/black#24|99
+cvPy6|r3rnk1/ppb2ppp/2pq1p2/7P/2BP4/4BQ2/PPP2PP1/R4RK1 w - -|h5h6 d6h2|439|bibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/QADV2PMj#29|840
+icIvV|rn1qk2r/pp3ppp/2pbbp2/5B2/8/5N2/PPP2PPP/R1BQR1K1 b kq -|d8d7 f3d4 d6e5 d1g4 e5d4 g4g7 h8f8 c1h6|2697|cmaybbaaasaucr|Caro-Kann_Defense_Alekhine_Gambit|game/SovscB8H/black#20|2113
+yUTL6|r1b2k1r/pp2n1p1/2p1p2p/3nP2B/2P5/8/PP3PPP/R1BR2K1 b - -|d5b6 d1d8|519|bibjabcoca|Caro-Kann_Defense_Alekhine_Gambit|game/81XY7ic4/black#36|133
+MuxXF|3r1b1r/ppkn1ppp/2p5/P3pB2/8/4BP2/1PP2P1P/3R1RK1 b - -|f8c5 d1d7 d8d7 e3c5|1911|cmabcp|Caro-Kann_Defense_Alekhine_Gambit|game/6b1MnEkK/black#32|86
+pdwK0|r2r2k1/1p3ppp/1np5/p1Q1p3/4q3/2P5/PP3PPP/R1B1R1K1 w - -|e1e4 d8d1 e4e1 d1e1|415|bqbibkabcp|Caro-Kann_Defense_Alekhine_Gambit|game/PYO2Cd91#33|139
+70wIj|rn1r2k1/p4ppp/1p2p3/4b3/3P4/8/PP2RPPP/R1B3K1 w - -|d4e5 d8d1 e2e1 d1e1|462|bqacbibkcp|Caro-Kann_Defense_Alekhine_Gambit|game/dvXzpzcT#33|281
+VaJBE|rn2kb1r/pp3ppB/2p1p3/6B1/8/5b2/PqP1QPPP/3RK2R b Kkq -|f3e2 d1d8|723|bibjabcocc|Caro-Kann_Defense_Alekhine_Gambit|game/LdLsFPKg/black#24|86
+F4udI|r4bkr/pp1n2p1/1qp3p1/3n2N1/3P4/3Q1P2/PPP3PP/R1B2RK1 w - -|d3g6 b6d4 g1h1 d4f6|2429|cmabcp|Caro-Kann_Defense_Alekhine_Gambit|game/3Za8WTJc#31|2068
+qWw8Y|rn3rk1/pp3p1p/2pb1p2/7q/3P2p1/2P2N2/PP1B1P2/R2QRBK1 w - -|f1e2 g8h8 f3e5 f6e5|2632|cmaacp|Caro-Kann_Defense_Alekhine_Gambit|game/M6022WUK#35|523
+jyPkJ|rnbqkb1r/pp3ppp/8/2p5/3NB3/8/PPP1QPPP/R1B1K2R b KQkq -|c5d4 e4c6|1673|baanbxbibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/xkY4j15S/black#18|571
+PsZ0A|rnbqkb1r/pp2pppp/2p2n2/6N1/8/3B1N2/PPP2PPP/R1BQK2R b KQkq -|c8g4 g5f7 g4f3 g2f3 e8f7 d3g6 h7g6 d1d8|2216|akcnaaaucr|Caro-Kann_Defense_Alekhine_Gambit|game/N7oiYPar/black#14|256
+NKNHX|1k1r1b1r/pp1npppp/2p2q2/8/8/4BB2/PPP2PPP/1R1Q1RK1 b - -|d7e5 d1d8|734|aqbibjabcoat|Caro-Kann_Defense_Alekhine_Gambit|game/ejw2QSv0/black#24|163
+CoACD|3r1rk1/p1q2ppp/bpp1pn2/8/2PP2N1/3Q4/PPB2PPP/R3R1K1 b - -|f6g4 d3h7|537|arbibjabco|Caro-Kann_Defense_Alekhine_Gambit|game/8cdWbjB6/black#32|86
+Xk10M|rn1q1rk1/pp2bppp/2p2p2/8/P3Q1b1/3B1N2/1PP2PPP/R1B2RK1 b - -|g4f3 e4h7|546|arbibjcoaa|Caro-Kann_Defense_Alekhine_Gambit|game/V5za7qdH/black#22|1405
+WINwJ|r2r4/pR1nkpQp/2p1p3/8/7q/3B1P2/P1P2P2/3R2K1 b - -|d8g8 b7d7 e7d7 d3h7 d7c7 h7g8|1515|cnambacqabas|Caro-Kann_Defense_Alekhine_Gambit|game/J4hx7gbS/black#36|180

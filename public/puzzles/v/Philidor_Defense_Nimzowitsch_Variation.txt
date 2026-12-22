@@ -1,0 +1,200 @@
+q7FA8|rnbq1r1k/ppp1b1pN/8/3n4/2B5/8/PPP2PPP/R1BQ1RK1 b - -|h8h7 d1h5 h7g8 c4d5 d8d5 h5d5|1391|cmcqaa|Philidor_Defense_Nimzowitsch_Variation|game/TAwrtDi8/black#24|2902
+EWfql|r3k2r/pppn1pp1/3p1n1p/4q2b/2B1P2B/5P2/PPP3PP/RN1Q1RK1 w kq -|b1c3 e5c5 h4f2 c5c4|1349|cmapabcp|Philidor_Defense_Nimzowitsch_Variation|game/1gMXkfYT#23|24772
+41fgW|r1rk4/p4ppp/1ppBb3/2n5/3NP3/3B1N2/PPP2KPP/R7 w - -|d3e2 c5e4 f2g1 e4d6 d4e6 f7e6|1218|cmapcqab|Philidor_Defense_Nimzowitsch_Variation|game/tOEuLHtO#35|5835
+OCaJs|r1bq1rk1/ppp1bpp1/2nn3p/8/5B2/2NB1N2/PPP2PPP/R2QR1K1 b - -|c8f5 f4d6 e7d6 d3f5|1658|alcnaacp|Philidor_Defense_Nimzowitsch_Variation|game/RvQ3NzM3/black#20|5140
+RIqLk|r4rk1/ppp2ppp/n1qn1b2/8/P7/1PP2N2/1BQ2PPP/RN2R1K1 w - -|c3c4 a6b4 c2d2 f6b2 d2b2 b4d3 b2c2 d3e1|1655|cnapabcr|Philidor_Defense_Nimzowitsch_Variation|game/HWm1nKai#29|2380
+S0Jvm|r4rk1/pp3ppp/2np4/2pN1q2/2B1n2b/3Q3P/PPP2PP1/R1B1R1K1 w - -|d3e4 f5f2 g1h1 f2e1 e4e1 h4e1|1405|cmarcqab|Philidor_Defense_Nimzowitsch_Variation|game/3ytAbLVV#29|6552
+4uFi9|r4r1k/ppp3p1/2nb2qp/5bB1/2Q5/2P2N2/PP1N1PPP/R3R1K1 w - -|g5f4 f5d3 f3h4 g6h7 f4d6 d3c4|2403|cmcqabbf|Philidor_Defense_Nimzowitsch_Variation|game/zBPyXO6t#31|3590
+fA2qQ|2qr1rk1/ppp1bppp/2nn4/8/3N1B2/P1NQ3P/1PP2PP1/3RR1K1 b - -|d6f5 d3f5 d8d4 f5c8 f8c8 d1d4|1908|cnbecqab|Philidor_Defense_Nimzowitsch_Variation|game/OR45fPuL/black#30|2394
+wVky3|rnb1kbr1/p1pn1Npp/8/1p2p1BQ/1qB1P3/8/PPPN1PPP/R3K2R b KQq -|b5c4 f7d6|1335|baanbibjabco|Philidor_Defense_Nimzowitsch_Variation|game/dTUEhIQd/black#24|1969
+0iavw|r1b1r1k1/ppp1qpp1/2nb3p/8/7P/2NBRN2/PPPQ1PP1/2K4R b - -|d6f4 c3d5 e7f8 d5f4|2094|cnapabcp|Philidor_Defense_Nimzowitsch_Variation|game/ERHeMxcN/black#28|3978
+2NPGu|2kr1b1r/ppp1qppp/2bp1n2/8/2P1P3/3B4/PP1N1PPP/R1BQ1RK1 b - -|f6e4 d1g4 c6d7 g4e4|2173|cnbcaacp|Philidor_Defense_Nimzowitsch_Variation|game/284AmLSj/black#20|6981
+bTX2u|rn3rk1/pp2qp2/2p2n1p/4b3/4N2p/3B1Q1P/PPP2PP1/3RR1K1 b - -|f8e8 e4f6 e7f6 f3f6 e5f6 e1e8|1224|cnapcqab|Philidor_Defense_Nimzowitsch_Variation|game/rbhnLA7M/black#32|7828
+NwJLt|2k4r/1pp2ppp/p7/2n2b2/8/P1N5/1PPrRPPP/2R2BK1 b - -|h8d8 e2e5 f5c2 e5c5|1901|cmapabcp|Philidor_Defense_Nimzowitsch_Variation|game/yEyGMGlH/black#36|4198
+E9XMv|rnbq1b1r/pp2kBpp/2p5/4P1n1/8/5N2/PPP2PPP/RN1QK2R w KQ -|f3g5 d8d1 e1d1 h7h6 g5e4 e7f7|1879|cmcqaa|Philidor_Defense_Nimzowitsch_Variation|game/HL6aR84l#17|1628
+ABmYK|r4rk1/p1p2ppp/1p1n4/6q1/8/2NQ1P2/PPP2P1P/R4R1K b - -|d6f5 f1g1 g5h5 c3d5 g8h8 d5f4 h5h4 d3f5|2454|cmabcr|Philidor_Defense_Nimzowitsch_Variation|game/xMhSFG4f/black#32|4869
+KW1Pu|1r2r3/1pp2pk1/p1npq1pp/4n3/1PP1P3/P3QP2/2BN2PP/1R3RK1 b - -|e5c4 e3c3 c6e5 c2b3 d6d5 b3c4 d5c4 f3f4|2466|cmabcr|Philidor_Defense_Nimzowitsch_Variation|game/gGcnIvD6/black#38|2687
+sXNaE|r1bqr1k1/ppp2pp1/2n4p/8/2B5/2Q1bN2/PPPN2PP/1K1R1R2 b - -|c8e6 c3e3 e6c4 d2c4 e8e3 d1d8 a8d8 c4e3|2277|cnaqbeabcr|Philidor_Defense_Nimzowitsch_Variation|game/hajeOEQU/black#32|4566
+JmzHZ|r4k1r/pppBbppp/3p4/3Ppn2/4n2q/2PQ3P/PP3PP1/RNB2RK1 b - -|e4c5 d3f5 g7g6 f5g4 c5d7 g4d7|1788|cmaqcqab|Philidor_Defense_Nimzowitsch_Variation|game/zBTwaUe5/black#26|1117
+TlMEs|rn3rk1/ppp1bppp/4bn2/4N1B1/2B5/5P2/PPP3PP/RN3RK1 w - -|g5f6 e7f6 c4e6 f6e5|2028|cnaacp|Philidor_Defense_Nimzowitsch_Variation|game/Zsm7Ckmw#23|2167
+M5oXx|1n6/pp2bkpp/5B2/4p3/4b3/8/PPr2PPP/RN2R1K1 w - -|e1e4 c2c1 e4e1 c1e1|839|bqbibkabcp|Philidor_Defense_Nimzowitsch_Variation|game/syVuuisM#35|1388
+DJ4Yn|r2qr1k1/pppbbp1p/2n2npB/1B6/8/5NQ1/PPP2PPP/RN3RK1 w - -|b1c3 f6h5 b5c6 h5g3|1864|cnabcpaw|Philidor_Defense_Nimzowitsch_Variation|game/IIwSIO42#23|3184
+i8JCi|r3kb1r/pppnqppp/4bn2/4N3/2Bp4/8/PPP2PPP/RNBQR1K1 w kq -|d1d4 e6c4 d4c4 d7e5|1762|cmaacp|Philidor_Defense_Nimzowitsch_Variation|game/dMXSRMNu#17|1811
+K3Zic|r2q1rk1/2pnbppp/p2p4/1p2P3/3Q1B2/2N2P1P/PPP2P2/3RR1K1 b - -|d6e5 d4d7 d8d7 d1d7|1930|cmabcp|Philidor_Defense_Nimzowitsch_Variation|game/ZjrXMMHX/black#30|1041
+Xvlrr|3r1rk1/p4pbp/3p1np1/1pp5/3nP3/qPBQ2N1/PNP2PPP/3R1RK1 b - -|a3a2 d1a1 a2a1 f1a1|1432|cnabcpaw|Philidor_Defense_Nimzowitsch_Variation|game/6hSEa8ti/black#38|14144
+M85je|r2q2k1/ppp2ppp/3b4/3Q2N1/8/P7/1P2rPPP/R4RK1 w - -|g5f7 d6h2 g1h2 d8d5|1052|cnamarabcp|Philidor_Defense_Nimzowitsch_Variation|game/IeDriqt6#33|1003
+6iSZA|r2q3r/BQpk1ppp/2n5/p2pP3/2P1n3/P4N2/P4PPP/R3K2R b KQ -|c6a7 b7d5 d7e7 d5e4|1307|cnapabcp|Philidor_Defense_Nimzowitsch_Variation|game/LZQCVtqA/black#32|32380
+JHT8B|rn3rk1/ppp3pp/5p2/3qN3/4n3/2B5/PPP1QPPP/R4RK1 w - -|f1d1 e4c3 b2c3 d5e5 e2c4 g8h8|1488|cnbbcqab|Philidor_Defense_Nimzowitsch_Variation|game/Ly95eDC7#27|1527
+g1LeK|rn4k1/ppp1qppp/8/8/6Q1/2rB1N2/P1P3PP/R3K2R w KQ -|g4e4 e7e4 d3e4 c3e3 e1f2 e3e4|1283|cmaoapcqab|Philidor_Defense_Nimzowitsch_Variation|game/MmLpqfG1#29|27341
+FJnPm|r1b1r1k1/ppp2ppp/2n5/2b5/5Bq1/2PB1NP1/PP5P/RN1Q1K1R w - -|h2h3 g4h3 h1h3 c8h3|1675|bibkaaaucp|Philidor_Defense_Nimzowitsch_Variation|game/cRpjNVfK#25|1940
+owIX2|r2q1rk1/pp2bpp1/3pb2p/2p3n1/3BP3/1BN3Q1/PPP2PPP/3R1RK1 w - -|b3e6 c5d4 e6d5 d4c3|1716|cmabcp|Philidor_Defense_Nimzowitsch_Variation|game/gMdO4ak2#27|3747
+Vr4zZ|4rrk1/pp1nbppp/2p5/8/P4B2/2PP1N2/5PPP/R3R1K1 b - -|d7c5 e1e7 e8e7 f4d6 e7e6 d6c5|1793|cmapcqabau|Philidor_Defense_Nimzowitsch_Variation|game/U3rxHIRu/black#32|3590
+qiMMT|2kr1b1r/ppp1q1p1/2n1p2p/3B4/8/8/PPP2PPP/R1BQR1K1 w - -|d5e6 e7e6 d1d8 c6d8 e1e6 d8e6|1592|cmcqab|Philidor_Defense_Nimzowitsch_Variation|game/WFupWjT0#29|20712
+kvX8c|r1bqk2r/pp2bppp/2np4/1B6/3Q2n1/5N2/PPP2PPP/RNB1K2R w KQkq -|d4g7 e7f6 g7h8 f6h8|1694|cmaacpaw|Philidor_Defense_Nimzowitsch_Variation|game/Mrtoq9HK#17|38184
+7re3v|rn1q1rk1/ppp2pp1/2bb3p/8/4N3/2N5/PPP2PPP/R1BQ1RK1 b - -|d6h2 g1h2 d8h4 h2g1 c6e4 d1d4|2189|cmaqcqaa|Philidor_Defense_Nimzowitsch_Variation|game/iSQaLnQQ/black#22|2294
+X3fzy|rnb1k2r/pp3p1p/2p5/3pPqp1/Q3nB2/5NP1/PPP1Bb1P/RN3K1R w kq -|f3g5 f5h3 g5h3 c8h3|2039|bibkabaucp|Philidor_Defense_Nimzowitsch_Variation|game/K6Pg8CuV#27|7266
+xQfAA|r4rk1/p1p2ppp/2p2q2/2bb4/2P2PQ1/3B3P/PP4P1/R1B2R1K b - -|d5e6 g4h5 h7h6 h5c5|2088|cnabcp|Philidor_Defense_Nimzowitsch_Variation|game/0CAm4ZBg/black#34|3221
+yOlYt|r1bqr1k1/pp2P1p1/2p5/2np2p1/6P1/6BP/PPP1Q3/2KR1BR1 b - -|d8e7 e2e7 e8e7 g3d6 e7f7 d6c5|1236|cnapcqab|Philidor_Defense_Nimzowitsch_Variation|game/SVImO6RH/black#36|1582
+j2qEK|r1b2rk1/pp3ppp/2p2n2/4R3/3N4/1BB2QPq/PPP2P1P/6K1 b - -|f6g4 f3f7 f8f7 e5e8|1680|arbibkabasaucp|Philidor_Defense_Nimzowitsch_Variation|game/gIfIouA0/black#36|1328
+tyuga|r2q1rk1/ppp2ppp/3p4/5Nb1/3QP1n1/2P5/P2N2PP/2R2RK1 b - -|g5e3 f5e3 g4e3 d4e3|1268|cmabcp|Philidor_Defense_Nimzowitsch_Variation|game/UU2dWziK/black#30|3672
+NK1UT|2kr3r/1pp2p2/pbn2P1p/5b2/1P2N3/2PB1N2/P4PPP/R2R2K1 w - -|a2a4 d8d3 d1d3 f5e4|1698|cmalabcp|Philidor_Defense_Nimzowitsch_Variation|game/q2fWN1Nn#37|1809
+Dr7v0|3r2k1/ppp2p1p/8/5N2/1n1B4/1q3N2/2b1QPPP/2KR1B1R w - -|f5e3 b4a2 c1d2 b3c3|2238|bibkabasatcp|Philidor_Defense_Nimzowitsch_Variation|game/YnLR4noG#33|10675
+5W6DY|r4rk1/1p1qb1pp/p1n5/2p5/Q1Pp1B2/5NP1/PP3P1P/3R1RK1 w - -|f3e5 c6e5 a4d7 e5d7|1348|cnabcp|Philidor_Defense_Nimzowitsch_Variation|game/yFUvKKqd#33|1301
+Wp0hc|1k1r1b1r/pp1q1Npp/3p2b1/3Np3/8/2Q1B3/PPn2PPP/R3R1K1 b - -|d7f7 e3a7 b8a7 c3a5 a7b8 a5d8|1376|cmaxapcqabau|Philidor_Defense_Nimzowitsch_Variation|game/NeC4mYAz/black#32|25616
+accYj|r2q1rk1/ppp1b1pp/2np1n2/4p1B1/4P3/1N3N2/PPP2PPP/R2Q1RK1 b - -|f6e4 d1d5 f8f7 g5e7 d8e7 d5e4|2231|cmapcqaaas|Philidor_Defense_Nimzowitsch_Variation|game/SIShPg9a/black#22|1910
+3PvZo|rnbqr3/ppp2kpp/3b1n2/8/2NQ1P2/8/PPP3PP/RNB2RK1 b - -|g7g5 c4d6 d8d6 d4d6 c7d6 f4g5|2340|cmcqaa|Philidor_Defense_Nimzowitsch_Variation|game/8TMS174R/black#22|2330
+y4KSj|1k1r4/pppr1ppp/1q6/b2NB3/3nP3/P7/1PPQ1PPP/1K1R3R b - -|a5d2 d5b6 a7b6 d1d2|1785|cmbeabascp|Philidor_Defense_Nimzowitsch_Variation|game/l55KBKVl/black#36|1031
+INfLT|rnbq2kr/ppp3pp/5b2/4N1B1/8/2P2Q2/P1P2PPP/R3K2R b KQ -|b8d7 f3d5 g8f8 d5f7|1374|arbibkabcp|Philidor_Defense_Nimzowitsch_Variation|game/YbmftgsS/black#22|29107
+Pf6Tw|rn3rk1/ppp2ppp/3b1q2/7b/8/2PB1N1P/P1P2PP1/R1BQ1RK1 w - -|d3h7 g8h7 f3g5 f6g5 c1g5 h5d1|2036|cmaqcqcsaa|Philidor_Defense_Nimzowitsch_Variation|game/xqsiF2qc#23|4958
+MWArY|r3r1k1/1pp1bppp/p1bp4/3n2B1/3QP1q1/5N2/PPP2PPP/R3RK2 w - -|e4d5 c6b5 f1g1 g4d4 f3d4 e7g5|1963|cmcqab|Philidor_Defense_Nimzowitsch_Variation|game/4k0WEzRZ#29|2527
+4yPrc|r2q1rk1/3nbppp/p7/1ppP4/3n4/1BNQ3P/PPP2PP1/R1BR2K1 w - -|c3e2 d4e2 d3e2 c5c4 b3c4 b5c4|1714|cmcqaaaw|Philidor_Defense_Nimzowitsch_Variation|game/gRcMqumv#31|2352
+AZ6FM|rnbq2k1/ppp2r1p/6pB/1N1Q1p2/3N4/7P/PPP2PPK/R3R3 b - -|d8d5 e1e8 f7f8 e8f8|790|apbibkabcccp|Philidor_Defense_Nimzowitsch_Variation|game/thJHmF5o/black#34|2030
+vQDNb|rn1qkb1r/pppb1ppp/5n2/4N3/2BQ4/8/PPP2PPP/RNB1K2R b KQkq -|b8c6 c4f7 e8e7 d4c5|1513|akbibkaacp|Philidor_Defense_Nimzowitsch_Variation|game/8jZ0Du1F/black#14|3352
+WNmsN|rnbr2k1/1p3ppp/p2N1b2/q1p5/4P3/2N5/PPP1BPPP/R2Q1RK1 w - -|f2f4 f6d4 g1h1 d8d6|1397|cmbdaacp|Philidor_Defense_Nimzowitsch_Variation|game/2wzVRjoV#23|2800
+3v78J|Qn1qkb1r/p4pp1/b1p4p/3pP3/4n3/PP3N2/2P2PPP/RNB1K2R w KQk -|a8a7 f8c5 a7c5 e4c5|1901|cnaacp|Philidor_Defense_Nimzowitsch_Variation|game/TotyHUZz#21|5409
+VbAnl|rn1q1rk1/pp3ppp/2pb4/8/2B1n1b1/5N2/PPP2PPP/RNBQR1K1 w - -|e1e4 d6h2 g1h2 d8d1|1308|cmamaraacp|Philidor_Defense_Nimzowitsch_Variation|game/bAZkC8oX#17|3605
+o2C4W|r6r/p1p2kpp/1nQbq3/8/4P3/5P2/PPP2P2/RNB2RK1 w - -|f1e1 d6h2 g1h2 e6c6|1433|cnamabcp|Philidor_Defense_Nimzowitsch_Variation|game/fqgseMhv#29|34591
+ox2Jc|3rr1k1/ppp2ppp/2n5/2b4b/8/2N2N1P/PPP1BPP1/3R1RK1 b - -|c6e5 d1d8 e8d8 f3e5 h5e2 c3e2|1586|cncqab|Philidor_Defense_Nimzowitsch_Variation|game/lkYsNpq6/black#28|19492
+r1g9B|4r1k1/pppr1ppp/8/8/3n1B2/N1K2P1P/PPP2P2/R6R w - -|a1d1 d4e2 c3b3 d7d1 h1d1 e2f4|1499|cmamapcqab|Philidor_Defense_Nimzowitsch_Variation|game/mZ2DkX3g#35|11317
+RIcEl|r4rk1/ppp2p2/3n1q2/3Nn2Q/6P1/7R/PPb2P1P/R5K1 b - -|f6g7 d5e7|1484|bibjabco|Philidor_Defense_Nimzowitsch_Variation|game/ygb1W7um/black#36|1051
+Zvmnz|rn2kb1r/pp3ppp/2p5/3qPbB1/8/1N3P2/PP2Q1PP/R3KB1R b KQkq -|f5e6 a1d1 f8b4 e1f2|1551|cmbbaacp|Philidor_Defense_Nimzowitsch_Variation|game/F17zZnwO/black#26|1870
+lFs5f|r4rk1/pp2bppp/1q1pbn2/8/4PB2/P1N2P1P/1PP2P2/R2QRBK1 b - -|b6b2 c3a4 b2a1 d1a1|1757|cmabcpaw|Philidor_Defense_Nimzowitsch_Variation|game/6yVjZz2M/black#28|3078
+fShKb|r3kb1r/ppp2pp1/3p2q1/3Pp2p/4P3/6Pn/PPPNbPKP/R2Q1RN1 w kq -|d1e2 h3f4 g2h1 f4e2|1044|cnabascp|Philidor_Defense_Nimzowitsch_Variation|game/1reeYv17#27|1009
+b8eR9|r1bq1r1k/pp4pp/2p5/5p2/3N4/2N1Q3/PPP2PPb/R4R1K b - -|d8h4 d4f3 h2f4 f3h4 f4e3 f2e3|1789|cmcqab|Philidor_Defense_Nimzowitsch_Variation|game/gmo4QAmc/black#36|10189
+FahIc|rn1q1rk1/ppp2ppp/8/3PQ3/2B5/7b/PPP2P2/RN2R1K1 b - -|b8d7 e5h5 d7b6 c4d3 g7g6 h5h3|1755|cmcqab|Philidor_Defense_Nimzowitsch_Variation|game/C7vc3gzw/black#30|9179
+TzMW1|rn3k2/pp1q2b1/2p3B1/4P1N1/5npr/1QP5/PP1N1PP1/R4RK1 w - -|e5e6 f4e2|1224|bibjabco|Philidor_Defense_Nimzowitsch_Variation|game/p6Navdcq#35|1319
+YtDjk|r2q1rk1/ppp2ppp/2nb4/5b2/4N3/3Q1N2/PPP2PPP/R1B2RK1 w - -|d3d5 d6h2 f3h2 d8d5|1195|cnamaraacp|Philidor_Defense_Nimzowitsch_Variation|game/RMfqNlh2#21|4979
+K1vPF|r1bq1b1r/ppp1k1pp/2np1n2/6N1/2Q1P3/8/PPP2PPP/RNB1K2R b KQ -|h7h6 c4f7|1320|bibjcoaacd|Philidor_Defense_Nimzowitsch_Variation|game/XCVjGuqV/black#16|1771
+9wOQm|r2q1rk1/1bp1bpp1/p1np3p/1pnN4/3N4/1B6/PPP2PPP/R1BQR1K1 b - -|c5b3 d4c6 b7c6 d5e7 d8e7 e1e7|1772|cmapcqaa|Philidor_Defense_Nimzowitsch_Variation|game/EWbxRzyF/black#28|9200
+oEpMc|r4rk1/pppn1ppp/8/5q2/1b1B4/1PP2N1P/P4PP1/R2QR1K1 b - -|b4c5 d4c5 d7c5 e1e5 f5e5 f3e5|1758|cncqab|Philidor_Defense_Nimzowitsch_Variation|game/5USDBJnQ/black#32|2214
+H87v5|r2q1rk1/pp3ppp/2pb4/8/4Q3/2NnB3/PP3PPP/3R1RK1 b - -|d3e5 e3c5 d6c5 d1d8|1907|cmcsabcp|Philidor_Defense_Nimzowitsch_Variation|game/k6k2SviD/black#34|7981
+m07TK|r2q1rk1/ppp2ppp/3b4/3n4/4N3/8/PPP2PPP/R1BQ1RK1 w - -|d1d5 d6h2 g1h2 d8d5|819|cnamarabcp|Philidor_Defense_Nimzowitsch_Variation|game/rY4y1Mtm#27|1412
+4QfNd|rn3rk1/pp3p1p/3pb1p1/q5P1/4N3/P2B1N2/1PP2PP1/2KR3R b - -|a5b6 e4f6 g8g7 h1h7|1129|byarbibkabcp|Philidor_Defense_Nimzowitsch_Variation|game/WFI3FRk3/black#34|4215
+ajAKa|r1b3k1/ppp2ppp/3b4/8/3B4/P2Q2P1/2P2PKP/RNq5 b - -|c8d7 b1d2 d7f5 a1c1 f5d3 c2d3|1714|cmamcqabbfaw|Philidor_Defense_Nimzowitsch_Variation|game/dFo1KNeG/black#32|1255
+6ltAD|r2qr1k1/ppp2ppp/3b4/8/2Qn4/2N5/PPP2PPP/R1B2RK1 w - -|c3b5 d6h2 g1h2 d8h4|2081|axcnarcsabaucp|Philidor_Defense_Nimzowitsch_Variation|game/FudsphBl#27|1650
+tw7nD|rn1q1rk1/pp2bppp/3p4/2pn2N1/2B1P1b1/4Q3/PPP2PPP/RNB2RK1 w - -|g5f7 d5e3 f7d8 e3c4|1641|cmaacp|Philidor_Defense_Nimzowitsch_Variation|game/rNBFEnMl#21|1050
+G68ix|rnbq2kr/ppp1b1pp/5n2/4N3/3p4/2P5/PP3PPP/RNBQ1RK1 b - -|b8d7 d1b3 f6d5 b3d5 g8f8 d5f7|1493|arcqbiblaa|Philidor_Defense_Nimzowitsch_Variation|game/PnHr3ePx/black#18|1709
+gq6bs|rn1q1rk1/1pp2pp1/p2b3p/5b2/4N3/3Q1N2/PPP2PPP/R1B1R1K1 w - -|d3d5 d6h2 f3h2 d8d5 e4f6 g7f6|1222|cmamcqaa|Philidor_Defense_Nimzowitsch_Variation|game/pKSKf5bE#23|1085
+LaAXf|rn1q1rk1/ppp2ppp/3b4/8/4b3/5N2/PPP2PPP/RNBQ1RK1 w - -|c1g5 e4f3 g5d8 f3d1 d8c7 d6c7|1519|cncqaa|Philidor_Defense_Nimzowitsch_Variation|game/h151Uz9d#17|3393
+Y6fK1|rn1q1kr1/2p2pNp/p2p4/1p1P4/6Q1/7P/P4PP1/3KR3 b - -|d8f6 e1e8|1456|bibjabco|Philidor_Defense_Nimzowitsch_Variation|game/zp5pwcJP/black#36|2626
+2WaDH|r1b2rk1/ppp3pp/n2q1p2/3Np3/1P6/P1Q2N2/2P2PPP/2KRR3 b - -|c8e6 d5f6 g7f6 d1d6|1269|cnamarcsabcp|Philidor_Defense_Nimzowitsch_Variation|game/ZgK5mFiI/black#30|7339
+5rtEq|r1bq1rk1/ppp2pp1/2nb3p/8/2B1n3/5N2/PPP2PPP/RNBQR1K1 w - -|e1e4 d6h2 g1h2 d8d1|914|cmamaraacp|Philidor_Defense_Nimzowitsch_Variation|game/PBe0l2Cu#17|8489
+FEkf0|rn1qkb1r/p4ppp/2p1b3/1p1pP3/3Qn3/5N2/PPP2PPP/RNB1KB1R w KQkq -|f1d3 f8c5 d3e4 c5d4|1805|cnaacpaw|Philidor_Defense_Nimzowitsch_Variation|game/9b9qkQIt#17|19955
+0p9wR|rn1qr1k1/pb2bppp/1p1p1n2/3pp3/4P3/2NBBN1P/PPPQ1PP1/R4RK1 w - -|c3d5 b7d5 e4d5 e5e4 d3b5 e4f3|2019|cmapcqab|Philidor_Defense_Nimzowitsch_Variation|game/jTJ7DAr4#21|3379
+3Px2l|r2q1rk1/ppp3pp/2nN4/8/6p1/5N2/PPP2PPP/R2Q1RK1 b - -|g4f3 d1d5 g8h8 d6f7 f8f7 d5f7|1252|cmapcqab|Philidor_Defense_Nimzowitsch_Variation|game/isNcFGEM/black#30|1276
+XQ6yc|r1bq3k/ppp2B1p/3b2pQ/4np2/8/8/PPP2PPP/R1B2RK1 w - -|c1g5 e5f7 g5d8 f7h6|1350|cmaqcsabcp|Philidor_Defense_Nimzowitsch_Variation|game/wTES3fxK#31|1433
+2ebBC|1r1q1rk1/ppp2ppp/3b4/3Q4/7n/2B2B1P/PPP2PP1/R3R1K1 w - -|f3h5 d6h2 g1h2 d8d5|1025|cnamabcp|Philidor_Defense_Nimzowitsch_Variation|game/5AHwQWfj#29|4267
+MVL5H|r2k3r/1ppn1p1p/p3b1p1/2b4n/2N1PP2/2NB4/PPPB2PP/R4RK1 w - -|d2e3 e6c4 e3c5 c4d3 c2d3 d7c5|1564|cmcqab|Philidor_Defense_Nimzowitsch_Variation|game/4wvJFwLN#27|26252
+DYXcX|r4rk1/p1pb1pbp/2p3p1/3pP3/1q1NnP2/3B4/PBP3PP/1R1Q1RK1 b - -|e4d2 c2c3 b4a5 d1d2|1568|cmbdabcp|Philidor_Defense_Nimzowitsch_Variation|game/0xdIio5X/black#36|14672
+0Jhjr|rn3rk1/pp4pp/4pq2/1Np5/8/2P5/PP2QnPb/RNB2RK1 w - -|g1h2 f6h4 h2g1 h4h1|1382|bibkaacp|Philidor_Defense_Nimzowitsch_Variation|game/qgBiUv8G#25|1779
+AaZWd|3r1k1r/pp3ppp/3b4/5Q2/2p2R1q/4Bn1P/PPPKB1P1/RN6 w - -|f4f3 d6b4 d2c1 h4e1 e2d1 e1d1|1179|baanapcqbiblab|Philidor_Defense_Nimzowitsch_Variation|game/FjY1aHGn#35|2643
+Deqya|r2q1rk1/pppnbppp/3n4/7b/8/2NB1N1P/PPP2PP1/R1BQR1K1 w - -|d3h7 g8h7 f3g5 e7g5 d1h5 g5h6|1904|cmaqcqaa|Philidor_Defense_Nimzowitsch_Variation|game/sHj9h0Cq#21|2495
+K2VBj|rnbqkb1r/ppp4p/3p1p2/4N1B1/8/3Q4/PPP2PPP/RN2K2R b KQkq -|d6e5 d3d8 e8d8 g5f6 d8e8 f6h8|1375|cmaxaoapcqaa|Philidor_Defense_Nimzowitsch_Variation|game/uuMXJ70o/black#18|22737
+Wx6g9|rnb1k2r/pp4pp/5q2/2bpNp2/4nP2/3B4/PPP3PP/RNBQ1RK1 w kq -|g1h1 e4g3 h2g3 f6h6 d1h5 h6h5|1754|arcqbiblaaau|Philidor_Defense_Nimzowitsch_Variation|game/XdbWUDNV#19|10179
+Df2lJ|r1b1r1k1/pp3p2/1qn3pB/b1p1P2p/4Q2P/2PB1N2/PP3PP1/1KR4R w - -|d3c4 c8f5 e4f5 g6f5|1220|cnabascp|Philidor_Defense_Nimzowitsch_Variation|game/uxG8pp6z#35|5577
+MjazK|r1bqr1k1/ppp1bppp/5n2/3PQ3/8/2N5/PPP1BPPP/R1B1K2R w KQ -|e1g1 e7b4 e5d4 b4c3 d4c3 e8e2|2217|cmalcqaa|Philidor_Defense_Nimzowitsch_Variation|game/0PXImHI5#21|8197
+lp0yf|r2qr1k1/pp3pp1/n1pb3p/8/8/3Q1B1P/PPPB1PP1/R3R1K1 w - -|f3c6 e8e1 d2e1 a6c5 d3d2 b7c6|2166|cmcqab|Philidor_Defense_Nimzowitsch_Variation|game/DOpt9k0i#31|6368
+qTA1w|rn1q1rk1/pp3ppp/2pb4/8/2B5/4Bb2/PPP2PPP/R2Q1RK1 w - -|d1f3 d8h4 g2g3 h4c4|1644|cncsabcp|Philidor_Defense_Nimzowitsch_Variation|game/mQbUiTjR#21|1540
+IG3Zm|r1b2rk1/ppp2ppp/8/3Q4/2B1R1n1/N7/PPP1KPP1/q7 b - -|a1b2 d5f7 f8f7 e4e8|1420|arbibkabasaucp|Philidor_Defense_Nimzowitsch_Variation|game/l1SwFvzI/black#34|3526
+FraZ6|rn1q1rk1/ppp2ppp/8/2b2b2/4B3/5N2/PPP2PPP/RNBQR1K1 b - -|f5e4 d1d8 f8d8 e1e4|1335|cmbeaacp|Philidor_Defense_Nimzowitsch_Variation|game/XCcpmxfE/black#18|4487
+P6BKk|1r3rk1/2pq1ppp/p2pb3/n2B2N1/1pP1PQ1P/8/P1P2PP1/K2R3R b - -|a5c4 g5e6 f7e6 f4g4|2276|cmcsabcp|Philidor_Defense_Nimzowitsch_Variation|game/k9goYXhL/black#36|4051
+PeT02|rn3b1r/ppp2kpp/4bq2/3Q4/2Bp4/8/PPP2PPP/RNB1K2R w KQ -|d5b7 e6c4 b7c7 f6e7|2248|cmaacp|Philidor_Defense_Nimzowitsch_Variation|game/WhbMMPik#19|8273
+LwK1C|r3r1k1/pp1nqp1p/2n3p1/8/3R1P2/2N3PP/PPP2QB1/R1B3K1 b - -|c6d4 f2d4 e7e1 g1h2|1721|cncsabcp|Philidor_Defense_Nimzowitsch_Variation|game/tJbexUCy/black#38|1017
+piMRg|2kr1b1N/pppn2pp/4b3/3n4/2Bp4/8/PPP1KPPP/RNB1R3 w - -|e2d3 d5b4 d3d2 e6c4|1896|cmbcamabcp|Philidor_Defense_Nimzowitsch_Variation|game/DfNzJ6s5#23|1210
+iDsm8|rnbqr1k1/ppp3pQ/3b4/2n3N1/8/4B3/PPP2PPP/RN2K2R b KQ -|g8f8 h7h8 f8e7 h8g7|1258|bcbibkaacp|Philidor_Defense_Nimzowitsch_Variation|game/j6o8gGDf/black#26|1427
+5FRCG|r1bq1rk1/pp2npp1/3n4/2p3NQ/8/8/PPP2PPP/RN2R1K1 b - -|f8e8 h5h7 g8f8 h7h8 e7g8 g5h7|1178|arcqbiblaa|Philidor_Defense_Nimzowitsch_Variation|game/ZcuLbVDE/black#26|14002
+FoyjU|r4rk1/p4ppp/1p1Qbq2/1Bp5/3nPP2/2N3P1/PPP4P/1K1R3R w - -|f4f5 e6a2 c3a2 f6d6|1316|cnamabcp|Philidor_Defense_Nimzowitsch_Variation|game/KDRRogex#37|3179
+GY2a9|rn3rk1/pp3ppp/2p5/2n2b2/2Bq4/5Q2/PPPN1PPK/R1B1R3 b - -|f5c2 f3f7 f8f7 e1e8|1641|arcsbibkabasaucp|Philidor_Defense_Nimzowitsch_Variation|game/WHNxppNN/black#24|5289
+f2wre|r2q3r/pp1nbkpp/3pb3/8/4Q3/2P2N2/P1P2PPP/R1B2RK1 b - -|d7f6 f3g5 f7e8 e4e6|1294|cmbcabcp|Philidor_Defense_Nimzowitsch_Variation|game/k8l3Yyfl/black#24|13901
+RDNsl|rnbq1rk1/ppp2ppp/3b4/8/2B5/5N2/PPP2nPP/RNBQ1RK1 w - -|f1f2 d6h2 g1h2 d8d1|1680|cmamaraacp|Philidor_Defense_Nimzowitsch_Variation|game/3yRYVLxB#15|25410
+2uzeM|rn1q1r2/ppp1bkpp/3pb3/4P3/4Q3/5N2/PPP2PPP/RNB1K2R w KQ -|f3g5 e7g5 c1g5 d8g5|841|cmaacp|Philidor_Defense_Nimzowitsch_Variation|game/ukyWNPwD#17|1051
+NeROx|rnb2r1k/ppp3p1/3b2PB/5p1Q/2B5/8/P1P3PP/qN2R1K1 b - -|a1d4 h6e3|1193|ambabibjabco|Philidor_Defense_Nimzowitsch_Variation|game/yrMUIKHt/black#36|3071
+41fhC|r4rk1/pp3ppp/n1pb4/5b2/3Nn2q/3B4/PPP2PPP/RNBQR1K1 w - -|d4f5 d6h2 g1f1 h4f2|1959|arcsbibkabcp|Philidor_Defense_Nimzowitsch_Variation|game/39icp7XS#21|10622
+sU5Ui|rnb1k2r/ppp1qppp/3p4/4P3/4n3/2P2N2/PP3PPP/RN1QKB1R b KQkq -|d6e5 d1a4 b8d7 a4e4|1421|cmapaacp|Philidor_Defense_Nimzowitsch_Variation|game/a0iC48Tl/black#14|3703
+BbJl7|r6r/p1p2kpp/2p5/2n2qp1/5b2/5RP1/PPP2P1P/RN1Q2K1 b - -|f5g4 f3f4 g4f4 g3f4|1182|cnabcp|Philidor_Defense_Nimzowitsch_Variation|game/SH5Vzwgv/black#34|5969
+k6MdR|r1bq1rk1/ppp2pp1/3b3p/4n3/3N4/2PB4/P1P2PPP/R1BQ1RK1 w - -|d1h5 c8g4 h5g4 e5g4|1427|cnaacpaw|Philidor_Defense_Nimzowitsch_Variation|game/FdqCT4bb#21|1734
+Fo5xc|2b2rk1/1pp2pp1/3p3p/7r/4PP1q/2NQ4/PPP3P1/R1B2RK1 w - -|g2g3 h4h2|1320|bibjabco|Philidor_Defense_Nimzowitsch_Variation|game/iGMIjjkt#33|2867
+J09ol|rn1q1rk1/ppp2ppp/2b5/2b1P3/8/2N2N2/PPP1QPPP/R1B2RK1 w - -|c1g5 c6f3 e2f3 d8g5 f3b7 b8d7|1500|cmalcqab|Philidor_Defense_Nimzowitsch_Variation|game/IXXhbvLN#23|4935
+VFIRM|rnb2rk1/p1q3pp/2p2pn1/3p4/4p3/P1P1N1B1/2P1BPPP/R2QR1K1 b - -|c7e7 e3d5 c6d5 d1d5|1731|cmabcp|Philidor_Defense_Nimzowitsch_Variation|game/FTsB4sCF/black#38|3666
+lLHzc|1r1q1rk1/pb3p1p/1p1p1bpQ/8/1P1N3P/8/PBP2PP1/R3R1K1 b - -|f6g7 h6g7 g8g7 d4f5 g7g8 f5h6|2072|axbaanarcqbiblabau|Philidor_Defense_Nimzowitsch_Variation|game/3WwSzuhw/black#36|12336
+HXdFM|3r1rk1/ppp2ppp/2nn1q2/6B1/6b1/3B1N2/PPP2PPP/R2QR1K1 b - -|g4f3 g5f6 f3d1 f6d8|1482|cnabcp|Philidor_Defense_Nimzowitsch_Variation|game/Jt18Cb6T/black#34|3313
+XVkAx|rn1q1rk1/ppp2ppp/6b1/1NbN4/2B1n3/4B3/PPP2PPP/R2QR1K1 b - -|c7c6 e3c5 e4c5 d5e7|2007|cnaacp|Philidor_Defense_Nimzowitsch_Variation|game/jpIJS5DQ/black#22|1730
+dE6xm|rn1q1rk1/ppp2ppp/3b4/2n4b/2B5/5N1P/PPP2PP1/RNBQ1RK1 w - -|c1g5 h5f3 g5d8 f3d1 d8c7 d6c7|1695|cncqaa|Philidor_Defense_Nimzowitsch_Variation|game/OiV4bnIL#19|1168
+365pR|rn4k1/pQp2ppp/8/4r3/2B3b1/8/PPP2qPP/RNKR4 b - -|g4d1 b7c8 e5e8 c8e8|1133|arbibkabcp|Philidor_Defense_Nimzowitsch_Variation|game/kLxeKfkC/black#30|1001
+YrCbn|rn1q2k1/1pp3pp/p7/4r3/6Q1/2N1B3/PPP3PP/2KR4 b - -|d8e7 g4c8 e7e8 d1d8 b8c6 d8e8|2045|cnarcqabas|Philidor_Defense_Nimzowitsch_Variation|game/FdmJB1Rp/black#38|1563
+2Xd4N|r1bqkb1r/ppp2ppp/3p1n2/8/1nB1P3/3Q1N2/PPP2PPP/RNB1K2R w KQkq -|c4f7 e8f7 d3b3 d6d5|1861|cmaqaacp|Philidor_Defense_Nimzowitsch_Variation|game/Lpspby6a#13|1806
+ECDQV|1q1r1rk1/pp3pp1/4b2p/2n5/8/1PN2N2/PP2QPPP/2R1R1K1 w - -|c3e4 c5d3 c1c3 d3e1|1728|cnapabcp|Philidor_Defense_Nimzowitsch_Variation|game/oYXJi7Pw#35|14284
+KCPLZ|rnbq1k1r/pp2bppp/3p4/1BnQ2B1/8/5N2/PPP2PPP/RN2K2R w KQ -|b5c4 c8e6 g5e7 d8e7|1594|cmaacp|Philidor_Defense_Nimzowitsch_Variation|game/WNvtXpsr#17|4909
+P0aQ0|r4rk1/ppp3p1/2n1b3/4b1BQ/4B3/8/PPP2qPP/R3R2K b - -|e6f5 e4d5 f5e6 d5e6|1224|cnarcsabcp|Philidor_Defense_Nimzowitsch_Variation|game/62NNcMUZ/black#34|2370
+MQQyy|rn1qk2r/ppp3pp/3b1p2/8/6bB/3Q1N2/PPP2PPP/RN3RK1 b kq -|b8c6 d3e4 c6e5 f3e5|1593|cnapaacp|Philidor_Defense_Nimzowitsch_Variation|game/R67XOQly/black#20|10790
+2aHLI|rn4kr/ppp3pp/4b3/3Nq3/2Q5/8/PPP2PPP/3R1K1R b - -|e6d5 d1d5 e5e6 d5d8|1240|cnabcp|Philidor_Defense_Nimzowitsch_Variation|game/yCLYP5oo/black#28|4275
+tdoQw|r1br2k1/pp3ppp/3B4/3Pp3/2P5/8/Pn3PPP/R3KB1R w KQ -|d6e5 d8e8 f2f4 f7f6|1598|cmabascp|Philidor_Defense_Nimzowitsch_Variation|game/dVvC2wXr#27|2195
+Z2YJV|rn1qkb1r/pp1b2p1/2p1p3/1B1p2p1/3N4/2N5/PPP1QPPP/R3R1K1 b kq -|c6b5 d4e6 d7e6 e2e6|1682|cnabcp|Philidor_Defense_Nimzowitsch_Variation|game/sB9i2n6f/black#26|4898
+PGZSK|r2qr3/pbp1bkpQ/1p1n1pN1/2n5/5B2/2N5/PPP2PPP/R3R1K1 b - -|e8h8 e1e7 d8e7 g6h8 a8h8 h7h8|2056|cmcqab|Philidor_Defense_Nimzowitsch_Variation|game/t9WLapcY/black#34|2278
+FNiKC|r1b4k/ppp3pp/2nb2qB/5pN1/4r3/2Q5/PPP2PPP/2KR1B1R w - -|h6g7 g6g7 c3g7 h8g7 g5e4 f5e4|1480|cmcqab|Philidor_Defense_Nimzowitsch_Variation|game/sR9R3tN4#29|3441
+XSVOm|4rrk1/p1p2ppp/6q1/2p1P3/8/1n1B4/PPP3PP/RNB2R1K w - -|d3g6 f7g6 f1f8 e8f8 h1g1 b3a1|2159|cmcqabaw|Philidor_Defense_Nimzowitsch_Variation|game/BjmhWKNF#35|9394
+StNck|3rr3/ppqn1kpp/2pb4/6N1/4b3/4B2P/PPP1QPP1/R2R2K1 b - -|f7g8 e2c4 e4d5 d1d5 d7b6 e3b6|1879|cmcqcsab|Philidor_Defense_Nimzowitsch_Variation|game/jCAIOxKP/black#30|1435
+0BTlF|r4rk1/pp2qppp/8/2ppn3/6Q1/5N2/PPP1BPPP/R3R1K1 w - -|g4g5 e5f3 e2f3 e7g5|1176|cnarabcp|Philidor_Defense_Nimzowitsch_Variation|game/OUenUzZ3#29|4352
+5siIP|r4rk1/ppp2ppp/2n1b3/3pP3/1q1P4/P1N2N2/1P2QPPP/R4RK1 b - -|c6d4 a3b4 d4e2 c3e2|1765|cnabcp|Philidor_Defense_Nimzowitsch_Variation|game/kwE4IvnL/black#28|2170
+HZhi3|3rr1k1/ppp4p/2n2N2/5b2/8/1P3N2/P1P1BPPP/b4RK1 b - -|g8f7 f6e8 d8e8 e2c4 f7f6 f1a1|1816|cmaocqab|Philidor_Defense_Nimzowitsch_Variation|game/bBscbqWY/black#34|2306
+d2WXe|2kr1b1r/1pp1q3/p1npp2p/6p1/Q2NP3/2N1R3/PPP2PPP/2KR4 b - -|c6d4 a4d4 f8g7 d4a7|1729|cmabcp|Philidor_Defense_Nimzowitsch_Variation|game/8AlMaVlt/black#30|2016
+n3Tdw|rnb1k2r/ppp1qppp/8/4p3/4n3/2P2N2/PP2BPPP/RN1QK2R b KQkq -|e7c5 d1a4 b8c6 a4e4|1503|cmapaacp|Philidor_Defense_Nimzowitsch_Variation|game/GspRBLyU/black#16|36329
+WrbyA|r1b2b1r/pppnkppp/5n2/4N3/4P3/2N5/PPP2PPP/R1B1KB1R w KQ -|c3d5 f6d5 e5d7 d5b4 d7f8 b4c2 e1d1 c2a1|1968|cmapaaaucr|Philidor_Defense_Nimzowitsch_Variation|game/lU0UXJIM#15|2107
+z47g6|rnbqk2r/ppp1bppp/3p4/8/2BNn3/8/PPP2PPP/RNBQ1RK1 w kq -|c4f7 e8f7 d1h5 f7f8 h5f3 e4f6|2248|cnbbaqcqaa|Philidor_Defense_Nimzowitsch_Variation|game/3XZQkrDR#13|5534
+Lxhti|r2k3r/p1p2p2/2p1bn1p/2b3p1/2P1P3/3B3P/PP3PP1/RNB2RK1 w - -|b2b3 c5d4 b1c3 d4c3|1376|cmabcp|Philidor_Defense_Nimzowitsch_Variation|game/gjgTcHG8#23|3099
+qL7T4|6rN/ppp1k2p/5p2/2b1n3/4P1b1/2P5/PPB2PPP/RN2K2R w KQ -|e1g1 g4h3 g2g3 e5f3 g1h1 h3f1|2154|cmarcqabas|Philidor_Defense_Nimzowitsch_Variation|game/fNGIo7Lr#27|8226
+vnKO4|rn2kb1r/pp2qppp/2p5/2n1pQ2/2B5/8/PPP2PPP/RNB1K2R b KQkq -|g7g6 f5c8 e7d8 c4f7 e8f7 c8d8|1443|akcnbccqaa|Philidor_Defense_Nimzowitsch_Variation|game/f2hhbgtf/black#20|30244
+RC05e|r3kb1r/p1p2ppp/2ppb3/8/3Nn3/8/PPP2PPP/RNB2RK1 b kq -|e6d5 f1e1 e8d7 c2c4 d5c4 e1e4|1952|cmbccqab|Philidor_Defense_Nimzowitsch_Variation|game/1oCAy63F/black#22|1181
+RMZik|r3kb1r/p1p1qp1p/3p4/4nQ2/8/8/PPP2PPP/RNB1KB1R w KQkq -|c1g5 e5f3 e1d1 e7e1|1816|baanbibkaacp|Philidor_Defense_Nimzowitsch_Variation|game/yqAeqMd8#21|3092
+1PY5k|rn2k2r/ppp2ppp/8/2bpPq2/4n3/3B1P2/PPP3PP/RNBQ1RK1 w kq -|g1h1 e4g3 h2g3 f5h5|1623|arbibkaaaucp|Philidor_Defense_Nimzowitsch_Variation|game/hvyzErv0#19|25425
+HlHI1|r1bq1rk1/1pp3pp/p1nb1p2/8/8/P1NQ1N2/1PPB1PPP/R3R1K1 b - -|c8g4 d3c4 f8f7 c4g4|1545|cmapabcp|Philidor_Defense_Nimzowitsch_Variation|game/sopaYRn3/black#28|7097
+zQVTs|r1bq1rk1/4bppn/p1n4p/1p2P3/8/1PN2B2/P1P3PP/R1BQ1RK1 w - -|f3c6 d8b6 g1h1 b6c6|1530|cnapaacp|Philidor_Defense_Nimzowitsch_Variation|game/ARTQRyVj#27|34091
+bcoVi|rnQ4r/p1p3pk/8/6p1/3q4/8/PPP2PPb/RNB1RK2 w - -|e1e8 d4d1 e8e1 d1e1 f1e1 h8c8|1437|cmapcqab|Philidor_Defense_Nimzowitsch_Variation|game/TZiJUY3D#33|6334
+EHLbs|r4rk1/pp3ppp/n1pb4/6q1/8/2NQ1BP1/PPP2P1P/R3R2K b - -|g5f6 c3e4 f6f5 e4d6 f5d3 c2d3|1397|cncqab|Philidor_Defense_Nimzowitsch_Variation|game/xZJZ212J/black#30|23125
+pmfc2|rnbq1r2/ppp3k1/3b1pB1/2n3N1/7Q/8/PPP2PPP/RNB2RK1 b - -|g7g6 h4h7|826|bibjcoaa|Philidor_Defense_Nimzowitsch_Variation|game/YnLl0Ltb/black#24|770
+mZumP|r2qkb1r/ppp2p1p/3p1np1/4N1B1/2BnP1b1/2N5/PPP2PPP/R2Q1RK1 b kq -|g4d1 c4f7 e8e7 c3d5|1547|akbibkabascp|Philidor_Defense_Nimzowitsch_Variation|game/I3R5O9Rg/black#16|594
+TJYZC|r4rk1/ppQ3pp/3bpn2/7q/2Pp4/8/PP3PPP/RNBR2K1 w - -|c7d6 h5d1|609|bqaqbibjabco|Philidor_Defense_Nimzowitsch_Variation|game/kHYG2kL9#29|554
+VRd4S|r4b1r/ppp2Bpp/3p4/3R4/4k2q/6P1/PPP4P/4KR2 b - -|h4h2 f1f4 e4e3 d5d3|1163|bibkabcp|Philidor_Defense_Nimzowitsch_Variation|game/QBzUlwVi/black#32|829
+RZ00p|r4rk1/ppp3pp/n1nb4/4N3/1P3q2/P7/1BPN2PP/R2QR2K w - -|e5c6 f4h2|1011|arbibjabco|Philidor_Defense_Nimzowitsch_Variation|game/kjKmdbfl#31|607
+xxw6p|rn1Q1k1r/p1p1b1p1/8/3n2pB/8/2p5/PP3PPP/RNB1R1K1 b - -|e7d8 e1e8|476|bibjabcocc|Philidor_Defense_Nimzowitsch_Variation|game/fWTAfMf2/black#32|259
+f2rAt|r3k2r/1ppbq1pp/2n2p2/p3P3/3pQ3/5N2/PPP2PPP/R3KB1R w KQkq -|f3d4 e7b4 c2c3 b4b2|1806|cnabcp|Philidor_Defense_Nimzowitsch_Variation|game/XAOGHYlS#29|501
+QshV2|r3k2r/pQp2ppp/3b4/3b2q1/3B4/8/PPP2PPP/RN3RK1 w kq -|f2f4 g5g2|674|arbibjabco|Philidor_Defense_Nimzowitsch_Variation|game/3sMPoEbW#27|307
+k3CGJ|r6r/pppn1ppp/3bkn2/3Np1B1/2B1P3/5P1P/PPP2P2/2KR3R b - -|f6d5 c4d5|681|bibjabco|Philidor_Defense_Nimzowitsch_Variation|game/wno7r67O/black#24|307
+tt5tv|r2q1rk1/pppn1ppp/3b1n2/3P1bB1/2BPp3/2N2N2/PPP1QPPP/R4RK1 w - -|g5f6 e4f3 e2f3 d8f6|1772|cmbeabcp|Philidor_Defense_Nimzowitsch_Variation|game/Or7CNz4D#19|2067
+DqJjR|rn1q1rk1/ppp2pp1/3b2p1/2n5/8/4BN2/PPP2PPP/RN1QR1K1 w - -|d1d5 d6h2 f3h2 d8d5|861|cmamaraacp|Philidor_Defense_Nimzowitsch_Variation|game/EWCfA2xh#21|352
+6jBfu|r4r2/ppp2kpp/4b3/3QP3/3n3q/8/PPPN1PP1/R1B2RK1 w - -|d5b7 d4e2|1095|bibjabco|Philidor_Defense_Nimzowitsch_Variation|game/610lASqL#31|995
+tzbhz|r4rk1/p2qb1pp/1npp1n2/4p1N1/4Np2/PP1Q3P/2P2PP1/R1B2RK1 b - -|d6d5 e4f6 f8f6 d3h7 g8f8 h7h8|966|amarcqbiblab|Philidor_Defense_Nimzowitsch_Variation|game/PrT25zCL/black#36|423
+BePwu|3r2k1/ppN2ppp/3n4/8/3n1B1b/3B1P1P/PPP2P2/4R1K1 w - -|f4d6 d4f3 g1f1 f3e1 f1e1 d8d6|1434|cnapcqab|Philidor_Defense_Nimzowitsch_Variation|game/n0qCzfwY#35|791
+KzW4q|r3kb1r/p1pq1p2/p2p1p1p/3Pp3/4P3/5N1b/PPP2PP1/RN1Q1RK1 w kq -|g2h3 d7h3 f3h2 h8g8|1237|cnabcp|Philidor_Defense_Nimzowitsch_Variation|game/AoKZYn7o#21|292
+0DHn9|rnb3k1/pp3ppp/2pb4/4q1B1/2B5/8/PPP2PPP/RN1Q2K1 w - -|f2f4 e5c5 g1h1 c5c4|1716|cnapcsabcp|Philidor_Defense_Nimzowitsch_Variation|game/JSPljkW0#23|1203
+rYlMQ|5rk1/p1p2ppp/8/3n1bN1/Krn5/2P5/P4PPP/RNB4R w - -|c3b4 f8b8 a2a3 f5c2|2346|bibkabcp|Philidor_Defense_Nimzowitsch_Variation|game/cWXkQ3vu#35|290
+lIwmB|r1bq1bkr/ppp3pp/2np1n2/6N1/2Q1P3/8/PPP2PPP/RNB1K2R b KQ -|c8e6 c4e6|649|aqarbibjcoaa|Philidor_Defense_Nimzowitsch_Variation|game/GO8thunk/black#16|452
+wq5HO|r1bq3k/ppp3pp/5r2/2B1b3/2B2p2/2N4P/PPP2KP1/R2Q1R2 w - -|d1f3 e5d4 c5d4 d8d4 f2e1 d4c4|1886|cmapcqab|Philidor_Defense_Nimzowitsch_Variation|game/fiOgOKcQ#31|747
+80c4w|5rk1/ppp2qp1/2n4p/8/1bN1Q3/8/PPP2PPP/R1Br1RK1 w - -|f1d1 f7f2 g1h1 f2f1 d1f1 f8f1|1007|bqcqbiblabau|Philidor_Defense_Nimzowitsch_Variation|game/uEn2dmu9#33|448
+4f00b|rnb3kr/pp4pp/8/2pQP1qn/8/8/PPP3PP/RN3RK1 b - -|c8e6 d5e6|891|aqarbibjabco|Philidor_Defense_Nimzowitsch_Variation|game/ziheslwX/black#34|577
+gKwbw|r4rk1/ppp2ppp/3b4/3Nn2b/4P2q/1B2BP2/PPP3PP/R2Q1RK1 w - -|e3f2 e5f3 g2f3 h4h2|1153|arbibkabcp|Philidor_Defense_Nimzowitsch_Variation|game/Hv9tVBtt#27|871
+Pmejt|r2qkb1r/pp3ppp/3p1n2/2nPp3/4P1b1/2N2N2/PP2BPPP/R1BQK2R b KQkq -|c5e4 c3e4 f6e4 d1a4 g4d7 a4e4|1738|cmapcqaa|Philidor_Defense_Nimzowitsch_Variation|game/ugi5T2MF/black#18|447
+hKe7i|r2qr1k1/1b3ppp/p2p4/1p6/3b4/3B4/PPP2PPP/R1BQR1K1 w - -|c2c3 d4f2 g1f2 d8h4|1954|axcnarabaucp|Philidor_Defense_Nimzowitsch_Variation|game/w6Taw4x5#33|469
+8fQtc|r2qr1k1/ppp1bppp/2bp1n2/4P3/5P2/2NB4/PPP3PP/R1BQ1R1K b - -|d6e5 f4e5 d8d7 e5f6|1441|cnaacp|Philidor_Defense_Nimzowitsch_Variation|game/hsjojh2L/black#22|3665
+NsBD2|rn1qk2r/ppp2pp1/3bb2p/8/1PB1n3/5N2/P1P2PPP/RNBQR1K1 w kq -|e1e4 d6h2 g1h2 d8d1|904|cmamaraacp|Philidor_Defense_Nimzowitsch_Variation|game/79O9v206#19|954
+zwHnw|rnbqrk2/ppp3pp/3b4/3Q4/4p3/2N2N2/PPP2PPP/R1B2RK1 w - -|c3e4 d6h2 f3h2 d8d5|1011|cmamaraacp|Philidor_Defense_Nimzowitsch_Variation|game/tsnMORd2#21|358
+7jYB8|rnb2rk1/ppp2Qpp/3p4/8/2B4q/8/PPP2nPP/RNB1R1K1 b - -|f8f7 e1e8|817|bibjcoaaas|Philidor_Defense_Nimzowitsch_Variation|game/sVJaM1D8/black#22|314
+aRGgH|r3r1k1/ppp1qppp/3b4/3n4/4Q3/2N2N2/PPP2PPP/R1B3K1 w - -|e4d5 e7e1 f3e1 e8e1|654|arbibkabaucp|Philidor_Defense_Nimzowitsch_Variation|game/vyt2LGIR#31|479
+hfpOT|rn1q3r/pp2b1pp/2p5/4kQ2/4P3/8/PPP2PPP/R1B1K2R b KQ -|e5d6 c1f4|1277|bibjabco|Philidor_Defense_Nimzowitsch_Variation|game/qGSlRyhF/black#24|875
+Fc0XU|4kb1r/p2n1ppp/3n4/3Q1b2/8/5N2/PPrN1qPP/R1BK1B1R w k -|d5a8 c2c8 a8c8 d6c8|1595|cmbbabcp|Philidor_Defense_Nimzowitsch_Variation|game/QJSddOd5#25|1176
+VIlNM|r2qkb1r/ppp3pp/2n1p3/3pP3/8/2n1QN2/PPP2PPP/R1B1K2R w KQkq -|e3c3 f8b4 e1g1 b4c3|1033|cnabascp|Philidor_Defense_Nimzowitsch_Variation|game/ro5xYdil#19|1892
+0wOEz|r4rk1/ppqn1ppp/2p5/6N1/4N3/3Q4/PPP2PPP/3R2K1 b - -|d7e5 e4f6 g7f6 d3h7|1068|amarbibkabaucp|Philidor_Defense_Nimzowitsch_Variation|game/dNV9hVoG/black#36|342
+sQTJq|rnbqr1k1/ppp1bp2/6Np/7Q/2B1n3/7P/PPP2PP1/RN3RK1 b - -|g8g7 g6e5 e8f8 e5f7|2634|cmaacp|Philidor_Defense_Nimzowitsch_Variation|game/3VzocxhP/black#22|1590
+SJNCp|r1qr2k1/p4pp1/n1p4p/1pb1Q2N/4P3/6PP/PPP2P2/R1B2RK1 b - -|c8h3 e5g7|635|arbibjabco|Philidor_Defense_Nimzowitsch_Variation|game/ZupzMxeQ/black#38|1879
+2tgcs|r4rk1/pppq2pp/3p1p2/3N4/1P6/P4P1b/2PQ1P1P/R3R1K1 b - -|d7f5 d5e7 g8h8 e7f5|863|cnapabcp|Philidor_Defense_Nimzowitsch_Variation|game/8ENt6Ke3/black#36|2655
+PV7Zz|rnbqr2k/ppp3pp/3b4/3Q4/4p3/2N2N2/PPP2PPP/R1B2RK1 w - -|c3e4 d6h2 g1h2 d8d5|854|cnamaraacp|Philidor_Defense_Nimzowitsch_Variation|game/O1xuofft#21|684
+NoYtl|1n1qk2r/5ppp/2p5/1bn1P3/8/5N2/PQ3PPP/RN2K2R w KQk -|b1c3 c5d3 e1f1 d3b2|845|cnambaapabcp|Philidor_Defense_Nimzowitsch_Variation|game/s7QdxYxD#31|926
+jVbFf|B1bq1rk1/p4ppp/3b4/8/3Q4/5N2/PPP3Pn/R1B2RK1 w - -|f3h2 d6h2 g1h2 d8d4|944|cmamarabcp|Philidor_Defense_Nimzowitsch_Variation|game/I9MEMaSS#29|1355
+Gj6OR|r5rk/pp3R1p/n1p2ppB/8/8/2Nq1N2/PP3PPP/3R2K1 b - -|d3c4 d1d7 c4f7 d7f7|1558|cnabcp|Philidor_Defense_Nimzowitsch_Variation|game/DIN1P59L/black#38|1079
+hcdin|4r1k1/1p2rppp/p1n2n2/P1Q2P2/R1B5/1Pq5/2P2PPP/5RK1 b - -|c3c2 c4f7 e7f7 c5c2|1049|cmamabcp|Philidor_Defense_Nimzowitsch_Variation|game/vOqFb7vH/black#38|814
+XZIGX|rn3rk1/ppp3pp/8/2q2b2/4R3/2PB4/PP2QbPP/RNB4K w - -|e4e5 f5d3 e5c5 d3e2|1134|cmaacp|Philidor_Defense_Nimzowitsch_Variation|game/yaEFwtgF#29|903
+HdyE0|rnbk3r/ppN2Qb1/3p2p1/6P1/8/4B3/Pq4PP/R4RK1 b - -|b8d7 c7e6|1306|bibjabco|Philidor_Defense_Nimzowitsch_Variation|game/ebIiSQ0h/black#36|388
+FqXds|r3k2r/pp1n1pbp/2qp2p1/2pN4/4P3/8/PPP2PPP/R1BQ1RK1 b kq -|e8g8 d5e7 g8h8 e7c6|833|cnapabcp|Philidor_Defense_Nimzowitsch_Variation|game/42HIL8GD/black#26|609
+GOJTo|r2k1r2/ppp3pp/2n5/2b5/4P3/1BN5/PPP2nPP/R1B2RK1 w - -|c3a4 f2h3 g1h1 f8f1|1046|bqbcambaanbibkabcp|Philidor_Defense_Nimzowitsch_Variation|game/YNFclkSO#27|1552
+D76cG|r3r1k1/ppp2ppp/2nb4/8/nPB5/P3BN1q/2P1QP2/RN1R2K1 w - -|f3g5 h3h2 g1f1 h2h1|947|arbibkabcp|Philidor_Defense_Nimzowitsch_Variation|game/Z5nzIN5T#31|324
+7c61z|rn3rk1/ppp2ppp/3b4/5b2/4NP2/3BB3/PqP3PP/RN1QR1K1 b - -|f5e4 d3e4 b2a1 e3d4 a1d4 d1d4|1972|cmcqaaau|Philidor_Defense_Nimzowitsch_Variation|game/9xTJbGh8/black#24|465

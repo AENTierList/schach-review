@@ -1,0 +1,98 @@
+t6SP8|r1b2b1Q/pppn1k2/3p1np1/5pB1/3P4/8/PPPNBPqP/R3K2R w KQ -|g5f6 g2h1 e2f1 d7f6|1376|cnaqbeabcp|Latvian_Gambit_Greco_Variation|game/41W7IPzC#23|2116
+TWyCO|r1b2k1r/pp1nR2p/2p3q1/3p1pBn/3P3Q/2N5/PPP2P1P/2K1R3 b - -|h7h6 e7e8 g6e8 e1e8 f8e8 h4h5|1338|axcnaocqab|Latvian_Gambit_Greco_Variation|game/k6H65LTu/black#32|7746
+e2LbK|r1b1k2r/ppp3pp/2n2n2/4N3/1bBqpB2/2N5/PP3PPP/R2QK2R w KQkq -|e5c6 b4c3 b2c3 d4c3 f4d2 c3c4|1327|cmapcqab|Latvian_Gambit_Mason_Countergambit|game/oTKG339l#21|2148
+GKbw5|rnbqk2r/pp2b1pp/2pp1n2/6B1/3Pp3/4N3/PPP2PPP/RN1QKB1R w KQkq -|c2c4 d8a5 b1c3 a5g5|1306|cmapaacp|Latvian_Gambit_Mason_Countergambit|game/vqRDq9Dg#15|9422
+w7kMF|r1b1kb2/ppp4Q/2n2qp1/8/2B1p3/3P2Pn/PPP2P1P/R1B2R1K w q -|d3e4 f6f3|1360|bibjcoaa|Latvian_Gambit_Mlotkowski_Variation|game/Hpy46eAB#29|3341
+M0C1Z|r1bqk2r/pppp2pp/2n5/4N3/4n3/2B3P1/PPP2P1P/R2QKB1R b KQkq -|e4c3 d1h5 g7g6 e5g6 h7g6 h5h8|1328|cmcqaa|Latvian_Gambit_Mlotkowski_Variation|game/3m64ReJT/black#18|3128
+3kels|r1b1k3/pppp2bp/4r3/5p2/8/2NQ1n2/PPPPBPqP/R1B1KR2 w Qq -|e1d1 g2f1 e2f1 e6e1|1351|bibkabaucp|Latvian_Gambit_Greco_Variation|game/yhuKmn6C#29|2210
+q63rE|rn2k3/ppp3rp/8/4p3/2B1p1nq/2N2bP1/PPPQ1P1P/R1B2RK1 w q -|g3h4 g4e3|1306|ambabibjabcoca|Latvian_Gambit_Mason_Countergambit|game/7xxObXb0#31|1850
+3iIvA|r3k2r/ppp3pp/2n1b3/2b5/4p3/2KP1B2/PPP3qP/R1BQ2NR w kq -|f3g2 c5b4|1380|bibjabco|Latvian_Gambit_Mlotkowski_Variation|game/gIVAk4i2#29|2639
+KF2Yy|2kr3r/ppp3pp/2p2n2/8/3P4/q1P1P1P1/2bBQ1BP/2R1K2R b K -|c2e4 g2e4 f6e4 e2g4 c8b8 g4e4|1365|cmapcqab|Latvian_Gambit_Mason_Countergambit|game/vHAWRMVn/black#32|9031
+DcAaq|r2q2kr/pppn3p/4bbpQ/3N4/3Pp3/2P5/PP2BPPP/RN2K2R w KQ -|d5e3 f6g5 h6g5 d8g5|1312|cnaacpaw|Latvian_Gambit_Other_variations|game/Y0g0Uw6u#27|10012
+RBxni|rnb4k/pppp1Qpp/8/8/4n3/4q3/PPP1B1PP/RN4KR w - -|g1f1 e3c1 e2d1 c1d1|1373|bibkabcp|Latvian_Gambit_Other_variations|game/E11AzZc0#25|32471
+y2hOL|7Q/p1pbk1pp/8/4Pp2/8/2q5/P4PPP/R1B1K2R w KQ -|e1f1 d7b5 f1g1 c3e1|1366|acbibkcp|Latvian_Gambit_Fraser_Defense|game/dygGSJql#33|2367
+mEgPG|2k3r1/pbp1b2p/1pnp1p2/1B2p3/2Q1P1q1/2N2N2/PPP2P1K/R4R2 w - -|f1g1 g4h5 f3h4 h5h4|1354|apbibkabcp|Latvian_Gambit_Other_variations|game/CRS3fG81#33|2739
+O9REK|r4rk1/1pp3pp/1pnq4/3p4/3P2n1/1PPQ1N2/P4PPP/R1B2RK1 w - -|h2h3 f8f3 d3h7 g8h7|1387|cnabcp|Latvian_Gambit_Other_variations|game/3kUzW6BI#29|2894
+hL2aB|rnb1k2r/pp4pp/2p5/8/3Pq3/1Q2n3/PP3PPP/2K1RB1R b kq -|e4d4 e1e3 e8d8 e3d3|1324|cmabascp|Latvian_Gambit_Other_variations|game/Jw4ZyI3e/black#30|1857
+q5cAv|r1b1k1nr/ppppb3/2nq2p1/3N4/4Q3/3B4/PPPP1PPP/R1B1K2R b KQkq -|h8h5 e4g6 d6g6 d3g6 e8f8 g6h5|1375|cnapcqaa|Latvian_Gambit_Other_variations|game/eBRjY6Oo/black#20|4450
+AvYqi|rnbq1rk1/ppp3p1/3p3p/2b5/2N1n2B/3P4/PPP2PPP/R2QKB1R w KQ -|h4d8 c5f2 e1e2 c8g4|1386|akbibkaacp|Latvian_Gambit_Mlotkowski_Variation|game/lGQbXkgB#19|34134
+vurBV|r1bqk2r/ppp3pp/8/3pnP2/4n1P1/4PN1P/PPP1B3/RN1QK2R w KQkq -|f3e5 d8h4 e1f1 h4f2|1305|bibkaacp|Latvian_Gambit_Clam_Gambit|game/sUBlPre4#21|25117
+BVwVQ|rnb2rk1/pp4pp/5q2/2b5/4N3/P4N2/1PP2PPP/R2Q1RK1 b - -|f6e7 d1d5 c8e6 d5c5 e7c5 e4c5|1397|cmcqaa|Latvian_Gambit_Other_variations|game/n3xBrMKZ/black#26|10924
+52AWI|r5k1/pp4pp/2n1rq2/2pR4/4p3/P1P3P1/1PP1QP1P/2K2B1R w - -|f1h3 f6h6 c1b1 h6h3|1363|cmapabcp|Latvian_Gambit_Mlotkowski_Variation|game/PDMYFKpe#31|2408
+CsEhW|r1b2r1k/1pp3pp/1n6/pN1PPp2/P5nq/1B6/1PP2PPP/R1BQR1K1 w - -|c1f4 h4f2 g1h1 f2f4|1374|cmapaacp|Latvian_Gambit_Other_variations|game/SXpcl55d#27|3315
+Cwcz9|r4r1k/pp1n2pp/2p1qn2/4N3/3PpB2/1P3P2/1P4PP/R2QR1K1 b - -|e4f3 e5g6 h7g6 e1e6|1359|cnamarabcp|Latvian_Gambit_Mlotkowski_Variation|game/dAOm6va8/black#36|19975
+JACPP|2kr3r/pppb4/2n4p/1B1p2p1/3P1b1q/2Q1p1NP/PPPNRPP1/R5K1 w - -|d2f3 e3f2 e2f2 h4g3|1375|ajcnarabcp|Latvian_Gambit_Mlotkowski_Variation|game/3NTsT8lC#37|29037
+PCT7G|4rrk1/ppp3pp/2n5/3p4/8/QBN1K1Pb/PPPP3P/R1B4R w - -|c3e4 e8e4 e3d3 f8f3|1334|bibkabcp|Latvian_Gambit_Mlotkowski_Variation|game/JTdB8CiS#29|4156
+6iZ05|r1bqkb1r/ppp3pp/2n2n2/4p1B1/4p3/P1N2N2/1PP2PPP/R2QKB1R w KQkq -|c3e4 d8d1 a1d1 f6e4|1391|cmbeaacp|Latvian_Gambit_Other_variations|game/tUnpsoT2#15|5849
+iRhk6|rn1qkb1r/ppp3pp/3p4/4N3/2B3b1/2N5/PPPP1P2/R1BQK2R b KQkq -|g4d1 c4f7 e8e7 c3d5|1386|bibkaacp|Latvian_Gambit_Mlotkowski_Variation|game/KKikxyBS/black#20|5421
+6FIks|4rrk1/ppp3pp/2pb4/8/4bBB1/3P3P/PPP2PP1/R4RK1 b - -|e4g2 f4d6 g2f1 d6f8 f1h3 g4h3|1395|cmcqab|Latvian_Gambit_Fraser_Defense|game/STpWvKTe/black#30|1613
+yW8zx|rnb2rk1/ppppq1pp/8/5PB1/4n3/1N6/PPP1B1PP/RN1Q2KR b - -|e7g5 d1d5 g8h8 d5e4|1356|cmapaacp|Latvian_Gambit_Mason_Countergambit|game/s8zMdKeH/black#20|4186
+vfRW9|rnb1kbnr/ppp4p/6q1/3pQ3/8/8/PPPPBPPP/R1B1K2R b KQkq -|f8e7 e2h5 g8f6 h5g6|1388|cmcsaaascp|Latvian_Gambit_Mlotkowski_Variation|game/zW82tiO0/black#18|25892
+QftfR|r6r/ppB1k1pp/4b3/3P4/B6q/4n3/PPP3P1/RN1Q1RK1 b - -|e3d1 d5d6|1361|bibjabco|Latvian_Gambit_Mason_Countergambit|game/eladEGHT/black#32|1579
+CAxrx|r2qk3/pp6/5r1p/2pP4/3n3Q/N2b4/PPP3PP/2KR3R w q -|d1d3 f6f1 h1f1 d8h4|1338|cmamabcp|Latvian_Gambit_Fraser_Defense|game/0kwWxtxj#37|24900
+aWSTO|rnbq1bnr/ppp1k3/6Q1/3p4/2BPp3/8/PPP2PPP/RNB1K2R b KQ d3|d5c4 c1g5 e7d7 g5d8|1301|cmaacpav|Latvian_Gambit_Mayet_Attack|game/IdncKfJC/black#16|3625
+zF3yf|r4knN/ppp2Bpp/8/8/7b/1PN2n2/P1PP3P/R1BK1b2 b - -|g8f6 c1a3 c7c5 a3c5|1344|bibkabcp|Latvian_Gambit_Mayet_Attack|game/PM954J0u/black#34|14766
+673yU|r1b1qrk1/pppp2pp/2n2n2/4p1B1/4P3/P1P2N2/2P1BPPP/R2Q1RK1 b - -|f6e4 d1d5 g8h8 d5e4|1306|cmapaacp|Latvian_Gambit_Other_variations|game/dGbPxTcU/black#20|1066
+zAax2|r2qk3/ppp5/3b1p2/3Npb1r/3n4/P1PP1p1P/1P3P2/R2QKB1R b KQq -|d4c6 d1f3 h5h6 f3f5|1372|cmabcp|Latvian_Gambit_Clam_Gambit|game/aq1Nyz3B/black#30|9452
+1U7oE|r2q1rk1/ppp3pb/2n2n1p/8/3p3N/P2P2P1/1P1B1PBP/R2QK2R b KQ -|h7d3 d1b3 f8f7 b3d3|1313|cmapaacp|Latvian_Gambit_Other_variations|game/8Sv4JGJ9/black#30|27680
+agPkT|r1b2k2/pp4p1/1q1b3p/2p2r1Q/1n2N3/1N1B4/PPP2PPP/R4RK1 w - -|h5g6 d6h2 g1h2 b6g6|1327|cnamcsabcp|Latvian_Gambit_Mlotkowski_Variation|game/oTZSXoy8#35|19723
+rVUYC|r4n1Q/pp2qk2/5np1/1Bp2b2/5R2/2N2P2/PP2p1PP/R5K1 w - -|b5e2 e7e3 g1f1 e3f4|1393|cmapabcp|Latvian_Gambit_Other_variations|game/JBjJ6FQF#37|2647
+TJMz3|r1bq1b1r/p1ppk1pp/2p2n2/8/3Qp3/1B6/PPP2PPP/RNB1K2R b KQ -|c8a6 d4e5|1312|bibjcoaa|Latvian_Gambit_Mason_Countergambit|game/8iorGqHH/black#18|2739
+EUFwt|5rk1/ppp3pp/2pb1r2/8/4Q3/3B2Pq/PPP2P1P/R4RK1 b - -|d6c5 e4c4 f8f7 c4c5|1372|cmapcsabcp|Latvian_Gambit_Fraser_Defense|game/rkQb3qyN/black#34|1191
+n8Rvb|r4rk1/pp1n2pp/2p5/8/3Pp3/6qb/PPP1BRN1/R1BQ2K1 w - -|c1f4 f8f4 e2c4 g8h8|1350|cnbbabascp|Latvian_Gambit_Mlotkowski_Variation|game/C1QIsBMc#33|2794
+XKOoH|rnbk2r1/ppp5/8/6q1/2p1Q3/8/PPPP1PPP/RNB1K2R w KQ -|b1c3 g8e8 e1g1 e8e4|1379|cmcsabascp|Latvian_Gambit_Mayet_Attack|game/KqFZO5uA#23|4217
+5vGUx|rnbqkb1r/pppp2pp/8/4N3/4n3/8/PPPPQPPP/R1B1KB1R b KQkq -|e4f6 e5c6 d8e7 c6e7|1399|cmambaaacp|Latvian_Gambit_Mlotkowski_Variation|game/BsiriZ6e/black#12|6867
+CPPkk|r2qkbnr/1pp3pp/p2p4/4N3/2B1Ppb1/2N5/PPP2PPP/R1BQR1K1 b kq -|g4d1 c4f7 e8e7 c3d5|1313|bibkaacp|Latvian_Gambit_Mlotkowski_Variation|game/el8IfZsD/black#18|13348
+IJOnt|r1b2rk1/ppb1n1pp/2p2q2/3pn3/3PpPB1/N1P1B3/PP4PP/R2Q1RK1 w - -|f4e5 f6f1 d1f1 f8f1 a1f1 c8g4|1388|cmarcqab|Latvian_Gambit_Other_variations|game/kjLrlnT7#27|7676
+RdthO|rnbq1rk1/ppp3pp/3p1n2/2b1p3/4P3/NP3N2/PBP1BPPP/R2QK2R b KQ -|f6e4 d1d5 g8h8 d5e4|1359|cmapaacp|Latvian_Gambit_Other_variations|game/ZX9tSBPi/black#16|1127
+nic2z|rn1q1rk1/pp2b1p1/2p4P/3pNbp1/3Pp1Q1/2N5/PPP2P2/R1B1K2R b KQ -|f5g4 h6h7 g8h8 e5g6|1365|ajarcsbibkabcp|Latvian_Gambit_Mlotkowski_Variation|game/0304o0vO/black#36|2455
+baGNr|rnb1k2r/ppppn2p/3N2B1/7Q/3Pp3/8/PPPK1PqP/RN6 b - -|e8f8 h5h6 f8g8 g6f7|1327|brbibkabcp|Latvian_Gambit_Mayet_Attack|game/kIMTU09D/black#26|330
+gBJU8|2krrb2/ppp3qp/3p2p1/5b2/3n3P/2NPB3/PPPQ1PP1/2KR1B1R w - -|e3h6 g7h6 d2h6 f8h6|1364|cmaacp|Latvian_Gambit_Other_variations|game/sIdxDMhq#29|3914
+3M7t8|r5k1/1pp3p1/2np1r1p/p3p3/3PPpb1/5N2/PPP1BPPP/2KR3R b - -|c6d4 f3d4 g4e2 d4e2|1300|cmabcp|Latvian_Gambit_Other_variations|game/SRQQJ7vc/black#30|656
+S3gEx|1r1r3k/p1p3pp/2B5/4bb2/4R3/2P5/PP3PPP/RN4K1 w - -|b1a3 f5e4 c6e4 b8b2|1343|cnabcp|Latvian_Gambit_Mayet_Attack|game/JWL7jcUe#35|880
+nL4q0|r1bk1b1r/ppp1q1p1/2p2n1p/8/2BPp2B/8/PPP2PPP/RN1QK2R b KQ -|c8g4 h4f6 g4d1 f6e7 f8e7 e1d1|1347|cmcqaaas|Latvian_Gambit_Other_variations|game/EDccKP8x/black#20|673
+iaKcu|r2q1r1k/pppbb1p1/2n3QB/7n/2B1p3/2N5/PPP2PPP/R4RK1 b - -|d7e8 h6g7 h5g7 g6h6|1360|apbibkabaucp|Latvian_Gambit_Mason_Countergambit|game/AiUZB3k6/black#30|973
+RGQwh|2kn1bnr/ppp3pp/8/4pq2/2B5/2N5/PPP2PPP/R2QR1K1 w - -|e1e5 f5e5 d1g4 c8b8|1340|cmbbaqabcp|Latvian_Gambit_Mayet_Attack|game/3zo7ciJP#27|785
+k5Fhv|r2q1bQ1/ppp5/2n2kp1/8/4p3/8/PPPP1PPP/R1B2RK1 w - -|f2f3 f8c5 g1h1 d8g8|1380|cmamabcp|Latvian_Gambit_Mlotkowski_Variation|game/IESc7ppP#25|908
+kKUTG|rnbqkbnr/pppp2pp/8/4p3/3Pp3/8/PPP2PPP/RNBQKBNR b KQkq -|e5d4 d1h5 g7g6 h5e5 d8e7 e5h8 e7g7 h8g7|1340|cmapaacr|Latvian_Gambit_Mason_Countergambit|game/VWq9NLhK/black#8|623
+CslJr|r3k2N/ppp3pp/3b1n2/4q3/4pB2/1BN2nP1/PPP2PKP/R2R4 b q -|e5h5 b3f7 h5f7 h8f7|1357|cmakapabcp|Latvian_Gambit_Corkscrew_Gambit|game/s384GZEv/black#30|472
+s6hYO|rnbq1bnr/pp3Qpp/2pk4/3pN3/3PpB2/2N5/PPP2PPP/R3KB1R b KQ -|g8h6 e5c4|1376|baanbibjcoaa|Latvian_Gambit_Other_variations|game/ViN34kvz/black#16|632
+Ln2bO|rnbq1bnQ/ppp2k2/6p1/3p4/4p3/2N5/PPPP1PPP/R1B1KB1R w KQ -|h2h4 f8g7 h8g7 f7g7|1317|cmaacp|Latvian_Gambit_Other_variations|game/rNGKgdQB#15|330
+zT44k|r2q2n1/ppp2kbQ/5np1/3N3b/4P3/6P1/PPP2P1P/R1B1KB1R w KQ -|d5f6 d8d1|1395|bibjabco|Latvian_Gambit_Other_variations|game/6zh9Mf1B#25|332
+cFy2e|rnb1k1nr/pppp2pp/8/4N2Q/3Ppq1P/2P5/P1P2PP1/R3KB1R b KQkq -|g7g6 e5g6 g8f6 g6f4 f6h5 f4h5|1322|cmambacqab|Latvian_Gambit_Mason_Countergambit|game/aPvB2w30/black#18|777
+QMuII|rn1q1rk1/ppp3pp/8/3pNbB1/6n1/2NP4/PPP1BKPP/R2Q3R w - -|f2g1 d8g5 e5g4 f5g4|1392|cmaqaacp|Latvian_Gambit_Other_variations|game/m98RGi7W#19|670
+ejO2p|rnb1kb1r/ppp1q1pp/3p1n2/4Np2/3PP3/2N5/PPP2PPP/R1BQKB1R w KQkq -|c3d5 f6d5 d1h5 g7g6|1319|cmaacp|Latvian_Gambit_Greco_Variation|game/P0sZCv9Q#11|869
+ZT7bv|r3qrk1/p3b1p1/2ppb2p/3n2P1/1pQ1N2P/4B3/PPPN1P2/2KR3R b - -|d5e3 c4e6 e8f7 e6f7|1332|cmaqarabcp|Latvian_Gambit_Mason_Countergambit|game/MUL5Xl0K/black#36|652
+v87uH|r1bqr2k/ppp3pp/5b2/4n3/2Q5/2P1B1N1/PP2BPPP/R3K2R w KQ -|c4d4 e5f3 e2f3 f6d4|1300|cmamabcp|Latvian_Gambit_Mlotkowski_Variation|game/B1DvPwve#31|571
+KWM0k|r1bqk2N/ppp1b2p/5n2/3p4/3np3/6Q1/PPPP1PPP/RNBK1B1R w q -|c2c3 c8g4 f2f3 e4f3 g2f3 g4f3 g3f3 d4f3|1388|cmapaacr|Latvian_Gambit_Other_variations|game/nkB4BWZk#19|879
+6isoe|r1b2rk1/ppp3p1/1n1bR1Np/3P1p2/3P4/1B6/PPP1QPPP/RNq3K1 w - -|e2f1 d6h2 g1h2 c1f1|1398|cnbcarabcp|Latvian_Gambit_Mayet_Attack|game/30IWc7av#29|775
+s3c7w|rnbqkb1r/ppp3pp/3p1n2/4NP2/8/8/PPPP1PPP/RNBQKB1R w KQkq -|f1b5 c7c6 b5e2 d6e5|1362|cmbbaacp|Latvian_Gambit_Other_variations|game/xV15yL3a#9|262
+tGgVg|rnb2rk1/p7/2p4p/1p1p2qP/3P2N1/5pQ1/PPP3P1/1K1R1B1R b - -|f3g2 g4h6 g8h8 g3g5|1388|cnamarabascp|Latvian_Gambit_Mason_Countergambit|game/Cn7Nbq2L/black#32|412
+udzfx|rn2k1nr/ppp1bqpp/3p4/8/5PQ1/2NB4/PPP2KPP/R1B1R3 b kq -|g8f6 g4c8|1323|bibjabco|Latvian_Gambit_Other_variations|game/WVsqxUZf/black#26|519
+K9I7K|rn1q1rk1/1pp3pp/p2p1n2/6B1/4b3/2P2NP1/PP3KBP/RN1QR3 w - -|e1e4 f6e4 f2g1 e4g5 f3g5 d8g5 d1d5 g5d5|1358|cmaqabcr|Latvian_Gambit_Other_variations|game/J5nWIySK#25|475
+OuzTK|r1b1kb1r/ppp1q2p/5n2/4npB1/8/5N2/PPP2PPP/RN1QKB1R w KQkq -|g5f6 e5f3|1382|anbxbibjcoaa|Latvian_Gambit_Greco_Variation|game/7JdDkmKq#19|723
+Gu1vd|rn2N2k/pp2q1pp/5n2/2b5/2Q5/4p1N1/PPP2PPP/R3KB1R w KQ -|e8f6 e3f2 e1d2 e7e3 d2d1 e3e1|1309|ajakbaancqbiblab|Latvian_Gambit_Mlotkowski_Variation|game/syaZqO4m#37|802
+syWOc|rnbqk2r/ppp3pp/5n2/3Nb1B1/3Pp3/8/PPP2PPP/R2QKB1R w KQkq -|d4e5 d8d5 d1d5 f6d5|1366|cmaacp|Latvian_Gambit_Mason_Countergambit|game/m2TyfpIq#15|422
+PEK6I|r2qkb1r/ppp3pp/2p2n2/5bB1/3Pp1P1/2N5/PPP1BP1P/R2QK2R b KQkq -|h7h6 g5f6 d8f6 g4f5|1351|cmaacp|Latvian_Gambit_Mason_Countergambit|game/6Dok10Vi/black#18|1612
+OejCf|r4k2/ppp4p/2n5/6q1/4ppP1/3P4/PPP3PP/RNBK1R2 b - -|a8d8 f1f4 f8g8 f4f8 d8f8 c1g5|1373|cmamaocqcsctab|Latvian_Gambit_Fraser_Defense|game/zX3JgfoZ/black#34|15698
+LcGM4|rn2k2N/pp2q1pp/2p2n2/3p4/6b1/1BP2p2/PPP3PP/R1BQ1RK1 w q -|f1e1 f3f2 g1f2 g4d1 e1e7 e8e7|1391|ajcmamcqab|Latvian_Gambit_Mlotkowski_Variation|game/i9wv0XbM#23|878
+WxKsC|rnbq1bnQ/pppp1k2/6p1/8/4p3/8/PPPP1PPP/RNB1KB1R w KQ -|h2h4 f8g7 h8g7 f7g7|1307|cmaacp|Latvian_Gambit_Other_variations|game/e6TWVsJN#13|299
+nZZuU|r4rk1/pp3qpp/2n1b3/3p4/1b1Pp3/4N1P1/PP1B1P1P/R2QKB1R w KQ -|f1g2 f7f2|1306|akcsbibjabco|Latvian_Gambit_Mlotkowski_Variation|game/BIzMdrY1#31|609
+BmCjz|r2qk2N/pppbb2p/5n2/4Q3/2B1p3/8/PPn2PPP/R1B2K1R b q -|c2a1 c4f7 e8f8 c1h6|1322|bibkabcp|Latvian_Gambit_Mlotkowski_Variation|game/VuLJGvsc/black#28|208
+GsUKZ|r4rk1/ppp3pp/2n5/1B1q4/Qb1Pp3/8/PP3PPP/R1B2RK1 b - -|b4d6 b5c4 d5c4 a4c4|1312|cncsabascp|Latvian_Gambit_Clam_Gambit|game/KCm6th92/black#28|1115
+Utsb3|r1b3kr/pp2q1p1/3R3p/n5NQ/4P3/8/PPP2PPP/2K4R w - -|h1d1 e7g5 h5g5 h6g5 d6d8 g8h7|1332|cmcqab|Latvian_Gambit_Mlotkowski_Variation|game/2SfolGVP#33|329
+2imVS|5rk1/ppp3p1/2n4p/3p2q1/3Pp3/1NP4b/P1P2KPP/R2QRB2 w - -|f2g1 f8f1 g1f1 g5g2|1333|axarbibkabascp|Latvian_Gambit_Other_variations|game/chweakgp#33|181
+rHAAN|r1bqkbnr/ppNp2pp/2n5/4P3/2B5/5Q2/PPP2PPP/R1B2RK1 b kq -|d8c7 f3f7 e8d8 f7f8|1325|bcbibkaacp|Latvian_Gambit_Mayet_Attack|game/xHOwEPPd/black#20|160
+RBckl|r3k2r/ppp4p/2nqbb2/8/3PQ3/2N5/PPP2PPP/R1B1K2R w KQkq -|d4d5 f6c3 b2c3 d6d5 e4d5 e6d5|1355|cmcqab|Latvian_Gambit_Other_variations|game/GZNg8mZh#29|92
+EgGYb|N6r/pp1nq1pp/6k1/6Bb/2Q1n3/2P2p2/P1P2KPP/3R1B1R w - -|f2g1 f3f2|1331|ajbibjabco|Latvian_Gambit_Mlotkowski_Variation|game/0zDqYxHh#35|161
+DE3Pz|rn3rk1/pp4pp/2p5/2bp1b2/8/3B1N2/PPPnRPPP/R1B3K1 w - -|d3f5 d2f3 g2f3 f8f5|1339|cnbearabcp|Latvian_Gambit_Other_variations|game/CZcdthBH#29|325
+IPa37|2k2b1r/pp4pp/4b3/Q2rP3/4pBn1/8/PP2BPqP/2R1KR2 b - -|c8b8 a5c7 b8a8 c7c8 e6c8 c1c8|1368|bqcqbiblabau|Latvian_Gambit_Mayet_Attack|game/nZUneYFv/black#32|463
+BWegu|r4k2/ppp4p/3p4/8/3n1pb1/3B4/PPP2qPP/RN1Q3K w - -|d1g4 f2e1 d3f1 e1f1|1305|arbibkabcp|Latvian_Gambit_Fraser_Defense|game/E0rdHuhe#37|211
+O8bSu|rn2q2r/pp4Q1/2kp4/8/2P5/4p3/P1P2PPP/RN3RK1 w - -|f1e1 e3f2 g1f2 h8f8 g7f8 e8f8|1315|ajaxcnarcqab|Latvian_Gambit_Other_variations|game/3rbdabTp#35|53
+1rRac|r1bq3k/pppp1r1p/1bn2p1B/4pN2/1P2PpQ1/P2P4/2P2PPP/R3KB1R b KQ -|d7d5 h6g7 f7g7 g4g7|1301|arbibkabcp|Latvian_Gambit_Other_variations|game/ZtyYDyVR/black#26|116
+dXzLq|2kr3r/pp2q1pp/2p2b2/4p2b/4Q3/1B3N1P/PPP2PP1/R4RK1 b - -|d8d6 e4f5 c8b8 f5h5|1377|cmapabcp|Latvian_Gambit_Mlotkowski_Variation|game/TIwmzl0i/black#34|145
+irh5T|r5k1/pp1n2pp/2pq1r2/3p4/3P2n1/2NQ1N2/PPP2PPP/4RRK1 w - -|h2h3 f6f3 h3g4 f3d3|1373|cnabcp|Latvian_Gambit_Other_variations|game/sHTVlFl5#31|107
+kRowg|r1b1kb1r/1pp1n1qp/p1p2Np1/8/8/5Q2/PPPP1PPP/R1B1R1K1 b kq -|e8d8 f3d3 e7d5 e1e8|1330|bibkaaascp|Latvian_Gambit_Mlotkowski_Variation|game/WTSKDm3Y/black#24|186
+jnxDD|rnb2b1r/ppp1k1pp/3p1q2/4N2Q/3Pp3/2N5/PPP2PPP/R3KB1R b KQ -|d6e5 c3d5 e7d8 d5f6|1348|cnapaacp|Latvian_Gambit_Other_variations|game/SmwZL6Le/black#16|142
+qcrCL|rnb4r/ppq3p1/2p3k1/3p2B1/1bB1N3/8/PPP2PPP/R2Q1RK1 w - -|c4d5 c7h2|1309|arbibjcoaa|Latvian_Gambit_Mason_Countergambit|game/dCXfDUia#25|79
+or80O|2k1r2r/pp1b2pp/2nP4/2P1qpB1/8/1B6/P1P2PPP/R2QR1K1 w - -|g5d8 e5e1 d1e1 e8e1|1382|cmarcsabcp|Latvian_Gambit_Mayet_Attack|game/UePm1rg4#37|172

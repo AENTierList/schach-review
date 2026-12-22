@@ -1,0 +1,100 @@
+TF35I|r2qr1k1/1pp3p1/p1n3np/2bp1b2/P3p3/2PPN1PP/1P1NQPB1/R1B1K2R w KQ -|e3f5 e4d3 e2e8 d8e8|1214|cmaaascp|Kings_Knight_Opening_Normal_Variation|game/CTT3vnMU#29|4357
+XWJQh|2kr1b1r/1pp2pp1/p1q1bn1p/3pp3/4P3/PP1P1N1P/2P1BPP1/R1BQK2R w KQ -|f3e5 c6c3 c1d2 c3e5|1295|cmapaacp|Kings_Knight_Opening_Normal_Variation|game/Lf8bnmI0#23|27995
+mqo33|r1bqrbk1/ppp3pp/5p2/2P1B3/3P4/1P6/P3QPPP/RN3RK1 w - -|e2c4 c8e6 c4c3 f6e5|1270|cmbbabcp|Kings_Knight_Opening_Normal_Variation|game/3GCDNItX#31|3621
+oaDIS|5rk1/1pp2ppp/qpnp1n2/4p3/1P2P3/3P1N1P/b1RBBPP1/Q5K1 b - -|a2e6 a1a6 b7a6 c2c6|1252|cmabcp|Kings_Knight_Opening_Normal_Variation|game/3SVPSF5a/black#36|12534
+W1FLq|1rb2r1k/1pp1Nppp/p7/4n1N1/2B2P2/8/PP4PP/3R2K1 b - -|e5c4 g5f7 f8f7 d1d8 f7f8 d8f8|1276|bqcqbiblabau|Kings_Knight_Opening_Other_variations|game/JGYR0ACx/black#36|1563
+3rp2c|r4rk1/pp4p1/2p4p/2p1np2/2P1BP2/1P4PP/P1P5/R2R2K1 w - -|e4f3 e5f3 g1f2 f3d4|1276|cnacaqarcp|Kings_Knight_Opening_Konstantinopolsky|game/e711GvdB#35|5831
+WxE1o|r5k1/ppp3pp/1bn4q/3np2P/4NpN1/3P3b/PPP2P2/R1BQ1R1K b - -|h6h5 g4f6 d5f6 e4f6 g7f6 d1h5|1298|cmarcqab|Kings_Knight_Opening_Normal_Variation|game/KKBhXpns/black#34|2252
+26m0r|1k1r1b1r/ppp2ppp/8/3q4/3Np1n1/2P1B3/PP3PPP/3RQRK1 b - -|d5h5 d4c6 b7c6 d1d8|1213|cnamabatcp|Kings_Knight_Opening_Normal_Variation|game/W4K79tU6/black#30|1621
+47YZ2|r2qr1k1/pppbbppp/5n2/4pNQ1/3nP3/3P2P1/PPP3BP/RNB2RK1 b - -|e7f8 f5h6 g8h8 h6f7|1249|cnbcaraaascp|Kings_Knight_Opening_Konstantinopolsky|game/fEvWZ87S/black#24|31496
+56Wdh|r1b2rk1/1pp3pp/1pnp4/4p3/6P1/2PPRB1q/PP3P2/RN1Q2K1 b - -|f8f4 f3d5 g8h8 e3h3|1230|cmamcsabcp|Kings_Knight_Opening_Konstantinopolsky|game/lCo2Eg0Q/black#30|1771
+JEFMQ|r2qk2r/1pp1n1pp/pbnp1p2/8/1P1PP1b1/5NP1/P1N2PBP/R1BQ1RK1 b kq -|b6d4 c2d4 c6d4 d1d4|1282|cmabcp|Kings_Knight_Opening_Konstantinopolsky|game/RWsOJtSV/black#22|2772
+qfLOD|r4rk1/1pp2ppp/1pn5/4B3/1P2P3/Pq3b2/3PQPPP/RR4K1 w - -|e2f3 b3f3 g2f3 c6e5|1263|cmabcp|Kings_Knight_Opening_Normal_Variation|game/c5syZRae#31|1394
+6pLis|r4rk1/ppp2pp1/2np2qp/2b1p2n/4P2P/2NPB1P1/PPP1QPKN/R3R3 w - -|e3c5 h5f4 g2g1 f4e2|1232|cnabascp|Kings_Knight_Opening_Normal_Variation|game/OOYgNor4#31|2906
+zNV64|rn1q1rk1/5p1n/2pp3Q/pp2pP2/4P2b/2NP3B/PPP2P1K/R4R2 b - -|d8g5 f1g1 g8h8 g1g5|1284|cmabascp|Kings_Knight_Opening_Other_variations|game/wl0uSvyV/black#36|5930
+FEjen|r1b2rk1/1ppp1ppp/3q4/p7/1n1P4/1QP2NP1/P3BP1P/R3R1K1 b - -|a5a4 b3b4 d6b4 c3b4|1235|cmabcp|Kings_Knight_Opening_Konstantinopolsky|game/Hk3Uh4kR/black#28|2303
+xdJo0|r2k1r2/ppp1n1p1/3p3p/3Bp3/3NPqb1/P1NP4/1PP3PP/R2QR2K b - -|g4d1 d4e6 d8d7 e6f4|1224|cmapabcp|Kings_Knight_Opening_Normal_Variation|game/4TjdFvFa/black#34|10256
+lZBZW|r3k2r/1pp1bpp1/p2p4/3Np2p/1PPnP1nq/P2PB3/5PBN/R2Q1RK1 w kq -|h2f3 d4f3 d1f3 h4h2|1226|arbibkabcp|Kings_Knight_Opening_Normal_Variation|game/4xcN55aI#33|1989
+w6Msi|rnbq1r1k/pppp1Bp1/2nb3p/4p1NQ/4P3/8/PPPP1PPP/RNB2RK1 w - -|h5g6 d8g5 g6g5 h6g5|1217|cmaacp|Kings_Knight_Opening_Other_variations|game/fpT2JenK#15|26733
+qANTd|2kr3r/1pp1qp1p/1p1p4/4n3/Q3P3/2PBB1PP/bP3P2/2KR3R b - -|a2e6 a4a8 c8d7 d3b5 c7c6 a8b7|1254|cncqabat|Kings_Knight_Opening_Normal_Variation|game/tKVobOeR/black#34|2854
+WsOKH|r2q1br1/1p1n2pk/p2pbn1p/2PNp3/1P2P3/P1P1BQ2/B4PPP/R4RK1 b - -|d6c5 d5f6 d8f6 f3f6 d7f6 a2e6|1246|cmalcqab|Kings_Knight_Opening_Normal_Variation|game/4qaaUeeI/black#36|2289
+mnGsS|r2qk2r/bpp2pp1/p2pbn1p/8/4P3/5N1P/PP2BPP1/R1BQR1K1 b kq -|f6e4 d1a4 c7c6 a4e4|1290|cmapaacp|Kings_Knight_Opening_Normal_Variation|game/jakPfNvH/black#26|16450
+SfGcx|5rk1/pppnq1pp/3p4/3Pn3/2N1B3/6PP/PPP1Q3/R5K1 b - -|e5c4 e4h7 g8h7 e2e7|1295|cmamarabcp|Kings_Knight_Opening_Konstantinopolsky|game/svlon75G/black#36|1589
+hOcVt|r2k3r/p1pp2pp/bp3p2/n2B3Q/3P4/2PqBN2/P4PPP/R3K2R w KQ -|f3e5 d3c3 e3d2 c3a1|1273|cnapabcp|Kings_Knight_Opening_Other_variations|game/yQmJLQ7y#31|19695
+r0OHR|r2qk1nr/ppp2ppp/3p2b1/2b1p3/3nP1P1/2NPBN1P/PPP2P2/R2QKB1R w KQkq -|f3d4 e5d4 e3d2 d4c3|1206|cmapcsaacp|Kings_Knight_Opening_Normal_Variation|game/4tgSicXD#17|11323
+iGLBJ|r1bqk2r/pppp1pp1/7p/2b5/4P1Q1/P1N3P1/1Pn1KP1P/R1B2B1R b kq -|c2a1 g4g7 c5d4 g7d4|1242|cmabcp|Kings_Knight_Opening_Konstantinopolsky|game/6h5VSSof/black#20|4761
+OMT6Y|r1k4r/ppp2p1p/4b3/5p2/4p1P1/P1P2P2/2P1B2P/2KR2R1 b - -|h8g8 g4f5 g8g1 d1g1|1204|cmaccp|Kings_Knight_Opening_Normal_Variation|game/N4GJLFJW/black#36|1726
+OdQ8p|r3r1k1/ppp2pp1/3p1b1p/3P4/P2PB1q1/2PQ4/5PPP/R4RK1 w - -|h2h3 g4e4 d3e4 e8e4|1264|cmabcp|Kings_Knight_Opening_Normal_Variation|game/IBeqOp8n#35|2213
+sOaKK|r1b1k2r/ppppnppp/5q2/4n3/3QP3/2N5/PPP2PPP/R1B1KB1R w KQkq -|f1e2 e5f3 g2f3 f6d4|1244|cmamaacp|Kings_Knight_Opening_Normal_Variation|game/Dx2qAWqb#15|2930
+jd1tq|r4rk1/ppp2p1p/3p2p1/3Pp3/P3R3/1P1P1QPq/1BPb1P2/R5K1 b - -|f7f5 e4h4 h3h4 g3h4|1209|cnabcpaw|Kings_Knight_Opening_Konstantinopolsky|game/LtKO6MGQ/black#34|11699
+fFhD8|r3nrk1/1ppq2pp/1bnp4/p2P1p1b/P3P3/1N3NPP/1P3PB1/R1BQR1K1 b - -|c6e5 f3e5 h5d1 e5d7|1205|cnaacp|Kings_Knight_Opening_Konstantinopolsky|game/zAccykh9/black#30|3199
+zzkmT|r4rk1/1p3ppp/1b2b3/1Pp5/p1PpP2q/P4B1P/N2B1PP1/2Q2RK1 b - -|d4d3 d2g5 h4g5 c1g5|1284|cmabcpaw|Kings_Knight_Opening_Normal_Variation|game/VHhHsCGm/black#36|3412
+349PU|r3k2r/pppq1pp1/3p1n2/4pP1p/3nP2P/2NP3P/PPP3Q1/R1B2RK1 w kq -|g2g7 h8g8 g7g8 f6g8|1263|cmabascp|Kings_Knight_Opening_Konstantinopolsky|game/Eze7Bgo0#29|4157
+Ukg4u|r1b1r3/ppp1kppQ/3p1qn1/4p1N1/4P2P/1P1PP3/1PP5/RN2KR2 b Q -|f6f1 e1f1 e8h8 h7g7|1206|cnaqabcp|Kings_Knight_Opening_Normal_Variation|game/5eI7oOAX/black#34|2961
+WHN5O|r1bqr1k1/pp3pp1/3p3p/2p5/3QP3/1P4PP/P1P1NKB1/R1B5 w - -|d4c4 d8f6 g2f3 f6a1|1281|cnapabcp|Kings_Knight_Opening_Konstantinopolsky|game/VOMnnGMC#35|1539
+m4YHQ|r3kbnr/ppp3pp/3q4/4p3/3Np1b1/2NQ4/PPPP1PPP/R1B1K2R w KQkq -|c3e4 d6d4 d3d4 e5d4|1226|cmaacp|Kings_Knight_Opening_Normal_Variation|game/wyJ1dstT#19|2619
+uRHyR|r1bqk2r/ppp1n1pp/2np4/2b1pP2/2B4N/1P1P4/PBP2PPP/RN1QK2R b KQkq -|e7f5 d1h5 g7g6 h4g6|1217|cnaacp|Kings_Knight_Opening_Normal_Variation|game/UGSZ4VNd/black#16|2929
+pyfuq|2kr3r/ppp1n3/5p2/QP2p1pp/P7/3q3P/5PPN/2R2RK1 b - -|c8b8 a5c7 b8a8 c7e7|1204|cmapabcp|Kings_Knight_Opening_Normal_Variation|game/lgAX43RS/black#38|10600
+od6OU|r2q1r2/p1p2bkp/2p3P1/5p2/8/P2P2P1/1PP1QP2/2KR3R b - -|h7g6 e2e5 d8f6 h1h7 g7h7 e5f6|1246|cnbccqab|Kings_Knight_Opening_Normal_Variation|game/wlksv9RA/black#36|6673
+gAllF|r1b1k2r/pp3ppp/1b1p4/4p1B1/2B1PPn1/3Q4/PP4PP/R6K w kq -|d3d6 g4f2 h1g1 f2e4 d6b6 a7b6|1243|cnambaarcqab|Kings_Knight_Opening_Other_variations|game/aWMzHT5h#33|1543
+535Bz|r1bq1rk1/ppp2pp1/3p3p/2PNn3/4P3/8/PPP2PPP/R2QKB1R w KQ -|d1h5 c8g4 h5g4 e5g4|1289|cnabcpaw|Kings_Knight_Opening_Normal_Variation|game/nFAxltP9#21|6343
+tKn2z|1r1q1rk1/2p1bpp1/4bn1p/4N3/1P2P3/P2P3P/1B2QPP1/R4RK1 b - -|e7d6 e5c6 d8d7 c6b8|1255|cmapabcp|Kings_Knight_Opening_Normal_Variation|game/PrcrRpIb/black#34|4648
+uNqLO|1r1q1rk1/ppp3pp/1b2bp2/3n1n2/2NP4/2PN2P1/PP3PBP/R1BQ1RK1 w - -|d3f4 d5f4 c1f4 e6c4|1297|cmamabcp|Kings_Knight_Opening_Konstantinopolsky|game/UuZRPjcY#27|6952
+Rb3pc|r1bqr3/ppp3p1/3b4/5k2/2B1p2Q/1P6/P1P3PP/RN3RK1 b - -|f5g6 c4f7|1294|bibjabcbco|Kings_Knight_Opening_Normal_Variation|game/n7n6SYJ9/black#36|3087
+mx5kD|r2qk2r/ppp1bppp/2p2n2/6B1/4PQb1/2N5/PPP2PPP/R3KB1R b KQkq -|h7h6 g5f6 e7f6 f4g4|1278|cmalaacp|Kings_Knight_Opening_Normal_Variation|game/bNNvl5SL/black#22|12268
+DxxHQ|r2k4/1p2npp1/2p1bq1r/p1p1p2p/3nP3/P1NP1N1P/1PPQBPP1/2R2RK1 w - -|d2g5 d4f3 e2f3 f6g5|1293|cnarabcp|Kings_Knight_Opening_Normal_Variation|game/TeKRNEi4#29|1253
+XIlqj|r3k2r/1pp1bpp1/2qp3p/pN2P1n1/P7/1P4P1/1BP2P1P/R1Q2RK1 w kq -|e5d6 g5h3|1220|bibjabco|Kings_Knight_Opening_Normal_Variation|game/7LmRaIQA#31|3401
+hDBTN|r3r1k1/pbp1qpp1/7p/4N3/5P2/P1N1Q3/1P4PP/R2R2K1 w - -|d1d7 e7d7 e5d7 e8e3|1254|cmamabcp|Kings_Knight_Opening_Other_variations|game/cbdsrZU8#35|3113
+i8UGB|r1b1k2r/pp1p1ppp/2pq4/4n3/4P1n1/P1N1B3/1PP1BPPP/R1Q1K2R w KQkq -|e1g1 e5f3 g2f3 d6h2|1210|amarbibkaaaucp|Kings_Knight_Opening_Normal_Variation|game/KCnCtBCW#23|1395
+p3f1N|r4rk1/pppn1ppp/3p4/4p3/2P1PqP1/1P1Qb2P/PBP1R1B1/1K5R b - -|d7c5 d3e3 f4e3 e2e3|1282|cmabcp|Kings_Knight_Opening_Normal_Variation|game/TNC99T47/black#34|2018
+buDdz|rnb3k1/ppb3p1/2pqp2p/8/3Q2P1/3B1r2/PPP2P1P/RNB1R1K1 w - -|d4e4 d6h2 g1f1 h2f2|1269|arbibkaacp|Kings_Knight_Opening_Other_variations|game/1s0GxYgU#31|2573
+nX3sm|2kr3r/ppp2ppp/2n4n/2q1p1N1/8/2N1P1P1/PPP2QKP/R4R2 b - -|h6g4 f2f5 c8b8 f5g4|1279|cmapabcp|Kings_Knight_Opening_Konstantinopolsky|game/bM4A4WeF/black#28|14273
+mCq2R|r1bqk2r/ppp2pp1/3p1n1p/8/3bP3/P1NP4/1P2BPPP/R1BQ1RK1 b kq -|c8e6 d1a4 c7c6 a4d4|1276|cnapaacp|Kings_Knight_Opening_Normal_Variation|game/bayoRLGL/black#20|1789
+moESw|r1b1k2r/ppppnppp/5q2/2b1p3/3nP3/3P1NP1/PPP2PBP/RNBQ1RK1 w kq -|c1g5 d4f3 d1f3 f6g5|1222|cmapaacp|Kings_Knight_Opening_Normal_Variation|game/tRoVCtIT#13|3355
+I6MKN|rnb3Br/ppppk1pp/8/4q3/8/8/PPP2KPP/RNBQ3R b - -|h8g8 h1e1 g8f8 f2g1|1274|cnbbabascp|Kings_Knight_Opening_Other_variations|game/mOKEUxOI/black#22|421
+1juSt|r4rk1/2p3p1/p1np2qp/1p2p3/4P3/2PQ1N1P/PP3PP1/3R1RK1 b - -|f8f6 d3d5 g8h7 d5c6|1282|cmapabcp|Kings_Knight_Opening_Normal_Variation|game/DIVh0OrP/black#34|295
+MjuPI|2kr3r/ppp2p1p/2n3p1/2b1p3/4P3/2Pp2P1/PP1Qq1BP/RNBR3K w - -|d2e2 d3e2 d1d8 h8d8|1233|ajcmabcp|Kings_Knight_Opening_Konstantinopolsky|game/Bxtxmo3o#33|921
+18vvx|r1b3kr/p2nnpb1/2p4p/q3P1p1/1p1N4/2NBB2P/PPPQ1PP1/2KR3R w - -|d4b3 b4c3 b3a5 c3d2|1250|ajcmabatcp|Kings_Knight_Opening_Other_variations|game/LcjckqXs#31|2180
+p7Vok|4rrk1/pppq2pp/3p4/4n3/3BB3/2P3PP/PP5K/RN1Q4 b - -|e5c4 e4d5 g8h8 d5c4|1285|cnapabcp|Kings_Knight_Opening_Konstantinopolsky|game/dKLky9lN/black#36|537
+1lO6X|rnb1k2r/ppp2pp1/3p1n1p/4q3/2B1P3/2N5/PPP2PPP/R1BQ1RK1 w kq -|f2f4 e5c5 g1h1 c5c4|1276|cmapaacp|Kings_Knight_Opening_Other_variations|game/A3KgwqSt#17|496
+sWGIO|r4rk1/ppp2ppp/8/4p3/8/1PN3q1/PBPP1b2/1R1Q1R1K w - -|c3e4 g3h3|1206|bibjabco|Kings_Knight_Opening_Normal_Variation|game/Ic7sdftg#35|860
+8oRdT|r3kb1r/ppp2ppp/5n2/3qp3/N2n2b1/5NP1/PPPP1PBP/R1BQR1K1 w kq -|e1e5 d5e5 f3e5 g4d1|1297|cmaacp|Kings_Knight_Opening_Konstantinopolsky|game/GjuMPr4G#19|958
+A3wQE|r1bqr1k1/p1p2ppp/2p5/2bpP3/5Pn1/2N3PB/PPP4P/R1BQRK2 b - -|g4h2 f1g2 c8h3 g2h3|1241|cmaacp|Kings_Knight_Opening_Konstantinopolsky|game/5Qhej7ak/black#28|419
+6UHCY|r7/pNpkn2Q/2n2p2/b3p3/4P3/3P4/P2B1PPP/qN2KB1R w K -|b7a5 a1b1 e1e2 c6d4|1264|cmaqabcp|Kings_Knight_Opening_Normal_Variation|game/lOYn8XVN#33|285
+zJQTa|r1bqk2r/ppp2ppp/8/2b5/8/5N2/PPP1Q1PP/RN3R1K b kq -|c8e6 e2b5 c7c6 b5c5|1250|cmapabcp|Kings_Knight_Opening_Normal_Variation|game/uOjD1saD/black#24|210
+651h5|r2qkb1r/ppp1nppp/3p4/n3N2b/2B1P3/2N4P/PPPP1PP1/R1BQ1RK1 b kq -|h5d1 c4f7|1210|akbibjcoaa|Kings_Knight_Opening_Normal_Variation|game/WLiaIaeQ/black#16|263
+aEScf|r4r1k/ppp2p1p/3p1p2/2b5/5qPQ/1P1P4/P1K2P1P/RN2R3 b - -|c5b4 e1e4 f4g5 h4g5 f6g5 e4b4|1264|cmcqab|Kings_Knight_Opening_Normal_Variation|game/DoMCaNta/black#34|650
+ETbgU|r3k2r/ppp1bppp/4qn2/4P3/8/5QP1/PPP2PBP/R1B1R1K1 w kq -|e5f6 e6e1 g2f1 e7f6 f3e3 e1e3|1258|cmaqbearcqab|Kings_Knight_Opening_Normal_Variation|game/QAKmMZBy#27|578
+PAhcC|r1bq1rk1/1pp3p1/2np1n1p/1Nb1p3/2P1P3/P4N1P/1B1QBPP1/3R1RK1 b - -|f6e4 d2d5 f8f7 d5e4|1223|cmapabcp|Kings_Knight_Opening_Normal_Variation|game/bRVuosjF/black#32|964
+4Wild|r3r1k1/1ppq1p2/1p1p1nnQ/8/4P1b1/P2P1N2/1PP1B1PP/R4RK1 b - -|d7e6 f3g5 g4e2 g5e6|1232|cmabcp|Kings_Knight_Opening_Normal_Variation|game/vxAa9asb/black#34|472
+6uhrY|3r1rk1/ppp3pp/2n2n2/2b5/4p3/P1N2N1P/1PP2PP1/R1B1R1K1 w - -|c3e4 f6e4 e1e4 d8d1 e4e1 d1e1|1289|cmarcqab|Kings_Knight_Opening_Normal_Variation|game/bBlPPq9B#27|1123
+YyZHm|r1bq1r2/2p2B1k/p2p1n1p/1pb1p3/4P2N/P1NP2QP/1PnK1PP1/R6R b - -|c2a1 g3g6 h7h8 g6h6 f6h7 h4g6|1281|bccqbiblab|Kings_Knight_Opening_Normal_Variation|game/fiSMp7W3/black#28|915
+xUz06|r3k2r/pppq1pp1/1bnp3p/4P2b/4n3/1NP2NPP/PP3PB1/R1BQ1RK1 b kq -|c6e5 f3e5 b6f2 f1f2 h5d1 e5d7|1295|cncqab|Kings_Knight_Opening_Konstantinopolsky|game/YsMPJ9dy/black#24|225
+92mw2|r1b3k1/p1p2ppp/2p5/3pq3/8/2NQ3P/PPP2PP1/R4K2 b - -|a7a5 a1e1 c8f5 e1e5 f5d3 c2d3|1291|cmaccq|Kings_Knight_Opening_Normal_Variation|game/NG4TbrPs/black#36|832
+j527l|r1bqk2r/pppnbppp/3p4/3Pp3/4Q3/2P2N2/PP3PPP/RNB1KB1R w KQkq -|c1g5 e7g5 f3g5 d8g5|1204|cmaacp|Kings_Knight_Opening_Normal_Variation|game/47FGaSaZ#17|429
+RZ5pg|r3k2r/2p1bppp/p1Pp4/8/8/pPq3P1/P1P1BP1P/R2Q1K1R b kq -|c3c6 e2f3 d6d5 f3d5 c6f6 d5a8|1250|cncqabav|Kings_Knight_Opening_Normal_Variation|game/NhMjBCdD/black#34|349
+4cLWh|r4rk1/2p2pp1/2pp3p/p3p3/4P1n1/P2PPN1q/1PPN1Q2/R4RK1 w - -|f2g2 h3g2 g1g2 g4e3 g2f2 e3f1|1222|cmaxaoapcqab|Kings_Knight_Opening_Normal_Variation|game/40hVLAV5#31|219
+V0Bh9|1r1r2k1/pNp1nppp/5b2/3b4/8/5B2/PP3PPP/R1B1R1K1 w - -|f3d5 d8d5 b7a5 d5a5|1244|cnabcpaw|Kings_Knight_Opening_Normal_Variation|game/wyls0Yvz#37|663
+LX4qw|r3kbnr/ppp2ppp/3p4/4p1N1/3nP1q1/3P4/PPPQ1PPP/RNB2RK1 w kq -|g5h3 d4f3 g1h1 f3d2|1280|cmaaascp|Kings_Knight_Opening_Normal_Variation|game/r76Xmqh4#17|518
+2vw7N|3r1rk1/ppp2ppp/8/6q1/1b2P3/1Pn2QP1/P1P2P1P/RNB2B1K b - -|g5e7 b1c3 b4c3 f3c3|1299|cmabcp|Kings_Knight_Opening_Konstantinopolsky|game/96qwqX8j/black#36|1177
+IeHlq|rnbq1rk1/5p1p/2p3BP/2b1p3/pp6/P1N1PN2/1PPQ2P1/2KR3R b - -|f7g6 d2d8 c5e3 c1b1 f8d8 d1d8|1221|cncqab|Kings_Knight_Opening_Other_variations|game/zsaGv1Ev/black#34|759
+0EoCI|r2k3r/b1p2ppp/2pp1P2/p2b4/8/P6q/1PB2P1N/RNBQR1K1 w - -|d1g4 a7f2 g1f2 h3h2|1290|cmaxbcarabcp|Kings_Knight_Opening_Normal_Variation|game/z5K2dhYT#33|594
+ZMeZv|r1k1r3/pp3ppp/8/2bq4/1P3Q2/3b1N2/PB1P1PPP/2R1K2R w K -|e1d1 d3e2 d1e1 e2f3|1237|cnambaabcp|Kings_Knight_Opening_Normal_Variation|game/h0Qa4sVF#37|640
+6HwYH|r1bq1rk1/p1p1b1pn/1p1p3p/3PnP2/2P5/2N1B2P/PPQNB1P1/R4RK1 b - -|c8f5 f1f5 f8f5 c2f5|1201|cnabcp|Kings_Knight_Opening_Other_variations|game/loWsbW0B/black#30|560
+qte4U|2kr3r/pp3pp1/2pp3p/2b1n3/4qP2/1B2B2P/PPP2P2/R2QRK2 w - -|e3c5 e4h1 f1e2 h1f3|1220|cnabcp|Kings_Knight_Opening_Other_variations|game/KKai42u8#37|1763
+fDxgS|4rrk1/ppp2ppp/2n5/4p2q/3pP1b1/3P1NB1/PPPQ1PB1/R4RK1 w - -|d2g5 g4f3 g5h5 f3h5|1280|cmabcp|Kings_Knight_Opening_Konstantinopolsky|game/I9ZygysO#33|975
+do7Za|r4rk1/1ppq1p2/2np1p2/3Np3/p1PbP3/P2P1N1b/1P3PB1/1R2QRK1 b - -|d7g4 d5f6 g8g7 f6g4|1241|cnapabcp|Kings_Knight_Opening_Konstantinopolsky|game/6CdwpYWP/black#34|293
+aOqF4|r2q1rk1/p1p1npbp/b5p1/3pP1B1/8/2N2N1P/PPP2PP1/R2QK2R w KQ -|c3d5 d8d5 d1d5 e7d5|1289|cmaacp|Kings_Knight_Opening_Normal_Variation|game/ufOn1Icz#21|638
+VDz5K|r4rk1/ppp2ppp/8/3qp3/3n4/3P1N2/PPP1QPPP/R4RK1 w - -|e2e5 d4f3 g2f3 d5e5|1262|cnbearabcp|Kings_Knight_Opening_Normal_Variation|game/2VkTIJy1#27|793
+yAGSD|r2q1rk1/ppp2p1n/2n4Q/2bbp1N1/4P2P/3P4/PPP2PP1/R3KB1R b KQ -|c5f2 e1f2 d8f6 h6f6 h7f6 e4d5|1266|cmaqcqab|Kings_Knight_Opening_Normal_Variation|game/3V9hkf1K/black#24|985
+VCPh2|r3kb1r/ppp2pp1/2np2q1/4p1Bp/4P1b1/P2P1N2/1PPNBP2/R2QK2R w KQkq -|d2b3 g4f3 e2f3 g6g5|1220|cmalabcp|Kings_Knight_Opening_Normal_Variation|game/sR7nzdTa#23|250
+xBV3I|2kr3r/ppp1qp2/2n3pp/2p5/4b3/3PR1P1/PPPQ1P1P/R3N1K1 w - -|e3e4 e7e4 d3e4 d8d2|1266|cnabcp|Kings_Knight_Opening_Konstantinopolsky|game/opCXT0Lu#35|175
+1INkM|r2q1r2/p1p2ppk/1b1p1nbp/1P1N4/2B1PpPB/2PP3P/1P1Q4/R3K2R w KQ -|d2f4 f6d5 c4d5 d8h4|1244|cmamabcp|Kings_Knight_Opening_Normal_Variation|game/brcngucI#33|101
+E69L0|N2k3r/pp3ppp/3pb3/8/qP1pP2P/P2Pn1P1/R1P2Q2/4KB1R w K -|c2c4 a4d1|1237|bibjabco|Kings_Knight_Opening_Normal_Variation|game/QuMEhp5V#35|68
+Zu0Jw|r2q1k1r/1p3pp1/2pNbn1p/b7/4P3/P1B3PP/2P2PB1/R2QK2R w KQ -|c3b4 a5b4 a3b4 a8a1 d1a1 d8d6|1201|cmamcqabas|Kings_Knight_Opening_Konstantinopolsky|game/bT0qtOo9#33|312
+snMI4|1r1q1rk1/pppn1pp1/2nb2N1/4p1p1/2P5/1Q1P3P/PP3PB1/RNB1R1K1 b - -|f7g6 c4c5 g8h8 c5d6|1225|cmambaaacp|Kings_Knight_Opening_Konstantinopolsky|game/2eQ5MXAF/black#32|58
+qWLQl|2kr3r/Q1p1nppp/1p6/1q1pN3/4P3/2PPnNP1/P4K1P/R4R2 b - -|e3f1 a7a8|1294|bibjabco|Kings_Knight_Opening_Konstantinopolsky|game/TLRYvvvJ/black#36|90
+W00hc|r4rk1/pp1q1p2/2pp2p1/3Np2p/4P1R1/3PPQP1/PPP3K1/R7 b - -|d7g4 d5f6 g8g7 f6g4|1206|cmacapcp|Kings_Knight_Opening_Konstantinopolsky|game/9A9z766Y/black#36|145
+oe4lR|r4rk1/bpp3p1/p1np1q1p/3bp1n1/1P1P4/P1P2NN1/1BQ1BPPP/R3R1K1 w - -|f3g5 f6f2 g1h1 f2g2|1266|arbibkabcp|Kings_Knight_Opening_Normal_Variation|game/nqWR7WPw#33|87
+6kOca|r1bqkr2/ppp1n3/2np1pp1/2bNp2p/4P2N/3P1QP1/PPP2PBP/R1B2RK1 b q -|c8g4 d5f6 f8f6 f3f6|1264|cmaacp|Kings_Knight_Opening_Konstantinopolsky|game/v5cbyjI2/black#20|62
+e1Ym6|r2q1rk1/ppp2ppp/2p1b3/4b3/4n3/P4N1P/1PP1NPP1/R1BQK2R w KQ -|f3e5 d8d1 e1d1 e4f2 d1e1 f2h1|1288|cmaxapcqaa|Kings_Knight_Opening_Normal_Variation|game/zZh3g85T#21|173

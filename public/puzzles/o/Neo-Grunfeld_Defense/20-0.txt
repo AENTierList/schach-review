@@ -1,0 +1,31 @@
+YVHDE|1r1q1rk1/5pbp/1pn3p1/p2bp3/P2P4/Q3PNP1/3B1PBP/1RR3K1 w - -|d4e5 d5f3 g2f3 c6e5|2056|alcnbeabcp|Neo-Grunfeld_Defense_Delayed_Exchange_Variation|game/EbdnEj7u#35|1814
+6xJlk|r4rk1/Bp3pbp/n3b1p1/qN2p3/8/1QP3P1/P3PPBP/1R3RK1 w - -|g2d5 e6d5 b3d5 a8a7|2070|cmabcp|Neo-Grunfeld_Defense_Delayed_Exchange_Variation|game/65DvAXi7#33|1038
+NNER5|r3r1k1/pp3p1p/4q1p1/3Rb3/4P3/6PP/PP2QP2/R1B3K1 w - -|g1g2 e5b2 c1b2 e6d5|2076|cmabcp|Neo-Grunfeld_Defense_Delayed_Exchange_Variation|game/WTaEVUyu#37|1222
+aiym0|r1br2k1/pp3p1p/4p1p1/q2P4/3RPP2/1Q4P1/P5BP/2R3K1 b - -|e6d5 d4a4 a5d2 c1d1 d5e4 d1d2|2049|cmcqcsctab|Neo-Grunfeld_Defense_Classical_Variation|game/gNluDBZ7/black#38|9012
+ulFBx|2rq1rk1/1p3pbp/p1n1p1p1/3p4/NP1Pn3/PQ3BP1/1B2PP1P/2RR2K1 b - -|c6d4 c1c8 d8c8 b2d4|2037|cmbecsabcp|Neo-Grunfeld_Defense_Ultra-delayed_Exchange_Variation|game/lGDsoLaS/black#32|3604
+8gNWE|r2q1rk1/pb2p3/5bN1/1p6/3N4/8/PP3PP1/R2QK2R b KQ -|d8d4 g6e7 f6e7 d1d4|2079|cnbcabcp|Neo-Grunfeld_Defense_Non-_or_Delayed_Fianchetto|game/NLeJzIBe/black#34|2263
+KeUzE|r4rk1/p3ppbp/1qP3p1/p1nP4/8/QB1bPN1P/PP1N1PP1/R3K2R w KQ -|d2c4 d3c4 b3c4 g7b2 a1b1 b2a3 b1b6 a7b6|2003|cmapabawcr|Neo-Grunfeld_Defense_Non-_or_Delayed_Fianchetto|game/9J7lnVV2#33|14441
+rTckC|r5k1/pp2ppbp/2p3p1/7r/1PNP2n1/1P2PNPq/1B3P1P/1Q1R1RK1 w - -|b1e4 g4h2 f3h4 h5h4|2066|cnabcp|Neo-Grunfeld_Defense_Classical_Variation|game/dLCKePNT#37|5129
+phAZp|rn2r1k1/1p3pbp/2p1p3/3p4/p1PPP3/BP2q1P1/P5BP/R2Q1R1K b - -|d5e4 d1h5 b8d7 h5f7|2068|cnarcsabcp|Neo-Grunfeld_Defense_Classical_Variation|game/h1FVYmXy/black#34|437
+yeCSD|2r1qrk1/p4pbp/bp4p1/1N2p3/nn2P3/4BNP1/1P1Q1P1P/2RR1BK1 b - -|a6b5 c1c8 e8c8 f1b5|2081|cncsabcp|Neo-Grunfeld_Defense_Delayed_Exchange_Variation|game/XMdFhAn3/black#38|220
+fQU0z|rn1q1rk1/pp1nppbp/6p1/2pPN3/2P1bB2/5NP1/P3PPBP/R2Q1RK1 b - -|e4f3 e5f3 g7a1 d1a1|2051|cmabcp|Neo-Grunfeld_Defense_Classical_Variation|game/qLZi6RXO/black#26|430
+aiJw4|3r1rk1/pp2Rpb1/2p2npp/8/2PP4/5PPq/PP5P/R1BQ2KB w - -|c1f4 f6g4 f3g4 g7d4 d1d4 d8d4|2002|cnamcqabau|Neo-Grunfeld_Defense_Classical_Variation|game/rRQ5r0sQ#35|944
+BTQUs|rn3r1k/p3ppbP/2p4B/q7/1pbPP3/2N2P2/PP1Q2P1/1K1R2NR b - -|b4c3 h6g7 h8g7 d2h6 g7h8 h6f8|2034|axbcaoarcqbiblab|Neo-Grunfeld_Defense_Goglidze_Attack|game/nXo3cYDO/black#32|500
+qH0m4|r1bq1rk1/pp2ppbp/5np1/8/3N4/2P3P1/P3PPBP/1RBQ1RK1 w - -|g2b7 a8b8 b7c8 b8b1|2036|cmcsaacp|Neo-Grunfeld_Defense_Classical_Variation|game/848rEitp#23|2760
+irylN|r1br2k1/pp2ppbp/2n3p1/q3P3/3P4/P3BNP1/5PBP/R2Q1RK1 b - -|c6e5 f3e5 g7e5 e3d2 a5a6 d4e5|2099|cncqaa|Neo-Grunfeld_Defense_Delayed_Exchange_Variation|game/x9cFyBtJ/black#28|425
+kjaah|1rr3k1/p3ppbp/6p1/3n4/1qN5/6P1/PPQ1PP1P/1RBR2K1 w - -|b2b3 c8c4 b3c4 b4b1 c2b1 b8b1|2004|cncqab|Neo-Grunfeld_Defense_Classical_Variation|game/S5bxKK9I#35|480
+bwzJ7|r1bq1rk1/1p2ppbp/1n4p1/1NpPn3/4P3/1PN1BP2/1K1Q2PP/3R1B1R b - -|e5c4 f1c4 b6c4 b3c4|2059|cmabcp|Neo-Grunfeld_Defense_Goglidze_Attack|game/Ex6pxkVj/black#32|1552
+wj80n|r5k1/1p2pp1p/2n3p1/3pPb2/r3n3/PN4P1/1B2PPBP/R1R3K1 b - -|g6g5 f2f3 e4g3 h2g3|2079|cmcsabcpaw|Neo-Grunfeld_Defense_Classical_Variation|game/yJ0SB4uA/black#38|420
+oQF7w|r2q1rk1/1pp1p1bp/1n2b1p1/p3P3/1n1P1B2/P1N2P2/1P1QN1PP/2KR1B1R w - -|f4h6 b6c4 d2g5 f8f5 g5h4 f5h5|2073|cncqcsctaa|Neo-Grunfeld_Defense_Goglidze_Attack|game/dCHl1B9p#27|353
+ECBfv|r2q3r/1b2ppk1/pp3np1/8/3PpQ2/6P1/PP2PPBP/2RRN1K1 w - -|c1c7 f6d5 f4e5 f7f6 e5e4 d8c7|2010|cmbbapcqab|Neo-Grunfeld_Defense_Classical_Variation|game/9vn939f2#35|404
+M6LOB|5rk1/pp1q2bp/4p1p1/1b3p2/3PpB2/1P2P1P1/P2Q1PBP/4R1K1 w - -|g2f1 b5f1 e1f1 e6e5 f4e5 g7e5|2049|cmcqcsab|Neo-Grunfeld_Defense_Ultra-delayed_Exchange_Variation|game/D0jAtClt#37|603
+m4ghy|r3r1k1/pp3pbp/nq4p1/2pP4/8/P1Nb2P1/RP1B1PBP/3QR1K1 b - -|d3c4 e1e8 a8e8 d1a4 a6c7 a4c4|2082|cnapcqcsab|Neo-Grunfeld_Defense_Exchange_Variation|game/EgictIiJ/black#36|413
+Vk1Ud|r3k2r/pp2pp1p/2n3p1/8/4P3/5BP1/P2K1P1P/1R5R w kq -|b1b7 e8c8 d2e3 c8b7|2082|chcnambaaccp|Neo-Grunfeld_Defense_Other_variations|game/cS8sT93s#31|475
+sDYCR|1r4k1/p2rppbp/2q2np1/8/2p2B2/2N3P1/PP2QP1P/R3R1K1 b - -|f6d5 f4b8 d5c3 b2c3|2049|cmaqcsabcp|Neo-Grunfeld_Defense_Classical_Variation|game/j7lejrq4/black#38|565
+ujHJY|r1b1r1k1/pp2Bpbp/n5p1/q1PNP3/7Q/5NP1/PPn2PBP/3R2K1 b - -|a6c5 d5f6 g7f6 e7f6|2069|cnapabcp|Neo-Grunfeld_Defense_Delayed_Exchange_Variation|game/bfv4yHgl/black#34|1181
+IRUpZ|2r1r1k1/p2qppb1/1pN2np1/3p1b1p/1Q1P4/1P4P1/PB2PPBP/2R2RK1 w - -|c6e7 d7e7 b4e7 e8e7 c1c8 f5c8|2057|cmcqab|Neo-Grunfeld_Defense_Classical_Variation|game/kXHpt9Tu#35|90
+7LSxg|r2r2k1/1ppqp1bp/4b1p1/p4p2/nn1P1NPP/P1N1BP2/1P1Q4/1K1R1B1R w - -|c3a4 e6a2 b1a1 d7a4|2081|cmbecsctabatcp|Neo-Grunfeld_Defense_Goglidze_Attack|game/KTjTeacp#35|122
+nGNp7|r2r2k1/1p2pp1p/1p3bp1/4n3/4P1b1/5NP1/PP2QPBP/R5K1 w - -|h2h3 g4f3 g2f3 d8d2|2033|cncsctabcp|Neo-Grunfeld_Defense_Delayed_Exchange_Variation|game/bZbrXVQZ#37|71
+KFRxM|r2q1rk1/1Q2ppbp/6p1/p1nP1b2/5B2/N5P1/PP2PPBP/R4RK1 w - -|b7c6 a8c8 c6b5 f5d7 b5c4 g7b2|2043|cmcqab|Neo-Grunfeld_Defense_Classical_Variation|game/7wnpXWrd#27|142
+IoUMg|1rb2rk1/p3qpbp/1p2p1p1/4P3/2Q2B2/6P1/P3PPBP/R2R2K1 w - -|d1d6 g6g5 f4g5 e7g5|2093|cmcsabcp|Neo-Grunfeld_Defense_Ultra-delayed_Exchange_Variation|game/TAiHbEJS#33|129
+rUY3h|r4rk1/1p1qppb1/1np2npp/p5N1/P1pPP1b1/2N1BPP1/1P4BP/R2Q1RK1 w - -|f3g4 f6g4 g2h3 g4e3 h3d7 e3d1|2015|cnapcqab|Neo-Grunfeld_Defense_Classical_Variation|game/PgVXcnWH#29|106

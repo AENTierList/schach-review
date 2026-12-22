@@ -1,0 +1,200 @@
+9gwL5|3qrrk1/1pp2ppp/p1pbbn2/4p3/4P3/1PN2N1P/PBPP1PPK/R2QR3 w - -|d2d4 e5d4 e4e5 d4c3|1472|cnambaabascp|Ruy_Lopez_Exchange_Variation|game/Hb3QMOLN#23|1290
+CDp5k|r1bq3r/1pp1nk1p/p1p2p1Q/2b1P1p1/3p1B1N/7P/PPP2PP1/RN3RK1 b - -|g5h4 h6f6 f7e8 f6h8|1385|cnbdaacp|Ruy_Lopez_Exchange_Variation|game/IlVsjpqB/black#24|4740
+GV11C|2r3k1/r1p1Rpp1/ppN1b2p/2p5/8/2P5/P1P2PPP/2KR4 b - -|a7b7 e7e6 f7e6 c6e7 g8f8 e7c8|1804|cnacapcqau|Ruy_Lopez_Exchange_Variation|game/KWMvyPix/black#38|2336
+IMu4Q|r2q1rk1/bpp2bpp/p1p2p2/P3p2P/1PNnP3/3PBNP1/2P2P2/R2QK2R w KQ -|c2c3 d4f3 d1f3 d8d3|1583|cnamabcp|Ruy_Lopez_Exchange_Variation|game/ciaLksJ2#35|2085
+KDgfm|r3k1nr/1pp2ppp/p2b1Q2/2p5/3pP3/7P/PPPN1PP1/R1BR2K1 b kq -|g8f6 e4e5 d6e5 d1e1|1595|cmabascp|Ruy_Lopez_Exchange_Variation|game/o5ie8Gj3/black#22|14009
+karnN|2kr3r/1pp2pp1/p1pbq1p1/6B1/4P1n1/3P1N1P/PPP2PK1/R2Q1R2 w - -|g5d8 g4e3 f2e3 e6h3 g2f2 d6g3 f2e2 h3g2 f1f2 g2f2|2216|ambibnabaucr|Ruy_Lopez_Exchange_Variation|game/qbLCQBz2#29|7688
+d4pmC|r3k2r/1pp2ppp/p1pq1n2/4p3/4P3/1P1P1Q2/PBPK1PPP/R6R w kq -|f3g3 f6e4 d2e2 e4g3|988|cnapabascp|Ruy_Lopez_Exchange_Variation|game/MwcBVPtq#21|1309
+cYIDe|r3k1nr/1pp2pQp/p1p1bq2/8/3PP3/8/PPP2PPP/RNB1K2R w KQkq -|c1h6 f6h6 g7h6 g8h6|1492|cmabcp|Ruy_Lopez_Exchange_Variation|game/PmAtmGjA#19|16050
+3XTH5|r4rk1/1pp1nppp/p2b4/2p5/4P3/2N2PB1/PP3P1P/2KR3R b - -|b7b5 e4e5 d6e5 g3e5|1887|cnabcpaw|Ruy_Lopez_Exchange_Variation|game/Kf8IbAvf/black#28|6465
+beAc0|r4rk1/2pnqppp/p1Qb4/2pR4/4N3/4B3/PPP2PPP/R5K1 b - -|e7e4 d5d6 e4c6 d6c6|1505|cmabcp|Ruy_Lopez_Exchange_Variation|game/zjTNrkSD/black#34|7591
+ZRKnQ|r3k2r/1pp1bp1p/p1p2p2/2Q5/8/3P1q2/PPP2P1P/RNBKR3 w kq -|e1e2 f3e2 d1e2 e7c5|1536|cmabcp|Ruy_Lopez_Exchange_Variation|game/1vvzOTlJ#25|15178
+eWlGr|1r1q1rk1/2p2ppp/3b1n2/p3p3/PpP1P1P1/4BN1P/P1PQ1P2/2KR3R w - -|g4g5 f6e4 d2d5 e4c3|1420|cmabcp|Ruy_Lopez_Exchange_Variation|game/dArxhTz7#31|34028
+kV3T3|r1bqr1k1/2p2p2/pbp2n1p/1p2N1p1/3PP3/6BP/PP3PP1/RN1QR1K1 b - -|b6d4 e5c6 d4f2 g3f2 d8d1 e1d1|1295|cmcqaa|Ruy_Lopez_Exchange_Variation|game/U00DTO38/black#28|2713
+jLZ1M|1k4r1/1pp1np1p/p1p3q1/2b1p3/P1N1P3/2Pr1Q1P/1P3PP1/R1B2RK1 w - -|c4e5 d3f3 e5g6 g8g6|1365|cmabascp|Ruy_Lopez_Exchange_Variation|game/GRIu2Rxn#33|6864
+rik3w|r2q1rk1/1pp2pp1/p1p4p/2b1p3/4P1b1/P1NP1N2/1PP2PPP/R2QR1K1 b - -|d8d4 f3d4 g4d1 d4b3 c5f2 g1f2|1920|cncqab|Ruy_Lopez_Exchange_Variation|game/nRD9TehD/black#26|1365
+9WFIT|r3k2r/1ppn1pQp/p1p1b3/8/4P3/2NP3P/PqPK1PP1/R6R b kq -|e8e7 c3d5 c6d5 g7b2|1607|cnamabcp|Ruy_Lopez_Exchange_Variation|game/OgyfyscW/black#30|18718
+S5MIS|2kr3r/1pp1bpp1/p1p1qn1p/4p2b/P3P3/2NP1NBP/1PP2PP1/R2Q1RK1 w - -|g3e5 h5f3 d1f3 e6e5|1140|cmalbeabcp|Ruy_Lopez_Exchange_Variation|game/2nhBhvGD#25|2049
+dg6A5|4rb1r/1pp2Qpp/p1pk1n2/8/6N1/2N5/PPqP1PPP/R1B2K1R w - -|g4f6 c2d3 c3e2 d3e2 f1g1 e2e1|1184|cqbiblab|Ruy_Lopez_Exchange_Variation|game/MNgw83Wl#27|12921
+ofAwk|2krr3/1ppq2pp/p2b1pn1/3N4/1P2P3/P3BQ2/5PPP/R1R3K1 b - -|g6e5 d5b6 c8b8 b6d7|1280|cmabasatcp|Ruy_Lopez_Exchange_Variation|game/HvAH4Ebk/black#32|1281
+ofXP5|r4r1k/1pp3pp/p1pq1p2/4n3/2P1P3/1Q5P/PP1N1PP1/R2R2K1 w - -|b3b7 f8b8 b7a8 b8a8|1541|cmabcpaw|Ruy_Lopez_Exchange_Variation|game/GjdLBHjO#37|1702
+Ey3mr|8/1pp2kpp/p1p1p3/4b3/4Pn2/2P4P/PP2NKP1/R1Br4 w - -|e2f4 e5f4 c1f4 d1a1|1093|cnaccp|Ruy_Lopez_Exchange_Variation|game/BJuKoqpt#35|1527
+62d83|r1bqk2r/1pp2p2/p1pb3p/4p1pn/4P3/2NP1NB1/PPP2PPP/R2QK2R w KQkq -|f3e5 h5g3 e5f7 e8f7|1490|cmabcp|Ruy_Lopez_Exchange_Variation|game/dqaorxT9#19|4826
+GfeGi|r3kb1r/1pp2pp1/p1p2q2/8/3pN1p1/5P2/PPP2P2/R1BQR1K1 b kq -|f6h4 e4f6 e8d8 e1e8|1714|baanbibkabcp|Ruy_Lopez_Exchange_Variation|game/SM2r5z72/black#28|21364
+EHpUd|r2q1r2/1pp2pkn/p1p1b3/7Q/4PB2/3P4/PPPN2PP/R5K1 b - -|d8f6 f4e5 f6e5 h5e5|1525|cnabascp|Ruy_Lopez_Exchange_Variation|game/4WJuhBFG/black#32|1381
+iv7TC|2rq1rk1/2p1n1pp/R2b1pb1/1pBPp3/4P3/5N2/1PQN1PPP/5RK1 b - -|e7d5 c5d6 c7d6 c2b3 g6f7 e4d5|2164|cmcqabas|Ruy_Lopez_Exchange_Variation|game/GrqHzmUG/black#34|7923
+pRn9S|r1bq1b1r/1ppk2pp/p1p2n2/3PQ3/4P3/7P/PPP2PP1/RNB2RK1 b - -|f8d6 e5e6|938|bibjcoaa|Ruy_Lopez_Exchange_Variation|game/Wp6HUjms/black#22|2139
+vrhjg|r5nr/2p5/p1pkbpp1/2Np4/3P4/6P1/PPP3PP/2K1R2R b - -|e6d7 c5b7|1296|bibjabco|Ruy_Lopez_Exchange_Variation|game/18TrE1rz/black#36|3475
+zchKs|r2qk1r1/1pp2pPp/p1pb4/8/3Q4/5b2/PPP2PPP/RNB2RK1 w q -|g2f3 d6h2 g1h2 d8d4|1616|cnamarabcp|Ruy_Lopez_Exchange_Variation|game/Z0ML0AGX#21|2091
+NC6Yf|3rr1k1/1pp2ppp/p1pb4/4P3/5Pn1/2P5/PP3P1P/RNB1RK2 w - -|e5d6 g4h2 f1g2 e8e1|1282|cnbcabcp|Ruy_Lopez_Exchange_Variation|game/XoztCAHm#29|2555
+VLpSC|r1b2rk1/1pp2p1p/p1p2pq1/8/1b6/P1N2N1P/1PP2PP1/R2QR1K1 b - -|c8h3 f3h4 g6g5 a3b4 g5h4 g2h3|2044|cmcqab|Ruy_Lopez_Exchange_Variation|game/4W0hrF6Y/black#30|1351
+OCTIg|4rrk1/2p3pp/pp1b4/2p1p3/4N1bq/3PB2P/PPP2PP1/R3KQ1R b KQ -|g4f5 e3g5 h4g5 e4g5|1861|cncsabcp|Ruy_Lopez_Exchange_Variation|game/qI8f7mob/black#32|1023
+XQR07|r3k2r/1pp3pp/p1p2p2/8/2Q1Pbqn/8/PPP1NP1P/R1BR1K2 w kq -|e2f4 g4d1|1160|aqbibjabco|Ruy_Lopez_Exchange_Variation|game/ZFekdy66#31|1679
+dS7Ct|r5k1/1pp2ppp/p1p3q1/4b3/4N1b1/3PB3/PPP2PK1/R2Q1R2 w - -|f2f3 g4h3 g2f2 g6g2 f2e1 g2f1|1875|cmbaancqab|Ruy_Lopez_Exchange_Variation|game/Xmwg5UXR#35|2293
+XRiSI|2kr1bnr/1pp2ppp/p1N5/8/2P1P3/7b/PP3PP1/RNB2RK1 b - -|h3g2 c6d8 g2f1 d8f7 f1c4 f7h8|1720|cmcqabaw|Ruy_Lopez_Exchange_Variation|game/k2gsWc4Q/black#22|6947
+HlgSR|2kr1bnr/1pp2N2/p1p5/6qp/4P1p1/1Q1P3P/PPP2PP1/R4RK1 b - -|g5g7 b3e6 c8b8 f7d8|1143|cmabatcp|Ruy_Lopez_Exchange_Variation|game/jugiKDzs/black#28|15338
+tBWIU|r3k1nr/1pp2pp1/p1pb4/4q3/4P1Q1/8/PPPP1PP1/RNB1R1K1 w kq -|b1c3 h8h1 g1h1 e5h2|1689|axarbibkabaucp|Ruy_Lopez_Exchange_Variation|game/VUjbqjOu#21|1551
+N7SWh|r1bqk2r/1pp1n1pp/p1pb1p2/8/3NPP2/8/PPP3PP/RNBQ1R1K b kq -|d6c5 d1h5 g7g6 h5c5|1339|cnapaacp|Ruy_Lopez_Exchange_Variation|game/0fXHJ1oS/black#18|19975
+F6tqr|r4r2/1ppk2pp/p1pb4/8/6n1/6P1/PPPPRP1P/RNB2K2 w - -|f1g2 a8e8 e2e8 f8f2 g2g1 d7e8|2192|cnbcbecqabau|Ruy_Lopez_Exchange_Variation|game/cGtgkXEZ#33|4749
+hnB7u|6rr/1ppqk1b1/p1p1bn2/4P1Q1/3PN3/2P5/PP3PPP/R4RK1 b - -|h8h5 e5f6 e7d8 g5h5|1846|cnapabcp|Ruy_Lopez_Exchange_Variation|game/cOJIlMCI/black#34|3915
+Tna0t|r2q1b1r/1pp1k1pp/p1p1bn2/4Q3/3PP3/1P6/P1P2PPP/RNB2RK1 b - -|d8d6 c1a3 e7f7 a3d6|1829|cnabascp|Ruy_Lopez_Exchange_Variation|game/9E5DCHE0/black#20|8095
+32vH4|r3r1k1/1p3ppp/1pp5/p2n1P2/6P1/1N3P2/PPP4P/2KRR3 w - -|b3d2 d5e3 d2e4 e3d1|1408|cmaccpaw|Ruy_Lopez_Exchange_Variation|game/sAESaZ8K#35|12725
+OLf9K|2kr2nr/1pp3pp/p1pb1pq1/8/3QP3/5NBP/PPP2P1P/RN3RK1 w - -|f1d1 d6e7 d4a7 d8d1|1802|cmamaabfcpav|Ruy_Lopez_Exchange_Variation|game/xUti9H46#23|1005
+QaTCb|r1b1k1nr/1pp2ppp/p1pb4/8/3NP2q/6P1/PPP2P1P/RNBQ1RK1 b kq -|h4e4 f1e1 e4e1 d1e1|1189|cmaaascp|Ruy_Lopez_Exchange_Variation|game/H9mmDWlL/black#16|3398
+cdqiA|r1bq1rk1/1pp2pp1/p1pb1n1p/4p3/4P3/1P1P1N1P/PBP2PP1/RN1QK2R w KQ -|b2e5 d6e5 f3e5 d8d4|1541|cmayaacp|Ruy_Lopez_Exchange_Variation|game/8AjXiWA5#17|17149
+N4mpH|r3k2r/2B1qppp/p1pp1n2/2b1P3/6b1/3P2P1/PPP2P1P/RN2QRK1 b kq -|e7c7 e5d6 e8f8 d6c7|1306|ajcmamabcp|Ruy_Lopez_Exchange_Variation|game/jUnmjnY1/black#26|2305
+VY8vr|r3k3/1pp2pp1/p1p2qn1/4p3/4P1p1/3PN1P1/PPP2P1r/R2QR1K1 w q -|g1h2 f6f2 h2h1 e8c8 d1g4 c8b8 e3g2 d8h8 g2h4 g6h4|2107|cmchabcr|Ruy_Lopez_Exchange_Variation|game/VfJ3rCmx#31|1122
+BYKh4|r3k2r/1p1b1pp1/p1Nb1q1p/4P3/Q2P4/8/PP1N1PPP/R3K2R b KQkq -|d7c6 a4c6 b7c6 e5f6|1596|cmabcp|Ruy_Lopez_Exchange_Variation|game/HRpoKOPV/black#28|2604
+JB3PH|r3k1nr/1ppb2pp/p1pb4/4P3/8/1N6/PPP3PP/RNB2RK1 b kq -|d6e5 f1e1 e8c8 e1e5|1240|cmabascp|Ruy_Lopez_Exchange_Variation|game/dTVEZuo6/black#24|3773
+CmgT6|2kr3Q/1pp1q1b1/p1p2n2/6Pp/4P3/3P3P/PPP3P1/RN3RK1 w - -|g5f6 e7c5 g1h1 g7h8|1687|cmabcp|Ruy_Lopez_Exchange_Variation|game/Tvm5bnyE#29|3356
+bdfmM|r4rk1/1pp3pp/p2b4/2p3n1/3pP3/7P/PPPB2P1/R1N2RK1 w - -|d2g5 d6h2 g1h2 f8f1|1100|cmbcarabcp|Ruy_Lopez_Exchange_Variation|game/yRQYQnjT#37|7490
+vwvNA|r4rk1/1pp2ppp/p1pq1n2/2b5/3NP1b1/2N1BQ2/PPP2PPP/R4RK1 w - -|f3f4 d6f4 e3f4 c5d4|1280|cnabcp|Ruy_Lopez_Exchange_Variation|game/UdAfC9Wp#21|12452
+jmjKi|r2q1rk1/1bp2pp1/p2b1n1p/3p4/7N/2NP2Q1/PPP2PPP/R1B2RK1 w - -|c1f4 f6h5 f4d6 h5g3|1559|cmabcp|Ruy_Lopez_Exchange_Variation|game/SEafYRBj#27|5472
+vhFiZ|r1bqk2r/1pp1n1pp/p1pb1p2/8/3QP3/2N2N2/PPP2PPP/R1B1R1K1 b kq -|c8g4 e4e5 g4f3 e5d6|1417|cmaacp|Ruy_Lopez_Exchange_Variation|game/wPDKdYAU/black#18|1038
+tXrRR|1k1r2r1/1pp2p2/p1pb1q2/4p1pp/3PPnQ1/2N1B1PP/PPP2P1K/3R1R2 w - -|g4f3 g5g4 d4e5 d6e5 h3g4 h5g4|1559|cmcqab|Ruy_Lopez_Exchange_Variation|game/cWlV4Jgh#35|3780
+BbAw9|r2qk1nr/1pp2ppp/p1p1P3/2b5/8/2p2Q1P/PP3PP1/RNB2RK1 b kq -|f7e6 f3h5 e8d7 h5c5|1588|cmapabcp|Ruy_Lopez_Exchange_Variation|game/2ZnJNWEV/black#22|3491
+MVJVd|r1b1k1nr/1pp2p1p/p1p2qp1/2b1N2Q/4P3/5P2/PPPP2PP/RNB1K2R w KQkq -|e5g4 g6h5 g4f6 g8f6|1773|cmaacp|Ruy_Lopez_Exchange_Variation|game/DGozQJxL#15|2737
+vL1k6|r1b3k1/2p2ppp/p1qN4/1p6/8/1P6/PBP2PPP/R3Q1K1 b - -|c6d6 a1d1 d6f8 b2a3 c8g4 a3f8|2132|cnaccq|Ruy_Lopez_Exchange_Variation|game/86GCoYiB/black#32|5206
+IcyO4|r3r1k1/2p2pp1/pp1b3p/2p3q1/8/1P3Q1P/PBP1RPP1/4R1K1 b - -|e8e2 f3a8 g8h7 e1e2|1512|cnaqbeabcp|Ruy_Lopez_Exchange_Variation|game/rnu5vRZu/black#36|1800
+443hd|r3k2r/1pp2pRp/p1p2n2/4Bb2/3P4/5P2/PPP1K3/RN6 b kq -|h8g8 e5f6 g8g7 f6g7|1242|cmaqabcp|Ruy_Lopez_Exchange_Variation|game/mg2QCGgZ/black#30|9932
+nvwWK|r2q1rk1/1pp1bpp1/p4n1p/2p1p3/4P2B/2NP1Q1P/PPP2PP1/R3R1K1 w - -|c3d5 f6d5 e4d5 e7h4|968|cmamabcp|Ruy_Lopez_Exchange_Variation|game/SxlRXXgy#25|1225
+DkAht|2k5/1pp2p1p/p1pq1n2/3b2r1/3Q4/5P2/PPP3PP/RN3RK1 w - -|c2c4 g5g2 g1g2 d5f3 f1f3 d6d4|1812|axcnamarcqabau|Ruy_Lopez_Exchange_Variation|game/cH71ksXu#29|10791
+di6S4|2kr4/1pp2ppp/p1pr1n2/4b1B1/4P3/P1P2P2/1P4PP/RN3RK1 w - -|b1d2 d6d2 g5d2 d8d2|990|cnabcp|Ruy_Lopez_Exchange_Variation|game/yEBzj0On#27|1549
+ljGeN|r2qk3/1pp4p/p1pb1n2/8/6rN/4Bp1Q/PPP3PP/RN3RK1 w q -|h4f5 g4g2 g1h1 g2h2 h3h2 d6h2|1514|cmapcqab|Ruy_Lopez_Exchange_Variation|game/3jn4NJKO#31|4217
+ud9Wp|2k1r1r1/1ppq1p1p/p1p2p2/8/4P3/1P1PQ3/P1PN1PK1/R4R2 w - -|g2f3 d7g4|1216|bibjabco|Ruy_Lopez_Exchange_Variation|game/6WaaFsaD#33|3055
+t03zZ|r3k2r/1pp2ppp/p1pq1b2/8/3pP3/1N3Q2/PPP2PPP/3RR1K1 b kq -|e8c8 e4e5 f6e5 f3f5|1994|cmapabcp|Ruy_Lopez_Exchange_Variation|game/lQ2T8ghH/black#26|1911
+srTD9|r3k1nr/1pp2ppp/p1p2q2/4p2b/4P3/2NPPN1P/PPP3P1/R2QKR2 b Qkq -|f6g6 g2g4 h5g4 h3g4|1794|cnabcpaw|Ruy_Lopez_Exchange_Variation|game/j772zR75/black#20|3929
+H2EI2|1k1r3r/1ppq2pp/p1p1b3/2NnPp2/3Q4/2P4P/PP4P1/R1B2R1K b - -|d7e7 c1g5 e7g5 c5e6 g5e7 e6d8|1911|cmbcapcqab|Ruy_Lopez_Exchange_Variation|game/n7bJERp7/black#34|4511
+0rL75|1k1B2nr/1pp2pp1/p1p5/2b1p2p/4P1qN/3P1P1b/PPPN2P1/R3QRK1 w - -|g1h1 h3g2 h4g2 g4h3|1290|apbibkabaucp|Ruy_Lopez_Exchange_Variation|game/R9Y3GAH4#29|10449
+LYPEX|r3q1r1/1pp1n3/p2bNQ1k/2p1p3/4P1P1/3P3P/PPP2P2/R3K2R b KQ -|g8g6 f6h4|1668|bobibjabco|Ruy_Lopez_Exchange_Variation|game/ZbhAfOn7/black#36|9138
+cTnd3|r2qk2r/2pn1ppp/p1p1b3/1p2p3/2P1P3/1P1P1N1P/PB1Q1PP1/R3K2R w KQkq -|b2e5 d7e5 f3e5 d8d4 e1g1 d4e5|1738|cmayapcqab|Ruy_Lopez_Exchange_Variation|game/tfuH8MTw#23|7097
+dEqpk|r1b3nr/1pp2kpp/p1p5/2b5/3q4/2NPB3/PPP2PPP/R2Q1K1R b - -|d4b4 d1h5 g7g6 h5c5 b4c5 e3c5|1856|cmcqaa|Ruy_Lopez_Exchange_Variation|game/DUOvjslc/black#20|9151
+T6hr5|2kr1b1r/1ppb2pp/p4pq1/2pP4/2P1Pp2/2Q2N1P/1P1N1PP1/R3R1K1 b - -|d7h3 f3h4 g6g4 c3h3 g4h3 g2h3|1567|cnamcqab|Ruy_Lopez_Exchange_Variation|game/CiqaSY7c/black#38|13125
+THHeF|3rr1k1/1p3pp1/pp3n1p/2p2b2/4P3/2P1BP2/PP4PP/3RR1K1 w - -|e4f5 d8d1 e1d1 e8e3|977|cmaccp|Ruy_Lopez_Exchange_Variation|game/p2DFJGpf#35|1387
+ps2rg|r4rk1/1pp2ppp/pbp1b1n1/8/3NP3/4BP2/PPP1N1PP/3R1RK1 w - -|d4e6 b6e3 g1h1 f7e6|1200|cnaqbeabcp|Ruy_Lopez_Exchange_Variation|game/vXHzqU8I#27|6151
+7dCld|r4rk1/2pn4/2p3p1/1pb1p2p/p3P1N1/3P2KP/PPPB2P1/R4R2 w - -|g4h2 c5f2 f1f2 h5h4 g3h4 f8f2|2330|cnbccqcsabau|Ruy_Lopez_Exchange_Variation|game/gwKfJ5zV#37|6008
+JxC5v|1r1r2k1/2p1nppp/p1p5/3qP3/4QP2/N1P4P/PP4P1/R3R1K1 w - -|b2b3 d5c5 g1h2 c5a3|1340|cmapabcp|Ruy_Lopez_Exchange_Variation|game/hzyfNRGR#33|1440
+EMydX|3r3r/1bkpn2p/p1pp1pq1/8/3P1B2/Q7/PPP2PPP/2KR3R b - -|e7d5 a3d6 c7b6 d6c5|1586|bibkabcp|Ruy_Lopez_Exchange_Variation|game/NgtySBQf/black#32|2335
+0nTEc|r4rk1/bpp3pp/p1p2p2/4pQ2/1P2n3/2PqNP1P/P2P2P1/R1B1R1K1 b - -|e4c5 b4c5 d3f5 e3f5|1418|cmabcp|Ruy_Lopez_Exchange_Variation|game/5kEcRvUS/black#30|5872
+fUToZ|2k3r1/1pp2p1p/p2b3q/2p5/4P3/4QN1b/PPP2PP1/R4R1K w - -|e3h6 h3g2 h1g1 g2f3 h6g5 g8g5|1327|ambaapcqbiblabca|Ruy_Lopez_Exchange_Variation|game/YpRIuIPU#35|4398
+yhA2E|r3kb1r/1pp1qppp/p1p5/8/4PP2/6Pb/PPP4P/RNBQR1K1 b kq -|f7f6 d1h5 e7f7 h5h3|1285|cnapabcp|Ruy_Lopez_Exchange_Variation|game/9eIUVHAt/black#22|25653
+R4wcT|r1b1kbnr/2p2ppp/p1p5/3p4/3qP1N1/3P4/PPP2PPP/RNBQK2R w KQkq -|c1e3 d4b2 b1d2 c8g4|1865|cmaacp|Ruy_Lopez_Exchange_Variation|game/93YOEfWz#15|4111
+VLcmP|r1b1k2r/2p1q2p/p1p5/3n1pN1/4N3/3P2R1/PPP2P1P/R2QK3 b Qkq -|f5e4 d1h5 e8d8 g5f7|1025|cmabcp|Ruy_Lopez_Exchange_Variation|game/TAnK837s/black#38|7529
+Ds8tb|r7/1ppq1prk/p1pb1p1p/5P2/5P2/2N2R1Q/PPP3PP/3R2K1 b - -|a8g8 h3h6 h7h6 f3h3|1210|axbibkabaucp|Ruy_Lopez_Exchange_Variation|game/DEXiVFQF/black#38|27425
+vUUri|r3k2r/1pp2pp1/p1pq1n2/2b5/4P1N1/2PP4/PP3PP1/RNBQ1RK1 w kq -|g2g3 d6g3|1505|arbibjabcoas|Ruy_Lopez_Exchange_Variation|game/nCqhG382#23|2290
+oQHtj|r1bq1rk1/1pp1n1pp/p1pb4/4N3/3Q4/2N5/PPP2PPP/R1B1R1K1 b - -|e7f5 d4c4 g8h8 e5f7 f8f7 c4f7|1349|cnapcqaa|Ruy_Lopez_Exchange_Variation|game/BOBi1cW0/black#22|5162
+7Qygz|b2r1rk1/2pnbppp/p1p5/1p2p3/1q2P3/1NQPBN1P/PPP2PP1/R4RK1 w - -|f3e5 b4c3 b2c3 d7e5|1040|cmalbeabcp|Ruy_Lopez_Exchange_Variation|game/fh8N3cXr#29|6790
+C1Sy0|2kr3r/1pp2pp1/p1pn4/2b4p/1R2PB2/2N2PK1/P1P1N1P1/7R w - -|f4d6 c5d6 e4e5 d6b4|1242|cnapabcp|Ruy_Lopez_Exchange_Variation|game/RK0Bq7B4#35|21300
+KJ0dS|r4rk1/5ppp/p4n2/4p3/RPp1P3/2N2Q1P/3q1PP1/3R2K1 b - -|d2c2 a4a2 c2b3 d1b1|1424|cmabcp|Ruy_Lopez_Exchange_Variation|game/ZC6z0lsq/black#36|1876
+O0tIF|r1b2bnr/1pp2kpp/p1p1q3/8/8/2NP4/PPP2PPP/R1BQ1K1R b - -|f8c5 d1h5 e6g6 h5c5|1796|cmapaacp|Ruy_Lopez_Exchange_Variation|game/xESimBxs/black#18|1909
+6D9vy|2kr3r/2p2b1p/ppn2p2/2pNb1p1/4P3/2P1BP2/PP1RN1PP/3R2K1 b - -|c6a5 d5e7 c8b7 d2d8 h8d8 d1d8|981|cnbcamcqcsabat|Ruy_Lopez_Exchange_Variation|game/LhjmRlGv/black#36|1500
+djLJX|2kr2nr/1pp4p/p1p5/2b2bB1/3q2p1/3P1N1P/PPP2PP1/RN1QR1K1 w - -|g5d8 d4f2 g1h1 g4f3|1749|cnarabcp|Ruy_Lopez_Exchange_Variation|game/IXnLsmNR#25|3727
+MWRkT|1k1r4/1pp2pp1/p1p2n2/2b1pQBr/4P1p1/3P2Pq/PPP2P1N/R3RNK1 w - -|g5f6 h5f5 e4f5 g7f6|1761|cmbeabcp|Ruy_Lopez_Exchange_Variation|game/7vMc8X1Y#35|2170
+uBghX|2kr3r/1pp2pp1/p1p5/4P3/6p1/2Pq1PQ1/PP1N2P1/R1B2RK1 w - -|d2e4 h8h1 g1h1 d3f1 h1h2 d8h8 c1h6 h8h6|1580|axcnbcarabcr|Ruy_Lopez_Exchange_Variation|game/IcuU5863#33|23259
+qTofb|r3kb1r/1pp1nppp/p1p2q2/4R1B1/3P4/5b2/PPP2PPP/RN1Q2K1 w kq -|g2f3 f6g6 g1h1 f7f6|1414|cncsabcp|Ruy_Lopez_Exchange_Variation|game/P7iHzwkH#23|24523
+Re4ay|2kr3r/1pp2ppp/p1p5/4p3/1P2P1b1/1P1q1N2/P2N1P2/R1BQK2R w KQ -|f3e5 d3e4 d2e4 d8d1|1681|ambibkabcccp|Ruy_Lopez_Exchange_Variation|game/YwF1DS3Q#25|5339
+QSZ6V|2k1r2r/1bppqpb1/p6p/2p1N1p1/3P4/2P3B1/P1P2PPP/R2QR1K1 w - -|e5g6 e7e1 d1e1 e8e1 a1e1 f7g6|1351|cnarcqab|Ruy_Lopez_Exchange_Variation|game/6PN23fes#31|1351
+xlM9r|2krr3/1ppbb1pp/pn6/2pNP3/2P5/1P2B3/P3N1PP/R2R2K1 b - -|d7c6 d5e7 e8e7 d1d8 c8d8 e3g5|1752|cmamcqcsabasat|Ruy_Lopez_Exchange_Variation|game/ZO6MVAYS/black#36|12655
+NMjhb|r1bq1r1k/1pp3p1/p1pb3p/4n1N1/5P1Q/2N5/PPP3PP/R1B2RK1 b - -|e5g4 g5f7 f8f7 h4d8|1008|cnbcamarcsaacp|Ruy_Lopez_Exchange_Variation|game/a1jHgIPF/black#30|3917
+pRlcM|1k1r4/1pp1q2p/p4p2/2BPp3/4P3/P1NQ1b1P/2P2Pr1/R3R1K1 w - -|g1f1 g2g1 f1g1 e7g7 g1f1 g7g2|1769|axcqbiblabau|Ruy_Lopez_Exchange_Variation|game/NQvtn2lu#37|10231
+tB4id|r3r1k1/1b2Bppp/p2b4/3N4/2q5/8/PP3PPP/R2QR1K1 w - -|e7d6 e8e1 d1e1 c4d5|1617|cmarabcp|Ruy_Lopez_Exchange_Variation|game/UKFyclf0#35|29809
+6n89d|r1br2k1/2p1bp2/p2q1n1Q/3Np1N1/1p2P3/3P3P/1PP2PP1/R3K2R w KQ -|d5f6 d6f6 h6f6 e7f6|1531|cmabcp|Ruy_Lopez_Exchange_Variation|game/wXRMAYp0#35|10825
+oKMxk|2kr3r/1pp3pp/p1pb1n2/4pP2/4P3/5P2/PPP4P/RNBR2K1 w - -|c1g5 d6c5 g1f1 d8d1|863|cnamabcp|Ruy_Lopez_Exchange_Variation|game/jI0AxnnA#25|1343
+TVC3C|2k3rr/1pp2pp1/p1pb4/4p1Rp/2N1P2n/3PBP1P/PPP2P2/R6K w - -|c4e5 f7f6 e5f7 f6g5|1831|cmapabcp|Ruy_Lopez_Exchange_Variation|game/wzAcfJM4#31|3417
+8YsmB|2k4r/1pp2pp1/p1pb4/4p2n/4P1pq/3P2N1/PPP2PP1/R1BQR1K1 w - -|g3f5 h4h1 g1h1 h5g3 h1g1 h8h1|1758|ab|Ruy_Lopez_Exchange_Variation|game/x7ZcrQZU#31|1016
+qORjA|r4rk1/2p2ppp/pppb1q2/5b2/1PPQn3/P4N1P/1B3PP1/RN2R1K1 w - -|e1e4 f5e4 d4f6 g7f6|1185|cmabcp|Ruy_Lopez_Exchange_Variation|game/XKlsKc2f#27|2315
+4epFk|r6r/1ppR4/p1p1kp1p/2b1pN2/4P3/2P2P2/PP3P1P/3R2K1 b - -|c5d6 d1d6 c7d6 d7e7|1958|acbybibkaucp|Ruy_Lopez_Exchange_Variation|game/cgVrlRn2/black#36|4565
+c7hP4|r2q1rk1/5p2/2pbb1nQ/1pp1p3/p3P3/P2P2NP/1PP2PP1/R3NRK1 b - -|d8h4 g3h5 h4h5 h6h5|1669|cmabbfcp|Ruy_Lopez_Exchange_Variation|game/toIp6v19/black#36|2185
+u8ilP|r1b1r1k1/1p3ppp/p1p1n3/8/8/P5B1/3R1PPP/1N2R1K1 b - -|e6c7 e1e8 c7e8 d2d8|937|cmarabascp|Ruy_Lopez_Exchange_Variation|game/EJx5j8ly/black#38|1723
+drKcA|r3kbnr/1pp1qNpp/p1p5/8/4b1P1/2N4P/PPPP1P2/R1BQK2R w KQkq -|c3e4 e7e4 d1e2 e4e2 e1e2 e8f7|978|cnapcqaa|Ruy_Lopez_Exchange_Variation|game/fizZTuoD#19|1662
+4SDH8|1kn2r1r/1ppq2p1/p1pb4/4p1Bp/2N1P3/2N2PPb/PPP2R1P/R2Q2K1 w - -|c4e5 d6e5 d1d7 h3d7|1770|cnaqabcp|Ruy_Lopez_Exchange_Variation|game/aHMKHW6l#35|1443
+VjiS3|r1bqr1k1/1pp2ppp/p2b1n2/2p3B1/4P3/1NN5/PPP2PPP/R2QR1K1 b - -|d6h2 g1h2 f6g4 d1g4 c8g4 g5d8|1668|cnaqcqaa|Ruy_Lopez_Exchange_Variation|game/57AUNZGe/black#22|1969
+Psjf8|r1bq1rk1/1pp2ppp/p1pb1n2/4p3/4P3/1P1P1N2/PBP2PPP/RN1QK2R w KQ -|b2e5 d6e5 f3e5 d8d4 b1d2 d4e5|1778|cmayapcqaa|Ruy_Lopez_Exchange_Variation|game/HiZFKqyC#15|21859
+CqkTT|2kr4/1pp1qppr/p1pb1B2/4p3/4P3/2NP1QP1/PPP2P2/R3R1K1 b - -|g7f6 f3f5 e7e6 f5h7|1138|cnapabcp|Ruy_Lopez_Exchange_Variation|game/HdDsjOyg/black#28|2428
+acyeX|3rq1r1/1pp1n1pk/p1pb1pNp/4pP1b/4P3/3PBNRQ/PPP3PP/R5K1 b - -|h5g6 f5g6 e7g6 h3f5|1947|cnabcp|Ruy_Lopez_Exchange_Variation|game/3dx9OSOC/black#34|1680
+9RiTv|r2qk2r/2pb1ppp/pp3n2/2b3B1/3QP3/5N2/PP3PPP/RN1R2K1 w kq -|g5f6 c5d4 f6d8 d4b2 d8c7 b2a1|1562|cmcqaaaw|Ruy_Lopez_Exchange_Variation|game/9v6guwXJ#23|10830
+IyBdA|r3k2r/1pp2pp1/p1pb2bp/4p3/4N1Pq/3P3P/PPP2P1K/R1BQ1R2 b kq -|h6h5 c1g5 g6e4 g5h4|1417|cmabcpaw|Ruy_Lopez_Exchange_Variation|game/29DmrrOz/black#26|24108
+OlWwn|2kr3r/1pp2ppp/p1pbbnq1/8/2PP4/1Q3N2/PP1N1PPP/R1B1R1K1 b - -|e6h3 f3h4 g6g4 b3h3 g4h3 g2h3|1814|cmamcqabas|Ruy_Lopez_Exchange_Variation|game/ceia6vju/black#24|3866
+4eiKd|3r2nr/kppb4/p1p1qp2/4p2p/4P1pN/N1P4P/PPQR1PP1/3R2K1 b - -|g8e7 c2b3 d8g8 d2d7|2309|cmabcp|Ruy_Lopez_Exchange_Variation|game/pSHrwbvY/black#36|1337
+CYJLU|r3k2r/1pp2pp1/p1pq1n2/2b1N2p/4P3/2N4P/PPPP1P2/R1BQ1RK1 w kq -|e5f3 d6g3 g1h1 g3h3|1742|cmarabascp|Ruy_Lopez_Exchange_Variation|game/LsBAlSWM#19|1107
+ICgSq|2kr1b1r/1pp1qppp/p1p3b1/4P3/1nQP4/P1N2N1P/1P3PP1/R1B2RK1 b - -|g6d3 c4b4 e7b4 a3b4|1265|cmaacp|Ruy_Lopez_Exchange_Variation|game/FmwRRlAu/black#28|1011
+377Uq|2k3rr/1pp2p1p/p1p4Q/5p2/3Pq3/8/PP4PP/RN3RK1 w - -|h6f4 e4g2|1093|arbibjabco|Ruy_Lopez_Exchange_Variation|game/41GkHCHp#35|1212
+IskFH|r1b2rk1/1pp3pp/p1pb1n2/3q4/3N4/2P1B3/PPQN1PPP/R4RK1 b - -|d6h2 g1h2 d5h5 h2g1|895|cmaqabcp|Ruy_Lopez_Exchange_Variation|game/X52XfOaz/black#30|1653
+usPAU|2k5/1pp2pp1/p1p2b1p/8/6b1/2NP1N2/PPPK1PPP/4r3 w - -|f3e1 f6g5 f2f4 g5f4|880|bvacbibkcp|Ruy_Lopez_Exchange_Variation|game/9x6l9sbQ#35|1822
+7gcXZ|2k1r1nr/1pp4b/p1p4b/5ppp/8/3PB1PP/PPPNKPN1/R6R w - -|a1e1 f5f4 g3f4 g5f4 g2f4 h6f4|1200|cmcqabas|Ruy_Lopez_Exchange_Variation|game/WUzjHRwb#31|6589
+YmRNv|r4r2/1Qp2p1k/p3q2p/2p1b1p1/5p2/P1NP3P/1PP2PP1/R3R1K1 b - -|a8b8 b7e4 f7f5 e4e5 e6e5 e1e5|1250|cncqab|Ruy_Lopez_Exchange_Variation|game/mrfIKzH3/black#38|2225
+UBzuv|2k3rr/1pp1qp2/p1p2n1p/2b1p3/4P2B/3P1PPb/PPPN3N/R3QR1K b - -|f6h5 h4e7 h5g3 e1g3 g8g3 e7c5|1414|cmcqab|Ruy_Lopez_Exchange_Variation|game/VFaRyGKc/black#36|6498
+1Njdj|2kr3r/1pp2pp1/p1pb1q2/4P2p/1P2P1b1/P4N2/1BP2PP1/R3QR1K b - -|f6f4 b2c1 f4f3 g2f3|2042|cmabcpaw|Ruy_Lopez_Exchange_Variation|game/v8VmZsQN/black#32|8226
+p14L4|r5k1/1pp3pp/p1pb4/4pr2/3N2nq/3P3P/PPP2PP1/R1BQ1RK1 b - -|g4f2 d4f5 f2d1 f5h4|1133|cnaqabcp|Ruy_Lopez_Exchange_Variation|game/5VxmeS2K/black#26|6964
+dVleq|r5k1/1ppq2pp/p1p5/2b1p1p1/3PPr2/P6P/1PP1QPP1/1N1R1RK1 b - -|e5d4 e2c4 g8h8 c4c5|1174|cnapabcp|Ruy_Lopez_Exchange_Variation|game/FgIwfa7m/black#34|3291
+Sr6ZP|r3k2r/1pp2p2/p1p4p/2q1p3/4P1p1/P1NP2Pb/1PPN1KnB/R2Q3R w kq -|f2e2 c5e3 e2f1 g2f4|1219|brambabibkabcp|Ruy_Lopez_Exchange_Variation|game/K9YSWze7#35|6112
+A4rh0|1k1r1b1r/1pp2ppp/p1p3q1/4Pb2/P4P2/2N1BQ2/1PP3PP/R4RK1 b - -|f5c2 f4f5 c2f5 f3f5|1434|cmabcp|Ruy_Lopez_Exchange_Variation|game/hL4ZYtjT/black#28|2392
+zmCOD|r4b1r/1ppk1Npp/p1p1Rn2/7Q/8/8/PPPP1PqP/RNBK4 w - -|e6f6 g2f1|1161|bibjabco|Ruy_Lopez_Exchange_Variation|game/U5MrfZQm#21|1078
+0K32n|2k4r/1pp1bppp/p1b3n1/2p1PP2/8/2N3B1/PPP1N1PP/2K4R b - -|g6h4 f5f6 h4g2 f6e7|1615|ajcmcsabcp|Ruy_Lopez_Exchange_Variation|game/9IDSkFz6/black#36|3303
+E4vYi|r2q1rk1/1pp2pp1/p2b1n1p/2p1p3/2N1P3/1P1P1Q1P/PBP2PP1/R3K2R w KQ -|b2e5 d6e5 c4e5 d8d4 e1g1 d4e5|1321|cmayapcqab|Ruy_Lopez_Exchange_Variation|game/dPhFsFAD#23|8146
+9IlxA|r1q2rk1/1pp1n1pp/p1pb1p2/8/2P1PP2/4B3/PP3P1P/RN1Q1R1K b - -|c8h3 c4c5 d6f4 e3f4|1857|cmabcpaw|Ruy_Lopez_Exchange_Variation|game/DnAGLu5S/black#26|19147
+dPDOU|2kr2nr/1pp2pp1/p1pb1q2/4p3/3PP1p1/2P2N2/PP1N1PP1/R1BQ1RK1 w - -|d4e5 f6h6 f3h4 h6h4 d1g4 h4g4|1822|cncqab|Ruy_Lopez_Exchange_Variation|game/f6bJdBmb#23|3303
+aMhTq|r3r1k1/1b3p1p/p1p2np1/1p2pq2/5B2/3P1Q1P/PPPN1PP1/R3R1K1 w - -|g2g4 f5f4 f3f4 e5f4|1392|cmabcp|Ruy_Lopez_Exchange_Variation|game/Pqfuqobi#35|2856
+AkOcD|r1bq1rk1/6pp/p1Nb1p2/8/5B2/6Q1/PPP2PPP/R3K2R b KQ -|d6f4 g3b3 g8h8 c6d8|1928|cmabcp|Ruy_Lopez_Exchange_Variation|game/ctoFWler/black#32|4071
+5Yxnv|r4rk1/1ppq4/p1pbb1nQ/4pp2/4P3/P2P1NNP/1PP2PP1/R3R1K1 b - -|d7h7 h6h7 g8h7 f3g5 h7h6 g5e6|1235|axcnaoapcqab|Ruy_Lopez_Exchange_Variation|game/PA2s1g4b/black#32|4779
+vCTDg|r1b1r1k1/1p3p2/ppp1q2p/4p1pn/4P3/P1PP1NBP/1P3PP1/R2Q1RK1 w - -|f3e5 h5g3 f2g3 e6e5|1043|cmalbeabcp|Ruy_Lopez_Exchange_Variation|game/rn0QYew5#31|4231
+MiusZ|r1b2rk1/1pp2ppp/p1p2n2/4q3/4P3/2N5/PPP2PPP/R1BQR1K1 w - -|g1h1 f6g4 d1g4 c8g4|1364|cmabcp|Ruy_Lopez_Exchange_Variation|game/OYHid4Ih#21|1939
+1d9Ka|2k4r/1pp2pp1/p1p1b1q1/4Pn1p/2P2Q1P/1P1r1N2/P2N1PP1/R4RK1 w - -|d2e4 d3f3 f4f3 f5h4 e4d6 c7d6|1476|alcnbccqabas|Ruy_Lopez_Exchange_Variation|game/Z5LiZudz#31|3690
+U127R|2kr3r/2p3p1/pp1bbpn1/2p5/4P1P1/2N1BP1p/PPPR3P/2N2RK1 b - -|g6f4 d2d6 c7d6 e3f4|1725|cmalcsabcp|Ruy_Lopez_Exchange_Variation|game/WJJkbAMj/black#38|6886
+FpiA7|r3k1nr/1pp2ppp/p1pb1q2/4p1Bb/3PP3/2P2N1P/PP3PP1/RN1Q1RK1 b kq -|h5f3 g5f6 f3d1 f6g7|1373|cmabcp|Ruy_Lopez_Exchange_Variation|game/QX45XnCm/black#18|13010
+U3IOW|r4k2/1pp3pp/p1pb4/4pb2/4p3/2N1B1PP/PPP3P1/R5K1 b - -|c6c5 a1f1 f8e7 f1f5|1566|cnacascp|Ruy_Lopez_Exchange_Variation|game/bRhpzwCy/black#30|6250
+BovV6|b3k2r/2p1Bppp/p7/2p5/8/5N2/PqP2PPP/RN2R1K1 b k -|b2a1 e7f6 e8f8 f6a1|1158|cmambaabcp|Ruy_Lopez_Exchange_Variation|game/oM76jO4W/black#32|2712
+15HXl|4rk1r/1pp3p1/p1pq1n1p/2b2Q2/4N3/7P/PPP2PP1/R1B1R1K1 b - -|e8e4 e1e4 d6d1 g1h2|1548|cmabascp|Ruy_Lopez_Exchange_Variation|game/dK1FrL8w/black#34|3511
+oN7eD|5rk1/1pprqpp1/p1pbbn1p/4p3/4P1NB/P1NP3P/1PP2PP1/R2Q1RK1 b - -|g7g5 g4h6 g8g7 h4g5|1448|cmarabcp|Ruy_Lopez_Exchange_Variation|game/iXHzvWB7/black#26|34526
+BJCbx|r2r2k1/1pp2pp1/p1p4p/4P2b/3P1q2/5N1P/PP3PP1/R2QR1K1 b - -|d8d4 d1d4 f4d4 f3d4|1344|cnabcp|Ruy_Lopez_Exchange_Variation|game/Yzqfbvnq/black#34|1745
+QwasV|r2q1rk1/1Qp2ppp/p4b2/2p5/2b5/5N1P/PP3PP1/RNB2RK1 w - -|f1e1 c4d5 b7d5 d8d5|1479|cmaacpaw|Ruy_Lopez_Exchange_Variation|game/zgTbhAG0#29|1232
+hBMgg|r4rk1/2p1qppp/p4n2/6B1/4p3/5Q1P/PPP2PP1/R3R1K1 w - -|e1e4 e7e4 f3e4 f6e4|1258|cmabcp|Ruy_Lopez_Exchange_Variation|game/Wa9vpcbB#31|1059
+kEZ59|r1bqk2r/1pp2pp1/p1p2n1p/2b1p3/4P3/P2P1N1P/1PP2PP1/RNBQK2R w KQkq -|f3e5 d8d4 h1f1 d4e5|1772|cmaacp|Ruy_Lopez_Exchange_Variation|game/Nm8AQf70#15|22197
+Y6qS8|r2r2k1/1p2nppp/p1p2q2/4p3/2P1b1P1/2BP1N1P/PP3P2/R2Q1RK1 w - -|c3e5 f6f3 d1f3 e4f3|1464|cnabcp|Ruy_Lopez_Exchange_Variation|game/KBm3VLcL#33|15093
+LZ6mh|3R1b1r/1ppk1bpp/5pn1/1P6/2pNPB2/8/1PP2PPP/3R2K1 b - -|d7d8 d4c6 d8e8 d1d8|1634|anbibkabcp|Ruy_Lopez_Exchange_Variation|game/yVT6xrG9/black#34|2093
+Zrfto|r1b1r1k1/2pp2bp/p4pq1/2BNn3/8/1Q6/PP3PPP/2R2RK1 b - -|d7d6 d5e7 g8h8 e7g6|1643|cmbaanarabcp|Ruy_Lopez_Exchange_Variation|game/4q8HcxmC/black#36|1554
+ZFomV|r2q1rk1/1pp1b1pp/p1p5/8/1PP1N3/P2n1bB1/2Q2PPP/3R1RK1 w - -|d1d3 f3e4 d3d8 e4c2 d8a8 f8a8|1156|cnaqcqab|Ruy_Lopez_Exchange_Variation|game/CdVb5mG2#33|9694
+WciWH|r4rk1/1pp1q1pp/p1pbbpn1/4P3/2N5/2Q1BN2/PPP2PPP/3R1RK1 b - -|e6c4 c3c4 g8h8 e5d6|1505|cnabcp|Ruy_Lopez_Exchange_Variation|game/OHCpFle0/black#26|9278
+EAOfJ|r3k2r/1pp2pp1/p1p3n1/2b1p3/4P1pq/3P4/PPPN1PPN/R1BQ1RK1 w kq -|d1g4 h4h2|1043|arbibjabco|Ruy_Lopez_Exchange_Variation|game/RkclXtr7#25|2746
+oU7W6|r2q1rk1/1pp2ppp/p1pP1nb1/8/6P1/2p2N1P/PP3P2/RNBQR1K1 w - -|d6c7 d8d1 e1d1 c3c2|1730|ajcmaacp|Ruy_Lopez_Exchange_Variation|game/ekY6sED2#25|2660
+pl3pb|2k3r1/1ppqn3/p1pb4/8/2Q1P3/2P1Br2/PP3PPP/R4RK1 b - -|d7h3 c4g8 e7g8 g2h3|978|cnabcp|Ruy_Lopez_Exchange_Variation|game/wkVo3Byu/black#30|20279
+WzTUW|r4rk1/1pp1nppp/p1p1b1q1/2b1P3/3N1P2/2P1BQ2/PP4PP/RN3RK1 b - -|e7f5 d4f5 g6f5 e3c5|1694|cmamabcp|Ruy_Lopez_Exchange_Variation|game/xbaHyL7G/black#24|8883
+QtPaU|r5r1/1ppkbp2/p1p5/7n/2P1PB1p/3P1P1P/PP2N2K/R2R4 w - -|d1g1 h5f4 e2f4 e7d6|1609|cmabascp|Ruy_Lopez_Exchange_Variation|game/3mQsD7Na#35|2319
+ErDkO|r1bqk2r/1pp1n1pp/p1pb1p2/8/2Q1P3/4BN2/PPP2PPP/RN3RK1 b kq -|c8g4 e4e5 g4f3 e5d6 c7d6 g2f3|1560|cmcqaa|Ruy_Lopez_Exchange_Variation|game/u8odKk5D/black#18|1843
+HaVTl|r1b1kbnr/1p3ppp/p4q2/2p1N3/3QP3/8/PPP2PPP/RNB2RK1 w kq -|d4a4 b7b5 a4a5 f6e5|1239|cmbbaacp|Ruy_Lopez_Exchange_Variation|game/CktTlymk#17|3101
+fJ5KW|r3r1k1/1pp2ppp/p1p2n2/2P5/6q1/6N1/PPP2PPP/R1BQR1K1 w - -|d1g4 e8e1 g3f1 f6g4|1106|cnaqbearabcp|Ruy_Lopez_Exchange_Variation|game/sz3CBwTg#31|13924
+S9IA8|2kr3r/2pbq1pp/1pp2p2/p7/P1Q1PP2/B1P4P/2P3P1/R2R2K1 b - -|e7e6 c4a6 c8b8 a3d6 e6d6 d1d6|2359|cncqabat|Ruy_Lopez_Exchange_Variation|game/0N39hFtl/black#36|1185
+3YNSA|r1b2rk1/1pp2ppp/p1p5/3nP3/1b1N4/2N5/PPPB1PPP/R4RK1 b - -|f8e8 c3d5 b4d2 d5c7|1389|cnabcp|Ruy_Lopez_Exchange_Variation|game/BxvrFs2b/black#22|13238
+nsTjX|r1b1k2r/1pp1qp2/p1pb3p/4P1p1/4n3/2P2NB1/PP3PPP/RN1Q1RK1 b kq -|e4g3 e5d6 g3e2 g1h1 c7d6 f1e1|1486|cncqab|Ruy_Lopez_Exchange_Variation|game/RmyduR5t/black#22|19851
+pQge9|r3k2r/1pp2pp1/p1pb1q2/4p2p/4P1b1/2NPBN2/PPP2PK1/R2Q2R1 w kq -|e3g5 g4f3 d1f3 f6g5|1370|cmapabcp|Ruy_Lopez_Exchange_Variation|game/nDSYwDYc#27|22939
+DuNqa|7r/1ppqk2p/1bp2p2/r7/P2PP1b1/5N2/2QN1PP1/R4RK1 b - -|b6d4 f3d4 d7d4 d2b3|1600|cnabcp|Ruy_Lopez_Exchange_Variation|game/uxzdascP/black#38|10934
+TCxNo|2kr2nr/1ppbq3/p1p2p2/4P1pp/2N4Q/2B5/PPP2PPP/R3R1K1 w - -|e5f6 e7e1 a1e1 g5h4|1379|cmarabcp|Ruy_Lopez_Exchange_Variation|game/QopvGCEY#33|2025
+k9NGW|r4b1r/1pp1k1p1/p1p2p2/4p3/4P1Q1/2Pq4/PP1P1PP1/RNB2RK1 w - -|g4f3 h8h1 g1h1 d3f1|1556|axcnbcarabcp|Ruy_Lopez_Exchange_Variation|game/PKYlUscd#27|1705
+KFTMZ|2kr1bnr/1pp2ppp/p1p1bq2/4p3/3PP3/5N1P/PPP2PP1/RNBQR1K1 b - -|e5d4 c1g5 f6g6 g5d8|1591|cmaacpav|Ruy_Lopez_Exchange_Variation|game/8FHCK8EG/black#16|29267
+7LX6b|1r3rk1/1pp3pp/p1p1q1b1/2b2P2/8/2NP3Q/PPPB2PP/4RR1K b - -|f8f5 f1f5 e6f5 h3f5 g6f5 e1e5|1842|cmcqab|Ruy_Lopez_Exchange_Variation|game/PIcBOcSg/black#38|1429
+AcS2N|r2q1bk1/1ppbr2p/p1p2p2/8/3Q4/2N2N1P/PPP2PP1/R2R2K1 w - -|d4f6 e7e1 f3e1 d8f6|950|cmamabcp|Ruy_Lopez_Exchange_Variation|game/5SIJhu5J#35|1462
+Vh2jQ|1k1r3r/1pp3p1/p1pb3q/4p3/4P1Q1/6P1/PPP3PN/R3RNK1 w - -|a1d1 d6c5 g1h1 d8f8|2234|cmabcp|Ruy_Lopez_Exchange_Variation|game/ldporu4U#37|3270
+A7Ef9|r4rk1/1ppQ2pp/p1p1p3/5q2/4R3/2N5/PPP2PPP/R5K1 w - -|a1e1 f5f2 g1h1 f2f1 e1f1 f8f1|1020|bqcqbiblabau|Ruy_Lopez_Exchange_Variation|game/YjeBWAve#31|4927
+W9KP3|r1b1kb1r/1pp2ppp/p1p2nq1/8/8/4N3/PPPP1PPP/RNBQR1K1 b kq -|c8h3 e3d5 e8d7 d5f4|2450|cnambaaacp|Ruy_Lopez_Exchange_Variation|game/AoV0xS1G/black#18|5527
+RaKDU|r3r1k1/1pp3p1/p1pb2pp/6q1/4P1P1/1P1P3P/PBP1QP2/R4RK1 w - -|b2c1 g5e5 f2f3 e5a1|1869|cmabcp|Ruy_Lopez_Exchange_Variation|game/HE2oNBJe#33|19087
+IINjF|r4rk1/1pp1qpp1/p1pb3p/4p3/3PPnb1/2P2NB1/PPQN1PPK/3R1R2 b - -|a8d8 g3f4 e5f4 e4e5 e7d7 e5d6|1871|cmcqabaw|Ruy_Lopez_Exchange_Variation|game/zILFmMA3/black#32|1227
+yjeLo|2kr3r/1ppbb1p1/p4pn1/2pN4/4P2p/7P/PPP1NPPB/3R1RK1 b - -|c7c6 d5b6|1245|bibjabco|Ruy_Lopez_Exchange_Variation|game/0cBbQKIc/black#32|1828
+4r6z9|2k3r1/1pp4p/p1p4Q/3b4/6n1/5P1P/PPP1q3/RNB2RK1 w - -|h3g4 g8g4 f3g4 e2g2|1636|arbibkabaucp|Ruy_Lopez_Exchange_Variation|game/oFTnEbao#37|2948
+p8bzh|r4rk1/1pp1bqpp/p7/3N4/6b1/8/PPP1QPPP/R1B1R1K1 w - -|e2e7 f7f2 g1h1 f2f1 e1f1 f8f1|1311|bqcqbiblabau|Ruy_Lopez_Exchange_Variation|game/AMWmpbev#33|1160
+q4g3l|r4rk1/1pp1n3/p1p4p/5bp1/2NqN3/3P3P/PPP2PP1/R2QK2R w KQ -|f2f3 f5e4 d3e4 d4c4|1413|cnabcp|Ruy_Lopez_Exchange_Variation|game/SN5G5SMb#29|11866
+lYhbi|r4rk1/1pp1qppp/p1pb1n2/6B1/4PP2/2N1Q3/PPP3PP/R4RK1 w - -|e4e5 d6c5 e3c5 e7c5|1177|cnabascp|Ruy_Lopez_Exchange_Variation|game/Uo7300j8#25|1793
+65E2T|3rkb1r/1pp2ppp/p1p2n2/8/4P3/5P2/PPPN1P1P/R1B2RK1 b k -|f8d6 e4e5 d6e5 f1e1 e8g8 e1e5|1722|cncqabas|Ruy_Lopez_Exchange_Variation|game/ZBhH3TCE/black#20|12701
+zC4xU|2kr1b1r/1pp2p2/p1p2qn1/4p2p/3PP1p1/P1P3QP/1P2NPP1/R1B2RK1 b - -|f6h4 g3h4 g6h4 c1g5|1586|cmabcp|Ruy_Lopez_Exchange_Variation|game/Xe9rJUJO/black#28|2883
+mt367|r2q1rk1/1Qp2ppp/p3bb2/2p5/8/5N2/PPP2PPP/RNB2RK1 w - -|c2c3 e6d5 b7b3 d5b3|1258|cmaacpaw|Ruy_Lopez_Exchange_Variation|game/184KjXQQ#25|2978
+DvGXP|r2qk2r/1pp2pp1/p1pb1n1p/4pQ2/4P3/3P3P/PPP2PP1/RNB2RK1 w kq -|f2f4 g7g6 f5e5 d6e5|1747|cnabcpaw|Ruy_Lopez_Exchange_Variation|game/n5cRa9oO#19|12531
+fqFfL|r2q1r1k/2p1b1pp/p2pR1n1/2pQ4/5P2/2N4P/PPPB1P2/R5K1 b - -|g6f4 d2f4 f8f4 e6e7 d8e7 d5a8|1302|cmbccqab|Ruy_Lopez_Exchange_Variation|game/hAdxGPpB/black#36|4549
+kmRWm|r1bqr1k1/5ppp/pnpb4/1pp5/2P1P3/3QNN1P/PP3PP1/R1B1R1K1 w - -|b2b3 d6h2 f3h2 d8d3|1055|cnamabcp|Ruy_Lopez_Exchange_Variation|game/48MBZSIY#29|7067
+w59Ce|3rk2r/1pp2ppp/p1p2q2/4b3/3PPB2/5K2/PPPQ1P2/RN3R2 w k -|b1c3 d8d4 d2c1 g7g5|1905|cmabcp|Ruy_Lopez_Exchange_Variation|game/0nDLHRlU#33|9549
+cxJUT|r1bq1rk1/1pp2pp1/p1pb1n1p/4N3/4P3/3PBQ2/PPP2PPP/RN3RK1 w - -|e5c4 c8g4 c4d6 g4f3|1537|cnaacpaw|Ruy_Lopez_Exchange_Variation|game/JIBVT9zB#19|4636
+tBlFI|r4qk1/2p1b1pp/p1p1p3/4P3/4P3/3P2nP/PPP3PN/R1BQ2K1 w - -|d1g4 e7c5 d3d4 c5d4 c1e3 d4e3|1349|arcqbiblab|Ruy_Lopez_Exchange_Variation|game/7sjpmOCy#31|1849
+Yj5YF|r3kb2/1pp2pp1/p1p5/4p3/3PP3/6p1/PPPN1q2/R1BQR2K w q -|d1f3 f2h2|1186|bibjabco|Ruy_Lopez_Exchange_Variation|game/YCjmMA64#31|2593
+h4vEK|r4rk1/1pp3pp/p1pb4/4pn2/4N2q/3PB2P/PPP1QPP1/R4RK1 b - -|f8f7 e3g5 f5d4 e2d1 h4e4 d3e4|1782|cncqabbfaw|Ruy_Lopez_Exchange_Variation|game/SEehgdRO/black#26|3165
+juKpu|r3k2r/1pp2pp1/p1p5/2b1p3/4PnNq/3P4/PPPN1PP1/R1BQRK2 w kq -|d2f3 h4h1 f3g1 h1g2|1138|csbibkabcp|Ruy_Lopez_Exchange_Variation|game/jPA9kFEH#27|6114
+MVTaz|r1b1kbnr/1pp2ppp/p1p5/8/4P3/5N2/PPPP1PqP/RNBQKR2 b Qkq -|c8h3 f1g1 g2g6 g1g6|1298|cmaacpaw|Ruy_Lopez_Exchange_Variation|game/oLB1dCqN/black#14|10472
+DZGWk|r3kbnr/1pp2ppp/p1p2q2/4p3/4P1b1/3P1N2/PPP2PPP/RNBQ1RK1 w kq -|c1g5 g4f3 g5f6 f3d1 f6g7 f8g7|1058|cncqaa|Ruy_Lopez_Exchange_Variation|game/JvanWpjB#13|5173
+0y8i6|r3kb1r/1pp3p1/p3qpp1/3pP3/5PP1/3PB2P/PPP1Q3/2KR3R w kq -|e5f6 d5d4 d1e1 d4e3 f6g7 f8g7 e2e3 e6e3|1821|cmabcr|Ruy_Lopez_Exchange_Variation|game/dw8rSrhX#33|4246

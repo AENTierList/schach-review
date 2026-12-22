@@ -1,0 +1,32 @@
+080mc|r1bqkb1r/ppp2N2/2npp2p/8/3P4/4P1n1/PPP1BPPP/RN1QK2R b KQkq -|d8f6 f2g3 e8f7 h1f1|2227|cnaaascp|Torre_Attack_Classical_Defense|game/lBU03gNN/black#18|1743
+tabIE|r2q1rk1/pbpnbpp1/1p1ppn1p/8/2PPP2B/2NB1N2/PP2QPPP/R3K2R b KQ -|f6e4 d3e4 b7e4 e2e4|2298|cmcsabcp|Torre_Attack_Classical_Defense|game/VDspuDiO/black#20|1919
+zAm7h|r1bqrnk1/pppnbppp/4p3/3pN1BQ/3P4/2NBP2P/PPP2PP1/R4RK1 b - -|e7g5 d3h7 f8h7 h5f7 g8h8 e5g6|2212|arcqbiblab|Torre_Attack_Classical_Defense|game/qTvukICD/black#20|10296
+Wy7cp|2rqr1k1/pb2n2n/1p1bp1Np/3p4/3P4/2PQ2B1/PP1N1PPP/1BR3K1 b - -|h7f6 g6e7 e8e7 g3d6 d8d6 d3g6 e7g7 g6f6|2269|cmaoapabcr|Torre_Attack_Other_variations|game/VEeAbWQN/black#38|7294
+Qys3G|r2qk2r/1bp2pb1/1p1p4/4nB1p/1p2P1pN/6B1/PP1NQPPP/2KR3R w kq -|c1b1 b7a6 e2e3 a6d3 e3d3 e5d3|2280|cmcqab|Torre_Attack_Classical_Defense|game/ptoS4oLs#35|1174
+doS4z|rnbq1r1k/ppp2pp1/4p2N/3p4/8/3BP1Q1/PbP2PPP/RN2K2R b KQ -|b2a1 g3h3 f7f5 h6f7 h8g8 f7d8|2287|cmbaancqab|Torre_Attack_Classical_Defense|game/flJrvrCp/black#22|1107
+3wKhE|r1b1r1k1/pp1n2bp/4p1p1/2p5/2B3n1/q4N2/P2B1PPP/1R1QRNK1 b - -|d7e5 f3e5 g4e5 e1e3 e5c4 e3a3|2266|cmcqabaw|Torre_Attack_Other_variations|game/D9S30dcV/black#38|6123
+oQtUf|r1b2r2/pp1nqNp1/2n1p2k/2ppPp1P/3P2Q1/8/PPPN1PP1/R3K2R b KQ -|h6h7 g4g6 h7g8 f7g5 e7g5 g6g5|2278|cncqab|Torre_Attack_Classical_Defense|game/rEtN0oDu/black#28|3438
+wqSgx|r1b1r1k1/pp5p/2p2ppb/3p4/1P1q1P2/P2BPQ1P/2P3P1/1R1NK2R b K -|h6f4 e1f2 f4e3 d1e3|2264|cmabcp|Torre_Attack_Fianchetto_Defense|game/0yWZaTFc/black#34|246
+PYZK8|2rq1rk1/1b2bppp/p3pn2/1p4B1/4n3/3QPN2/PP1N1PPP/1BR2RK1 b - -|b7d5 d2e4 f6e4 c1c8 d8c8 g5e7|2295|cmcqaa|Torre_Attack_Classical_Defense|game/gB4Qe40l/black#30|731
+fRxxF|r1b1r1k1/p4pp1/2p2nqp/1p6/3Pp3/2Q1P2P/PPB2PP1/RN3RK1 w - -|c3c6 c8h3 c2e4 e8e4 c6a8 g8h7|2240|cnbbcqabasau|Torre_Attack_Other_variations|game/Va0iUePR#37|723
+tZ2yQ|r1bq2k1/p1p3p1/1p2p2p/3pP3/4P1Q1/8/PPPN2PP/5RK1 b - -|d5e4 d2e4 c8b7 e4f6 g8h8 g4g6|2218|cmaccqas|Torre_Attack_Classical_Defense|game/6A3ZUvb5/black#32|476
+f21Q5|r1b2rk1/ppp2pp1/4pb1p/6NQ/7P/4q3/PPP1B1P1/3RKR2 b - -|f6b2 h5f7 f8f7 d1d8 f7f8 f1f8|2209|arcqbiblabau|Torre_Attack_Classical_Defense|game/LQSoqkTF/black#32|481
+4DHJ3|r4r1k/pp2qbpp/4p3/2ppP3/6Q1/2PBP2R/PP4PP/R5K1 b - -|f7g8 d3h7 g8h7 g4g6 h8g8 g6h7|2242|cnarcqabasau|Torre_Attack_Other_variations|game/ALk8kl1J/black#38|467
+zS2Mf|r2qr3/ppp3kp/2B2bp1/5b2/2Qp4/5N2/PPPN1PP1/2KR3R b - -|b7c6 h1h7 g7h7 c4f7 h7h8 d1h1 f6h4 f3h4|2253|cmaxabaucr|Torre_Attack_Fianchetto_Defense|game/Yk42IqvU/black#32|400
+hJ6tW|r1bq1rk1/pp3p2/1n2p2p/4N1pQ/3P4/1BN1n1P1/PP4PP/R4RK1 b - -|d8d4 f1f7 e3f5 g1h1 d4e5 h5g6|2227|cncqabau|Torre_Attack_Classical_Defense|game/2zyLhitW/black#32|559
+Dg6LS|r1bq1r2/ppp1npp1/4Nbk1/3pp3/3P1PQP/4P3/PPP3P1/RN2K2R b KQ -|g6h7 g4h5 h7g8 e6d8|2225|cmabcp|Torre_Attack_Classical_Defense|game/S17aGqKT/black#24|287
+Moq4s|r4rk1/pp2ppb1/2n3pp/2NpP3/1q1P3B/2RR4/PP4PP/3Q2K1 b - -|c6e5 a2a3 e5d3 a3b4|2262|cmcsabcp|Torre_Attack_Fianchetto_Defense|game/neZ7CcqQ/black#36|382
+Mx0xh|r1b1kb1r/1p1nqpp1/4p2p/1Np1N2Q/8/8/PPP2PPP/2KR3R b kq -|d7e5 h5e5 e7g5 e5g5 h6g5 b5c7 e8e7 c7a8|2231|cmapcsabcr|Torre_Attack_Classical_Defense|game/41fqG8O7/black#28|452
+k7km7|r1bq1rk1/pppnbpp1/4p2p/4N1B1/3Pp2P/3BP3/PPP2PP1/R2QK2R w KQ -|d3e4 d7e5 d4e5 d8d1 a1d1 h6g5|2207|cmamcqaa|Torre_Attack_Classical_Defense|game/fGR4AC3o#19|775
+9nRZ7|4r2r/pp1k1p2/1q3n1p/3p4/3N4/2Pn2P1/PP1N1PP1/R2Q1K1R w - -|d1f3 b6b2 f3f5 d7c7 f5d3 b2a1 d3b1 a1b1|2219|cmapabcr|Torre_Attack_Classical_Defense|game/GLynfKZ2#37|844
+jEKAs|1qr2rk1/pb1n1ppp/4pn2/3pN1B1/Pb1P4/1N1Q4/1PB2PPP/2R1R1K1 b - -|b4e1 e5d7 e1f2 g1h1 c8c2 d7b8|2286|cmcqab|Torre_Attack_Classical_Defense|game/gTGG7lt8/black#34|1741
+9sNyf|r4rk1/p2b1ppp/n7/1p1N4/1P1N4/P2Q1Kb1/2P1BP1q/R4R2 b - -|d7e6 d5e7 g8h8 f2g3|2210|cmabcp|Torre_Attack_Other_variations|game/9fK0CKra/black#38|106
+JKVQX|3q1rk1/4ppbp/2pp2p1/6B1/Q2Pn3/2P2N1P/1P3PP1/4K2R w K -|a4c6 e4g5 f3g5 d8a5 e1g1 a5g5|2203|cncqab|Torre_Attack_Fianchetto_Defense|game/1biUpS4l#35|54
+Kf35O|r3k2r/2pb1p2/pqnppn1p/1P4p1/3PP3/1B3NP1/PP1N2PP/R2Q1RK1 b kq -|c6d4 d2c4 d4f3 g1h1 b6d4 d1f3|2293|cmcqabau|Torre_Attack_Classical_Defense|game/O56Oymo4/black#28|184
+jhayi|r3nrk1/p3qppp/1pQ1p3/2ppP3/8/2P1P2P/PP1N1PP1/R3R1K1 b - -|e7c7 c6a8 g7g6 d2e4|2243|cnaqabcp|Torre_Attack_Classical_Defense|game/GixvHDZS/black#32|189
+LMoZb|r1bq1rk1/pp1n1pbp/2p2np1/3pp1B1/3PN3/2PBPN2/PP3PPP/R2Q1RK1 w - -|d4e5 d5e4 e5f6 g7f6|2218|cnapaacp|Torre_Attack_Fianchetto_Defense|game/6fVnvDeb#19|193
+ZkpAG|r1b2r1k/pp3ppB/8/3pn1q1/8/2P5/PP2QPP1/RN2K2R w KQ -|h1h5 g5c1 e2d1 c1d1 e1d1 c8g4|2227|cmaxcqab|Torre_Attack_Classical_Defense|game/ijY6HvSx#29|123
+54WlP|2rq1rk1/pb2bpp1/1p2pn1p/3pn3/3P3B/2PB4/PP1NQPPP/R3R1K1 w - -|e2e5 f6d7 h4e7 d7e5 e7d8 e5d3|2266|cmcqab|Torre_Attack_Classical_Defense|game/4A4rIosV#27|76
+4z9ba|r2qrk2/pp4bR/6p1/8/2Bp2b1/2P2N2/PPQ2PP1/2KR4 b - -|g4f3 c2g6 d8f6 g6f6|2235|cnabcp|Torre_Attack_Other_variations|game/hkpYxBsi/black#38|52
+ZA14l|rnb1k2r/pp3pp1/4pn1p/8/7B/2q5/P2N1PPP/R2QKB1R b KQkq -|f6e4 a1c1 e8g8 c1c3|2250|cmaacp|Torre_Attack_Classical_Defense|game/DFovSeN4/black#28|99
+8mKWf|r3k2r/pb2bppp/1p2pn2/3qN1B1/Q2P4/3B4/PP3PPP/R4RK1 b kq -|f6d7 d3e4 b6b5 e4d5 b5a4 d5b7|2226|cncqab|Torre_Attack_Classical_Defense|game/Pg6CUIK7/black#26|142

@@ -1,0 +1,18 @@
+NctpX|rnb1k1nr/ppp2ppp/8/4P3/1BP5/2N1P1P1/PP2Q2P/R3KBq1 b Qkq -|c8h3 e1c1 g1f1 d1f1|1334|cmchabcp|Queens_Gambit_Declined_Albin_Countergambit|game/lKyBIDcK/black#20|3790
+M64nh|r3k1nr/pbp2ppp/1pn1p3/1B2b3/4PB2/2N5/PPP2PPP/R2K3R w kq -|f4e5 e8c8 d1c1 c6e5|1346|cmchambaabcp|French_Defense_Knight_Variation|game/0kEdYUQN#19|6557
+TL1UD|r3kb1r/ppp2ppp/2n5/8/4P3/5P1P/PP3PP1/R1BK1B1R w kq -|f1b5 e8c8 d1e2 c6d4|1391|cmchambaabcp|English_Opening_Anglo-Grunfeld_Defense|game/oUHkPwHB#21|5229
+07n6T|r3k2r/1b1p1pp1/p3p2p/2qnP3/2B3Q1/P1P5/3B1PPP/R4RK1 w kq -|g4g7 e8c8 c4a6 b7a6|1377|cmchabcp|Sicilian_Defense_Open|game/sVMFbtQ9#33|3602
+huNRe|r3kbr1/ppp1pp1p/5n2/8/4N1p1/3P3q/PPP1BP1N/R2Q1RK1 w q -|e4f6 e7f6 f1e1 e8c8|1346|cmchbbabcp|Scandinavian_Defense_Main_Line|game/uIekoy0U#27|1032
+ArvPj|rn2kb1r/pb1p1ppp/1ppP1q2/4n3/4N3/5N2/PP2BPPP/R1BQK2R b KQkq -|e5f3 e2f3 f6e5 e1g1|1385|chcnbbaacp|Ruy_Lopez_Rotary-Albany_Gambit|game/AzyOBuSv/black#24|2276
+uQ88t|r3k2r/ppp1bqpp/3p4/6B1/2P1Q3/5N2/PP3PPP/R5K1 w kq -|g5e7 f7e7 e4b7 e8g8|1308|cmchbbabcp|Philidor_Defense_Exchange_Variation|game/c9bBkS9d#29|884
+J72b2|rnbqk2r/ppp2ppp/5n2/4P3/1bp1P3/2N1B3/PP3PPP/R2QKBNR b KQkq -|f6e4 d1d8 e8d8 e1c1|1348|cmchambaaacp|Queens_Gambit_Accepted_Other_variations|game/MsBezFX7/black#12|1605
+a1ylw|b3kb1r/4pppp/2N5/1B6/3q4/1Pp5/2Q2PPP/4K2R b Kk -|a8c6 b5c6 e8d8 e1g1|1321|cmchbbabcp|Kings_Pawn_Other_variations|game/N3QOtxW7/black#36|1508
+6wk9j|r1bk3r/ppp2pp1/5n1p/4p3/1b2PP2/2N5/PPP1N1PP/R3KB1R b KQ -|f6e4 e1c1 d8e8 c3e4|1319|cmchamabcp|Trompowsky_Attack_Other_variations|game/B9fFcRoI/black#20|409
+QJcgp|4r1k1/3p1pnp/qp3Bp1/8/3pBPP1/rP3Q2/PnP4P/R3K2R b KQ -|a3a2 a1a2 a6a2 e1g1|1393|cmchbbabcp||game/bOyVUBTk/black#50|2549
+L5Bpb|r3k2r/1p2qbbp/pQp1nn2/3p4/1P1NpB2/2P1P1PB/P4P1P/R4RK1 w kq -|d4e6 f7e6 h3e6 e7e6 b6b7 e8g8|1349|cmchbbcqab||game/R9TBD3Np#39|10724
+FnY1u|r1b1Q1k1/pp4p1/4p2p/3p4/8/2P4P/Pq3rP1/R3KB1R b KQ -|g8h7 f1d3 f2f5 d3f5 e6f5 e1g1|1318|cmchbbcqab||game/YQ7OP1VR/black#42|4081
+oMTg1|rnb2rk1/pp4pp/5p2/8/3B4/2N3Q1/PPP2P1P/R3KB1q b Q -|b8c6 e1c1 h1f1 d1f1|1362|chcnabcp|French_Defense_Classical_Variation|game/Yka39S4u/black#26|921
+3ZIJF|rn1k2nr/1b3ppp/4p3/p7/1b2P3/1PN5/1B3PPP/R3KBNR b KQ -|b7e4 e1c1 d8e7 c3e4|1367|cmchambaaacp|St_George_Defense_Other_variations|game/pW5rz19F/black#24|863
+pcK5c|r2k1b1r/ppp2ppp/8/4nb2/2P5/4P3/PB3PPP/R3KBNR b KQ -|e5d3 f1d3 f5d3 e1c1 d8e8 d1d3|1332|cmchcqabas|English_Opening_Kings_English_Variation|game/MaQ9lHTv/black#20|754
+j3y1k|4k2r/p3n1pp/2p5/1p2N3/3bP3/2N5/PPP3PP/3K1R2 w k -|e5f7 e8g8 f7h6 g7h6 f1f8 g8f8|1319|cmchaccq|Kings_Gambit_Other_variations|game/e3ADz6R0#35|804
+m3CBE|r2qk2r/2p2ppp/p1p1p3/8/1b2p1Q1/1P2P3/PBPP1PPP/R3K2R w KQkq -|g4g7 d8d2 e1f1 e8c8|1321|cmchbbabcp|Nimzo-Larsen_Attack_Classical_Variation|game/7OwO5r4p#23|972

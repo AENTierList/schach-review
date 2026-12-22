@@ -241,8 +241,8 @@ export default function SettingsPage() {
         <Row
           icon="mdi:target"
           label={tx(
-            "Training: Fehler nachspielen",
-            "Training: replay your mistakes"
+            "Training: Meine Fehler & Puzzles",
+            "Training: my mistakes & puzzles"
           )}
           onClick={() => router.push("/training")}
         />

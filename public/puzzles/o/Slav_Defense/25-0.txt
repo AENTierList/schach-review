@@ -1,0 +1,94 @@
+pGhvn|1br2rk1/pp3ppp/2n1p1q1/3p4/3P2b1/P1N1PN2/1P1BBPK1/2RQ1R2 w - -|f3h4 g4f3 g2f3 c6d4 e3d4 c8c3 b2c3 g6e4|2539|axazambaanbibmabaucr|Slav_Defense_Exchange_Variation|game/qoAKaDMd#33|1663
+bme0v|r4rk1/1p1nq1pp/p1p1p1p1/6N1/2PP1nQ1/P2B4/1P3PPP/2R2RK1 w - -|d3b1 h7h5 g4h4 f4e2 g1h1 f8f4 h4f4 e2f4|2518|cmayapabcr|Slav_Defense_Three_Knights_Variation|game/7iE0woyK#35|4183
+7p6L0|4rk1r/p2n1Npp/1pp1Q3/5P2/3q4/2b5/P2B1PPP/2KR1B1R w - -|d2e3 c3b2 c1c2 d4c3 c2b1 e8e6 f5e6 b2a3|2506|cmbbaoabcr|Slav_Defense_Three_Knights_Variation|game/JGV1s2PC#29|1265
+9Dx3F|2r1k2r/1p1n1ppp/p1P1p3/q7/3P1B2/4P3/PQ3PPP/2KR3R w k -|b2b7 a5c3 c1b1 c8c6 d1c1 c6b6 b7b6 c3d3 b1a1 d7b6|2521|cmaoapabaucr|Slav_Defense_Other_variations|game/68eIZ5rD#31|1178
+a6KW3|r4rk1/pp3p1p/2pq2p1/P2n1p2/3P4/1Q2PN2/1P3PPP/R4RK1 w - -|b3b7 f8b8 b7a6 b8b5 a1c1 d5b4 a6b5 c6b5|2588|cnabawcr|Slav_Defense_Modern_Line|game/9L54zB5S#33|2818
+Ir01z|r3k2r/pp3ppp/8/1n1Q4/4n1B1/P3P3/1q4PP/RN3RK1 b kq -|e4f6 g4d7 f6d7 d5f7 e8d8 f1d1 b5d6 d1d6 b2c1 g1f2|2519|cmakbbabaucr|Slav_Defense_Exchange_Variation|game/WFryBBC7/black#34|346
+MD0IX|rn1q1r1k/pp3p1b/4p2P/3pN1p1/3PnB2/2P1P2P/P4P2/R2QKBR1 w Q -|d1g4 d8a5 f1d3 a5c3 e1f1 c3a1|2534|cmapcqabas|Slav_Defense_Other_variations|game/Qn6CcReT#29|316
+RrgBc|rn2k2r/p3qppp/2pb4/1p1p4/3P4/3BPPB1/PPQ2P1P/R3K2R w KQkq -|d3h7 g7g6 h7g6 d6g3|2558|cmabbfcp|Slav_Defense_Modern_Line|game/H9uh5zs2#25|280
+PDjmt|r1b1kb1r/pp2pppp/2n5/3q4/2BPn3/5N2/PPQB1PPP/R3K2R b KQkq -|c6d4 f3d4 d5d4 c2a4 d4d7 c4b5 e4d6 b5d7|2542|cmabascr|Slav_Defense_Other_variations|game/z9mUOt7d/black#20|742
+RaHEE|rnb1k1nr/pp2ppbp/1q4p1/3P4/4P3/5N2/PP4PP/RNBQKB1R b KQkq -|g7b2 d1c2 b2a1 c2c8 b6d8 f1b5 b8d7 b5d7|2504|cmaaaucr|Slav_Defense_Diemer_Gambit|game/gaa6TbPs/black#16|216
+Y2NbL|r3k2r/pp1n1p1p/2p2p2/q1Pp3b/3Pp3/1QN1P1P1/PP1R1P1P/4KB1R w Kkq -|b3b7 a8b8 b7c6 a5c3 f1e2 b8b2 e1g1 h5e2|2589|cmabcr|Slav_Defense_Modern_Line|game/EwBITdra#33|687
+38z66|2rq1k1r/p7/5b1p/3p2pb/5Q2/2N1P3/PP3PPP/R3KB1R w KQ -|f4f5 f8g7 f1d3 c8c3 b2c3 f6c3 e1f1 c3a1|2514|cmapabcr|Slav_Defense_Modern_Line|game/6B5PS33j#33|1087
+cxhu5|3r1b1r/ppk2ppp/4pn2/1B1p4/Q2P4/4PP2/PP3P1P/4K2R w K -|a4a7 d8a8 a7a8 f8b4 e1e2 h8a8|2527|cmamcqcsabau|Slav_Defense_Three_Knights_Variation|game/7SR5nfhz#33|4520
+ukdZ1|rn2kb1r/p2b1ppp/4p3/1B2N1B1/4P3/1Q6/P3KPPP/7q b kq -|h1g2 b5d7 b8d7 b3a4 g2f2 e2f2|2570|cmcqabas|Slav_Defense_Geller_Gambit|game/MJhL1aig/black#28|830
+KwQr1|r5k1/pbq1brpp/n1p1Q3/1p6/1P1PN3/4P1P1/4P1BP/R4RK1 b - -|a8f8 f1f7 f8f7 a1f1 e7f6 f1f6|2545|ab|Slav_Defense_Modern_Line|game/PMvLnIyB/black#34|260
+tThX2|rn2kb1r/1b2pp1p/p1pP1p2/q7/P1B2B2/2p2N2/1pQ2PPP/1R2K2R b Kkq -|e7e5 f3e5 f8d6 c4f7 e8e7 e5c4 d6f4 c4a5|2559|cmakcsabcr|Slav_Defense_Modern_Line|game/o3P1pHTl/black#28|236
+PpStK|r2q1rk1/1b3ppp/p2b1n2/1p1pn1B1/1P6/P1NBPN2/5PPP/2RQ1RK1 w - -|e3e4 e5d3 g5f6 g7f6|2581|cnabcp|Slav_Defense_Exchange_Variation|game/HkGpxVjO#27|618
+jI8vj|2r1qrk1/1p1b1pp1/p3p2p/3pP1n1/3P4/P1NBP1R1/1P4PP/2RQ2K1 b - -|e8d8 h2h4 g5e4 d3e4|2532|cnabcp|Slav_Defense_Exchange_Variation|game/4KCfEU3d/black#38|243
+GK8iK|rn2k1r1/p4p1p/2p2p1b/4P2b/8/2N1PN1q/PP2BPP1/2RQ1RK1 w q -|g2g3 h6e3 c3e4 g8g3 e4g3 h3g3|2508|cnarcqaaas|Slav_Defense_Three_Knights_Variation|game/CFnux2ks#29|4665
+Te8xh|5rk1/5ppp/r1pb1q2/p2p4/N2Pn3/2B1P3/PPQ2PPP/2R2RK1 w - -|f2f3 d6h2 g1h2 f6h6 h2g1 h6e3 f1f2 e4f2|2527|cmaxarabaucr|Slav_Defense_Exchange_Variation|game/YNqpsVd2#35|521
+Ot0UI|2r2rk1/1p2qppp/p2bpn2/nb1pN3/3P4/P1N1P1B1/1PQ2PPP/1BR1K2R b K -|d6a3 g3h4 c8c3 b2c3|2570|cmcsabcp|Slav_Defense_Exchange_Variation|game/qPFsRtBX/black#30|706
+XFo6z|r1r3k1/p3bppp/R1p1p3/2PpPb2/3Pn3/2N1P3/1P2B1PP/2B2RK1 w - -|e2d3 e4c5 d3f5 c5a6|2559|cnabcp|Slav_Defense_Other_variations|game/fBBKM5ys#33|322
+JzPWv|r2q1rk1/p2n1ppp/1p1bbn2/2pp4/3P1P1N/1PN1P2P/PB2B1P1/R2Q1RK1 b - -|f6e4 c3e4 d5e4 d4d5 e6h3 d1e1 d6e7 e1g3|2557|cnaabfcr|Slav_Defense_Other_variations|game/ffftNar1/black#26|584
+nsTNT|5rk1/r3qppp/pQ1bpn2/3p4/Nn1P2b1/4PN2/PP1BBPPP/2R1R1K1 w - -|f3e5 a7b7 b6a5 g4e2|2516|cmabcp|Slav_Defense_Exchange_Variation|game/zOQpbmNe#29|879
+JhhIm|1rq2rk1/1b1nbp1p/p3pnp1/3pN3/2pP1P2/2N3RR/PPQBB1PP/6K1 b - -|b7c6 e5g6 f7g6 h3h7|2526|cmabcp|Slav_Defense_Modern_Line|game/0raJZo2q/black#36|99
+BQARM|4k2r/1rBn1ppb/2p1p3/P6p/1bB1P3/2N2P2/1P4PP/R3K2R w KQk -|a5a6 b7c7 a6a7 e8e7 a7a8r h8a8 a1a8 d7b6 a8b8 b4c3 b2c3 b6c4|2569|cmaoapaqabcr|Slav_Defense_Czech_Variation|game/EEWR2fsK#35|885
+jF4bi|4k1r1/2qb1p1p/1r2p2Q/p2p4/3Pn3/2P1PN2/P4PPP/2R1KB1R w K -|h6h7 b6b1 h7g8 e8e7 c1b1 c7c3 e1d1 d7a4|2512|cnabaucr|Slav_Defense_Exchange_Variation|game/2cnUfxvz#33|2612
+fmRAI|r2q1rk1/pb1nbpp1/1p2pn1p/2p1N3/2pP3B/2N1P3/PPQ2PPP/1BR2RK1 b - -|g7g5 h4g3 c5d4 e3d4|2590|cmaabfcp|Slav_Defense_Other_variations|game/16cV3gAB/black#26|201
+MEa5g|r4rk1/1Q1n1ppp/p3pn2/q1b5/2BNb3/1P2P3/PBN2PPP/R4RK1 w - -|d4c6 a5d2 b2f6 d7f6 c2d4 a8a7 b7a7 c5a7|2586|cmabawcr|Slav_Defense_Quiet_Variation|game/ourAj5UW#31|88
+DQl6o|r2q1rk1/p2n1ppp/2p1pn2/1pP5/3P4/2PBBP2/P1Q4P/2K3RR b - -|f6d5 d3h7 g8h8 c2g2|2527|cnabcp|Slav_Defense_Diemer_Gambit|game/ppYPoBIr/black#28|485
+SpRUF|2rq1r2/pp2bbpk/4Qp1p/3B4/P2P4/1P4P1/5P1P/R1B2RK1 w - -|e6e4 f6f5 e4f5 f7g6 f5e6 f8f6|2562|aycnbbcqab|Slav_Defense_Other_variations|game/6aHRp1fz#37|803
+r4lM6|r2qkb1r/pQ1n1ppp/4p3/1N1p1b1n/3P1B2/4P3/PP3PPP/R3KBNR b KQkq -|h5f4 b5c7 e8e7 c7a8 d8a5 e1d1|2502|cmbbapcqaa|Slav_Defense_Other_variations|game/t96Jgpd0/black#18|472
+aP4r2|3r1rk1/p1q2pbp/1np5/8/3NP1Q1/1BP4P/P4PP1/3R2K1 b - -|d8e8 d4f5 c7e5 f2f4 h7h5 g4h5|2595|cncqabas|Slav_Defense_Geller_Gambit|game/PseXFU5Z/black#38|2040
+Ft3k7|rn2kb1r/p3p1pp/2p5/5p2/P2Pn3/Nqp1BNP1/4QP1P/R4K1R b kq -|b3a4 f1g2 e7e6 a3c4|2589|cmbbabcp|Slav_Defense_Slav_Gambit|game/Pq46wko8/black#30|86
+jGsZJ|rn1r2k1/1p3ppp/pBpb1pb1/8/2P1q3/3N4/PPQ2PPP/2K1RB1R b - -|d6f4 c1d1 e4f5 b6d8|2567|cmbbabcp|Slav_Defense_Chameleon_Variation|game/FyScORGZ/black#30|197
+RAEf7|3rkb1r/pp1npp2/5P1p/1B1q4/Q2p4/8/PP1K1PPP/2R4R b k -|d5g5 d2d1 g5g4 f2f3 g4f5 c1c7|2505|cnbbcqabas|Slav_Defense_Modern_Line|game/VLycEKv4/black#34|1362
+pUEUs|2rr4/p1qn2kp/6p1/3Qp3/4P2P/2N2P2/PP2KP2/R6R w - -|h4h5 d7c5 h5g6 h7g6 e2f1 d8d5|2569|cncqab|Slav_Defense_Schlechter_Variation|game/6pIk4BOq#37|875
+4nmet|r3kn1r/pp3pp1/2n1p3/q2pN1P1/3Pb2P/2P5/P2QP1BB/R4RK1 b kq -|e4g2 e5c6 b7c6 d2f4 g2f1 a1f1 a5c3 f4f7|2508|akcnabaucr|Slav_Defense_Exchange_Variation|game/wGSryG1u/black#36|61
+kZtza|r1b1k2r/p4ppp/1qp2n2/3p4/Qb1P1B2/2N5/PP2PPPP/R3KB1R w KQkq -|e2e3 b4c3 b2c3 b6b2 a4c6 c8d7 c6a8 e8e7|2574|cmaybbcsabaucr|Slav_Defense_Other_variations|game/kkKnw90G#19|104
+ybU16|2r3k1/1p1q1ppp/p4n2/3pr3/P7/2N1PB1b/1P3PP1/2RQ1RK1 w - -|g2h3 d7h3 c3e2 c8c1 d1c1 h3f3|2540|cmcqab|Slav_Defense_Three_Knights_Variation|game/j0Oiz3tq#35|625
+MJYJG|r2qk2r/pp3ppp/2pbpn2/5b2/P1BP4/2N1P3/1P3PPP/R1BQR1K1 b kq -|d6h2 g1h2 f6g4 h2g1 d8h4 d1f3|2532|cnaqcqaa|Slav_Defense_Czech_Variation|game/d1U5QX98/black#22|134
+2XNyl|rn1k1b1r/1b2pQpp/p1B5/1p2N3/Pnp2B2/4P1P1/5P1P/qN3RK1 b - -|b8c6 f1d1 b4d3 e5d3|2513|cmabcp|Slav_Defense_Other_variations|game/TDOSguJb/black#28|194
+JEGK4|r3k2r/ppq1nppp/2Bbp3/4Nb2/3PpB2/1QN5/PP3PPP/2R1K2R b Kkq -|e7c6 c3b5 c7a5 f4d2 d6b4 b5d6|2578|cnbbcqab|Slav_Defense_Modern_Line|game/FEDKTqT8/black#24|1010
+hp1sG|r4rk1/pp4p1/n1p1p2p/5p2/2P5/1Q1B2RP/PP3q2/1K4R1 b - -|g7g5 g3g5 h6g5 g1g5 g8f7 b3b7 f7e8 b7a8|2547|cnaoapbdabaucr|Slav_Defense_Modern_Line|game/sGafKTkS/black#38|187
+kFK2x|rn2k2r/pQ3pp1/2pbpq1p/5b2/2P5/4B3/PP3PPP/R3KBNR w KQkq -|b7a8 d6b4 e1d1 e8g8|2546|chcnbbabcp|Slav_Defense_Other_variations|game/1Q2xywYf#21|356
+zWnGA|r3r1k1/p3bppp/1n3p2/8/1pP5/5N2/P2N1PPP/2R1R1K1 b - -|e7d6 c4c5 e8e1 f3e1 a8c8 e1d3 d6c5 d3c5|2516|cmapabcr|Slav_Defense_Other_variations|game/f5KcxNCa/black#38|1633
+HzpAL|r2qkb1r/1p2pppp/p1n2n2/3p2B1/3P2b1/1QN2N2/PP2PPPP/R3KB1R w KQkq -|b3b7 c6a5 b7b4 g4d7|2555|cmbbabcp|Slav_Defense_Exchange_Variation|game/K04XJjFc#15|114
+OEOON|N1bk1bnr/pp3ppp/8/4P3/3n1B2/8/Pq2PPPP/R2QKBNR w KQ -|g1f3 f8b4 f4d2 b4d2 f3d2 d4c2 d1c2 b2c2|2578|cmapaacr|Slav_Defense_Exchange_Variation|game/AF2A1Qqg#19|2089
+Fw9yc|rr4k1/5ppp/1qp1B3/p2n2P1/1ppP4/P3PP2/1PQ2P2/2KR3R b - -|f7e6 c2h7 g8f7 g5g6 f7e8 h7g7 d5e7 h1h7|2577|cnbbbcarcsabcr|Slav_Defense_Two_Knights_Attack|game/4pCU08v1/black#38|1207
+qPDoO|r2qk1r1/pp3p2/2pbpn1p/4B3/3P1P2/2NQP2P/PP6/R4RK1 w q -|g1h2 f6g4 h3g4 g8g4 e3e4 d6e5|2545|cmcqabau|Slav_Defense_Other_variations|game/3GcHKQoX#33|82
+uUFiX|r2qk2r/pp1n1ppp/2pbp1b1/3p4/2PP2nN/1PN1P3/P3BPPP/R1BQ1RK1 w kq -|h4g6 d6h2 g1h1 g4f2 f1f2 h7g6|2539|cmbcarcqaa|Slav_Defense_Quiet_Variation|game/xref54r4#19|418
+dZbFQ|rn3b1r/pR2pk1p/2p3p1/3nP1Q1/3qN3/2p3P1/P4PBP/5RK1 b - -|b8a6 e4d6 f7g8 d6f5 d4c5 g2d5 c6d5 b7e7 f8e7 f5e7 g8f8 g5f6 f8e8 f6h8|2597|cnapabascr|Slav_Defense_Modern_Line|game/dXH2sOrs/black#36|100
+qivXN|r2qk3/1p1n1pp1/p2bp3/3p4/3Pn3/P1NBP2r/1P1B1P2/2RQR1K1 w q -|c3e4 d8h4 e4d6 e8f8 d1f3 h3f3|2506|cnbbcqabau|Slav_Defense_Exchange_Variation|game/1g2wY7Af#33|274
+UK6Mk|r1r3k1/pp1n1p1p/1q1bp2B/5p2/3p3Q/P3PN1P/1P3PP1/R3K2R b KQ -|d6f8 h4g3 g8h8 f3g5 d7e5 g3e5|2500|cmarcqab|Slav_Defense_Other_variations|game/XX82mdVH/black#34|1511
+knOrb|3rr1k1/pp3pp1/1np2np1/q7/Pb1P4/1BN3Q1/1P1B1PPP/R3R1K1 b - -|d8d4 e1e8 f6e8 g3b8 g8f8 a1e1 b4e7 e1e7 f8e7 c3d5 a5d5 b3d5|2551|cmaxarcsabasaucr|Slav_Defense_Czech_Variation|game/bqX9kwKC/black#36|63
+r2KJu|r4rk1/ppb2ppp/2p1pn2/3nP3/P2P1P1q/2N1B2P/1P1QBP1K/R4R2 w - -|e5f6 d5f4 h2g1 h4g5|2547|cncsabcp|Slav_Defense_Smyslov_Variation|game/4hUf3LWH#37|177
+0ekH8|4k2r/1p3ppp/p1rqpn2/3p4/Q2P2b1/4PN2/PP1N1PPP/2R1K2R w Kk -|f3e5 d6b4 a4c6 b7c6|2528|cnabcp|Slav_Defense_Modern_Line|game/Vr2YdT0y#25|764
+lnOlN|r4bk1/pp1b2pp/4p3/3pP1q1/8/1P1Q2P1/PB2P1BP/R5K1 w - -|g2d5 e6d5 d3d5 g8h8 d5d7 g5e3 g1g2 e3e2|2599|cmarabcr|Slav_Defense_Other_variations|game/ZWc93yRh#35|237
+6V1aO|r1br4/3nkp1p/1pq3p1/4p3/2N5/1P6/P3BPPP/R2QK2R b KQ -|c6g2 e2f3 g2h3 d1d6 e7e8 f3a8|2502|cnapcqab|Slav_Defense_Other_variations|game/lJ23eYmL/black#36|146
+IdDwg|r2q1rk1/5ppp/p1n1pn2/1p4N1/3P4/P2Q1NP1/1P4PP/2R2RK1 b - -|d8b6 c1c6 b6c6 f3e5 c6c8 e5g4 f6e4 d3e4|2523|cmabaucr|Slav_Defense_Other_variations|game/X1tkbu4J/black#36|50
+4layZ|3rk2r/1p3ppp/p1nb1n2/8/1P1p4/P1NBPQ1P/1B3PPq/R2R1K2 w k -|e3d4 h2h1 f1e2 c6d4 e2e3 h1h2|2557|cnapbecqab|Slav_Defense_Exchange_Variation|game/ufHYYMnK#33|934
+2HQe6|rnbq1rk1/pp3ppp/3b1p2/3N4/3P4/1Q2P3/PP3PPP/R3KBNR w KQ -|a1c1 c8e6 f1c4 b8c6 d5c3 c6a5 c4e6 a5b3|2500|cmaacr|Slav_Defense_Other_variations|game/uCSBylnm#19|1234
+vPZgc|1r1q1rk1/p2n2pp/2p1p1p1/1p1pN1P1/2PPn3/2N1P3/PP2QPP1/2KR3R w - -|f2f4 e4c3 b2c3 d7e5|2584|cnabcp|Slav_Defense_Three_Knights_Variation|game/oP7TXCe4#33|161
+sv1Bl|r4rk1/pp3p1p/2n5/5Q2/1q1p4/4PN2/PP3PPP/2R2K1R b - -|b4b2 c1b1 b2a2 f3g5|2555|cmcsabcp|Slav_Defense_Other_variations|game/hVsZhcMH/black#32|145
+w6S64|r4rk1/pp3pp1/2p1p2p/3q4/1PpPn1P1/P3PN1P/2QB1PK1/R3R3 w - -|a1c1 f7f5 g4g5 e4g5 e3e4 f5e4 d2g5 e4f3|2564|cmabcr|Slav_Defense_Quiet_Variation|game/xqixy0v8#37|78
+E6se6|rn2k2r/ppq1bppp/2p1p3/3nP1B1/2BP4/1QN2P2/PP3P1P/R3K2R w KQkq -|c3d5 e6d5 g5e7 d5c4 e7d6 c7d6 b3b7 d6d7|2509|cnabcr|Slav_Defense_Geller_Gambit|game/L4CC8sA6#21|68
+qYJ4a|r4rk1/ppq2pp1/2pbp2p/3n1b2/3P4/P3PP2/1P1BB1PP/2RQNRK1 w - -|e3e4 d6h2 g1h1 h2g3|2584|cnarabcp|Slav_Defense_Three_Knights_Variation|game/4cHFF0lB#33|136
+lXewg|rn3rk1/pp1b2pp/2p1p3/8/2Pq1Bn1/2N3P1/PPQ3BP/3RK2R b K -|g4e3 c2f2 e3g2 f2g2 d4c4 f4b8 a8b8 d1d7|2518|cmalabcr|Slav_Defense_Modern_Line|game/ujqSvwiH/black#30|1016
+jYLGq|r3k1nr/pp3ppp/2P1p1b1/1B6/4q3/2P3P1/P6P/R1BQK1NR w KQkq -|e1f1 b7c6 b5e2 a8d8 d1e1 e4h1|2559|cncqabaw|Slav_Defense_Other_variations|game/LnAEq7ih#25|190
+uGt2g|r1bq1r2/pp4p1/2n1pnk1/6N1/1b1P4/2N3Q1/PP4PP/R1B1K2R b KQ -|b4c3 b2c3 d8d5 e1g1 f6h5 g3d3|2527|cmchcqcsab|Slav_Defense_Exchange_Variation|game/x8Qm1oSS/black#30|1465
+7nJNI|1n3rk1/Q4ppp/2P1p3/8/Pb1P4/4qP2/1P2B2P/2RK3R w - -|c1c2 b8c6 a7b6 f8d8|2570|cnabcp|Slav_Defense_Quiet_Variation|game/15V8nudR#33|177
+lMyeI|r1q2rk1/pp3ppp/1npb4/4P3/2p4P/2N2NPb/PPQ2PB1/R3R1K1 b - -|d6c5 g2h3 c8h3 c3e4|2571|cmabcp|Slav_Defense_Modern_Line|game/xaVjAAfC/black#30|87
+ZSJa0|2kr1b1r/pp1n1pp1/2p2n1p/q4b1P/2PN4/P1N2PB1/1P1Q4/R3KB1R b KQ -|f8b4 a3b4 a5a1 e1f2|2520|cnbbabaucp|Slav_Defense_Diemer_Gambit|game/mrTTw5Vk/black#30|556
+C3xMY|r2q1rk1/p4ppp/2Q1pn2/b1Pp1b2/3Pn3/2N1PN2/PP1B1PPP/R3KB1R w KQ -|f1e2 a8b8 c3e4 f6e4 b2b4 e4d2|2589|cmcqab|Slav_Defense_Quiet_Variation|game/WtT7kHQf#25|71
+KtAm5|rn2k2r/pp3ppp/2p1p3/b7/8/2BQ4/q3B1PP/3R1RK1 b kq -|e8g8 c3g7 g8g7 d3g3 g7h8 g3e5 f7f6 f1f6 f8f6 e5f6|2539|axcnarabaucr|Slav_Defense_Other_variations|game/OSc5xTCd/black#32|80
+LBNMN|r1bq2k1/pp4pp/2p1p3/2b3N1/2P1P1n1/2Nn4/PP1B2PP/R4Q1K b - -|g4e3 f1f7 g8h8 f7h5 d3f2 h1g1 f2h3 g2h3 e3g4 g1h1|2576|cnbbabcr|Slav_Defense_Diemer_Gambit|game/0Yhadl0U/black#34|1629
+x0gOG|r2k1b1r/ppNn1pp1/5pbp/8/qP1P4/P3PQ2/5PPP/R3KBNR w KQ -|c7a8 f8b4 a3b4 a4b4|2597|cnabcp|Slav_Defense_Other_variations|game/QtnI4NTJ#25|152
+OoDvR|r2qkb1r/5pp1/2b1p3/pp2Pn1p/2pP1NP1/2P4Q/4BP1P/R1B2RK1 b kq -|f5d4 c3d4 d8d4 e2f3|2587|cmcsabcp|Slav_Defense_Geller_Gambit|game/ENO8QiPz/black#36|70
+5IDXN|2rq1rk1/pp3pb1/6pn/3pn1N1/5B1P/2N1P3/PP3PQ1/1K1R3R b - -|d8b6 c3d5 b6c5 f2f3 e5c4 g5e4|2523|cncqabbf|Slav_Defense_Exchange_Variation|game/DvNqkqKe/black#34|77
+SvyGs|r1b2r2/pp1nqp1k/2p1p1B1/3p4/2PPP3/2N5/PPQ2PP1/R1b1K2R b KQ -|h7g7 h1h7 g7g8 c2c1 e7f6 e4e5|2590|cncqab|Slav_Defense_Other_variations|game/qC0I1Q6j/black#28|1026
+CHqv5|2rqr1k1/p2b1ppp/2n2p2/2QN4/1p1PP3/3B4/5PPP/2R1K1NR w K -|c5d6 c6e5 c1c8 e5d3|2516|cmabaucp|Slav_Defense_Other_variations|game/fFiLcgHy#31|189
+cwajx|1nbqk2r/r3bppp/pN2pn2/3p4/3P4/1Q3N2/1P1BPPPP/2R1KB1R b Kk -|c8b7 b6c8 b7c8 b3b8 a7b7 b8c8|2535|cnambdcqaa|Slav_Defense_Chameleon_Variation|game/oUDI8vP8/black#22|113
+RnYF9|r4rk1/p1bn1ppp/1pp1p1q1/3p4/2PPn3/PQN1P3/1P1BBPPP/3R1RK1 w - -|f2f3 c7h2 g1h2 g6h6 h2g1 e4d2|2593|axcnarcqabau|Slav_Defense_Other_variations|game/zJdP3Ot8#35|2405
+30HJZ|2rq1rk1/pp2bppp/4p3/1N1pnb2/3PnB2/P2BP3/1P3PPP/2RQ1RK1 w - -|f4e5 c8c1 d1c1 e4g3|2504|cmaacp|Slav_Defense_Three_Knights_Variation|game/IywOpOxQ#29|286
+j29TW|3r1b1r/4kppp/p1Q1p3/3NPb2/2P4q/4P3/PP1BBn1P/R1K5 b - -|e6d5 d2b4 d8d6 e5d6 e7f6 d6d7 f6g5 d7d8q|2559|ajcnambaabcjcr|Slav_Defense_Quiet_Variation|game/lv8cvLBq/black#32|171
+FmxIg|r1b1k2r/1p1n1pp1/p3p2p/q7/3P1N1B/bBP2Q2/P5PP/R3K2R b KQkq -|a3b2 e1g1 a5c3 f4e6 c3f3 e6c7 e8f8 f1f3|2532|cmchapcsabaucr|Slav_Defense_Exchange_Variation|game/XyvAh54y/black#32|733
+NCaEL|rn2kb1r/p1q2ppp/2p1p3/2NnP1N1/1pbP4/2p2QPB/PP3P1P/R1B1K2R b KQkq -|h7h6 c5e6 c7e7 g5e4 f7e6 e4d6|2540|cmcqabau|Slav_Defense_Geller_Gambit|game/CLVj3I2V/black#26|93
+o6IfB|rn1r2k1/pp3pp1/4pq1p/2p1Nb2/2PP3P/2N5/PP1Q2P1/R3KB1R w KQ -|e1c1 c5d4 g2g4 f5h7|2533|cmbbcsabcp|Slav_Defense_Other_variations|game/YquG7AdK#31|253
+slxgh|3rr1k1/3b1pbp/p2qpnp1/1p6/3B4/1QN1PB1P/PP3PP1/R4RK1 w - -|a1c1 e6e5 d4a7 d7e6|2581|cmayabcp|Slav_Defense_Other_variations|game/t6yOeycY#37|166
+kgCn1|3rk2r/p3b1p1/2p1bn1p/2B1p3/4N3/2N5/PP3PPP/R2K3R w k -|d1c2 f6e4 c5e7 d8d2 c2c1 e8e7 c3e4 d2e2 e4g3 e2f2|2542|cnbeabcr|Slav_Defense_Exchange_Variation|game/tsPSsE2R#33|166
+dMwXZ|2kr3r/1p4p1/pnp3p1/3pPp2/2PPn2q/3B3P/PB3PP1/2RQ1RK1 w - -|c4d5 e4g5 c1c6 c8b8 d3f5 g6f5|2512|cmbbcqab|Slav_Defense_Chameleon_Variation|game/GiPhBc5m#35|76
+fdGSr|r2b1rk1/pp1q2pp/2p1pp2/2P2b2/3Pp1QP/P1N1P1B1/1P3PP1/R4RK1 w - -|g4f4 e6e5 d4e5 g7g5 e5e6 g5f4 e6d7 f4g3|2541|cnabawcr|Slav_Defense_Other_variations|game/xH1VM1oS#35|1373
+Ew5Yx|rn1q1r2/pp2kppp/4p3/1B1pN3/3PbQP1/2P1P3/P4P1P/R3K2R b KQ -|e4h1 f4g5 f7f6 g5g7 e7d6 c3c4|2592|cmcqab|Slav_Defense_Exchange_Variation|game/PmDGYuUD/black#28|71
+I68bm|r6r/1bqn1kp1/p1p2b1p/1p3R2/2pPN3/P1N3P1/1PQ4P/5RK1 b - -|h8e8 f5f6 d7f6 e4f6|2564|cmabcp|Slav_Defense_Other_variations|game/fX6Z11CT/black#38|293

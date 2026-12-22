@@ -1,0 +1,83 @@
+ndY5P|rnbqkb1r/ppp4p/5pp1/3Pp1B1/4Q3/8/PPP1PPPP/2KR1BNR b kq -|f6g5 e4e5 d8e7 e5h8|1097|cmapaacp|Richter-Veresov_Attack_Boyce_Defense|game/o1NyMa04/black#16|2626
+dZL1P|r3k2r/pppb1ppp/2n1pq2/1B6/3P4/P4N2/1PP2PPP/R2QK2R w KQkq -|f3e5 c6e5 d4e5 f6e5|1002|cnabcp|Richter-Veresov_Attack_Other_variations|game/a69j9rgw#21|2224
+VNh7n|r3kb1r/pp2pppp/2n1b3/2q5/4p2B/4P3/PPPQNPPP/2KR1B1R b kq -|e6a2 d2d7|1025|bibjcoaa|Richter-Veresov_Attack_Boyce_Defense|game/xg2g1FRa/black#20|1767
+urXJA|r2q1rk1/pp1bBpbp/6p1/2p5/8/2P2N2/PP2Q1PP/2KR3R b - -|f8e8 e7d8 e8e2 d1d7|1026|cmalabcp|Richter-Veresov_Attack_Other_variations|game/86DWJCju/black#30|3680
+0jvzs|2rkr3/pp1n3p/8/3Qpq2/8/8/PPP2PPP/1K1R1BNR w - -|f1b5 f5c2 b1a1 c2c1 d1c1 c8c1|1054|bqcqbiblabau|Richter-Veresov_Attack_Other_variations|game/RMybv4QI#33|3233
+bMxJV|r1bqkb1r/ppp1pp2/2n2p1p/8/3PN3/8/PPP1QPPP/R3KBNR b KQkq -|c8f5 e4f6|1002|bibjcoaaas|Richter-Veresov_Attack_Other_variations|game/kAW319wL/black#14|1446
+G6kL5|2kr1b1r/pp2pp2/2p2p2/5q1p/3P4/2P1QN2/PP3PPP/R3K2R w KQ -|e1c1 f8h6 e3h6 h8h6|1057|cnabascp|Richter-Veresov_Attack_Other_variations|game/hQeJiXkB#27|2222
+iB1AX|r4rk1/1p1bbppp/pq2pn2/3p2B1/3P1PP1/1PNB4/P1P4P/R2QK2R b KQ -|b6d4 d3h7 f6h7 d1d4|1049|cmamarabcp|Richter-Veresov_Attack_Other_variations|game/PgvI8wOU/black#24|1021
+jSz5B|r2qkb1r/pp1npppp/8/1Bpp2B1/3Pb3/4PN2/PPP2PPP/R2QK2R w KQkq -|f3e5 d8a5 c2c3 a5b5|1065|cmapaacp|Richter-Veresov_Attack_Other_variations|game/IpirewTC#15|1016
+VY7Sy|r1b1kr2/pp3pQ1/2p4p/q3n3/1b1Nn3/2N5/PPP2BPP/1R2KB1R w Kq -|d4b3 b4c3 b2c3 a5c3|1058|cncsabcp|Richter-Veresov_Attack_Other_variations|game/8VBEKNWD#29|1282
+kuY8x|r1b2rk1/pp1nqppp/2p1p3/3p4/3PnP2/P1NBP2P/1PP3P1/R2QK1NR w KQ -|g2g4 e7h4 e1f1 h4f2|1041|bibkaacp|Richter-Veresov_Attack_Other_variations|game/GkQNvJ9L#19|1421
+4e7KO|r2B1rk1/pp3p1p/6p1/3n4/2n5/4PB1P/PbP1QPP1/2K4R w - -|c1b1 d5c3|1069|bibjabco|Richter-Veresov_Attack_Other_variations|game/8sbn81RF#31|2445
+KHsKU|rn2k2r/pp3ppp/5pb1/2b5/3q4/6N1/PPP2PPP/R2QKBNR w KQkq -|g1f3 d4f2|1063|akbibjcoaa|Richter-Veresov_Attack_Other_variations|game/uk2pkTID#19|1206
+RbT9m|r1b2rk1/pp2ppb1/2p3pp/4P2n/4N1PP/3Bq3/PPP2p1B/1R1Q1K1R w - -|g4h5 c8h3|1071|brbibjcoaa|Richter-Veresov_Attack_Two_Knights_System|game/Zarz7QQD#31|2108
+OGGcU|rn2kb1r/pp3ppp/2P1p3/6q1/4P3/3Q1P2/PPP4P/1K1R1B1R b kq -|b8c6 d3d7|1006|bibjabco|Richter-Veresov_Attack_Boyce_Defense|game/K7GHKwqI/black#26|357
+NmnsD|5rk1/ppq1bpp1/4B2p/5p2/8/4QP2/PPP2P1P/2KNR3 w - -|e6f5 e7g5 e3g5 h6g5|1098|cmabascp|Richter-Veresov_Attack_Other_variations|game/X5h5zjfg#35|405
+m1TKH|r1b4r/pppn1kp1/4p1np/3pP1q1/3P4/2NB1Q2/PPP2PPP/R3K2R b KQ -|g5f4 d3g6 f7g6 f3f4|1086|cnabascp|Richter-Veresov_Attack_Two_Knights_System|game/wsUBqabf/black#24|310
+i3ZFh|rn2kb1r/pQpqpp1p/2B2p2/8/4p3/2N5/PPP2PPP/R3K1NR b KQkq -|d7c6 b7c8|1092|bibjabco|Richter-Veresov_Attack_Veresov_Variation|game/LFiCGAAo/black#20|551
+wuVUz|rn2k2r/pp3ppp/2pb1p2/q2p1b2/3P4/P1N2N1P/1PPQPPP1/R3KB1R w KQkq -|b2b4 d6b4 a3b4 a5a1|1093|cmaacp|Richter-Veresov_Attack_Other_variations|game/6cxGkZe8#17|591
+lkYox|r3k2r/pp3ppp/2pb1n2/3pq1B1/3Q4/2N1P3/PPP2PPP/R4RK1 w kq -|g5f6 e5h2|1007|arcsbibjabco|Richter-Veresov_Attack_Other_variations|game/PRqdhe14#23|579
+nMdoJ|r1bqk2r/pppn1p2/4pP1p/3p4/1b1P3p/2NQ4/PPP2PPP/2KR1BNR b kq -|d7f6 d3b5 c7c6 b5b4|1048|cmapcsaacp|Richter-Veresov_Attack_Other_variations|game/2v6zAH5K/black#18|442
+S0woL|rn3b1r/pp2p2p/2p1b1pk/4Q3/3Pp1q1/2P1P2P/PP3P2/2KR3R b - -|f8g7 h3g4|1070|ambabibjabco|Richter-Veresov_Attack_Boyce_Defense|game/DmHvIU2q/black#30|238
+eERbp|rq3rk1/pp1n2p1/4Nn1p/3p2B1/1P5P/2p2P2/1PP1P3/R2QKB1R w KQ -|e6f8 b8g3|1051|bibjabco|Richter-Veresov_Attack_Richter_Variation|game/ahceLApo#27|293
+1XAol|r1bqkb1r/ppp2pp1/4pn1p/3p4/3PP3/2NQ4/PPP2PPP/2KR1BNR b kq -|f8b4 d3b5 c8d7 b5b4|1096|cmapcsctaacpcu|Richter-Veresov_Attack_Other_variations|game/ROdC2eyJ/black#14|603
+pKtdu|2kr3r/1ppbqp2/2nbpn1p/1N1p2p1/3P4/P2BPPB1/2P1N1PP/R2QK2R b KQ -|c6b8 b5a7|1049|csbibjabcocg|Richter-Veresov_Attack_Other_variations|game/NWi8d1YS/black#26|460
+PA7Bq|rnb1k2r/ppp2pp1/4p1qp/3pP3/3P4/2P2N2/P1P2PPP/R2QKB1R w KQkq -|f3h4 g6e4 f1e2 e4h4|1015|cnapabcp|Richter-Veresov_Attack_Other_variations|game/uw7s48fu#17|569
+IAVj6|r1bqk2r/pp1nppbp/6p1/3pP1B1/3P4/5N2/PPP3PP/R2QKB1R w KQkq -|f1b5 d8a5 d1d2 a5b5|1014|cmapabcp|Richter-Veresov_Attack_Other_variations|game/F48UCtBT#19|745
+pTTV7|r2qkb1r/1b1nppp1/pp5p/8/2pPN2B/8/PPP1QPPP/2KR2NR b kq -|b6b5 e4d6|1031|csbibjcoaaascg|Richter-Veresov_Attack_Other_variations|game/dO1r8qnq/black#24|1092
+96H43|r2q2kR/pp1n2p1/2pbp1B1/6P1/3PprP1/4P3/PPPQ4/R3K3 b Q -|g8h8 d2h2 h8g8 h2h7 g8f8 h7h8 f8e7 h8g7 f4f7 g7f7|1096|bcarbibnabcr|Richter-Veresov_Attack_Other_variations|game/ZQAnmm5c/black#32|1575
+p7KiN|N1bk3r/pp3ppp/5N2/4p1q1/1b1pP3/5P2/PPP3PP/R2QKB1R w KQ -|e1e2 g5e3|1045|bibjabcocd|Richter-Veresov_Attack_Two_Knights_System|game/tLc47wfD#29|211
+wADK1|r3k2r/p3ppb1/2p1b1pp/q7/1p1PN3/4B1N1/PPPQ3P/1K1R3R w kq -|e4c5 a5a2 b1c1 a2a1|1092|bibkabatcp|Richter-Veresov_Attack_Other_variations|game/7uuSPHXg#37|419
+7W0DR|2kr3r/1pp2p2/p1q1b1p1/3pPpPp/7P/2NRP1Q1/PPP2P2/2K4R w - -|f2f4 d5d4 h1g1 d4c3|1076|cnabcp|Richter-Veresov_Attack_Other_variations|game/9cdOu29Z#37|702
+PpWYB|r4rk1/5ppp/p3pq2/3p3P/np2n3/1P2P3/P1PNQPP1/1K1R3R w - -|d2e4 f6b2|1071|bibjabco|Richter-Veresov_Attack_Other_variations|game/hEEXJtsj#35|348
+4eg8v|r3kb1r/pp2pppp/2n2q2/8/2B1pPb1/4B3/PPPQN1PP/2KR3R b kq -|e7e6 d2d7|1048|bibjabco|Richter-Veresov_Attack_Other_variations|game/4QjBuT2a/black#24|532
+0zjpH|r4rk1/pp3ppp/3b1p2/3p4/1P1P2q1/P1N3P1/R1PQ1PKP/5R2 w - -|c3d5 g4e4 g2g1 e4d5|1089|cmapabcp|Richter-Veresov_Attack_Other_variations|game/UGcMqS9u#33|393
+6Q5Eh|r3kb1r/p3pppp/2p5/3p4/P2PP3/2pQ1bPN/PqP4P/3KRB1R w kq -|d3f3 b2b1 d1e2 b1c2 e2e3 c2d2|1090|bccqbiblab|Richter-Veresov_Attack_Other_variations|game/FTRkIydV#33|1050
+abr2T|rnb1k2r/ppp2pp1/4pq1p/8/1b1PP3/2NB4/PPP3PP/R2QK1NR b KQkq -|f6d4 d3b5 d4d7 b5d7|1088|cmaacp|Richter-Veresov_Attack_Other_variations|game/SaYS0LiH/black#16|946
+tso1i|2kr3r/pp2ppb1/2p1q1bp/6p1/2PPN1P1/4P2P/PPQ2PB1/R3K2R w KQ -|e4c5 g6c2 c5e6 f7e6|1045|cnabcp|Richter-Veresov_Attack_Other_variations|game/0RyLFkTk#35|314
+mcSST|r3k2r/pp3pp1/1q2p2p/2n1PP2/2pp1P2/P1N5/1PP3PP/1R1QKB1R w Kkq -|d1d4 c5d3 d4d3 c4d3|1046|cmcsabcp|Richter-Veresov_Attack_Other_variations|game/DCG1FN2A#33|655
+ZD1JJ|2r3nr/pp2k3/1qb1P1Qp/2pN4/3P3b/4P3/PPP3PP/1R3RK1 b - -|c6d5 g6f7 e7d6 f7d7|1075|bibkabcp|Richter-Veresov_Attack_Other_variations|game/GDquxyX4/black#36|272
+mWLt5|r3kb1r/pp3ppp/n4n2/5pB1/2B1P3/8/PPP3PP/R3K1NR b KQkq -|f6e4 c4b5|1001|btbibjabco|Richter-Veresov_Attack_Richter_Variation|game/Lxg6IdrT/black#22|989
+DxRbp|r1bqkb1r/ppp1p3/2n2p1p/1B4p1/3Pp3/4P1B1/PPP2PPP/R2QK1NR b KQkq -|c8d7 d1h5|1068|bibjabco|Richter-Veresov_Attack_Boyce_Defense|game/mwna5Cnw/black#18|960
+cyWXk|r2qk2r/ppp2ppb/2nb3p/1B1p4/4pBP1/4P2P/PPP1NP2/R2QK2R w KQkq -|d1d5 d6b4 c2c3 d8d5|1056|cmamabcp|Richter-Veresov_Attack_Boyce_Defense|game/l6kIyesV#27|211
+CkVIq|r5kr/1pp2qp1/p1nb1pQp/3N1NpP/3P2P1/P3P3/1PP2P2/R3K2R b KQ -|f7d5 g6g7|1098|arbibjabco|Richter-Veresov_Attack_Other_variations|game/OmFdb9Ki/black#36|815
+jcmO2|r1bq1rk1/pp3pp1/1bn1p2p/6NQ/3p1P2/3B2N1/PPP3PP/R4R1K b - -|c6b4 d3h7 g8h8 g5f7 f8f7 h5f7|1098|cmbcapcqab|Richter-Veresov_Attack_Other_variations|game/mPPSQdbj/black#32|290
+5oqR1|r3kb1r/pp2pppp/2n1b3/2q3B1/4pN2/8/PPPQ1PPP/2KR1B1R b kq -|e6a2 d2d7|1009|csbibjcoaa|Richter-Veresov_Attack_Other_variations|game/Q2B3w0Vz/black#20|409
+CkTlq|r3k2r/ppp2p2/4pn1p/3p2p1/1n1P4/2q1PP2/2b1NBPP/2QKRB1R w kq -|c1c2 c3c2|1036|bibjabco|Richter-Veresov_Attack_Richter_Variation|game/PVsbRfEb#31|440
+E47Yx|2r1k2r/p1q1bpp1/4pn1p/1N1pN3/3Q3B/1n2P3/PPP2PPP/2KR3R w k -|c1b1 c7c2|1070|bibjabcoat|Richter-Veresov_Attack_Other_variations|game/O5EKdsos#29|419
+JLDLU|r2q1rk1/pbpnbppp/1p2p3/4N2Q/3PN3/2PB4/PP3PPP/R4RK1 b - -|d7e5 e4f6 g7f6 h5h7|1094|arbibkabaucp|Richter-Veresov_Attack_Other_variations|game/YkVp2Viu/black#24|201
+Rfchn|rn1qk2r/pQ3p2/2p1p2p/3pNbp1/3P4/2P3BP/P1P1PnP1/R3KB1R b KQkq -|f2h1 b7f7|1035|akbibjabco|Richter-Veresov_Attack_Other_variations|game/QZ8yTcV8/black#24|236
+BihyV|r6r/pp2kpb1/1np1p2p/4q1p1/4P3/1BN2QP1/PPP3P1/3R1RK1 b - -|a8d8 f3f7|1045|bibjabco|Richter-Veresov_Attack_Other_variations|game/8MGqAyWY/black#36|247
+aRVLL|r2q1rk1/1pp2ppp/p1nb1p2/7Q/4N3/3B3P/PPP2PP1/R4RK1 b - -|c6e5 e4f6 g7f6 h5h7|1003|arbibkabcp|Richter-Veresov_Attack_Other_variations|game/M7Lqs5rX/black#26|244
+9lMBB|r1bq1k1r/ppb2Np1/2n1p2p/3pP3/8/5N1P/PPPB2P1/R1K2Q2 b - -|f8f7 f3g5 f7g8 f1f7|1000|ancsbibkabcp|Richter-Veresov_Attack_Other_variations|game/RohVvaiN/black#34|847
+D2HuP|r2qkb1r/ppp2pp1/4p2p/3pP3/4P3/2N5/PPP1QPPP/R3K2R b KQkq -|f8b4 e2b5 d8d7 b5b4|1007|cmapabcp|Richter-Veresov_Attack_Other_variations|game/Ingbwnee/black#22|1329
+R0t5D|2r1kb1r/p2b1ppp/B3p3/B2p4/1p1P4/nP3P2/PNq1Q1PP/2KR2NR w k -|e2c2 c8c2|1036|bibjcoaaat|Richter-Veresov_Attack_Other_variations|game/bj2OlxI4#35|428
+nBvxV|r3kb1r/ppqnpp2/2p2p2/3p1b1p/3PP3/2N2P2/PPPQ2PP/2KR1BNR w kq -|e4f5 f8h6 d2h6 h8h6|1025|cmaaascp|Richter-Veresov_Attack_Other_variations|game/oXlKMuku#17|242
+N9lJc|r2qr1k1/1pp3p1/p1n3Q1/8/2BPp2b/2P4P/PP3P2/R4RK1 b - -|g8h8 g6h5|1088|bibjabco|Richter-Veresov_Attack_Other_variations|game/sO8lDrRc/black#36|320
+fVHp3|r4k1r/pb2bppp/1p1q4/1B2p1P1/2PNp1QP/4P3/PP2KP2/R6R w - -|d4f5 d6d3 e2e1 e7b4|1043|csbibkabcp|Richter-Veresov_Attack_Other_variations|game/ChtA8p44#33|615
+HsbFN|rnb2b1r/pp3pp1/2kBpn1p/2P5/4p3/2N5/PPP2PPP/2KR1BNR b - -|b8a6 f1b5|1005|bibjcoaa|Richter-Veresov_Attack_Other_variations|game/YsjRbmji/black#20|286
+CRh7Y|rnb1kb1r/pp3ppp/2p1P3/1B4B1/4p3/2P1P2N/q4PPP/2RQK2R b Kkq -|c6b5 d1d8|1031|bibjabco|Richter-Veresov_Attack_Boyce_Defense|game/CemktKzN/black#22|156
+ystys|r4rk1/pp2bppp/n1p2p2/q7/4Q3/2NB3P/PPP2PP1/1K1R3R b - -|e7b4 e4h7|1045|arcsbibjabco|Richter-Veresov_Attack_Other_variations|game/QHM2MDp9/black#28|81
+da15a|r3kb1r/1p3ppp/n3p3/5b2/3Pp2B/2P3N1/1P3PPP/R3KB1R b KQkq -|f5g6 f1b5|1026|btcsbibjabco|Richter-Veresov_Attack_Boyce_Defense|game/Gm98mYWw/black#30|151
+heIMD|2krr3/pp3ppp/2p5/8/1b1P1P2/nPNB4/P1PQ1PqP/2KR1R2 b - -|d8d4 d3f5 c8b8 d2d4|1040|cnamabcp|Richter-Veresov_Attack_Other_variations|game/sqkQWJQl/black#36|199
+ba71E|r1bqkbr1/ppp1p3/7p/2P1Bpp1/3np3/1Q6/PP2PPPP/R3KBNR w KQq -|b3g8 d4c2|1011|bubibjcoaa|Richter-Veresov_Attack_Boyce_Defense|game/6YqwuZ5Q#21|106
+cc1iG|2kr2nr/1ppbqp2/p6p/3pP1p1/8/P1NB2PP/1PP3P1/R2Q1RK1 w - -|c3d5 e7c5 g1h2 c5d5|1085|cmapabcp|Richter-Veresov_Attack_Other_variations|game/RmXWDYE4#33|167
+9NQ8Z|r1b2rk1/3n1ppp/p1q5/1ppN2P1/2B1P3/5Q1N/PKPR3P/7R b - -|b5c4 d5e7 g8h8 e7c6|1093|cnapabcp|Richter-Veresov_Attack_Other_variations|game/R9n1P1qq/black#34|149
+eylMi|r1b2rk1/ppp2pp1/2n4p/3q4/3PNp1N/P2Q2P1/1PPK1PBP/7R b - -|c6d4 e4f6 g7f6 g2d5|1037|cnamabcp|Richter-Veresov_Attack_Other_variations|game/y7zAHEwE/black#34|1023
+GcxoY|rnbq1b1r/1pp1p2p/p1k2p2/6pQ/3PpB2/4P1PB/PPP1NP1P/R3K2R b KQ -|g5f4 h5c5|1006|bibjabco|Richter-Veresov_Attack_Boyce_Defense|game/XwnLDYqE/black#20|79
+kvSUe|r1q2rk1/pp1n1p2/2p5/3p1p1Q/3P3P/P3P1P1/1PP2PK1/R4R2 b - -|d7f6 h5g5 g8h7 g5f6|1009|cmapabcp|Richter-Veresov_Attack_Other_variations|game/mKNlCcjU/black#36|106
+IJ1a2|r1bqk2r/4bp1p/p6Q/1p1Npp2/2npP2N/1B6/PPP2PPP/2KR3R w kq -|h4f5 e7g5 h6g5 d8g5|1083|cnapabcp|Richter-Veresov_Attack_Other_variations|game/NjzS0V18#33|164
+gHLcz|5b1r/ppp1R1pp/2n2pk1/3Q4/8/8/PqP1N1PP/4K2R b K -|c6e7 e2f4 g6h6 d5h5|1041|bibkabcp|Richter-Veresov_Attack_Other_variations|game/hL9cG7ZH/black#30|175
+Pdywi|2k5/pp1brpp1/7p/q1b5/8/2N2P2/PPPQN1PP/2K4R w - -|h1d1 c5e3 d2e3 e7e3|1070|cncsabascp|Richter-Veresov_Attack_Other_variations|game/yq7Qswhu#37|65
+RTNVJ|r1b1k2r/pp2qpb1/2p4p/2B1n3/2B1P3/2N5/PPPQ2P1/2KR3R b kq -|e7c5 d2d8|1098|bibjabco|Richter-Veresov_Attack_Other_variations|game/55thf2PE/black#36|109
+9XqL7|rnb1k2r/pp3ppp/1q2pn2/2bp2B1/4P3/2N2N2/PPP2PPP/R2QKB1R w KQkq -|g5f6 c5f2 e1d2 b6e3|1093|akbibkaacp|Richter-Veresov_Attack_Other_variations|game/DT3BNRAS#15|234
+JRNUn|r1b1r2k/pp1nqppp/2p2p2/8/3PB3/2P2N2/P1P1QPPP/R3R1K1 w - -|e4h7 e7e2 e1e2 e8e2|1088|cnabcp|Richter-Veresov_Attack_Other_variations|game/0vGYxrFK#25|73
+bgpk2|r1b1k2r/pp1n1pBp/2p5/q3P3/4P3/2N5/PbP3PP/R2QKBNR w KQkq -|g1e2 b2c3 e2c3 a5c3|1057|cmapcsaacp|Richter-Veresov_Attack_Other_variations|game/ijDQzcVm#19|294
+oSCBf|r1bqk2r/ppp2ppp/4pn2/3p4/1b1P4/2NQPN2/PPP2PPP/R3KB1R b KQkq -|f6e4 d3b5 c7c6 b5b4|1043|cmapaacp|Richter-Veresov_Attack_Other_variations|game/4GJtMtn8/black#14|102
+EYIJM|r4rk1/pppnbpp1/1q3p1p/5Q2/4N3/2PB4/PP3PPP/1R3RK1 b - -|d7e5 e4f6 g7f6 f5h7|1056|arbibkabaucp|Richter-Veresov_Attack_Other_variations|game/OWz9mxoh/black#26|114
+PE7hi|r1b1r3/ppk2ppp/2pb1n2/4n3/4PB2/2N2N2/PPP3PP/2KR1B1R w - -|f3g5 e5d3 c2d3 d6f4|1025|cnamabcp|Richter-Veresov_Attack_Other_variations|game/rdZfZusy#23|104
+IVR17|3qr1k1/p1p2ppp/8/2p5/2n1B3/2P1QP1P/PP4P1/R3K2R w KQ -|e3c5 d8d2 e1f1 c4e3 c5e3 d2e3|1074|cnaocqab|Richter-Veresov_Attack_Other_variations|game/1UyA2bAW#37|173
+g1Nr5|r1b1kb1r/pp1npppp/2p2n2/q7/3PN3/3Q4/PPPB1PPP/R3KBNR b KQkq -|a5f5 e4d6 e7d6 d3f5|1087|cnamcsaacp|Richter-Veresov_Attack_Other_variations|game/lhw4vnqV/black#14|135
+JQHnu|r1b1kb1r/pp1n1ppp/2n1p3/QNppP1B1/3P4/3B1P2/PPP1N1PP/R3K2R b KQkq -|c6a5 b5c7|1047|bibjabco|Richter-Veresov_Attack_Other_variations|game/svDAkp8v/black#22|154
+Q8ul1|2kr4/pppb1p2/3qp3/PP1p1np1/3P2nr/4PN2/2PQB1PP/R2N1RK1 w - -|f3h4 d6h2|1004|arbibjabco|Richter-Veresov_Attack_Other_variations|game/iNUUP3ic#37|291

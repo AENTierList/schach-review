@@ -1,0 +1,200 @@
+UAePL|r1b2r2/ppp2pk1/2q1p2p/4P1p1/8/P1PBP1P1/2Q2PP1/R3K2R b KQ -|c6g2 d3e4 g2h1 e4h1|1530|cnabcpaw|Queens_Gambit_Declined_Ragozin_Defense|game/9PO43vPl/black#34|2413
+24a7l|r1bb1rk1/ppQ2p1p/4p1pB/3qP3/1n1P4/3B1N2/PP3PPP/R4RK1 w - -|c7d6 d5d6 e5d6 b4d3 h6f8 g8f8 f3e5 d3e5|1579|cmabcr|Queens_Gambit_Declined_Marshall_Defense|game/1j7HR9tk#31|1337
+vxQGJ|rr4k1/p4pp1/2R1b2p/q2p4/P2Q4/4PN1P/5PP1/2R3K1 b - -|a5b4 c6c8 e6c8 c1c8 b8c8 d4b4|1512|cnbccqabau|Queens_Gambit_Declined_Other_variations|game/dRWBWVDp/black#38|1462
+X3AdP|r3kb1r/pp3ppp/4bn2/2p1P3/8/2Nq1N2/PP1B1PPP/R2QK2R b KQkq -|f6e4 d1a4 e6d7 a4e4 d3e4 c3e4|1593|cmcqaa|Queens_Gambit_Declined_Austrian_Defense|game/DXbJbhQp/black#26|4463
+XXA4R|r1bqrnk1/pp2bpp1/2p2n1p/3p4/3P2PB/2NBPN2/PPQ2P1P/R3K1R1 b Q -|c8g4 h4f6 e7f6 g1g4|1537|cmalbeabcp|Queens_Gambit_Declined_Exchange_Variation|game/oQRzsFF2/black#24|17112
+nWks9|rn1qk2r/ppp1bppp/4p3/3nN3/3P4/4P3/PP2QPPP/RNB1K2R b KQkq -|f7f6 e2h5 g7g6 e5g6 h7g6 h5h8|1537|cncqaa|Queens_Gambit_Declined_Marshall_Defense|game/Y2jZbZrs/black#16|12976
+97H66|2rqrbk1/3b1pp1/p1n1p2p/1p1n4/3PN3/P2QBN2/1P3PPP/RB2R1K1 b - -|d5e3 e4f6 g7f6 d3h7|1552|ayarbibkaaaucp|Queens_Gambit_Declined_Queens_Knight_Variation|game/JyPOKtRT/black#36|15625
+VXaxF|r1b2rk1/pp1nqppp/2pb1n2/3P4/3p4/2NBPP2/PP1N2PP/R1BQ1RK1 w - -|e3d4 e7e3 g1h1 e3d3 d2e4 d3d1|1577|cnapcqaa|Queens_Gambit_Declined_Other_variations|game/3D0Y1hnY#21|10006
+c2mqu|r1br2k1/pp3ppp/n2B1n2/q1P5/8/P1pBP3/4NPPP/R2Q1RK1 b - -|a6c5 d6c5 a5c5 d3h7 g8h7 d1d8|1502|cmamcqcsaa|Queens_Gambit_Declined_Queens_Knight_Variation|game/sjcgTZgI/black#28|1206
+3j3vN|r3r1k1/pp3ppp/2q5/6n1/3B2Q1/2P1R3/P4PPP/R5K1 b - -|e8e3 g4g5 f7f6 g5e3|1595|cnaqcsabcp|Queens_Gambit_Declined_Marshall_Defense|game/jyPqGOWy/black#38|16552
+9FPRV|r1kq3r/ppp2pb1/2n3pp/3N4/3P4/4P3/PP1Q1PPP/2R1KB1R w K -|f1b5 d8d5 b5c6 b7c6|1500|cmaqabcp|Queens_Gambit_Declined_Modern_Variation|game/1z9b5O4C#27|5348
+bDIcq|r3k2r/pp1nnppp/2q5/1Q1p2B1/P2P4/2P2N2/5PPP/R3R1K1 b kq -|c6b5 e1e7 e8f8 a4b5|1528|cnbeabcp|Queens_Gambit_Declined_Normal_Defense|game/W5DueNyO/black#34|2212
+tPJqL|rq3rk1/5ppp/4p3/2Pp4/1BbNn3/P3P3/1PQ2PPP/R3K2R w KQ -|b2b3 b8b4 a3b4 a8a1|1584|cmabcp|Queens_Gambit_Declined_Queens_Knight_Variation|game/9bQYoUmV#33|2645
+rWMfH|rnbq1rk1/pp2bp1p/2p1p2Q/4P3/2BP4/5N2/5PPP/2R2RK1 b - -|g8h8 c4d3 f7f5 e5f6|1578|cnciabcp|Queens_Gambit_Declined_Marshall_Defense|game/t6tCJlj4/black#34|4502
+gCbp7|2rq1rk1/5ppp/p2N1n2/2b1B3/3n4/2N3Pb/PP1Q1PBP/R4RK1 w - -|d6c8 d4f3 g2f3 d8d2|1565|cmamabcp|Queens_Gambit_Declined_Normal_Defense|game/wjL1aEmY#37|30244
+ODCMu|r2q1r2/pp4k1/2pb1ppp/3P4/3P2Q1/2Nn2P1/PP3PBP/2R1R1K1 w - -|g2e4 f6f5 e4f5 f8f5|1530|cnapabcp|Queens_Gambit_Declined_Chigorin_Defense|game/XMgPkv15#35|2791
+3tCLj|rn1r2k1/pp3ppp/8/2qN4/4n1b1/4PN2/PP2BPPP/R2Q1RK1 w - -|a1c1 c5d5 d1d5 d8d5|1526|cmaacp|Queens_Gambit_Declined_Other_variations|game/RUs6mvaz#25|11738
+wmDMR|r2q1rk1/pp3ppp/2n2n2/2bp2N1/6b1/3BP3/PPQ2PPP/RNB2RK1 b - -|c6b4 d3h7 g8h8 c2c5|1568|cnaacp|Queens_Gambit_Declined_Tarrasch_Defense|game/iV0Jqz01/black#20|16272
+c7vhb|r3k1nr/1pp2ppp/p1n5/5b2/2B1N3/q3PQ2/P4PPP/R3K2R b KQkq -|f5e4 f3f7 e8d8 a1d1|1545|cmakabcp|Queens_Gambit_Declined_Albin_Countergambit|game/2AQyYEsK/black#28|6240
+3PyZJ|r4rk1/1b2qpp1/p3p2p/1pn5/8/4PN2/PPQ2PPP/1BR2RK1 b - -|g7g6 c2c5 e7c5 c1c5|1566|cmabcp|Queens_Gambit_Declined_Traditional_Variation|game/Z6IARckz/black#34|1543
+Dl1Ci|r5k1/pp3ppp/2nprn2/3p4/3P1NP1/P3Pq2/1P1Q2RP/R1B3K1 b - -|e6e4 g2g3 f3g3 h2g3|1562|cmabcpaw|Queens_Gambit_Declined_Other_variations|game/gmxB1qIU/black#38|1986
+BRNN2|r1b2rk1/ppp2ppp/6q1/2bNB3/4P3/P7/1PQ1BnPP/2KR3R b - -|g6g5 e5f4 g5f4 d5f4 c5e3 c1b1|1534|cmbbcqab|Queens_Gambit_Declined_Marshall_Defense|game/0GATUDYR/black#32|1735
+2wCW0|r2q1rk1/p1p2ppp/2p1p3/3n1b2/Q2P4/4P3/PP1N1PPP/R3KB1R w KQ -|a4c6 d5b4 c6c5 b4c2 e1d1 c2a1|1542|cmapcqab|Queens_Gambit_Declined_Marshall_Defense|game/bfUWu8sA#21|2810
+7n8vb|rnbqkb1r/pp2pppp/5n2/8/2BpP3/2N4P/PP3PP1/R1BQK1NR b KQkq -|d4c3 c4f7 e8f7 d1d8|1501|akcnbcaacp|Queens_Gambit_Declined_Austrian_Defense|game/A2z5fMH1/black#14|12851
+lwyxY|r3kn2/5pp1/p1b1pq2/1pQ5/8/2N1P1P1/PP3PP1/3R1K2 b q -|a8c8 c3e4 f6e7 e4d6 e7d6 c5d6|1535|cnapcqab|Queens_Gambit_Declined_Tarrasch_Defense|game/ty9TuVAE/black#36|8840
+DgVNR|5rk1/p2n1ppp/6q1/1pp2b2/3P4/PB2PQ2/1P3PPP/R2R2K1 w - -|f3b7 f5e4 b7e4 g6e4|1538|cmabcp|Queens_Gambit_Declined_Other_variations|game/JVlhbe5i#35|2703
+LRwOf|r2qk1nr/ppp2ppp/8/3P1b2/1b1n4/2N5/PP1B1PPP/2RQKBNR b Kkq -|g8f6 d1a4 c7c6 a4b4 d4c2 c1c2|1517|cnapcqaa|Queens_Gambit_Declined_Chigorin_Defense|game/ggoEJ8gF/black#16|9287
+ggrCd|r2qr1k1/1p3pp1/p2bbn1p/3p4/3P3B/P1NB3P/1P1Q1PP1/R4RK1 b - -|f6e4 c3e4 d8h4 e4d6|1571|cnabcp|Queens_Gambit_Declined_Exchange_Variation|game/qkpMMjP5/black#30|2447
+VApdE|r2qr1k1/1p1n3p/p1pbb1pB/3p1pN1/3Pn3/3BP2P/PP2NPP1/R2Q1RK1 w - -|e2f4 e4g5 h6g5 d8g5|1546|cncsctabcp|Queens_Gambit_Declined_Other_variations|game/4hdKmcZs#31|2598
+b7CKA|r3kb1r/pp2qppp/5n2/2p1n3/1PPp4/PN3P2/1B3PPP/R2QKB1R w KQkq -|b3c5 e5f3|1579|anbibjcoaa|Queens_Gambit_Declined_Albin_Countergambit|game/A8xVTsVz#21|3482
+CXk3M|r1b2rk1/pp3ppp/2p1pn2/q2p4/2PP1B2/1QRBP3/PP3PPP/5RK1 w - -|f4g5 d5c4 c3c4 a5g5|1578|cmamabcp|Queens_Gambit_Declined_Harrwitz_Attack|game/kBueBleK#25|20050
+7lUKj|r4rk1/pQpn1pp1/1p2p2p/8/3P2Pq/3pP3/PP1N1P1P/R3K1R1 b Q -|d7f6 d2f3 h4h3 g1g3|1526|cmabcp|Queens_Gambit_Declined_Traditional_Variation|game/A3vFBCqZ/black#30|13206
+JDwUm|r2q1rk1/1bp2p2/pn2p1p1/1p2n1Np/3P2PQ/3B4/PP3P1P/R1B2RK1 w - -|g4h5 d8g5 h4g5 e5f3 g1g2 f3g5|1502|axcnambaapcqabau|Queens_Gambit_Declined_Vienna_Variation|game/lgZ1hD8j#33|1433
+2a1Og|rnbqk2r/pp3ppp/8/2bp2B1/4n3/5NP1/PP2PP1P/RN1QKB1R w KQkq -|g5d8 c5f2|1517|akbibjcoaa|Queens_Gambit_Declined_Tarrasch_Defense|game/vYfOOU5C#15|1788
+YkCTe|r4rk1/2pR1ppp/pbQ1p3/8/5q2/P1N4P/1P3PP1/5RK1 b - -|b6d4 c3e2 f4d2 e2d4|1598|cnabcp|Queens_Gambit_Declined_Marshall_Defense|game/L9yOMuU0/black#36|11577
+XQlRv|r2qkbnr/ppp2ppp/4p3/5n2/2B5/2N1BP2/PP3PPP/R2Q1RK1 b kq -|f8b4 d1a4 c7c6 a4b4 f5e3 f2e3|1558|cmapcqaa|Queens_Gambit_Declined_Chigorin_Defense|game/fvLy3rfL/black#18|15136
+hPH7X|1n3rk1/Q4ppp/2p1p3/1q6/3P2b1/4P3/PPK2PPP/R5NR w - -|a7c5 g4f5 c2c1 b5f1|1515|cmabcp|Queens_Gambit_Declined_Marshall_Defense|game/2CKFnoqV#27|9263
+wkzA6|r2q1rk1/pQ3pp1/1p2p2p/4B3/1b1P4/7P/nP3PP1/2RK1B1R b - -|f7f6 c1c7 f8f7 c7f7|1548|cmabcp|Queens_Gambit_Declined_Other_variations|game/a7nkRciP/black#34|3049
+SBD8I|rn2k2r/1b3Ppp/pqp2n2/1p2N3/P1p5/2N1b1P1/1P2PPBP/R2QK2R b KQkq -|e8f8 d1d6|1572|bibjabco|Queens_Gambit_Declined_Janowski_Variation|game/M1Tjp7wd/black#24|1982
+1c5oA|r1b2r2/pppn1pk1/4p2p/6p1/3P2q1/P1PB2P1/2Q2PP1/1R2K2R b K -|e6e5 d3f5 g4f5 c2f5|1539|cmabcpaw|Queens_Gambit_Declined_Ragozin_Defense|game/dMVspQXJ/black#34|8552
+a4zFB|2kr3r/1ppbbppp/p3p3/3nq3/1P3B2/P4QP1/5PBP/2R2RK1 b - -|e5f5 c1c7 c8b8 c7d7|1552|cmbcambaabatcp|Queens_Gambit_Declined_Other_variations|game/bYu35nPE/black#36|2158
+GRswy|r1b2rk1/ppp2pp1/2n2b2/6NQ/7P/2p1P3/PP1q1PP1/R4K1R b - -|f6g5 h4g5 f7f6 g5g6|1579|cmabcp|Queens_Gambit_Declined_Other_variations|game/rPsmFan5/black#30|3882
+LuZDJ|r3r2k/pp3pp1/2pb1n1p/3p1B1n/3P1P1q/2N1PP2/PPQB3P/R4RK1 b - -|g7g5 d2e1 e8e3 e1h4|1508|cnabcpaw|Queens_Gambit_Declined_Exchange_Variation|game/gsJy3lIq/black#34|2419
+4YVX2|2kr1r2/ppp5/1nn4p/2b1P3/5pb1/PBN1PNP1/1P4KP/R1B1R3 w - -|e3f4 g4f3 g2f3 c6d4 f3g2 d4b3|1593|cmaxapcqab|Queens_Gambit_Declined_Albin_Countergambit|game/IfMkfjYa#35|2153
+XXxVF|r5k1/rp1n1pp1/2pb1n1p/1p1p1b2/1P1P3B/P1N1PN2/R3BPPP/R5K1 b - -|d6b4 a3b4 a7a2 a1a2 a8a2 c3a2|1576|cmaqcqab|Queens_Gambit_Declined_Baltic_Defense|game/dYdmKTz3/black#34|4947
+TJ1B8|r4rk1/1b3ppp/p1nq1n2/1p1N4/8/PB3N2/1P3PPP/R2QR1K1 b - -|c6a5 d5e7 d6e7 e1e7|1501|cnarabcp|Queens_Gambit_Declined_Marshall_Defense|game/nX6EH3TG/black#30|1408
+X4k4K|1r1qk2r/1pp1bpp1/p1b4p/3p4/Q2P1B2/2PBP3/P4PPP/R4RK1 w k -|a4a5 b7b6 a5a6 b8a8|1585|cmabcp|Queens_Gambit_Declined_Marshall_Defense|game/fM33A5Ox#29|20670
+XZj0k|rnb2k2/p1p2pr1/4pQ2/1p1qN1p1/1bpP3P/2N5/PP3PP1/R3KB1R b KQ -|b8d7 f6d8|1572|csbibjabco|Queens_Gambit_Declined_Ragozin_Defense|game/FimaFFzA/black#26|9125
+qpQ0K|r1b2rk1/pp3ppp/1nq1pb2/1Np5/3P4/1Q2PN2/PP3PPP/3RKB1R w K -|f3e5 f6e5 d4e5 c5c4|1522|cnabcp|Queens_Gambit_Declined_Other_variations|game/0zFJrhYH#25|2418
+yvrHM|3r1rk1/pb3ppp/1p2p3/8/3n4/P1N1qN1P/1PQ1B1P1/R4R1K w - -|f3d4 e3h3 h1g1 h3g2|1528|arbibkabascp|Queens_Gambit_Declined_Harrwitz_Attack|game/faelYFse#33|9594
+GzizQ|r4rk1/ppp3pp/3b4/4n3/2P2Pnq/PPN1P3/4N1PP/R1BQK2R w KQ -|g2g3 e5f3 e1f1 h4h3|1547|bibkabcp|Queens_Gambit_Declined_Albin_Countergambit|game/bm6PhnP8#27|12502
+Dji4c|r4rk1/2p2ppp/p1p1qn2/4B3/Q7/7P/1P3PP1/2R1R1K1 b - -|f6d5 e5g7 e6e1 c1e1|1590|cncsabcp|Queens_Gambit_Declined_Janowski_Variation|game/Vt4ykjYe/black#36|10167
+mzB2V|r4rk1/p2n1ppp/1pp2q2/5b2/3P4/1Q2PN2/PP3PPP/2R1KB1R w K -|g2g3 f5e4 f1g2 e4f3|1577|cmabcp|Queens_Gambit_Declined_Exchange_Variation|game/5olG9uls#25|20641
+e7jAq|2kr3r/p1pb1p1p/1pq5/4p3/4B3/2P1P3/P1Q2PPP/3RK2R b K -|c6a4 d1d7 a4d7 e4f5 c8b8 f5d7|1587|cmaxcqabasau|Queens_Gambit_Declined_Modern_Variation|game/9aIwWZLJ/black#32|11371
+iwsKB|r1bqk2r/ppp3pp/3b1n2/1P2n3/2Pp4/P4N2/4PPPP/RNBQKB1R w KQkq -|d1d4 e5f3 g2f3 d6b4|1528|cmaacp|Queens_Gambit_Declined_Albin_Countergambit|game/oB2RCzEu#17|2123
+gOeXA|rn3r2/1bp1qppk/pp5P/3p2p1/3Q4/P1N1P3/1P3PP1/2R1K2R b K -|e7f6 h6g7 h7g7 h1h7 g7h7 d4f6|1518|ajaxcnbcambacqab|Queens_Gambit_Declined_Other_variations|game/2Wptfq1r/black#34|1239
+Z5i1R|3r1rk1/1pq3p1/p2bpn1p/4n3/8/2NBP2P/PPQ2PP1/R1B2RK1 w - -|c3e4 e5d3 c2c7 d6c7|1566|cnabcp|Queens_Gambit_Declined_Austrian_Defense|game/SwkPoVkS#33|2215
+O4ZeU|r2r2k1/p1p2ppp/1p3q2/8/2BnP1b1/1Q3N2/P4PPP/3RR1K1 w - -|f3d4 g4d1 e1d1 d8d4 d1d4 f6d4|1522|cmbecqab|Queens_Gambit_Declined_Three_Knights_Variation|game/p6P54oao#35|1240
+2scOz|r2q1rk1/pb1n1ppp/1p3n2/2pN4/2B5/3QP1P1/PP2NPP1/R3K2R b KQ -|f6d5 d3h7|1597|arbibjabco|Queens_Gambit_Declined_Harrwitz_Attack|game/D1IigaCn/black#26|1219
+vLNDY|r4rk1/pb2bpp1/5n1p/q2pB3/2p5/1P1BPN2/P3QPPP/2RR2K1 w - -|b3c4 d5c4 c1c4 b7f3 g2f3 a5e5|1594|cmalamcqab|Queens_Gambit_Declined_Harrwitz_Attack|game/8sLyt7Ci#33|12729
+QTABz|r2qkb1r/5ppp/p3p3/8/1nNp4/8/PP1B1PPP/R2Q1RK1 b kq -|f8c5 d2b4 c5b4 d1a4 d8d7 a4b4|1526|cmapcqab|Queens_Gambit_Declined_Marshall_Defense|game/wNBbQhh6/black#38|2789
+hMcah|r1bq1rk1/pp3ppp/5n2/2np2B1/8/P1N1P3/1P3PPP/R2QKB1R w KQ -|c3d5 d8d5 g5f6 d5d1 a1d1 g7f6|1586|cncqaa|Queens_Gambit_Declined_Manhattan_Variation|game/kHn9woeD#21|1223
+p8uXN|r2r2k1/2qb1ppp/2n1p3/ppP1B3/8/P3PB2/1PQ2PP1/R2R3K b - -|c7e5 d1d7 d8d7 f3c6|1586|cmalabcp|Queens_Gambit_Declined_Austrian_Defense|game/DpAT4w5X/black#38|1005
+y3Lwt|2rq1r2/pb1n2k1/1p2p3/2b3p1/8/2N2N2/PP2BPPP/R2Q1RK1 w - -|f3g5 d8g5 d1d7 f8f7|1526|cmabcp|Queens_Gambit_Declined_Modern_Variation|game/N0S8ZUXD#31|2072
+W28Pp|r4rk1/1ppbq1p1/p1n1p2p/3P1p2/Pbp5/2N1PNP1/1P3PBP/R2Q1RK1 b - -|b4c3 d5c6 d7c6 b2c3|1594|cmbeabcp|Queens_Gambit_Declined_Other_variations|game/wtZ033Mq/black#28|4475
+BRAbh|rn1qkb1r/ppp2ppp/4p3/3P4/6n1/2N5/PP2PPPP/R1BQKB1R b KQkq -|f8b4 d1a4 b8c6 d5c6|1537|cnapaacp|Queens_Gambit_Declined_Marshall_Defense|game/dU1oJS3i/black#16|4361
+PK6rq|r3kbnr/ppp1qppp/8/4n3/2PN2b1/6P1/PP2PPBP/RNBQK2R w KQkq -|g2b7 e7b4 b1c3 b4b7|1590|cmapaacp|Queens_Gambit_Declined_Albin_Countergambit|game/T4vzE2Dk#15|6378
+ue5NI|rn1qkb1r/5ppp/pp3n2/1Npp2B1/Q2P4/4P3/PP3PPP/R3K1NR b KQkq -|d8d7 b5c7 e8d8 a4d7|1568|cnamabascp|Queens_Gambit_Declined_Other_variations|game/3Xw5Lpvo/black#20|7454
+ebW0K|1nrqr2k/pp2b1pp/1n4p1/1Q6/2pPP1P1/2N1B2P/PP2BP2/1K1R3R w - -|e4e5 a7a6 b5a5 b8c6 a5b6 d8b6|1521|cmcqabaw|Queens_Gambit_Declined_Marshall_Defense|game/1zKwKFXa#37|4726
+rg69g|r2qk1r1/2pbb3/p1p2n2/3p2Np/3P3P/2N1P3/PPQ2PP1/2R1K2R b Kq -|f6g4 c2h7 g8g5 h4g5|1538|cmabcp|Queens_Gambit_Declined_Baltic_Defense|game/Ikl5LIXz/black#32|5671
+gfZKz|r3k2r/1bp2p2/p1n1pp2/3q4/3P1B1p/b2BPN1P/2Q1KPP1/3R3R b kq -|c6b4 c2a4 b7c6 a4a3|1548|cmapcsabcp|Queens_Gambit_Declined_Queens_Knight_Variation|game/7zv7DJr5/black#34|24706
+EkjC8|r1b2rk1/pp3ppp/2p1pn2/8/2PP4/q2B3Q/3N1PPP/1R2K2R b K -|e6e5 d3h7 f6h7 h3a3|1523|cnamabcp|Queens_Gambit_Declined_Other_variations|game/rrICWLyh/black#32|43756
+Q0Zre|r1br2k1/ppp2p1p/6p1/3qb3/1P6/P3P3/R3BPPP/2BQ1RK1 b - -|c8e6 a2d2 d5d2 c1d2|1575|cmabcp|Queens_Gambit_Declined_Exchange_Variation|game/c3tZmqC5/black#28|27503
+hVD3D|r1bq1rk1/1p2bppp/p1n1pn2/2p5/3P4/2NBPN2/PPQ2PPP/R1B1K2R w KQ -|d4c5 c6b4 d3h7 f6h7|1582|cmaacp|Queens_Gambit_Declined_Normal_Defense|game/PVX1LjpR#19|3199
+gQ9I2|r3rnk1/pp1qbppp/2p1bn2/3p2B1/3P4/2NQPN2/PP3PPP/1BR2RK1 b - -|e6f5 d3f5 d7f5 b1f5|1518|cmaacp|Queens_Gambit_Declined_Other_variations|game/RRqrsio1/black#26|10286
+iTiFw|r4rk1/pp3ppp/2p2n2/2Pp4/5Pb1/2NBq3/PPQ3PP/R4R1K b - -|d5d4 a1e1 e3e1 f1e1|1589|cmabcpaw|Queens_Gambit_Declined_Harrwitz_Attack|game/nXt1HwJy/black#30|10969
+y8s8F|r2q1rk1/p5pp/1p1b4/2pPpp1n/4P3/P1PB1P1P/2Q2P1K/R1B3R1 b - -|d8h4 c1g5 h4g5 g1g5|1590|cmabcpaw|Queens_Gambit_Declined_Normal_Defense|game/9soJQO3E/black#36|7830
+GDTwD|rnb1r1k1/pp2qpp1/2p4p/8/3Pp3/3BP3/PPQ1NPPP/R3K2R w KQ -|d3e4 e7e4 c2e4 e8e4|1579|cmabcp|Queens_Gambit_Declined_Exchange_Variation|game/fd29mteM#25|3857
+ZbFrK|2rk1b1r/2q2ppp/np2p3/1Q6/3P2b1/3BP3/PP3PPP/R3K1NR w KQ -|b5a6 f8b4 e1f1 c7c1 a1c1 c8c1|1570|cqbiblabcaau|Queens_Gambit_Declined_Marshall_Defense|game/42MGdFEc#27|24188
+410Nj|r2r1nk1/1b2bppp/pq2pn2/1p4B1/3N4/P1N1P3/1PB2PPP/3RRQK1 b - -|f6d5 c3d5 d8d5 g5e7|1593|cmalaacp|Queens_Gambit_Declined_Modern_Variation|game/07of9gU6/black#34|13600
+u5xxg|2kr1b1r/1ppq2p1/p1n2n1p/4p3/2PpNP2/7P/PPQ1BPP1/R1B2RK1 b - -|f8e7 e4f6 g7f6 e2g4 d7g4 h3g4|1506|cncqabas|Queens_Gambit_Declined_Albin_Countergambit|game/lMvIiUk3/black#28|13842
+jzGQg|r1bq3r/p1p2pk1/1p2p1p1/3nPnN1/3P2Q1/3B2N1/PP3P1P/2R2RK1 b - -|h8h4 g3f5 e6f5 g4h4|1504|cnabcp|Queens_Gambit_Declined_Traditional_Variation|game/3b0mtJwl/black#36|14812
+yj0e5|r2q1rk1/pp3ppp/2p5/3pPb2/3Pn3/P1NB4/1P3PPP/R2QK2R w KQ -|f2f3 d8h4 g2g3 e4g3 h2g3 h4h1|1542|cncqab|Queens_Gambit_Declined_Marshall_Defense|game/DPSdj2Hx#25|21966
+z4gg6|r1b2rk1/pp1n2pp/2p4q/2Pp4/3P4/P1N2N2/1P4PP/R2Q1RK1 w - -|d1d2 f8f3 d2h6 f3f1 a1f1 g7h6|1517|cnarcqab|Queens_Gambit_Declined_Marshall_Defense|game/4g1Ik2Q8#33|1284
+jrt0Y|3rr1k1/ppp2pp1/2n2q1p/3p4/1b1P2b1/2NBPN2/PP2QPPP/R3R1K1 w - -|d3c2 c6d4 f3d4 g4e2|1501|cnabcp|Queens_Gambit_Declined_Queens_Knight_Variation|game/AidE4xj3#27|1721
+baI0J|r4rk1/pppb2pp/1n1b4/3Pp1qn/4PpP1/P1N2Q1P/BP2NP2/R1B1K2R b KQ g3|f4g3 f3f8 a8f8 c1g5|1575|cnarcsabcp|Queens_Gambit_Declined_Albin_Countergambit|game/RDStBd3H/black#28|6076
+xNTVJ|rn1qk1nr/ppp3pp/4bp2/2bP4/8/8/PP2PPPP/RNBQKBNR w KQkq -|d5e6 c5f2 e1f2 d8d1|1500|akcnbcaacp|Queens_Gambit_Declined_Albin_Countergambit|game/GWSOlHc1#11|23840
+BIQo1|r1bqkb1r/2p1n1pp/ppP1pn2/1P1pNpB1/3P4/4P3/P4PPP/RN1QKB1R b KQkq -|a6b5 g5f6 g7f6 d1h5 e7g6 e5g6 h7g6 h5h8|1584|alcnaoabcr|Queens_Gambit_Declined_Other_variations|game/swKN3W45/black#22|3666
+2gjA2|r1bq1rk1/p1N1n1bp/1p2p1p1/2Q5/2BP4/4P3/PP3PPP/R3K1NR w KQ -|c4e6 c8e6 c7e6 b6c5|1542|cmaacp|Queens_Gambit_Declined_Marshall_Defense|game/RrZ3Rd23#27|5964
+oKbMT|r1b1r1k1/pp3p1p/2p4q/3p2p1/3P2nP/2N1P1P1/PP2BP2/R2Q1RK1 b - -|g5h4 e2g4 h4g3 f2g3|1557|cmabcp|Queens_Gambit_Declined_Exchange_Variation|game/mD8tDCUR/black#32|5161
+ntYz2|r2r2k1/pb3ppp/1pn1pb2/3q4/3P4/P2BBN2/1PQ2PPP/2R2RK1 b - -|g7g6 d3e4 d5d6 e4c6|1531|cncsabcp|Queens_Gambit_Declined_Harrwitz_Attack|game/SAQEjEUL/black#30|14296
+sdJ8r|r1b1k2r/pp2bpp1/1q2p2p/2n5/2P2B2/PN6/1P2BPPP/R2QK2R w KQkq -|f4e3 b6b3 d1b3 c5b3|1546|cmaacp|Queens_Gambit_Declined_Alekhine_Variation|game/GuEf1BlZ#29|5297
+bv0KB|r1b1r1k1/1p1n1p2/pqp4p/3Pp1pn/2P1P3/P1N2N1P/1P2B1PK/R2Q3R b - -|b6b2 c3a4 b2a1 d1a1|1504|cnabcpaw|Queens_Gambit_Declined_Normal_Defense|game/64niih6M/black#34|19834
+2TTa6|3qk2r/p1pb1p1p/Q1n2p2/8/3P4/5N2/Pr2PPPP/R3KB1R w KQk -|e2e3 c6b4 a6a7 b4c2 e1d1 c2a1|1565|cnapcqab|Queens_Gambit_Declined_Other_variations|game/ctqTBTH5#25|28461
+nrjPX|r1bqkb1r/1p1n1pp1/p2P1n1p/2pN4/7B/4pP2/PP2B1PP/R2QK1NR b KQkq -|g7g5 d5c7 d8c7 d6c7|1565|ajcmapabcp|Queens_Gambit_Declined_Modern_Variation|game/jGYN4ZTX/black#26|3243
+ymwQe|r3r1k1/pp3ppp/1np5/8/3qP3/P4Q1P/5PP1/R3RBK1 b - -|b6d7 a1d1 d7e5 d1d4 e5f3 g2f3|1554|cmcqab|Queens_Gambit_Declined_Marshall_Defense|game/UWJPdfOv/black#36|2112
+qIctC|r6k/pp2brpB/2b1p1Q1/q1np4/2P2B2/4P3/PP3PPP/1K1R3R b - -|f7f6 g6h5 f6h6 f4h6|1593|cnabcp|Queens_Gambit_Declined_Orthodox_Defense|game/9Xr19BZc/black#36|8833
+RRMPb|4rrk1/pp1nqpp1/2p4p/3b4/3PNb2/P1RB1N2/1P3PPP/3QR1K1 w - -|e4c5 d5f3 e1e7 f3d1 e7e8 f8e8|1598|cncqab|Queens_Gambit_Declined_Other_variations|game/AexDuxui#33|14027
+oNpue|rnb1kb1r/p4p2/1pp1pQ1p/4P3/2Bq4/2N5/PP3PPP/R3K1NR b KQkq -|h8g8 a1d1 b8d7 d1d4 d7f6 e5f6|1572|cmcqab|Queens_Gambit_Declined_Modern_Variation|game/ReyGLtSc/black#20|1059
+qPdmT|r2k3r/pppb1ppp/5n2/8/3q1N2/P2B1P2/4Q1PP/R1B1K2R w KQ -|a1b1 h8e8 d3e4 f6e4|1570|cmabascp|Queens_Gambit_Declined_Chigorin_Defense|game/VEDu9Xsy#29|1552
+VWWOj|r2qr1k1/ppp3pp/8/2P5/1P1p1Pbb/P2Q1N2/6PP/RNB2K1R w - -|f3h4 g4e2 d3e2 e8e2 f1e2 d8h4|1599|cmapcqab|Queens_Gambit_Declined_Albin_Countergambit|game/rozFF461#31|2009
+WJsn6|rn1q2k1/ppR3pp/4p3/4N2Q/1b1Pr3/7P/PP3PP1/5RK1 b - -|d8c7 h5e8 b4f8 e8e6 g8h8 e5f7 c7f7 e6f7|1595|cmarabcr|Queens_Gambit_Declined_Marshall_Defense|game/I2kdcdDK/black#34|5987
+FzaLC|r4rk1/p4pp1/2Qbqn1p/p2p4/N2P2bB/4PN2/PP3PPP/2R2RK1 w - -|a4c5 d6h2 f3h2 e6c6|1598|cmamabcp|Queens_Gambit_Declined_Exchange_Variation|game/MYT3txAm#31|1881
+98SC3|r3kbnr/pp2q1pp/2n1b3/5p2/4Q3/2N3P1/PP3PBP/R1B1K1NR w KQkq -|e4a4 e6b3 a4e4 f5e4|1500|cnambaaacp|Queens_Gambit_Declined_Austrian_Defense|game/sGgdHau0#23|40557
+UPU6H|1rbqkb1r/ppp2ppp/8/4Pn2/1nPpQ3/1N3N2/PP2PPPP/R1B1KB1R w KQk -|b3d4 f5d4 f3d4 d8d4 e4d4 b4c2 e1d1 c2d4|1504|cmaxapaaaucr|Queens_Gambit_Declined_Albin_Countergambit|game/HBngs4Qz#17|42934
+viZ5y|r1b2rk1/p4ppp/2pb4/1p1p2qN/1P1P4/P2BPQ2/5PPP/R4RK1 w - -|h5g3 c8g4 f3g4 g5g4|1532|cnabcpaw|Queens_Gambit_Declined_Other_variations|game/vGnpF9Q6#31|26379
+IuuYa|rnb1k2r/pp3ppp/8/q2p4/3Pn3/P1P1B3/2Q2PPP/R3KBNR b KQkq -|a5c3 c2c3 e4c3 a1c1|1518|cmaacp|Queens_Gambit_Declined_Exchange_Variation|game/XGyd9BQ8/black#22|1715
+t7XFf|r3r1k1/p1p2ppp/1n4b1/3pP3/2pP2P1/2P2P1q/P2BBQ1P/R3K2R b KQ -|f7f6 e2f1 h3f3 f2f3|1589|cmabcpaw|Queens_Gambit_Declined_Marshall_Defense|game/viJfoy06/black#38|7765
+t2KnH|r1bqrk2/pp1n2pB/2p3QP/3p4/3Pn2B/2P1P3/P4P1P/R3K2R b KQ -|d8h4 g6g7|1505|bibjabco|Queens_Gambit_Declined_Exchange_Variation|game/CNuUcb46/black#36|1232
+Cpvgi|r1b2k2/ppp2p2/4pn1q/3P4/1bP1B1Q1/2N3P1/PP3P1P/R4RK1 w - -|g4f4 h6f4 g3f4 b4c3 b2c3 f6e4|1579|cmalcqab|Queens_Gambit_Declined_Ragozin_Defense|game/aWksSsPh#35|12446
+N7BbM|r4rk1/pppbqppp/2n1pn2/3p2B1/1bPP4/PQN1PN2/1P3PPP/R3KB1R b KQ -|c6a5 b3b4 e7b4 a3b4|1551|cnabcp|Queens_Gambit_Declined_Ragozin_Defense|game/IjNZMEiQ/black#18|1253
+dQI30|r3k2r/ppp2ppp/3q4/3p4/1n1Pn1P1/5N1P/PP2PPB1/2RQK2R b Kkq -|b4a2 d1a4 c7c6 a4a2 d6b4 e1f1|1571|cmbbapcqab|Queens_Gambit_Declined_Baltic_Defense|game/BJHrP5ar/black#24|1575
+NcDfo|r4rk1/pp1b1ppp/4p3/q2pP3/1b1P4/P4N2/2R2PPP/2BQ1RK1 b - -|b4a3 c2a2 d7a4 a2a3 a4d1 a3a5|1566|cmbdcqab|Queens_Gambit_Declined_Other_variations|game/DO2EgSaE/black#34|3335
+aDsL1|r4rk1/3Nbppp/1p1qpn2/2pp2B1/3P4/1QN1P3/PP3PPP/R4RK1 b - -|f6d7 c3b5 d6c6 g5e7|1592|cmabcp|Queens_Gambit_Declined_Other_variations|game/1v5lJLBB/black#28|1456
+RMfXt|r1b1k2r/1pp2ppp/p1n1p3/8/QB6/P4P2/1q2P1PP/R3KBNR w KQkq -|a1d1 b7b5 d1d2 b2d2 e1d2 b5a4|1527|cmcqaa|Queens_Gambit_Declined_Normal_Defense|game/BjRMy1Kh#21|11422
+zYAsR|r2q1rk1/pb4pQ/1p2p3/3nP3/3p4/P1PB4/5PPP/R3K2R b KQ -|g8f7 d3g6 f7e7 h7g7 f8f7 g7f7|1503|bccqbiblab|Queens_Gambit_Declined_Ragozin_Defense|game/AAR5eNqE/black#36|1759
+DfNdz|r3k2r/pp1nqppp/2p5/3pN3/3PnP2/2NQP3/PP4PP/R3K2R w KQkq -|e5d7 e7h4 g2g3 e4g3 e1c1 g3h1 d1h1 e8d7|1580|cncsctabcr|Queens_Gambit_Declined_Exchange_Variation|game/VZR4GjoC#27|12874
+4iyvV|2r3k1/pb2qpp1/5b1p/2p5/3p4/2N1P3/PPQ2PPP/3R1RK1 w - -|e3d4 c5d4 c2e2 d4c3 e2e7 f6e7|1529|cmcqab|Queens_Gambit_Declined_Harrwitz_Attack|game/WAwzjlA1#37|5120
+BbKnC|r1b3k1/ppp1qppp/2n5/3p4/3P2r1/3BPN1Q/PP3PPP/2KR3R b - -|g4h4 h3h4 e7h4 f3h4|1552|cmabcp|Queens_Gambit_Declined_Exchange_Variation|game/UPOuxT8s/black#28|2045
+Q1Iuw|2bq1rk1/2p1npp1/2n1p2p/1B1p4/1P1P4/r1B1PN2/5PPP/2RQ1RK1 b - -|c8a6 b5a6 a3a6 b4b5|1557|cmabcp|Queens_Gambit_Declined_Queens_Knight_Variation|game/whdvyLCt/black#26|4591
+7cw5G|r2qkb1r/pp1b1ppp/2n2n2/4p3/Q1B5/2N1P3/PP2NPPP/R1B1K2R w KQkq -|a4b3 c6a5 c4f7 e8e7 b3d1 e7f7|1562|cmcqaa|Queens_Gambit_Declined_Chigorin_Defense|game/Sab6lyg8#19|15011
+9x5cq|2r2rk1/p4p1p/1pnR1bpq/8/4B3/5N1P/PP3PP1/RQ4K1 b - -|h6f4 d6c6 c8c6 e4c6|1579|cmabcp|Queens_Gambit_Declined_Other_variations|game/KLLatxPw/black#38|3012
+tAbYc|r1b1k2r/pp3ppp/2n1p3/q1Pp4/1b1P4/1QN5/PP1N1PPP/R3KB1R w KQkq -|a2a3 c6d4 b3b4 d4c2 e1d1 c2b4|1581|cnapcqaaau|Queens_Gambit_Declined_Tarrasch_Defense|game/nct2buD5#23|21706
+CIU21|r2qk2r/1p3ppp/p1bpp3/8/5B2/8/PPQ2P1P/RN2K1R1 w Qkq -|g1g7 d8f6 g7g3 f6f4|1585|cmapabcp|Queens_Gambit_Declined_Marshall_Defense|game/qagp4iTp#31|5564
+BTtFJ|rnbq1rk1/ppp1bppp/5n2/3p2B1/3P4/2N1P3/PPQ2PPP/R3KBNR b KQ -|f6e4 g5e7 d8e7 c3d5|1543|cmaacp|Queens_Gambit_Declined_Exchange_Variation|game/7ZGvClNU/black#14|2488
+dh6qQ|r1bQn1k1/p4ppp/n7/2B5/2R5/4PN2/Pq1K1PPP/7R w - -|c4c2 b2c2 d2c2 c8f5 d8d3 f5d3 c2d3 a6c5|1574|axcncsabaucr|Queens_Gambit_Declined_Harrwitz_Attack|game/aw0UxPKC#35|27699
+XcQgv|2kr3r/pp3p1p/1q2bQ2/2b1n3/4P3/2N2P2/PP4PP/R1B1KBNR w KQ -|f6e5 c5f2 e1e2 e6c4|1526|bibkabcbcp|Queens_Gambit_Declined_Austrian_Defense|game/rvpwXVc1#25|6162
+dFkrU|rn1qk2r/pp2bppp/4bn2/6B1/3N4/8/PP2PPPP/RN1QKB1R w KQkq -|e2e3 d8a5 b1c3 a5g5|1548|cmapaacp|Queens_Gambit_Declined_Austrian_Defense|game/BciHGqAj#15|2774
+Yfo1x|r4rk1/pQpq1ppp/8/3n4/8/7P/PP3PP1/R1BR2K1 b - -|d7e6 b7d5 e6d5 d1d5|1514|cnabcp|Queens_Gambit_Declined_Marshall_Defense|game/Vy5nS6Pa/black#36|4611
+lJPAD|4kb1r/1qpb1ppp/2n1p3/1N6/2BPn3/1Q2P3/1P1B1PPP/4K1NR w Kk -|b5d6 e4d6 b3b7 d6b7|1500|cmaqabcp|Queens_Gambit_Declined_Marshall_Defense|game/wh5ETL2q#25|5621
+ckcq1|2rr2k1/1b2bpp1/pp2q2p/2pp4/N2P4/1P2PNP1/P4PP1/2RQ1RK1 b - -|b7c6 a4b6 c8b8 d4c5|1579|cmabcp|Queens_Gambit_Declined_Tartakower_Defense|game/SkTn3EQa/black#38|4495
+8MPEL|r3k1nr/pppq1ppp/8/4Pb2/1bPn4/5N2/PP1BPPPP/R2QKB1R w KQkq -|d2b4 d4c2 d1c2 f5c2|1507|cmapcsaacp|Queens_Gambit_Declined_Albin_Countergambit|game/0NkwEpal#17|1259
+q7NX6|rn3rk1/pp4pp/2p1p3/5b2/2BPn2q/2N1PP2/PP4PP/R1BQK2R w KQ -|e1e2 h4f2 e2d3 e4c5|1591|baanbibkabcp|Queens_Gambit_Declined_Baltic_Defense|game/K8uvYlNT#23|7597
+O2ZoT|r4rk1/ppqn1ppp/2p2n2/3p4/1b1P4/2N1PB1P/PP1B1PP1/R2Q1RK1 w - -|c3d5 f6d5 f3d5 b4d2|1512|cmabcp|Queens_Gambit_Declined_Ragozin_Defense|game/aItMnfhk#23|1406
+mFpLx|2kr1bnr/pp2pppp/2p5/4q3/Q2nN3/2B2P2/PP3PPP/R3KB1R w KQ -|a4a7 d4c2 e1e2 e5b5|1527|apbibkaacp|Queens_Gambit_Declined_Chigorin_Defense|game/DPe8CUAo#21|3824
+wmWjq|2rqr1k1/pp4pp/5pb1/2pp4/3Pn3/P1PBPP1P/2Q3PB/R4RK1 b - -|e4c3 d3g6 h7g6 c2c3|1518|cmbecsabcp|Queens_Gambit_Declined_Baltic_Defense|game/FNXgZXFO/black#36|15883
+FidvE|r4rk1/p4ppp/1qp1b3/2b1Q3/6n1/2N1PN2/PP3PPP/R1B2RK1 w - -|c3a4 g4e5 a4b6 e5f3|1521|cmarabcp|Queens_Gambit_Declined_Tarrasch_Defense|game/nQ1Cnn3k#25|4069
+6S5ap|r3kb1r/pppb1ppp/2n5/1B2q3/4Q3/2N1P3/PP3PPP/R1B1K2R b KQkq -|f8b4 b5c6 b4c3 b2c3 e5e4 c6e4|1576|cmcqabas|Queens_Gambit_Declined_Albin_Countergambit|game/7jbc7Or3/black#22|12241
+gUJYQ|rn1q1r1k/ppp3pp/4B3/2b5/4P3/1QN2N2/PP1BKnPP/R6R w - -|d2e3 d8d3 e2e1 d3e3|1512|cnbcabcp|Queens_Gambit_Declined_Albin_Countergambit|game/FVcC2wEt#27|4121
+nKi0W|q2r2k1/p3bppp/4b3/6B1/6n1/2N1Q3/PP3PPP/2R2RK1 w - -|e3e4 e7g5 e4a8 d8a8|1586|cmaqabcp|Queens_Gambit_Declined_Semi-Tarrasch_Defense|game/tS69aQes#35|1910
+3SFgn|1r3rk1/1p3ppp/p2qb3/3p2N1/4P3/1P1Q3P/P4PP1/R4RK1 b - -|h7h6 e4e5 e6f5 d3f5 d6g6 f5g6|1529|cncqab|Queens_Gambit_Declined_Harrwitz_Attack|game/vP1zz0Du/black#38|5362
+v3gvg|r1br2k1/2q1bppp/p3p3/1pn5/1P2N3/P3PN2/5PPP/1BRQK2R w K -|d1e2 c5d3 e2d3 c7c1|1518|cnamapaacp|Queens_Gambit_Declined_Orthodox_Defense|game/TzAntbgX#31|1587
+aFPYT|1n1qkb1r/1rp2ppp/p3p3/4N3/PppP4/6P1/1P2PP1P/R1BQK2R w KQk -|e5c4 d8d5 e1g1 d5c4|1535|cmapcsabcp|Queens_Gambit_Declined_Three_Knights_Variation|game/20ZATGa7#23|9389
+oVPKS|r2qkb1r/pp3ppp/2p5/n2p1b2/QP1P4/4PN2/P4PPP/R1B1KB1R b KQkq -|b7b5 a4a5 d8a5 b4a5|1533|cmabcp|Queens_Gambit_Declined_Marshall_Defense|game/rnQRo8t8/black#20|3976
+bJzRT|r1b2rk1/3nbppp/2p1pn2/qP1p2B1/N2P4/P3PN1P/1PQ2PP1/2R1KB1R w K -|b2b4 a5a4 c2a4 a8a4|1583|cmabcp|Queens_Gambit_Declined_Orthodox_Defense|game/6045tp16#25|2654
+l9hnx|r2q1bnr/2p2k2/p3bp2/1P4p1/1n1pQ2p/5N1P/PP1NPPPB/R3KB1R w KQ -|f3d4 d8d4 e4d4 b4c2 e1d1 c2d4|1522|cmaxapcqabau|Queens_Gambit_Declined_Albin_Countergambit|game/vS3tKdK2#27|1773
+zyoMj|r1bq1rk1/ppp1bpp1/2n1p2p/8/2BPn2B/4PN2/PP3PPP/RN1Q1RK1 w - -|b1d2 e4d2 f3d2 e7h4|1532|cmaacp|Queens_Gambit_Declined_Traditional_Variation|game/bTzLPclY#19|1944
+ADBIt|Q6r/p1pbkppp/4pq2/3P4/3Pn3/2P5/P3PPPP/R1B1KB1R w KQ -|a8h8 f6f2 e1d1 d7a4|1583|akbibkabcp|Queens_Gambit_Declined_Ragozin_Defense|game/4okPFyAh#23|22678
+7XPR4|2kr3r/ppp2ppp/2n5/3q4/1b1PN3/4PBPb/PP1B1P1P/R2QK2R w KQ -|e4c5 b4d2 e1d2 d5c5|1596|cmabascp|Queens_Gambit_Declined_Exchange_Variation|game/TgijMzmr#27|1214
+qvZ52|r2qr1k1/p4pp1/2p4p/1p1pP3/4nPQ1/P1B1P2R/1P4PP/R5K1 b - -|e8e6 f4f5 d8g5 g4g5 e4g5 f5e6 g5h3 g2h3|1567|cnabcr|Queens_Gambit_Declined_Other_variations|game/cH4IDJpv/black#38|1536
+12h3z|r2q1rk1/1pp2ppp/p1n1bn2/3p2N1/3P4/1Bb1P3/PP1B1PPP/R2QK2R w KQ -|g5e6 c3d2 d1d2 f7e6|1516|cmbeaacp|Queens_Gambit_Declined_Three_Knights_Variation|game/xzNyAonG#23|1125
+bqFIP|r2q1b1r/1pp1k3/pn4Q1/4p3/4P3/2N5/PP3PPP/3RK2R b K -|h8h6 g6g5 e7e8 d1d8|1516|cnabcp|Queens_Gambit_Declined_Marshall_Defense|game/5E6gRVAl/black#32|41405
+OHdlk|r2qr1k1/1b1n1ppp/pp1b1P2/3p4/3p4/1PNBP3/PBQN1P1P/R3K2R b KQ -|d4c3 d3h7 g8h8 f6g7|1510|ajcmarcsabcp|Queens_Gambit_Declined_Barmen_Variation|game/xo32MLXM/black#28|2901
+fFZPY|r4rk1/1bq1bppp/p3p3/1pn3B1/6n1/2N1PN2/PPB1QPPP/2R2RK1 w - -|h2h3 b7f3 h3g4 f3e2|1511|cnabcp|Queens_Gambit_Declined_Barmen_Variation|game/zewv4FmU#29|9082
+EgNMn|r1bqk2r/ppp2p2/1n2p2p/4P1p1/1bnP4/2N2NB1/PPB2PPP/R2QK2R w KQkq -|a2a3 c4b2 a3b4 b2d1|1565|cmabascp|Queens_Gambit_Declined_Modern_Variation|game/ghMQnAAl#25|1093
+zfnh6|r1bq1rk1/pppn1pbp/4p1p1/3pN3/2PP1PPP/2N1P1n1/PP6/R1BQKBR1 b Q -|d8h4 e5f3 h4e7 g1g3|1546|cmaacp|Queens_Gambit_Declined_Normal_Defense|game/admajXng/black#20|13283
+OYNfb|r4rk1/pp2qppp/n1bN1b2/8/5B2/PQ2P3/1P2BPPP/3R1RK1 w - -|d6f5 e7e4 f5h6 g7h6|1511|cmabcp|Queens_Gambit_Declined_Harrwitz_Attack|game/5WeTCgns#35|2715
+EM6ED|r4rk1/1b1n1pp1/p1q2n1p/1p1pB3/2pP4/P1PQP3/4NPPP/RB3RK1 w - -|d3c2 d7e5 d4e5 d5d4 f2f3 d4d3|1538|cmcqab|Queens_Gambit_Declined_Queens_Knight_Variation|game/bgM5YQJO#35|2898
+j1twS|r4rk1/p4ppp/1pN2b2/2n5/4RB2/3q4/PP2QPPP/R5K1 w - -|c6e5 d3e4 e2e4 c5e4|1501|cnabcp|Queens_Gambit_Declined_Normal_Defense|game/K9NgXa4o#35|1673
+IME6V|r1bqk2r/pp1nbpp1/2p2n1p/3p4/3P3B/2NBP2P/PP3PP1/R2QK1NR b KQkq -|f6h5 h4e7 d8e7 d1h5|1559|cncsaacp|Queens_Gambit_Declined_Exchange_Variation|game/KxKIZ2pQ/black#18|3846
+SIH0a|1k1r1bnr/Nppq1ppp/p3p3/3P4/4PP2/3QB3/PP1R1P1P/2K4R b - -|g8f6 a7c6 d7c6 d5c6 d8d3 d2d3|1506|cncqab|Queens_Gambit_Declined_Chigorin_Defense|game/GaCWsq49/black#30|1628
+1644u|2kr1b1r/pp3ppp/8/2pNn3/Q3P3/4B1Pq/PP3P1P/R4RK1 w - -|a4d1 e5g4 d1g4 h3g4|1505|cmabcp|Queens_Gambit_Declined_Other_variations|game/VHyYE9l2#33|2889
+CsHLX|r1b4k/p2n2pp/1ppq4/8/2QP4/6P1/PP4BP/R1B3K1 w - -|c4c6 d6d4 c1e3 d4e3 g1h1 a8b8|1520|cmbbcqab|Queens_Gambit_Declined_Queens_Knight_Variation|game/QUl6xl0o#35|18249
+Sh57d|r3r1k1/pp3ppp/2n1q3/2p1Nb2/3P1P2/8/PP2B1PP/R2QR1K1 b - -|c6d4 e2c4 e6f6 c4f7|1535|cmabcp|Queens_Gambit_Declined_Other_variations|game/57JVoNwi/black#30|5425
+VBoj6|r1bq1rk1/pp3ppp/2n2b1B/4p2N/2BP2Q1/8/P4PPP/R4RK1 w - -|h6g7 c8g4 h5f6 g8g7|1593|cnaqabcp|Queens_Gambit_Declined_Queens_Knight_Variation|game/ACKQSuwZ#29|6779
+svg2y|rnbq1rk1/ppp2p2/4pn1p/6p1/2BPP2B/2Q2N2/PP3PPP/R3K2R w KQ -|f3g5 h6g5 h4g5 f6e4 g5d8 e4c3|1579|cmalapcqab|Queens_Gambit_Declined_Modern_Variation|game/nE4XYtzN#21|2414
+3FscM|rn3rk1/1b1qbppp/p7/1ppNP3/2p5/P5P1/1P3PBP/R2QNRK1 b - -|b8c6 d5f6 e7f6 d1d7|1574|cmamabcp|Queens_Gambit_Declined_Other_variations|game/AUO0el2F/black#30|1159
+5FAzf|r1bq1rk1/p3bpp1/1p2p2p/3n4/4N3/P2Q1N2/1P3RPP/1BR3K1 b - -|d5f4 e4f6 g7f6 d3h7|1588|ayarbibkabaucp|Queens_Gambit_Declined_Ragozin_Defense|game/tBeHiBnn/black#32|3804
+k4Wa2|2q1k2r/p4ppp/1bb5/1p1QP3/8/B5P1/4PP1P/1N3RK1 w k -|f1c1 b6f2 g1f2 c8f5 d5f3 c6f3|1597|axcnarcqabau|Queens_Gambit_Declined_Other_variations|game/Clelk7mE#37|17547
+T6lC8|r1bqk2r/ppp1bppp/1nn1p3/4P3/3P4/3B1N2/PP3PPP/RNBQ1RK1 b kq -|c6d4 f3d4 d8d4 d3b5 c8d7 d1d4|1506|cnamcqaa|Queens_Gambit_Declined_Marshall_Defense|game/n1Kv2ICO/black#16|20089
+LeGkz|rnbqkb1r/pp3ppp/4p3/4N3/2PPp3/8/PP3PPP/R1BQKB1R b KQkq -|f7f6 d1h5 g7g6 e5g6 h7g6 h5h8|1590|cmcqaa|Queens_Gambit_Declined_Semi-Tarrasch_Defense|game/O2mM2Ma2/black#16|2165
+aSi2b|r4rk1/3nqpp1/4p2p/pp1p4/3P4/3BPP2/PPQ2PRP/2K3R1 b - -|a8c8 g2g7 g8h8 g7h7|1504|arbibkabcccp|Queens_Gambit_Declined_Tartakower_Defense|game/vFP7j07F/black#36|1460
+JpqXT|r1bqk2r/p1p5/1p2pp1p/3p2p1/1bPPP3/2N3P1/PP3PP1/2RQKB1R b Kkq -|d5e4 d1a4 d8d7 a4b4|1560|cnapabcp|Queens_Gambit_Declined_Modern_Variation|game/jkZ4ml9A/black#26|1557
+3SCte|r1bq1rk1/1p1nbppp/p1p2n2/3pN1B1/3P4/1QNBP3/PP3PPP/R3K2R b KQ -|f6g4 g5e7 d8e7 e5g4|1516|cncsabcp|Queens_Gambit_Declined_Modern_Variation|game/wAAQG4j4/black#20|12429
+G6ylu|r2qk2r/pppb1ppp/2n2n2/1B6/Q2P4/4P3/P4PPP/R1B1K1NR w KQkq -|b5c6 d7c6 a4a5 c6g2|1578|cnaacp|Queens_Gambit_Declined_Albin_Countergambit|game/ofVz48Tx#19|12485
+Aiwlh|2kR1b1r/1pp1pppp/p1n1qn2/5b2/Q7/P1N1BN2/1P2PPPP/4KB1R b K -|c8d8 f3g5 e6d7 g5f7|1586|cmabcp|Queens_Gambit_Declined_Chigorin_Defense|game/c1rBW0ke/black#24|1725
+hIFJv|r2qkb1r/pp1b1ppp/Q4n2/1N1Np3/2Pp4/8/PP2PPPP/R1B1KB1R b KQkq -|b7a6 b5c7 d8c7 d5c7 e8d8 c7a8|1564|cmapcqcsaa|Queens_Gambit_Declined_Marshall_Defense|game/ZGtQdRln/black#18|2740
+oTTYJ|r2r2k1/3n1ppp/b1QP1q2/p7/3N1B2/6P1/PP3PBP/R5K1 w - -|d4b5 f6b2 c6c3 b2b5|1561|cmabcp|Queens_Gambit_Declined_Other_variations|game/sOGbuM0M#37|26424
+u2bgC|r1b2k1r/p4ppp/8/3P4/1n4n1/8/Pq1BQPPP/2R1KBNR w K -|d2b4 b2b4 e2d2 b4d2|1594|cmaacp|Queens_Gambit_Declined_Normal_Defense|game/y3vX2F3j#31|3266
+U0Enn|rnb2rk1/pp3ppp/2p4q/3p4/3P2n1/2NBP1PN/PP3PK1/R1BQ1Rb1 b - -|g4e3 c1e3 h6h3 g2g1|1516|cmaacpaw|Queens_Gambit_Declined_Other_variations|game/xn7kgLYV/black#26|7290
+HkspP|r4rk1/ppB2pp1/2b1p1qp/6n1/3P4/2P2N2/P4PPP/2RQ1RK1 w - -|f3e5 g5h3 g1h1 g6g2|1533|amarbibkabascp|Queens_Gambit_Declined_Queens_Knight_Variation|game/CQFrHRWm#33|9113
+UjYjH|rn1qkbnr/1b3ppp/p3P3/1p6/2p1P3/PBN5/1P3PPP/R1BQK1NR b KQkq -|c4b3 e6f7 e8f7 d1d8|1572|ajakcnaacp|Queens_Gambit_Declined_Janowski_Variation|game/QePjOSZn/black#18|1032
+v3hvj|r1b2rk1/pp1n1ppp/1qp5/6B1/2PPp3/1Q2P3/P4PPP/R3KB1R w KQ -|b3c2 b6a5 c2d2 a5g5|1582|cnapabcp|Queens_Gambit_Declined_Other_variations|game/EAi9ApsU#25|3359
+Ir9aL|rnbq1rk1/pp3ppp/2p2n2/3p2B1/3P4/P1P1P3/5PPP/R2QKBNR w KQ -|c3c4 d8a5 d1d2 a5d2 e1d2 f6e4|1568|axcncqaa|Queens_Gambit_Declined_Exchange_Variation|game/CHriQVHH#17|5508
+I2ytV|3r1rk1/ppqnbppp/2p1pn2/8/N1QP4/1P2PN2/PB3PPP/2R1R1K1 w - -|e3e4 b7b5 c4b5 c6b5|1523|cmapabcp|Queens_Gambit_Declined_Marshall_Defense|game/mPeSVNdD#29|3038
+2z6i1|r4rk1/pbpn1ppp/1p2p1q1/8/2PP1P2/2P1QN2/P3R1BP/R5K1 b - -|d7f6 f3e5 g6h6 g2b7|1543|cmamabcp|Queens_Gambit_Declined_Other_variations|game/SrCcsdSZ/black#34|5821
+CSNHS|r2b1rk1/pp1nq1pp/2p1b3/3pN2Q/3P4/3BP3/PP3PPP/2R1K2R b K -|e7h4 d3h7 g8h8 e5g6|1590|arbibkabcp|Queens_Gambit_Declined_Exchange_Variation|game/kqXaV5UL/black#30|21740
+ptnwq|1rbr2k1/R2n1pp1/1pBNp2p/3p4/3Pn3/1P2PN2/1P3PPP/4K2R w K -|d6c8 b8c8 c6d7 c8c1 e1e2 c1h1|1536|cncqabav|Queens_Gambit_Declined_Marshall_Defense|game/f03HxvQd#33|15956
+vGy7P|r2q1rk1/1ppb1ppp/p4b2/5N2/6Q1/B1P5/P4PPP/R3R1K1 b - -|f8e8 f5h6 g8h8 h6f7|1573|cnbcarabascp|Queens_Gambit_Declined_Exchange_Variation|game/tbB2sfKR/black#34|16760
+dk0dl|3q1rk1/1pp1bpp1/r1n1pn1p/3pBb2/p1PP4/PQ3NP1/1P1NPPBP/2R2RK1 w - -|b3b7 a6b6 e5c7 b6b7|1577|cnabcp|Queens_Gambit_Declined_Marshall_Defense|game/jZVi8We5#25|1952
+9GncE|2kr4/ppp1n1pp/4Pp2/8/3B4/3rP3/PP3PPP/R4RK1 w - -|d4a7 b7b6 a7b6 c7b6|1505|cmacbfcp|Queens_Gambit_Declined_Albin_Countergambit|game/AI13Xmpo#33|26776
+J97iU|rn2r1k1/p3b2p/1qp1bnBB/3p4/3P4/2N1P3/1PQ2PPP/R3K2R b KQ -|e8d8 g6h7 g8h8 c2g6|1585|cnarabcp|Queens_Gambit_Declined_Exchange_Variation|game/Fkiw94Rb/black#32|3654
+K1pr9|r3k2r/2pb1ppp/1p2p3/2b1Pn2/4NP1q/P3p3/1P1BB1PP/R1Q2RK1 w kq -|e4c5 e3d2 c1d2 b6c5|1553|ajcnabcp|Queens_Gambit_Declined_Other_variations|game/pIkCbXid#35|1303
+ibUU0|rnbqk1nr/pp2bppp/4p3/2p3B1/3P4/2N2N2/PP2PPPP/R2QKB1R w KQkq -|d4c5 e7g5 f3g5 d8g5|1559|cmaacp|Queens_Gambit_Declined_Austrian_Defense|game/yvpCDOaT#13|14186
+P2T2w|r4rk1/p1p1qpp1/1b3n1p/2n3N1/7Q/2N1P3/PP3PPP/R1BR2K1 w - -|g5e4 c5e4 c3e4 e7e4 h4e4 f6e4|1564|cncqab|Queens_Gambit_Declined_Baltic_Defense|game/bYh6LD8C#31|2052
+XntTb|rn1qkbnr/p5pp/2b1Qp2/8/2NPp3/8/PP2PPPP/R1B1KB1R b KQkq -|d8e7 c4d6 e8d8 e6c8|1585|bibkaacp|Queens_Gambit_Declined_Albin_Countergambit|game/4bW2E2lc/black#24|1959
+nKppW|r1b2k1r/ppp1q3/2n1p1Q1/4p1Np/1bPP4/2N1P3/PP3PPP/R4RK1 b - -|h8g8 g5h7 e7h7 g6h7|1509|cnabcp|Queens_Gambit_Declined_Ragozin_Defense|game/LoGNFxa8/black#28|2305
+ViAQd|rn2r1k1/pp3ppp/8/3q4/6b1/3B1N2/PP1Q1KPP/R3R3 b - -|e8d8 e1e8 d8e8 d3h7 g8h7 d2d5|1585|cmamarcqabau|Queens_Gambit_Declined_Austrian_Defense|game/sSiB4ZPm/black#30|5363
+xpQmp|3rk2r/ppp2p2/6np/4n1p1/2Pp4/P4PB1/1P3PPP/2KR1B1R b k -|f7f5 g3e5 g6e5 d1e1|1504|cmabascp|Queens_Gambit_Declined_Albin_Countergambit|game/VB9Xhouq/black#30|2934
+rGefu|rn2r3/pp3pkp/2p1b1p1/8/3R4/P1N2N2/1P1K1PPP/4R3 b - -|b8d7 e1e6 e8e6 d4d7|1524|cmalabcp|Queens_Gambit_Declined_Albin_Countergambit|game/nAsmD00V/black#34|2383

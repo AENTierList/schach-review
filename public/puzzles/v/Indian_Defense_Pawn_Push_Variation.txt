@@ -1,0 +1,200 @@
+kPmbJ|r3k2r/pp1b2pp/2n1pn2/q2p4/1b6/2N1PN2/PPQB1PPP/R3KB1R w KQkq -|f1b5 b4c3 b5c6 c3d2|1387|cmabcp|Indian_Defense_Pawn_Push_Variation|game/Hmn7Vo5P#21|2026
+fsxYr|rq3rk1/1p2p2p/1B1p2pb/p2P1b2/P1P3n1/1Q6/1P5P/K2R1BNR b - -|g4e3 b6e3 h6e3 b3e3 b8e8 b2b3|2059|cmbbcqab|Indian_Defense_Pawn_Push_Variation|game/BIJbmFZK/black#38|2199
+jFpTU|r4rk1/3q1pbp/2pp1np1/p1n1pb2/P1PN4/R1N1PB2/1P3PPP/2BQ1RK1 w - -|d4c6 e5e4 f3e2 d7c6|1575|cmbdbeabcp|Indian_Defense_Pawn_Push_Variation|game/VwGbHbMi#27|2354
+Pn6kK|rnb2rk1/p4pbp/1p2pnp1/6q1/4P3/1QN5/PP1B1PPP/R3KBNR b KQ -|g5g4 f1e2 g4g2 e2f3 g2h1 f3h1|2059|cmcqabaw|Indian_Defense_Pawn_Push_Variation|game/R0LLGAlX/black#24|8303
+NXqOi|rn2qrk1/p1p1b3/1pb1p1NQ/5p2/8/3B3P/PPP2PP1/R4RK1 b - -|f8f6 h6h8 g8f7 g6e5|1131|arbibkabcp|Indian_Defense_Pawn_Push_Variation|game/jC8evzUF/black#36|1517
+PHhHc|r3kb1r/pp3ppp/2np1n2/q4b2/Q3p2N/2N1P3/PPP2PPP/R1B1KB1R b KQkq -|f8e7 a4a5 c6a5 h4f5|1855|alcnabcp|Indian_Defense_Pawn_Push_Variation|game/oYb1BNPo/black#20|3285
+2lrJK|r1bq1rk1/ppp3bp/2nppnp1/8/4P3/2NQ3P/PPPB1PP1/R3KBNR w KQ -|g1f3 c6b4 d3e2 b4c2|1431|cnaacp|Indian_Defense_Pawn_Push_Variation|game/rvs0O81D#17|1792
+kJHP6|r1bqkb1r/pp1p1ppp/2n2n2/6B1/4p3/P7/1PP1PPPP/RN1QKBNR w KQkq -|e2e3 d8a5 b1c3 a5g5|1396|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/vkxrE2p6#11|13863
+X6klF|rnbq1rk1/pppp1p2/3b3p/3N2p1/3Qn3/6B1/PPP2PPP/R3KBNR b KQ -|e4g3 d5f6 d8f6 d4f6|913|cmaraacp|Indian_Defense_Pawn_Push_Variation|game/CHUe5GBp/black#18|1230
+LwBoC|r2qk2r/pbp3p1/1pnp1b1p/1B1Np3/4P3/5N2/PPP2PPP/R2Q1RK1 b kq -|e8g8 d5f6 d8f6 d1d5 f6f7 b5c6|1624|aycnarcqaa|Indian_Defense_Pawn_Push_Variation|game/SNpoJJHf/black#24|11631
+04W99|r2q1rk1/ppp2pb1/2n1bn2/3Np1B1/4P3/3B1Q2/PPP2PPP/R3K2R b KQ -|c6d4 d5f6 d8f6 f3f6 g7f6 g5f6|1762|cmarcqab|Indian_Defense_Pawn_Push_Variation|game/RRrolCup/black#26|2329
+wq70I|4kb1r/1pqbpp1p/p2p2p1/P7/2rNP3/2BQ4/1P3PPP/3RK2R b Kk -|d7b5 d4b5 a6b5 c3h8|1140|cnamabcp|Indian_Defense_Pawn_Push_Variation|game/zZDUaKHj/black#34|2213
+bIb3i|r2qkb1r/5ppp/p2p1n2/1p1Pp1B1/2p1b3/P1P2N1P/1P2BPP1/R2QR1K1 b kq -|e4d5 g5f6 g7f6 d1d5|1175|cmalbeabcp|Indian_Defense_Pawn_Push_Variation|game/AxLmLQpm/black#30|1941
+ibQID|r1bqr1k1/pp2bppp/2p1p3/3pN3/4n1Q1/7R/PPP2PPP/RNB3K1 b - -|e4f6 g4g7 g8g7 c1h6 g7g8 h3g3|2156|cmaxarcqaaau|Indian_Defense_Pawn_Push_Variation|game/ND1JX1bN/black#26|8765
+13WHE|2rqkb1r/pp3ppp/4pn2/3p1b2/3P4/2N1P3/PP3PPP/R1BQKB1R b KQk -|f8b4 d1a4 e8f8 a4b4|1380|cnapaacp|Indian_Defense_Pawn_Push_Variation|game/1pBsB7So/black#18|6510
+fOxEu|rnbq1rk1/ppp1pp1p/6p1/3N2B1/8/8/PbP2PPP/1R1QKB1R b K -|c7c6 d5e7 d8e7 g5e7 b2c3 e1e2|1716|cmarcqaa|Indian_Defense_Pawn_Push_Variation|game/HwdGjPkM/black#20|8712
+zFy6T|3q1rk1/1p3ppp/1p1p1n2/3P1N2/2b5/4P3/1B3PPP/Q3K2R b K -|c4d5 b2f6 d8f6 a1f6 g7f6 f5e7 g8g7 e7d5|1808|cmapabcr|Indian_Defense_Pawn_Push_Variation|game/bBRx9rBF/black#38|133230
+f8LCS|r3k2r/1bp2pbp/3p1qp1/1Q1P4/2n1PN2/6P1/PP4BP/R4RK1 b kq -|e8d8 f4e6 f7e6 f1f6 b7a6 b5c6|2044|cnamcqab|Indian_Defense_Pawn_Push_Variation|game/UxX1bFEZ/black#32|6513
+z8nfc|r1b1qrk1/4ppbp/3p1np1/p2N2B1/2P5/2NnP2P/PP3PP1/R2Q1RK1 w - -|d5f6 e7f6 d1d3 f6g5|1290|cmabcp|Indian_Defense_Pawn_Push_Variation|game/xFKkMmWf#31|11955
+NIFcn|r1bqkb1r/1p1ppp1p/p1n2np1/1N2N3/Q5P1/7P/PP1BPP2/2R1KB1R b Kkq -|c6e5 b5c7 d8c7 c1c7|1217|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/d2jepn8M/black#26|1730
+Qpfm6|r1b2rk1/pp1p1ppp/nq1bp3/8/1P6/P1N1P3/2Q2PPP/2KR1BNR b - -|a6c7 c3a4 b6c6 c2c6 d7c6 d1d6|1712|cmalcqaa|Indian_Defense_Pawn_Push_Variation|game/vvOaHt4h/black#28|16656
+JXdDv|r1bq1rk1/p4ppp/1p1bpn2/8/4N3/2P2Q2/PPB2PPP/R1B1K2R b KQ -|f6e4 f3e4 f7f5 e4a8|1497|cnaacp|Indian_Defense_Pawn_Push_Variation|game/SHjhnYrL/black#24|2474
+FpWr8|r2qk2r/pp1b1ppp/3Q4/4p1N1/1PB1P1n1/P1b5/2P2PPP/R1B2RK1 b kq -|c3a1 c4f7|1190|akbrbibjabco|Indian_Defense_Pawn_Push_Variation|game/81hOVUxG/black#26|1811
+Igy3U|rnb2rk1/ppp3pp/3pp3/8/3Q1q2/P1N2N1K/1PP1PnPP/R4B1R w - -|d4f2 e6e5 g2g4 f4g4|1317|ambabibkabcp|Indian_Defense_Pawn_Push_Variation|game/9ThaXJE0#23|5488
+kX9ER|2r2rk1/pp3ppp/n2p4/3P4/8/2BQ4/PPK1NqPP/1R5R w - -|h1f1 a6b4 c2b3 b4d3 f1f2 d3f2|1190|cncqabas|Indian_Defense_Pawn_Push_Variation|game/deywScg0#35|15433
+Ri7IM|rnb1k2r/ppQpqppp/4p3/8/8/5N2/PbP1PPPP/RN2KB1R b KQkq -|d7d6 c7c8 e7d8 c8b7|1488|cmbcaqaacp|Indian_Defense_Pawn_Push_Variation|game/5FkW7kqB/black#16|21929
+dsDpa|r1bq2k1/ppp3rp/3p4/2nPp1PQ/2P1Pp2/2N5/PPB3P1/R3K2R b KQ -|d8g5 h5e8|1097|bibjabco|Indian_Defense_Pawn_Push_Variation|game/W0qyRCbJ/black#36|1065
+QszUB|r3r1k1/p2q1pp1/2pp1b1p/8/8/2N1R2Q/PPP2PPP/4R1K1 b - -|d7h3 e3e8 g8h7 g2h3 a8e8 e1e8|1449|cnbearcqab|Indian_Defense_Pawn_Push_Variation|game/gsx7peIs/black#36|10519
+cQREl|rnb1kb1r/pp3ppp/1q2pn2/8/8/2N5/PP1BPPPP/1R1QKBNR b Kkq -|f6g4 d1a4 b8c6 a4g4|1233|cnapaacp|Indian_Defense_Pawn_Push_Variation|game/UaZ0sAHa/black#16|1958
+V0hgv|r1b1r1k1/pp4pp/1q3b2/2pp4/3n4/P1NB4/1PPQNPPP/2KR3R w - -|c3d5 d4e2 d2e2 b6b2|1568|cnabatcp|Indian_Defense_Pawn_Push_Variation|game/9z7Z6860#27|3152
+xOKBT|rn1qk2r/pp3pp1/2ppbb1p/8/2P1N3/8/PP2PPPP/R2QKBNR b KQkq -|e6c4 e4d6 e8e7 d6c4|1433|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/tY3b3zLT/black#18|5536
+lwJxQ|r3r1k1/pp2qpp1/3p1np1/2nP4/2P2B2/5PN1/P5PP/R2Q1RK1 w - -|f1e1 e7e1 d1e1 e8e1 a1e1 c5d3|1149|cmarcqab|Indian_Defense_Pawn_Push_Variation|game/33bRjCEg#33|1353
+LjhYI|rn3rk1/pp2p2p/3p1bp1/2pP4/4P1q1/2N2N2/PPP1QPP1/R3K2R w KQ -|g2g3 f6c3 b2c3 g4f3 e2f3 f8f3|1402|cncqab|Indian_Defense_Pawn_Push_Variation|game/L5eT4ud4#25|2223
+iuzZN|r4rk1/1p3p2/nqpp1bpp/3Pp2P/p3P3/P1N2B2/1PPQ1PP1/2KR3R w - -|d2h6 b6d8 c1b1 f6g5|2081|cmabbfcp|Indian_Defense_Pawn_Push_Variation|game/k90OnDcu#31|6111
+zFYon|rn1q1rk1/1b2ppbp/p2p2p1/1pP5/4PP2/2B2N2/P1PQ2PP/R3KB1R b KQ -|b7e4 c3g7 g8g7 d2d4 g7g8 d4e4|1384|cmaxapcqab|Indian_Defense_Pawn_Push_Variation|game/BAkZXVGg/black#24|2201
+q10yP|r4b1r/pb1qk3/1p1ppp2/8/Q1PpPP2/2NB2Pp/PP5P/2KR3R w - -|c3b5 a7a6 a4b4 a6b5|1731|cmabcp|Indian_Defense_Pawn_Push_Variation|game/Rbb4q8oQ#35|15696
+AdeE1|2rr1bk1/pp3p2/1qn2p1p/4p3/6bN/P2BP3/1PQB1PPP/R4RK1 w - -|c2b1 e5e4 d3e4 d8d2|1866|cmabcp|Indian_Defense_Pawn_Push_Variation|game/C4tXw8T8#35|6089
+BAWnU|rnb2rk1/pp3ppp/3p4/3NP2Q/1b6/3B1K2/q4PPP/6NR b - -|g7g6 d5f6 g8g7 h5h7|1223|arbibkabcp|Indian_Defense_Pawn_Push_Variation|game/24uUHTre/black#32|4834
+2MxZv|rnbqk2r/pppp1ppp/8/2bN2B1/4n3/8/PPP1PPPP/R2QKBNR w KQkq -|g5d8 c5f2|1276|akbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/VWcRbfmU#11|1023
+KlVen|r1bq1rk1/ppp2p2/3p3p/3Pb1p1/4Q3/2N5/PP3PPP/R3KBNR w KQ -|f1d3 e5c3 e1f1 f7f5|2021|cmaacp|Indian_Defense_Pawn_Push_Variation|game/XOxGvZem#25|2015
+fdLLP|rnbqk2r/1ppp1ppp/1b6/p2P4/PP2p3/2PBP3/5KPP/RNBQ2NR w kq -|d3e4 d8h4 g2g3 h4e4|1652|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/Syx4s3u4#17|15214
+maamA|rn1qk2r/pp3ppp/3bp3/1Q1pN3/4n1N1/8/PP1B1PPP/R4RK1 b kq -|e8e7 b5b7 d8c7 b7a8|1536|cmapabcp|Indian_Defense_Pawn_Push_Variation|game/9530e9FU/black#32|20983
+vYTlA|rnb1kb1r/pp1p1ppp/1qpPp3/8/2P1nB2/8/PP2PPPP/RN1QKBNR w KQkq -|b2b3 b6f2|1416|akbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/FW2o1bfY#11|5421
+CAQRw|r2q1rk1/pb2b1pp/1p1ppn2/2n1P3/P7/2NB1N1P/1P3PP1/R1BQ1RK1 b - -|c5d3 e5f6 f8f6 d1d3 b7f3 g2f3|1670|cmbecqab|Indian_Defense_Pawn_Push_Variation|game/glRTzjrJ/black#26|2065
+WR5Es|r2qr1k1/ppp1n1bp/3p2p1/3PppN1/4P3/3Q4/PP2BPPP/R4RK1 b - -|f5e4 d3h3 h7h6 h3e6 g8h8 g5f7|1968|cncqab|Indian_Defense_Pawn_Push_Variation|game/x4uBbP2V/black#30|5641
+sGVvx|rn2k2r/pp1nppbp/3p2p1/3P4/2q1PP2/2N3N1/PPQ3PP/R1B2R1K w kq -|b2b3 c4c3 c2c3 g7c3|1424|cmaacp|Indian_Defense_Pawn_Push_Variation|game/Sv3tO6Kt#31|14282
+eBNcD|5rk1/r1qbbppp/pp1ppn2/8/PP1P4/6P1/1B1NPPBP/R2Q1RK1 b - -|d7c6 a1c1 d6d5 b4b5 a6b5 a4b5 c6b5 c1c7|1709|cnabcr|Indian_Defense_Pawn_Push_Variation|game/j2uTzkEB/black#28|6609
+63nla|r1b1kb1r/p2ppp1p/1pn1qnp1/8/2B1P3/2B3N1/P1R2PPP/3QK1NR b Kkq -|e6d6 d1d6 e7d6 c3f6|1685|cmalaacp|Indian_Defense_Pawn_Push_Variation|game/OQpW04WO/black#28|2503
+CzT4w|r1b1k2r/pp2qppp/3p4/4p3/4n3/2P5/PP3PPP/R2QKBNR b KQkq -|c8e6 d1a4 e6d7 a4e4|1482|cmapabcp|Indian_Defense_Pawn_Push_Variation|game/We9YvuDP/black#20|3142
+8m33I|1r2kbr1/pb1qpp1p/2pp4/4p3/Q7/3BP3/PPP2PPP/RN3RK1 w - -|d3h7 g8g2 g1g2 c6c5|1779|cnambaarabaucp|Indian_Defense_Pawn_Push_Variation|game/SBx9O4gd#29|3750
+n2vQm|rnb1k2r/pp2pp1p/3p1qp1/3Q4/P3P3/2P2P1P/2P1N1P1/R3KB1R b KQkq -|c8e6 d5b7 e8g8 b7a8|1555|cnabcpaw|Indian_Defense_Pawn_Push_Variation|game/wD7uhMjm/black#24|18100
+ldBXp|1rb2rk1/p1pnbppp/1pBp4/3P4/4q3/4BN2/PP3PPP/2RQ1RK1 b - -|d7c5 e3c5 b6c5 f1e1 e4g6 e1e7|1825|cmcqaaav|Indian_Defense_Pawn_Push_Variation|game/kfQHTbas/black#26|15450
+y6o7d|r1b2rk1/1ppnq1p1/3p3p/p1nP1p2/5Q2/P1BB1N2/1P3PPP/4R1K1 b - -|c5d3 e1e7 d3f4 e7g7 g8h8 g7d7 f8f6 c3f6|1664|cmambaarabcr|Indian_Defense_Pawn_Push_Variation|game/h2xy1LfD/black#36|15941
+DaO6e|2kr3Q/pp1n1p2/3Nb1pp/q3p3/8/P5R1/1PP1BP1P/2K5 b - -|c8c7 h8d8 c7d8 d6b7 d8e8 b7a5|1916|axcnapcqabau|Indian_Defense_Pawn_Push_Variation|game/WSmh4ibS/black#38|1480
+BY71d|rnbq1rk1/pp2bp1p/4pnp1/2pp2B1/6NQ/3B4/PPP2PPP/RN3RK1 b - -|h7h5 g4f6 e7f6 g5f6|1497|cnaraacp|Indian_Defense_Pawn_Push_Variation|game/aSyJ3vNU/black#26|33789
+07X3h|rn2kb1r/1b1p1pBp/pp2p3/1N1n4/4q3/1Q6/PP2NPPP/R3KB1R b KQkq -|f8g7 b5d6 e8d8 d6e4|1440|cnapaacp|Indian_Defense_Pawn_Push_Variation|game/h5QScRIm/black#24|37801
+Kv9EK|r2qk2r/pbpnppb1/1p1p3p/3P2p1/4P3/2P2NP1/PP1N1PP1/R2QKB1R w KQkq -|f3g5 h6g5 h1h8 g7h8|1176|cmaqaacp|Indian_Defense_Pawn_Push_Variation|game/2n8kQIZe#23|7070
+8ubjz|r1b2rk1/pppp2p1/2n1p1qp/3n2B1/7P/6Q1/PPP1PPP1/1K1R1BNR w - -|h4h5 g6g5 g3g5 h6g5|1456|cmaacp|Indian_Defense_Pawn_Push_Variation|game/6GNsisJT#23|10734
+DmedL|r3kb1r/pp3pp1/2n4p/2p1p3/8/q1PQBN2/4KPPP/3R3R b kq -|f8e7 d3d7 e8f8 d7b7 a8d8 b7c6|1850|cmapcqab|Indian_Defense_Pawn_Push_Variation|game/cn8RHN20/black#36|11309
+ReuXj|rn1k1b1r/pbp2pp1/1p2pn1p/8/4PB2/5P1N/PPP3PP/RN2KB1R b KQ -|f8d6 e4e5 d6b4 c2c3 f6d5 c3b4|1584|cmbbapcqaa|Indian_Defense_Pawn_Push_Variation|game/kHPlSW7w/black#16|13340
+oxXo5|r1b1kb1r/1pq3pp/p2ppn2/2p1N3/4PB2/2N5/PPP2PPP/R2QK2R w KQkq -|e5g4 f6g4 d1g4 e6e5 g4e2 e5f4|1578|cmcqaa|Indian_Defense_Pawn_Push_Variation|game/bz6JmKiI#21|10012
+LDaJW|r1b1kb1r/pp3p1p/3ppp2/q2Pn2Q/2B5/2N5/PPP2PPP/R3K1NR w KQkq -|d5e6 e5d3 c2d3 a5h5|1685|cmamaacp|Indian_Defense_Pawn_Push_Variation|game/Bxe78smF#19|22236
+1DOWO|r1b2rk1/pp2ppbp/1q1p2p1/2nP4/4PP2/2N4P/PPB1NnP1/1RBQK2R w K -|e1f2 c5e4 f2f3 b6f2 f3e4 c8f5|2239|baancqbiblaaau|Indian_Defense_Pawn_Push_Variation|game/lzhBsgB7#25|10067
+wnYLs|rn1qk2r/pppbppbp/3p1np1/1B1PP3/8/2N5/PPP2PPP/R1BQK1NR b KQkq -|d7b5 e5f6 g7f6 c3b5|1475|cmbeaacp|Indian_Defense_Pawn_Push_Variation|game/8fBBSybE/black#12|6414
+Zwb3p|1r2k2r/p2nppb1/2pp4/1q5p/2N3b1/2P1PNP1/PP1Q2P1/2KR1B1R b k -|b5a6 c4d6 e7d6 f1a6|1193|cmamabcp|Indian_Defense_Pawn_Push_Variation|game/ZNkXRlR8/black#32|4736
+ncpjL|rnb1k2r/pp1p1ppp/2pb1q2/8/4n3/6B1/PP2PPPP/RN1QKBNR w KQkq -|g3d6 f6f2|1417|akbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/cg4ERwPI#15|3184
+jTbGD|r1b1k2r/ppp2pp1/n2p3p/2bP4/2P2q2/P1NQpNP1/1P2P2P/R3KB1R b KQkq -|c8f5 g3f4 f5d3 e2d3|1386|cmabcp|Indian_Defense_Pawn_Push_Variation|game/x0LbsvpM/black#22|5515
+QbQ69|4r1k1/pppn2pp/3p4/3P2N1/6b1/qP1B4/P2Q2PP/5RK1 b - -|g7g6 d2f4 a3c5 g1h1 e8f8 f4g4|2031|cnbbcqab|Indian_Defense_Pawn_Push_Variation|game/r8CKnPkl/black#38|7085
+eUJ4h|rnbqk2r/pppp2pp/4pn2/2b3B1/8/4P3/PPP2PPP/RN1QKBNR b KQkq -|b8c6 g5f6 d8f6 d1h5 g7g6 h5c5 f6b2 c5c3 b2c3 b1c3|1634|cmapaacr|Indian_Defense_Pawn_Push_Variation|game/hbNMnwN2/black#10|7429
+6L7sK|r1b2rk1/p5pp/3q4/3N4/3N1Pn1/4b3/PP4P1/R1BQ1R1K w - -|d5e3 d6h6 h1g1 h6h2|1576|bibkabcp|Indian_Defense_Pawn_Push_Variation|game/hTKNGGft#37|1901
+Rn54X|r1b2r1k/ppqpb3/2n1p1Q1/4P3/2P5/2B2N2/P4PPP/R3K2R b KQ -|f8g8 g6h6|960|bibjabco|Indian_Defense_Pawn_Push_Variation|game/1NcBNdnh/black#34|1347
+Yc0sQ|rnbq1rk1/ppppb1pp/4p3/6N1/7P/3Q4/PPP1PPP1/RN2KB1R b KQ -|h7h6 d3h7|584|bibjcoaa|Indian_Defense_Pawn_Push_Variation|game/qI6RFkTI/black#16|306
+VJQxK|rnbqk2r/p3nppp/2p1p3/3p4/4N3/4PN2/PPP2PPP/R2QKB1R w KQkq -|e4c5 d8a5 d1d2 a5c5|952|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/kMbNg14e#19|3866
+yCGda|rnr3k1/p1qppQbp/b5p1/8/1P6/1BB5/P4PPP/2R1K2R b K -|g8h8 f7g7|793|arbibjabco|Indian_Defense_Pawn_Push_Variation|game/CTN7Zwhr/black#32|421
+r5wg9|r3kb1r/p2p1ppp/bpn2p2/3q4/8/5N2/PPQBPPPP/R3KB1R b KQkq -|a8c8 e2e4 c6d4 c2c8 a6c8 e4d5|1935|cncqaa|Indian_Defense_Pawn_Push_Variation|game/t7jrOVfN/black#20|662
+DDUl9|3r4/pp2kp1R/4p3/5p2/1n6/6P1/1q1NPP1P/3QKB1R w K -|f1g2 b4c2 d1c2 b2c2|1358|cmabcp|Indian_Defense_Pawn_Push_Variation|game/jtQUCL1B#33|249
+hWQr9|r4rk1/pbq1bppp/1pn1p3/1B6/P3P3/2B2N2/5PPP/2RQ1RK1 b - -|c7f4 d1d7 f4b8 b5c6|2172|cmabcp|Indian_Defense_Pawn_Push_Variation|game/H6fqW1cJ/black#32|2836
+R0tiS|4rrk1/ppp2ppp/n2b4/3Pq3/1P6/P7/4NPPP/R1BQ1RK1 w - -|c1e3 e5h2|619|arbibjabco|Indian_Defense_Pawn_Push_Variation|game/TJWFQLDg#35|275
+SOLKt|r1b4r/ppQpqk2/2n1pb2/6pp/4P3/N1P2P2/PP1B2PP/R3KB1R w KQ -|e1c1 f6e5 c7e5 c6e5|1435|cmabcpaw|Indian_Defense_Pawn_Push_Variation|game/I6JMFIYW#27|301
+45Xol|r1bqk2r/pp1p1ppp/2nN1b2/3Qp3/8/2P5/PP2PPPP/R3KBNR b KQkq -|e8f8 d5f7|543|bibjcoaa|Indian_Defense_Pawn_Push_Variation|game/M6vForLp/black#18|227
+aGYbl|r2q1rk1/pbpn2bp/1p4p1/3Np3/2P4n/4BN2/PP2BPPP/R2Q1RK1 w - -|e3g5 h4f3 e2f3 d8g5|1090|cmarabcp|Indian_Defense_Pawn_Push_Variation|game/5N6Kfi8U#31|877
+zJQak|r1br4/pp2kppp/4p3/3q4/2N1n3/4P3/PPQ2PPP/R3KBNR w KQ -|a1d1 d5d1 c2d1 d8d1 e1d1 e4f2 d1e1 f2h1|1276|cmaxapabcr|Indian_Defense_Pawn_Push_Variation|game/yCOIXrN5#29|1967
+G46iJ|r1b2r2/2q2pkp/3p1np1/4p3/1p1NP3/2N4P/1PPQBPP1/2KR3R w - -|c3b5 a8a1|1039|bibjabco|Indian_Defense_Pawn_Push_Variation|game/MSV4OdLX#35|605
+0Quu4|2rq1r2/pp1nppkp/3p2p1/3P1b2/4n1P1/2N4P/PPPQ1P2/2KR1BNR w - -|c3e4 f5e4 d2d4 d7f6|1395|cmabcp|Indian_Defense_Pawn_Push_Variation|game/JnT8ruaC#25|3657
+NczZY|r4rk1/pp1n1ppp/5n2/3P1N1b/2q5/5N1P/PP3PP1/2RQR1K1 b - -|c4d5 f5e7 g8h8 e7d5|1097|ab|Indian_Defense_Pawn_Push_Variation|game/hj5wC3zs/black#36|782
+DQj0x|rnbqk2r/pppp1ppp/4p3/2bP4/2P1n3/P7/1P2PPPP/RNBQKBNR w KQkq -|g1f3 c5f2|976|akbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/WytvCx4H#9|659
+Q9pLT|r5k1/p1p3p1/1p2p2p/1B1pn1q1/4n3/4PP2/PPP1Q2P/RN1R2K1 w - -|g1f1 e5f3 e2f3 a8f8 f3f8 g8f8|1953|cmcqabasau|Indian_Defense_Pawn_Push_Variation|game/06BctCpv#33|337
+WjpBT|1r1r2k1/pb3ppp/1p2p3/3q4/1n5Q/4PN2/PP1N1PPP/R4RK1 w - -|f3g5 d5g2|1092|arbibjabco|Indian_Defense_Pawn_Push_Variation|game/1fHtqJHu#35|994
+MBpPb|1r3rk1/p2n1ppp/bqpR1n2/4p1B1/2p1P3/P1N2Q2/1PK2PPP/5BNR w - -|b2b4 c4b3 c2b2 a6f1|1960|cmamciabcp|Indian_Defense_Pawn_Push_Variation|game/hBNY1EI6#29|463
+bgi2M|2kr3r/p3pp1p/2p3p1/4Qb2/4n3/q1P1P3/P3BPP1/1R2K2R b K -|e4c3 b1b8 c8d7 b8b7 d7e8 e5h8|2099|aobdcqbiblabat|Indian_Defense_Pawn_Push_Variation|game/n6VWnn2S/black#38|2722
+o2yWS|r1b1kr2/ppp2p1p/2np3Q/4q1N1/8/4P3/nPP2PPP/1K1R1B1R b q -|c6b4 g5h7 f8h8 h7f6 e8e7 h6h8 e5f6 h8f6|2108|cmambdabcr|Indian_Defense_Pawn_Push_Variation|game/EEMSGEW4/black#28|392
+bOds8|rnb1kb1r/pp1p1ppp/1qpP4/8/4nB2/8/PP2PPPP/RN1QKBNR w KQkq -|b1d2 b6f2|955|akbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/W9REF0xB#13|606
+r42N7|r4rk1/1bqp2p1/p1nbpnQp/1p5N/1P3P2/P2BP3/3B3P/R3K1NR b KQ -|c6e7 g6g7|1154|arbibjabco|Indian_Defense_Pawn_Push_Variation|game/sB9D8DjH/black#36|895
+pwr4l|r3k2r/pb1p1pp1/1pn1pq2/2b4p/4PNn1/2N3P1/PPP2PBP/R1BQ1RK1 w kq -|f4h5 c5f2 g1h1 f6g6 d1g4 g6g4|2362|cnarcqab|Indian_Defense_Pawn_Push_Variation|game/v10aoKO1#21|1373
+jZVYF|r1q2rk1/2p1p3/1p1p2p1/p1nP3p/2P1P1b1/2P5/P1B4Q/R1B1K1NR w KQ -|c1g5 c8a6 h2d2 a6c4|2216|cnabcp|Indian_Defense_Pawn_Push_Variation|game/SqShMjID#33|310
+7LKox|rnb1kb1r/pp1p2pp/2qPpp2/4P3/5B2/8/P4PPP/R2QKBNR b KQkq -|f6e5 d1h5 g7g6 h5e5|1576|cmaacp|Indian_Defense_Pawn_Push_Variation|game/6UGPcm20/black#22|917
+SVoWX|1k1r3r/1p2bp1p/p1npbp2/P1qp4/2pN4/N1Q1P3/1PP1BPPP/R3K2R b KQ -|c5a5 d4c6 b7c6 c3a5|981|cnbeabatcp|Indian_Defense_Pawn_Push_Variation|game/Dw9hXv1M/black#38|1634
+5WOHr|r1bq1rk1/1ppn2bp/3p4/p2Ppp2/2P5/3QB1N1/PP2NPPP/R4RK1 w - -|g3f5 d7c5 f5h6 g7h6 e3c5 d6c5|1462|cncqab|Indian_Defense_Pawn_Push_Variation|game/mSEuGgBs#27|769
+bfQ4K|rn2k2r/pb2ppbp/1qp3p1/3p4/4n3/NPB3P1/P1P1PPBP/R2QK1NR w KQkq -|c3g7 b6f2|800|akbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/Vp3biPQX#19|4027
+95I1U|rn2kb1r/p2ppppp/b7/2p5/Nq1B2n1/2P2NP1/P3PP1P/R2QKB1R b KQkq -|b4a3 d4c5 e7e6 c5a3|1331|cnabcpaw|Indian_Defense_Pawn_Push_Variation|game/ehuheRDV/black#20|499
+3OBhX|rnbqk2r/pppp2pp/4p3/2b3B1/4n3/5N2/PPP1PPPP/RN1QKB1R w KQkq -|g5d8 c5f2|1114|akbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/3n2KbumW#11|598
+TfW80|rnb3k1/pp4pp/2p1pr2/3p4/8/2P5/P1QN1PPP/qN2KB1R b K -|d5d4 d2b3 a1b1 c2b1|1572|cmabcpaw|Indian_Defense_Pawn_Push_Variation|game/WvBlsYm6/black#26|530
+xkS5G|rnb2rk1/2b3pp/4q3/p1Npp1B1/1P6/5N2/P4PPP/R2Q1RK1 b - -|e6d6 g5e7 d6e7 d1d5 g8h8 d5a8|1758|cmbcapcqaaau|Indian_Defense_Pawn_Push_Variation|game/zU5wIUzE/black#38|234
+9dcbR|rn3rk1/ppp2p2/3p1qpQ/3P3P/4p3/5N1P/P1b1PP2/R3KBR1 w Q -|h5g6 f6c3 f3d2 c3a1 d2b1 a1b1 e1d2 e4e3|2368|cnapabcr|Indian_Defense_Pawn_Push_Variation|game/GQgfzjkF#33|334
+Gsnth|r2q1rk1/pp4bp/2p1pnp1/2np4/2PQ4/2B1P3/PP2NPPP/2KR2NR b - -|f6e4 d4g7|555|arbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/DJ2TJSid/black#28|564
+ntDyW|r1b1k2r/pp1n3p/1qn1pPp1/2pp4/8/2N2N2/PPP1QPPP/R3KB1R b KQkq -|e8f7 f3g5 f7f6 e2e6|1817|cnabcp|Indian_Defense_Pawn_Push_Variation|game/6qsgYUVO/black#24|202
+Y1wSG|rnbq1k1r/pp1p4/2p2b2/8/4Q3/4P3/PPP2PPP/RN2KB1R b KQ -|f6b2 e4b4 d7d6 b4b2|1465|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/zx23Uy9q/black#24|578
+UrYsO|r2q1rk1/p4pbp/n1ppbnp1/2P1p3/1P2P1P1/2B2P2/P6P/RN1QKBNR b KQ -|d6c5 d1d8 f8d8 f1a6|1721|cmabcp|Indian_Defense_Pawn_Push_Variation|game/5YcBhntL/black#26|216
+80B74|rn2k2r/pp1bbppp/4pn2/1B6/8/P1N1P3/1q1B1PPP/2RQK1NR b Kkq -|b2a3 b5d7 b8d7 c3b5 a3d3 b5c7|1764|cmcqaa|Indian_Defense_Pawn_Push_Variation|game/k0ENNStV/black#22|308
+ss0ZD|rnbqk2r/pp2bppp/3p1n2/2pN2B1/3Q4/8/PPP1PPPP/R3KBNR w KQkq -|d4a4 c8d7 d5f6 g7f6 a4a3 f6g5|1936|cnbbcqaa|Indian_Defense_Pawn_Push_Variation|game/T9e47i2G#13|674
+TixoW|r1b2rk1/pp1n2pp/2p5/3p4/3N3q/P3P3/1P2BnP1/RNBQ1RK1 w - -|d1e1 h4h1|790|bibjcoaa|Indian_Defense_Pawn_Push_Variation|game/PpMdHl03#27|352
+HLDou|2rq1rk1/pb1nppb1/1p1p1npp/3P4/2P4B/1PNB1N1P/P4PP1/R2Q1RK1 b - -|f6d5 c3d5 b7d5 c4d5 g7a1 d1a1|1385|cmcqaa|Indian_Defense_Pawn_Push_Variation|game/u1d1JaTO/black#26|2459
+xuSEy|rnbqk2r/ppp2p2/3pp2p/3P2p1/2PQn3/2P3B1/P3PPPP/R3KBNR b KQkq -|e4g3 d4h8 e8e7 h8d8|1012|cnaqaacp|Indian_Defense_Pawn_Push_Variation|game/TdxK96UV/black#18|2032
+b4G8A|r2q1Nk1/1ppnbppQ/p2p4/3Pp3/1PP3P1/7P/P3nP2/R1B1K2R b KQ -|g8f8 h7h8|510|bibjabco|Indian_Defense_Pawn_Push_Variation|game/CyTJhXRz/black#32|280
+FPcL3|r6r/1bqnk1b1/p3pp2/2p4p/Np2P2P/3R1N2/PPPQ1PP1/1K3B1R b - -|b7e4 d3d7 c7d7 d2d7 e7d7 a4c5 d7e7 c5e4|1501|cmaxapabcr|Indian_Defense_Pawn_Push_Variation|game/eDRLBhAd/black#34|326
+XcLUp|r1b1nrk1/p1pnq1bp/1p3pp1/3PP1B1/2Q5/2N2N2/PP4PP/R3KB1R b KQ -|f6g5 d5d6 e7f7 e5e6|1521|cmamaacp|Indian_Defense_Pawn_Push_Variation|game/e6githIJ/black#28|242
+hXWcG|rn3r1k/pbp1q1pp/1p1b1n2/4p1N1/1PB5/P3P3/1BQ2PPP/RN1R2K1 b - -|f6g4 c2h7|792|arbibjabco|Indian_Defense_Pawn_Push_Variation|game/hJsZgS03/black#32|221
+iYYMf|r1bq1rk1/2pp2pp/p1n1p1n1/1p6/4PN2/P1N3P1/1PP4P/2KRQB1R b - -|c8b7 f4e6 d7e6 d1d8|1683|cmaacp|Indian_Defense_Pawn_Push_Variation|game/KHNAdbZM/black#32|489
+ww1s6|rnbqkb1r/pp3ppp/3p1n2/3p2B1/8/2N5/PP2PPPP/R2QKBNR w KQkq -|c3d5 d8a5 b2b4 a5d5 g5f6 d5d1|1293|cncqaa|Indian_Defense_Pawn_Push_Variation|game/EjIJ2R5R#13|285
+9w1dj|r3kb1r/3npppp/pq1p4/1NpP4/Q3P3/8/PP1K1PPP/R4BNR w kq -|b5c3 b6b2 a4c2 b2a1|924|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/lRh1jyab#23|211
+LI3m0|rnb2rk1/pp6/q3p2p/2p3p1/P1p5/4PNbP/1PQNK1P1/R4B1R b - -|c4c3 e2d1 a6d6 c2g6|1881|cmbbabcp|Indian_Defense_Pawn_Push_Variation|game/r3hzp40N/black#34|340
+cG74I|r1b1k2r/ppq1bppp/2n5/3p2N1/8/3B4/P2BQPPP/2R1K2R b Kkq -|e8g8 d3h7 g8h8 e2h5 c8g4 h5h4|2366|cnarcqab|Indian_Defense_Pawn_Push_Variation|game/Lf6vaJcl/black#30|1985
+Cu1sQ|r4rk1/p1pn2pp/1p1pNq2/8/7b/2P1P3/PPQ1BPKP/R1B2R2 w - -|e2c4 f6f3 g2g1 f3g4|1924|cmabcp|Indian_Defense_Pawn_Push_Variation|game/cXgqDslN#31|838
+92VbL|r4rk1/pp3p1p/3pp1p1/8/4PQnq/PB3n2/1PP1NP1P/R4RK1 w - -|f4f3 h4h2|789|arbibjabco|Indian_Defense_Pawn_Push_Variation|game/PNcQtQUl#37|628
+OzsUx|r4rk1/ppp2p2/3p2pp/1P1Pn3/1Q2P1qN/8/PP4PP/R3KB1R w KQ -|h4f3 e5f3 g2f3 g4f3 f1g2 f3g2|1784|cmcqab|Indian_Defense_Pawn_Push_Variation|game/xDXRmE6E#35|671
+fLvTP|rnbqk2r/pp1p1ppp/8/3np3/8/2BB4/PPP2PPP/R2QK1NR b KQkq -|d7d6 d3b5 b8c6 d1d5|1127|cmamaacp|Indian_Defense_Pawn_Push_Variation|game/qNWpP3rz/black#16|409
+qHDCE|r2qkb1r/pb1npppp/1p1p4/1B1N4/3QnB2/5N2/PPP2PPP/R3K2R b KQkq -|b7d5 b5d7 d8d7 d4d5 a8c8 d5e4|2217|cmapbecqab|Indian_Defense_Pawn_Push_Variation|game/t0EHgNIG/black#18|981
+QrphN|2q2rk1/1p1bbppp/p3p3/3n4/8/4PN2/PPQB1PPP/1B3RK1 b - -|d7c6 c2h7|552|arbibjabco|Indian_Defense_Pawn_Push_Variation|game/uWJdfdzY/black#36|512
+rMdOA|r4rk1/ppqn1p2/2pp2p1/3n1bP1/3Q4/5N2/PP2PPP1/R3KB1R b KQ -|f8e8 d4h8|602|bibjabco|Indian_Defense_Pawn_Push_Variation|game/lSF7id51/black#34|630
+BaQxC|rn4k1/ppp1prbp/3q1np1/3P4/2B3b1/2N2N2/PPP3PP/R1BQK2R w KQ -|e1g1 g4f3 d1f3 d6c5 f1f2 c5c4|2303|cnapcqab|Indian_Defense_Pawn_Push_Variation|game/WWdSyFmv#23|1289
+Jy12p|r1bq1rk1/pp1p1ppp/2n1p3/2b5/8/3BPQ1N/PPP2PPP/R1B1K2R b KQ -|b7b6 d3h7 g8h7 f3h5 h7g8 h3g5 d8g5 h5g5|1677|cmaxaraaaucr|Indian_Defense_Pawn_Push_Variation|game/s3gCvP9z/black#18|688
+TGhRa|r3k2r/ppp2ppp/n2p4/3P1b2/1P6/P1K1bP2/4Pq2/RNBQ1B1R b kq -|e3d4 d1d4 f2d4 c3d4|872|cmabcp|Indian_Defense_Pawn_Push_Variation|game/tO3BGGPr/black#28|2657
+ES39P|rnb1kbr1/pp5p/3p1pp1/3pp3/qB6/P2BP1Q1/1PP2PPP/2KR2NR b q -|b8c6 b2b3 c6b4 b3a4|1586|cnabcpaw|Indian_Defense_Pawn_Push_Variation|game/Gt9PNA1v/black#30|259
+Qi5FQ|2r2rk1/1b1p1ppp/p2Qpn2/q7/4P3/2N4P/1PP2PP1/2KR1BNR w - -|d6a3 a5a3 b2a3 c8c3|1412|cmalabcp|Indian_Defense_Pawn_Push_Variation|game/5VMPrLmj#33|857
+Mumv8|rn1qk2r/pbpp2pp/1p2pn2/8/1b2P3/2NB4/PPP1NPPP/R1BQK2R b KQkq -|f6e4 d3e4 b7e4 d1d4|1573|cmaacp|Indian_Defense_Pawn_Push_Variation|game/No3HodY1/black#14|1339
+lCrgV|r1bq1rk1/1p4b1/p1np2Q1/8/2B5/8/P1P2PPP/1N2K2R b K -|g8h8 g6h5 g7h6 h5h6|1027|arbibkabcp|Indian_Defense_Pawn_Push_Variation|game/Q6gi2v90/black#32|454
+vlmMS|rn1q1r2/pp3kp1/2pp1pb1/3Pp3/2P1P3/5P1Q/PP6/R3KBNR b KQ -|b8d7 h3e6|942|bibjabco|Indian_Defense_Pawn_Push_Variation|game/jKxIzC7X/black#36|807
+qSKSQ|r1b1kb1r/pp1ppppp/2n2n2/8/1P2q3/2N1P3/P2B1PPP/R2QKBNR b KQkq -|e4b4 c3b5 b4c5 b5c7|2191|cmaacp|Indian_Defense_Pawn_Push_Variation|game/4r72q67C/black#16|1737
+p3SMc|rn1q1rk1/pp3pbp/3ppnp1/3pP1B1/5P2/2NB4/PPP1Q1PP/R4RK1 b - -|d6e5 f4e5 d8b6 g5e3 b6b2 e5f6|1786|cmcqab|Indian_Defense_Pawn_Push_Variation|game/sqjqe2xK/black#22|257
+HrSNp|r2q1rk1/p1pp2pp/1pn2n2/3Np3/4P3/4QP2/PPP1N1PP/R4K1R w - -|f1f2 f6g4 f2g1 g4e3|1267|cnabascp|Indian_Defense_Pawn_Push_Variation|game/4faHoRYJ#31|462
+UlI9j|5r2/pp2bppk/1q1p1p1p/7P/6Q1/4P3/PPrNKP2/R5R1 b - -|g7g6 h5g6 h7g7 g6f7 g7f7 g4g6|1641|ajaxcnambacqab|Indian_Defense_Pawn_Push_Variation|game/bvKDKbIw/black#38|227
+mdcXb|rn1qr1k1/pb4bp/1p1pp1p1/2p5/2B1N3/P3P3/1PP2PPP/R1BQ1RK1 w - -|d1d6 b7e4 c4e6 g8h8 d6d8 e8d8|1444|cmcqaa|Indian_Defense_Pawn_Push_Variation|game/na6LmWNK#25|1368
+0nKJu|3q1rk1/2p2ppp/3p1n2/pN1P4/5Q2/3nPN2/PP3PPP/R1B1K2R w KQ -|e1e2 d3f4 e3f4 d8e8 e2f1 e8b5|1704|cmapcqab|Indian_Defense_Pawn_Push_Variation|game/VTWmZLbg#29|1470
+C8Tmz|r2q1rk1/ppp2pp1/3p3p/3Pp1b1/b1P1Q3/P1N2N2/1P3PPP/1B2K2R b K -|a4d7 e4h7|462|bibjabco|Indian_Defense_Pawn_Push_Variation|game/CXvAnjCS/black#34|448
+9o5jC|r1b1k2r/ppp2p2/2np1q1p/6p1/1b1p4/P2Q2B1/1PP1PPPP/2KR1BNR b kq -|c8f5 e2e4 d4e3 d3e3 e8f8 a3b4|2062|cmcqab|Indian_Defense_Pawn_Push_Variation|game/NFicbmvu/black#22|836
+j6iww|1r3k1r/p2Q1pp1/2p1p3/q3b1p1/8/1P4P1/P1P2P1P/3R2K1 b - -|b8d8 d7d8 a5d8 d1d8 f8e7 d8h8|840|cnaccqav|Indian_Defense_Pawn_Push_Variation|game/3f9Mjlxk/black#36|298
+IYNUQ|r1b1qrk1/3n2pp/3b1n2/pQ1p4/4p3/PB2P2P/1PPB1PP1/R3K1NR b KQ -|e8d8 b3d5 f6d5 b5d5|875|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/qpWkcB2t/black#30|1353
+DUnZ4|r1b2rk1/ppp3pp/1b2pq2/8/3n2n1/2N2NP1/PPP2PBP/R1BQ1RK1 w - -|c3e4 d4f3 g2f3 f6f3 d1f3 f8f3|1261|cnarcqaa|Indian_Defense_Pawn_Push_Variation|game/KQC59sfV#25|1915
+8iZFM|rnb1k2r/pp1pbppp/4p3/2p5/q4P2/4P1N1/P1N2KPP/RQ3B1R b kq -|d7d5 f1b5 a4b5 b1b5|915|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/lFU6yt1V/black#32|848
+F8Lfp|rnb1kb1r/pp1ppppp/5n2/q2P4/8/2N5/PP2PPPP/R1BQKBNR b KQkq -|f6d5 d1d5 a5d5 c3d5|822|cmaacp|Indian_Defense_Pawn_Push_Variation|game/g28tdZjq/black#10|1223
+t9hdQ|r2qr2k/ppp1bpp1/3p1n1B/5b1P/2P5/P1N2P2/1P1QPP2/R3KBR1 b Q -|g7h6 d2h6 f6h7 h6g7|1063|arbibkaacp|Indian_Defense_Pawn_Push_Variation|game/8LZMI2TV/black#28|105
+rwE2f|r1b2rk1/p2p1N1p/1qn1p1p1/8/4P3/2pB1Q2/PP3RPP/2R3K1 b - -|c6e5 f7h6 g8h8 f3f8|959|bcamarbibkabcp|Indian_Defense_Pawn_Push_Variation|game/7BXOXkt2/black#38|1897
+u7NGB|rnbq1rk1/pppp2pp/4p3/2b3B1/4n3/2N4P/PPP1PPP1/R2QKBNR w KQ -|g5d8 c5f2|1039|akbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/tZBzDsdv#13|306
+IMO4C|rnb2rk1/1p2ppbp/pq4p1/3PB3/6n1/1PN2N2/P4PPP/R2QKB1R w KQ -|e5g7 b6f2|1001|akbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/kQbNynRC#23|126
+uUQND|r1b2rk1/ppp1q1pp/2n1p3/3p4/4n3/P3PN1P/1PP1BPP1/RN1QK2R b KQ -|e6e5 d1d5 c8e6 d5e4|1131|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/2KGbLFLC/black#20|65
+U3CNs|r2q1rk1/pbpn1pp1/1pNp3p/3N4/QPP1p2b/4P3/P4PPP/R3KB1R b KQ -|d8g5 c6e7 g8h8 a4d7|1229|cmamabcp|Indian_Defense_Pawn_Push_Variation|game/42NkOHMT/black#26|99
+xUOqf|r4rk1/pp3pp1/7p/2nP1b2/5q2/P5Q1/1P2P1PP/2KR1BNR w - -|g3f4 c5b3|963|bibjabco|Indian_Defense_Pawn_Push_Variation|game/2JcW4r5S#29|97
+5fR7V|rn3rk1/pp4pp/3qN3/3p4/4p1n1/4P3/PPPQ1PPP/R4RK1 w - -|e6f8 d6h2|787|arbibjabco|Indian_Defense_Pawn_Push_Variation|game/ndV7Bb7x#35|211
+s6XbE|r6r/1p2kppp/p3b3/qn2Q3/8/2N5/PPP2PPP/R3R1K1 b - -|a5b6 c3d5 e7f8 d5b6|1316|cnapabcp|Indian_Defense_Pawn_Push_Variation|game/iFZVzUQ4/black#32|217
+b59Hv|rnb2rk1/pp3pp1/3p1n1p/q2P4/8/2N1PN2/5PPP/2RQKB1R b K -|f6d5 d1d5 a5d5 c3d5|785|cmaacp|Indian_Defense_Pawn_Push_Variation|game/DLwCuPhP/black#32|1392
+JWFqo|r4r1k/p3p1bp/2Qpb1p1/qp6/4P3/N1P5/PP3PP1/R3KBNR w KQ -|a3b5 a8c8 c6b7 c8c3 b5c3 g7c3 e1e2 e6c4|2711|cnabcr|Indian_Defense_Pawn_Push_Variation|game/qopuVKUt#29|747
+Y1d7w|rn3rk1/pp4pp/2pb4/8/4p3/2P1P3/PP2R1PP/R1BQ1q1K w - -|d1f1 f8f1|450|arbibjabco|Indian_Defense_Pawn_Push_Variation|game/A0t6hGSI#33|846
+ga128|r4r2/p3Npbk/bq1p1np1/2nP3p/1p2PNPP/1Pp2P2/P1P3B1/R1BQK2R w KQ -|g4h5 a8e8 h5g6 f7g6 e7g6 f6g4 g6f8 g7f8|3024|cnabbfaucr|Indian_Defense_Pawn_Push_Variation|game/H7ZkOB8m#33|406
+MRs5x|r1b2rk1/pp4bp/2nq2p1/2Npp3/5N2/4B1P1/PPP2P1P/R2Q1RK1 w - -|f4d5 c6d4 e3d4 e5d4|2186|cmaacp|Indian_Defense_Pawn_Push_Variation|game/gL7PSuVE#35|109
+49GTL|r1b1k2r/pp1pppbp/1qn3p1/1N6/1P2n3/P4N2/1BP1PPPP/R2QKB1R w KQkq -|b2g7 b6f2|742|ab|Indian_Defense_Pawn_Push_Variation|game/VbstrolL#19|73
+ZBROZ|rn1q2rk/1p2pQ2/p2p3P/3pP3/6b1/2PB4/P1P2PP1/R3K2R b KQ -|d8f8 f7h7|1330|bibjabco|Indian_Defense_Pawn_Push_Variation|game/47h0jewv/black#38|148
+TjJAJ|r2qr1k1/pp4pp/2p2n2/3pnbB1/8/2N5/PPP2QPP/2K1RB1R b - -|e5g4 e1e8 d8e8 f2f5|1681|cmaraacp|Indian_Defense_Pawn_Push_Variation|game/3eUKxSJQ/black#30|195
+1JPQD|r1b1kb1r/pppp2p1/2n1pq1p/8/4P3/2N5/PPP2PPP/R2QKBNR b KQkq -|f8c5 d1h5 f6f7 h5c5|1397|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/BtKmNNhW/black#14|90
+rCFHx|rnb1k2r/pp3ppp/1q2p3/3p4/1P2n3/8/PP1BPPPP/R2QKBNR w KQkq -|a2a3 b6f2|638|akcsbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/vZCxVS5L#19|105
+ppLOm|r2q1rk1/pppn1ppp/3p1b2/3P4/4Q3/5N1P/PP3PP1/R1B1KB1R w KQ -|f1d3 f8e8 e1g1 e8e4|1428|cmaaascp|Indian_Defense_Pawn_Push_Variation|game/PXxQN4O3#23|619
+p79pG|rnb2rk1/pppp2p1/4pq1p/2b5/8/3BP3/PPP2PPP/RN1QK1NR w KQ -|c2c3 f6f2|690|akbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/osg2Ofsl#15|205
+STNQp|r3k2r/p1p3pp/bp2p3/2n3N1/2Pq2n1/5Q2/PP1B1PPP/R3KB1R b KQkq -|e8c8 d2c3 d4f2 f3f2 g4f2 e1f2|2018|cmcqab|Indian_Defense_Pawn_Push_Variation|game/UZvDNpdR/black#28|101
+fdc5G|r1bq2k1/pp1ppr2/2n2pp1/6N1/8/4P1P1/P1PN1PP1/Q3KB1R b K -|f6g5 a1h8|1348|bibjabco|Indian_Defense_Pawn_Push_Variation|game/FWMY4bbi/black#26|50
+GDLjx|2r1r1k1/pp2bppp/3p1n2/q2P4/8/2N2N1P/PPQ2PP1/R3R1K1 b - -|f6d5 c2f5 g7g6 f5d5 a5d5 c3d5|2011|cmcqab|Indian_Defense_Pawn_Push_Variation|game/CXkDPGWK/black#36|165
+fkFeB|r4rk1/p1Np2pp/1p2p1n1/4n3/4b3/1B3P2/PPP1NKPP/3R3R b - -|a8c8 c7e6 d7e6 b3e6 g8h8 e6c8|1411|cnapcqab|Indian_Defense_Pawn_Push_Variation|game/Mas9FP3I/black#34|93
+5qWmg|r1b1k2r/pp1p1pp1/2n1p2p/2b5/4nP1q/2N2N2/PPP1P1PP/R2QKB1R w KQkq -|f3h4 c5f2|971|bibjcoaa|Indian_Defense_Pawn_Push_Variation|game/qPMVgrPH#17|145
+HXGtX|N1b4r/pp3kpp/2p2p2/3p4/1b5B/3K1N2/PP2BPPP/n6R w - -|h1a1 c8f5 d3d4 h8e8 e2d3 c6c5|2282|cmapcqab|Indian_Defense_Pawn_Push_Variation|game/rguLchGt#31|74
+7vn9q|2r1kb1r/1p1n1ppp/pq1p4/4pN2/8/2B1P3/PP2QPPP/R1R3K1 b k -|g7g6 c3a5 c8c1 a1c1 b6a5 c1c8|1919|cmcqabau|Indian_Defense_Pawn_Push_Variation|game/RDb3gXNC/black#30|190
+kkJav|r1b1r3/pp1p1pkp/1qnQ2p1/3np3/4P3/P4N1P/1PP1BPP1/1R3RK1 w - -|e4d5 c6d4 d6b6 d4e2 g1h2 a7b6|1789|cmcqabau|Indian_Defense_Pawn_Push_Variation|game/mX5LW1ZZ#33|171
+y5i12|r4rk1/2pb1ppp/p2p1q2/6N1/1p5P/1P6/PP3PP1/R2QR1K1 b - -|d7c6 d1c2 f6h6 c2c6|1705|cmabcp|Indian_Defense_Pawn_Push_Variation|game/jU7ttulK/black#36|109
+TCow8|r4rk1/ppp5/2npP1p1/4pq1p/6nP/2N2P1B/PPP5/R2QK2R w KQ -|f3g4 f5f2|1059|bibjabco|Indian_Defense_Pawn_Push_Variation|game/VtgahzTb#31|176
+I8WIg|rn1q1rk1/p2p2p1/1p2p1Bp/4p3/8/5P2/PP1Q1P1P/R4RK1 b - -|f8f3 g6e4 f3f4 e4a8|1482|cmapabcpaw|Indian_Defense_Pawn_Push_Variation|game/oB5WbyMk/black#32|1397
+VjGmC|rnbq1rk1/ppp2ppp/3p4/3P4/2P4b/2N2Nn1/PP1BP2P/R2QKB1R w KQ -|h2g3 h4g3|603|btbibjcoaa|Indian_Defense_Pawn_Push_Variation|game/AFBXqoNf#21|461
+T5yX6|rnb2r1k/ppp1q2p/6pQ/6N1/2B1p3/4P3/PPP3PP/2KR3n b - -|h1f2 c4f7 f8f7 d1d8 e7d8 g5f7 h8g8 f7d8|2552|cmaxapabaucr|Indian_Defense_Pawn_Push_Variation|game/RLATvrNG/black#32|1780
+UfpRb|rn3rk1/p4ppp/2pQ1n2/8/8/2N3Pq/PPP2PN1/R4RK1 w - -|a1d1 f6g4 f1e1 h3h2 g1f1 h2h1 f1e2 h1g2|1733|cnbcarabcr|Indian_Defense_Pawn_Push_Variation|game/niqtiTes#33|183
+wGFDx|r4rk1/1p2b1p1/p3p2p/3n4/2B5/1P6/P4qPP/R1BQR2K b - -|d5f4 c1f4 f2f4 e1e6|2144|cmalabascp|Indian_Defense_Pawn_Push_Variation|game/wSbJdzu1/black#38|89
+AdAhr|r1b2r1k/2p3pp/p4n2/1p2p3/8/1N2P1N1/PPP3PP/3R1RK1 b - -|f6g4 f1f8|747|bqaqbibjabco|Indian_Defense_Pawn_Push_Variation|game/EbGiXE7h/black#36|70
+zPHQS|6k1/2p3pp/2b1pr2/2bP4/1p6/1P2P1P1/q4PBP/1N1Q1RK1 b - -|e6d5 g2d5 c6d5 d1d5|923|cnarabcp|Indian_Defense_Pawn_Push_Variation|game/PTEMhqmI/black#36|114
+MqdiQ|r4rk1/ppp2ppp/2n1bb2/3q4/7P/3B1N2/PPP2PP1/R1BQ1RK1 b - -|e6g4 d3h7 g8h7 d1d5|1001|cmamarabcp|Indian_Defense_Pawn_Push_Variation|game/HACHI7Jk/black#24|91
+voAG9|3r2k1/pp3ppp/2n5/5q2/4r3/2P5/PPQ1N1PP/R3KB1R w KQ -|h2h3 f5f4 c2e4 f4e4|2350|cnabascp|Indian_Defense_Pawn_Push_Variation|game/Vm3SehOq#35|154
+WZnrf|rnbq1rk1/ppp2pbn/3p2p1/3Pp1P1/5P1Q/8/PPP1P1P1/RN2KBNR b KQ -|f7f5 h4h7 g8f7 h1h6|1695|cmaraaascp|Indian_Defense_Pawn_Push_Variation|game/Tl7Wy9aP/black#20|100
+cTNue|3q1rk1/1p1nbpp1/p2p3p/3n1b2/N2Q4/1P3N2/PBr1BPPP/R4RK1 b - -|c2e2 d4g7|664|arbibjabco|Indian_Defense_Pawn_Push_Variation|game/8ASCcps5/black#32|110
+ayMh2|r1b2rk1/pp3ppp/2n1p3/q2n4/1b6/P1N1PN2/1P1BBPPP/R2QK2R b KQ -|d5c3 a3b4 c3d1 b4a5|1850|cmaacp|Indian_Defense_Pawn_Push_Variation|game/oU5xcwkN/black#22|123
+NLqFw|r1b1r1k1/p1q2pbp/2pp1np1/6B1/P1B1P3/2N4P/1PPQ2P1/R4RK1 b - -|f6e4 c3e4 e8e4 f1f7|2142|cnabcp|Indian_Defense_Pawn_Push_Variation|game/AU3FQxhK/black#32|169
+EIx62|r3kb1r/p1p1ppp1/1p1p1n1p/3q4/3B4/2P2N2/P1P2PPP/1R1QR1K1 b kq -|e7e5 f3e5 d6e5 e1e5 d5e5 d4e5|1712|cmapcqab|Indian_Defense_Pawn_Push_Variation|game/2lUNAMgT/black#26|97
+wJKjR|r4qk1/pb1p1pbp/1ppP2p1/4p2n/2PnP3/P1N1Q1P1/1P3PBP/3RK1NR w K -|g1e2 d4c2 e1f1 c2e3|947|cnapabcp|Indian_Defense_Pawn_Push_Variation|game/ts8S8FDx#35|183
+hkAfL|r2qk2r/pp2ppbp/3p1np1/2pPn3/2P1P3/2N2B2/PP3PPP/R1BQ1RK1 b kq -|e5c4 d1a4 f6d7 a4c4|1006|cmapaacp|Indian_Defense_Pawn_Push_Variation|game/jgGVKM1c/black#20|66
+zasnT|r4rk1/1p2nppp/p2qp3/3pN3/8/P1N3Q1/1Pb2PPP/2R1R1K1 b - -|c2g6 e5g6 e7f5 g3d6|1413|cnamabcp|Indian_Defense_Pawn_Push_Variation|game/S1Qvio57/black#36|155
+2nH6n|r1b2rk1/pp2b1pp/3pp3/2q1n3/4P1n1/1BN2NB1/PP3PPP/R2QK2R w KQ -|g3e5 c5f2|860|akbibjabco|Indian_Defense_Pawn_Push_Variation|game/2F1Tqdiq#27|188
+p7u3U|r2q2k1/2bn1ppp/p1p1r3/3p3Q/1P6/P2BP3/1BP3PP/R4RK1 b - -|e6h6 h5f7 g8h8 b2g7|1350|arbibkabcp|Indian_Defense_Pawn_Push_Variation|game/YYZTtgGD/black#36|76

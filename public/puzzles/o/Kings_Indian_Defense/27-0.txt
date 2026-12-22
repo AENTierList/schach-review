@@ -1,0 +1,53 @@
+ZC1jZ|rn1q1rk1/pp2ppbp/6p1/3P1bN1/3P4/2NB4/PPQ2PPP/R3K2R b KQ -|g7d4 d3f5 d4c3 c2c3 d8d5 f5e4 d5g5 e4b7|2798|cnabavcr|Kings_Indian_Defense_Normal_Variation|game/qQYNGDG6/black#22|1379
+21Twv|r4Nk1/1np3bp/1p1p1np1/p7/2P5/1PN3Pq/P3PP2/R1BQ1RK1 w - -|c1b2 c7c6 d1d4 f6g4 d4g4 h3g4|2703|cncqcsabbf|Kings_Indian_Defense_Normal_Variation|game/NX9Sq7Ok#31|998
+zyi9Q|r1br2kb/ppq2p1p/2n2npB/2Pp4/1P1N4/P1NB3P/3Q1PP1/R4RK1 w - -|d3b5 f6e4 c3e4 d5e4 h6f4 d8d4|2789|cncqab|Kings_Indian_Defense_Normal_Variation|game/MhgMWoaI#35|1869
+cZXsZ|r1bqr1k1/2p5/1p1p3p/pPnP1p1Q/2Pbp3/2N3PP/PB3PB1/R3R1K1 b - -|c5d3 c3e4 d4b2 e4f6 d8f6 h5e8 f6f8 e8g6 b2g7 e1e8 c8d7 e8f8|2762|aycnbcaoarabasaucr|Kings_Indian_Defense_Normal_Variation|game/m65n47nI/black#38|287
+Rhf0H|rnbqk2r/pp3pbp/3p1np1/2pN2B1/2P1P3/8/PP1Q1PPP/R3KBNR b KQkq -|f6e4 g5d8 e4d2 d8f6 g7f6 d5f6|2746|cncqab|Kings_Indian_Defense_Accelerated_Averbakh_Variation|game/r7EGjvdf/black#16|1209
+C5k5v|r2q1rk1/1pp3b1/n2p3p/2nPpb2/p1P5/2N1BN1P/PP1QBP2/2KR3R w - -|e3h6 c5b3 a2b3 a6c5 d1g1 c5b3 c1d1 b3d2|2701|cmapabaucr|Kings_Indian_Defense_Petrosian_Variation|game/8KvevBTz#31|2119
+S5lO8|rnbq1rk1/pp4b1/3p3p/2p1ppN1/2PPN3/3BP1P1/PP3PP1/R2QK2R w KQ -|h1h6 g7h6 d1h5 g8g7|2711|cnbbaqabcp|Kings_Indian_Defense_Other_variations|game/Vu3M4DPZ#25|1959
+qAqAn|1r2r1k1/5pbp/p2p3B/qppPp2R/b1PnP3/2NB1P2/1P1QN1P1/1K6 b - -|b5c4 d2g5 b8b2 b1b2 e8b8 b2c1 d4e2 c1d2 a5c3 d2e2 c4d3 e2f2|2723|cmbbabaucr|Kings_Indian_Defense_Samisch_Variation|game/aN3KyBF5/black#38|1246
+6RdVz|1r1q1r2/5pbk/p2pbnp1/2p4p/2P1P2P/2B2PN1/PP1Q2P1/1K1R1B1R w - -|d2d6 f6d5 d1d5 d8d6 d5d6 g7c3|2708|cmbecqabas|Kings_Indian_Defense_Samisch_Variation|game/9pNdjNug#37|1893
+8WB7x|3qr1k1/3b1pbp/2pQ1np1/p3p3/Nr2P3/1P2BP2/P3N1PP/3RK2R w K -|e3c5 b4a4 d6d2 a4b4 c5b4 a5b4|2706|cncqab|Kings_Indian_Defense_Normal_Variation|game/0W6qTVjM#37|734
+FlGJC|4r1k1/ppp1rp1p/2np2pb/8/2PP1P1q/P2BPR1P/1PQKN3/7R b - -|e7e3 f3e3 h6f4 e2f4 h4f4 d3e4 c6d4 c2d3|2719|cmayabcr|Kings_Indian_Defense_Other_variations|game/VLiRbCmL/black#36|808
+xUanQ|rn1qr1k1/pp4bp/4bNp1/2p5/2B5/5N2/PP4PP/R1BQ1RK1 b - -|g7f6 d1d8 f6d8 f1e1 g8f7 e1e6|2702|cncqaa|Kings_Indian_Defense_Four_Pawns_Attack|game/Etos4RrV/black#32|857
+txtxE|r1b3k1/pp2qpb1/3p1n1p/2pB2p1/2PP4/4P1B1/PP3PPP/R2Q1RK1 w - -|d1f3 c8g4 g3d6 e7d7 f3g3 f6h5 g3g4 d7g4|2797|cmabawcr|Kings_Indian_Defense_Other_variations|game/Rk4ORrza#33|215
+xKNC5|r1b2r2/p5kp/3p2p1/qPpPp3/1n2P1P1/P1N4N/1P1QnP2/R4K1R w - -|f1e2 c8g4 e2f1 b4d3 d2d3 f8f3|2777|cmcqabau|Kings_Indian_Defense_Semi-Averbakh_System|game/MQ4QYjWt#37|1857
+s1QxA|r1bqr1k1/p4pbp/p1Bp1np1/6B1/2PN4/2N3P1/1P2PP1P/3Q1RK1 b - -|c8h3 c3d5 h3f1 g1f1 f6d5 g5d8|2791|cncqcsabau|Kings_Indian_Defense_Fianchetto_Variation|game/ehIvi14t/black#28|528
+otzjS|r1bqr1k1/ppp5/6Qp/4b1p1/2P5/3BP1P1/PP4PP/R5K1 b - -|g8f8 a1f1 e5f4 g3f4 d8d6 f4g5 f8e7 g6g7 e7d8 d3g6|2748|aycnambaaoabcr|Kings_Indian_Defense_Other_variations|game/bZ5kq8nj/black#38|156
+zHbzS|r4rk1/1ppq2b1/pnn1p1pp/4PpB1/2PP1R2/P1N3QP/1P2B1P1/3R2K1 w - -|g5h6 g7h6 g3g6 d7g7 g6e6 g8h7|2769|cmbbcqab|Kings_Indian_Defense_Four_Pawns_Attack|game/tw2RCgP5#37|1838
+Q6amw|r1b3k1/p2n1pbn/2BN2p1/7p/2P4P/6q1/PP2P3/1R1Q1K1R w - -|d6c8 a8c8 d1d7 g7d4 d7d4 c8c6 d4d8 g8g7|2737|cnbcabcr|Kings_Indian_Defense_Fianchetto_Variation|game/MWVqBnFS#35|817
+J2sV9|r1b2rk1/ppp1q1bp/6p1/1N1Pp3/1P2n3/1Q3N2/P3BRPP/R5K1 w - -|b5c7 g8h8 f2f1 e7c7|2784|cnbeabcp|Kings_Indian_Defense_Orthodox_Variation|game/wkf8l2rV#33|2030
+JbNRR|r2qr1k1/ppp2pbp/6p1/3PpPB1/2n1N1Q1/8/P5PP/R4RK1 b - -|f7f6 g5f6 g7f6 f5g6 f6g7 f1f7|2791|cncqab|Kings_Indian_Defense_Four_Pawns_Attack|game/N85PsuBZ/black#38|1253
+XRN0t|r1b2rk1/pp2ppb1/2np4/3NP1QR/2P3p1/5P2/PP3q2/2KR1B2 b - -|d6e5 f1d3 e5e4 d3c2 f2f3 d1h1|2747|cmbbcqabbf|Kings_Indian_Defense_Steiner_Attack|game/N4HCtkcY/black#34|92
+sDC71|r1b2rk1/pp4bp/1q1p1np1/2nPp2P/4P3/2N5/PP1BBP2/1R1QK1NR w K -|h5g6 f6e4 d2e3 e4f2 e3f2 f8f2|2749|cmakapcqaa|Kings_Indian_Defense_Makogonov_Variation|game/orxOr0uY#31|4096
+uTOKE|r1bqr1k1/pp2pp2/3p1n2/2pP3p/2P3pP/2N1b1P1/PP2B1PN/R2Q1R1K b - -|e7e6 e2g4 h5g4 h2g4 e3d4 g4f6|2750|cmarcqabau|Kings_Indian_Defense_Smyslov_Variation|game/zBLVEKTQ/black#36|1704
+5Ok25|1rbqr1kb/5p1p/p2p2p1/1npP2BP/2p1N1P1/5P2/PP1Q4/2KR1B1R b - -|d8b6 h5g6 f7g6 h1h7|2753|cnamcsctabcp|Kings_Indian_Defense_Samisch_Variation|game/PFhUWxqI/black#38|1830
+gWXRZ|4nrk1/1pp2pb1/n2p2pp/3Pp3/1PP1P3/2N1B2P/3NKPq1/1Q5R b - -|f7f5 d2f3 e8f6 h1h2 f6e4 c3e4|2725|cncqab|Kings_Indian_Defense_Petrosian_Variation|game/wSk9Ii8O/black#38|1092
+c9qyH|r3k2r/pppqp1b1/6p1/3Ppp2/2P3bp/2NQ4/PP2PPB1/R1B2RK1 w kq -|e2e4 h4h3 g2f3 h3h2 g1g2 h8h3|2708|ajaycncqcsab|Kings_Indian_Defense_Normal_Variation|game/Z8v67oWK#27|3125
+jLqFS|r4rk1/ppp3bp/3p4/6pn/2P1BPq1/3QB1Pb/PP2N2K/R3R3 w - -|f4g5 h5g3 e4d5 g8h8 e3d4 g3f1 e1f1 h3f1 d4g7 h8g7 d3d4 g4d4|2781|cmabcr|Kings_Indian_Defense_Fianchetto_Variation|game/9JwyUzU6#37|387
+Wfnpk|r2q1rk1/ppp3bp/3pb1p1/4n3/2P1P3/1PN2PP1/PB4B1/R2Q1RK1 w - -|d1e2 d8g5 c3b5 g5g3 b5c7 e6g4 e2e1 e5f3|2797|cmarabcr|Kings_Indian_Defense_Normal_Variation|game/QC68tcR3#29|497
+uvdXi|1n1q1rk1/4pp1p/1pn1b1pQ/rN1p4/P2p2P1/5P2/1PB4P/1K1R2NR b - -|c6b4 g1h3 b8d7 h3g5 d7f6 c2g6 h7g6 g5e6|2704|cmabbfcr|Kings_Indian_Defense_Samisch_Variation|game/sCbVDoM8/black#38|191
+sITz6|r3r1k1/ppp2pbp/3p1np1/8/2P5/P2B1P1q/1P1BNP2/R2Q1RK1 w - -|e2g3 f6h5 g3h5 g6h5 f1e1 e8e1 d1e1 g7e5|2773|cmarabcr|Kings_Indian_Defense_Other_variations|game/4mj2ujMd#31|439
+L7975|rn2r1k1/pp3pbp/2p2pp1/5b2/2BP4/q4N2/P2B1PPP/R2Q1RK1 b - -|f5d3 d2c1 d3f1 c4f7 g8f7 c1a3|2729|cmcqaaau|Kings_Indian_Defense_Normal_Variation|game/TtNFay2m/black#28|940
+vlOEm|r5k1/pppbn2p/3p2pq/2PPp3/PP2P3/2NBn2P/4N1P1/R1Q3K1 b - -|d7h3 c3d1 h3g2 e2g3|2709|cmbbabcp|Kings_Indian_Defense_Samisch_Variation|game/SlsONSnX/black#38|401
+bycwJ|r2q1rk1/1pp1p1bN/3p2p1/p1nPn3/2P1P1b1/2N1B3/PP3PP1/RB1QK2R w KQ -|f2f3 f8f3 g2f3 g4f3 d1f3 e5f3|2740|cmapcqabau|Kings_Indian_Defense_Normal_Variation|game/wYdjCydw#29|123
+Ozia2|r2r2k1/pppq3p/4pBp1/n1P1P3/3P4/2n2P2/PP1Q4/2KR1B1R b - -|c3a2 c1b1 d7a4 f1h3 d8e8 d2h2|2763|cnbbcqab|Kings_Indian_Defense_Four_Pawns_Attack|game/aHtahBpF/black#38|117
+MpDhp|r4rk1/1bq2p1p/p2p1npQ/4p2P/2B1P3/1PN2PN1/P2K2P1/n6R b - -|d6d5 g3f5 f6e8 h5g6 f7g6 e4d5|2750|cmcqcsabbf|Kings_Indian_Defense_Samisch_Variation|game/G9XPvke8/black#36|314
+cFVev|r1bqr1k1/pppn2b1/3p2pp/5p2/2PNPn2/2N2P1P/PP2BBP1/R2QR1K1 w - -|e4f5 d8g5 e2f1 f4h3 g1h2 h3f2 e1e8 d7f8|2769|cnbbbcarcsaaascr|Kings_Indian_Defense_Orthodox_Variation|game/tHe7anfF#27|2019
+ENgzP|rr4k1/4ppbp/1n1p2p1/q2P4/1npNPB2/1PN5/P2Q1PPP/R1R3K1 w - -|a2a3 g7d4 d2d4 c4b3 d4b4 a5b4 a3b4 b3b2|2739|ajcmalabaucr|Kings_Indian_Defense_Orthodox_Variation|game/AwUHgOxB#33|961
+lTTJc|r1b1qr2/ppp3kp/3p1bp1/3B4/2nN4/2N3P1/PP2PP2/R1Q1K2R b KQ -|e8e7 d5c4 f6d4 c3d5 d4f2 e1d1|2742|cmbbcqab|Kings_Indian_Defense_Fianchetto_Variation|game/QBafzeor/black#30|105
+dzhEN|rn3r2/pb1p1pkp/1pPn2p1/7P/4P1P1/2N2q2/PP1Q1P2/R3KB1R b KQ -|b7c6 h5h6 g7g8 d2d6 f3h1 g4g5|2798|cmbbcqabau|Kings_Indian_Defense_Normal_Variation|game/jMigZtef/black#30|589
+k8LQM|2qrnrk1/1b3pbp/1pp1p1p1/nP2P3/1N6/P4N2/1BQ1BPPP/2RR2K1 b - -|c6b5 c2c8 d8c8 c1c8 b7c8 b2d4|2768|cncqab|Kings_Indian_Defense_Normal_Variation|game/VggaWf69/black#38|293
+NXC9M|1r3rk1/p3ppbp/2Bp1np1/q7/2P5/1PN3Pb/P2QPP1P/R1B2RK1 w - -|f1d1 f6g4 c3d5 a5c5|2739|cmcsabcp|Kings_Indian_Defense_Fianchetto_Variation|game/uuV0vgyD#25|490
+0Yt0C|3qr1k1/2p2pbp/6p1/p2p1b2/1r2N3/P2Q1B2/5PPP/2BRR1K1 b - -|f5e4 e1e4 e8e4 a3b4|2741|cmcsabcp|Kings_Indian_Defense_Orthodox_Variation|game/OygOevYJ/black#38|643
+2A9pk|r1b2rk1/1p3pbp/2pp2p1/p1n5/2PNP2q/1PN2P2/P5P1/1RBQRBK1 b - -|g7d4 d1d4 h4e1 c3d5|2739|cmbbabaucp|Kings_Indian_Defense_Orthodox_Variation|game/PxPwX76q/black#30|5154
+PFjvN|3r2k1/pb1r1pbp/6p1/2p5/2B2B2/4PP2/1PQN2PP/q1KR3R w - -|c2b1 g7b2 c1c2 a1a5 c2b2 d7d2 d1d2 d8d2|2767|cnabatcr|Kings_Indian_Defense_Other_variations|game/1JFFU5sh#37|680
+5jUzH|r2qr1k1/1b3pbp/pn1p2p1/1p1P4/1P2NB2/7P/P3B1PN/R2QR1K1 b - -|g7a1 d1a1 e8e4 h2g4|2743|cmbbabcp|Kings_Indian_Defense_Orthodox_Variation|game/s2kjKj4i/black#34|324
+N39Cc|r3r1k1/ppp2p2/3p2pQ/2nPp3/2P1Pn2/2N2P2/PP1KBq1P/R5R1 b - -|f4e2 c3e2 f2f3 a1f1 f3d3 d2c1|2713|cmcqab|Kings_Indian_Defense_Orthodox_Variation|game/q0ntONme/black#38|206
+jOQSJ|r2q1rk1/pp1b1pbp/3p2p1/2p2P2/2PnPBn1/2NB1N2/PP4PP/R2Q1RK1 w - -|f4d6 d7a4 c3a4 d8d6|2707|cnamabcp|Kings_Indian_Defense_Four_Pawns_Attack|game/cUb6zYwn#25|1108
+XMgzi|3rr1k1/pp2qp1p/5pp1/8/2P3Q1/2B2NP1/PPn2K1P/R4B1R w - -|a1c1 e7e3 f2g2 e3c1 g4f4 c2e3 g2h3 c1d1|2703|cmapabcr|Kings_Indian_Defense_Four_Pawns_Attack|game/6ZeQpZ2V#35|1882
+wzu2P|r2qr1k1/pppb1pbp/2n2n2/5PN1/2P5/2NQB3/PP4PP/R4RK1 b - -|f6g4 f5f6 g4f6 c3d5 f6e4 g5e4|2789|cmcqab|Kings_Indian_Defense_Normal_Variation|game/ZStdHHsl/black#28|538
+cGCtf|rn1qr1kb/4pp1n/p2p2pB/2pP1N2/2P5/2p3Q1/PP2PPP1/2KR1B1R b - -|d8a5 g3h3 h7f6 h6g7|2748|cncsaacp|Kings_Indian_Defense_Normal_Variation|game/OCuuGCLj/black#32|1378
+Vx6s0|1r3rk1/p4pbp/3Qb1p1/q3n3/1p2P3/4BP2/PP4PP/1KNR1B1R w - -|d6c5 a5a4 b2b3 a4a3 e3d4 f8d8|2739|cmcqcsab|Kings_Indian_Defense_Samisch_Variation|game/kJYngbv9#33|569
+6wnFp|r3r1k1/ppp2pbp/3p2p1/3P1b2/2P4q/P1NQ3P/1P2B1P1/R4KNR w - -|g1f3 h4f4 d3d2 e8e3|2734|cmabcp|Kings_Indian_Defense_Makogonov_Variation|game/rduBm83n#29|188
+xmIS8|1r1q1rk1/3bn1bp/p2p2p1/1npPp1P1/2p1P1B1/2N1B3/PP1NQP1R/2K4R b - -|b5d4 e2d1 d7g4 d1g4 h7h5 g5h6|2771|cmcicqcsabbf|Kings_Indian_Defense_Larsen_Variation|game/MazpqLnt/black#38|218

@@ -1,0 +1,200 @@
+TTBkV|r4r2/p1p2pkp/1p3qp1/3pp3/2b2PQ1/2P1P1N1/P4KPP/2R4R b - -|h7h5 g3h5 g7h7 h5f6|1129|cnabascp|Nimzo-Larsen_Attack_Other_variations|game/UT5G0lpf/black#38|1355
+I9UwH|r1b2rk1/p1qnbppp/2p1p3/2ppN3/2P2PQ1/1P1PP3/PB4PP/RN3RK1 b - -|d7e5 b2e5 c7e5 f4e5|1148|cnaacp|Nimzo-Larsen_Attack_English_Variation|game/Xy8ZYkZS/black#24|3916
+hIZPw|r4b1r/1pp2p1p/2kp4/5p2/8/NP2P3/PKP2PPP/3R3R w - -|c2c4 f8g7 b2b1 a8a3|1182|cmbcaccp|Nimzo-Larsen_Attack_Modern_Variation|game/OiyaBi8r#35|3436
+KWWbK|rnbq1b1r/pppk2pp/5n2/3pQ3/8/1P1BP3/P1PP1PPP/RN2K1NR b KQ -|b8c6 d3f5|1105|bibjcoaa|Nimzo-Larsen_Attack_Modern_Variation|game/ZyzS19M2/black#14|2172
+FZ5Zj|r1bqkb1r/ppp2ppp/2n2n2/3Np3/3pP3/1P3Q2/PBPP1PPP/R3KBNR b KQkq -|c8g4 d5f6 d8f6 f3g4|1103|cnaacp|Nimzo-Larsen_Attack_Classical_Variation|game/7FEc955q/black#12|7408
+MjvuY|2kr4/pp1b1pp1/4p1q1/2p5/1n3P2/1P2PN2/PBPPQ3/2KR4 w - -|a2a3 g6c2|1177|bibjabcoat|Nimzo-Larsen_Attack_Indian_Variation|game/Zg9KGxoM#35|2528
+pqbn0|2r4r/pk1qp3/1pn2b2/1Q6/3PNP1p/NP2P3/P1P3PP/4K2R b K -|h8g8 e4c5 b7c7 c5d7|1124|cnabascp|Nimzo-Larsen_Attack_Classical_Variation|game/ERN3mw7r/black#38|1397
+WZuHL|r1bqk2r/ppp2ppp/2np1n2/1Bb5/3P4/1P6/PBP1NPPP/RN1QK2R b KQkq -|a7a6 b5c6 b7c6 d4c5|1156|cnaacp|Nimzo-Larsen_Attack_Modern_Variation|game/UrKP1yst/black#14|4559
+k7h2x|r2q2k1/2p2rpp/p2b1p2/3Q4/1P1Pp3/P2bP3/1B1N1PPP/R3R1K1 w - -|d2e4 d6h2 g1h2 d8d5|1120|cnamarabcp|Nimzo-Larsen_Attack_Modern_Variation|game/cA09LA2B#37|7957
+kiJz7|r3k2B/2pbqp2/2p5/p2p3p/3P2nP/PP2PN2/2P2b2/RN1QK2R w KQq -|e1d2 e7e3|1165|bibjabco|Nimzo-Larsen_Attack_Indian_Variation|game/ZkPzYEkQ#27|2220
+blGmX|r3r1k1/pp3ppn/2pp3p/4n3/4Pq2/1P4NP/PBP2PP1/1R1Q1RK1 w - -|d1d6 e5f3 g2f3 f4d6|1179|cnamabcp|Nimzo-Larsen_Attack_Modern_Variation|game/aW3T0xb9#37|4852
+Auf4b|r4rk1/pb2bppp/1pn1q3/2p1p3/2P1PP2/6Q1/PBP1N1PP/2KR3R b - -|e5f4 g3g7|1120|arbibjabco|Nimzo-Larsen_Attack_Symmetrical_Variation|game/nuKrznKg/black#32|1100
+s9mCr|r1bqr1k1/pp3pbp/2p3p1/3pn3/8/1P2P2P/PBPNBPP1/R2Q1RK1 w - -|d2f3 e5f3 e2f3 g7b2|1162|cmamaacp|Nimzo-Larsen_Attack_Indian_Variation|game/Tu7iHRAm#25|1782
+OFpJ4|r1b1k2B/ppp2p1p/2nb4/1B1p4/5p2/1PN1PNP1/P1PP2P1/R2Q1K1q w q -|f1f2 f4g3 f2e2 h1g2|1152|cnabcp|Nimzo-Larsen_Attack_Modern_Variation|game/KLn61jdc#23|3473
+2AaUu|r3k2r/ppp2ppp/1bn2n2/7q/1P2p1b1/2P1PNP1/PBQN1PBP/R3K2R w KQkq -|d2e4 g4f3 e4f6 g7f6|1113|cmabcp|Nimzo-Larsen_Attack_Modern_Variation|game/Ak2cgvQ2#25|2640
+Nt5at|r1bq1rk1/pp3pp1/2n2b2/2ppp2Q/8/1P1PP1P1/PBP2PB1/RN2K2R b KQ -|g7g6 h5h7|1111|bibjcoaa|Nimzo-Larsen_Attack_Indian_Variation|game/uG1OVcqa/black#24|1637
+woecO|rn2k2r/ppp1pp1p/8/1Q5P/8/1P3P2/P2qP2R/1R3KN1 b kq -|d2d7 b5b7 c7c6 b7a8|1151|cnabascpaw|Nimzo-Larsen_Attack_Other_variations|game/ZvrHgbzK/black#30|3337
+FATcM|r1bq1rk1/p2p2pp/np1b1n2/2pP4/2P1p3/PPN1P1N1/1B4PP/R2QKB1R w KQ -|g3e4 f6e4 c3e4 d8h4 e1d2 h4e4|1177|cmayaoapcqab|Nimzo-Larsen_Attack_Modern_Variation|game/R43jjIv2#25|2546
+dBbDe|r2qr1k1/pp1n1ppp/2pbpn2/3pN3/5P2/1P1PPR2/PB1P2PP/RN2Q1K1 b - -|d7e5 f4e5 d6e5 b2e5|1134|cmapaacp|Nimzo-Larsen_Attack_Other_variations|game/012hkkns/black#22|1910
+0wdQ9|r2q1rk1/pb3pb1/1pn1pnp1/2p5/3pNPNQ/1P1BP2R/PBPP3P/R5K1 b - -|f6g4 h4h7|1151|bibjabco|Nimzo-Larsen_Attack_Symmetrical_Variation|game/Hez2tw7k/black#36|1966
+hHrwY|r1b1k1nr/2p3pp/p1pb2q1/3p4/8/1P2PNP1/PBPP3P/RN1QK2R w KQkq -|f3h4 d6g3 h2g3 g6g3 e1f1 c8h3 h1h3 g3h3|1126|cnabcr|Nimzo-Larsen_Attack_Modern_Variation|game/yHPAvYBg#23|10148
+7aSkJ|r4rk1/1p3p1p/5p2/1p1pn3/6b1/1PN1PNqP/P1PP2P1/R2Q1RK1 w - -|c3e2 e5f3 f1f3 g4f3 e2g3 f3d1|1184|cmarcqabas|Nimzo-Larsen_Attack_Modern_Variation|game/vB9chBfm#27|1762
+Erx4D|r3kb2/pp1n3p/4pBp1/q3p1P1/3pp3/1P2P2P/P1P1BP2/R2QK2R w KQq -|d1d2 f8b4 d2b4 a5b4|1169|cnabascp|Nimzo-Larsen_Attack_Classical_Variation|game/NubKnvNR#31|14599
+5Pp5v|r1bqr1k1/pp3p2/6B1/3pp1N1/7Q/1P2n3/P1P3PP/2K2R2 b - -|e3f1 h4h7 g8f8 h7f7|1118|arbibkabcp|Nimzo-Larsen_Attack_Indian_Variation|game/jqrb0ijX/black#38|6208
+OBLHN|rn3rk1/ppp1pp1p/6p1/5b2/1q2N3/1P1B4/P3NPPP/RQ2K2R w KQ -|e2c3 f5e4 d3e4 b4c3|1146|cmalaaascp|Nimzo-Larsen_Attack_Indian_Variation|game/zERf4uFK#25|15323
+a7q4I|3r1rk1/ppqnbppp/4p3/2ppN3/5PQ1/1P1PP3/PBP3PP/R4RK1 b - -|d7e5 b2e5 c7e5 f4e5|1170|cnabcp|Nimzo-Larsen_Attack_Classical_Variation|game/RUG6hIJY/black#30|1127
+hrPOg|2kr1b1r/ppp3pp/2n2n2/2q1p3/3pP3/PP1P1NP1/1BPKP1B1/R2Q3R b - -|f6g4 g2h3 h7h5 h3g4 h5g4 h1h8|1148|cmamcqabas|Nimzo-Larsen_Attack_Modern_Variation|game/pkUBe6vP/black#36|3480
+Jq3jn|r3kb1r/pp2ppp1/7q/3N4/1nQ2P2/BP1pPbP1/P2P2B1/R4RK1 w kq -|g2f3 h6h2|1119|bibjabco|Nimzo-Larsen_Attack_Classical_Variation|game/1bYFDSDD#33|1705
+XOII8|r1bq1k2/pppp4/7p/3p4/5Prb/PPPBP3/1B1P3P/R2QK1NR w KQ -|e1e2 g4g2 e2f3 g2f2|1181|cmaacp|Nimzo-Larsen_Attack_Other_variations|game/UV4QAiVY#33|1838
+DTH3G|2rq1rk1/p4ppp/2pbp3/3p1b2/4nP2/1PN1P3/PB1PB1PP/2RQ1RK1 b - -|d8f6 c3e4 f6b2 e4d6|1182|cnabcp|Nimzo-Larsen_Attack_Classical_Variation|game/tQJfONGR/black#28|1102
+qi8my|r4rk1/pbp1qp1p/2pb1p2/5N2/2P1p3/1P2P3/P2NQPPP/R3K2R b KQ -|e7e5 e2g4 g8h8 g4g7|1139|arbibkabcp|Nimzo-Larsen_Attack_Modern_Variation|game/fcjbN3JW/black#28|7507
+yOzXc|1r3rk1/pbppqpp1/1pnb4/7Q/8/1P1BP3/PBP2PPP/2KR3R b - -|g7g6 h5h8|1134|bibjabco|Nimzo-Larsen_Attack_Indian_Variation|game/JPCiTnok/black#30|16856
+Cjh53|1r3rk1/p1q1pp1p/b1n3p1/2p5/2P3N1/2QBP2P/P4PP1/1R3RK1 b - -|b8b1 g4h6|1110|bibjabco|Nimzo-Larsen_Attack_Indian_Variation|game/l0Mo3s24/black#36|1258
+FGw9e|r4rk1/p2q1ppp/b2p4/2p2N2/5PQ1/1P1PP3/P1P3PP/bN3RK1 b - -|g7g6 f5h6 g8g7 g4d7|1149|cnamabcp|Nimzo-Larsen_Attack_Indian_Variation|game/yL3zYBNP/black#30|2761
+o7YOW|rn2k1nB/ppp4p/8/8/4p1P1/1P2PNb1/P1P1K3/RN1Q1B1q w q -|f3d4 h1h2 f1g2 h2g2|1114|csbibkaacp|Nimzo-Larsen_Attack_Classical_Variation|game/0q14TF0l#27|3379
+pTkoV|r2qkb1r/pp3ppp/2n2n2/1Bpp4/3P4/1P2PN2/PB3PPP/Rb1QK2R w KQkq -|a1b1 d8a5 e1f1 a5b5|1151|cmapaacp|Nimzo-Larsen_Attack_Classical_Variation|game/jXbHg9Bg#17|1161
+LHHMy|rnbq1b1r/ppp1nQpp/2k2p2/3pp3/8/BP1BP3/P1PP1PPP/RN2K1NR b KQ -|b8d7 f7e6|1127|csbibjcoaa|Nimzo-Larsen_Attack_Other_variations|game/ReDr0YpR/black#16|1963
+OjPQe|r2qkb1r/pp3ppp/2n3b1/2pp1P2/4p1n1/1P2P2P/PBPPN1B1/RN1QK2R w KQkq -|f5g6 d8h4 e2g3 h4g3 e1f1 g3f2|1125|apcqbiblaa|Nimzo-Larsen_Attack_Indian_Variation|game/zDG2LJUE#19|1693
+DuouC|r2qkb1r/ppp2ppp/2np4/8/5Pb1/1P6/PBPPN3/RN1QKB1R w KQkq -|f1h3 d8h4 e1f1 g4h3 h1h3 h4h3|1128|cncqaa|Nimzo-Larsen_Attack_Modern_Variation|game/yAiyCuCO#19|4197
+SmZXV|2kr1b1r/1pp2p2/p2q4/3pn1pp/3N2n1/1P1PP3/PB1PB1PP/R2Q1RK1 w - -|d4f5 e5f3 f1f3 d6h2 g1f1 h2h1|1145|amarcqbiblabau|Nimzo-Larsen_Attack_Classical_Variation|game/JDi7EWax#29|1301
+pTKB1|2bqkbr1/1pPpnp1p/n3p1p1/1N6/4P3/1P3N2/2P2PPP/B2QKB1R b K -|a6c7 b5d6|1132|bibjcoaacg|Nimzo-Larsen_Attack_Other_variations|game/b5pN7oOr/black#24|1305
+deAFf|r2q1rk1/ppp1b1p1/2bp3p/5p2/3QN2N/1P2P2P/PBP2PP1/2KR3R b - -|e7h4 d4g7|1179|arbibjabco|Nimzo-Larsen_Attack_Dutch_Variation|game/j9if83jn/black#26|2338
+DFNfd|rn3rk1/ppb3pp/2p2pq1/8/1PPR4/P1Q1PN2/1B4PP/2K4R w - -|h2h3 g6g2 h1g1 g2f3|1177|cnapabcp|Nimzo-Larsen_Attack_Modern_Variation|game/LSJ64U3R#37|1637
+G7Rhi|r1bqkbnr/pp4pp/2pp4/1B1Q1pN1/4p3/1P2P3/PBP2PPP/RN2K2R b KQkq -|c6b5 d5f7|1174|bibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/JBXqvhZc/black#18|2828
+rqWtZ|r3kb2/pB1p1pp1/1p2p3/2p5/6n1/1P2P2q/PBPP1P1p/RN1Q1R1K w q -|d1f3 h3f1|1171|aqarbibjabco|Nimzo-Larsen_Attack_Indian_Variation|game/zoP6XgX6#33|1057
+3Ffaf|1n1q1rk1/rb1p2bp/p4N2/1pp2p2/7P/1P1P2Q1/PBP1BP2/R3K1NR b KQ -|f8f6 b2f6 d8f6 g3b8 f6f8 b8a7|1199|cnapcqabas|Nimzo-Larsen_Attack_Other_variations|game/Cd7Rttp5/black#32|3979
+0I6QI|1r3k1r/2p2ppp/p1Qb1qn1/8/2P5/1P2B3/P2P1PPP/RN3RK1 w - -|b1c3 d6h2 g1h2 f6c6|1181|cnamcsctabcp|Nimzo-Larsen_Attack_Modern_Variation|game/yACNQ3i4#31|4331
+FhguV|r4rk1/pbq2p2/1ppbpnp1/3p4/5PN1/1P1PP2Q/PBP1B2P/R4RK1 b - -|f6g4 h3h8|1120|bibjabco|Nimzo-Larsen_Attack_Other_variations|game/mXrCCD5I/black#36|2491
+uj7YO|r3k3/1p2pp2/1ppp4/6p1/2P1n1b1/1P3N2/P2PPb2/R2Q1K2 w q -|d2d3 g4h3|1135|csbibjabco|Nimzo-Larsen_Attack_Other_variations|game/OFOSpgHv#35|7375
+KJ0Mh|rn1qk2r/3nbpp1/1pp4p/p2Qp3/4P1P1/1P3P2/PBP4P/2KR1BNR w kq -|d5d2 e7g5 f3f4 g5f4 d2f4 e5f4|1137|cncqaaas|Nimzo-Larsen_Attack_Other_variations|game/hLz7rzFy#25|5693
+Mclfq|r3r1k1/1ppb1ppp/p1n5/3p2qN/3P4/1PB2P2/P1P3BP/R2Q1RK1 w - -|h5g3 g5e3 f1f2 e3c3|1167|cmapabcp|Nimzo-Larsen_Attack_Modern_Variation|game/VGCzq4bq#31|1079
+p1EWO|r2qkb1r/ppp1nbpp/2n2p2/8/2p5/1PN1Q1PP/PB2PPB1/R3K1NR b KQkq -|d8d4 g2c6 b7c6 e3d4|1101|cnaaascp|Nimzo-Larsen_Attack_Classical_Variation|game/osskN56o/black#22|1412
+drw7g|r3k2r/pppq2pp/2nb1p2/1B1Q3P/8/1P2P2P/PBPP1P2/R3K2R w KQkq -|e1g1 d6h2 g1h2 d7d5|1162|cnamabcp|Nimzo-Larsen_Attack_Modern_Variation|game/Z7G3UUox#25|1296
+6QWwJ|r2q1rk1/1b1nb1pp/p3B3/1pp1p3/3pPP2/1P1P3R/P1PN2PP/R2Q2K1 b - -|g8h8 h3h7 h8h7 d1h5|1178|axarbibkabaucp|Nimzo-Larsen_Attack_Classical_Variation|game/FUoMmQDg/black#32|5989
+bugtH|2rqkb1r/pp3ppp/2n1pn2/1Bpp4/5P2/1P2PQ1P/PBPP2P1/RN2K2R w KQk -|d2d3 d8a5 b1d2 a5b5|1150|cnapcsabcp|Nimzo-Larsen_Attack_Classical_Variation|game/E7mjTTki#17|7037
+3LN3y|r2qk2r/pp2bppp/2n1pn2/1Bpp4/8/1P1PPb1P/PBPN1PP1/R2QK2R w KQkq -|d2f3 d8a5 d1d2 a5b5|1141|cmapcsaacp|Nimzo-Larsen_Attack_Classical_Variation|game/xsBxD0Kl#17|2733
+xYrUv|r1bq1rk1/ppp2pbp/2np2p1/4n3/8/1P2PN2/PBPNBPPP/R2Q1RK1 w - -|c2c4 e5f3 e2f3 g7b2|1139|cnamcsaacp|Nimzo-Larsen_Attack_Indian_Variation|game/72VgS61V#19|2178
+MMlXJ|rbb1k2r/1pq2ppp/p3pn2/3pn3/8/1PNBPN2/PB1P1PPP/2RQ1RK1 w kq -|c3a4 e5f3 g2f3 c7h2|1132|amarbibkaacp|Nimzo-Larsen_Attack_Classical_Variation|game/QJlAI9Jf#23|2122
+p0Pq3|r2qr1k1/1b3ppp/p4n2/2P5/2pp4/P3p1PP/1BPP1PB1/R2Q1K1R w - -|g2b7 e3e2 d1e2 e8e2|1139|ajcnapabcp|Nimzo-Larsen_Attack_Modern_Variation|game/mxcMOaAw#37|2737
+1NUWV|5rk1/1ppbqppp/2n1pB2/2Rp4/8/1P1P1NP1/r1Q1PPBP/5RK1 b - -|a2c2 f6e7 c2c5 e7c5|1175|cmabcp|Nimzo-Larsen_Attack_Other_variations|game/Dkz8XIh1/black#30|6276
+rLfmc|2kr3r/pppq2pb/4pbp1/3P4/3Pn3/1P2PN2/PB3P2/R2QKB1R b KQ -|e6d5 f1h3 d7h3 h1h3|1175|cmcsabascp|Nimzo-Larsen_Attack_Classical_Variation|game/CqpvCa7h/black#34|2473
+oibG1|r2qk2r/ppp2ppp/2b1p3/3pP3/4n3/1P2P3/PBP2PPP/RN1QK2R w KQkq -|f2f3 d8h4 g2g3 e4g3 h2g3 h4h1|1131|cncqab|Nimzo-Larsen_Attack_Other_variations|game/udk5l6TA#19|1842
+eL0nQ|2kr3r/1pp3pp/p7/2bp1p2/5P2/NP1q1NQ1/PB4PP/R5KR w - -|f3d4 c5d4 b2d4 d3d4 g3f2 d4a1|1175|cnapcqcsab|Nimzo-Larsen_Attack_Modern_Variation|game/t3Zyv7X9#37|2160
+LlCGA|rnb1qrk1/pp4pp/1bp5/3p4/1P6/P3PN2/1BPNBnPP/R2QK2R w KQ -|e1f2 e8e3 f2e1 e3f2|1100|bibkabcp|Nimzo-Larsen_Attack_Modern_Variation|game/H0CIwgy3#25|1949
+m6KRB|r2qkb1r/ppp1pppp/5n2/3p1b2/1n1P4/1P4P1/PBPNPP1P/R2QKBNR w KQkq -|c2c3 b4c2 d1c2 f5c2|1181|cnapaacp|Nimzo-Larsen_Attack_Indian_Variation|game/9EFpWBdT#11|1826
+AlZWA|r5k1/p1pnrppp/b2q4/2p5/2PP4/B2Q4/P2N1PPP/R4RK1 b - -|d6d4 d3d4 c5d4 a3e7|1168|cmabcp|Nimzo-Larsen_Attack_Modern_Variation|game/Ur0atrp7/black#34|3120
+deMDI|r3k3/1p1b3r/p1pbpq1p/3pNp2/2P1n3/1P1QP3/PB1PNPPP/R4RK1 w q -|a1b1 d6e5 b2e5 f6e5|1113|cmabcp|Nimzo-Larsen_Attack_Other_variations|game/et7srmEB#31|4603
+KCtGk|r3kbnr/ppp2ppp/8/3pN3/8/1P2P3/P1qPQPPP/RN2K2R b KQkq -|c2b2 e2b5 c7c6 b5b7|1193|cmabcp|Nimzo-Larsen_Attack_Classical_Variation|game/EPTITPSf/black#20|4515
+h37My|r4rk1/2p1q1pp/p1p2p2/6n1/3Q4/1P2P2b/PBP1NPP1/R4RK1 w - -|g2h3 g5f3 g1g2 f3d4|1133|cmapabcp|Nimzo-Larsen_Attack_Modern_Variation|game/jcB3YHSa#31|1925
+sgsBL|r5k1/pp2b1p1/2n2pQn/2pNp2P/8/1P2P2q/PBPP1P2/2KR4 b - -|e7f8 d5f6 g8h8 g6h7|1137|arbibkabascp|Nimzo-Larsen_Attack_Classical_Variation|game/qkxouJGQ/black#36|8171
+PSsua|r2q3k/1ppbnBbp/p5p1/3P1p2/1nP5/1P6/PB2QPPP/RN3RK1 b - -|g7b2 e2b2|1190|csbibjabco|Nimzo-Larsen_Attack_Classical_Variation|game/8ya3ifx6/black#36|2015
+E78Io|r2q1r2/1pp2p1k/1pn1bn2/4p1Q1/8/1PPP1p1P/PB3P2/R3KBR1 b Q -|f8g8 g5h4 f6h5 h4h5|1196|bibkabcp|Nimzo-Larsen_Attack_Modern_Variation|game/exXy1zIw/black#38|2701
+a2MiE|r2q2k1/p1p4p/2pp1r2/3P3p/6p1/1P2P3/P1QP2P1/RN3RK1 w - -|d5c6 f6f1 g1f1 d8f6 f1e2 f6a1|1116|axcnapcqab|Nimzo-Larsen_Attack_Modern_Variation|game/TEWdFPO3#33|2888
+41YNH|r4rk1/2p2ppp/ppn1p3/3q1P2/3pN3/1P2PQ2/P1PP2PP/3R1RK1 b - -|e6f5 e4f6 g7f6 f3d5|1155|cmamabcp|Nimzo-Larsen_Attack_Classical_Variation|game/Q4Thw8BH/black#34|1749
+p5lqV|r1bqk2r/1p1pbppp/p1n2n2/8/2PQ4/NP3N2/PB2BPPP/R3K2R w KQkq -|d4c3 e7b4 e1g1 b4c3|1173|cnabascp|Nimzo-Larsen_Attack_Modern_Variation|game/v05LsirS#23|2379
+r9PcN|r1bqk2r/1pp2ppp/p7/4b3/3n4/1P6/PBPPN1PP/RN1Q1RK1 w kq -|e2d4 e5d4 b2d4 d8d4 f1f2 d4a1|1120|cnapcqaa|Nimzo-Larsen_Attack_Modern_Variation|game/zrQl5BS4#21|4474
+x0R0p|r4rk1/1ppqbbpp/p7/3pQp2/Pn6/2N1P3/1BPPNPPP/R4RK1 b - -|b4c2 c3d5 e7f6 d5f6|1170|cnarabcp|Nimzo-Larsen_Attack_Other_variations|game/OX4dlGHH/black#30|9543
+7G6pi|r4rk1/ppp1bppp/2b3q1/3p3n/5P2/1P2P1NP/PBPP2P1/RN2QRK1 w - -|f4f5 g6g3 e1g3 h5g3|1141|cmabcp|Nimzo-Larsen_Attack_Modern_Variation|game/IZ4xpbGJ#27|3201
+T9IFw|r1b2r2/p1q1ppkp/2p3p1/3p4/2P1n3/1P2PN2/P3BPPP/R2Q1RK1 b - -|e4c3 d1d4 e7e5 d4c3|1175|cmapabcp|Nimzo-Larsen_Attack_Classical_Variation|game/XuVVANsk/black#26|1432
+raXa1|r3k2r/ppp1np1p/1b2bp2/1P6/3q4/P2P3P/2P2PP1/RN1QKBNR w KQkq -|c2c3 d4f2|1142|akbibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/HrUtmbTS#23|16238
+krm7H|r3k2r/2p2ppp/p4nb1/3p4/1N4P1/1P2PPqP/PBPP4/RN1QK2R w KQkq -|e1e2 g3g2 e2e1 g2h1|1119|cmbdabcp|Nimzo-Larsen_Attack_Modern_Variation|game/Rmh3Wzg0#29|1865
+LSGYg|r2k3r/pppbb1qp/2np4/1B1N1p2/5P2/1P3Q2/P1PPN1PP/2KR3R w - -|d5e7 g7a1|1108|bibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/rdrmqnMw#33|2603
+oeYCj|r2q1rkn/1p1b3p/p1nbp1N1/2pp1p1Q/5P2/1P1BP1R1/PBPPN1PP/R5K1 b - -|h8g6 g3g6 h7g6 h5g6|1179|arbibkabcp|Nimzo-Larsen_Attack_Classical_Variation|game/EncqQusl/black#30|3466
+HdzZE|8/ppk3pp/2pr1p1n/4p3/1b6/1P2PN1B/P1P2PPP/2K4R w - -|h1d1 b4a3 c1b1 d6d1|1151|bcacbibkcaatcp|Nimzo-Larsen_Attack_Other_variations|game/58kDkDrz#35|14352
+WdXKb|r2q3r/2p1kpp1/p1Qbb2p/8/8/PP4PP/1BP2P2/2KR2NR w - -|b2g7 d6a3 g7b2 a3b2 c1b2 d8d1|1142|cmcqabat|Nimzo-Larsen_Attack_Modern_Variation|game/cn98numE#33|3269
+83x09|r3r1k1/ppb2ppp/3q1n2/2p5/4p3/1PBnP3/P2PNPPP/RQ2NRK1 w - -|e1d3 d6h2|1150|arbibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/fTwNKUx2#35|3645
+yO6Xw|r1bq1rk1/5pp1/p1p1pn1p/1p1n4/3PN3/1PRQP3/PB3PPP/1B3RK1 b - -|d5c3 e4f6 g7f6 d3h7|1198|ayarbibkabcp|Nimzo-Larsen_Attack_Classical_Variation|game/yvU8ldgd/black#32|7854
+LMPBN|r2qr1k1/6bp/b1n2np1/p1p3N1/1p2N1P1/PP2P2P/1BP2QB1/R3K2R b KQ -|f6e4 f2f7 g8h8 f7g7|1134|arbibkabcp|Nimzo-Larsen_Attack_Indian_Variation|game/7XFbMU9e/black#36|2343
+uY79b|r1b2rk1/1p4pp/p4p2/2P1bn2/8/1PN5/PB1qBQPP/R4R1K b - -|d2b2 e2c4 g8h8 f2b2|1141|cnamabcp|Nimzo-Larsen_Attack_English_Variation|game/f82px2e4/black#36|4838
+nd3Ar|2kr2r1/pp3pp1/3q1n1p/2p1nP2/8/PP2PQ1P/1BP2P2/R3KBR1 w Q -|f3e2 e5f3 e2f3 d6d2|1153|bibkabaucp|Nimzo-Larsen_Attack_Classical_Variation|game/LBpQtg1a#35|1364
+Qk27k|rnbq1rk1/pp4pp/2p1pb2/3pN3/2PPp3/1P2P3/PB2BPPP/R2QK2R w KQ -|b2a3 d8a5 d1d2 a5a3|1198|cmapaacp|Nimzo-Larsen_Attack_Classical_Variation|game/lcI8va09#21|5155
+4l5jS|r3kbnr/pbp3pp/8/2pq1N2/N7/1P4P1/PBPPPK1P/R2Q2R1 w kq -|f5g7 f8g7 b2g7 d5f7 f2e1 f7g7|1193|cmapcqab|Nimzo-Larsen_Attack_Modern_Variation|game/IycArUyj#25|3767
+CoFXY|1r1qk2Q/2p2p2/2nb4/p2pp3/1p6/PPP1P3/1B1P1Pr1/1R2K1NR b K -|e8d7 h8h3 d7e7 h3g2|1119|cnapabcp|Nimzo-Larsen_Attack_Modern_Variation|game/Bx7GNm7S/black#30|1418
+kuAhV|2bqr1k1/5ppp/2p5/3pb3/6n1/PP2PN2/1B3PP1/2RQ1R1K w - -|f3e5 d8h4 h1g1 h4h2|1141|arbibkabcp|Nimzo-Larsen_Attack_English_Variation|game/9S4Q0JjB#37|2222
+V783E|rnbq1rk1/pp2b2p/2pp4/3n1ppN/3Qp3/1P2P3/PBP1BPPP/RN3RK1 b - -|f8f7 d4h8|1166|csbibjcoaa|Nimzo-Larsen_Attack_Modern_Variation|game/4HPRtYaB/black#22|1589
+TMh8Z|r4rk1/pp1n2pp/3qbp2/2pp4/6Pb/1PBP3P/PKPNQ1B1/4RR2 b - -|d5d4 e2e6 d6e6 e1e6 d4c3 b2c3|1160|cmarcqab|Nimzo-Larsen_Attack_Other_variations|game/OiGO8m5l/black#38|1336
+v3jbL|r4rk1/pp3ppp/2n5/1B1p2N1/4p1nP/1P2b1q1/PBPNQ1P1/R2K3R w - -|d2f1 g4f2 e2f2 g3f2|1161|cnapabcp|Nimzo-Larsen_Attack_Classical_Variation|game/5GvSXMbg#31|7786
+5c4TD|2kr3r/pbpqn2p/1pn2R2/8/2B5/1P2P3/PBPP2PP/R2Q2K1 b - -|h8f8 c4e6 d7e6 f6e6|1137|cmabascp|Nimzo-Larsen_Attack_Classical_Variation|game/xL4hMWWm/black#32|2819
+zvlRR|3q1r2/3nppkp/r2p2p1/2p5/1n6/1P2PN2/P2N1PPP/R2Q1RK1 b - -|a6a2 a1a2 b4a2 d1a1|1127|cmayabcp|Nimzo-Larsen_Attack_Indian_Variation|game/F9RZkBZw/black#30|1395
+D1O91|r3k2r/ppp2ppp/2nq1n2/1B1p3b/8/1P2PN1P/P1PP1PP1/RN1QK2R w KQkq -|d2d3 d6b4 b1d2 b4b5|1178|cmapabcp|Nimzo-Larsen_Attack_Modern_Variation|game/Gw5HcuLh#17|6221
+7Q6Gt|r1bqk2r/pppp1pp1/2nb1n1p/1B4N1/4p3/1P2P3/PBPP1PPP/RN1QK2R w KQkq -|b2f6 d8f6 g5e4 f6a1 e4d6 c7d6|1170|cnapcqaaaw|Nimzo-Larsen_Attack_Modern_Variation|game/YiXtRPG3#13|1371
+GNp9g|r3r1k1/ppb2ppp/5n2/2p5/8/1P2PQPq/1BPP2NP/R4RK1 b - -|f6g4 f3f7 g8h8 f7g7|1179|apbibkabcp|Nimzo-Larsen_Attack_English_Variation|game/BKzUmnTl/black#34|4819
+1svcm|5r2/2qkn2Q/p1pb1Bp1/2pp4/8/1P2P2P/P1PP2P1/RN3RK1 w - -|f6e7 d6h2 g1h1 f8f1|1175|bcarbibkabcp|Nimzo-Larsen_Attack_English_Variation|game/Hqo3u2nO#33|7518
+85oEX|r3kbnr/pb3ppp/1p1qp3/2ppN3/5P2/1P2P3/PBPP2PP/RN1Q1RK1 b kq -|f7f6 d1h5 g7g6 e5g6 h7g6 h5h8|1192|cmcqaaaw|Nimzo-Larsen_Attack_English_Variation|game/p6vXilrV/black#20|3294
+O4zmJ|r1bq1k1r/ppp3pp/2nb1p2/3p3Q/3PpP2/1P2P3/PBP3PP/RN2KB1R w KQ -|h5d5 d6b4 c2c3 d8d5|1171|cnamabcp|Nimzo-Larsen_Attack_Classical_Variation|game/eOctsXFS#19|3065
+e5d3H|2kr1bnr/pppb1ppp/2n1q3/3Np2Q/2B5/PP2P3/1BPP2PP/R3K1NR b KQ -|d7e8 d5b6 a7b6 c4e6|1127|cmamaaatcp|Nimzo-Larsen_Attack_Modern_Variation|game/A9H94ueB/black#20|6971
+GnrAr|rnbqk2r/pp4pp/2p5/3p1p2/1P1Pn3/P2BP3/1B1N1PPP/R2QK2R w KQkq -|f2f3 d8h4 g2g3 e4g3 h2g3 h4h1|1170|cmcqab|Nimzo-Larsen_Attack_Dutch_Variation|game/1UIF4pfb#25|14348
+jKHaL|r3k2r/3p1p1p/b4p2/1q2bN2/4p3/PP2PP2/3P2PP/R2QK2R b KQkq -|e5a1 f5d6 e8e7 d6b5|1112|cnapcsabcp|Nimzo-Larsen_Attack_Modern_Variation|game/tS29dCqS/black#36|3456
+cQios|rn1k2q1/ppp2p2/3p1N1Q/8/8/1P2P3/P1PP1P2/2Kb2N1 b - -|g8g6 h6f8|1176|bibjabco|Nimzo-Larsen_Attack_Spike_Variation|game/CtsS9Tc7/black#36|4864
+WwyWv|2Rr2k1/pp1bnp1p/1q2pp2/1B6/7P/4PN2/P2P1PP1/1QR3K1 b - -|d8c8 b5d7 b6b1 c1b1|1119|cmaqcsctabcpcu|Nimzo-Larsen_Attack_Classical_Variation|game/jujB7gdm/black#36|15563
+fQfwM|r4rk1/ppp2pbp/6p1/3pn3/2P3n1/1P2PNPq/PB3PNP/R2Q1RK1 w - -|g2f4 e5f3 d1f3 h3h2|1124|arbibkabcp|Nimzo-Larsen_Attack_Other_variations|game/1gzys8CI#29|1021
+bHMmx|3r1rk1/ppp1qp2/2nb4/3Q2p1/4n1Pp/PP2PN1P/1BP2PB1/R4RK1 w - -|f3d4 d6h2 g1h2 d8d5|1167|cmamabcp|Nimzo-Larsen_Attack_Classical_Variation|game/Igb2XcXT#35|3195
+3qmna|r1bq1rk1/pp1nb1pp/4pp2/3pP2Q/8/1P1B4/PBPN1PPP/R4RK1 b - -|g7g6 d3g6 h7g6 h5g6|1182|cnarcsctabcp|Nimzo-Larsen_Attack_Other_variations|game/Wzb5ZVUl/black#24|1265
+9bTGl|r3r1k1/ppp2pbp/1q2bnp1/3PN3/2B1p3/1P6/PBP2PPP/1R1QR1K1 b - -|e6d5 c4d5 f6d5 d1d5|1152|cnabcp|Nimzo-Larsen_Attack_Indian_Variation|game/aOZSBKro/black#34|1314
+QTLiJ|r4rk1/1b2bppp/pp2p3/3qn3/P2N4/1P2P3/1B1QBPPP/2R2RK1 w - -|d4f3 e5f3 e2f3 d5d2|1127|cmarabcp|Nimzo-Larsen_Attack_Indian_Variation|game/yfskd5GJ#31|2451
+8eS4x|2kr1bQ1/B1p2p1p/1p6/8/8/1PN1P3/P1PP1PbP/R3K1Nq w Q -|e1c1 f8a3 c1b1 d8g8|1113|cnamabcp|Nimzo-Larsen_Attack_Modern_Variation|game/fzyON1sy#29|1479
+g7oCS|4kb1r/p1p2ppp/8/1p2q3/1P4n1/P2Pp1Pb/1BP2P1P/R2QR1KB w k -|b2e5 e3f2|1185|ajarbibjabco|Nimzo-Larsen_Attack_Other_variations|game/ckDfOiqR#35|3973
+LD628|r2qk1nr/ppp3pp/2nb4/3pp2b/8/1P2PN1P/PBP1BPP1/RN1QK2R w KQkq -|d1d5 d6b4 f3d2 d8d5|1132|cnamaacp|Nimzo-Larsen_Attack_Other_variations|game/7xJlYNou#17|6120
+myxhq|rnbq1r2/pp4bQ/2p1pkB1/3n4/3PP3/1P3N2/PB3PP1/RN2K3 b Q -|f8h8 e4e5 f6e7 h7g7|1148|bcbibkabcp|Nimzo-Larsen_Attack_Classical_Variation|game/Xf3OtAsM/black#36|1410
+68gel|rn1qk2r/ppp2ppp/3Pbb2/8/8/1P4P1/PBP2K1P/RN2QBNR w kq -|b2f6 d8f6 g1f3 f6a1|1129|cmapaacp|Nimzo-Larsen_Attack_Other_variations|game/cJpz9RUy#19|4194
+eFdcJ|r1bq1rk1/ppp2pp1/1b1p1n1p/8/1nPP4/2NB1N1P/PB3PP1/R2Q1RK1 b - -|b6d4 f3d4 b4d3 d1d3|1197|cmaqcsaacp|Nimzo-Larsen_Attack_Modern_Variation|game/WmkVjrta/black#26|2661
+VmGLK|r4rk1/p1q1n1b1/1p4pp/2p2pN1/2P5/1PN1P1P1/P4PK1/2RQ1R2 w - -|g5e6 c7c6 c3d5 c6e6 d5e7 e6e7|1144|cnapcqab|Nimzo-Larsen_Attack_Symmetrical_Variation|game/OdkS9JJO#37|2589
+Fo9We|r1b1n1k1/pp2p3/2nq4/2pp4/8/1PP1P3/P1P2QPP/R4RK1 b - -|d6h6 f2f7 g8h8 f7e8|1198|cnapcsctabcpcu|Nimzo-Larsen_Attack_Classical_Variation|game/sMWwA3PC/black#36|24383
+mhaRt|r2qk3/ppp2p2/3b1p2/3n4/3P2b1/1P2P1P1/PB2NP2/R2QK2B w Qq -|h1d5 d6b4 b2c3 b4c3 e2c3 g4d1|1167|cmcqab|Nimzo-Larsen_Attack_Modern_Variation|game/09lsYMKG#29|1458
+kJnbT|r2qk2r/pQp2pp1/1b6/4pbpP/1n2N3/1PP5/PB2K3/R4BNR w kq -|a1d1 f5g4 g1f3 g4f3 e2f3 d8d1|1150|cmaxaocqab|Nimzo-Larsen_Attack_Classical_Variation|game/I7NIogTY#37|9811
+QokMt|3kr1nr/ppp2R1p/2n1q3/6pQ/2NpP3/1P1P4/PB4PP/R5K1 w - -|f7h7 g8f6 h7h8 f6h5|1129|cmapabcp|Nimzo-Larsen_Attack_Other_variations|game/Ph7V2TsC#35|10494
+ofTBm|1rb2rk1/p2nqppp/1p1bpn2/3P4/7N/1P4P1/PB3PBP/R2QR1K1 b - -|e6e5 h4f5 e7d8 f5d6|1140|cmaacp|Nimzo-Larsen_Attack_Indian_Variation|game/WJYgLazy/black#30|1823
+tcngv|r1bq1rk1/4n1pp/p1p2p2/2N1p3/2Pp3N/1P2P3/P2P1PPP/R2Q1RK1 w - -|e3d4 d8d4 h4f3 d4c5|1131|cmapabcp|Nimzo-Larsen_Attack_English_Variation|game/vEeqSwNM#33|10892
+mGATq|r3kq1r/p4p2/1pp2p2/n2p1b2/6p1/1P2P3/PBP1BP1P/R2QK2R w KQkq -|e2g4 f8b4 c2c3 b4g4 d1g4 f5g4|1154|cncqcsab|Nimzo-Larsen_Attack_Modern_Variation|game/rocS0Kc4#33|3974
+cwMOg|r1bqk2r/ppp2ppp/8/4p3/3nP3/PPpP2P1/2P1NP1P/RN1QK2R w KQkq -|b1c3 d4f3 e1f1 c8h3|1183|bibkabcp|Nimzo-Larsen_Attack_Indian_Variation|game/qUGQ5Eof#25|1460
+xpchh|r4rk1/p1pq2bp/2ppP1p1/8/5n2/1P6/PBP1QPPP/RN2R1K1 w - -|e6d7 f4e2 e1e2 g7b2 c2c3 b2a1|1158|cncqabaw|Nimzo-Larsen_Attack_Modern_Variation|game/G2NqLCkH#33|5522
+gY4V7|r1b2r1k/ppp2p2/2np2P1/7n/2N1P2q/1P1P4/P1P1Q1BP/R4RK1 b - -|h5f4 f1f4 h4f4 e2h5 h8g7 h5h7|1160|cnaoarcqabau|Nimzo-Larsen_Attack_Indian_Variation|game/vBSTrL1F/black#34|10903
+Asd8k|r2qkr2/pp3ppp/2nPbn2/1B6/8/1P3N2/P5PP/RN1QR1K1 w q -|f3e5 d8b6 g1h1 b6b5|1134|cmapaacp|Nimzo-Larsen_Attack_Classical_Variation|game/ukb6pCDO#35|3651
+4RzGk|4k2r/1N1n1p1p/4p1b1/1ppp2Q1/8/1PN1P2P/r2P1P2/b3K2R b Kk -|a1c3 g5d8|1137|bibjabco|Nimzo-Larsen_Attack_Classical_Variation|game/ZGrtRABo/black#34|1345
+hJAUw|rq1k1b1r/1ppBn1pp/p4p2/2N1n2Q/8/1P2P2P/PB1P1PP1/R3K2R b KQ -|e5d7 c5e6 d8c8 h5e8|1118|bibkabcp|Nimzo-Larsen_Attack_Classical_Variation|game/7PLIOT5C/black#28|3394
+DoOt5|rnb1kb2/pppp2pr/4p3/4P1q1/5n2/1P3Q2/PBPP1P2/RN2K1NR w KQq -|h1h7 g5g1|1112|aqbibjcoaa|Nimzo-Larsen_Attack_Dutch_Variation|game/NidGKMWc#21|2966
+9NyK8|r3kb1r/ppp2ppp/2n5/3p4/2PNn1P1/1P2P3/PB1PKq1P/RN1Q1B1R w kq -|e2d3 c6b4|1166|bibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/ZlNxLJxH#21|1157
+wjaPa|r2qk2r/1pp2p2/p1n1pn2/2Pp3p/3P2p1/1PBBP3/P4PPP/R2QR1K1 b kq -|f6e4 d3e4 d5e4 d4d5 e6d5 c3h8|1149|cnamcqab|Nimzo-Larsen_Attack_Classical_Variation|game/SAPO4fxO/black#28|1166
+RZNky|r1bq1rk1/pppp1ppp/2nb1n2/8/3N4/1P2P3/PBP1BPPP/RN1QK2R b KQ -|d6e5 d4c6 e5b2 c6d8|1167|cmcsctaacpcu|Nimzo-Larsen_Attack_Modern_Variation|game/hozT4xxQ/black#14|2223
+QRR2j|r4rk1/5ppp/p1qb1n2/4p3/p2pPP2/1P1P4/4Q1PP/R1BN1RK1 w - -|a1a4 c6c1 f4e5 d6e5|1117|cmaqabcp|Nimzo-Larsen_Attack_Classical_Variation|game/Taw2RS5D#37|5621
+th7cz|r1r3k1/1p2q1pp/2np1p2/p3p3/1P6/1b1PPN2/1BR1BPPP/3Q1RK1 w - -|c2c6 b3d1 c6c8 a8c8|1143|cmcsabcp|Nimzo-Larsen_Attack_Modern_Variation|game/G3XzzDef#33|1759
+mrF07|r2q1rk1/ppbn1ppp/1np1N3/8/4P1Q1/1P1P2PP/PBP2PB1/R3K2R b KQ -|f7e6 g4g7|1144|arbibjabco|Nimzo-Larsen_Attack_Indian_Variation|game/MKJjqdoO/black#32|8018
+LAq2O|2kr3r/ppp2ppp/2bb3q/8/3N4/1PN1P1P1/P1PP3P/R2Q1RK1 b - -|d6g3 d1g4 c6d7 g4g3|1145|cnapabcp|Nimzo-Larsen_Attack_Modern_Variation|game/xrVMvm6t/black#28|5655
+wtIUr|2kr2r1/pppbqp2/4p3/3pB1np/P1P4P/1P1PP3/6P1/RN1Q1RK1 w - -|h4g5 e7g5 d1f3 g5e5|1142|cmabcp|Nimzo-Larsen_Attack_Classical_Variation|game/ikSZKSWf#33|3061
+JJqWS|r2qk3/2p2pp1/p1p1bn2/4p3/P3B3/B1Q1bP1r/2P1N2P/R4R1K b q -|f6e4 c3c6 e6d7 c6e4|1104|cmapcsabcp|Nimzo-Larsen_Attack_Classical_Variation|game/kJ6wiLY4/black#36|7414
+w3exj|r4r1k/ppp1bp1p/2bp1n2/3N3q/3QP3/1P6/PBPN1P1P/2K3R1 b - -|c6d5 d4f6 e7f6 b2f6|1102|arbibkabcbaucp|Nimzo-Larsen_Attack_Modern_Variation|game/ebygw6iz/black#34|3353
+DaetV|r2qr1k1/p1p3pp/1p1b4/3p2N1/3PB1b1/1P1Q2P1/P1P4P/RN3RK1 b - -|d5e4 d3c4 g4e6 g5e6|1135|cnabcp|Nimzo-Larsen_Attack_Dutch_Variation|game/o59a4cLx/black#34|1342
+O3A3Q|3rnrk1/p4qpp/4p3/1pp5/4pQ2/1P1P3R/PBP3PP/R5K1 w - -|f4e4 f7f2 g1h1 f2f1 a1f1 f8f1|1142|bqcqbiblabau|Nimzo-Larsen_Attack_Classical_Variation|game/rig97Xu4#37|8832
+noK4A|5k1r/p1qn1ppp/3bp3/3p4/QN6/1P2P3/PBP2PPP/R3K2R w KQ -|a4c6 d6b4 c2c3 c7c6|1125|cnaqabcp|Nimzo-Larsen_Attack_Classical_Variation|game/gQGJEh7Z#33|2856
+lmGFp|2kr2nr/1ppq2bp/p1Np2p1/1N3p2/2P5/1P2P3/PB3PPP/R2Q1RK1 b - -|g7b2 b5a7|1157|bibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/gkr3zGpw/black#28|4197
+VBVrm|r2qk2r/pp3pp1/2nbpnp1/2pp4/4P3/1P1P1PP1/PBPN2BP/R2QK2R b KQkq -|d6g3 h2g3 h8h1 g2h1|1120|cmaqabcp|Nimzo-Larsen_Attack_Classical_Variation|game/XdzG5fKC/black#22|1079
+x7JRw|r3r1k1/ppp1qppp/2n5/8/8/PP2NBP1/1BP4P/R1Q3K1 w - -|e3f5 e7c5 g1g2 c5f5|1192|cnapabcp|Nimzo-Larsen_Attack_Modern_Variation|game/ZWN2h8yf#35|1295
+99GYH|r2qr3/1pp3kp/5p2/p6B/5B2/Pb1P4/3Q3P/RNK5 b - -|b3f7 f4h6 g7h8 h5f7|1116|cnbccsctabcp|Nimzo-Larsen_Attack_Modern_Variation|game/TnIF6bEF/black#38|20575
+ioF4J|1r3rk1/2p2ppp/3b1q2/p2p4/N7/PP1QP3/2PP1PPP/2KR3R w - -|d3d5 f6a1|1137|bibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/rfs0IvGy#33|1847
+S4ues|r1bqkb1r/1pp2ppp/p1n2n2/4p3/3pN3/PP2PQ2/1BPP1PPP/R3KBNR b KQkq -|c8g4 e4f6 d8f6 f3g4|1196|cmaacp|Nimzo-Larsen_Attack_Modern_Variation|game/lKsiiU8W/black#14|5676
+PQq72|rn3rk1/pp3ppp/3p2b1/q2P4/8/1PbBP2P/PBQ2PP1/R3K2R w KQ -|c2c3 a5c3 b2c3 g6d3|1130|cmabcp|Nimzo-Larsen_Attack_Modern_Variation|game/9IUiY9xN#31|1076
+KEQxT|r2q1rk1/ppp2pbp/2npb1p1/5n2/2PP4/1P3PP1/PB1QN1BP/RN3RK1 b - -|f8e8 d4d5 g7b2 d2b2|1192|cmapcsctaacp|Nimzo-Larsen_Attack_Other_variations|game/3J0QmbXG/black#24|4107
+IkBDP|1k1r2nr/pp3ppb/2n1pq2/1PQp3p/3P4/P4P1P/1B2P1P1/2R1KB1R b K -|c6a5 c5c7 b8a8 c7c8 d8c8 c1c8|1149|bqapcqbiblabau|Nimzo-Larsen_Attack_Classical_Variation|game/fJigr9wA/black#36|2243
+LVTcp|2kr3r/1pp2ppp/p2b1nq1/3Pn3/3Qp3/1PN1P2P/PB1N1PP1/2R2RK1 w - -|d2e4 e5f3 g1h1 f3d4|1172|cnabascp|Nimzo-Larsen_Attack_Modern_Variation|game/c3cpbS5Z#37|6571
+LzbQG|r4r2/ppp2pkp/5qp1/3pn2b/4p3/1PN1P1P1/PQPP1PBP/R4RK1 w - -|c3d5 e5f3 g2f3 f6b2|1193|cmamabcp|Nimzo-Larsen_Attack_Modern_Variation|game/AWS1KljY#31|9427
+dXKpO|r1b1r1k1/pp2q1bp/2p2np1/3p4/3N4/1P2PR1P/PBP1B1P1/R4QK1 b - -|c8e6 d4e6 e7e6 b2f6 g7f6 f3f6|1112|cnamcqab|Nimzo-Larsen_Attack_Other_variations|game/VYk2vTjB/black#38|7167
+szJxb|2rr1k2/ppqnbp1R/2p1p3/3n3b/2N4P/PP1PPN2/1BQ1BP2/R3K3 b Q -|h5f3 h7h8|1170|bibjabcoca|Nimzo-Larsen_Attack_Classical_Variation|game/bC36spM2/black#36|1166
+QJBM7|r4rk1/4q1pp/1p1p1n2/1Qp1p3/1P2P3/2P4P/PB3PP1/R4RK1 b - -|f6e4 b5c4 e7f7 c4e4|1177|cnapabcp|Nimzo-Larsen_Attack_Modern_Variation|game/nukoP8At/black#38|5896
+NNeT3|rn1q1rk1/p1ppbp2/1p2pnP1/6p1/2P1Q3/1P2P3/PB1P1PP1/RN2KB1R b KQ -|f6e4 h1h8|1132|bibjcoaacc|Nimzo-Larsen_Attack_Indian_Variation|game/yRx7bMYT/black#22|1076
+PCWu9|r1b1r1k1/ppp2ppp/2n5/3p3q/3P1Pn1/1PPB2K1/PB2N1P1/RN1Q1R2 w - -|f1h1 e8e3|1169|bxbibjcoaa|Nimzo-Larsen_Attack_Modern_Variation|game/AA4cmOTb#25|2281
+MNDqV|r2q1rk1/1ppbbppp/2np1n2/p2Np3/2P5/PP2P1P1/1B1P1PBP/R2QK1NR b KQ -|d7g4 d5f6 e7f6 d1g4|1179|cnaraacp|Nimzo-Larsen_Attack_Modern_Variation|game/gPS5tuwW/black#18|19038
+IlpII|2k4r/ppp1qpp1/2pb1P2/8/6p1/1P6/PBPP1P1r/RN1QR1K1 w - -|f6e7 h2h1 g1g2 h8h2|1153|bsarbibkabcccp|Nimzo-Larsen_Attack_Modern_Variation|game/HQIbg0DM#31|1952
+JgJ4n|rn2k2r/pp2bpp1/2p5/3p4/6pq/1PN1PQ1B/PBPP4/R4RK1 w kq -|h3g4 h4h2|1118|bibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/t2VqKuNs#35|2071
+4SnCz|r1b1k2r/5ppp/p1pb1n2/2p2qN1/4p3/1PN1P2P/PB1P1PP1/2RQ1RK1 w kq -|c3e4 f6e4 g5e4 f5e4|1157|cmabcp|Nimzo-Larsen_Attack_English_Variation|game/nUg7hJ2X#27|9754
+KhBuH|3r1rk1/ppp2ppp/2n1qn2/3pp3/P5b1/1PP2NP1/1B1PPPBP/R2Q1RK1 b - -|g4h3 f3g5 e6g4 g5h3|1133|cmabcp|Nimzo-Larsen_Attack_Modern_Variation|game/iPIEksxG/black#22|2188
+TDS9p|r1b1k1nr/ppp2ppp/3p4/8/1b1qN3/1P4B1/P1PPPPPP/R2QKB1R w KQkq -|e4g5 b4d2 d1d2 d4a1|1159|cmbcapaacp|Nimzo-Larsen_Attack_Modern_Variation|game/plhMMfzB#17|1451
+LY4Wy|r3k2r/pp1n1pp1/1q2pn1p/1Q3b2/1bPN4/6P1/PB2PPBP/RN2K2R w KQkq -|b2c3 b4c3 b1c3 b6d4|1163|cmabcp|Nimzo-Larsen_Attack_Classical_Variation|game/LbxdZxWl#23|5645
+eFWcG|r4rk1/5p1p/p1p2p2/2b5/8/1P2P3/P1P2PPP/RN2K2R w KQ -|b1c3 c5b4 e1c1 b4c3|1175|cmacascp|Nimzo-Larsen_Attack_Classical_Variation|game/s4TvfE6y#27|5261
+HeTWh|r1bqkb1r/1pp2ppp/p1np1n2/4p2N/8/1P2P3/PBPP1PPP/RN1QKB1R b KQkq -|c8g4 h5f6 d8f6 d1g4|1136|cmaacp|Nimzo-Larsen_Attack_Modern_Variation|game/enLM1Fq6/black#12|2230
+2hFeb|2rq1rk1/5pp1/3b1n1p/p2pp3/R7/1P1PP1P1/1BRNbPBP/1Q4K1 b - -|e2d3 c2c8 d3b1 c8d8 f8d8 d2b1|1189|cmcqab|Nimzo-Larsen_Attack_Classical_Variation|game/X7DnfOwO/black#38|7783
+l7JrV|2kr4/ppp4p/3p1n2/3n4/2Q5/1P2PN2/P1PN1PqP/R3K3 w Q -|c4h4 g2h1 f3g1 h1g1|1110|cncsabcp|Nimzo-Larsen_Attack_Modern_Variation|game/loTGAZDD#33|1691
+YRQTE|r3k2B/p1p2p1p/2pb4/3p4/5pb1/1P2PNP1/P1PPQ1P1/RN3K1q w q -|f1f2 f4g3|1143|bibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/RduKu0oM#25|8181
+FqWC0|r1b1k1nr/ppp2pBp/2np4/1Bb5/5p1q/1P2P3/P1PP2PP/RN1QK1NR w KQkq -|g2g3 f4g3 g1f3 g3g2|1186|ajcmambaabcp|Nimzo-Larsen_Attack_Modern_Variation|game/erD0lO5V#13|16525
+Ytvuq|r1b1k3/ppp2p2/8/3Pb1p1/4N1n1/1P2PKP1/PB2NP1q/R2Q1R1B w q -|b2e5 g4e5|1143|bibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/D5gUTYqg#35|1072
+588TY|r5k1/pp1qp1np/2p3p1/3pP3/8/1P1P2Pb/P1PN1QBP/5RK1 b - -|h3g2 f2f7 g8h8 f7f8 a8f8 f1f8|1116|bqcqbiblabau|Nimzo-Larsen_Attack_Indian_Variation|game/QkIEUUyq/black#36|25858
+WCWGZ|1r1q1rk1/pppn1p1p/2np2p1/8/5pN1/1P1P2P1/PQP1P1BP/R3R1K1 b - -|f4g3 g4h6|1128|bibjabco|Nimzo-Larsen_Attack_Other_variations|game/JSKKYXlj/black#36|1031
+jZjFQ|2r2rk1/p3ppbp/5np1/1ppqB3/4N3/1P1P2P1/P1P2PKP/R2QR3 w - -|e5b2 f6e4 d3e4 d5d1 a1d1 g7b2|1184|cncqab|Nimzo-Larsen_Attack_English_Variation|game/K1sY36I5#31|2840
+rleLr|r2q1r2/1pp2pk1/p1b3pn/4p2p/4P3/1P1P1N1P/P1PNQ1P1/R4RK1 w - -|f3e5 d8d4 e2f2 d4e5|1170|cmapabcp|Nimzo-Larsen_Attack_Other_variations|game/ufBxNTc3#31|10770
+NAwDP|r1bk2nr/p1p3Bp/2pb4/3p3Q/8/1P2P1P1/P1PP3P/RN3KNq b - -|g8f6 g7f6 d6e7 f6h8|1172|cmapaqcsabcp|Nimzo-Larsen_Attack_Modern_Variation|game/C43Ld7BT/black#24|4474
+tJaKc|r3k2r/p1pq1ppp/1pnbpn2/3pN3/2PP2b1/1P2P3/PB2BPPP/RN1Q1RK1 b kq -|c6e5 d4e5 g4e2 d1e2|1128|cmapabcp|Nimzo-Larsen_Attack_Classical_Variation|game/FMJ67t7G/black#18|2961
+0DEw2|q1r2rk1/1b1nbppp/pp2p3/2pn4/5PN1/PP2P1RP/1BQPB1P1/RN4K1 b - -|f7f5 g4h6 g8h8 b2g7|1193|arbibkabascp|Nimzo-Larsen_Attack_Other_variations|game/ZLKWeBJR/black#32|1862
+RQVes|r3k2r/ppp1ppbp/2qp2p1/3n4/1n4PP/1PN1PP2/PB1P4/1K2RQNR w kq -|c3d5 c6c2 b1a1 c2b2|1147|bibkabatcp|Nimzo-Larsen_Attack_Other_variations|game/o6UB3Ncx#27|2134
+7P1ma|r2q1rk1/pp1n1ppp/2pbpn2/3pN3/3P2b1/1P2P3/PBPNBPPP/R2Q1RK1 b - -|d7e5 d4e5 g4e2 d1e2 d6e7 e5f6|1189|cnapcqaa|Nimzo-Larsen_Attack_Other_variations|game/v8PwZohB/black#18|6726
+ctr1O|3rk2r/pp1q1ppp/2n5/1R6/2Q5/1PP1PP2/1B3P1P/4K2R w Kk -|c4e4 c6e7 e4c2 d7b5|1155|cmbbamabcp|Nimzo-Larsen_Attack_Modern_Variation|game/7JZUnYxR#35|1791
+akjeF|rn1qk2r/ppp1bppp/5n2/7b/3p4/1P1B1N1P/PBPPQPP1/RN2K2R w KQkq -|b2d4 h5f3 e2f3 d8d4|1146|cmalbeaacp|Nimzo-Larsen_Attack_Classical_Variation|game/Z3tbmg83#17|3795
+fJUen|5rk1/prp3pp/b2q1p2/2Pp4/n2Bp1QP/P3P1P1/2PP1PB1/R3K2R b KQ -|a4c5 d4c5 d6c5 g4e6 g8h8 e6a6|1193|cnapcqab|Nimzo-Larsen_Attack_Classical_Variation|game/YofjgQfB/black#36|15802
+sam2T|r4rk1/pb4b1/1p1q1np1/8/3p4/1P1B4/P1PB2PP/R2Q1RK1 b - -|d6d5 d3c4 d5c4 b3c4|1165|cmabascp|Nimzo-Larsen_Attack_English_Variation|game/14MXhpgS/black#38|4699
+nVxbS|r1b2b1r/pp3kp1/2n1p2p/2pn4/5P1q/PP2p3/1BPP2BP/RN1Q1KNR w - -|g2d5 h4f2|1102|csbibjcoaa|Nimzo-Larsen_Attack_Other_variations|game/MBhWZr0g#23|2270
+MNM0y|rn2k1nB/pp2q2p/4pp2/8/8/1P2b3/P1PNP1PP/R2QKB1R w KQq -|d2c4 e7b4 d1d2 e3d2|1148|cnaacp|Nimzo-Larsen_Attack_Classical_Variation|game/adwcfcMb#23|1362
+htzQX|r1b2rk1/ppp2pp1/3qpb1p/3p3P/1P1Pn3/4PQ2/PB1P1PP1/RN2K1NR w KQ -|d2d3 d6b4 b2c3 e4c3|1178|cnapaacp|Nimzo-Larsen_Attack_Other_variations|game/c0xmhR9o#29|10392
+KKgFZ|2rq1r2/1p1n1ppk/p3p2p/3pP3/3P2P1/1P3Q2/P1PN3P/R4RK1 b - -|c8c2 f3d3 h7g8 d3c2|1104|cnapabcp|Nimzo-Larsen_Attack_Other_variations|game/AvIrdtY2/black#38|2325
+K944m|rn2k2r/pp3ppp/2pPp3/3n3b/3p1P1q/1P1P3P/PBPNK1P1/R2Q1BNR w kq -|g1f3 d5f4|1129|bibjcoaaas|Nimzo-Larsen_Attack_Other_variations|game/ArP7d9UQ#23|1352
+Xtcan|2rq1rk1/p2nbpp1/2bp1n1p/1pp5/4N3/1P1BPPQ1/PBP3PP/2KR2NR b - -|f6e4 g3g7|1188|arbibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/yD9Wqo6i/black#32|6767
+U66uT|r2k2nr/2p2pQ1/p1Bb3p/3pp3/5P2/1P2P3/PBPP1q2/RN1K2N1 w - -|c6a8 f2f1|1165|bibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/JsnvbR5R#27|3251
+NXuqc|2kr2r1/pbpp2bp/1pn1p1p1/q6n/3PN3/1P3Q2/PBP1NPBP/1K1R2R1 b - -|c6b4 e4d6 c7d6 f3b7|1107|ambibkabatcp|Nimzo-Larsen_Attack_Spike_Variation|game/y6GSgljv/black#30|1001

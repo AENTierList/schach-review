@@ -1,0 +1,18 @@
+E5hnV|r3k1nr/p2n1ppp/4pq2/8/8/2PP4/P3PPQP/R1B1K1NR w KQkq -|g1f3 f6c3 f3d2 a8b8 e1g1 c3a1|2525|cmapcqabbf|Grob_Opening_Grob_Gambit|game/aEFmRL83#27|1248
+ftRC3|r1b1k2r/bpp1nppp/4qn2/1P2N3/3p1BP1/P2P3P/4PPB1/RN1QK2R w KQkq -|b1d2 f6d5 f4g3 f7f6 d1b3 f6e5|2527|cmcqaa|Grob_Opening_Spike|game/0ui9anwt#25|383
+ViRK7|r4rk1/pp1n1qpb/2pp3p/4p3/2P1P2N/1QNPP1nP/PP4B1/2KR2R1 w - -|b3b7 a8b8 b7c6 f7f2 b2b3 d7c5|2599|cmcqab|Grob_Opening_Other_variations|game/ylK6jIyG#37|1188
+IgJiL|r2q1rk1/pp2bppp/4p3/8/3nP1n1/2NQ4/PP3PBP/R1B1K1NR w KQ -|c1e3 g4e3 f2e3 e7h4 e1d1 d4b3|2501|cmcqaa|Grob_Opening_Grob_Gambit|game/c0lvQZOv#25|661
+fwVus|r1q1k2r/p3bppp/1n3n2/2p1Q3/2Pp2P1/3P4/PP1BPP1P/RN2K1NR w KQkq -|h2h3 c8b7 g1f3 b6d7|2517|cmabcp|Grob_Opening_Spike|game/1ktEhHMe#21|216
+g4Bhz|rn3r1k/4ppbp/2pq2p1/pp1p2BP/3P1N2/1QP5/PP2PP2/2KR3R b - -|f7f6 h5g6 f6g5 h1h7 h8g8 f4h5|2504|cmamarcqab|Grob_Opening_Other_variations|game/KL6pEt9t/black#32|1408
+Y5i7f|2r1k2r/p2n1ppp/4bq2/2bB4/4Q3/8/PP1PPP1P/R1B1K1NR w KQk -|d5e6 f6f2 e1d1 f2f1 d1c2 f7e6|2507|akcncqab|Grob_Opening_Grob_Gambit|game/OXd4LUw9#25|58
+l7A0X|r3k3/pppn2p1/3b4/1N1PpnB1/4N3/3P1q1r/PPQ2P2/R3K1R1 b Qq -|d7b6 b5c7 d6c7 c2c7|2515|cmapcsabcp|Grob_Opening_Other_variations|game/AkWnHC3B/black#36|138
+xOfhC|r4kr1/3n2pp/ppb1Q3/8/6Pq/3P1P2/PP2P2P/R1BK2R1 b - -|a8c8 c1f4 g7g5 f4g3|2525|cnabbfcp|Grob_Opening_Grob_Gambit|game/Q79kAzWd/black#32|1310
+kEsac|Bn2k2r/p1p2ppp/8/4p1P1/1b1n2bP/2Nq4/P2BNP2/1R1QK2R b Kk -|b4c3 d2c3 d4c2 e1f1 c2e3 f2e3 g4e2 d1e2|2548|cmabcr|Grob_Opening_Spike|game/CmMWQq93/black#28|368
+kwY9R|r2b1rk1/p2n2pp/2p5/q1p1p2b/Q1P2p2/1PNP1P1N/P3PB1P/2KR2R1 w - -|a4c6 a5c3 c1b1 a8b8|2587|cmaqabcp|Grob_Opening_Other_variations|game/n2iNzssa#37|103
+n282P|Bnb2rk1/p3qppp/2p5/4p3/2P1n1P1/1QP1P2P/PP1B1P2/R3K1NR w KQ -|f2f3 e7h4 e1d1 e4d2 d1d2 h4f2|2517|cmaxcqab|Grob_Opening_Other_variations|game/m11bVlul#29|98
+uFHqR|r3k2r/1bp2pRp/pp1p1n2/3P1q2/8/2B2B2/P3PP1P/R2Q3K b kq -|b7d5 g7g3 f6e4 f3e4 d5e4 f2f3|2535|cmcqabbf|Grob_Opening_Other_variations|game/4zThI4jm/black#34|84
+CW5d9|q4rk1/p1pn1ppp/5nb1/4p1B1/Q3p3/2PP1P2/PP5P/R3KNR1 w Q -|g5f6 d7c5 g1g6 h7g6 a4c4 c5d3|2532|cncqab|Grob_Opening_Other_variations|game/ZNf5OVle#27|986
+nqgkn|1r1qkbnr/pQ1n1ppp/4p3/8/8/2N5/PP1PPP1P/R1B1K1NR w KQk -|b7a7 d7c5 b2b4 b8a8 a7c5 f8c5|2578|cmcqaabfaw|Grob_Opening_Grob_Gambit_Declined|game/g2HcnOAV#19|141
+CIacf|r1bqr1k1/ppp2p1p/2n3pQ/3p2P1/7P/2PBB3/P1P2P2/R3K2R b KQ -|c6e7 e1c1 e7f5 d3f5 c8f5 e3d4|2564|cmchcqab|Grob_Opening_Zilbermints_Gambit|game/VFM9ZCxx/black#32|332
+hXgYS|r4k1r/pp4pp/n4p2/2bNp3/4P3/P1QK1N2/1P2P1qP/R6R b - -|f8f7 c3b3 h8d8 b3b7 f7g8 b7a6 d8d5 e4d5|2574|cmapabcr|Grob_Opening_Other_variations|game/VI2oFGo9/black#38|2363
+8LfaK|r3k3/pp1npp2/2p2bp1/3p4/1Q1P4/BP2PB2/P1P2P1q/2K4R b q -|h2f2 h1h8 d7f8 b4b7 f2e3 c1b1 f6h8 b7c6|2540|cmabaucr|Grob_Opening_Other_variations|game/hVzJlPYK/black#36|1787

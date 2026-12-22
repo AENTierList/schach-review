@@ -1,0 +1,28 @@
+Aemno|2rq1rk1/pb1n2B1/1p2pp2/2bp3Q/5P2/1P2PR2/P1PN2PP/R5K1 b - -|f8f7 h5h8|842|csbibjabco|Rubinstein_Opening_Other_variations|game/bnbQ2lKr/black#32|1124
+dGGOG|r1b2r2/ppq2p1k/4pp1b/3p2PQ/7P/1P2P3/P1P2P2/R4RK1 b - -|f8g8 h5h6|869|bibjabco|Rubinstein_Opening_Other_variations|game/K2O17lUk/black#36|1058
+sofCB|r1b1r1k1/2b1qp1p/p3p1pQ/1pppP3/5P2/PP1BP2R/1BP3PP/R5K1 b - -|e7f8 h6h7|825|arbibjabco|Rubinstein_Opening_Other_variations|game/QX4SGlYB/black#36|315
+wUC9S|1br1nrk1/ppqb2p1/4pp1p/4P3/2P1N3/P2BP3/1B2QPPP/R4RK1 w - -|e5f6 c7h2|895|arbibjabco|Rubinstein_Opening_Other_variations|game/GREqOo8G#35|359
+6tpBR|r1b3k1/ppq1n1pp/5r2/3p1p1Q/8/PP1B4/2PN2PP/R4RK1 b - -|f6h6 h5e8|802|bibjabco|Rubinstein_Opening_Other_variations|game/FAaXpq5H/black#36|311
+A7nsB|r4r2/pbqnb1pk/1p2pp2/3pP3/3P4/PP5R/1BPN2PP/R2Q2K1 b - -|h7g6 d1h5|813|bibjabco|Rubinstein_Opening_Other_variations|game/ImYYMdC2/black#32|652
+notDw|r1b2rk1/ppq3p1/4pbQR/2p1p3/3P1P2/1P2P3/PBP3PP/R5K1 b - -|c7f7 g6h7|802|bibjabco|Rubinstein_Opening_Classical_Defense|game/g5jPvZP9/black#34|284
+FmkBy|r5rk/1bq1b1p1/pp2p1QR/2ppPp2/3Pn3/PP1BPN2/1BP3PP/R5K1 b - -|g7h6 g6h6|862|arbibjabco|Rubinstein_Opening_Other_variations|game/Dk2P1E8d/black#36|373
+tqCkN|2rq1r2/1p1b1pkR/p1n1p1B1/3pP3/3P4/PP6/1BPn2PP/R2Q2K1 b - -|g7g6 d1h5|885|bibjabcoce|Rubinstein_Opening_Bogoljubow_Defense|game/ThVYMDoq/black#36|282
+e1AQB|r1b1r1k1/pp3ppp/4pn2/8/2Pq4/1P1B1N2/P4PPP/R2Q1RK1 b - -|d4d6 d3h7 f6h7 d1d6|808|cnamarcsabcp|Rubinstein_Opening_Bogoljubow_Defense|game/liA8ApB6/black#28|298
+y5HV7|r4rk1/5pp1/p1bqp2p/1p1p4/2P5/PP1BP3/5PPP/R2Q1RK1 b - -|d5c4 d3h7 g8h7 d1d6|801|cmamabcp|Rubinstein_Opening_Other_variations|game/ULjcmQeQ/black#34|623
+iIPVI|2r2rk1/pb3ppp/1p2p3/3pP3/1P2nP1q/P2BbR2/1BPN2PP/R2Q1K2 w - -|f3e3 h4f2|846|bibjabco|Rubinstein_Opening_Other_variations|game/5ZY7aUuL#33|772
+ATwE3|2rqbrk1/1p2nppn/p2bp3/3pN2Q/3P1P2/PP5R/1BPN2PP/R5K1 b - -|h7f6 h5h8|881|bibjabco|Rubinstein_Opening_Other_variations|game/6hqpYPry/black#32|303
+q2s5V|r1b2rk1/pp3pp1/1n5p/2bpP2R/8/1P1Bq1P1/PBPN3P/R2Q3K w - -|d2f1 e3g1|801|bibjabco|Rubinstein_Opening_Bogoljubow_Defense|game/2I6UK331#35|221
+lrw74|r2q2kR/pb3rp1/1p2p1Q1/2pp4/5P2/1P1BP3/P1P3PP/bN4K1 b - -|g8h8 g6h7|853|bibjabco|Rubinstein_Opening_Classical_Defense|game/mT9nkYOj/black#36|210
+1uPRi|r1b1r1k1/1p3ppn/1qnbp3/3pN2Q/3P1P2/pPP4R/PB4PP/RN4K1 b - -|g8f8 h5f7|865|bibjabco|Rubinstein_Opening_Other_variations|game/tBpRbVsf/black#30|373
+VQBo3|r1bq1r1k/3n2p1/p3p1Qb/1pppp3/5P2/PP1BPR2/1BPN2PP/R5K1 b - -|d8f6 g6h7|899|bibjabco|Rubinstein_Opening_Classical_Defense|game/Yp2Qc6FK/black#34|299
+hJlrm|3r1r1k/1bq2pp1/p1n1p1B1/1p4bQ/8/1P6/P1PN1PPP/R3R1K1 b - -|h8g8 h5h7|829|bibjabco|Rubinstein_Opening_Other_variations|game/IdedGDEM/black#36|484
+8oslM|r4rk1/pbq1b1p1/1p2pp1p/2p1P2Q/3P4/1P2PPR1/PBP4P/R5K1 b - -|g8h7 h5g6 h7h8 g6g7|800|bibkabcp|Rubinstein_Opening_Classical_Defense|game/IPg7nf5z/black#36|91
+HSryi|r4rk1/pb1nq1pp/1p1bp3/2p1NpNQ/3PpP2/1P2P3/PBP3PP/R4RK1 b - -|d6e5 h5h7|831|arbibjabco|Rubinstein_Opening_Other_variations|game/OaclEOL7/black#28|69
+lfveI|2rq1rk1/1b3ppp/pbn1pB2/1p6/8/PN1QPN2/2B2PPP/3R1RK1 b - -|d8f6 d3h7|804|arbibjabco|Rubinstein_Opening_Other_variations|game/pCkB2368/black#32|252
+mpZRy|r1Bq1rk1/p4p1p/2pb4/3p4/4p2p/1P2P1P1/PBP2P1P/R2Q1RK1 b - -|a8c8 d1g4 d8g5 g4g5|846|arbibkabcp|Rubinstein_Opening_Other_variations|game/wvcUVetT/black#32|162
+nAymA|2rq1rk1/pb1n1ppp/1pnbp3/3pN3/3P1P2/PP1B1Q2/1BPN2PP/R4RK1 w - -|d3h7 g8h7 f3h3 h7g8|815|cmaqabcp|Rubinstein_Opening_Classical_Defense|game/eFz37OF8#27|380
+8zd5w|r1r3k1/p4pbp/1pb1pnpB/3q4/2NP4/1P6/P2Q1PPP/RN2R1K1 w - -|h6g7 d5g2|868|arbibjabco|Rubinstein_Opening_Other_variations|game/W4IHgZ4E#33|182
+YFr8Y|r2qnrk1/pb3p2/1pn1p1B1/2b5/2P5/2B1PN2/P1Q2PPP/R4RK1 b - -|c6b4 g6h7|811|bibjabco|Rubinstein_Opening_Other_variations|game/MtXPSse0/black#34|111
+rQqkJ|2rq1rk1/1p2bppp/p3p3/1b1nP3/1PN1Q3/P7/1B3PPP/1BR2RK1 b - -|b5c4 e4h7|808|arbibjcoaa|Rubinstein_Opening_Other_variations|game/GxFVTqlA/black#38|910
+ts4CK|r2qrbk1/1b1n1ppp/1p2pn2/p5N1/2PP4/3B2N1/PBQ2PPP/3RR1K1 b - -|h7h6 d3h7 f6h7 c2h7|849|arbibkabcp|Rubinstein_Opening_Other_variations|game/SOC9b19G/black#36|609
+UIoVk|r1b2r1k/ppq2p1p/2n1pp2/2bp3Q/7N/1P1BP3/P1PN1PPP/R4RK1 b - -|c6e5 h5h7|886|arbibjabco|Rubinstein_Opening_Classical_Defense|game/yy6i6dyR/black#24|193

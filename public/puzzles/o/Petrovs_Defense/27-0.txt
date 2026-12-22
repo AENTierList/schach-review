@@ -1,0 +1,21 @@
+v3UZl|rn1q1rk1/ppp1b1pp/3p4/6Bb/3Pn3/2N2P2/PPP1B1PP/R2Q1RK1 w - -|g5e7 e4c3 e2c4 h5f7 d1e1 d8d7 e7f8 f7c4|2792|cmaacr|Petrovs_Defense_Cochrane_Gambit|game/KVoK9lAt#21|1150
+2mYVA|r3r2k/ppp3pp/3b1q2/8/2Qn4/2NP4/PPP2PPP/R1B2RK1 w - -|c3e4 d6h2 g1h1 e8e4 d3e4 f6h4 c1g5 h4h5 c4f7 h5f7|2746|cnarabcr|Petrovs_Defense_Italian_Variation|game/pxD9FgUM#29|641
+0Uw9H|2kr3N/ppp1q1pp/8/1B3b2/3nn3/2N1Q3/PP3PPP/R1K4R w - -|c3e4 f5e4 b5d3 d4b3 a2b3 d8d3 h1e1 d3e3|2715|cmamabatcr|Petrovs_Defense_Other_variations|game/ovnMonxM#29|1119
+uAIMI|r1b2rk1/ppp2ppp/2p5/6q1/6P1/3P1K1P/PPP5/RN1Q1B1R w - -|f1e2 f7f5 f3g2 f5g4 h3g4 c8g4 e2g4 f8f4|2741|cmabaucr|Petrovs_Defense_Stafford_Gambit|game/fmfmfC18#21|641
+KLnK2|r1bqk2r/ppp2pp1/2np3p/2b5/4n2B/1NN5/PPP2PPP/R2QKB1R w KQkq -|h4d8 c5f2 e1e2 c8g4 e2d3 c6e5 d3e4 f7f5 e4d5 a8d8|2797|akcnaaaucr|Petrovs_Defense_Three_Knights_Game|game/6bcXTg3h#17|1235
+GtjlA|rn3rk1/ppp2ppp/3p4/3N4/2B1P3/4b3/PPP3K1/R4R2 b - -|e3b6 d5e7 g8h8 e7g6 h7g6 f1f3 h8g8 a1h1 b6e3 f3e3|2786|cmayabbfaucr|Petrovs_Defense_Three_Knights_Game|game/LJ4c2OsB/black#36|749
+5SRPB|r5k1/p1pn1ppp/3bbn2/4N3/3P3q/8/PPP2PPP/RNBQ1K1R w - -|e5d7 f6g4 g2g3 g4h2 h1h2 h4h2|2725|cmcqab|Petrovs_Defense_Other_variations|game/Gsuuse1q#23|457
+O4kzD|2kr3r/ppp2pp1/2p5/7p/4PQb1/2PP2Pq/PP3K1P/RNB4R w - -|f2e3 h5h4 f4f1 h4g3 f1h3 h8h3|2775|cncqab|Petrovs_Defense_Stafford_Gambit|game/dGLRqGVm#25|585
+zcDIa|1r1qr1k1/p1p2ppp/2p5/3b4/5Q2/1P6/P1P1BPPP/RN2K2R w KQ -|c2c4 d5g2 h1g1 d8d3 f4d2 d3h3|2773|cmcqabas|Petrovs_Defense_Other_variations|game/YkhCScSM#31|392
+fvuNm|r3k2r/ppp1bpp1/5n2/7p/3B4/2N4q/PPP1BP2/R2Q1RK1 w kq -|e2f3 h8h6 d1d3 h6g6 d3g6 f7g6|2749|cmcqabbf|Petrovs_Defense_Italian_Variation|game/fbcOE5Mc#29|473
+QT1YM|rnb2rk1/ppp2ppp/6q1/3P4/2B2Bn1/2NN2K1/PPP2PP1/R2Q1R2 w - -|g3f3 f8e8 g2g3 g6h5 f3g2 h5h2|2732|cmcqabbf|Petrovs_Defense_Three_Knights_Game|game/xPARuSL6#25|240
+tojKR|rnbq1b1r/ppp3pp/8/3p4/2kPnQ2/N7/PPP2PPP/R1B1K2R b KQ -|c4b4 c1d2 b4a4 b2b3 a4a3 c2c3 a3b2 e1g1|2796|chcnbbaabfaucr|Petrovs_Defense_Italian_Variation|game/9MLSjnOc/black#20|913
+WgHPN|rnb1k2r/ppppqppp/8/4Q3/3P4/2b2N2/P1P2PPP/R1BK1B1R b kq -|c3a1 e5g7 h8f8 f1b5|2726|cmaacp|Petrovs_Defense_Three_Knights_Game|game/xYIa6KUu/black#16|814
+KrDPz|r2qr1k1/pp1n2b1/2p2nQ1/4p1B1/3P4/2N5/PPP3PP/R4RK1 b - -|d8e7 f1f6 d7f6 c3e4 e8f8 a1f1 e7e8 e4f6|2789|cmarabasaucr|Petrovs_Defense_Cochrane_Gambit|game/YilQxXOe/black#32|978
+Jr2MH|2kr4/ppp2ppp/1b6/8/3pr1bN/2P3Q1/PP3PPP/R1B1K2R w KQ -|e1f1 d4c3 c1f4 g4e2 f1g1 c3b2|2745|ajcmcqab|Petrovs_Defense_Stafford_Gambit|game/ALYVHKlG#29|225
+zVaU8|r4r2/ppp1b2k/2nqp2p/7Q/3pP2N/P2P2P1/1PP4P/R4RK1 b - -|f8f1 a1f1 c6e5 h4g6 e7g5 g6e5 d6e5 f1f7|2767|cmabcr|Petrovs_Defense_Three_Knights_Game|game/pWMau5SH/black#34|946
+Ilm7s|2kr1b1r/pppq2pp/3p2b1/5p2/3R2P1/2P1B2P/PPP1QPB1/2K4R w - -|g2b7 c8b7 d4b4 b7a8 e3a7 d7c6|2715|cmaqcqab|Petrovs_Defense_Damiano_Variation|game/aHD13c9c#29|546
+yPKaH|r2qkr2/p1p2pQp/3P4/1p3b2/2K5/2P5/PP3PPP/R1B4R w q -|c4b5 a8b8 b5a4 d8d6 h1e1 f5e6 e1e6 f7e6|2729|cmabcr|Petrovs_Defense_Modern_Attack|game/vRclleUU#33|950
+Eulwu|rnb1nk2/ppbp1ppp/2p5/q7/2B1Q3/3P3P/PPPN1PP1/R1B3K1 b - -|g7g6 d2f3 a5h5 c1g5|2792|cmaybbabbfcp|Petrovs_Defense_Other_variations|game/nsOwhqVP/black#28|384
+83xmf|2kr3r/ppp2pp1/2p1b3/2b4p/4P1nq/2PP3P/PP2BPP1/RNB1QRK1 w - -|b2b4 d8d3 b4c5 d3h3 g2h3 h4h3 c1f4 g7g5 f4g3 h5h4 g3c7 c8c7|2796|cmabaucr|Petrovs_Defense_Other_variations|game/Q4I6S3Tl#21|744
+AyGQo|r3k2r/ppp2pp1/2np4/4p3/1b2P1np/2NP1BBq/PPPN1P2/R2Q1RK1 w kq -|f3g2 h3g3 f2g3 b4c5 g1h1 h4g3 g2h3 g4e3 d1g4 e3g4|2712|cmambaapbeabasaucr|Petrovs_Defense_Three_Knights_Game|game/POXlPhho#27|762

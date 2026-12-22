@@ -1,0 +1,200 @@
+P4SUF|r1bq1rk1/ppp2ppp/2n5/3n4/3P4/8/PPB2PPP/RNBQ1RK1 b - -|d8f6 d1h5 h7h6 h5d5|1863|cmaacp|Ponziani_Opening_Jaenisch_Counterattack|game/2rbMSwd3/black#20|6156
+ju82w|r4rk1/1pp1n1p1/1p1p3p/4pPn1/6Bq/P1PP2QP/1P3P1P/RN3R1K b - -|e7f5 g4f5 h4g3 f2g3 g7g6 h3h4 g6f5 h4g5|1862|cnabcr|Ponziani_Opening_Other_variations|game/fIJ5Radk/black#36|5330
+vAeAO|r4rk1/1pp2ppp/p4q2/3P1b2/8/P3QN1P/5PP1/RN3K1R w - -|e3c3 f5b1 c3f6 b1d3 f1g1 g7f6|1820|cmbecqabau|Ponziani_Opening_Neumann_Gambit|game/FWiK0Vmm#35|1808
+UTTRd|3r2k1/ppp1qpp1/2n1b2p/4p3/8/2Pr3P/PP1NQPPN/3R1RK1 b - -|e7g5 d2e4 d3d1 e4g5|1863|cmabcp|Ponziani_Opening_Jaenisch_Counterattack|game/W7HAgX3g/black#32|5076
+Fzq1U|r2q1rk1/1p3p2/p2p1bpB/2p5/8/2Pb1QP1/PP3P1P/R4RK1 w - -|h6f8 d3f1 a1f1 g8f8|1868|cnbeabcp|Ponziani_Opening_Other_variations|game/JasGGk27#35|2000
+AbDxg|r1bqk2r/ppp2pp1/2np3p/3PP3/1b4n1/2N2N2/PP3PPP/R1BQKB1R b KQkq -|c6e5 d1a4 c7c6 a4b4 e5f3 g2f3|1849|cmapcqaa|Ponziani_Opening_Jaenisch_Counterattack|game/FOZl8Huf/black#18|11550
+fhbvj|r4rk1/ppb2ppp/2pq1n2/3P1b2/4p3/2N1B1P1/PPQ1BP2/R2R2K1 b - -|c6d5 c3b5 d6c6 c2c6 b7c6 b5c7|1894|cmalcqab|Ponziani_Opening_Other_variations|game/94FgoEtA/black#34|4587
+d5hLl|2kr1b1r/pp4pp/2q5/3ppp2/1Q4b1/2P1BN2/PP1N1PPP/R3K2R w KQ -|f3e5 c6a6 b4g4 f5g4|1871|cmabcp|Ponziani_Opening_Other_variations|game/WVtVudxz#31|5580
+6Dq8T|1r2k2r/2pq3p/p1n1Bnp1/1p6/1b1P4/1Q2BP2/PP2K2P/RN5R b k -|d7d4 e6f7 e8f8 e3h6 f8e7 b3e6|1831|cmaocqab|Ponziani_Opening_Other_variations|game/B3qMAsWA/black#36|3395
+aQ7pj|1k1r1b1r/pppb1ppp/2n5/1Bq5/2P5/4B3/PP2QPPP/RN3RK1 b - -|c6d4 e3d4 c5d4 f1d1 d7b5 d1d4|1873|axcncqaa|Ponziani_Opening_Neumann_Gambit|game/P15jn63w/black#26|1922
+SmwoV|r2q1rk1/pppb1pp1/3b2np/3P4/8/1PNB1Q1P/PB3PP1/R3R1K1 b - -|g6e5 e1e5 d6e5 f3e4 e5h2 g1h2|1870|cmcqabau|Ponziani_Opening_Jaenisch_Counterattack|game/jbeS5EVF/black#34|1867
+M3AlJ|r3qrk1/1bp1bppp/p1np4/1p1P2N1/3P4/PQ2B3/BP3PPP/R4RK1 b - -|e7g5 d5c6 e8c6 d4d5 c6d5 b3d5|1892|cncqab|Ponziani_Opening_Other_variations|game/40yqyUOG/black#30|1398
+CjL5a|r1bq1rk1/ppp2ppp/1bn5/3pP3/2B1Q3/2P2N2/PP4PP/RNB2K1R w - d6|e4d5 c8e6 d5d8 e6c4|1849|cmaaaucpav|Ponziani_Opening_Jaenisch_Counterattack|game/OSBdZBt1#19|2456
+VTIVE|r2q1rk1/ppp1nppp/3pb3/6B1/2BP4/7P/PP2QPP1/RN4K1 w - -|c4e6 f7e6 e2e6 f8f7|1868|cmabcp|Ponziani_Opening_Neumann_Gambit|game/G8qVbXkN#27|1375
+krm6L|r4rk1/ppq2pp1/8/8/7Q/2N2P2/PPn2P1P/R4RK1 b - -|c2a1 c3d5 c7d8 d5e7 d8e7 h4e7|1803|cmcqcsab|Ponziani_Opening_Jaenisch_Counterattack|game/ZADUzXNG/black#34|2658
+wcf9Z|r1b3k1/pp3p2/2p2q1p/3p2pQ/3Pr3/8/PP2BPPP/RN3RK1 w - -|e2d3 c8g4 h5h3 g4h3|1850|cnabcpaw|Ponziani_Opening_Jaenisch_Counterattack|game/cwyDqabs#33|19124
+xQ1oo|r2qkb2/ppp2pp1/5np1/8/3P2Pr/5P2/PP4K1/RNBQ1R2 b q -|d8d6 d1e1 f8e7 e1h4|1882|cmapabcp|Ponziani_Opening_Jaenisch_Counterattack|game/ahBL7yEc/black#30|18997
+DkqUp|r2qr1k1/2p2pp1/p2b1n1p/1p3b2/3Pp2B/4QP2/PPBN2PP/R3R1K1 b - -|e4f3 e3e8 d8e8 e1e8 a8e8 c2f5|1819|cmarcqab|Ponziani_Opening_Other_variations|game/DnoV2ItX/black#36|1748
+53WIB|r1bq1rk1/ppp1bppp/3p1n2/6B1/1P1Q4/2PB4/P4PPP/RN3RK1 b - -|b7b6 g5f6 e7f6 d4e4 c8f5 e4f5|1838|cmcqaa|Ponziani_Opening_Jaenisch_Counterattack|game/jnZj49wL/black#22|10671
+La5cJ|r3k2r/ppp3pp/3pKq2/5p2/3P4/2P5/PP2B1PP/RNBQ3R w kq -|e6d5 f6f7|1890|bibjabco|Ponziani_Opening_Other_variations|game/tzr1JRyS#25|6269
+hyx7Y|r1b1k2r/pp2bppp/2p2n2/6B1/3q4/2NB4/PP3PPP/R2QR1K1 b kq -|c8e6 e1e6 f7e6 d3g6 h7g6 d1d4|1843|cmamcqabau|Ponziani_Opening_Other_variations|game/6ZEC758Q/black#26|3669
+Oukm4|r1bqk2r/pppp1ppp/5n2/4b1B1/1P6/P1N5/4QPPP/R3KB1R b KQkq -|d7d6 f2f4 e8g8 f4e5|1850|cmaaascp|Ponziani_Opening_Other_variations|game/E3lXaalS/black#26|6631
+shrTE|r2q1r1k/1pp3p1/1pn2n1p/3pp3/1P6/1QPP1N2/P2N1PPP/R3R1K1 w - -|f3e5 c6e5 e1e5 f6g4 e5e2 d8h4|1817|cmaycqab|Ponziani_Opening_Neumann_Gambit|game/3n9CD4Je#29|2241
+f8tl4|r1br2k1/pppq1ppp/2n5/1Q1n4/2B5/5N2/PP3PPP/R1BR2K1 b - -|a7a6 b5d5 d7d5 d1d5 c8e6 d5d8|1823|cncqaa|Ponziani_Opening_Jaenisch_Counterattack|game/4foLvcQp/black#34|3376
+3fRDr|r4r1k/pppqb1p1/2npQn1p/4p1N1/4P3/2PP4/PP3PPP/RNB2RK1 w - -|g5f7 h8h7 e6d7 f6d7 f7h6 g7h6|1865|cmbbcqabaw|Ponziani_Opening_Jaenisch_Counterattack|game/P0D8SBDd#23|1645
+2Eg5K|r4rk1/ppp2ppp/1nn3b1/4p1P1/4q3/1BP1B3/PP3PPQ/RN2K2R b KQ -|b6d5 b1d2 e4d3 b3c4|1822|cmabcp|Ponziani_Opening_Neumann_Gambit|game/bLwRGVoH/black#28|2526
+rE2vy|5rk1/ppp1b1pp/5n2/4NbB1/8/2P2N2/PP3P1P/2KR4 b - -|f5g4 e5g4 f6g4 g5e7 f8f3 d1d8 g8f7 d8f8 f7e7 f8f3|1878|cnarabavcr|Ponziani_Opening_Ponziani_Countergambit|game/kT1nM80N/black#32|7002
+XICLs|r1b1nrk1/ppp2qpp/1bnp4/5PB1/3P4/PPNB1N1P/5PP1/R2QK2R b KQ -|c8f5 d3c4 f5e6 d4d5 c6d4 d5e6|1873|cnapcqabas|Ponziani_Opening_Other_variations|game/8DUfotMg/black#26|1387
+znSOM|r1bqk2r/ppp2pp1/2n4p/3p4/3Pn3/P1P5/3NQPPP/R1B1KB1R b KQkq -|c8f5 f2f3 e8g8 f3e4|1837|cmaaascp|Ponziani_Opening_Other_variations|game/hZuyFAoE/black#20|11319
+Z8Cm9|r3k2r/pppqbppp/3p2n1/4P3/PP2n1b1/2P2N2/1B2BPPP/RN1Q1RK1 b kq -|g6e5 f3e5 g4e2 d1e2 d6e5 e2e4|1877|cmcqab|Ponziani_Opening_Other_variations|game/5Eyy6dlR/black#22|16950
+qMRVb|r3k2r/1p2bppp/p2p4/2qppb2/2P1n3/3B1N2/P1QB1PPP/RN3RK1 w kq -|c4d5 c5c2 d3c2 e4d2 c2f5 d2f1|1831|cmcqab|Ponziani_Opening_Jaenisch_Counterattack|game/qdsPpUQs#27|1459
+mOMBO|3rr1k1/1pp2ppp/p7/5b2/1PPq1p2/3P3P/P3BPP1/2RQR1K1 b - -|f5d3 d1d3 d4d3 e2d3 e8e1 c1e1|1849|cncqab|Ponziani_Opening_Jaenisch_Counterattack|game/le6cYYln/black#36|7117
+ZEgOW|r5k1/ppp1b1p1/1nn1q2p/3pPr2/8/P1N1BN1P/1PQ2PP1/2KR3R w - -|c3d5 b6d5 d1d5 f5f3|1884|cmcsabcp|Ponziani_Opening_Jaenisch_Counterattack|game/kJKMKRXj#35|1793
+WD0Ti|r1bqkb1r/ppp2ppp/3P4/8/4n3/2P5/PP3PPP/RNBQKB1R b KQkq -|f8d6 d1a4 e8f8 a4e4|1894|cnapaacp|Ponziani_Opening_Jaenisch_Counterattack|game/9GK1sKwZ/black#14|12135
+zXZs9|4r1k1/p1p2ppp/2p2n2/3p1b2/3P1B2/2P5/PP1NrPPP/R3R1K1 w - -|g1f1 e2e1 a1e1 f5d3|1807|cnabcp|Ponziani_Opening_Neumann_Gambit|game/pxJEzPtt#35|1518
+qybQT|r2q1rk1/ppp2pp1/2n4p/3pP1N1/3P2b1/3B1N2/PP3P2/R2QR1K1 w - -|g5h7 c6d4 f3d4 g4d1|1832|cmaacp|Ponziani_Opening_Jaenisch_Counterattack|game/pGVD9XE5#33|3189
+l1lBp|r1bq1rk1/pp1pnpp1/3P3p/b7/3Q3B/2P2N2/P4PPP/R3KB1R b KQ -|e7c6 h4d8 c6d4 d8a5 d4f3 g2f3|1858|cmcqaa|Ponziani_Opening_Other_variations|game/rx3UVct9/black#28|3879
+kHlgj|r3qrk1/1pp2ppp/p1n1b3/1Q2P3/3P4/4NN2/PP3PPP/R4RK1 w - -|b5b7 a8a7 b7a7 c6a7|1855|cmabcpaw|Ponziani_Opening_Jaenisch_Counterattack|game/ROUdaelR#31|18393
+7r29Q|r2qkb1r/pP1bnppp/8/4p3/Q3n3/2P5/PP3PPP/RNB1KB1R w KQkq -|a4d7 e8d7 b7a8q d8a8|1806|cmaacp|Ponziani_Opening_Jaenisch_Counterattack|game/5eO5cAHp#19|2586
+6G69H|4rrk1/p5pp/2p5/qp1p1b2/3P2n1/P1Pp2R1/3Q1PPP/R1BB2K1 b - -|e8e4 f2f3 e4e7 f3g4|1805|cmapabcp|Ponziani_Opening_Ponziani_Countergambit|game/kU6cLjox/black#38|2392
+x4aVI|2kr1b1r/ppp3pp/5n2/1P3q2/2N1p3/1N3p2/PB2QPPP/R4RK1 w - -|e2e3 f5g4 e3f3 e4f3|1893|cnabcp|Ponziani_Opening_Other_variations|game/o0MH442F#33|7082
+ekvhB|r3r1k1/p1p2pp1/1bQp2qp/5bB1/1P1Pn3/2N2N1P/P4PP1/R3R1K1 w - -|c3e4 f5e4 e1e4 g6e4 c6e4 e8e4|1834|cmcqab|Ponziani_Opening_Jaenisch_Counterattack|game/QL5COahJ#31|17975
+ZsWCR|r1bqr1k1/p1p2ppp/2Nb1n2/2pp4/3P4/2P5/PP3PPP/RNBQR1K1 b - -|d6h2 g1h2 d8d6 c6e5|1833|cmaqcsaacp|Ponziani_Opening_Neumann_Gambit|game/krgyvWud/black#24|4093
+yFFq2|2rq1rk1/pp2nppp/8/3pPb2/3Pn3/P2B4/2QN1PPP/R1B1R1K1 w - -|c2b1 e4c3 d3f5 c3b1|1877|cmaacp|Ponziani_Opening_Other_variations|game/gzTP5loN#31|1746
+p2HKW|r2q1k1r/ppp2p1p/2bb3p/4RN2/8/2N4P/PP3PP1/R3Q1K1 b - -|d6e5 e1e5 h8g8 e5c5 d8d6 f5d6|1864|cmcqab|Ponziani_Opening_Jaenisch_Counterattack|game/TN94Eb7H/black#34|2834
+7ZXUf|2krr3/ppp1n1p1/2qb3p/3P1p2/2P1n1PP/3BBQ1R/PPK5/RN6 b - -|e7d5 f3f5 c8b8 f5d5 c6d5 c4d5|1839|cmcqabat|Ponziani_Opening_Other_variations|game/PMFxpwkV/black#36|5319
+NW5mE|r2qr1k1/1pp2pp1/1b5p/pN2R3/2P5/3b3P/PB3PP1/R2Q2K1 b - -|d3c4 e5e8 d8e8 d1g4 e8f8 g4c4|1813|cmcqab|Ponziani_Opening_Jaenisch_Counterattack|game/0s4612k7/black#34|7810
+vHgBK|1rb2k1r/pp2bppp/3p4/q7/5B2/6Q1/P2RBPPP/4K2R b K -|g7g6 f4d6 e7d6 g3d6 f8g7 d6b8 h8d8 b8f4|1885|cnapabcr|Ponziani_Opening_Jaenisch_Counterattack|game/NBHK2tKG/black#36|6293
+yVl5S|r1bq1rk1/ppp3b1/2np2B1/3n2N1/3P4/P6P/1P3PP1/R1BQR1K1 b - -|d8f6 d1h5 f6g6 h5g6 c8f5 g6h5|1818|cnbbcqaaasbf|Ponziani_Opening_Other_variations|game/3OnZQdYm/black#32|4051
+NocsM|r1bq1rk1/pppp1ppp/3b1n2/6N1/2Bn4/3Q4/PP3PPP/RNB2RK1 b - -|b7b5 c4f7 f8f7 g5f7 g8f7 d3d4|1898|cmarcqaa|Ponziani_Opening_Neumann_Gambit|game/bJVFgr90/black#20|8807
+G6ceG|r1bqr1k1/p1p2ppp/2pb1n2/6B1/Q3p3/2PP4/PP1N1PPP/R3KB1R w KQ -|d3e4 f6e4 d2e4 d8g5|1848|cmamaaascp|Ponziani_Opening_Leonhardt_Variation|game/P08sJEou#19|6665
+xvmTz|4r1k1/p1p2ppp/2pb3q/3p1B2/1P6/2PQ2P1/P2nrP1P/R1B2RK1 b - -|e8e3 c1d2 e3d3 d2h6|1824|cmabcp|Ponziani_Opening_Neumann_Gambit|game/U2Pligz1/black#34|3898
+NpnLF|r4rk1/ppp2ppp/2n2q2/4p3/2PnN1b1/3P1NP1/PP3PBP/R2Q1RK1 b - -|f6f5 f3d4 c6d4 f2f3 g4h5 g3g4 f5f4 g4h5|1840|cmapabcr|Ponziani_Opening_Jaenisch_Counterattack|game/Ef8eqyur/black#28|5845
+yU6vx|r1b2rk1/1pp2pp1/pb1p1q1p/3n1N2/3P4/3B1Q2/PP3PPP/R1B1R1K1 b - -|d5b4 f5h6 f6h6 c1h6|1814|cnarabcp|Ponziani_Opening_Other_variations|game/BvafEWWA/black#34|6082
+vcix7|r4rk1/2pqb2p/p1n5/1p1p1pp1/3PnB2/2P2Q2/PPBN1PPP/R4RK1 w - -|f3h3 g5f4 d2e4 d5e4|1809|cmaqabcp|Ponziani_Opening_Jaenisch_Counterattack|game/7zjZFwLq#27|2972
+yOZvP|r4rk1/ppp2ppp/8/3Q4/4P2q/1B2R2b/PP3P1P/RN4K1 w - -|d5b7 h4g5 e3g3 g5c1 b3d1 c1d1|1832|arcqbiblab|Ponziani_Opening_Neumann_Gambit|game/QmGaGWlG#29|1355
+g35XN|2kr1b1r/1pp2ppp/p1b5/P2p4/1q1Pn3/B4N2/3N1PPP/R2QR1K1 b - -|b4a4 d1a4 c6a4 a3f8 h8f8 a1a4|1885|cmamcqaa|Ponziani_Opening_Jaenisch_Counterattack|game/l4QWzQj1/black#28|2373
+b9Q6e|r6k/ppp1b1pp/2n1B1b1/4P3/5rP1/2Pq1N1P/PP1N1P2/R2Q1RK1 w - -|e6c4 f4c4 d2c4 d3c4|1828|cmabcp|Ponziani_Opening_Other_variations|game/712eUnum#31|2535
+6rr7w|3r2k1/p1pb1ppp/8/1p1P4/2P1n3/1P1p3P/P3rPP1/RNBK3R w - -|h1e1 e4f2|1816|bibjabco|Ponziani_Opening_Caro_Gambit|game/a7s3vacL#35|2055
+8fMpl|2k4r/pppr2bp/6b1/2n2p2/5P2/2P3NB/PP1B1P1P/2KR2R1 w - -|g3f5 c5d3 c1c2 d3f2 g1g6 h7g6 f5e7 c8d8|1884|cmapabcr|Ponziani_Opening_Jaenisch_Counterattack|game/Te2nt4TB#35|1043
+9MFIW|r1b1kb1r/ppp1qp1p/3p2p1/P1nPp3/8/2PB1N2/P4PPP/RNBQK2R w KQkq -|c1a3 c5d3 d1d3 e5e4 d3e3 e4f3|1874|cmapcqaaas|Ponziani_Opening_Neumann_Gambit|game/JfgtE1LG#19|2744
+DCUC4|r2qkbnr/2pb2pp/p1p5/3p1P2/3Np3/2PP4/PP3PPP/RNBQK2R w KQkq -|d1a4 c6c5 a4d1 c5d4 d1h5 e8e7|1842|cmcqab|Ponziani_Opening_Ponziani_Countergambit|game/ipvUTERl#17|7492
+BoHS4|r2qr1k1/ppp2ppp/2n2n2/4p2b/3P4/3B1N1P/PPQN1PP1/R3R1K1 w - -|d4e5 c6b4 c2c3 b4d3|1875|cmabcp|Ponziani_Opening_Other_variations|game/DZNOUjAm#27|1998
+WoJIT|r1b2rk1/ppp1np1N/3p2p1/4n3/3q4/P1NBR3/1P1Q1PPP/5RK1 b - -|g8h7 d3g6 f7g6 d2d4|1810|cnamabcp|Ponziani_Opening_Other_variations|game/14qSHRiw/black#32|1980
+FulAC|r6r/ppp1kppp/5n2/6B1/1b1P4/2N2P2/PP3P1P/R4RK1 b - -|h7h6 g5f6 e7f6 c3d5|1824|axcnabcp|Ponziani_Opening_Jaenisch_Counterattack|game/O6hH0R6U/black#30|1418
+sdpGh|r3r1k1/ppQ2ppp/8/n2q4/3P2b1/5N2/PP1N1PPP/R4RK1 w - -|f3e5 a8c8 c7f7 d5f7 e5f7 g8f7|1814|cmcqab|Ponziani_Opening_Other_variations|game/bNV5aGsg#29|1655
+GANUK|2kr1b1r/ppp3pp/3q4/4p3/8/8/PP2Q1PP/RNB1R1K1 w - -|e2e5 d6e5 e1e5 d8d1 g1f2 d1c1|1803|cmayapcqab|Ponziani_Opening_Jaenisch_Counterattack|game/O1CEKJgH#31|1154
+aGy4f|1r2k2r/p2qn1pp/2pb1p2/5b2/2QN3B/2N5/PP3PPP/R4RK1 w k -|f1e1 b8b4 c4c6 b4d4|1842|cnabcpav|Ponziani_Opening_Other_variations|game/7bDgQFwa#37|3263
+ThqtQ|r3r1k1/pppq1ppp/2nbb3/3n4/3P4/P1N2N2/1P2BPPP/R1BQR1K1 b - -|d5f4 c1f4 d6f4 d4d5|1828|cnabcp|Ponziani_Opening_Jaenisch_Counterattack|game/LYNRE11f/black#24|12463
+1e78M|2k3nr/ppp2pRp/2n5/8/6Q1/8/PP1Nrq1P/2KR4 b - -|e2e6 g7g8 h8g8 g4g8 c6d8 g8d8 c8d8 d2e4 d8e7 e4f2|1847|cmambaabataucr|Ponziani_Opening_Other_variations|game/kuLSDQHr/black#34|1555
+raOWW|r1bq1rk1/pppp1ppp/8/n2P4/4n3/P1P2N2/1B2BPPP/R2QK2R b KQ -|d7d6 d1a4 e4c5 a4a5 b7b6 a5b4|1890|cmapcqaaaw|Ponziani_Opening_Other_variations|game/qX8wuaPo/black#22|4119
+7xYur|r1bq1b1r/pp3kpp/2pP1n2/4Nn2/8/2N5/PP3PPP/R1BQK2R b KQ -|f7g8 d1b3 f6d5 c3d5 c8e6 d5e7 d8e7 d6e7|1804|ajcmaraacr|Ponziani_Opening_Jaenisch_Counterattack|game/vNTpr1XN/black#24|5553
+iYDWc|r2qkb1r/p1pb1pp1/1pn2n1p/1Q2p3/3PP3/3P1N2/PP2BPPP/RNB2RK1 w kq -|f3e5 c6d4 b5c4 d4e2|1885|cmapaacp|Ponziani_Opening_Jaenisch_Counterattack|game/9obEUKyB#21|15608
+zWcgq|r1bk1b1r/ppp2Bpp/5p2/8/3p2nB/1Q6/PP3PPq/RN2RK2 b - -|h2h4 e1e8 d8d7 b3e6|1882|bibkaacpce|Ponziani_Opening_Jaenisch_Counterattack|game/7VHi2dmE/black#30|2973
+ew9nN|2kr3r/pppq1ppp/2n5/3pP1B1/3P3n/P1Q2P2/1PB2P1P/R3K2R b KQ -|c6d4 g5h4 d4c2 c3c2|1861|cmaqabcp|Ponziani_Opening_Other_variations|game/g8wjnFAC/black#30|3104
+vZut1|r1bqk2r/pppp1ppp/2n5/4P3/1b1P4/2B2N2/PP3PPP/R2QKB1R b KQkq -|d7d6 c3b4 c6b4 d1a4 b4c6 d4d5|1859|cmapcqaa|Ponziani_Opening_Other_variations|game/pOJINX9I/black#18|6852
+EMbV9|r2qk2r/1pp2pp1/p2b1n1p/4n3/4P3/2P1Q1P1/PP3P1P/RNB1KB1R w KQkq -|f1h3 d6c5 e3e2 e5d3|1887|cnaacp|Ponziani_Opening_Other_variations|game/HEvitq7K#21|2801
+5Trwv|1r3rk1/p1p3pp/2p5/3pPpq1/3Pn1b1/8/PPQN1PPP/RN3RK1 w - -|f2f3 g5e3 g1h1 e4f2 f1f2 e3f2|1889|cnarcqab|Ponziani_Opening_Jaenisch_Counterattack|game/ZrxH0OjT#29|10465
+jXiOT|r1b1k2r/ppp1q2p/2np1p1n/3PP1p1/1b6/2N1BN1P/PP3PP1/R2QKB1R b KQkq -|c6e5 d1a4 c8d7 a4b4|1829|cnapaacp|Ponziani_Opening_Jaenisch_Counterattack|game/Qamruot3/black#24|4498
+ZER0L|r1bqr1k1/ppp2ppp/3b1n2/1P6/2PQ4/5N2/PB2NPPP/R4RK1 w - -|e2f4 e8e4 d4d3 e4f4|1811|cnbdabcp|Ponziani_Opening_Jaenisch_Counterattack|game/9mhIVN0v#33|10238
+Md5ef|1r2k1r1/ppp2p1p/3qbp2/3pn3/5Q2/P7/1B1NBPPP/R4RK1 w - -|f4f6 g8g2 g1g2 e6h3 g2h3 d6f6|1822|cmaxamarcqabau|Ponziani_Opening_Jaenisch_Counterattack|game/XuMAdthw#31|4601
+rOZlN|3rk2r/ppp2pQp/5B2/8/4q1b1/2P5/PPK2PPP/RN3B1R w k -|c2b3 g4d1 b3a3 e4a4|1863|bibkabcp|Ponziani_Opening_Jaenisch_Counterattack|game/X5d0lOXA#29|1478
+kPwVi|r2qk3/1pp2pp1/p1p5/2b1N3/4R1p1/2P5/PP1P1PP1/RNBQ2Kr w q -|g1h1 d8h4 h1g1 h4f2 g1h2 f2h4|1819|arcqbiblab|Ponziani_Opening_Jaenisch_Counterattack|game/UWoLKzzt#23|1755
+8XNf4|r1b1kb1r/ppp2ppp/8/3nP3/2BPq3/2N5/PP4PP/R1BQ1K1R b kq -|d5e3 c1e3 e4e3 c3d5|1815|cnaacp|Ponziani_Opening_Jaenisch_Counterattack|game/JSZ5a2kY/black#24|2481
+pDwzM|r3k2r/ppp1bp2/2np1n2/4pNpp/4P3/2PP3q/PP2BP1N/R1BQ1RK1 w kq -|e2f3 f6g4 f3g4 h5g4|1893|cmabcp|Ponziani_Opening_Jaenisch_Counterattack|game/wjqVhzek#27|11648
+U5Lf9|2k2r1r/ppp3pp/3p2n1/7q/3PPpb1/2P2N2/PPB2BPP/R2QR1K1 w - -|d4d5 g6e5 f3e5 g4d1 c2d1 h5e5|1836|cmcqab|Ponziani_Opening_Other_variations|game/rRIVB1ZF#35|6432
+T81Xc|r3r3/pppb1kpp/2nb4/7q/2PN1p2/5N2/PP1B1PPP/R2QR1K1 w - -|f3e5 e8e5 d1h5 e5h5|1859|cmabcp|Ponziani_Opening_Ponziani_Countergambit|game/pjoY7qJT#31|4082
+sZ4Or|r3k2r/p1p2ppp/2pb1q2/3p4/4n3/2P5/PP1P1PPP/RNBQR1K1 w kq -|d2d3 f6f2 g1h1 f2h4 g2g3 d6g3|1899|cnarcqabas|Ponziani_Opening_Neumann_Gambit|game/GEmakdGq#21|5396
+4yhXx|rnbq3r/1pppnkp1/pb5p/4P3/4N3/1Q3N2/PP3PPP/R1B1K2R b KQ -|f7g6 f3h4 g6h7 e4f6 g7f6 b3f7|1852|bxcqbiblaaau|Ponziani_Opening_Other_variations|game/FAloJLVm/black#26|6179
+MpN17|r1bqkbr1/pp2npnQ/3p1Bp1/2p1P3/3P2P1/5N1P/PP3P2/RN2KB1R w KQq -|h7g8 d8a5 b2b4 a5b4 b1d2 e7g8|1802|cmcqab|Ponziani_Opening_Jaenisch_Counterattack|game/6JqtTVYk#27|1280
+U7ULS|r1b1k2r/ppp2ppp/8/4q3/2nn4/2Q5/PP1N1PPP/R2KR3 b kq -|d4e2 e1e2 c8g4 f2f3 e5e2 d1e2|1859|cmcqabas|Ponziani_Opening_Jaenisch_Counterattack|game/XPrAqu8o/black#30|3234
+eeGnu|r1b1k1r1/ppppn2Q/1b3p2/8/4P3/2Nq4/PP1B1PPP/2KR3R b q -|d7d6 c3d5 d3d5 e4d5|1867|cmabcp|Ponziani_Opening_Other_variations|game/vVyADCel/black#28|7148
+15LAz|r1b1k2r/pp1pqppp/2pb4/1B2n3/4Q3/2P2N2/PP3PPP/RNB1K2R w KQkq -|b5a4 e5d3 e1f1 e7e4|1813|cnamaaascp|Ponziani_Opening_Jaenisch_Counterattack|game/PwoIX08n#17|4001
+amLka|2rqkb1r/p2nnp1p/2pQ2p1/8/B3PP2/8/PP3P1P/RNB2RK1 w k -|f1d1 e7d5 d6c6 c8c6|1835|cmabcpaw|Ponziani_Opening_Other_variations|game/rkVmghbr#27|4371
+LIw1p|r3r1k1/ppp2ppp/2n2q2/3p1b2/3Pn3/P1PBBN2/2Q2PPP/R4RK1 b - -|f6g6 f3h4 g6h5 h4f5 h5f5 f2f3 e4f6 d3f5|1819|cnabcr|Ponziani_Opening_Jaenisch_Counterattack|game/vUC678p6/black#26|2196
+6sK98|r2nk2r/ppp2pp1/3bbn1p/4N3/4PB2/2PB4/PP3PPP/RN2K2R w KQkq -|e5g6 f7g6 e4e5 f6d5|1883|cmaqaacp|Ponziani_Opening_Other_variations|game/n0O691v3#19|4204
+IC5rn|r1bqk2r/ppp2ppp/2np4/3P4/1b2n3/2N2N2/PP2BPPP/R1BQK2R b KQkq -|c6e5 d1a4 e5d7 a4b4|1826|cmapaacp|Ponziani_Opening_Jaenisch_Counterattack|game/Dm9Y77Yp/black#18|8012
+64qzO|r3r1k1/ppp2ppp/5n2/7q/2Pn2b1/5N1P/P2BBPP1/R2Q1RK1 w - -|h3g4 f6g4 d2f4 d4e2 d1e2 e8e2|1852|cmapcqab|Ponziani_Opening_Other_variations|game/QSjQyS6P#27|8072
+wtde0|5rk1/p1prnppp/2p5/2Pq4/1P1p2Q1/P4N2/5PPP/4RRK1 b - -|d4d3 e1e5 f8d8 e5d5|1810|cnabcp|Ponziani_Opening_Other_variations|game/F1fKuMzD/black#38|1404
+b2CfM|r3k2r/pppbqppp/3p4/3Pn3/1Q6/2N2P2/PP2BP1P/R1B1K2R w KQkq -|e1f1 d7h3 f1e1 e5d3|1853|cnabascp|Ponziani_Opening_Jaenisch_Counterattack|game/zn2jfjJJ#25|1802
+pxRoG|r1b1k2r/1pp1qppp/1bnp4/p2Pp3/4n3/P1P2N1P/1P2BPP1/RNBQ1RK1 b kq -|c6d8 d1a4 c8d7 a4e4|1827|cmapaacp|Ponziani_Opening_Jaenisch_Counterattack|game/qn8f13r8/black#20|19277
+d4mQ4|2kr3r/pppqbpp1/5n2/3P2B1/1nP3bp/2N2N2/PP2BPPP/RQ2K2R w KQ -|a2a3 g4f5 b1c1 b4c2|1812|cmabcp|Ponziani_Opening_Other_variations|game/PInx20Bs#27|17737
+5gPkg|r2qr1k1/1pp2ppp/pnn3b1/8/3P4/1N3N1P/PPQ1BPP1/R3R1K1 w - -|e2d3 c6b4 e1e8 d8e8 c2c7 b6d5|1899|cmcqab|Ponziani_Opening_Jaenisch_Counterattack|game/CtYZQl3i#35|1532
+Clyjr|r3kb1r/pppq1ppp/2n5/3NPb2/Q2Pn3/3B1N2/PP3PPP/R1B2RK1 w kq -|d5c3 e4c3 d3f5 c3a4 f5d7 e8d7|1861|cmcqaa|Ponziani_Opening_Jaenisch_Counterattack|game/O1yIDju7#23|4623
+HU01m|r2q2r1/p1p1kp1p/2Q1b3/3pP3/3P2p1/5N2/PP3PPP/2R2RK1 w - -|c6c7 d8c7 c1c7 e7d8 c7c3 g4f3|1842|cmcqcsabas|Ponziani_Opening_Jaenisch_Counterattack|game/ciWVegFJ#33|2450
+5GJVL|r1bq1rk1/bpp2p2/p1n4p/4P1pn/8/5NB1/PPB1QPPP/RN3RK1 b - -|c8g4 e2e4 f7f5 e5f6|1868|cnciabcp|Ponziani_Opening_Jaenisch_Counterattack|game/NkZvAbmG/black#28|2370
+Q9C3T|r3k1r1/ppp2p1p/4Pq1B/8/2p5/5nP1/PP3P1P/RN1QR1K1 w q -|g1g2 f3e1 d1e1 f6h6 e6f7 e8f7|1834|cmcqab|Ponziani_Opening_Other_variations|game/l5nnkdp9#35|780
+4K83b|r1bq2kr/ppppb1pp/1nn5/4P1N1/3p1P2/2P5/PP4PP/RNBQ1RK1 b - -|e7g5 d1b3 g8f8 f4g5|1866|cnambabearaacp|Ponziani_Opening_Jaenisch_Counterattack|game/97PZ9kka/black#20|604
+U9BRU|2kr1b1r/ppp2ppp/2n2n2/1Nq5/2PPp1b1/5N2/PP2BPPP/R1BQ1RK1 b - -|c6d4 f3d4 g4e2 d1e2|1825|cmaacp|Ponziani_Opening_Other_variations|game/lYZN06TU/black#22|292
+07c0w|r1b2rk1/ppp1qpp1/3bnn1p/3pp3/4P2N/2PP3P/PPQ1BPPK/RNB3R1 b - -|f6e4 h4f5 e7f6 d3e4|1884|cmbeaacp|Ponziani_Opening_Jaenisch_Counterattack|game/e8IftCot/black#22|523
+vAtC6|r2q1rk1/ppp2ppp/1nn5/4p1Bb/1b1PN3/1B3N1P/PP3PP1/R2Q1RK1 b - -|d8d4 f3d4 h5d1 d4c6 d1b3 c6b4|1850|cmcqab|Ponziani_Opening_Jaenisch_Counterattack|game/yR7CfVRU/black#26|223
+7J8Fl|r3kb1r/ppp1npp1/3p1n2/3Pp2p/P3P3/2PB1N1q/1P3P2/RNBQ1RK1 w kq -|f3h2 f6g4 h2f3 e7g6|1863|cmbbaacp|Ponziani_Opening_Other_variations|game/XGg5iODx#21|372
+F3W9l|r1bqr1k1/ppp2ppp/3p4/4n3/3PQ3/P1P5/4BPPP/R1B1K2R b KQ -|c8g4 d4e5 g4e2 e4e2 e8e5 c1e3|1896|cmcqab|Ponziani_Opening_Other_variations|game/4OgI6eR4/black#26|405
+NVUyA|r2qkb1r/ppp2ppp/1nn5/8/3Pp1b1/1BP2N2/PP3PPP/RNBQ1RK1 w kq -|b3f7 e8f7 f3g5 d8g5|1823|cmaqaacp|Ponziani_Opening_Neumann_Gambit|game/YOGgAytJ#17|427
+Gd7tZ|r3r1k1/ppp2ppp/2nb1q2/8/3P2b1/2PBBN2/P4PPP/R2Q1RK1 w - -|d3h7 g8h7 f3g5 f6g5 e3g5 g4d1|1806|cnaqcqab|Ponziani_Opening_Jaenisch_Counterattack|game/H5n7TQ53#25|1415
+N2XR1|1r1q1knr/pppbbBpp/3p4/n7/3PP3/1QN2N2/PP3PPP/R1B1K2R w KQ -|b3d5 c7c6 d5h5 g8f6 h5h4 f8f7|1870|aa|Ponziani_Opening_Other_variations|game/QUEMCPAs#21|855
+8xwVI|r4rk1/bpp2pq1/p1np2n1/3N3P/3PP1b1/5N2/PP1QBPPK/R4R2 b - -|g6e7 h5h6 g7g6 f3h4|1841|cmabcp|Ponziani_Opening_Other_variations|game/A0SFozSN/black#36|853
+DwoYe|3r3r/1kpp1pp1/pp3q1p/1N2b3/Q7/P7/1P1B1PPP/R4RK1 w - -|a4e4 d7d5 e4d3 a6b5|1890|cmbbabcp|Ponziani_Opening_Jaenisch_Counterattack|game/K9l3gxsq#33|541
+fFMCi|r1b4r/p1Bk1ppp/3p4/2p5/8/2P2B2/PP3PPP/RN3nK1 b - -|c8b7 f3b7 a8e8 g1f1|1879|cmaqabcpaw|Ponziani_Opening_Jaenisch_Counterattack|game/KIR8G6aT/black#30|2096
+gpgAQ|3r1rk1/ppp2ppp/1bn2n2/4pq2/2P5/1N1PB3/PP2BPPP/R2Q1RK1 b - -|c6d4 c4c5 d4e2 d1e2|1850|cmabcp|Ponziani_Opening_Other_variations|game/D1eUcmYk/black#26|554
+orF5e|r1b1k1nr/p1p5/2pb1qp1/3p4/Q3p3/2P5/PP1PBPPP/RNB1K2R b KQkq -|h8h2 a4c6 e8f8 h1h2|1856|cnapbeaacp|Ponziani_Opening_Ponziani_Countergambit|game/BXnvnR9X/black#22|399
+BXOpz|r3k2r/ppp2ppp/2n1bn2/4p3/PbP1q3/5N1P/1P1PBPP1/RNBQ1RK1 b kq -|e8c8 d2d3 e6c4 d3e4|1888|cnabcp|Ponziani_Opening_Other_variations|game/m1gz1LAW/black#18|455
+8yZEO|r3r1k1/pppq2pp/2n2p2/3np3/6b1/2PP1N2/PP1BBbPP/RN1Q1R1K b - -|f2e3 c3c4 d5f4 d2e3 f4e2 d1e2|1834|cmcqab|Ponziani_Opening_Jaenisch_Counterattack|game/blFQPuyC/black#26|705
+SMZef|rnb1k2r/pp3Npp/1b3q2/3n4/8/8/PP3PPP/RNBQ1RK1 w kq -|d1d5 f6f7 f1e1 e8f8 d5d6 f8g8|1826|cncqaa|Ponziani_Opening_Other_variations|game/6gqRqFbf#27|305
+MC4tk|r1bqr1k1/p3bp1p/2pp2pB/3n4/4Q2P/2PB4/PP1N1PP1/2KR3R b - -|e7h4 e4h4 d8h4 h1h4|1802|ab|Ponziani_Opening_Jaenisch_Counterattack|game/KQx4MXgW/black#34|599
+hiJFi|r2q1rk1/ppp3pp/2nb4/8/3PB1b1/5N2/PP3PPP/R1BQ1RK1 w - -|e4h7 g8h7 f3g5 d8g5 c1g5 g4d1|1880|cmaqcqaa|Ponziani_Opening_Jaenisch_Counterattack|game/mmuGHkbC#25|389
+QDtQ8|r3k2r/pppqbp2/2Pp1n1p/4p2b/PP2P3/2P1Bp1P/2BN1PP1/R2QK2R b KQkq -|f3g2 c6d7 f6d7 h1g1|1827|ajcmabcp|Ponziani_Opening_Jaenisch_Counterattack|game/t4dtFCXB/black#26|618
+NRxc0|r1bq1r2/ppppnpp1/2n3k1/4P1N1/1b1P2Q1/2N5/PP3PPP/R1B1K2R b KQ -|d7d6 g5e6 g6h7 g4g7|1866|ambibkaacp|Ponziani_Opening_Jaenisch_Counterattack|game/gGOWbd0X/black#22|320
+1K8aG|r3r1k1/pppq1ppp/2nb4/1B6/Q2P4/2P4P/PP3PPn/RNB1R1K1 w - -|c1e3 h2f3 g1f1 f3e1|1832|cmarabcp|Ponziani_Opening_Other_variations|game/JjFYIaxL#27|653
+6dseI|r1b1k1nr/ppp2ppp/2n1q3/8/Q2P4/2N2N2/PP1K1PPP/R4B1R b kq -|g8f6 a1e1 e8g8 e1e6|1811|cnabascp|Ponziani_Opening_Other_variations|game/aT3cgVwZ/black#22|329
+9nk0b|r5k1/pp4pp/2np2rn/4p2q/5p2/2PP3P/PPQBBPKN/R3R3 w - -|h2g4 h6g4 e2g4 g6g4|1804|cnabcp|Ponziani_Opening_Jaenisch_Counterattack|game/0z0PrkMG#37|600
+ZDddq|2k4r/1ppr1ppp/p5n1/5Q2/3P4/P1q1B3/P4PPP/R3R1K1 b - -|h8e8 e3d2 c3a1 e1a1|1844|cmabascp|Ponziani_Opening_Other_variations|game/BUuALzVJ/black#34|273
+Jimh4|r4rk1/ppp3pp/2nq4/2bp4/3Pp3/1BP2p1P/PP2Q1P1/RNB1R2K w - -|d4c5 f3e2 c5d6 f8f1 h1h2 f1e1|1813|ajcmayarcqab|Ponziani_Opening_Neumann_Gambit|game/MXCqLkx2#33|475
+XYBKE|rnb1k1nr/1pppq1pp/1b3p2/1B2N3/3PP1Q1/2P5/P4PPP/RNB1K2R w KQkq -|g4h5 g7g6 e5g6 e7e4 b5e2 e4g6|1836|cmbbcqaaav|Ponziani_Opening_Other_variations|game/986pXZQm#19|781
+7IcxM|r3kb1r/ppp2ppp/2n1b3/4n1N1/1q3P2/2N3P1/PP2Q2P/2KR1B1R b kq -|e5c4 g5e6 b4b2 e2b2 c4b2 e6c7|1864|cncqab|Ponziani_Opening_Jaenisch_Counterattack|game/lA6xyDFK/black#28|848
+yndw0|2rqr1k1/p1p1bp1p/2p3pQ/3pB2n/3P4/2P2P2/PP1N1P1P/2KR2R1 b - -|e7f6 h6h5 f6e5 d4e5|1812|cnabascp|Ponziani_Opening_Neumann_Gambit|game/S5itxx7q/black#36|647
+ziRkL|r1b1k2N/ppp1q1pp/2n5/4p3/4p1n1/1BP5/PP1P1KPP/RNBQ3R w q -|f2g3 e7g5 h1f1 g4e3 g3f2 e3d1|1854|cmambaaocqab|Ponziani_Opening_Neumann_Gambit|game/DDVURTkz#19|995
+G4jZG|r1b1k2r/ppp2ppp/2n5/8/1bBP4/1QN1qN2/PP4PP/R2K3R b kq -|c8g4 h1e1 g4f3 g2f3 e3e1 d1e1|1876|cncqabas|Ponziani_Opening_Other_variations|game/1li0HRMM/black#24|827
+3M9pA|r2q1rk1/pppbbppp/5n2/1B1Pp1B1/4P3/2N5/PPQ2PPP/R3K2R b KQ -|f6e4 g5e7 d8e7 c2e4 d7b5 c3b5|1813|cmbecqab|Ponziani_Opening_Jaenisch_Counterattack|game/JzCdi0zk/black#22|744
+8QWc4|r1b1r1k1/ppp2ppp/6N1/8/5q2/P7/1P2QPPP/3R1RK1 b - -|c8g4 e2e8 a8e8 g6f4 g4d1 f1d1|1830|cmcqab|Ponziani_Opening_Jaenisch_Counterattack|game/C1AUNW3o/black#34|283
+2dZqf|r1b2r1k/ppp2pp1/3b1n2/4q1N1/3nB3/6PP/PP3P2/R1BQR1K1 b - -|f6e4 d1h5 h8g8 h5h7|1806|arbibkaacp|Ponziani_Opening_Jaenisch_Counterattack|game/IcdHgFXr/black#34|346
+PoY2u|5r1k/pp2n1pp/2pq4/3n4/1PB3r1/2PQ1N2/P4PPP/3R1RK1 w - -|f1e1 g4g2 g1g2 d5f4 g2h1 f4d3|1800|cmaxapcqabau|Ponziani_Opening_Ponziani_Countergambit|game/c35mxEBB#37|309
+lmztk|r3kb1r/ppq3pp/2n1b3/5pB1/4N3/2p2N2/PP2QPPP/R3KB1R b KQkq -|f5e4 e2e4 c3b2 e4e6 c7e7 e6e7|1862|cmaocqcsaaas|Ponziani_Opening_Jaenisch_Counterattack|game/mC6IJfxD/black#22|348
+lDB3y|r1bqk2r/pppp1ppp/1bP2n2/3Qp3/8/2P2N2/PP2K1PP/RNB2B1R w kq -|c6b7 f6d5 b7a8q c8a6|1876|cmcsaacp|Ponziani_Opening_Vukovic_Gambit|game/1cZV7Kl7#17|670
+AvCIz|r1b2rk1/pp3ppp/3p1b2/8/8/q2B1N2/P2B1PPP/R2QK2R w KQ -|d2c1 a3c3 e1e2 c3a1|1822|cmapaacp|Ponziani_Opening_Neumann_Gambit|game/jkGlMeJ0#29|313
+UJglS|3r1rk1/ppp3pp/2n1bp2/2q1p3/4P3/2P1PN1P/PP2B1P1/R1Q2RK1 b - -|e6c4 b2b4 c4e2 b4c5|1826|cmcsabcp|Ponziani_Opening_Jaenisch_Counterattack|game/NYfRq5Xn/black#30|760
+f7h6H|r2qk2r/1pp1bppp/p1n5/3n4/B2P2b1/2N2N2/PP3PPP/R1BQR1K1 b kq -|e8g8 c3d5 d8d5 a4c6 b7c6 e1e7|1856|alcncqaa|Ponziani_Opening_Jaenisch_Counterattack|game/xoRjdsg9/black#24|225
+Ydf0V|4rrk1/pp4pp/1qpb1p2/3pn2b/1P3Q2/1NP4P/P1B2PP1/R1B2R1K b - -|e5d3 f4d6 d3f2 h1h2|1892|cmbbabcp|Ponziani_Opening_Jaenisch_Counterattack|game/0pCA5KHH/black#34|231
+RkkEl|r1bqr1k1/p1p4p/1p3ppB/2b1P1N1/3Q4/2P5/PP4PP/RN3RK1 w - -|e5f6 c5d4 c3d4 d8d4 g1h1 d4f6|1802|cncqaa|Ponziani_Opening_Jaenisch_Counterattack|game/qhgPEHN5#37|952
+c68Fi|r1bqk2r/ppp2ppp/1bnp1n2/8/3PP3/4BN2/PP2BPPP/RN1Q1RK1 b kq -|f6e4 d4d5 b6e3 f2e3|1838|cmaacp|Ponziani_Opening_Other_variations|game/8uQEG8Eu/black#16|1463
+8lQVU|r2qk1nr/ppp3pp/6n1/3p3Q/8/P1PB3P/5PP1/R1B1K2R b KQkq -|g8f6 d3g6 e8f8 h5h4|1808|cmabcp|Ponziani_Opening_Other_variations|game/PZYj6kWs/black#28|330
+MD7bj|r1b1k2r/ppp2pp1/1bq2n1p/4p3/2N1P2B/2P4P/PPQ1B1P1/R4K1R b kq -|f6e4 c4e5 e4g3 h4g3|1877|cmabcp|Ponziani_Opening_Jaenisch_Counterattack|game/Cg1IccDa/black#30|1183
+rJrHx|2krr3/pppq1ppp/2n5/6b1/3P4/2P1PQP1/PP4BP/RN2K2R w KQ -|e3e4 e8e4 f3e4 d8e8|1810|cmayabasaucp|Ponziani_Opening_Other_variations|game/GZzU60DX#27|648
+Kv9DG|r1b4k/ppp1nBr1/3qP2p/2bp1p2/8/2P2N1P/PPQ2PP1/RN3RK1 w - -|f1e1 d6g3 g1f1 g3g2|1811|cmarabascp|Ponziani_Opening_Neumann_Gambit|game/acF5qRnb#35|969
+XasaT|r1bqk2r/1pp2ppp/2np4/p2P4/4n3/P3PN1P/1P4P1/RN1QKB1R b KQkq -|c6e5 d1a4 c8d7 a4e4|1857|cmapaacp|Ponziani_Opening_Other_variations|game/ktYZpDcg/black#22|891
+ifxzA|r2q1rk1/ppp3pp/2npb3/4p3/6Pn/2PPPN1P/PP1NBQ2/2KR3R b - -|e6a2 f2h4 d8h4 f3h4|1851|cmabcp|Ponziani_Opening_Jaenisch_Counterattack|game/xg7G3Gvm/black#28|959
+TieKn|2rq1rk1/4bppp/bp1p4/3Pp2n/1pN1P3/3QB2P/P2N1PP1/R4RK1 w - -|e3b6 d8b6 c4b6 a6d3|1846|cnabcp|Ponziani_Opening_Jaenisch_Counterattack|game/79h8HqW4#37|862
+Fl37c|r1b2rk1/p1p2Bp1/2p4p/6q1/8/1QP5/P4PPP/4RRK1 b - -|f8f7 e1e8 g8h7 b3f7 c8h3 f7g8|1897|cnbccqab|Ponziani_Opening_Other_variations|game/1wnCZ5tE/black#36|738
+zLXD7|5rk1/ppp2ppp/2n1qb2/3r4/2PP4/4BQ2/PP3PPP/RN3RK1 b - -|c6d4 f3d5 d4e2 g1h1 e6d5 c4d5|1810|cmcqab|Ponziani_Opening_Other_variations|game/0hwkG1jv/black#30|688
+8fGxp|r1b2rk1/ppp1n1pp/2n5/1B3pB1/Q2Pq3/8/PP1K1PPP/R3R3 b - -|e4d4 a4d4 c6d4 b5c4|1869|cmabcp|Ponziani_Opening_Other_variations|game/ARsnJmb7/black#30|915
+I6MuO|r1bq1rk1/ppb1Rpp1/2p4p/8/3P4/2PB1Q2/P2B1PPP/4R1K1 b - -|c8e6 f3e4 e6f5 e4f5|1801|cnabcp|Ponziani_Opening_Jaenisch_Counterattack|game/jRfm5Bv5/black#34|148
+CTZvt|r1bqkb1r/ppp2ppp/2np1n2/4P3/3P4/1Q3N2/PP3PPP/RNB1KB1R b KQkq -|c8e6 b3b7 e6d7 e5f6|1821|cnaacp|Ponziani_Opening_Jaenisch_Counterattack|game/Djlsar2k/black#16|170
+YmsEM|1k1r1b1r/2pqn1pp/Q1n2p2/1N2pb2/8/2PPBN2/PP3PPP/R4RK1 b - -|d7c8 e3a7 b8a8 b5c7 c8c7 a7b6|1859|cmbcambacqabatau|Ponziani_Opening_Steinitz_Variation|game/MORmSJnb/black#28|66
+DTFi7|r1b2rk1/4bppp/8/p1Pn4/Q3pB2/2q4P/P2NBPP1/R4RK1 w - -|f1c1 d5f4 c1c3 f4e2 g1h1 e2c3|1855|cmapcqabau|Ponziani_Opening_Other_variations|game/i7k787Xn#31|175
+Ownxo|r2qkb1r/ppp2ppp/1nn5/4N3/3P2b1/1BN5/PP3PPP/R1BQK2R b KQkq -|g4d1 b3f7 e8e7 c1g5 e7d6 c3e4|1871|akcqbiblaa|Ponziani_Opening_Jaenisch_Counterattack|game/TYQ3FS00/black#20|86
+Wocmo|r3k2r/pppq1ppp/2nb4/3n4/Q2P4/2P5/PP3PPP/RNB1KB1R w KQkq -|f1c4 d5b6 a4b3 c6a5|1869|cmabcp|Ponziani_Opening_Leonhardt_Variation|game/sTPtWKq8#17|219
+I0eFL|r2qk2r/pp1bbppp/8/3Pp3/6n1/2N3Q1/PP1P1PPP/R1B1KB1R w KQkq -|f1e2 e7h4 g3f3 h4f2|1899|cmakaacp|Ponziani_Opening_Caro_Gambit|game/8x4SsB9l#23|96
+f59Tg|r2q1rk1/p1p2pp1/2pb4/3pQ2p/5B2/2PP3b/PP3P1N/RN2R1K1 w - -|e5e3 f8e8 e3e8 d8e8 e1e8 a8e8|1881|cmcqaa|Ponziani_Opening_Neumann_Gambit|game/1p8sDNfT#33|136
+5xUWz|r2q1rk1/ppp2ppp/1b5n/4pbN1/2BnN3/6QP/PP3PP1/R1B2RK1 b - -|d4e6 g5e6 f7e6 c1h6|1810|cmamabascp|Ponziani_Opening_Other_variations|game/XSZl9rZ3/black#28|133
+ILoOW|N2k2nr/pp2bppp/3p4/7Q/2BPq3/4B3/PP3P1P/R3Kb2 w Q -|h5f7 f1c4 f7c4 e4h1 e1e2 h1a1 c4c7 d8e8 c7c8 e8f7|1885|cnabavcr|Ponziani_Opening_Other_variations|game/YHfuefN9#29|818
+JrDwj|r1bq2k1/pp2nr1p/2p2p1B/3p4/3P4/nP1B1N2/P3QPPP/4R1K1 b - -|e7f5 e2e8 f7f8 h6f8 d8e8 e1e8|1893|cmarcqab|Ponziani_Opening_Other_variations|game/bUDIw20D/black#36|198
+lxEnY|r2q1rk1/2p1bpp1/p4n1p/1p1P4/7B/1QN5/PP3PPP/R3R1K1 b - -|f6d5 h4e7 d5e7 a1d1 d8b8 e1e7|1898|cnapcqab|Ponziani_Opening_Other_variations|game/IVDtts7X/black#36|132
+tY1XE|r2k3r/pppqb1Np/2np1np1/8/8/P1P2Q1P/1P3PP1/RNB1K2R b KQ -|e7f8 f3f6 d7e7 g7e6|1854|cmaqaacp|Ponziani_Opening_Neumann_Gambit|game/cFG6M2mu/black#28|179
+sDjHx|r1b2k1r/ppp2ppp/1b3qn1/1B1PN3/5P2/2N5/PP2Q1PP/R3K2R b KQ -|g6f4 e5g6 h7g6 e2e8|1843|aybibkabaucp|Ponziani_Opening_Other_variations|game/B6XKv8FT/black#28|161
+WIF8S|5b1r/Qb2kppp/8/1q2N3/8/2P5/PP1PnPPP/RNB2R1K w - -|a7e3 e2g3 f2g3 b5f1 e3g1 b7g2|1814|amapcqbiblab|Ponziani_Opening_Neumann_Gambit|game/orGBPQuU#31|131
+Dfyfk|r2qkb1r/pp3ppp/4bn2/2p5/2B1Q3/2P5/PP3PPP/RNB2RK1 w kq -|e4b7 e6c4 f1e1 c4e6|1803|cmaqaacp|Ponziani_Opening_Neumann_Gambit|game/nd0oBvfe#21|153
+HAtbG|2kr3r/ppp2ppp/1bn2n2/3q4/1PP3b1/3p1N2/P2N1PPP/R1BQRBK1 b - -|d5h5 c4c5 b6c5 b4c5|1836|cmabcpaw|Ponziani_Opening_Other_variations|game/USvJlVG1/black#24|178
+aoX12|r4rk1/1pp2ppp/2np1n2/p1b1p1B1/P3P3/2PP1N1q/1PQ1BP2/RN3RK1 w - -|f3h2 h3g3 g1h1 g3g5|1837|cmabascp|Ponziani_Opening_Jaenisch_Counterattack|game/JYpxzCAD#23|153
+ekVZf|r1b2rk1/ppp1qpp1/2n5/6NQ/1b6/2N2n1P/PP3PP1/R1B1R1K1 w - -|g2f3 e7e1 g1g2 c8f5|1854|cnaqaraacp|Ponziani_Opening_Other_variations|game/ZLw715v6#31|158
+tViQc|r1bq1rk1/pppp1ppp/2n5/3P4/1b2n3/2N2N2/PP1B1PPP/R2QKB1R b KQ -|e4c3 b2c3 f8e8 f1e2 b4c5 d5c6|1851|cmcqaa|Ponziani_Opening_Jaenisch_Counterattack|game/cyPsuyzz/black#16|170
+unfJ3|r1b2rk1/pppq1ppp/1nn5/6BQ/3p4/1B6/PP1N1PPP/R3R1K1 b - -|d7g4 h5f7 f8f7 e1e8|1870|arbibkabasaucp|Ponziani_Opening_Jaenisch_Counterattack|game/yuanQuzM/black#28|115
+GZOjO|2k4r/ppp2ppp/3b1q2/8/4P3/1Q6/PP2BP1P/1K1R4 b - -|d6h2 b3h3 c8b8 h3h2|1827|cmacapcp|Ponziani_Opening_Jaenisch_Counterattack|game/0FvTpmAY/black#36|86
+Dn10J|r1bq1r1k/ppp1b1pB/8/4p3/8/8/PPQ3PP/RNB2RK1 w - -|h7d3 d8d4 g1h1 f8f1 d3f1 e7c5 c2c5 d4c5|1820|cmbcaabfcr|Ponziani_Opening_Jaenisch_Counterattack|game/QFEbn2Gy#29|185
+A1myR|r4rk1/pp1qn1p1/2p3bp/3Pb3/1P2p1PB/1QN5/P4PBP/3R1RK1 b - -|c6d5 c3d5 e7d5 d1d5 d7g4 d5e5|1841|cmambaapcqab|Ponziani_Opening_Ponziani_Countergambit|game/RT5yYOyg/black#36|179
+4U68L|r4rk1/ppp1q1pp/2n5/3p4/4n1b1/2PBPN2/PP1N2PP/R2Q1RK1 w - -|d2e4 d5e4 d1b3 g8h8|1876|cmbbapabcp|Ponziani_Opening_Jaenisch_Counterattack|game/y8RqoI46#25|86
+FWbBY|Qnk2b1r/1pp3pp/5p2/3r3q/8/5N2/PP4PP/RNB2RK1 w - -|b1c3 d5a5 a8a5 h5a5|1859|cmaacpaw|Ponziani_Opening_Spanish_Variation|game/oluiOZAo#33|128
+CyDZd|r2q1rk1/ppp2pp1/2n1b2p/2bnP1NQ/8/3B4/PP3PPP/RNB2RK1 b - -|c6e5 g5e6 f7e6 h5e5|1805|cmamaacp|Ponziani_Opening_Jaenisch_Counterattack|game/UatBRdSF/black#24|132
+92Lhm|NQ1k3r/pp3ppp/4bb2/1pn5/8/2PP4/q4PPP/1N3RK1 b - -|e6c8 b8c7 d8e8 c7c8|1820|cnbcapabcp|Ponziani_Opening_Neumann_Gambit|game/anJqSekJ/black#38|115
+vT5XW|4k2r/p1pr2p1/5pq1/2bn3p/Q6P/2P3B1/PP3PP1/RN3K1R w k -|b1a3 g6d3 f1g1 d3g3|1872|cmcsabascp|Ponziani_Opening_Steinitz_Variation|game/FhGhN9Bf#33|192
+Nj8ew|3rk1nr/p1pN1ppp/1pn5/4p3/8/1P5B/P2P1PPP/q1BQR1K1 b k -|d8d7 h3d7 e8d7 d1g4 f7f5 g4g7 g8e7 g7h8|1887|cmaxapabcr|Ponziani_Opening_Other_variations|game/spgCq1jg/black#32|169
+pToKF|2kr3r/p1pqb3/2pp1nB1/4p1p1/4P2p/2P3Pb/PP3P1N/RNBQR1K1 w - -|g6f5 h3f5 e4f5 h4g3|1867|cmabcp|Ponziani_Opening_Jaenisch_Counterattack|game/UPsQ2d3L#33|248
+IZkG7|r3qrk1/1p1bn1pp/pbpp1pn1/3P4/3NPP2/2NQBR2/PP2B1PP/5RK1 w - -|d4c6 b6e3 f3e3 b7c6|1821|cmbeabcp|Ponziani_Opening_Other_variations|game/UdO4oqTO#31|100
+3hWcT|r2q2k1/pp3r1p/2p3pB/3pb3/3Pn1b1/1QP5/PP2B1PP/R3R1K1 w - -|e2g4 e5h2 g1h2 d8h4|1882|cmaxarabaucp|Ponziani_Opening_Ponziani_Countergambit|game/ecvT66b1#35|190
+S29b7|r3kb1r/p1pb1ppp/2p2q2/4N3/Q2PpBn1/8/PP3PPP/RN3RK1 w kq -|e5d7 f6f4 d7f6 f4f6|1820|cmaqaacp|Ponziani_Opening_Jaenisch_Counterattack|game/4PKksx1l#25|127
+tyE2l|2kr3r/ppp2ppp/2n5/3q4/1b1Pn1b1/2N1BN2/PP2BPPP/R1Q1K2R b KQ -|c6d4 f3d4 b4c3 b2c3 g4e2 d4e2|1851|cmcqab|Ponziani_Opening_Other_variations|game/vuhP3tX3/black#22|119
+5EjfT|rnb2rk1/pppp1ppp/8/3P4/4Q3/2P2N2/Pq4PP/RN1BKR2 b Q -|b2a1 f3g5 a1b1 e4b1|1848|cnabcp|Ponziani_Opening_Vukovic_Gambit|game/mVPEwp4l/black#30|78
+zvK7y|r2q1rk1/pp3ppp/2pp1b2/3Pp3/2P1Pnb1/2N2N2/PPB2PPP/R2Q1RK1 w - -|g2g3 f4h3 g1g2 h3g5 f3g5 g4d1|1865|cncqaa|Ponziani_Opening_Jaenisch_Counterattack|game/wjZ1yX0G#25|206
+06nCm|r2q1rk1/ppp2pp1/2np3p/4P3/3P2b1/3B1N2/P2B1P1P/1Q2K1R1 b - -|g4f3 d2h6 g7g6 d3g6|1827|cmabascp|Ponziani_Opening_Jaenisch_Counterattack|game/1URjhPTM/black#28|117
+S7Dyd|5b1r/1Qprkppp/5n2/8/4pn1N/2P3P1/PP1N1P1P/R1Bq2KR w - -|d2f1 d1f1 g1f1 d7d1|1893|axarbibkabaucp|Ponziani_Opening_Other_variations|game/h8nga2GH#35|55
+iTo5F|r1bqr1k1/1pp2ppp/p1pb1n2/6B1/3PP3/5N2/PP2QPPP/RN3RK1 b - -|e8e4 e2e4 f6e4 g5d8|1834|cmabcp|Ponziani_Opening_Jaenisch_Counterattack|game/rCFTQrbU/black#20|128

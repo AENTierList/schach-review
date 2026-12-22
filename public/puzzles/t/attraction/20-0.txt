@@ -1,0 +1,200 @@
+Avxix|r1bq1rk1/pp2b1p1/4p3/2npP1PQ/5B2/2P5/PP3PP1/2KR3R b - -|f8f4 h5h8 g8f7 g5g6 f7g6 h8h5|2059|axarcqbiblab|Queens_Pawn_Game_Accelerated_London_System|game/q4H4jUMC/black#34|1570
+BJ8u6|r3r1k1/p1p3pp/Qp2p3/3nP1q1/8/B1P5/P4PPP/2R1R1K1 w - -|a6d3 g5g2 g1g2 d5f4 g2f3 f4d3|2074|axcnapcqabau|Queens_Gambit_Accepted_Old_Variation|game/CPAliacp#37|1442
+6VNxb|6k1/1pR5/2bQ2pp/7q/1P6/2P1N3/5Pr1/6K1 w - -|g1f1 g2g1 f1g1 h5h1|2009|axacbibkaucp||game/TtL3idUx#79|4568
+ZNKSs|r3r1k1/ppq5/2pb3Q/3p1p2/3P4/P1P3P1/1P3PP1/R3R1K1 b - -|d6f8 e1e8 a8e8 h6g6 c7g7 g6e8|2049|axcnaoapcqabas||game/F8NKt4kZ/black#42|14275
+4GVZH|3r2k1/1pprbpp1/p3bn1p/n7/2P3P1/P1N1PN1P/1P1BBP2/2KR3R w - -|f3e5 d7d2 d1d2 a5b3 c1c2 b3d2|2018|cmaxapcqabau|Queens_Gambit_Declined_Albin_Countergambit|game/ISKFbhoK#29|12806
+Fg7bV|r4rk1/ppp2p1p/3p2p1/4b3/2P5/1PN1PQnq/P1PB3N/1R3RK1 w - -|c3e2 h3h2 g1h2 g3f1 h2h3 f1d2|2077|cmaxbaanaoarcqab|Vant_Kruijs_Opening_Other_variations|game/mcimRKTz#33|1160
+0UNli|2b2rk1/1pp2ppp/2qb4/7Q/2PB4/1P6/2P2PP1/5KR1 b - -|g7g6 h5h7 g8h7 g1h1 d6h2 h1h2 c8h3 h2h3 h7g8 h3h8|2035|axbibnabccaucr|Italian_Game_Two_Knights_Defense|game/yxq9muVA/black#38|2848
+aEOZz|4k2r/r1q1n1p1/6p1/p2Q4/1p1P2P1/2P4P/PP3P2/R3R1K1 b k -|h8h3 d5g8 e8d7 e1e7 d7e7 a1e1|2004|axcnaocqabasau||game/cX5PGZEz/black#44|1124
+OfNO8|r4rk1/1b3ppp/p3pb2/qp4B1/1n6/5N2/PP2QPPP/1BRR2K1 b - -|f6g5 b1h7 g8h7 f3g5 h7g8 e2h5 b7e4 g5e4|2092|axcnbearcsabcr|Sicilian_Defense_Smith-Morra_Gambit|game/h4TTPsgb/black#34|1031
+wZk7D|Q7/2Q5/3p2pk/4p3/1P2P1q1/2P5/2Kr3r/4R3 w - -|c2b3 g4e6 a8d5 d2d5 c7c4 h2b2 b3b2 d5d2 b2b3 d2b2 b3b2 e6c4|2078|axaycnbcaccr||game/mMFS0T72#77|2823
+tA292|r5r1/p1nkp3/2p2p2/5Q2/2pq1N2/8/PPP3PP/2KN1R2 b - -|e7e6 f5h7 d7d6 h7c7 d6c7 f4e6 c7d7 e6d4|2080|cmaxbcapabaucr||game/2P2zLFx6/black#42|2019
+ot8LI|4r2k/p4p2/2p4p/8/4nqp1/2PQ1N2/PPB4P/1K3R2 w - -|f3e1 f4f1 d3f1 e4d2 b1c1 d2f1|2054|axcnapcqcsabasau||game/m5s5nx4p#67|8845
+jb1dM|4rr1k/6pp/7q/BP6/2Q5/4P3/5PPb/3R1K1R w - -|a5c7 f8f2 f1f2 h6e3|2017|axcncsabaucp||game/aDDacZDb#55|1792
+xS5va|r1b1k3/p1ppn1Rp/1p2p3/8/8/2N5/PPPQ1B1q/2K5 b q -|c8b7 g7e7 e8e7 f2c5 b6c5 d2h2|2036|axcnamcqabau|Giuoco_Piano_Other_variations|game/VBFyPvyV/black#38|9539
+oFgfL|r3kb1r/pp1nnppp/4p3/3p4/QP6/P2qBN2/3N1PPP/R4RK1 b kq -|e7f5 a4d7 e8d7 f3e5|2049|cmaxabaucp|French_Defense_Advance_Variation|game/M54nfT2c/black#30|2397
+vv92v|8/p1p3bk/1p4pp/2qp1r2/5N2/1P1P2P1/P1P3PK/3QR3 b - -|g7e5 e1e5 f5e5 d3d4 c5d6 d4e5|2015|axcnacapcqau||game/o9Xx6En4/black#52|1172
+23mkg|7r/1k2b1pp/pP1r1p2/8/R1P1p3/4B2P/6P1/1R4K1 b - -|d6c6 a4a6 b7a6 b1a1 a6b7 a1a7|2072|axcnaccqau||game/RydlnWNZ/black#58|1572
+qCL2v|2r1r3/pp1q1kpp/5p2/2bn4/2QN4/2P3B1/PP1R1PPP/5K1R w - -|d4b3 e8e1 f1e1 c5f2 g3f2 c8c4|2008|cmakaxamcqabau||game/qKBaXYef#41|1914
+ZnUCe|1k6/1p4p1/3p4/Q3p2b/4Pr2/2P4P/PP1R1Pq1/4KR2 w - -|d2e2 h5e2 e1e2 f4e4 e2d2 g2f1|2073|axalcnbcaccq||game/SO9kUDdH#47|8099
+7jLaz|4q1r1/6pk/2p3Rp/1p3Q1P/5P2/7K/p7/8 b - -|e8f8 g6h6 h7h6 f5g6|2039|axbaanacbibkaucp||game/oN9rXOeE/black#106|11892
+KZStX|5rk1/R6p/2p5/6pb/2nNP3/6PP/Pr4B1/R5K1 w - -|a1f1 b2g2 g1g2 c4e3|2012|cmaxabaucp||game/oDIsHrbE#51|6210
+yzFGh|r1bqkbnr/pppp1p1p/2n5/8/2BPPB2/5Q2/PPP3PP/RN2K2R b KQkq -|c6d4 c4f7 e8f7 f3h5|2019|cmakaxaaaucp|Kings_Gambit_Accepted_MacLeod_Defense|game/oYotWESw/black#14|1574
+P9Cv0|5Nk1/7p/p2R2pq/8/5rP1/P5Q1/1PP3p1/4R1K1 w - -|g3h2 f4f1 g1g2 f1f2 g2f2 h6h2|2077|cmaxbcacaoapcq||game/YmJK9bOd#55|9827
+GhnRa|rn2k1r1/ppp4p/3p1q1B/5Q2/3b4/2N2K2/PPP4P/4R3 b - -|e8f7 e1e7 f7e7 c3d5 e7d8 d5f6|2079|cmaxaoapcqabasau||game/LhrrMeTD/black#40|10874
+ahxqO|4Rrk1/3P2p1/3r4/pp3B2/8/6P1/PP4P1/6K1 b - -|g8f7 f5e6 d6e6 e8f8 f7f8 d7d8q|2065|ajaxcnaccqcj||game/d9364GCs/black#76|7462
+AZDvn|6k1/ppp3pp/5p2/4r2q/2P5/1P2PbP1/P2Q1P1P/R3R1K1 w - -|d2d3 h5h2 g1h2 e5h5 h2g1 h5h1|2065|axacarcqbiblccau||game/Yeg600K2#45|7065
+f98Fk|6r1/pp3q1k/2p1b2p/5p2/P1P2P2/1P1Q4/5PBP/R5K1 w - -|g1h1 g8g2 h1g2 f7g7 d3g3 g7a1|2013|cmaxacapcqau||game/fD4LNaot#51|5829
+jdlUh|k6r/ppQ2pp1/8/2Nq4/1n1P4/4P1p1/5PP1/1R4K1 w - -|b1b4 h8h1 g1h1 d5h5 h1g1 h5d1|2063|axaccqbiblau||game/aa0Jrc42#49|1002
+6KcCv|6k1/1PN3pp/3p1r2/3Pq3/2b1PpP1/6rP/4B3/1R1Q1K2 b - -|e5e4 b7b8q f6f8 b8f8 g8f8 c7e6 f8e7 b1b7|2023|ajaxcncsabcjcr||game/qf0rWvzx/black#62|1191
+PjFGS|2r1kr2/4bpQp/pn1p4/4p1B1/1P2N3/1N6/KPq4P/3R1R2 b - -|c2e4 g5e7 e8e7 g7f6 e7e8 f6d6|2047|axcnbccqab||game/aYjaKqHm/black#52|1147
+Gl3Ph|r1b2q1k/pp2b2P/2p1p2B/4P2Q/3P4/2n5/P4P2/R3K1N1 b Q -|f8f5 h6g7 h8g7 h7h8q|2017|ajaxarbibkabcjcp||game/BjMHYMvd/black#44|6864
+FAmZS|3r4/p1q1kp2/1pb1pQ1p/4P3/3N4/P3K2P/1PB3P1/8 b - -|e7d7 f6f7 d7c8 f7c7 c8c7 d4e6|2004|axcnaccq||game/2MSEWnY0/black#64|4074
+HnWgM|r7/1b1p2rp/pk1N4/1p2P3/P7/3BP3/2P2PPP/1R3RK1 w - -|a4b5 g7g2 g1h1 g2g1 h1g1 a8g8 d3g6 g8g6|2060|axbaanbibmabcaaucr||game/kKaOjQMI#55|1314
+pVlws|3rkb1r/pQpbpppp/5n2/8/2p5/3qP1P1/PP3PBP/RNB1K1NR w KQk -|g1e2 d3d1 e1d1 d7a4 d1e1 d8d1|2099|axbaancqbiblaaccau|Queens_Gambit_Declined_Marshall_Defense|game/KTE7nggX#19|1184
+lIjJV|8/pp1N1qk1/4p1pr/3pNr2/3b1nR1/1P2Q3/P4P1P/6RK w - -|e3d4 h6h2 h1h2 f5h5 g4h4 h5h4 h2g3 h4h3 g3g4 f7f5|2081|axbzarbibnabaucr||game/7nvVa4hg#59|14196
+orQTB|5rk1/2R2b2/p2P2p1/1p6/8/2P5/1P1K1R2/7r b - -|f7c4 f2f8 g8f8 c7c8 f8f7 d6d7|2094|ajaxcnacaocq||game/Z5r8Wt0c/black#70|8825
+X51mV|7r/2qk2bp/RRp1ppp1/2Pn4/2QP1PP1/7P/PP6/2K5 w - -|b6c6 c7f4 c1b1 f4e4 c4c2 e4c2 b1c2 d5b4 c2c3 b4c6|2004|cmaxapabcr||game/oGIvzQ5K#65|1882
+17vWQ|2r4r/pp1bbk2/2q2n2/3p4/3B1Q2/P1N4p/1P3PP1/3RR1K1 b - -|h3g2 e1e7 f7e7 d4f6|2085|axcnabcp||game/A9fJFukv/black#56|1071
+ggrcw|5rk1/1pp2ppp/pb1p4/3P1P2/BP2Qn1q/P5nP/1B4PK/R4R2 w - -|e4f4 b6g1 h2g1 g3e2 g1h2 e2f4|2085|cmaxapcqabau||game/2oGlCeMg#45|2309
+DKkcf|6k1/p1r1r2p/1p3Qb1/3p4/qP2pP2/P6P/7K/2R3R1 b - -|a4a3 c1c7 e7c7 f6d8 g8f7 d8c7|2006|cmaxapcqab||game/cgEhGLi5/black#76|2222
+5TXwr|2r3k1/3r3p/p7/1pqp1p2/3b4/P2pBP2/1PPQR1PP/4R1K1 w - -|c2c3 d4e3 e2e3 f5f4 g1f1 f4e3|2097|axcncqabas||game/ZkDLi5st#59|10795
+X7dI2|r3k2r/p2p1p2/1p2p3/2b3p1/4q1p1/P4PP1/1P1BB3/2RQ1RK1 w kq -|g1g2 h8h2 g2h2 e4h7 h2g2 h7h3|2071|axcqbiblabau||game/zkVxxtyj#39|3511
+vhUz3|r1b2rk1/pp3p1p/1q4pQ/1N1pn1B1/8/3B4/PPP2PPP/4R1K1 b - -|e5d3 h6f8 g8f8 g5h6 f8g8 e1e8|2092|axarcqbiblabcaau|Queens_Pawn_Game_Colle_System|game/etxxJRX7/black#34|2810
+968hp|r5k1/1pp2rp1/p1b1Q3/4P3/3P2R1/2PB1p2/PP1q2PP/5RK1 w - -|d3g6 d2e3 g1h1 f3g2 g4g2 c6g2 h1g2 e3e2 g2g3 e2f1 e6f7 f1f7 g6f7 g8f7|2073|ajaxcnbcapabcr||game/oZPBC6LB#45|10888
+HHVaj|2rr2k1/R5b1/4q1pp/2Pn1p2/4p3/6P1/P2QNPBP/5RK1 b - -|c8c5 a7g7 g8g7 d2d4|2031|axcnarcsabaucp||game/4BmRzjma/black#54|5186
+kO0aa|2rq3r/5k2/1p2p1p1/p4p1p/1bBPpP2/6P1/PP1KQNP1/R6R w - -|d2e3 d8d4 e3d4 h8d8 c4d5 d8d5 d4e3 b4c5|2080|axbibmabcbaucr||game/7NQUj20M#53|2253
+mMPtE|r3r2k/2p3Rn/p6P/1pb5/4p2q/2P5/PPB1QP2/R1B1K3 w Q -|c1d2 h4h1 e2f1 c5f2 e1f2 e8f8|2041|akaxcncqabasau||game/tY1netnp#51|5039
+riZZc|r2q1rk1/1p3pp1/4b3/8/3nN2R/p2P2P1/3Q2BP/B5K1 b - -|d4b3 h4h8 g8h8 d2h6 h8g8 h6g7|2048|axcqbiblabasau||game/iDp4fJje/black#46|2700
+PJCGc|2krr3/2p3pp/p2b1nb1/6q1/B2Pp3/2P2P2/1P2Q1PP/R4RK1 b - -|e4f3 e2a6 c8b8 a6a8 b8a8 a4c6 a8b8 a1a8|2060|axanapcsbibmabaucr||game/WUrOXTzk/black#40|1933
+ev7MX|r2qr1k1/pppb1p1p/5ppb/5n2/3PN1Q1/3BPN2/PP3PPP/R4RK1 b - -|f5e3 g4d7 d8d7 e4f6 g8h8 f6d7|2042|cmaxbcapcqabau|Trompowsky_Attack_Other_variations|game/rkgaNWR3/black#32|1923
+dehuG|1k1r1r2/pp6/1q3p2/2n4p/2QNP2B/8/P2R2P1/2K1R3 w - -|d2b2 d8d4 c4d4 c5b3 c1b1 b6d4|2009|cmaxamaocqabatau||game/x26gwqBN#55|18470
+yLBeE|6k1/7R/1qp3p1/p2n4/P1Q5/1P2P3/2P2rP1/2K4R w - -|c4g4 f2c2 c1c2 d5e3 c2b2 e3g4|2083|cmaxacapcqau||game/ZuNWxRZW#47|3769
+Jpt9M|5rk1/p1pR1r2/1p3q1p/4ppp1/2P5/P1Q1P1P1/1P3PKP/3R4 w - -|c4c5 f7d7 d1d7 f6c6 g2g1 c6d7|2092|cmaxacapcq||game/beyTLYoV#39|1592
+sN0GY|r5k1/2pnQpbp/1p1p2p1/5q2/2PP2N1/1P5P/1B3PP1/4R1K1 b - -|g7f8 e7d7 f5d7 g4f6 g8h8 f6d7|2002|axcnapcqabau||game/i0ZDutRz/black#50|2591
+D4qcY|r1bk3r/pp2n2p/2np3Q/4q3/2B1P3/5N2/P4PPP/R4RK1 b - -|e5e4 h6d6 d8e8 c4f7 e8f7 f3g5 f7g7 g5e4|2060|axcnaoapabaucr|Scotch_Game_Scotch_Gambit|game/i90ML6Qr/black#34|2607
+bFnOz|q5k1/p2P1pp1/R6p/2p5/Q1P5/4r1P1/1P1N3P/2n3K1 w - -|a6a7 e3e1 d2f1 e1f1 g1f1 a8f3 f1e1 f3e2|2024|axacbibmaucr||game/jZSJ6b3c#51|13514
+Ra0Lp|8/4Rp1k/5Ppp/6q1/8/p4Q1P/r4P1K/8 b - -|h6h5 e7f7 h7h6 f7h7 h6h7 f3b7 h7h6 b7g7|2019|axacbibmaucr||game/yn5itVU8/black#76|2098
+2IoEE|r3r1k1/1pq1ppbp/6p1/3pPb2/1Q1N1P2/1P6/PKP3PP/4RB1R w - -|d4f5 a8a2 b2a2 c7c2 a2a3 e8a8|2022|cmaxbcapcqabau||game/0ftMMwyo#43|3305
+jSpOb|3q4/1Q6/1p3pk1/1P1p1bp1/3P3p/4NP1P/6P1/6K1 b - -|d8d6 b7g7 g6g7 e3f5 g7h8 f5d6|2062|axcnbcacapcqcsctau||game/lhYyL7bi/black#96|1186
+JLbUw|8/5b2/1ppk2p1/4pp2/pP1rP1pP/P2NKP2/6P1/2R5 b - -|f7c4 d3e5 d6e5 f3f4 e5d6 e3d4|2019|cmaxbcaccqcsau||game/wxk9Fiqm/black#66|1106
+Vf7F3|4rrk1/5pbp/bp3n2/2pp1R2/8/PP1P2P1/1B1N2BP/3R2K1 b - -|f6g4 b2g7 g8g7 f5g5 g7h8 g5g4|2042|cmaxapcqab||game/zdY3g9ps/black#42|3546
+j3Xcz|r4rk1/p1p3p1/8/1p1QN2p/4Pp2/1BKP4/P1b3qP/8 b - -|g8h8 e5f7 f8f7 d5h5 h8g8 h5f7 g8h8 f7h5|2058|axamapbibmabaucr||game/EZNHJIZl/black#42|6233
+hgIWW|8/1k3p2/4pP1P/1P1pPb2/3P1Br1/1qp5/3Q2BK/R7 w - -|d2e3 g4g2 h2g2 b3b2 g2g3 b2a1|2059|cmaxaoapcqabau||game/KC0PkPx1#91|8961
+Fp265|3r2rk/pp3p2/1q3p1p/3bP3/8/1P1Q1N1P/P4PPK/R4R2 w - -|d3d2 g8g2 h2g2 d5f3|2058|axcnabcp||game/ulTD7MJD#43|1646
+sjFCy|r3r1k1/ppb3pp/2pq1p2/8/2NPb1Q1/2P2N2/PP3PPP/R3R1K1 b - -|e4f3 e1e8 a8e8 c4d6 f3g4 d6e8|2044|axcnarcqab||game/1Okxf0di/black#44|1592
+ruYPj|5r1k/3Q2pp/8/4p1q1/4B3/2PPp1b1/PP5P/R1B3K1 w - -|h2g3 g5g3 e4g2 f8f1 g1f1 g3f2|2028|axacaocqbiblasau||game/1nDbQiVd#45|2429
+0WAfv|3r4/pb2ppkp/6p1/1p3q2/1PN2n2/2N5/1PPQ1PPP/3R1RK1 w - -|d2d8 f4h3 g1h1 b7g2 h1g2 f5g4 g2h1 g4f3|2099|axapcsbibmabaucr||game/LqxJwiyu#43|1533
+ugP3a|8/r3q2k/2pp1rpP/p4p2/np1QpP2/1B6/1PP5/1K4RR b - -|a4c5 b3g8 h7g8 h6h7 g8h8 g1g6 a7a8 g6f6|2025|ajaxcnabasaucr||game/iMABta8V/black#70|6028
+aTIK9|r3nr1k/1b1p1B2/p5Pp/1pp4Q/3pPq2/P2P4/1PP2P2/R3K2R b KQ -|e8f6 g6g7 h8g7 h5g6 g7h8 h1h6 f4h6 g6h6|2096|ajaxcnbcamaoarcsabcr||game/EvrNQMup/black#40|3180
+Lbojp|6Bk/pp2p2p/5p2/3PpP2/5pQ1/5K2/PP1q4/R7 w - -|a1h1 e5e4 f3e4 d2e3|2049|axacbibkcp||game/bxVeHMbO#73|141499
+8aYSF|3qr1k1/4rppn/p1p1b2p/1p1pR1b1/3P4/2P2NB1/PPB1QPPP/4R1K1 b - -|e6g4 c2h7 g8h7 f3g5 h6g5 e2g4|2025|axcnamarcqab||game/petUEEeZ/black#44|12210
+Ma2KO|b4rk1/p4ppp/1p1Np1r1/3nP3/1P5q/P2Q1P2/3B2PP/2RR2K1 w - -|d2e1 g6g2 g1g2 d5f4 g2g1 h4g5 e1g3 f4d3|2029|axcnapabaucr||game/4vKCdtH0#47|3203
+nTfUU|5rk1/5Rpp/3P1b2/3B4/3q4/1p6/1Pb1Q1PP/5R1K b - -|d4d5 f7f8 g8f8 e2e7 f8g8 e7e8|2012|axcqcsbiblabas||game/Oe22fOoB/black#66|13163
+7BRfw|4r1k1/1b3pp1/2pp2rp/p7/2N1P3/1Pq2P2/2P1Q1PP/3RR1K1 w - -|c4d6 g6d6 d1d6 c3c5 g1h1 c5d6|2083|cmaxapcqabau||game/syq4mIhq#51|3712
+W53Dr|r6q/pp2k1r1/2np4/2p1p3/5p2/2PP2Pb/PPQB1PBP/RN3RK1 w - -|f1e1 h3g2 g1g2 f4f3|2049|cmaxarabcp||game/rlO6ntFx#47|1802
+nvXGk|2r1r1k1/p4p1p/1pp1b1p1/4Q1B1/8/4R3/q1P2PPP/4R1K1 b - -|e6d5 e5h8 g8h8 g5f6 h8g8 e3e8 c8e8 e1e8|2050|axarbibmabcaaucr||game/IItZb6Zd/black#46|2713
+fJaXd|r4rk1/5ppp/b3p3/1R1pn3/8/P1q1B3/4QPPP/1BR3K1 b - -|a6b5 b1h7 g8h7 e2h5 h7g8 c1c3|2002|cmaxarcqabau||game/wfqReztB/black#42|3269
+9QKd9|1k6/pp3ppp/3b4/5q2/7P/P4P2/1P1Q4/2RKr3 w - -|d2e1 f5d3 e1d2 d3d2 d1d2 d6f4 d2d1 f4c1|2065|axcnacaoavcr||game/ydyipPxU#59|2240
+XYGWU|2r2qk1/p4r2/3R2p1/3pP1Qp/P2P1P2/1p4P1/1Pb5/2R3K1 b - -|c2e4 c1c8 f8c8 d6d8 f7f8 d8c8|2090|axcnaoapcqcsctabas||game/2hPxvlr8/black#64|10910
+vdjay|1k4r1/pp2pp1b/3p4/3P3P/q3P3/5KPB/P1p1Q3/1R5R w - -|b1c1 a4a3 e2e3 g8g3 f3g3 a3e3|2074|axcnbccqab||game/XBpbf0mq#59|4101
+AG5Hp|r1b1r3/ppq2pk1/2p3p1/7p/3P1nP1/4P2Q/PP1N1PP1/R2BK2R w KQ -|h3g3 e8e3 g3e3 f4g2 e1f1 g2e3|2004|axcnbcapcqcsabau||game/iFfK3z5y#41|1031
+iJxx9|1q2r1k1/6pp/1p6/pP1N2n1/P2P1p2/2RB1P2/6PP/2R3K1 b - -|g5e6 c3c8 e8c8 c1c8 b8c8 d5e7 g8f7 e7c8|2001|axcnapabaucr||game/uTlRzXJE/black#56|12447
+O4EmB|r3r3/pppb1k1p/8/4Rpp1/8/P2B1P2/1PP2P1P/4R1K1 w - -|d3f5 e8e5 e1e5 f7f6 f5d7 f6e5|2048|cmaxaccq||game/yOdsXLJx#45|9589
+zY9jI|r4qk1/5r1p/4p1P1/3pPpQ1/b1p2P2/2P3R1/6P1/1R5K b - -|h7g6 g5g6 f8g7 g6f7 g8f7 b1b7|2082|axcnaocqabasau||game/WDJMnKeo/black#64|5770
+mYvQX|6k1/pp3pqp/2b5/3r2N1/7Q/2P5/PP3PPP/5RK1 w - -|g5h3 g7g2 g1g2 d5g5|2003|axbaanacbxcsbibkcaaucp||game/G8lH4cXJ#41|14252
+CE3WY|rn2r1k1/p1q2ppp/3b1n2/1Q6/8/1B1PBb2/PPP1NP1P/R3K1R1 b Q -|d6h2 g1g7 g8g7 b5g5 g7f8 g5f6|2076|cmaxbcarcqabau|Portuguese_Opening_Other_variations|game/OknjWWkO/black#30|5317
+R7YAk|r2r2k1/pp1n1pp1/2pqpn2/3pN3/3P2p1/2PQPN2/PP3PPR/2KR4 b - -|g4f3 h2h8 g8h8 e5f7 h8g8 f7d6|2016|axcnbcapcqabau|Queens_Pawn_Game_Accelerated_London_System|game/U1cyoqh1/black#32|11572
+9XW3H|r6k/ppq2prp/4bQ1R/4p3/8/5R2/PP4P1/7K b - -|a8g8 h6h7 h8h7 f6h4 h7g6 f3f6|2039|axbzcqbiblabasau||game/vRHdU2rk/black#48|5938
+FWHos|r5rk/pp3p1p/2p1p3/3qR3/3P3R/2P4P/1P1Q2P1/6K1 b - -|d5d8 h4h7 h8h7 e5h5 h7g6 d2h6|2028|axaccqbiblau||game/oBBEC9PN/black#44|13490
+0U5Ro|5rk1/1r3p1p/b3p1pb/pN1pB1q1/B1P4n/6P1/PP2QP1P/3RR1K1 w - -|c4d5 g5e5 e2e5 h4f3 g1g2 f3e5|2067|cmaxapcqabau||game/Y2pHddm3#41|5087
+j4Daj|7k/ppp2r2/2n3RB/2n1p3/3pP2P/P2P1r2/2P1KPR1/8 b - -|f3f6 g6f6 f7f6 h6g7 h8h7 g7f6|2073|cmaxaoapcqab||game/v4r4vAqz/black#52|3082
+v2TpZ|6r1/5p1R/8/p1p1pPk1/P2p2r1/1P6/1KP4P/5R2 b - -|f7f6 h2h4 g4h4 h7h4 g5h4 f1h1 h4g4 h1g1 g4f5 g1g8|2009|axcnacadavcr||game/TgtThF2f/black#58|12196
+nciEA|4r3/1ppkbQ2/3qp3/p2pBp2/3P1P2/4P3/P7/2R3K1 b - -|d6a3 c1c7 d7d8 c7c8 d8c8 f7e8 e7d8 e8e6|2018|axbcacbibmcr||game/bBWYpANn/black#58|2216
+g6ZSO|2k5/2pr4/p1q3p1/1p4Bp/6n1/2P4Q/PP4PP/RN1R3K w - -|h3f3 d7d1 f3d1 g4f2 h1g1 f2d1|2029|axcnapcqab||game/6lk6hd9p#49|12663
+AP13c|2r2rk1/1b2pp2/p1q2bp1/1pp3Np/8/P2P2Q1/BPP3PP/4RRK1 b - -|c8d8 g5f7 f8f7 g3g6 g8h8 a2f7|2053|cmaxalamarcqabas||game/ftiPtzBx/black#44|1766
+bZsdO|r1b1kr2/5p1p/p2p1Q1B/4p3/4P3/2qPKN1P/8/6R1 b q -|c3c5 e3e2 c8e6 h6f8 e8f8 f6h8 f8e7 h8a8|2099|axcnbbcsabavawcr||game/U9lwyfJR/black#48|8104
+y1x36|r2qk2r/pb3ppB/1p2p3/3p2N1/3n4/2bQ4/P1P2PPP/1RB2RK1 b kq -|a8c8 g5f7 e8f7 d3g6 f7e7 c1g5 e7d6 g5d8|2092|cmakaxcsaaauavcr|Owen_Defense_Other_variations|game/ej7ezFYc/black#28|6216
+wvS4z|r1b3k1/6q1/2pp3p/p1n1bp1B/2P5/1PN2N2/P1Q1R1PP/6K1 b - -|e5c3 e2e8 g8h7 e8c8 a8c8 c2f5 h7h8 f5c8|2007|cmaxalaoapabascr||game/KwF21Lqd/black#52|6252
+jyxP7|6k1/5ppp/1bp5/2n1P3/1pP2P2/rP6/1K1BB1PP/7R w - -|h1a1 a3a1 b2a1 c5b3 a1b2 b3d2|2056|cmaxacapcq||game/JM0MAAev#53|3962
+es7XY|r1b2r2/p2pnpkp/1pq2Np1/4Pp2/3p2P1/3P1N2/PP1Q2K1/R4R2 b - -|f5g4 d2h6 g7h6 f1h1 h6g7 h1h7|2036|axbycqbiblabau||game/p2Y2L8DT/black#38|2446
+Lb2yV|2r5/pp1bqppk/4pn1p/3pB3/3Q1P2/1P1PPP2/P1r1BK1P/R5R1 b - -|a7a6 g1g7 h7g7 e5f6 g7f8 f6e7|2005|axcnapcqab||game/c0BaZnZ3/black#50|9298
+SRU0g|1r2r1k1/p2R3p/1p4p1/4Pp2/1P1Bn3/q3P1PQ/5P1K/N7 b - -|e4g5 h3h6 g5f7 d7f7 g8f7 h6h7|2078|axcnbcarcqab||game/thXGO8sz/black#72|1163
+ezLi3|6R1/5p2/4b3/3p4/3Pk2P/6K1/8/8 w - -|g8g4 e6g4 g3g4 f7f5|2013|cmaxaccp||game/XRHXOIli#127|1861
+HqBba|8/3kr3/1p5p/p1pP2pP/P1PpNrP1/1P1P1pK1/5P2/4R3 b - -|d7e8 e4d6 e8d8 e1e7 d8e7 d6f5|2084|axcnamaccqcs||game/QIJx56m5/black#78|2010
+Olchm|1k3b1r/p1pq1R2/B1p4p/N2p4/4r1p1/2P3Q1/PP4PP/R5K1 b - -|d7f7 a5c6 b8a8 a6b7 a8b7 c6d8 b7b8 d8f7 f8c5 g1h1|2033|cmaxbbapabaucr||game/Yu6YxRJW/black#42|2968
+JZANM|b1r5/p4p2/5k1p/3PR1p1/B4PK1/3p2PP/PP6/8 w - -|d5d6 h6h5 g4h5 a8f3 g3g4 c8h8|2010|axaccqbibl||game/VPx2rpHu#63|16097
+NnRoK|8/8/6k1/2p2R2/P1P2pP1/1P5r/6r1/1R2K3 w - -|f5f4 g2g1 f4f1 g1f1 e1f1 h3h1 f1e2 h1b1|2094|axcnacaoadavcr||game/wBDpwFPJ#93|1043
+lYsKI|1r2r2k/2p2Bpp/2p5/p5q1/3Bb3/P1K5/1P3QPP/RN5R w - -|f7e8 b8b3 c3b3 g5b5 b3a2 e4d5 b2b3 b5b3|2053|axaobibmabaucr||game/7EYIiZlI#39|1284
+SWOLN|4k3/p4R2/1p5P/2p1Np2/2P2P2/8/6KP/2q5 b - -|c1f4 f7f8 e8f8 e5g6|2070|axcnaccsaucp||game/iwFDoYdZ/black#74|2696
+8FkSl|5r1n/4q1pk/1pp4p/4R2P/r7/6Q1/1B3P2/3R2K1 b - -|e7h4 g3g7 h7g7 e5e7 g7g8 e7g7|2080|axbaanbxcqbiblabccau||game/ET0TpS4a/black#62|16864
+ZN1KG|1rq4k/4b1p1/p2pn2p/1p1Q4/1P3rP1/P7/1B3P1N/R3R1K1 b - -|e6c7 b2g7 h8g7 e1e7 g7f8 d5d6|2043|cmaxarcqab||game/RBiTNmy8/black#56|2053
+leLXq|k1r3r1/p2qb3/Q6p/3P2p1/1PR5/P2P3P/6P1/5RK1 b - -|d7b7 a6b7 a8b7 f1f7 c8c7 c4c7 b7c7 f7e7|2065|cmaxabasatcr||game/4PRdeYFb/black#64|2394
+BLK9R|6k1/p4ppp/5b2/2p2PP1/4qP1n/2prB2Q/PP3R1P/4RK2 w - -|h3h4 e4h1 f1e2 d3e3 e2e3 h1e1|2045|axcnbcaocqab||game/mAJhgwFC#47|2352
+tKnby|r2q1rk1/pppn1bp1/2np4/2bNpQ1p/4Pp2/P1PP3P/BP3PPN/R1B2RK1 b - -|g7g6 f5d7 d8d7 d5f6 g8g7 f6d7|2088|cmaxaoapcqabau|Italian_Game_Giuoco_Pianissimo|game/ZvldvRXI/black#32|1351
+ZIOj9|2r2rk1/pp4p1/4p2p/2PpP1P1/3P1P2/P2Q1K1R/1q6/R7 w - -|a1h1 f8f4 f3f4 c8f8 f4g4 b2g2 h3g3 g2h1|2074|cmaxbcacaucr||game/ae8gLGZ7#61|1311
+JadIj|3r1rk1/pp3pp1/2p1p3/7R/3PQ3/2P4n/PP3q2/6RK b - -|f7f5 e4e6 f8f7 g1g7 g8g7 e6h6 g7g8 h6h8|2032|axbibmabasaucr||game/TBCsn84w/black#56|2239
+ujynK|r1b2k2/2r2p1p/P2N1p2/1P6/2P5/6P1/5P1P/4R1K1 b - -|c7e7 e1e7 f8e7 d6c8 a8c8 b5b6|2057|axcnaccq||game/zMqbcb3J/black#80|3213
+UajsE|2r3k1/4qppp/p7/1p2PP2/1Pp3R1/P1Q1PK2/7P/8 b - -|c8d8 g4g7 g8g7 f5f6 g7f8 f6e7|2051|ajaxcnacapcqau||game/ZHNhbXan/black#66|2559
+SGKCe|3rr1k1/2p2p2/1p1b4/p3P1pp/Q4q2/1P3N1P/P4PP1/R3R1K1 b - -|d6e5 e1e5 e8e5 a4f4 g5f4 f3e5|2088|cmaxcqab||game/eae4dWEt/black#46|1127
+uyeRp|5qk1/2R5/p6p/1p1pN1pN/1P2b3/P5P1/7P/6K1 b - -|f8d6 c7c8 g8h7 c8h8 h7h8 e5f7 h8g8 f7d6|2045|cmaxacaoapcsaucr||game/CyCliTn2/black#70|2177
+O9mkX|r4rk1/5p1p/1qpp1Bp1/p1n1pP1Q/4P3/P1N3R1/2P3PP/7K b - -|c5d7 h5h7 g8h7 g3h3 h7g8 h3h8|2023|axarcqbiblabccau||game/SsNtZnFH/black#44|3990
+rxipX|3r4/8/p7/1p2nk2/4R2p/PP2KP2/3B3P/8 w - -|e4d4 d8d4 e3d4 e5f3 d4e3 f3d2 e3d2 f5g4 d2e2 g4h3|2079|axcnacapcr||game/bHu8KVdX#83|7636
+ELUx6|4rrk1/pp4pp/2p2p2/3p4/2nP2N1/2KQ1PqP/PPP5/6RR b - -|g3d6 g4h6 g8h8 g1g7 h8g7 h6f5|2082|cmaxamarcqabasau||game/yzGFjPMs/black#42|4371
+7NSbD|6r1/4kp1p/6q1/1p2PR2/p2P4/P7/1Br4P/R4Q1K w - -|a1c1 c2h2 h1h2 g6g3 h2h1 g3h4 f1h3 h4h3|2059|axbibmabaucr||game/gGVRLzQD#57|12394
+3zuK6|r4rk1/1b1nqp2/p3p2p/6pN/P7/3Q2RP/1P1BK1P1/R7 b - -|a6a5 d3d7 e7d7 h5f6 g8g7 f6d7|2028|cmaxapcqabau||game/c3s2aBty/black#54|3764
+031EM|1r1r2k1/1b3p1p/p4qp1/4nNR1/4p2Q/8/PPP1B2P/1K1R4 b - -|b7d5 g5g6 f6g6 f5e7 g8g7 e7g6|2047|cmaxapcqabau||game/kWTXlwAY/black#54|1106
+xIClR|r2q2k1/pR2p2p/4R1p1/2pb4/5B2/3n2P1/P4bBP/3Q3K w - -|e6e7 d5g2 h1g2 d3f4 g3f4 d8d1|2026|axcnamcqab||game/jd1wLoa1#41|5283
+ijELV|2k2b2/1pp2N1p/pBb5/8/1P3n2/2P5/P1B2PrP/R4R1K w - -|f7e5 g2g1 h1g1 f4h3|2010|axbaanarcsbibkabaucp||game/6uscBB4P#49|14947
+M7ypp|2kr1bnr/pp4pp/2p2pb1/4q3/6P1/1Q2B2P/PP1NPPB1/R3K2R w KQ -|e3a7 d8d2 e1d2 e5a5|2010|cmaxcsabaucp|Queens_Pawn_Game_Chigorin_Variation|game/frhfx9BQ#29|4605
+8bCQU|5rk1/pR6/4b3/B1p1p2q/3pP1n1/3P2Q1/PPP3P1/R5K1 w - -|a1f1 h5h1 g1h1 f8f1|2089|axbcarbibkabaucp||game/5mBUquSM#51|14340
+m5PYY|2r2k2/p1p3qn/1p1r4/1Qp5/2P2ppP/1NP3B1/P3R3/2KR4 w - -|g3f4 g7c3 e2c2 d6d1 c1d1 c3f3|2038|cmaxaocqabat||game/xQ6vMQvY#61|4782
+hKyMW|8/6p1/7p/2rp1k2/3R1P2/4PK2/6P1/8 b - -|g7g5 d4d5 c5d5 e3e4 f5g6 e4d5|2026|axcnacapcqadau||game/KVXZZrOH/black#86|2947
+iuNhx|8/1q5k/1pb3pp/p1p5/P5QN/1P1Pr1P1/6BK/8 b - -|g6g5 g4f5 h7g8 f5g6 b7g7 g6g7 g8g7 h4f5 g7f8 f5e3|2024|axcnacapcr||game/ii2d7dxW/black#74|9098
+6gIrG|1kR2r2/1p4p1/1q2nn1p/1N2p3/Q3P3/3P4/PP3PPP/2R3K1 b - -|f8c8 a4a8 b8a8 c1c8|2049|axbcbibkabataucp||game/p4S2zUxa/black#40|4094
+QHCWU|rnb2b1r/ppp1k2p/5p2/4p2Q/3qp3/1B6/PPP2PPP/RN2K2R b KQ -|c8e6 b3e6 e7e6 h5e8 e6d6 b1c3|2086|cmaxcqaa|Latvian_Gambit_Corkscrew_Countergambit|game/iTIf8yTR/black#20|1160
+yrsXU|2b5/1p4pk/p6p/5q1r/3B4/3Q4/PP3PP1/3R2K1 w - -|d3g3 h5h1 g1h1 f5h5 g3h2 h5d1|2066|cmaxacapcqau||game/vVXGWWaC#81|1018
+327Vf|r2q1r2/p1n2pk1/2p2Npp/1p2PR2/2pP4/P1R1Q3/1P4PP/6K1 b - -|c7d5 e3h6 g7h6 c3h3 h6g7 h3h7|2023|axbycqbiblabau||game/ZGPISb48/black#44|2568
+SIbEK|4R3/6R1/p1rk2p1/1p6/2p2PP1/P3PK2/1r6/8 b - -|c4c3 g7g6 d6c5 g6c6 c5c6 e8c8|2024|axcnacaocqad||game/pmH02oS2/black#102|8766
+XITKa|2krr3/2p5/p2p2pb/1p1q3p/6b1/P1P2NQ1/1P1NB1P1/1K1R3R w - -|h1e1 e8e2 e1e2 d5d3 b1a1 d3e2 d1e1 e2d3|2078|cmaxapabaucr||game/sr7ABaev#43|1896
+42AcI|r4rk1/2p1bppp/p1pp2b1/4P3/2QPN3/5N1q/PP3P2/R1B1R1K1 w - -|f3h2 g6e4 e1e4 d6d5 c4c6 d5e4|2051|cmaxapcqab|Ponziani_Opening_Jaenisch_Counterattack|game/O9fQziCA#35|4029
+ijaD0|2kr2r1/pp2np2/4pq2/4Q3/8/P1p2b2/2P1BPPP/R4RK1 w - -|e5f6 g8g2 g1h1 g2g1 h1g1 d8g8 f6g7 g8g7|2054|axbaanarbibmabcaaucr||game/F7UZHA6w#39|1362
+5yIkd|r2qr1k1/ppp1bp2/3p1npB/3Np3/2B1P3/3P1Q1P/PPP3P1/R5K1 b - -|f6d5 f3f7 g8f7 c4d5 f7f6 a1f1|2050|axarcqbiblabcaau|Vienna_Game_Stanley_Variation|game/HP0a0QDb/black#28|3043
+oXNNU|2k2R2/p1p3R1/1p1r1P2/8/2r3p1/8/6P1/6K1 b - -|d6d8 f8d8 c8d8 g7g8 d8d7 f6f7|2006|ajcmaxaccqad||game/sZcrbpVT/black#68|6731
+viljv|2b3rk/r1q4p/p3nP1Q/1ppRnR2/4P2N/2P5/PP2B2P/7K b - -|e5f7 h6h7 h8h7 f5h5 f7h6 h5h6 h7h6 d5h5|2040|axarbibmabccaucrcf||game/Ix9CJcjG/black#58|19060
+7As4y|r3k2r/pp2b1pp/2b5/2p5/4BB2/5K2/PP4PP/3RR3 b kq -|a8d8 e4c6 b7c6 e1e7 e8e7 f4g5|2083|axcnamaocqabau||game/M6XMxSGf/black#44|6562
+NE8V8|2r1b1k1/pp3ppp/3qB3/6N1/3n4/3Q4/PP3PPP/5RK1 b - -|f7e6 d3h7 g8f8 h7h8 f8e7 h8g7 e7d8 g7d4 d6d4 g5e6 d8e7 e6d4|2028|cmaxalbcapabaucr||game/MbqefWlr/black#46|4354
+Iifd5|r1r3k1/p2q2b1/1p4pp/5p2/3n4/B1PPR3/PP1Q1PPP/4R1K1 b - -|d4b5 e3e7 d7d8 e7g7 g8g7 e1e7 d8e7 a3e7|2065|cmaxaoarabaucr||game/L6CW5KIH/black#46|1862
+KMIhs|r4rk1/3b1ppp/p3p3/q1ppP3/5P2/P2B1R2/2P3PP/R2Q2K1 b - -|d7b5 d3h7 g8h7 f3h3 h7g8 d1h5 f7f6 e5f6 f8f6 h5h8 g8f7 h8a8|2034|cmaxayarabauavcr|French_Defense_Steinitz_Variation|game/lJaq8xAY/black#38|17582
+0vj4t|2r4k/5Qpp/3p1bPP/1r1Pp3/8/1P6/P1R5/1KB1q3 b - -|c8g8 f7g8 h8g8 c2c8 f6d8 c8d8|2009|axcqbiblabau||game/fp8ZGzgt/black#66|7555
+GTAFC|2k3rr/pppq4/3p1p2/4n3/4PB2/8/PPP2PPP/R2Q1RK1 w - -|f4e5 g8g2 g1g2 d7h3|2097|axcnarabaucp|Philidor_Defense_Other_variations|game/QYjrUCqN#31|2099
+1UUQm|r1bq1r1k/pp1np1bp/5np1/2pB2N1/3P1B2/4P3/PPP2PP1/RN1QK2R b KQ -|f6d5 h1h7 h8g8 h7g7 g8g7 g5e6 g7f7 e6d8|2080|cmaxapaacr|Indian_Defense_Other_variations|game/0mcxbSw6/black#22|13063
+5iG7c|4r1k1/pp4Rn/3q3P/5P1P/3np3/P1rp3N/1PPQ4/2K4R b - -|g8h8 g7h7 h8h7 h3g5 h7g8 h6h7|2008|ajcmaxaoarcqabau||game/6MyysQ4r/black#54|1553
+k1LVe|4r1k1/5pp1/3p2r1/2pR4/2P5/1Pq1P2P/P2RQPPK/8 w - -|d5d6 g6d6 d2d6 c3e5 g2g3 e5d6|2002|cmaxacapcq||game/JAULNlSo#71|1337
+3KMTA|r2q1rk1/1p3pp1/p2p1b1Q/1b2nP2/1P2P3/P1B2N1P/B4P2/R3K1R1 w Q -|h6h5 e5d3 e1d2 f6c3 d2c3 d8f6|2079|axcnamcqab||game/yY5oYeFb#53|1691
+SAUSl|1rb2r1k/5pb1/p2p1NPp/2pP4/8/4q3/PPQ1N1P1/1K3R1R b - -|e3e5 h1h6 g7h6 g6g7 h8g7 c2h7|2019|ajaxayaoarcqbiblabau||game/BHieMncl/black#50|14458
+N2QNf|5rk1/3qbppp/p7/1p2r3/4PQ2/7R/PP3P1P/6RK b - -|d7d4 g1g7 g8g7 f4h6 g7h8 h6h7|2099|axcqbiblabau||game/5UXvyOQj/black#58|3696
+bUSwo|8/5kp1/4p3/1pp1PPp1/p1p2K1P/P1P5/1P6/8 w - -|h4g5 e6f5 f4f5 g7g6 f5e4 f7e6|2065|axcnaccqaf||game/unImyuZN#75|6330
+9Q77j|r4rk1/pp5p/3p2p1/8/3Q3P/2N2P2/PqPP1K2/1R6 b - -|b2c2 b1b7 f8f7 b7f7 g8f7 d4d5|2019|axcnaccq||game/pyEYpmWR/black#46|1576
+V59GL|5r2/1p2k3/p1pp3p/6p1/2n1P1Q1/2N5/PP4PP/5rBK w - -|e4e5 f1g1 h1g1 f8f1 g1f1 c4e3 f1e2 e3g4|2017|cmaxacapaucr||game/qesaxVL8#55|3045
+5jRFV|4r1k1/pp1n1p1p/3b1pp1/8/3NB3/1PP1K3/2Q2PqP/R6R w - -|f2f3 d6f4 e3f4 g2g5|2046|axbibkabasaucp||game/adhRfvXG#39|4049
+ID2J6|r3r1k1/2pq1pp1/b2p1n1p/2p5/4P3/PNN1P2P/1PP2RP1/R2Q2K1 b - -|f6e4 c3e4 e8e4 b3c5 d7e8 c5e4|2098|cmaxcqab|Ruy_Lopez_Classical_Variation|game/pQUPqaFX/black#34|10937
+OKcE4|4r1k1/1bp2pp1/pp2rn1q/3p1P1p/4P3/2N4P/PPP1RQP1/4RNK1 b - -|f6e4 f5e6 e4f2 e6f7 g8f7 e2f2|2034|ajaxcnarcqabau||game/g3g2QLeU/black#58|1500
+4A1nY|1r5r/5pk1/4p1p1/p1q1Pn2/4QP2/PpPR1BP1/1P4K1/3R4 w - -|g3g4 h8h2 g2h2 c5f2 f3g2 b8h8 d3h3 h8h3 h2h3 f2g3|2021|axaobibnabasaucr||game/fvdCsUzq#79|1415
+QBygU|rnb2r2/p3ppk1/1qpp2p1/1p3PN1/4P1Q1/3B4/PPP2b1P/RNB4K b - -|f8h8 g5f7 g7f7 g4g6|2005|axcnamaacp|Modern_Defense_Other_variations|game/c76M7tVf/black#32|2467
+VUpsQ|3r2r1/3k1p1p/P1b1p3/4P3/3p4/3B4/1P1N1PPP/R4RK1 w - -|a6a7 g8g2 g1h1 g2g1 h1g1 d8g8 d3g6 g8g6|2060|axbaanbibmabcaaucr||game/QtS3V8XV#45|8921
+zz4bz|3q1r1k/6pp/1r1P2n1/2pQ4/1pB5/pP6/P1P5/1K1R3R b - -|d8f6 h1h7 h8h7 d5h5|2005|axbibkabaucp||game/RmTEfDM2/black#56|19601
+NKcDW|4r1n1/6kp/p2p2p1/P1pPrn2/1qB1NQ2/1P3P2/1K4P1/5R1R b - -|f5d4 h1h7 g7h7 f4f7|2057|axcnabaucp||game/IwH5Tkf1/black#62|9976
+TPjdC|2k5/5p2/2Qb3r/4p1pp/8/4qB2/P4n2/1R4K1 b - -|d6c7 b1b8 c8b8 c6a8|2033|axbibkabasaucp||game/yqGWoflI/black#78|2047
+h65R0|2rq1rk1/5pp1/p3p2P/1p1nN2P/1b1P4/2PB4/P1QB1P2/2K4R b - -|b4c3 d3h7 g8h8 h6g7 h8g7 h1g1|2054|ajaxcnarcqab||game/Jk6Bej9I/black#44|2225
+jUGwP|r7/pp1np3/5kpp/5b2/8/2Q4R/P1P2PKP/3q4 b - -|f6g5 f2f4 g5f4 c3e3 f4g4 e3g3|2022|axaccqbibl||game/UUgNqHoD/black#68|5332
+q1nql|1b1r2k1/1p1q2pp/p7/3p1N2/1Pn5/P5rP/1BQ3B1/2RR2K1 b - -|c4b2 d1d5 d7d5 f5e7 g8f7 e7d5|2065|axcnapcqabau||game/Zpfu6i7h/black#54|1427
+hu0uc|7k/7p/2Q1N3/1p1p1qp1/pP1Pn3/P1P3PK/7P/8 w - -|h3g2 f5f2 g2h3 f2f1 h3g4 h7h5 g4h5 f1h3 h5g6 h3h7|2085|axacbibncr||game/JvT9qUms#85|2011
+Ilh9Y|8/8/pr6/knQ1p3/1p6/1B3q2/PP6/K1R5 b - -|e5e4 c5b4 a5b4 c1c4 b4a5 c4a4|2057|axaccqbiblccau||game/Ph8kuWly/black#82|12801
+txHZA|7k/pb1p3P/7q/1p2P3/7R/6Q1/P5PK/5r2 b - -|h6e6 g3g7 h8g7 h7h8q g7f7 h4h7|2097|ajaxcnacaocqcj||game/YghOCe2a/black#66|1026
+aCffy|r1bqk2r/1ppnbp2/p1n4p/4p3/2B1P3/2P2N1P/PP3P2/RNBQK2R b KQkq -|b7b5 c4f7 e8f7 d1d5 f7e8 d5c6|2037|cmakaxapcqabau|Kings_Pawn_Game_Other_variations|game/rl0zkobt/black#22|8215
+Svxrt|r3q1k1/pp1nbrpb/2p4p/7Q/3P4/1BP5/PP3PPP/R1B1R1K1 b - -|d7f6 h5f7 e8f7 e1e7 f6d5 e7f7|2061|cmaxarcqabas|Scandinavian_Defense_Valencian_Variation|game/TZ1Gp1Y0/black#34|1255
+d23O4|r1b1rbk1/p1q2p1p/4pBp1/3pR3/7Q/3B4/PPP2PPP/R5K1 b - -|f8e7 h4h7 g8h7 e5h5 h7g8 h5h8|2032|axarcqbiblabasau|Sicilian_Defense_Four_Knights_Variation|game/uVZQqvdo/black#34|1532
+jmNCm|4Qbrk/pp4qp/4b3/4N3/3P1P2/4P1r1/PP3RP1/R5K1 w - -|e8e6 g3g2 g1f1 g2f2 f1f2 g7g2 f2e1 f8b4 e1d1 g2d2|2032|axbibnabcr||game/uFvtI88b#59|3014
+xgZrG|r3r1k1/1bq1bppp/p3p3/3p4/3Nn1Q1/2PBB3/PP3PPP/R3R1K1 b - -|f7f5 g4g7 g8g7 d4e6 g7g6 e6c7|2041|axcnapcqabau|Sicilian_Defense_Kan_Variation|game/tbTzYWZX/black#32|1700
+FPqhJ|4rr2/pb2bpkp/2q3pP/8/3p1N2/3B2Q1/P1P3P1/4RR1K b - -|g7h6 e1e7 e8e7 g3h4 h6g7 h4e7|2029|axcnapcqabau||game/rDEDYFIn/black#46|8662
+RgjDW|3r1r2/pp2qpk1/6p1/2p1bb2/4N2P/2PBP3/PPQ2PP1/1K1R3R w - -|e4g5 d8d3 d1d3 c5c4 e3e4 c4d3|2059|cmaxcqabau||game/sHTYN9Zf#41|13313
+ysVm2|r4k1r/1b3p2/p4b1p/3q1N1Q/3p4/6R1/PP3PPP/4R1K1 b - -|b7c8 e1e8 f8e8 f5g7 f6g7 h5d5|2076|cmaxamcqabau||game/SB2Zf6XS/black#48|1780
+nfLyb|5rk1/1p1P1p2/8/3Bp1qn/p3P3/P4QPp/6rP/3R1R1K w - -|f3f5 g2h2 h1h2 g5g3 h2h1 g3g2|2020|axarcqbiblabau||game/i84mPYVY#73|6997
+vOQgN|r7/p1n4k/3pp1Np/1qB4P/4n3/2p2B2/P1Q3P1/K4R2 w - -|f3e4 b5f1 c2b1 f1b1 a1b1 a8b8 b1c2 d6c5|2089|axcnaqabcr||game/Jr9fTamf#63|3771
+1Zk84|5k2/p1q2p2/1p2p2Q/7p/2P2R2/5P1K/3r4/8 b - -|f8e8 h6h8 e8e7 f4f7 e7f7 h8h7 f7f6 h7c7|2032|cmaxacauavcr||game/78zbTLKE/black#90|2586
+b4Ezd|5bk1/3n1n2/4q3/5p2/2NprPp1/1P1Q2Pp/P1R2B1P/3R2K1 w - -|f2d4 e4d4 d3d4 f8c5 g1f1 c5d4|2030|cmaxcqabasau||game/CvQhHLjj#69|4713
+QW8Mg|k5r1/pp2Q3/1qp1B3/3PB3/P3n3/1P5P/2P2rP1/R4RK1 w - -|e6g8 f2f1 g1f1 b6f2|2030|axbaanbibkabcp||game/23k7KH9b#51|14037
+diTQs|8/3q1rk1/1R4pp/3Pp2n/4p3/2P4P/4Q1P1/2B3K1 w - -|e2e4 f7f1 g1h2 f1h1 h2h1 h5g3 h1h2 g3e4|2070|cmaxacapaucr||game/hZeM18iQ#75|15406
+LT1fz|8/1p1r1kpp/1Pn2p2/2R1pN1P/4P3/6P1/5PK1/8 b - -|g7g6 c5c6 b7c6 b6b7 d7b7 f5d6 f7f8 d6b7|2081|ajaxcnacapcsaucr||game/RfkG4K1b/black#74|1074
+LcQYU|r4rk1/pp2pp1p/3pbnpQ/q6P/P2nP1P1/2N2P1N/1PP5/R3KB1R w KQ -|h3g5 a5g5 h6g5 d4f3 e1f2 f3g5|2085|cmaxalaoapcqabau|Modern_Defense_Standard_Defense|game/jyHlcWPN#31|3970
+Zy5kf|4r1k1/p4p2/1p1q1np1/2p5/2P3R1/1P2P3/PQ1K1P1R/8 w - -|d2e2 e8e3 e2e3 f6g4|2007|axcnaccp||game/ZSTCytFy#59|6962
+OLp2F|r4rk1/pp1n1p1p/2p1p1p1/8/2BP3q/4QP2/PPP2P2/2KR3R b - -|h4e7 h1h7 g8h7 d1h1 h7g7 e3h6|2009|axcnarcqabau|Scandinavian_Defense_Mieses-Kotroc_Variation|game/xw9ryx5J/black#32|9895
+SfFNs|6k1/p4p2/4pBp1/3pP2p/4b3/1Pq4P/P3RPPK/2rQ4 w - -|d1d2 c1h1 h2h1 c3h3 h1g1 h3g2|2096|axbcaccqbiblasau||game/tC5925Wl#57|14751
+TEbaz|rn2kb1r/1p2pppp/p4n2/4qbN1/4p3/2N1B3/PP2QPPP/2KR1B1R b kq -|h7h6 d1d8 e8d8 g5f7 d8e8 f7e5|2019|cmaxbcapcqaaau|Sicilian_Defense_OKelly_Variation|game/zl8RcTGE/black#20|7662
+SrvPE|8/4bkp1/8/1B1P2p1/p3n3/B1P1pP1P/4K3/8 w - -|e2d3 e3e2 d3e2 e4c3|2028|ajaxcnbcaccp||game/mJ9P6h0z#87|10734
+eZAMk|8/8/1p4p1/p3p3/4n2P/N1P1k1P1/PPq3BK/5R2 b - -|c2e2 f1e1 e2e1 a3c2 e3e2 c2e1|2034|cmaxacapcqasau||game/9avEDDQk/black#86|3657
+ZVJuT|1r6/p1kp3R/b1pNp3/q1p1P3/8/P1nP1N2/1PPQ1r2/K2R4 w - -|d2f2 b8b2 a1b2 c3d1 b2c1 d1f2|2092|axcnapcqab||game/FDjISIZJ#51|1117
+z7b5r|8/8/2pR2p1/1p1bp1k1/p5B1/P1P3PP/1P3PK1/4r3 w - -|g4f3 e5e4 f3g4 e4e3 g4f3 e3e2 f3d5 e1g1 g2g1 e2e1q|2098|ajaxcnambaaccscjaucr||game/ZN20jmsL#85|6520
+u7VjS|1r6/8/4p1pk/4Pp1p/b4qP1/pNpQ3P/P1B5/1KR5 w - -|g4f5 a4b3 c2b3 b8b3 a2b3 a3a2 b1c2 f4c1 c2c1 a2a1q|2005|ajcmaxabcjataucr||game/qtSfMiK1#77|1672
+mMlkl|3rq1k1/ppp2pp1/4n3/3N4/8/Q3P1P1/PP3PP1/R3K3 w Q -|e1c1 d8d5 d1d5 e8c6 c1d2 c6d5|2030|cmaxacapcqau||game/TcqmMtHD#43|14145

@@ -1,0 +1,200 @@
+nhRml|r1bq1r2/pp2b2p/2p2np1/4pN1k/4P1P1/2P5/PP3PP1/RNBQR1K1 b - -|f6g4 d1g4 h5g4 f2f3 g4h5 g2g4|2424|axcqbiblabau|Philidor_Defense_Other_variations|game/tyU8utQz/black#30|2496
+UZbXz|r1b2rk1/pppn1ppp/3p4/5Nn1/2B4q/4Q3/PPP2PPP/RN2R1K1 b - -|h4h5 c4e2 g5h3 e3h3|2408|cnaacp|Philidor_Defense_Exchange_Variation|game/xgIUlXqf/black#24|4516
+8PKAP|r2qr1k1/ppp1bpp1/3p1n1p/4n3/2B1P2B/P1N5/1PP1QPPP/R4RK1 b - -|f6e4 h4e7 e4c3 e2e5 d6e5 e7d8 a8d8 b2c3|2425|cmabcr|Philidor_Defense_Exchange_Variation|game/Xk6Vo2fc/black#26|2060
+o4kmy|r2q1rk1/pp2bp1n/2pp1n1Q/4p1N1/4P2P/P1NP4/RPP2PP1/4K2R b K -|g8h8 h1h3 d8e8 h3f3 f8g8 f3f6|2406|cmcqabasbf|Philidor_Defense_Other_variations|game/hj7cwbw8/black#28|3190
+5a08b|r1q1r1k1/2pb1ppp/p1pp1b2/P3n3/4P3/1B2B2P/NPP1QPP1/3R1RK1 b - -|d7h3 g2h3 c8h3 f2f3|2412|cmbbabcp|Philidor_Defense_Other_variations|game/IxRtm0Zr/black#32|1584
+ZdgMq|3r2k1/Q1p2pbp/2p2np1/6B1/6q1/N1P5/PP3PPP/4R1K1 w - -|a7c7 d8d1 a3c2 d1e1 c2e1 g4g5 c7d8 g7f8|2418|cmabcr|Philidor_Defense_Other_variations|game/y19uGRK4#35|1197
+e6Drf|r4rk1/ppp3pp/2bb3n/6Bq/8/2P2N2/PPQN1PPP/3RR1K1 w - -|h2h3 f8f3 d2f3 c6f3 g2f3 h5g5|2432|cmalarcqab|Philidor_Defense_Other_variations|game/twXU4N8q#31|4402
+ymeRO|r4rk1/pbp2pp1/2pbq2p/4p1B1/7R/3B4/PPPQ1PPP/R5K1 b - -|h6g5 d3h7 g8h8 d2g5|2473|cmbearabcp|Philidor_Defense_Exchange_Variation|game/Sku7OGJM/black#34|2777
+eaK46|r3kr2/5p1p/p2pbQ2/1p2n1P1/2p5/4BP2/qPP4P/2KR1B1R w q -|d1d6 c4c3 b2c3 a2a3|2415|cnabcp|Philidor_Defense_Exchange_Variation|game/kZdiLSol#37|2970
+tmPcx|3r1rk1/1p4pp/1np1pq2/p7/P3P1Q1/1PN5/2P2PPP/3R1RK1 w - -|c3e2 f6f2 g1h1 f2f1 d1f1 f8f1|2408|cmbcarcqab|Philidor_Defense_Lion_Variation|game/T5td0vyz#35|4903
+Us3us|rn1q1k2/pppb1pp1/3p1b1p/3N4/2B1Q3/8/PPP2PPP/4R1K1 b - -|c7c6 e4h7 g7g6 d5e7 d8e7 e1e7|2436|cmcqab|Philidor_Defense_Exchange_Variation|game/sl0i35xA/black#36|1259
+dq1kJ|rn1q1rk1/ppp3pp/6p1/8/4Q1Pb/2P4P/PP3P2/RNB1KB1R w KQ -|e4b7 f8f2 f1c4 g8h8|2405|akcnbbaacp|Philidor_Defense_Other_variations|game/NS6vross#23|1411
+qHIoP|1r2kb1r/p1pn2pb/3p3p/1B1Qp2P/4P3/4q3/PPP1N3/R3K1R1 b Qk -|h7e4 d5e6 f8e7 g1g7|2410|cnbcabcp|Philidor_Defense_Other_variations|game/mYbj9Iwf/black#36|4089
+CjYxt|3r2k1/p3bppp/1p6/1bp1n2Q/1P2q3/2P1B2P/P4PP1/R3R1K1 b - -|h7h6 e3c5 e4g6 h5g6 e5g6 c5e7|2424|cmcqab|Philidor_Defense_Steinitz_Variation|game/6V2lQn2L/black#34|3515
+BMVuE|r3r1k1/ppp2ppp/3p1b2/3P3q/2PN1P2/1B1nB3/PP4QP/R3R1K1 w - -|g2f3 h5g6 g1f1 d3e1 a1e1 g6d3|2491|aycnarcqab|Philidor_Defense_Exchange_Variation|game/OwZ4psuE#37|3298
+yLwTJ|rn1qr1k1/pp3pp1/2pb2np/4P3/8/2P2NPb/PPBN1P2/R1BQR1K1 b - -|g6e5 f3e5 d6e5 d1h5 h3e6 e1e5|2416|cmbdbecqaa|Philidor_Defense_Steinitz_Variation|game/ZbrPQER6/black#32|5996
+QOwYc|r5k1/pbpnq1bp/1p2Npp1/7n/7B/2N5/PPP3PP/R2QR1K1 w - -|e6c7 e7c5 h4f2 c5c7 c3d5 c7d8|2469|cmbbapcqab|Philidor_Defense_Exchange_Variation|game/PCbTQCnW#35|1912
+ECsdW|r4k1r/pp3qpp/5b2/1npPp1B1/8/2PP3Q/PP4PP/R4RK1 b - -|f8e7 f1f6 g7f6 a1f1|2496|cmayabaucp|Philidor_Defense_Other_variations|game/6w4tLKAA/black#36|1914
+X8XPI|r4r1k/p1pqb1pp/1pnpQn2/4p1N1/4P3/2PP3P/PP3PP1/RNB1R1K1 w - -|g5f7 f8f7 e6f7 d6d5 e4d5 c6d8 f7e7 d7e7|2478|cmabauawcr|Philidor_Defense_Other_variations|game/iks3sqC2#25|1213
+Bg2hL|5rk1/pQp2ppp/8/4p2n/4P1qn/1BN5/PPPB2PP/6RK w - -|b7c7 h5g3 h2g3 h4f3 c7e5 f3e5|2407|cmcqabau|Philidor_Defense_Other_variations|game/dHJuyxty#35|1622
+d4kK3|rnbq1bnr/pppk2pp/8/3Q4/3pp3/1B6/PPP2PPP/RNB1K2R b KQ -|f8d6 d5f5 d7c6 b3a4 b7b5 f5b5|2414|cqbiblaa|Philidor_Defense_Philidor_Countergambit|game/2c6P9Rz6/black#18|1565
+bCAvx|1r3rk1/p1Qbq1pp/2n5/4p3/8/2N2N2/PPP2PPP/R4RK1 w - -|f1e1 f8c8 c3d5 c8c7 d5e7 c6e7|2420|cmcqabaw|Philidor_Defense_Other_variations|game/nVnGi9BU#33|3010
+4uFi9|r4r1k/ppp3p1/2nb2qp/5bB1/2Q5/2P2N2/PP1N1PPP/R3R1K1 w - -|g5f4 f5d3 f3h4 g6h7 f4d6 d3c4|2403|cmcqabbf|Philidor_Defense_Nimzowitsch_Variation|game/zBPyXO6t#31|3590
+MpMdt|r5k1/p1p3pp/4R3/2p4r/7q/2Q5/PPP2PP1/R1B3K1 w - -|g1f1 h4g4 f1g1 g4e6|2415|cmabcp|Philidor_Defense_Other_variations|game/XDc5C97d#37|7507
+A5EnK|1rb3kr/pp4pp/6q1/2b1n3/4nN2/2N5/PPP3PP/R1BQ1R1K b - -|c8e6 c3e4 g6e4 f4e6|2450|cnabcp|Philidor_Defense_Lion_Variation|game/MBPec1gn/black#32|1183
+yyKDB|rnbb1knr/1p3qB1/p2P4/2p5/3N4/2NQ4/PPP2PPP/4RRK1 b - -|f7g7 d6d7 c8d7 d4e6 d7e6 d3d8|2456|ajcmamaoapcqab|Philidor_Defense_Exchange_Variation|game/P3HS1La2/black#30|2265
+W14sZ|rnbqr1k1/1pp1Bppp/p2p4/3n4/2BP4/5N2/PP3PPP/R2QR1K1 b - -|d5e7 f3g5 d6d5 d1h5 c8f5 h5f7|2480|cmayarcqaa|Philidor_Defense_Steinitz_Variation|game/Yj9P3DqQ/black#24|1514
+KW1Pu|1r2r3/1pp2pk1/p1npq1pp/4n3/1PP1P3/P3QP2/2BN2PP/1R3RK1 b - -|e5c4 e3c3 c6e5 c2b3 d6d5 b3c4 d5c4 f3f4|2466|cmabcr|Philidor_Defense_Nimzowitsch_Variation|game/gGcnIvD6/black#38|2687
+PP7HW|r2qrbk1/2p2ppp/p2p2n1/3N1N2/1Q2nP2/6B1/PPP3PP/3RR1K1 b - -|e4g3 f5h6 g7h6 e1e8 d8e8 d5f6 g8h8 f6e8|2479|axcnapabaucr|Philidor_Defense_Other_variations|game/s0KasMYr/black#34|3588
+flGkE|r1b2rk1/p4pp1/2p4p/4q3/1p3Qn1/1B6/PPP1N1PP/2KR3R w - -|b3f7 f8f7 d1d8 g8h7 f4f7 c8e6|2490|cncqabau|Philidor_Defense_Other_variations|game/uwuBvlNH#37|1707
+EHaJT|r2qk2r/2p1bppp/p1np1n2/1p2p1B1/4P3/1BNP1Q1P/PPP2PP1/R3K2R w KQkq -|c3d5 c6d4 f3d1 f6d5 b3d5 e7g5 d5a8 d8a8|2417|cmamabcr|Philidor_Defense_Other_variations|game/TPW7dTZ4#19|1173
+DDlJE|r6r/2pknpbp/ppnp1q2/3Bp1p1/4P3/1QNP4/PPP2PPP/R1B2RK1 w - -|d5f7 c6d4 c3d5 e7d5|2413|cmabcp|Philidor_Defense_Other_variations|game/ZF6Nsdzg#25|1369
+GG9Ip|r1bk1bnr/1p4pp/p2p1p2/2pN4/4P3/3K1Q1P/PqP1N1B1/1R5R b - -|b2a2 b1a1 a2b2 e2c3|2408|cmbbabcp|Philidor_Defense_Other_variations|game/t4PzxvXw/black#34|5711
+jXDBu|r2q1rk1/pb2bppp/5n2/2pp2B1/2B5/P1N5/1PPQ1PPP/2KR3R w - -|c3d5 f6d5 g5e7 d5e7 c4f7 g8h8|2471|cmbbcqab|Philidor_Defense_Exchange_Variation|game/s6G5TDxp#27|1338
+ql3Ub|r1bqk2r/ppp1bppp/3p1nn1/8/3NPB2/1BN5/PPP2PPP/R2QK2R w KQkq -|d1f3 g6h4 f3g3 f6h5|2413|cnabcp|Philidor_Defense_Exchange_Variation|game/uR7jwHQl#17|2473
+ABmYK|r4rk1/p1p2ppp/1p1n4/6q1/8/2NQ1P2/PPP2P1P/R4R1K b - -|d6f5 f1g1 g5h5 c3d5 g8h8 d5f4 h5h4 d3f5|2454|cmabcr|Philidor_Defense_Nimzowitsch_Variation|game/xMhSFG4f/black#32|4869
+89nfD|2kr1b1r/ppp3p1/5n2/1Q1p3p/3Pp1q1/1BN3B1/PPP2PK1/R4R2 w - -|b3d5 f6d5 c3d5 h5h4 d5e3 g4f3|2476|cncqab|Philidor_Defense_Other_variations|game/kzqZPfUz#35|1892
+kFcSM|r1bq1rk1/2p1bpp1/p2p3B/1p2pN2/4n2N/1PPP4/1P3PPP/R2QR1K1 b - -|e4f2 d1h5 e7h4 h6g7|2413|cmabaucp|Philidor_Defense_Other_variations|game/iviU80qi/black#30|3271
+5C7qD|r4rk1/1p4pp/pqn1pn2/2N5/2Q5/2N5/PPP3PP/R4RK1 b - -|f6d7 c3a4 f8f1 a1f1|2412|cnabascp|Philidor_Defense_Exchange_Variation|game/IEnoc7ve/black#34|2751
+LrZCY|rn3rk1/ppp3pp/3p1b2/4p3/7N/2PP4/Pq3PB1/RN1QK2R w KQ -|g2b7 b2b7 d1b3 b7b3|2423|cmaqabcp|Philidor_Defense_Other_variations|game/VKi7DpXu#27|1302
+SSile|r3rbk1/pPqb1pp1/2np3p/8/B1p1nP1N/2N1B2P/1PP3P1/R2QR1K1 b - -|e4c3 b7a8n e8a8 b2c3|2434|ajcnbecsabcjcpck|Philidor_Defense_Lion_Variation|game/jhr3fLAl/black#38|6367
+jBnta|rnbr2k1/1p3ppp/p2N1b2/q1pN4/4P3/1P1Q4/P1P1BPPP/R3R1K1 b - -|f6a1 e1a1 d8d6 d5e7 g8h8 d3d6|2413|cmamapcqab|Philidor_Defense_Exchange_Variation|game/1v6zuiKh/black#30|339
+Jx1cp|rn1q1rk1/ppp2ppb/3pN2p/8/2B1nNPP/5P2/PPP3K1/R2Q1R2 b - -|f7e6 f4e6 d8h4 e6f8 g8h8 d1e1|2489|cmambaapcqab|Philidor_Defense_Other_variations|game/GwUqsWFL/black#32|2120
+HTsdt|3qkb1r/1Q3p1p/R2p1p2/5P2/3nP3/1P6/1Pr3PP/2B2RK1 b k -|c2c8 a6a7 f8e7 c1e3 d4c6 e3b6 d8b6 b7b6|2414|cmabbfcr|Philidor_Defense_Other_variations|game/qFhAuTMx/black#38|314
+barYx|rn2k2r/pp5p/2p2p2/5R2/3P3q/1BN5/PPP3Pb/R1BQ3K w kq -|d1f3 h2e5 h1g1 h4e1 f3f1 e5d4|2448|cnambaarcqab|Philidor_Defense_Lopez_Countergambit|game/uTavqzLB#31|339
+TFeXH|2kr3r/pppbb2p/2nq3n/1Q1Np1p1/2B1Pp2/2B2N2/PPP2PPP/R4RK1 b - -|g5g4 f3e5 c6e5 d5e7 d6e7 b5e5 e7e5 c3e5|2457|cmbcamabcr|Philidor_Defense_Philidor_Countergambit|game/6Ib2iW8o/black#28|3649
+xtdmR|r1bq3r/1p1nbkpp/2p2n2/p3Q1N1/P7/8/1PP2PPP/RNB2RK1 b - -|f7g6 e5g3 d7c5 g5e6 g6f7 e6d8|2459|cmamaocqaabf|Philidor_Defense_Other_variations|game/cgBBuRym/black#22|232
+AxP4W|r3rbk1/1pp2pp1/p4R1p/4P3/P1q5/2N4P/1PP4K/R3Q3 b - -|g7f6 e1g3 f8g7 e5f6 e8e2 c3e2 c4e2 h2g1|2463|ab|Philidor_Defense_Other_variations|game/BH18UnQ4/black#36|499
+Gze2F|3r1k1r/3nb1p1/b1p1Bn1p/p7/Pp4P1/4B2P/1PPQpP2/R3K2R w KQ -|c2c4 b4c3 b2c3 d7e5 d2e2 a6e2|2414|cmcicqab|Philidor_Defense_Other_variations|game/KHXHTbSA#35|312
+dKt9Z|r1bq1rk1/ppp1bpp1/2np1n1p/4P3/2B5/1QN2N2/PP3PPP/R1BR2K1 b - -|c6a5 b3a4 a5c4 e5f6 e7f6 a4c4|2440|cmcqaa|Philidor_Defense_Morphy_Gambit|game/iH0Tduzs/black#20|1960
+hYm4W|r4r1k/p2q1p1p/Q2p1b1p/2pP4/4P1b1/P4N1P/1P1N1P2/1R3RK1 w - -|h3g4 d7g4 g1h1 f6e5 f3h2 e5h2|2457|cnarcqab|Philidor_Defense_Other_variations|game/iwBUQwoC#35|417
+uMvrS|3r2k1/1p2bppp/1qr2nb1/pN6/P7/4BQ2/1PP2PPP/3R1RK1 b - -|e7c5 e3c5 c6c5 f3b7 c5d5 b7b6|2403|cmcqab|Philidor_Defense_Exchange_Variation|game/lYkPthsX/black#34|722
+EfAlG|r1b2rk1/p2n1pp1/1p1p1n1p/2pNq1B1/2P1P3/3B4/PP3PPP/R2Q1RK1 w - -|f2f4 e5d4 f1f2 f6d5 e4d5 h6g5|2416|cmcqab|Philidor_Defense_Exchange_Variation|game/WMO3Rucv#25|1694
+QcjvQ|r2q1b1r/p4kpp/2p2p1n/4p3/2Q1P3/2P1B2P/PP3PP1/R3K2R b KQ -|f7e7 e3c5 e7e8 c4e6 f8e7 a1d1 d8c7 c5e7 c7e7 e6c6 e8f7 d1d7|2469|cnapabascr|Philidor_Defense_Other_variations|game/RfV03wfY/black#32|5374
+sHE0R|r3k2r/ppq3pp/2n2pN1/8/Q3pB2/1P6/1P4PP/R3bK2 b kq -|c7f7 a4e4 c6e5 g6h8|2408|cmapabcp|Philidor_Defense_Morphy_Gambit|game/gbY7luMy/black#36|1811
+keU4A|2k2r2/ppp3bp/3p3q/2n1pP1Q/8/3P4/PPP2PPP/RN2K2R w KQ -|h5f3 e5e4 f3e3 h6e3 f2e3 g7b2|2442|cmcqab|Philidor_Defense_Other_variations|game/RXJq6yBz#29|1909
+Fxr2L|r3kr2/1pp2p1p/p2p1Qp1/3Pp3/q3P3/8/PPP2PPP/R3R1K1 b q -|a4c2 e1c1 c2b2 a1b1 b2b1 c1b1|2477|cnaccq|Philidor_Defense_Other_variations|game/vq4iFJzC/black#36|607
+SDgyA|r1b1kbnr/pppn1ppp/3p1q2/4p3/2BP1P2/7P/PPP1Q1P1/RNB2RK1 b kq -|f6d8 f4e5 d6d5 c4d5|2421|cmaacp|Philidor_Defense_Other_variations|game/0ZRltb2i/black#18|600
+TjXNW|r1b1r2k/p2n3p/2Q1Bnp1/qp2p1N1/4P3/b1N5/PPP2P1P/2KR3R w - -|c6a8 a5c3 b2a3 c3a3|2452|cmcsabasatcp|Philidor_Defense_Lion_Variation|game/YfQLzJW8#37|1511
+zeDhe|2bq2k1/p1p2pbp/2Bp1np1/7r/2PB4/2N3P1/Pr3P1P/R2QR1K1 b - -|c8g4 d4f6 d8f6 e1e8 g7f8 c3e4 f6f2 e4f2|2417|cmcsabcr|Philidor_Defense_Larsen_Variation|game/s5yQw3ci/black#30|223
+IHzKC|r3kbnr/pp3ppp/2np4/2p5/6b1/4BN2/PqPNBPPP/R2QK2R b KQkq -|g8f6 d2c4 b2b4 c2c3 b4c3 e3d2 c3a1 d1a1|2475|cmbbaaawcr|Philidor_Defense_Exchange_Variation|game/UG0fLbLW/black#20|231
+wyiFz|Q4b1r/p1pq1pp1/3pk2p/2nN4/4PB2/5N2/PPn1KPPP/7R w - -|h1c1 d7b5 e2d1 b5f1 f3e1 f1e1 d1c2 e1e4|2437|cmabcr|Philidor_Defense_Other_variations|game/4pBWaOcx#35|705
+5ghqw|r4rk1/pp1qbpp1/1np2n1p/3p1P2/8/1BN1R2Q/PPP2PPP/R1B3K1 b - -|d5d4 e3g3 d4c3 c1h6|2401|cnamabasaucp|Philidor_Defense_Other_variations|game/dRsSMwEs/black#28|283
+s070r|r2qkb1r/pp1b4/2pp1p1p/2n1p3/2B5/5N2/1PP2PPP/R1BQR1K1 b kq -|d6d5 f3e5 f6e5 d1h5 e8e7 h5e5 e7f7 e5h8 d8f6 h8f6|2413|cmayaoapaaaucr|Philidor_Defense_Lopez_Countergambit|game/zvhnRPUj/black#28|2296
+tSMq0|1k1r1b1r/1pp2ppp/2q2n2/1N1bp3/8/2PP2P1/PP3PBP/RNBQ1RK1 w - -|d1a4 d5g2 a4a7 b8c8 a7a5 f8c5|2490|cncqaa|Philidor_Defense_Other_variations|game/pOMlSNDE#25|357
+z5oQI|rn1q2r1/pp3kp1/3bRn1p/2p5/3p1N2/8/PPP1QPPP/RNB3K1 b - -|g8e8 e6e8 d8e8 e2c4|2459|cmaacp|Philidor_Defense_Morphy_Gambit|game/8OF8Lone/black#26|278
+T1TY4|r3nrk1/pb1q1pbp/2p3p1/1B1p4/5B2/2N2Q2/PPP2PPP/3RR1K1 w - -|d1d5 d7c8 d5c5 c6b5 c5c8 b7f3 c8a8 f3a8|2408|cmamabbfcr|Philidor_Defense_Other_variations|game/fXf4rPKi#31|299
+nge92|rnb1kbnr/ppp3p1/3p3p/4p3/2B1P2q/3P2P1/PPP4P/RNBQ1RK1 b kq -|h4d8 d1h5 e8d7 h5f5|2444|cmaacp|Philidor_Defense_Lopez_Countergambit|game/1NwlKC08/black#16|663
+SDY7Z|1k1r1b1r/ppp5/5p2/2q3pp/3nP2P/2NB2Q1/PPP2PP1/2KR3R w - -|c3d5 d8d5 e4d5 f8d6 g3e3 d6f4|2460|cmcqabasau|Philidor_Defense_Other_variations|game/jrGVbtwD#35|940
+ucHFz|r2qr1k1/ppp2p1p/1n4p1/3P1bN1/3b4/1BN1nPP1/PPPQ3P/R1B2R1K b - -|e3f1 d2d4 e8e1 h1g2|2477|cmaqabcp|Philidor_Defense_Morphy_Gambit|game/6uBXIRdb/black#34|346
+Ok1VV|2kr3r/Qpp3pp/3p4/1P1N4/4P1n1/8/P1P1KPPP/q6R b - -|a1h1 a7a5 h1f1 e2f1|2457|cnaccp|Philidor_Defense_Other_variations|game/fHXQkcLD/black#34|557
+aaN7c|r4rk1/3bqpp1/p1B4p/1pp1p3/5Pn1/2N3N1/PPP3PP/R2QK2R b KQ -|d7c6 g3f5 e7f6 d1g4|2415|cmabcp|Philidor_Defense_Exchange_Variation|game/ErI5A1J7/black#32|578
+ZbsGC|r4q1k/p1p3p1/2pbQ2p/8/4N3/8/PPP2rPP/3RR1K1 b - -|f2c2 e6b3 c2c5 e4c5 d6c5 g1h1|2447|cmbbcqabaw|Philidor_Defense_Other_variations|game/UNkKchOl/black#36|919
+KBdyJ|Nn1k4/pp2bpp1/3p2p1/8/2B1Pp2/3P3r/PPP2Pq1/R2QKR2 w Q -|d1d2 h3e3 f2e3 e7h4 d2f2 h4f2 f1f2 g2g1|2437|cmakabaucr|Philidor_Defense_Other_variations|game/8lCUsUSC#31|330
+neojz|r2q1k1r/pp2b1p1/2pp1nQp/2n2P2/5B2/2N5/PPP2PPP/2KR3R b - -|c5e4 c3e4 f6e4 h1e1 d6d5 e1e4|2420|cmcqab|Philidor_Defense_Other_variations|game/MmgZi7di/black#26|258
+eClfT|r4rk1/ppp2ppp/3p2n1/7n/3NPPPq/1BN1B1b1/PPPQ2P1/R4RK1 w - -|f1e1 g3h2 g1f1 h5g3|2443|cmarabcp|Philidor_Defense_Exchange_Variation|game/VQY0UFFn#29|350
+cZZdN|r1bk1b1r/1pp2Qpp/p2p4/3Nq3/3pP3/8/PPP2PPP/R1B1K2R b KQ -|e5e4 e1d1 f8e7 h1e1 c8g4 f2f3|2463|cmaybbcqab|Philidor_Defense_Hanham_Variation|game/DMLgFKln/black#24|997
+EvkO5|rn2q1k1/ppp2ppp/3b4/8/2B2Pb1/2N5/PP4PP/R1BQ2K1 w - -|d1g4 e8e1 c4f1 d6c5 c1e3 e1e3 g1h1 e3g1|2411|bibmabcr|Philidor_Defense_Morphy_Gambit|game/4epHe45F#27|2414
+Ny379|r1b1k2r/pppnqppp/5n2/3Qp1B1/2B1P3/2N2N2/PP3PPP/R3K2R w KQkq -|e1c1 f6d5 g5e7 d5c3 b2c3 e8e7|2420|cmcqab|Philidor_Defense_Hanham_Variation|game/6UOkMfrf#19|855
+HLblc|r1bqkb1r/1pp2pp1/p1np1n1p/4P3/2B5/2N2N1P/PP3PP1/R1BQ1RK1 b kq -|c6e5 f3e5 d6e5 c4f7 e8e7 d1b3|2429|cmakcqaa|Philidor_Defense_Exchange_Variation|game/3JKqXBIs/black#18|1131
+yvbdu|rnb2rk1/p4ppp/2p5/3p4/1p1Nn2q/1B3Q2/PPP2PPP/RN2R1K1 w - -|d4c6 b8c6 b3d5 e4g5|2413|cnaacp|Philidor_Defense_Other_variations|game/HPz2Mm7N#27|1538
+bS8GA|r3r1k1/pppqn1b1/3p1p2/4RP2/6Q1/2NB4/PPP2PPP/R5K1 b - -|d6e5 d3c4 g8f8 c4e6 d7d2 g4h5 e7g6 h5g6|2433|cmabcr|Philidor_Defense_Exchange_Variation|game/iAtr2hv7/black#34|814
+lpbG7|rnbq1rk1/pp2bpp1/2p4p/5N2/2B1Q3/8/PPP2PPP/R1B1K2R b KQ -|f8e8 f5h6 g8f8 e1g1|2436|chcnbbaacp|Philidor_Defense_Other_variations|game/IY8KiP7i/black#24|2569
+DJp7W|r1b1qrk1/ppp1bppp/2np4/3B2N1/4P3/1Q6/PB3PPP/R4RK1 b - -|c6a5 b3g3 e7g5 g3g5|2446|cnabcp|Philidor_Defense_Other_variations|game/HDz95BRu/black#24|476
+Gdg5T|2kr1b1r/ppp2p2/2np4/N3p3/1PQ1Pqpp/N1PP4/P4PPP/R4RK1 w - -|a5c6 h4h3 c6a7 c8d7 g2g3 f4f3 c4f7 f3f7|2476|cnabcr|Philidor_Defense_Other_variations|game/LsZUTRxA#31|1141
+qh0Gc|rnbqk2r/ppp1bppp/3p4/8/2BPn3/2N2N2/PP3PPP/R1BQK2R b KQkq -|e4g5 f3g5 e7g5 d1h5 d8e7 e1d1|2435|cmbbcqaa|Philidor_Defense_Morphy_Gambit|game/pLav31yQ/black#14|2404
+JXLX1|1rb2rk1/3nbp1p/pq3npP/4N1B1/2p5/2N1Q3/PPP2PP1/2KR3R w - -|e5d7 b6b2 c1d2 f8d8 e3e7 d8d7|2447|cncqabas|Philidor_Defense_Other_variations|game/GFU9qJb9#33|1408
+dyocL|3r3r/Bkpqbp2/1pnp1n1p/1B1Np1p1/4P3/P2P1P1P/1PPQ1P2/2KR3R w - -|d2c3 c6d4 b5d7 d4e2 c1d2 e2c3|2444|cmapcqabau|Philidor_Defense_Other_variations|game/pmCpis7T#29|526
+8x3zx|r2qkb1r/6pp/3p1p2/1p1np3/6PN/2PbB2P/1P1N1P2/R2QR1K1 b kq -|f8e7 d1f3 e5e4 d2e4 a8a1 e1a1|2435|cncqab|Philidor_Defense_Other_variations|game/AsnEHFtk/black#36|690
+eYwVp|2kr3r/1pp1qpp1/p1b5/P3b2p/4P1n1/1PN2N2/2P1QPPP/R1B1R1K1 w - -|c1b2 e5c3 b2c3 c6b5 c3b4 e7b4|2432|cmcqab|Philidor_Defense_Other_variations|game/wjDZo46y#29|1870
+3ZnZb|1r2qrk1/p1p2pbp/4bnp1/3p2B1/8/1PN2B2/P1PQ1PPP/R3R1K1 w - -|f3d5 b8d8 g5f6 g7f6|2492|cmabcp|Philidor_Defense_Exchange_Variation|game/tiIyFDeI#29|361
+Fj7Df|rn1qkbnr/p4ppp/2p5/1p1pN3/5Q2/2PPB2b/PP2BP2/RN2K1R1 b Qkq -|f7f6 e2h5 g7g6 g1g6 h7g6 h5g6|2464|cncqabau|Philidor_Defense_Other_variations|game/N1CpXyAy/black#24|1591
+BMBPl|3r1k1r/p3b1pp/5n2/2P5/1qN1p3/1PN5/P1PQ1PPP/R3K2R w KQ -|d2e3 f6d5 a2a3 b4c3 e3c3 d5c3|2402|cmapcqabas|Philidor_Defense_Lion_Variation|game/aPCaFae4#35|340
+wV8bD|r1b2b1r/3n1kp1/2p2n1p/pp2pN2/4P3/3QB3/1PP2P2/qNKR2R1 b - -|g7g6 d3b3 f6d5 d1d5 c6d5 b3d5|2486|cncqab|Philidor_Defense_Other_variations|game/bnjFDVhi/black#36|520
+zxUOe|r1bq1r2/pp2bp1k/2pp1n2/6P1/3PP3/4Q3/PP3PP1/RN2K2R b KQ -|h7g6 g5f6 f8h8 h1h8 d8h8 f6e7|2432|ajcmcqab|Philidor_Defense_Other_variations|game/EoOkio2l/black#30|401
+wHDrM|r1bq2kr/pppnb1pp/5n2/4p1N1/4P3/2N5/PPP1QPPP/R1B1K2R b KQ -|c7c6 e2c4 f6d5 c3d5|2419|cnaacp|Philidor_Defense_Lion_Variation|game/kkcp5rdA/black#18|364
+PApS7|rn1qk2r/pp1b1ppp/3p1b2/1Bp5/4P3/1NN5/PPP2PPP/R2QK2R w KQkq -|d1d6 f6c3 b2c3 d7b5 d6e5 d8e7 e5g7 h8f8|2431|cmbbabcr|Philidor_Defense_Exchange_Variation|game/o1c6QFFF#19|322
+4H4gC|r3r1k1/pp3qpp/2p1bn2/2b3B1/2P5/2N4P/PPQ1BPP1/3RR1K1 w - -|b2b3 c5f2 g1f2 f6e4 f2g1 f7f2 g1h1 e6h3|2432|axcnbaanarabaucr|Philidor_Defense_Hanham_Variation|game/g2XBnap4#37|3515
+3kA7u|rn1q1rk1/1b2bp2/p2p1n1Q/1p6/2p1P3/2N2N1P/PPP1BPP1/R3K2R b KQ -|f6h7 h3h4 e7f6 f3g5 f6c3 b2c3 b7e4 g5e4|2406|cmabbfcr|Philidor_Defense_Exchange_Variation|game/QwkUJUGP/black#28|1611
+dftcI|rnbq1rk1/pp2bppp/3p1n2/2p3B1/4P3/2NB4/PPP1NPPP/R2Q1RK1 b - -|f6e4 g5e7 e4c3 d3h7 g8h7 d1d3 h7g8 e7d8|2487|cmaxapaaaucr|Philidor_Defense_Exchange_Variation|game/d44Jy1Ei/black#18|786
+om3wS|r2q1rk1/1pp1b1p1/2np1n1p/p7/4P2B/1NN5/PPP3PP/R2Q1RK1 b - -|f6e4 d1d5 g8h8 f1f8 d8f8 d5e4 e7h4 e4h4|2410|cmbcapaacr|Philidor_Defense_Other_variations|game/Vtl9zaNo/black#28|1489
+W5EzN|r4rk1/1bp2ppp/1pn2P2/1p6/P7/2qB4/2P3PP/R1BQ1R1K b - -|c3a1 d1h5 g7g6 h5h6 a1f6 f1f6|2489|cmcqab|Philidor_Defense_Other_variations|game/INh5t1XD/black#36|520
+wxiqI|3r1bnr/ppN2kp1/2p1q2p/4Pb2/5B2/3P1Q2/PP3PPP/R4RK1 b - -|e6d7 e5e6 f5e6 c7e6 d7e6 f4c7 g8f6 c7d8|2445|cmayambaapcsctabcr|Philidor_Defense_Hanham_Variation|game/n377WqVt/black#32|976
+pJsGK|Qn1q3r/p1p2kpp/8/2b1p3/4P1n1/8/PPP2PPP/RNB1K2R w KQ -|e1g1 d8h4 a8d5 f7f6 c1f4 c5f2 g1h1 e5f4|2446|cmbbarabcr|Philidor_Defense_Other_variations|game/t3N3RMJs#21|806
+NqvC7|r3k3/pR3bb1/2p3r1/4p3/4P3/q1N4Q/P1P2PPP/3R2K1 b q -|f7e6 h3h5 e6f7 b7f7 e8f7 d1d7 f7g8 h5g6|2432|akaxcnbcaoabasaucr|Philidor_Defense_Other_variations|game/EgCqbTUx/black#38|274
+t7Dij|2k1q2r/Q1prn2p/1pbpN1p1/1N2pp2/4P3/3P3P/PPP2PP1/R3K2R b KQ -|f5e4 e6c7 c6b5 c7e8 d7a7 e8d6 c8b8 d6b5|2423|cmapabcr|Philidor_Defense_Other_variations|game/5tNo7c8K/black#32|415
+opDmL|r4r1k/p3b1pp/2Q2n2/1p2p3/3qP3/P1N4P/1PP3P1/R1B2R1K b - -|f6e4 f1f8 a8f8 c3e4|2423|cmbearabcp|Philidor_Defense_Other_variations|game/QlWmx1Ac/black#36|229
+cpmf6|r2q1rk1/1p1nbppp/p3b3/2p1P3/Q4B2/5N2/PPP1BPPP/1K1R3R w - -|e2d3 c5c4 d3c4 b7b5 c4e6 b5a4|2437|cmapcqab|Philidor_Defense_Exchange_Variation|game/DZlvBJjG#35|2135
+EIXtE|2rqr1k1/pp2bpp1/5n1p/2pp1P2/7B/2NQ3P/PPP2PP1/3RR1K1 w - -|c3d5 d8d5 e1e7 e8e7 d3d5 f6d5 h4e7 d5e7|2484|cmabcr|Philidor_Defense_Exchange_Variation|game/5XAa33py#33|363
+JQjrD|r2qr1k1/1p1b1p1p/p1pp1b1B/4n1p1/P3P3/1B4N1/1PP2PPP/R2QR1K1 w - -|d1h5 d7g4 b3f7 e5f7|2442|cmabcp|Philidor_Defense_Other_variations|game/fWcvyOFq#33|755
+qiMYo|r5kr/2pq2p1/2pb3p/p2p1b2/3P4/2P2Q2/PP3PPP/RNB1R1K1 w - -|c1f4 f5b1 f4d6 b1e4|2469|cmcsabcp|Philidor_Defense_Other_variations|game/SmWJqtu7#29|2292
+WDFTI|2kr1b1r/pp3p2/2p4p/3N2p1/8/q6P/P1PBQPP1/1R3RK1 b - -|c6d5 b1b7 c8b7 e2b5 b7c7 d2a5 a3a5 b5a5|2429|axcnabataucr|Philidor_Defense_Other_variations|game/ewsQ6YKZ/black#38|1119
+pSQh7|r2q1rk1/ppp2p1p/2nb2p1/5b2/4N3/2NQ4/PPP2PPP/R1B2RK1 w - -|c1h6 d8h4 d3d6 c7d6 h6g5 h4e4|2412|cncqcsab|Philidor_Defense_Nimzowitsch_Variation|game/lTKk1m1Z#23|314
+Eh258|r1b2rk1/pp3ppp/2p5/q7/P4B2/b2R1N1P/2P2PP1/1R1Q2K1 b - -|a5a4 d3d4 a4a5 b1a1|2414|cmcsabcp|Philidor_Defense_Lion_Variation|game/drujZZrX/black#36|946
+iW6Ll|r4rk1/ppq2ppn/1np1bb1p/4p3/2N1P3/1QPB1NB1/PP3PPP/R3R1K1 w - -|b3b4 b6c4 d3c4 a7a5 b4c5 b7b6|2455|cmcqab|Philidor_Defense_Other_variations|game/E6DjFwj6#29|240
+O8ezr|2rk1bnr/p1p2ppp/2Qp4/3Np1B1/6P1/3P3q/PPP1KP2/R7 b - -|g8f6 g5f6 g7f6 d5f6 d8e7 c6d7 e7f6 g4g5 f6g7 d7h3|2495|cmapabaucr|Philidor_Defense_Other_variations|game/rW6cZlIq/black#34|2408
+XPOWA|rn1qkb1r/ppp2ppp/3p4/6B1/2BPn1b1/5N2/PP3PPP/RN1QK2R b KQkq -|g4f3 c4f7 e8f7 d1b3 d6d5 g5d8|2432|akaxcnapcqaaau|Philidor_Defense_Other_variations|game/Sg4EDawm/black#14|7341
+fMiL6|r6k/ppp2Bpp/2nb1n2/3N4/7q/1Q2B2b/PP3PP1/3R1RK1 w - -|d5f6 h3e6 d1d6 e6b3 f7b3 c7d6|2414|cncqab|Philidor_Defense_Other_variations|game/niebRf6d#33|2496
+ysH5P|r2q1rk1/pppn1pbp/2B3p1/4Q3/5B2/2N2P2/PPP2P1P/2KR3R w - -|d1d7 g7e5 f4e5 d8e8 e5c7 b7c6|2431|cmcqab|Philidor_Defense_Other_variations|game/Aux4CARV#25|738
+5XSfv|r1bq1k1r/pppnbpN1/3n3B/4p2Q/2B5/8/PPP2PPP/R4RK1 b - -|f8g8 g7f5 h8h6 f5h6|2477|cmarabcp|Philidor_Defense_Lion_Variation|game/94n4SiwF/black#26|1463
+GY5WS|rn3r1k/p2qbp2/2pp4/1p2p1Pp/4P1b1/P1NP4/BPPQ1P2/2KR2R1 b - -|g4d1 d2d1 d7h3 g1h1 h3h1 d1h1|2429|cmcqab|Philidor_Defense_Other_variations|game/5TWPr9wH/black#32|325
+EEJP3|r2qkbnr/pp1b2pp/2n5/2p1p2Q/2Pp4/3B4/PP3PPP/RNB1R1K1 b kq -|g7g6 d3g6 e8e7 e1e5 e7d6 c1f4|2460|cmbbaocqaa|Philidor_Defense_Exchange_Variation|game/2bFQGvfL/black#20|1048
+Cj0iG|r1b1r1k1/1pq1bpp1/2p2nnp/p3p3/P1B1P3/2P2NBP/1P1NQPP1/R3R1K1 b - -|f6h5 c4f7 g8f7 f3e5 g6e5 e2h5|2403|cmaxamarcqab|Philidor_Defense_Hanham_Variation|game/WoiiUGD3/black#30|327
+oxj2K|rn1q1r2/2p3pk/p2p1p1p/1p1NpP2/4P1R1/3PQ2P/PPP2P2/2K4R b - -|c7c6 g4g7 h7g7 h1g1|2406|axcnabaucp|Philidor_Defense_Other_variations|game/0bo4RmpC/black#36|505
+KqUTe|r4rk1/1p1bqppp/p2p4/2pNn1n1/P7/1B6/1PP2PPP/R1BQR1K1 b - -|e7d8 c1g5 d8g5 f2f4|2451|cmaacp|Philidor_Defense_Exchange_Variation|game/iy26QG79/black#30|232
+UfmiZ|r5r1/1p1Qbk1p/p1pp1p2/8/3qP3/8/PPP2PPP/R1B2RK1 w - -|c2c3 g8g2 g1g2 d4e4 f2f3 e4e2 f1f2 a8g8|2466|cmaxarabaucr|Philidor_Defense_Exchange_Variation|game/YgVOtdNT#35|132
+CEYzY|r3r1k1/1ppqbpp1/p2p1n2/5PB1/2Bn4/2N4Q/PPP2P1P/R3R1K1 b - -|d4c2 e1e7 d7e7 c3d5 f6d5 g5e7|2490|cmaxcqabau|Philidor_Defense_Other_variations|game/vjepQzo7/black#32|88
+LC0IQ|3qk2r/1Q2bppp/4b3/3n4/3p4/r2P1B2/3B1PPP/R4RK1 w k -|f3d5 d8d5 b7b8 d5d8 b8d8 e8d8|2470|cmcqab|Philidor_Defense_Other_variations|game/bxIpH9Vs#33|56
+ht9Du|r3k1r1/pp3p2/2pp2bp/6n1/2B1P1Pq/2BPQ2P/PPP2P2/R4RK1 w q -|f2f4 g5h3 g1g2 g6e4 e3e4 e8f8|2492|cmbbaoarcqab|Philidor_Defense_Other_variations|game/Ltl2rTDm#35|115
+D6kuT|r4rk1/pb2b2n/1q4pp/1pp1P3/8/2PB3P/PPQ3P1/RNB1R1K1 w - -|c1h6 c5c4 h6e3 e7c5|2412|cmayambaabcp|Philidor_Defense_Other_variations|game/IBp2QR4W#37|149
+GgsJN|3q1rk1/2p1bppp/Q4n2/p3p3/2B1P3/2N5/PrP2PPP/R4RK1 w - -|a6a5 e7b4 a5e5 b2c2|2463|cmabcp|Philidor_Defense_Other_variations|game/p3LZiTJS#27|94
+cTghz|2kr3r/Rbpqb1pp/1p3n2/1P1p2B1/2PQp3/2N5/3N1PPP/5RK1 b - -|d5c4 d4c4 e4e3 g5e3|2452|cmabcp|Philidor_Defense_Exchange_Variation|game/39LWxBop/black#34|131
+kn71y|rnbq1bnr/pp1k2pp/2p5/1B2p2Q/4P3/8/PPP2PPP/RNB2RK1 b - -|d8f6 c1g5 f6g6 f1d1 f8d6 d1d6|2437|cmcqaa|Philidor_Defense_Other_variations|game/vi2WVdc8/black#16|65
+Obink|rnbq1r2/5pbk/p2p2pp/1p1N4/3BP3/5P2/PPPQ2PP/1K1R3R b - -|c8e6 d4g7 h7g7 d2c3 f7f6 d5c7|2423|cmaxcqab|Philidor_Defense_Other_variations|game/Y3s8sqMT/black#30|91
+TBAPX|rnbk1b1r/p1p1qBpp/1p1p1n2/6N1/3QP3/8/PPP2PPP/RNB1K2R w KQ -|e1g1 h7h6 f7d5 f6d5 d4d5 c7c6 g5f7 d8e8 f7d6 e7d6|2403|cmaacr|Philidor_Defense_Other_variations|game/VJ9sDEUR#15|76
+uF2uG|rn4k1/ppp3pp/3b1rq1/3Pp3/2B5/7b/PPP1QPPP/RNB1R1K1 w - -|g2g3 d6c5 d5d6 g8h8 c1e3 g6e4 f2f3 c5e3 e2e3 e4c4|2426|cmbbabcr|Philidor_Defense_Other_variations|game/dL7qH0sb#25|1422
+acWS8|rn4k1/pp4pp/2Pb1r2/8/3q4/1Q6/PP3PPP/RN2R1K1 b - -|g8h8 e1e8 d6f8 b3c2|2449|cmabcp|Philidor_Defense_Other_variations|game/6s0izhxa/black#34|353
+L7LnG|r2q1rk1/1pp1b1pn/p2p3p/3Ppb2/2P1N3/5N1P/PPBQ1P2/R3K1R1 b Q -|f5h3 d2h6 h7g5 g1g5|2401|cmabascp|Philidor_Defense_Hanham_Variation|game/f9osr80n/black#30|59
+6ecQd|r1b2rk1/ppqn1pp1/2p2n1p/4pQ2/2B4N/P1P1B3/2P2PPP/R2R2K1 b - -|f8e8 e3h6 d7f8 f5g5 f8e6 c4e6|2440|cmcqabas|Philidor_Defense_Hanham_Variation|game/6GsqSazR/black#28|1282
+jtq60|r1bqk2r/pp2bppp/2pp1n2/3Np1B1/2BnP3/3P1N2/PPP2PPP/R2QK2R w KQkq -|f3d4 c6d5 c4b5 e8f8 d4c6 b7c6|2428|cncqaa|Philidor_Defense_Other_variations|game/c0s1HwdH#15|50
+PwSNY|rn1Q1b1r/1k2n1pp/p2p4/2p1q3/B7/8/P1PN1PPP/5RK1 b - -|e7c6 a4c6 b8c6 d8d7 b7b8 d7c6|2438|cmbccqab|Philidor_Defense_Other_variations|game/oBanMKzc/black#38|182
+MHqhu|1r3rk1/2p2pp1/QnBb3p/p2Pp3/4Nn2/2PPBP2/PP1K1Pq1/R6R w - -|a1g1 b6c4 a6c4 b8b2 d2c1 f8b8|2487|cmbbamcqabau|Philidor_Defense_Other_variations|game/TxNIudH9#37|1214
+Pu4dk|3r1rk1/ppp3pp/8/4npBq/1b2P3/2N2PR1/PPP1QPKP/R7 w - -|c3d5 d8d5 e4d5 f5f4 e2e5 f4g3 h2g3 h5f3|2465|cmabaucr|Philidor_Defense_Other_variations|game/HMLWqzfY#33|297
+euhIp|r1b1kb1r/p1qn1pp1/2p2n1p/1p2p3/4P3/1BNQBN2/PPP2P1P/2KR2R1 b kq -|a7a5 a2a4 c8a6 a4b5|2484|cmcsabcp|Philidor_Defense_Lion_Variation|game/WdDnVHcq/black#24|669
+giH86|rn1r2k1/5ppp/p7/5bB1/2p5/2b2N1P/P1P1B1P1/1R3RK1 b - -|f7f6 e2c4 g8h8 b1b3 c3d4 f3d4|2484|cmcqab|Philidor_Defense_Other_variations|game/kJJG4jt9/black#38|93
+x6CRT|r3kb1r/p4pp1/3p3p/q1pPp3/1B2n1b1/1Q3N2/PP2BPPP/R2NK2R b KQkq -|c5b4 b3c4 b4b3 e1f1 g4d7 c4e4|2439|cmbbcqab|Philidor_Defense_Other_variations|game/l1tYQMpB/black#28|217
+YHN5l|rn2kb1r/pp3p2/5q1p/3pp1p1/4P2n/1B2B1R1/PPP1QP1P/3R3K b kq -|d5e4 e2b5 b8c6 b5b7 a8d8 b3f7 f6f7 b7c6 f7d7 d1d7|2442|akcnbcabcr|Philidor_Defense_Other_variations|game/3HvItRST/black#34|148
+6ISzq|2r1nrk1/ppp2ppp/3pb3/3Nq3/2Q1P3/PB4R1/1PP3PP/5RK1 b - -|c7c6 d5e7 g8h8 c4e6 e5e6 b3e6 c8c7 e7c8|2424|cmamapabcr|Philidor_Defense_Hanham_Variation|game/vK7K7mN5/black#38|60
+xYtIm|rnbq1r1k/p3b1pp/2p5/1p1p2N1/3QN1n1/1B3P2/PPP3PP/R1B1R1K1 b - -|d5e4 d4d8 e7d8 f3g4 d8g5 c1g5|2402|cmcqab|Philidor_Defense_Philidor_Countergambit|game/6kZ9f12R/black#28|654
+w1ozD|rnbq1bnr/pp3Qp1/2pk3p/4pp2/2B1P3/1P1P4/P1P2PPP/RNB2RK1 b - -|d8f6 c1a3 c6c5 a3c5 d6c5 f7c7|2490|axcncqaaau|Philidor_Defense_Lopez_Countergambit|game/0zMCUtzU/black#18|85
+oW3TW|5rk1/ppq1brp1/2p1pn1B/4p3/4PP2/2N3QP/PPP3P1/3R1RK1 w - -|f4e5 f6h5 f1f7 f8f7 g3g4 e7c5 g1h1 c7e5|2441|cmabcr|Philidor_Defense_Other_variations|game/koZuedAv#33|1054
+YJBAI|r2q3r/pppnk3/3p1b2/6B1/4P1Q1/2P3P1/PP5P/R4RK1 b - -|h8g8 g5f6 d7f6 g4f5|2402|cnabcp|Philidor_Defense_Exchange_Variation|game/Bt8vQjCh/black#38|68
+Ji3fT|r1bq1r2/ppp1bBpk/2np4/4p1P1/4P3/2NP4/PPP2PP1/R1BQK3 b Q -|f8f7 d1h5 h7g8 g5g6 e7h4 h5h7 g8f8 h7h8 f8e7 h8h4|2428|cnapbdabcr|Philidor_Defense_Other_variations|game/9ncHlCML/black#22|91
+4fo3r|2kr2r1/pp3p2/2pp1p1b/4p2p/1P2P2P/2N3Pq/P1P1NP2/R2Q1RK1 w - -|b4b5 h6e3 f2e3 g8g3 g1f2 g3f3|2400|cnbcarcqabau|Philidor_Defense_Other_variations|game/pDcbjYnI#33|144
+6wcRo|r3kn2/p3qp2/P1pp3p/8/1p2P3/5b2/BPP1NPr1/R1BQRK2 w q -|d1d3 e7h4 e2g3 h4h3 d3f3 g2g3 f1e2 g3f3|2475|cnambaabcr|Philidor_Defense_Lion_Variation|game/QvT67Je1#37|1431
+L2Tji|2kr1b1r/p1p2pp1/2pnb2p/4N1q1/3B4/8/PPP2PPP/RN1QR1K1 w - -|e5c6 e6d5 c6a7 c8b8|2455|cmbbaacp|Philidor_Defense_Nimzowitsch_Variation|game/N5G15aZ2#27|823
+Th2mf|r1b1k2r/ppqnb3/2p1Q2p/6p1/3p4/2NB2PP/PPP2P1N/R4RK1 b kq -|d4c3 d3g6 e8d8 a1d1|2491|cncsctabcp|Philidor_Defense_Lion_Variation|game/o5TfBMbe/black#36|608
+WraW3|r1kq2r1/ppp2Q2/5n2/8/2P2B2/b4n1P/PPP2PP1/R3RK2 b - -|a3b2 a1d1 f3d4 e1e7 d8f8 e7c7|2430|cmcqab|Philidor_Defense_Lopez_Countergambit|game/hkm3Gpsl/black#36|1149
+KYyIK|rn1q1rk1/ppp1bpp1/3p1n1p/8/3NP1bB/2N3Q1/PPP2PPP/R3KB1R b KQ -|g7g5 h4g5 h6g5 h2h4|2422|cnaaaucp|Philidor_Defense_Exchange_Variation|game/Y6Ybh5Op/black#18|50
+kvSGp|rn1q1rk1/4bppp/2pp1n2/pp6/2BQP3/2N1BP2/PPP2PRP/2K4R w - -|c4d3 c6c5 e3h6 c5d4 h6g7 f6g4|2443|cncqabaw|Philidor_Defense_Morphy_Gambit|game/pusHIf5O#23|804
+5ciik|r3k2r/p1p2ppp/b1p2b2/8/2N1P3/4B3/PPP2PPP/R2K3R w kq -|c4a5 f6b2 a1b1 e8c8 e3d2 b2c3|2474|chcnambacqabas|Philidor_Defense_Other_variations|game/kaa01GT2#27|171
+w1dGE|2k4r/Qp3pp1/p1pb1q1p/3r4/8/4B3/PPP2PPP/R4RK1 w - -|a1d1 d6b8 a7a8 f6d6 g2g3 d5d1|2406|aycncqcsab|Philidor_Defense_Other_variations|game/SDZ2q5rE#35|70
+L5nEB|r4rk1/1p1q1p2/2pb1n1Q/p2p1P2/P7/2P3N1/1P3PPP/R4RK1 b - -|d6g3 h6g5 g8h7 f2g3|2422|cmapbeabcp|Philidor_Defense_Other_variations|game/qKYNLPqv/black#36|82
+IWO34|rnbq1rk1/ppp1bpp1/5n1B/4N3/3Pp3/1B5P/PPPQ1PP1/R3R1K1 b - -|b8c6 d2g5 f6e8 e5f7 e7g5 f7d8 g8h7 h6g5|2455|cmambaarabascr|Philidor_Defense_Other_variations|game/ut2Qxg6c/black#26|180
+1ysdk|r2q1rk1/pbpnbp2/3p3Q/2p5/2B1P3/2N2P2/PPP3PP/R4RK1 b - -|e7g5 h6g6 g8h8 g6h5 h8g7 f3f4|2422|cmarcqabas|Philidor_Defense_Other_variations|game/X07LKWSA/black#28|94
+kjiUl|2kr1r2/ppq1bRp1/1np4p/3nP3/8/2NBBQ2/PPP3PP/R5K1 w - -|a1f1 f8f7 f3h3 c8b8 f1f7 d5e3 h3e3 e7c5 e3c5 c7f7|2429|cnamabascr|Philidor_Defense_Lion_Variation|game/kIyeKuqM#33|179
+5DfZY|rnbq1bnr/ppp3p1/3p1k1p/4N3/4P3/2N5/PP3PPP/R1BQK2R b KQ -|c7c6 d1f3 f6e5 f3f7|2491|cnaaaucp|Philidor_Defense_Other_variations|game/BPmMjk86/black#16|92
+TtrIq|r3kb1r/ppp3pp/3p4/2nP4/4Pq2/3B1n1P/PPP1NB2/R2Q1K1R b kq -|f3h2 f1g2 f4f3 g2g1 h2g4 h3g4|2449|cnbbcqaaaw|Philidor_Defense_Other_variations|game/zCOvCQyI/black#32|2756
+bTLQK|3r1rk1/pp3ppp/3b1N2/1q6/2n5/2Q2P2/PPP2P1P/2KR3R b - -|g7f6 d1g1 b5g5 g1g5 f6g5 c3c4|2421|cmcqab|Philidor_Defense_Exchange_Variation|game/9PGYQ8U4/black#36|61
+qNXQC|3rk1nr/pp1n1p2/3Q1b1p/6p1/4P1B1/2P3R1/PP3P2/R1B1KN1q w Qk -|g3d3 d7e5 g4d7 e5d7|2499|cnapaacp|Philidor_Defense_Other_variations|game/kBqWTP9r#35|91
+4qOBu|r3kb1r/2pqnpp1/p1n4p/3pP3/1p3B1N/1P3Q2/1PP2PPP/R2R2K1 b kq -|e7g6 h4g6 f7g6 e5e6 d7e6 d1e1|2423|cncqabas|Philidor_Defense_Other_variations|game/zBKtLEmZ/black#32|81
+mbKHD|r2q1rk1/3nbppp/2Qp1n2/p1p1p3/2N1P3/2PP1N1P/1P3PP1/R1B1R1K1 w - -|c4d6 e7d6 c6d6 d8c8 f3e5 a8a6|2497|cmcqabbf|Philidor_Defense_Other_variations|game/95ixH80H#31|95
+fLVCw|r2q1r2/pp1nb1kn/2pp3p/4ppp1/2BPP3/P1N2QB1/1PP2PPP/3RR1K1 w - -|d4e5 f5f4 e5d6 d7e5 f3e2 e7d6|2432|cmapbecqab|Philidor_Defense_Other_variations|game/vHBk6YiU#29|105
+hf34O|r1bqrbk1/p4ppp/2pN4/1p1nP1P1/8/2NP4/PP1QBPP1/2KR3R b - -|e8e5 h1h7 c8f5 h7h8 g8h8 d6f7|2419|axcnbcarcqabau|Philidor_Defense_Other_variations|game/IeSFwlZm/black#34|64
+oxnf5|1r1qr1k1/p1p2ppp/4bb2/3B3Q/8/1P6/P1P2PPP/1RB2RK1 w - -|f1d1 e6d5 c1f4 g7g6 h5d5 e8e1 d1e1 d8d5|2487|cmbcabcr|Philidor_Defense_Other_variations|game/NSqmtU86#33|88
+9HLF7|r1bqr1k1/pp3Bpp/5b2/4N3/3pn3/3P3P/PPPBQPP1/R5K1 b - -|g8h8 f7e8 d8e8 e2e4 e8e5 e4e5 f6e5 a1e1|2423|cmabcr|Philidor_Defense_Other_variations|game/mrBVCpMf/black#32|136
+dGieD|4rrk1/ppnnqppp/2p2P2/3pP3/8/P1N5/BP2Q1PP/4RRK1 b - -|g7f6 e2g4 g8h8 e5f6 e7c5 g1h1 d7f6 g4f4|2443|cmbeabcr|Philidor_Defense_Morphy_Gambit|game/WOVBr69X/black#38|1539
+7dBca|r1bqRk2/pp5p/5bp1/2nB3Q/3N4/6P1/PPP2P1P/R5K1 b - -|d8e8 h5h6 f6g7 h6f4 c8f5 d4f5|2457|cnaocqcsab|Philidor_Defense_Exchange_Variation|game/J3lsCwZO/black#36|104
+ffx8o|r2q1rk1/pb2bp1n/2pp1n1Q/4p3/4P1PP/2N2N2/PPP2P2/2KR1B1R b - -|g8h8 f3g5 d8e8 f1c4 d6d5 e4d5|2427|cmcqaa|Philidor_Defense_Hanham_Variation|game/6xy0ngHB/black#28|333
+mzmIj|r2qrbk1/1pp2ppp/p2pbn2/8/P1BQP3/2N1BP2/1PP3PP/R4RK1 w - -|g1h1 c7c5 d4d3 e6c4 d3c4 d6d5|2417|cmcqab|Philidor_Defense_Other_variations|game/4SqOtR0n#25|132
+qH6MW|r1bq2nr/pppn2p1/3b1kNp/3Q4/4P3/2N5/PPP2PPP/R1B1K2R b KQ -|d7b6 d5h5 d8e8 e4e5|2430|cmaacp|Philidor_Defense_Hanham_Variation|game/bLbAqfiu/black#20|54
+CMXTw|1n3rk1/pQp2ppp/3b4/4p3/2B1n1q1/8/PPP2PPP/RNB2RK1 w - -|f2f3 d6c5 f1f2 g4h4|2473|cncsabascp|Philidor_Defense_Other_variations|game/KrtzlOvQ#23|191
+NSwHJ|r1b1kb1r/pp1q1pp1/2p2n1p/1B2p3/8/1QN5/PB3PPP/3R1RK1 b kq -|d7e6 b5c4 e6e7 f1e1|2435|cmabcp|Philidor_Defense_Morphy_Gambit|game/9uqUaYkg/black#28|1066
+ABCwc|r3k1r1/pppn1p2/3qbn2/3p2Np/6p1/1BNP3P/PPPQRPP1/R6K b q -|g4h3 c3b5 h3g2 h1g1 d6c5 e2e6 f7e6 g5e6|2429|cmabaucr|Philidor_Defense_Other_variations|game/KRArhqJx/black#36|73
+2ZHPA|r1b1k2r/ppp1bpp1/2np1n1p/1B6/3Pq3/1QN1BN2/PP3PPP/R3K2R b KQkq -|e4f5 d4d5 a7a6 f3d4|2499|cmabcp|Philidor_Defense_Other_variations|game/4fAtlcOJ/black#20|145
+jj9w1|2k4r/p3qp2/1p3np1/2p1R1Bp/8/2Q5/PPP2PPP/3K4 b - -|h8d8 d1e2 e7d7 g5f6|2415|cmbbaccp|Philidor_Defense_Exchange_Variation|game/WjH443wK/black#36|190
+oD5Ng|r4r1k/ppq1bp2/5n1Q/3p1P2/4p3/3B4/PPP2PPP/R3R1K1 b - -|f6h7 f5f6 e7f6 e1e4 f6g7 h6h7|2427|cnarcqab|Philidor_Defense_Lion_Variation|game/5a4t1dFw/black#36|61
+RMpog|r1bq1b1r/pp1n1Q2/2p2n1p/4k3/4PP2/2N5/PPP2P1P/R3K2R b KQ -|e5f4 e1c1 d8e8 c3e2|2477|cmchcsabascp|Philidor_Defense_Hanham_Variation|game/fja7x9P6/black#26|124
+OLeKM|r1b1kb1r/pp2q3/1np3Rp/2B1p2n/2B1P3/2NQ4/PPP2P1P/2KR4 b kq -|e7h4 c5b6 h5f4 d3d8 h4d8 d1d8 e8e7 d8f8|2465|cmaoabcr|Philidor_Defense_Lion_Variation|game/YIDSTuxX/black#30|63
+LgMTG|rnbqr1k1/ppp1bppp/3p1n2/8/2BNP3/2N5/PPP2PPP/R1BQR1K1 b - -|f6d7 c4f7 g8f7 d4e6 d7f6 e6d8|2407|cnarcqaaauaw|Philidor_Defense_Other_variations|game/fkdm72eh/black#16|96
+ecxlO|r3kbnr/pp3ppp/2pp1q2/4p3/1NB1P2P/3PB3/PPP2P2/R3K2Q b Qkq -|a7a5 b4d5 c6d5 c4b5 e8d8 e3g5|2445|cmcqabasau|Philidor_Defense_Other_variations|game/y4EbBUZO/black#28|156
+Di4YO|r4rk1/pp2b1p1/2p4p/q2pp1P1/4P3/1P1PQN2/PP3P2/1K1R3R b - -|d5d4 e3e2 e7g5 f3g5|2465|cnabbfcp|Philidor_Defense_Other_variations|game/hwE5PYxj/black#38|73
+ET5w6|3k2r1/1pp1bppp/3p1n2/1B1P4/3B2P1/7P/rP3P2/3RR1K1 b - -|f6d5 b5c4 a2a5 d1a1 a5a1 e1a1 d8d7 c4d5|2486|cnapabcr|Philidor_Defense_Other_variations|game/iLusVCz4/black#38|740
+NkavR|r1b1kbnr/pppq1pp1/2nP3p/8/2B4B/1Q3N2/PPPNKP1P/R7 b kq -|c6a5 b3e3 f8e7 c4f7 e8f7 f3e5 f7e8 e5d7|2484|cmakaxapabasaucr|Philidor_Defense_Other_variations|game/nmiKMGLt/black#28|1218
+3kpVS|rnb2rk1/1p3pp1/p1pp1q1b/4p2Q/2B1P3/P1PP1N2/1PK3P1/5R1R b - -|f6f4 f3e5 d6e5 f1f4|2440|cmamabcp|Philidor_Defense_Other_variations|game/VwWp8xwR/black#34|319
+PvRci|r2q1rk1/2p1bppp/p1npb3/2nN4/1pB2BPP/5N2/PPP2P2/2KRQ2R b - -|e6g4 f3d4 c6d4 d5e7 g8h8 d1d4|2475|cmbcbearcqcsaa|Philidor_Defense_Exchange_Variation|game/KonykyVq/black#28|144
+kDn2e|r2q1rk1/ppp2pbp/2bp1np1/6B1/3QP3/2N2N2/PPP2PPP/3RR1K1 b - -|f8e8 e4e5 d6e5 d4h4|2436|cmayabcp|Philidor_Defense_Exchange_Variation|game/cMNjUMXC/black#22|138
+9CQtk|r3k2r/p1pqbppp/1p1p1n2/4p3/4P3/1PNPB1Q1/1PP2PPP/R4RK1 w kq -|g3g7 h8g8 g7h6 d7g4 g2g3 g8g6|2419|cmcqab|Philidor_Defense_Other_variations|game/5giDTZg8#23|130
+N01mw|r4rk1/pbp1bppp/1p3n1B/4N3/3R4/2N5/PPP2P1P/2K3R1 b - -|f6h5 h6g7 h5g7 d4g4 e7f6 e5d7 f6c3 b2c3 g8h8 d7f8 a8f8 g4g7|2494|cnapcsabaucr|Philidor_Defense_Exchange_Variation|game/5pevWfPa/black#30|1109
+yvLbN|1r1qr1k1/pp2bpp1/3p3p/2pB1P2/3nQB2/8/PPP2PPP/R3R1K1 b - -|e7g5 d5f7 g8f7 e4d5 f7f6 e1e8 d8e8 d5d6|2420|axcnbcamarabaucr|Philidor_Defense_Other_variations|game/7ba0yMLF/black#30|160

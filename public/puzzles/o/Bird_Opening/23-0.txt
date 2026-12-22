@@ -1,0 +1,157 @@
+kQ9MN|2kr2nr/ppp2p1p/3b1q2/6p1/3nP1b1/3P1NP1/PPP3BP/RNBQ1RK1 w - -|c1g5 d4f3 g2f3 d6c5 g1g2 g4f3 d1f3 f6g5 f3f5 g5f5|2336|cmapbeabcr|Bird_Opening_Froms_Gambit|game/38ZCd7S2#19|3630
+FzmMS|r2qk2r/pp2bppb/2p1pn1p/2n5/4PP1N/2N3P1/PPP1Q1BP/R1B2RK1 b kq -|f6e4 g2e4 c5e4 c3e4|2343|cmcsaacp|Bird_Opening_Dutch_Variation|game/ztU1Pbsf/black#26|1254
+E7MWD|r1bqk2r/1p1p1Ppp/p4n2/5P2/2P2P2/PBN2N2/7P/b2Q1R1K b kq -|e8f7 f3g5 f7f8 g5e6 f8e8 e6d8|2312|cmcqab|Bird_Opening_Other_variations|game/2OzVPJzB/black#36|1766
+MXYhV|r3kb1r/pp3ppp/1qp1p3/3p1b2/1n1B1P2/1P1PnN1P/P1PQB1P1/RN3RK1 b kq -|f8c5 d2e3 b4c2 d4c5 c2e3 c5b6 a7b6 f1c1|2317|cmabcr|Bird_Opening_Dutch_Variation|game/EDa2h6NA/black#22|1134
+P39Ps|2rq1rk1/p3bppp/bpn1p3/2npP3/3N1PQ1/2P1BRP1/PP1N2BP/R5K1 b - -|c5a4 d4c6 c8c6 f4f5 e6f5 g4a4|2391|cnamcqcsab|Bird_Opening_Other_variations|game/6WKCTV0K/black#30|2860
+EI6vn|r2q1r2/1b2ppkp/p1p3p1/2p5/N3nP2/1P1Np2P/P1PP2P1/R2Q1RK1 w - -|d3c5 e4c5 a4c5 d8d4 d1e2 d4c5|2334|cmcqab|Bird_Opening_Dutch_Variation|game/Xq3ebEYs#29|1252
+XQv4K|r2qn2r/3n1pkp/bp2p1p1/p1ppP1N1/5P2/PP1P1N1Q/2P1B1PP/R4RK1 b - -|h7h6 g5f7 g7f7 f3g5 h6g5 h3h8|2372|axcncqabau|Bird_Opening_Other_variations|game/9Dx67dvk/black#36|2083
+ytbjc|r3k2r/p1p1np2/2p5/4P3/3P1BPp/2P2Qp1/P1PK2P1/R4Bq1 b kq -|e7d5 f1b5 g1f2 f3f2 g3f2 b5c6|2388|cmcqab|Bird_Opening_Froms_Gambit|game/ppe3QTFP/black#36|1345
+1G3ar|r2qk2r/ppp2pp1/3b1n2/6B1/3nP2p/2N2BP1/PPP4P/R2QK2R b KQkq -|h4g3 d1d4 g3g2 d4a4|2364|cmaqcsaacp|Bird_Opening_Froms_Gambit|game/0gD8tknN/black#22|1617
+dX45P|2k4r/pb3p2/1p1bpR2/2pp4/P2n2r1/2P1PNqP/1P2Q1P1/RNB2K2 w - -|c3d4 h8h3 g2h3 g3h3 f1e1 h3h1 e1d2 g4g2 e2g2 h1g2|2369|cnabasaucr|Bird_Opening_Other_variations|game/LXh16cZj#35|1217
+b7OUn|r2q1rk1/pppnbp1p/4p1p1/3p3n/5P1Q/1P1BPR2/PBPP2PP/RN4K1 w - -|h4h5 e7f6 b2f6 d8f6 h5g5 f6a1|2332|cmcqabasaw|Bird_Opening_Dutch_Variation|game/THZIgSCd#21|1850
+QPD9a|rnb1k2r/ppp1ppbp/6p1/4P3/5P2/2N1q2N/PPP1B1PP/R2QK2R b KQkq -|c8h3 c3d5 e3c5 b2b4 c5d5 d1d5|2318|cmcqaa|Bird_Opening_Williams_Gambit|game/Qxr30RET/black#20|2754
+hn7HS|2rq1rk1/3bb1n1/p1n1p1Q1/1ppN2P1/5P2/1P2P3/PBPP3P/2KR3R b - -|f8f7 d5f6 e7f6 g5f6 c6d4 f6g7|2355|ajcnarcqab|Bird_Opening_Dutch_Variation|game/M5qcNRfH/black#34|1335
+STiKJ|r2q1rk1/pb2b1p1/1p2p2p/2ppP3/3Pn1Q1/2PBP2R/PP1N3P/R1B3K1 b - -|e4f2 g4e6 f8f7 h3f3|2312|cncsabcp|Bird_Opening_Other_variations|game/Xs8YbLnQ/black#30|7321
+0rvD3|r5k1/1bp3pp/p7/1p2q3/1n6/NP1PP1n1/P1P1B1P1/R3QRK1 w - -|e2f3 g3f1 f3b7 a8f8|2368|cmbbabcp|Bird_Opening_Froms_Gambit|game/sVNU4aD6#37|1312
+4bjby|r1bq1rk1/pp4bp/2n3p1/3NPp2/3P4/5N2/PP4PP/R1BQ1RK1 w - -|d1b3 c8e6 d5f6 f8f6 b3b7 c6a5|2307|cmcqaa|Bird_Opening_Other_variations|game/xN7SkT1e#31|2733
+UZVfO|q4rk1/3npp1p/5bpQ/1ppp1b2/1n3P2/1PNPPN2/1BP3PP/3B1RK1 b - -|f6g7 c3d5 f7f6 d5e7 g8h8 h6h4|2323|cmarcqcsctab|Bird_Opening_Lasker_Variation|game/m6XtQOpY/black#32|1767
+hyzPM|2krr3/ppqnbppn/6b1/2p2PPp/7N/7P/PPP3B1/RNB1QRK1 b - -|e7g5 e1f2 g5c1 f1c1 h7f6 f5g6|2320|cmcqabaw|Bird_Opening_Dutch_Variation|game/KDyGIzYV/black#34|2336
+9Ku5U|2kr3r/p1p2p1p/2Q5/2b5/5p1q/2P1P3/P1PP3P/R1B2RK1 w - -|c6c5 h8g8 g1h1 h4h3|2350|cncsabcp|Bird_Opening_Other_variations|game/wxyy5rny#31|1704
+tx1Sf|2kr3r/p1p2ppp/Ppqpp3/8/1P1N1Pb1/2bQP3/R1P1B1PP/5RK1 b - -|g4e2 d4c6 e2d3 c2d3|2326|cmabcp|Bird_Opening_Other_variations|game/i2yOAZlb/black#34|2157
+azMvq|3r1rk1/pP2ppbp/3p2p1/3B1b2/4nPP1/4BN2/P6P/qN1QR1K1 b - -|e4f6 g4f5 f6d5 d1d5|2313|cmabcp|Bird_Opening_Other_variations|game/rgVQ97h7/black#30|1041
+D1yn7|r3k2r/ppp1q1pp/1N1p1n2/8/3n3B/5P2/PPP3PP/R2QKB1R w KQkq -|e1f2 f6g4 f2g3 d4f5|2375|cmabcp|Bird_Opening_Schlechter_Gambit|game/dpWDAe2S#23|1941
+v8xRK|r3k2r/pp2np1p/6p1/3p4/3P3q/2P2B1b/PP6/RNBQR2K w kq -|d1e2 h3f1 e2h2 h4e1 c1d2 e1e6|2311|cmbbbcambacqab|Bird_Opening_Dutch_Variation|game/WRXZGZqA#35|7764
+NmS4X|rb2k2r/1b3ppp/pp2pn2/2p5/3q1P2/P1NP1B1P/1PPB2P1/R2QK2R b KQkq -|b8f4 d2f4 d4f4 f3b7|2304|cnabcp|Bird_Opening_Dutch_Variation|game/XBzRzr7w/black#28|3240
+2eJva|r1b1r1k1/1p3ppp/p2q4/2pnn3/8/1PN1P3/PB1PB1PP/R2Q1RK1 b - -|b7b6 c3d5 d6d5 d2d4 c5d4 e3d4|2332|cncqab|Bird_Opening_Other_variations|game/HjEGvh8p/black#30|3433
+yP8rB|2k2r2/ppp2ppp/3rp3/3p4/P2PnPN1/4P3/1q4PP/RN2QRK1 w - -|a1a3 d6c6 g4e5 c6c2 g1h1 c2g2|2379|cncqabbf|Bird_Opening_Dutch_Variation|game/CE9dfO3g#31|2043
+Y8Gh1|2k1rbr1/2pqp2p/pp2N2n/nPQ5/3P4/2N1P3/P5PP/R1B2RK1 w - -|e6f8 g8g2 g1g2 d7g4 g2h1 b6c5|2360|cmaxarcqabau|Bird_Opening_Dutch_Variation|game/2oEMJwiy#33|1130
+e9xOu|r1b2k1r/p4pb1/1pp4q/2nPp3/1BP1P1n1/Q4N1P/PP2B1P1/R4RK1 b - -|g4e3 b4d2 e3c2 d2h6 c2a3 h6g7|2329|cmcqabas|Bird_Opening_Other_variations|game/0YlOT50O/black#36|1289
+YJcxY|r1bq1rk1/pp2bppp/2n1pn2/2pp2N1/5P1P/1P1BP3/PBPP2P1/RN1QK2R b KQ -|c6b4 d3h7 f6h7 d1h5 e7g5 h4g5|2385|cnarcqabau|Bird_Opening_Dutch_Variation|game/MgNafId6/black#16|937
+cGpvA|2r2rk1/pb1n1ppp/1q1bp3/1p1p4/2P2PN1/3PP1N1/PBP3PP/R2Q1R1K b - -|d5c4 g4h6 g8h8 b2g7 h8g7 d1g4 g7h8 g3h5|2341|axcnbbarabaucr|Bird_Opening_Dutch_Variation|game/TQ22q7jb/black#34|504
+qT7MB|5rk1/3rbppp/1q2pn2/1N6/Q1pPbP2/6P1/PP2P1BP/R1B2RK1 w - -|e2e3 e4g2 g1g2 b6c6 g2g1 f8a8 a4c2 c6b5|2317|axcnabcr|Bird_Opening_Dutch_Variation|game/Q3ZBeXA5#37|747
+p2BYT|rn1qkb1r/pbpp2pp/1pn1pp2/4P3/2PP1P1N/P7/1P4PP/RNBQKB1R b KQkq -|f6e5 d1h5 g7g6 h4g6 h7g6 h5g6 e8e7 f4e5|2370|cnaacr|Bird_Opening_Other_variations|game/jDdljDau/black#18|1385
+kBwFB|rn1qk2r/pp4p1/2pbpn1p/3pN3/3Pb2Q/4P3/PP2B1PP/RNB2RK1 b kq -|g7g5 h4h5 f6h5 e2h5 e8e7 f1f7|2340|cnaocqaaau|Bird_Opening_Other_variations|game/47bR5yhT/black#26|545
+JKHie|r1bqr1k1/ppb3pp/2p5/3Pn3/6P1/1P1BPN2/PB1Q3P/R4RK1 b - -|e5f3 f1f3 c8g4 d2g2 d8g5 h2h3 e8e3 h3g4|2347|cmabcr|Bird_Opening_Sturm_Gambit|game/yQO8G3oy/black#34|599
+CYuEc|r3kb2/2p3p1/p2q1p2/2pppb2/5P1r/BP1PP1KP/P1PQ2P1/RN2R3 b q -|e5f4 e3f4 e8f7 g3h4 g7g5 h4g3|2354|cnbbambacqab|Bird_Opening_Dutch_Variation|game/aVoKnIRp/black#36|466
+82CVo|2kr4/ppp2pp1/2n5/8/3PPbbq/2PQ4/PP2B2P/RN1K3R w - -|b1d2 g4e2 d3e2 c6d4 c3d4 d8d4|2341|cmcqab|Bird_Opening_Froms_Gambit|game/xEQ4VsMz#33|424
+KATgd|r4rk1/pp3pp1/2p1pn1p/3p3n/5P1Q/1P1Pq3/PBP1N1PP/RN3K2 b - -|c6c5 b2c1 g7g5 h4e1 f6g4 c1e3|2326|cmcqabbfaw|Bird_Opening_Dutch_Variation|game/bSvOURO8/black#34|230
+uCDfQ|r3k1nr/p1p2q1p/1pn2pp1/3pb1BP/7Q/2NP1P1B/PPP1P3/R2K2R1 w kq -|h5g6 h7g6 h4h8 f6g5|2320|cmabcp|Bird_Opening_Other_variations|game/x7oEaRTd#31|337
+cJ2O9|r1bq1rk1/1pp3pp/pbn1p3/3pN3/3P4/2P1B3/PP1NB1PP/R2Q1RK1 b - -|f8f1 d2f1 c6e5 d4e5 b6e3 f1e3|2324|cncqab|Bird_Opening_Other_variations|game/bLWrVFl8/black#26|489
+3yDn5|r4r2/p2b2kp/2pqp1p1/1p6/4P1Q1/1P4N1/P2P2PP/R4RK1 b - -|d6d2 a1d1 e6e5 g4d7 d2d7 d1d7|2302|cmcqabbg|Bird_Opening_Dutch_Variation|game/wKIDSILh/black#38|229
+wcP8d|r3k2r/pp1b1ppp/1qnbpn2/3pN3/3P1P2/2PB4/PP1N2PP/R1BQ1RK1 b kq -|c6d4 c3d4 d6e5 f4e5 b6d4 g1h1|2380|cmcqab|Bird_Opening_Other_variations|game/mnql9vUU/black#20|575
+8aCAh|2k4r/ppp2p1r/2n1b1p1/2q5/5Bp1/3P2P1/PPP1PRBP/R2Q2K1 w - -|g2c6 h7h2 c6g2 c5h5 g2b7 c8b7 f2h2 h5h2|2319|cnarabbfcr|Bird_Opening_Froms_Gambit|game/wApt8v2C#31|970
+y3iHA|rn2kbnr/ppp2pp1/5q2/P2p3p/5pb1/3P1N1P/1PP1P3/RNBKQBR1 b kq -|f8c5 h3g4 c5g1 g4g5|2350|cmabaucp|Bird_Opening_Dutch_Variation|game/X9C2TYw9/black#22|999
+jH3nc|r1b2rk1/1p3ppp/p3p1n1/2b5/3q1P2/2NB1Q2/PP4PP/R1B2R1K b - -|c8d7 d3g6 h7g6 f1d1 d7c6 d1d4 c6f3 d4c4|2363|cmabcr|Bird_Opening_Other_variations|game/awfKSZ9Z/black#28|881
+y0sVv|r1bq2k1/pp2nr1p/3np1p1/6P1/3B1PP1/1P5R/P1PP1KB1/R6Q b - -|e7d5 h3h7 f7h7 h1h7 g8h7 a1h1 h7g8 h1h8 g8f7 h8d8|2334|cmaxarabauavcr|Bird_Opening_Other_variations|game/yDjNV6Rl/black#36|668
+NCY4M|2kr1b1r/p1p2ppp/1p2Pn2/8/8/2NP2P1/PPP1Q2P/2KR1Bqb b - -|d8e8 f1h3 g1d1 e2d1 f7e6 d1h1|2311|cmcqabbf|Bird_Opening_Other_variations|game/fp5UAT1B/black#26|358
+B8ITU|2rqr1k1/1p2ppbp/p1b2np1/2ppN3/5P2/1P1PPN2/PBP3PP/R3QRK1 b - -|f6d7 e5f7 g8f7 f3g5 f7g8 b2g7|2319|axcnarcqaaau|Bird_Opening_Other_variations|game/RFk9yGn1/black#26|1664
+rb9Nu|r3r1k1/ppp2ppp/2n5/2bp4/3N1Pb1/2PQP1q1/PP1K4/RNB2B1R b - -|c5d4 d3h7 g8f8 h7h8 f8e7 h8h4 g3h4 h1h4 d4e3 d2e3|2310|cmarabcr|Bird_Opening_Froms_Gambit|game/wJlT94kz/black#28|303
+hL1r8|r1b2rk1/ppp3pp/8/2bp4/4P3/3K1N1P/PPP2qP1/RNBQ1B1R w - -|e4d5 f8f3 d1f3 c8f5 f3f5 f2f5|2345|cmaocqaaaubg|Bird_Opening_Lasker_Gambit|game/f43a4REV#25|313
+f94Vm|r1bqkb1r/ppp3pp/2n2n2/4p3/2B1P3/2N2N2/PP1P2PP/R1BQ1RK1 w kq -|f3g5 d8d4 g1h1 d4c4 f1f6 g7f6 d1h5 e8d7|2357|cmbbapaacr|Bird_Opening_Sturm_Gambit|game/oLT7yXVI#19|5567
+zBEi2|r3k1nr/pppb1ppp/4q3/1N1pb3/8/1P4pP/PBPP2K1/R3QB1R b kq -|d7b5 f1b5 c7c6 b2e5|2354|cmaacp|Bird_Opening_Froms_Gambit|game/u3b57wXU/black#28|905
+RgeRD|r1b1kr2/pppp2pp/2n2q1n/2b2N1Q/2B1P3/6P1/PPPN3P/R4R1K b q -|f6g6 f5g7 e8e7 h5h4|2371|cnabascp|Bird_Opening_Schlechter_Gambit|game/cnXcTxTU/black#32|1013
+lMBSA|r3r2k/ppp1qbp1/2n1p2p/3nP1N1/3P4/2PB2Q1/PP1B2P1/R5K1 b - -|h8g8 g5f7 e7f7 a1f1 f7h5 d3g6|2339|cmcqab|Bird_Opening_Dutch_Variation|game/ah2HchVC/black#38|1019
+kRDhD|r3k3/2p3p1/p1ppP3/5pq1/6pr/1P1P4/PBP1Q1P1/RN3RK1 w q -|b1d2 g4g3 f1f4 h4h1 g1h1 g5h6 e2h5 h6h5|2362|cmaxapabaucr|Bird_Opening_Other_variations|game/qL9YUxTg#35|826
+h0SOV|rnb2rk1/ppq2ppp/8/8/4P3/2NPBNb1/PPP3Pn/R2QKB1R w KQ -|e3f2 h2g4 f2g3 c7g3|2346|cmcsaacp|Bird_Opening_Froms_Gambit|game/RgJxdFHN#19|1748
+XDOiI|r2q1rk1/ppp1bppp/8/3p4/3N4/1P1PP1Q1/PBP3PP/5RK1 b - -|e7f6 d4c6 f6b2 c6d8|2353|cmabcp|Bird_Opening_Other_variations|game/0gRPg6DO/black#32|976
+IWJir|r4rk1/p1b1qppp/2b5/P1p5/3PP3/2P5/1PQ3PP/RNB1R1K1 w - -|d4d5 c7h2 g1h2 e7h4 h2g1 h4e1|2300|axcnapcqcsabau|Bird_Opening_Froms_Gambit|game/QUwUzrwV#35|308
+F3tUs|rn3rk1/p1p2pbp/1p3np1/4q3/2BPP1b1/8/PPPN1QPP/R1B2RK1 b - -|f6e4 f2f7 f8f7 c4f7 g8h8 d4e5|2391|cmarcqaaau|Bird_Opening_Other_variations|game/uVSFSbkQ/black#24|264
+YpHbv|r2q1rk1/1b2bppp/pp2p3/2pnP2Q/P1B1N3/1P6/1BPP2PP/R4RK1 b - -|d5e3 e4f6 e7f6 e5f6 d8d2 f1f2|2344|cncqcsab|Bird_Opening_Dutch_Variation|game/1zV0WFyd/black#32|1002
+RYc7s|r2qk2r/ppp2ppp/2nb4/7n/4P3/3P1b2/PPP1B1PP/RNBQ1RK1 w kq -|e2f3 d8h4 g2g3 h5g3|2300|cmaacp|Bird_Opening_Froms_Gambit|game/K4IIFQ27#17|215
+jKN9q|r6r/ppp3kp/4pR2/2b1n3/3q4/2NB4/PPP3PP/R1BQK3 w Q -|c1h6 g7f6 c3e4 f6g6|2307|cmaqabcp|Bird_Opening_Williams_Gambit|game/0XLEM9Py#27|254
+z64cg|r1bq2k1/ppp3pp/4p1n1/3p3Q/8/BP2PN2/P1p3PP/5RK1 b - -|c8d7 f3g5 h7h6 g5f7 d8h4 h5g6|2375|cmcqab|Bird_Opening_Dutch_Variation|game/EFUs8rTI/black#34|777
+0f9O8|r2qk1nr/pbp2ppp/1pnbp3/6N1/5P2/2NBB3/PPP3PP/R2Q1RK1 b kq -|h7h6 d1h5 d8e7 g5f7 g8f6 f7d6|2306|cmakbaancqaa|Bird_Opening_Williams_Gambit|game/eZXT2Zz6/black#18|2255
+E0Iu0|Qn2k1r1/p1q2p1p/4p3/2p5/8/1P3Pb1/PBP4P/RN2R1K1 w - -|g1f1 g3e1 f1e1 g8g1 e1f2 c7h2 f2e3 g1e1|2331|axcnaoabcr|Bird_Opening_Dutch_Variation|game/h7rBDGns#35|801
+V8dmG|rnbq1bnr/ppk1p2p/2p3B1/3pP2Q/8/8/PPPP2PP/RNB1K1NR w KQ -|d2d4 f8h6 b1a3 h7g6|2373|cmaacp|Bird_Opening_Other_variations|game/i5hWjAQY#15|2155
+POtUM|rnbqk3/ppp2p2/6n1/4P3/3P1Npb/6R1/PPP5/RNBQKB2 w Qq -|e1f2 h4g3 f2g3 d8h4 g3g2 g4g3|2317|cmaxaocqaa|Bird_Opening_Froms_Gambit|game/YmwpDpTD#29|3760
+EZRIC|r2qr1k1/2p2pbp/1p4p1/p1n1p3/4P1bP/2NP1N2/PPP2QB1/R4RK1 b - -|g7f6 f3h2 f6h4 f2f7 g8h8 h2g4|2319|cmamcqab|Bird_Opening_Other_variations|game/egAPzKTb/black#32|265
+S85YW|r1b2rk1/pp3pbp/2p3p1/8/4PB2/2N2RQ1/PqP3PP/5R1K b - -|b2c2 f1f2 c2c3 f3c3|2312|cncsabcpaw|Bird_Opening_Dutch_Variation|game/FvQcfNYC/black#34|1166
+Z82u9|r2q3k/pp3rpp/2p3b1/2b1p1N1/3PP2Q/7P/PPn3P1/1RB2R1K w - -|f1f7 d8d4 f7f1 d4d3 c1f4 e5f4|2338|cmcqab|Bird_Opening_Froms_Gambit|game/ONB88Gfm#35|271
+MjUlx|r1b2rk1/1pq2p1p/p3p2B/2p2p1B/2Pp4/1P1P1Q2/P5PP/R5K1 b - -|c8d7 h6f4 c7d8 f3g3 g8h8 h5f7|2397|cmbccqab|Bird_Opening_Dutch_Variation|game/NkXC4ct4/black#36|754
+4m5o1|2rq1rk1/1p3pRp/2nb1n2/1ppp4/5P2/1P2PP1P/PBPPQ3/2K4R b - -|g8g7 e2g2 g7h8 h1g1 f8g8 g2g8 d8g8 b2f6 g8g7 f6g7|2376|cmabasbfcr|Bird_Opening_Dutch_Variation|game/Dfmg9bUe/black#28|744
+9s2lm|r1bqkb1r/ppp1pppp/2n2n2/8/5P2/2N2N1P/PPQ3P1/R1B1KB1R b KQkq -|c6d4 f3d4 d8d4 c3b5 d4e4 c2e4|2370|cmcqaa|Bird_Opening_Williams_Gambit|game/ztZn4tO0/black#14|412
+KNtVw|rn2r1k1/ppp1qppp/3p1n2/8/3PPbb1/1PNB1N2/PBP1Q3/3K2RR b - -|b8c6 g1g4 f6g4 c3d5|2386|cmabaucp|Bird_Opening_Other_variations|game/j2cF1h6n/black#28|260
+2OiAG|1rb1kb1r/2q2pp1/ppn1pn1p/3pN3/P1pP1P2/2P1PNQ1/1PB3PP/R1B2RK1 w k -|e5f7 e8f7 f3e5 f7g8|2325|cmbbaqabcp|Bird_Opening_Dutch_Variation|game/cRb4q6jg#31|310
+pr4nH|rn1q1knr/pp2pBbp/2pp2p1/8/3P1Pb1/4PN2/PPP3PP/RNBQK2R w KQ -|f3g5 g4d1 g5e6 f8f7 e6d8 f7e8|2308|cmcqab|Bird_Opening_Other_variations|game/WgBNWkFq#13|2666
+hdcmn|r2q1rk1/pbpnnpb1/1p2p1p1/4P1N1/3P4/2PB4/PP3QPP/R1B2RK1 b - -|g7h6 f2h4 h6g5 c1g5|2381|cnaacp|Bird_Opening_Other_variations|game/0ruWGeS4/black#30|234
+s6f8q|r2r1k2/1bq2pbQ/pp3pB1/2p1n1N1/3p4/1P2P3/PBPP2PP/1R3RK1 b - -|e5g6 g5e6 f7e6 f1f6 g7f6 h7c7|2363|cncqabau|Bird_Opening_Other_variations|game/cV3F7xNB/black#36|242
+8ntAF|1r1q2k1/p1p2p1p/2p1rPp1/3p4/2P1nQ2/4P2P/PBP3P1/1R3RK1 b - -|e4d2 f4h6 d8f8 b2a3|2394|cnabcp|Bird_Opening_Dutch_Variation|game/7kDCzSKm/black#36|236
+sPexF|r4rk1/4bppp/bq2pn2/p1ppB3/P4P2/1P1BP3/2PN2PP/R2Q1R1K b - -|f6d7 d3h7 g8h7 d1h5 h7g8 e5g7|2394|cmaxarcqabau|Bird_Opening_Dutch_Variation|game/KL8hskv2/black#32|738
+W8R4I|r2qr3/p1p2kp1/1p1p1P2/8/P1P1b3/B1PB4/6PP/R2Q2K1 b - -|d8f6 d3e4 e8e4 d1d5 f6e6 a1f1 f7g6 d5a8|2317|cmayapabcr|Bird_Opening_Other_variations|game/2EK6JPe0/black#36|452
+5th6m|r4rk1/1bq2pp1/p1n1p2p/2pp2NQ/Pp3P2/1P1BP1N1/2PP2PP/R5K1 b - -|e6e5 d3h7 g8h8 g3f5|2392|cmabcp|Bird_Opening_Dutch_Variation|game/qxU4kxUA/black#32|371
+Iyl0T|r1bq3r/1p2pkb1/pn1p1n1p/2pP1ppB/2P2P1N/1PN1P3/P5PP/R1BQ1RK1 b - -|f6h5 d1h5 f7g8 f4g5|2367|cmabcp|Bird_Opening_Other_variations|game/Ng8FwNoU/black#26|374
+6lfDq|r4rk1/pp4bp/2nqp1p1/1B1p1p2/N2PnP2/P3PQ1P/1P4PK/R3BR2 b - -|g7d4 e3d4 c6d4 f3d3 d4b5 d3b5|2347|cmaycqab|Bird_Opening_Other_variations|game/TFG9wtj9/black#34|231
+da6PM|r2r2k1/pp3qpp/2nbb3/3N4/4P1n1/5N2/PPPQ2PP/R3KBBR w KQ -|e1c1 e6d5 f3g5 d6f4 g5f7 f4d2 d1d2 d5f7|2338|cmcsabascr|Bird_Opening_Froms_Gambit|game/pECt6mfi#27|539
+Lgz9m|rnbq2k1/ppp2ppp/8/3p4/3N1b2/2PPr3/PP1QB1PP/RN3RK1 b - -|d8g5 f1f4 g5f4 d4c2 e3e2 d2f4|2358|cmcqaaau|Bird_Opening_Froms_Gambit|game/IGkdoCUu/black#24|395
+tlZAP|r4rk1/3b1pbp/p5p1/2pQq3/8/P3B3/1PP1B1PP/R4R1K w - -|d5c5 a8e8 e2a6 e5e3 c5e3 e8e3|2342|cncqabbf|Bird_Opening_Other_variations|game/qgHclXvZ#37|791
+Jp1i3|r1b2rk1/1p4pp/p2b4/3p3q/2p1np2/1PP1PN2/P1BP2PP/RQB1NRK1 w - -|d2d3 e4c3 b1b2 c3e2 g1f2 c4c3|2357|cmcqaa|Bird_Opening_Dutch_Variation|game/gbenV4bT#33|994
+TZJVQ|r3k1nr/ppnq2bp/8/3p1N2/4pP2/2PpP1QP/PP1B2B1/R4RK1 b kq -|d7f5 g3g7 g8f6 g7c7|2377|cmapaqabcp|Bird_Opening_Dutch_Variation|game/OtMDNBB5/black#38|946
+0mUyi|r3kb1r/pR3ppp/4p3/4Nq2/P2B1P1P/3P4/P1P3P1/3QK2n b kq -|f5f4 d1b1 f8d6 b1b5 e8f8 b7f7 f4f7 e5f7|2350|cmapabbfcr|Bird_Opening_Other_variations|game/vOdKBcvs/black#34|733
+hw3J4|rn2k2r/ppq2pp1/3b1n2/2p3Bp/4P3/3P1bP1/PPP3BP/RN2QRK1 w kq -|g5f6 f3g2 e4e5 d6f8|2375|cmbbabcp|Bird_Opening_Froms_Gambit|game/0ZWni9uY#23|299
+w0TY7|rnbq1r2/pppp1pk1/7p/4P1pQ/2BB4/8/PPP3PP/RN4K1 b - -|b8c6 c4f7 f8f7 e5e6 c6d4 h5f7 g7h8 e6e7|2323|ajaxcnambabeabaucr|Bird_Opening_Froms_Gambit|game/lL4cS2Gs/black#24|231
+PCJGE|4r1k1/p1p2ppp/2nq4/8/3P4/1QPBrN2/PP4PP/R3K2R w KQ -|e1d2 e3d3 d2d3 d6g6 d3d2 g6g2|2300|axcncqabau|Bird_Opening_Schlechter_Gambit|game/RuryxSXu#31|633
+ZqHLN|r2qkb1r/pp3pp1/2n1p3/2p1N3/3pnPB1/1P2P1p1/PBPP2P1/RN1Q1RK1 w kq -|d2d3 e4f2 f1f2 g3f2|2355|ajcnarabcp|Bird_Opening_Dutch_Variation|game/9oMENoGS#23|1309
+mTA2Z|r4rk1/p2n1ppp/2p1b3/1p2p1B1/4P2N/1B1P2QP/P1PN2PK/q7 b - -|a1d1 g5h6 g7g6 b3e6|2315|cmabascp|Bird_Opening_Froms_Gambit|game/ZEKt3vqa/black#36|534
+8kvEu|r3k1nr/p1p2p1p/b1pb4/8/3PP1pq/8/PPP1K1PP/RNBQ1B1R w kq -|e2e3 d6f4 e3f4 h4f2 d1f3 g4f3|2303|axcncqabau|Bird_Opening_Froms_Gambit|game/zGfZML9c#19|320
+E1LGc|r2q1rk1/pb1nppbp/1p1p1np1/8/2BP1P2/2P2N2/PP1NQ1PP/R1B1R1K1 b - -|f8e8 c4f7 g8f7 f3g5 f7f8 g5e6 f8g8 e6d8|2346|axcnapaaaucr|Bird_Opening_Other_variations|game/hdwvhiLC/black#22|1052
+yrky8|2rqr1k1/1p2ppbp/p1b2np1/2ppN3/5P2/1P1PPN2/PBP3PP/R3QRK1 b - -|f6d7 e5f7 g8f7 f3g5 f7g8 b2g7|2366|axcnarcqcsaaau|Bird_Opening_Dutch_Variation|game/o0FCEbBy/black#26|392
+3Y2Fj|r4rk1/1b1qbppp/p2np3/1p1pN1P1/2pP1P2/1PP1P3/P1B4P/R1BQ1RK1 b - -|d7d8 c2h7 g8h7 d1h5 h7g8 f1f3|2341|axcnbbarcqabau|Bird_Opening_Other_variations|game/KDXrrJ6p/black#32|1280
+FdFk2|r1bq1rk1/ppp1b3/2n2n1Q/3p4/3P4/P1N2N2/1PP3PP/R3KB1R b KQ -|f6g4 h6g6 g8h8 f1d3 e7h4 e1d2|2389|cnbbcqaabf|Bird_Opening_Dutch_Variation|game/cHsnqpGd/black#28|244
+1x1CH|1k1rr3/ppp2ppp/5n2/4b1q1/2P5/2N2QP1/PPK3BP/4R2R b - -|g5d2 c2b3 c7c6 e1e5 e8e5 h1d1|2346|cmaycqabau|Bird_Opening_Froms_Gambit|game/ojrkoftt/black#36|421
+5F7X9|rn2kb1r/ppq2ppp/4pn2/2p5/2P2P2/2N2P1P/PP6/R1BQKB1R b KQkq -|f8d6 c3b5 c7a5 b2b4|2339|cmbbaacp|Bird_Opening_Dutch_Variation|game/5piJL8DZ/black#18|1656
+zkkvR|r1bqk1nr/pp3p1p/3p2p1/2p1b3/4P3/2PPBQ2/PP4PP/RN2KB1R b KQkq -|g8f6 d3d4 c8g4 f1b5|2363|cmaycsaacp|Bird_Opening_Other_variations|game/RxfElid1/black#18|390
+mWegg|6k1/p1p2ppp/3q1n2/7b/4P3/2NPQ3/P1r3PP/R4RK1 w - -|a1c1 f6g4 e4e5 c2g2|2372|cmarcsabcp|Bird_Opening_Froms_Gambit|game/Hlj19aI6#33|468
+AYzCY|r2q1rk1/pp1b1ppp/2nbp3/2ppN3/3PnP2/P1PBP3/1P4PP/RNBQ1RK1 b - -|f7f6 e5d7 d8d7 d3e4 d5e4 d4c5 a8d8 c5d6|2398|cnaacr|Bird_Opening_Other_variations|game/sl7BUyHG/black#20|293
+l3OXc|r4r1k/p1p3pp/Q2bq3/3n4/2NPn1p1/2P3P1/PP2P1BP/R1B2RK1 w - -|c1e3 d5e3 c4e3 e4g3 f1f8 a8f8|2303|cmcqab|Bird_Opening_Froms_Gambit|game/f9jc7unS#33|122
+xXqhT|r2q1rk1/1bp2p1p/p2npPp1/1p2P3/3P1Q2/1P6/P5PP/R1B2RK1 b - -|h7h5 e5d6 d8d6 f4h6|2317|cnabcp|Bird_Opening_Dutch_Variation|game/BzTpfIBd/black#36|140
+4h8Gl|rn5r/pQqk1B2/3b1p2/2p3p1/8/8/PPPP2PP/RNB3K1 w - -|b7a8 d6h2 g1f1 b8c6 a8e8 h8e8|2365|cncqabbf|Bird_Opening_Dutch_Variation|game/2zGbS8db#29|80
+vAlUS|r2q1rk1/pb1n1ppp/1pnbp3/2ppN3/3P1P2/P1PBPQ2/1P1N2PP/R1B2RK1 b - -|f7f6 d3h7 g8h7 f3h3 h7g8 h3e6|2344|cmaxarcqaaau|Bird_Opening_Dutch_Variation|game/D75vAXox/black#22|158
+jHSi8|r1b1k2r/1p2bppp/p3pn2/2p5/1q3B2/P1NB4/1PP1Q1PP/3R1R1K b kq -|b4b2 c3a4 b2a3 a4b6|2360|cmcsabcp|Bird_Opening_Dutch_Variation|game/4D5Ty6TW/black#30|131
+PgpdB|2kr3r/pqp2p2/1p3n2/2bPnNBp/4P1p1/2N3P1/PPP4P/R2Q1RK1 w - -|g1g2 f6e4 c3e4 d8d5 d1e2 e5f3 f1f3 g4f3 e2f3 d5e5|2335|cmbcabcr|Bird_Opening_Other_variations|game/hL3akFE1#37|1100
+75L9u|rnb1k2r/ppp5/6p1/3P1pq1/P1PNp1p1/BPN1P1b1/3QK2P/R6R b kq -|h8h2 h1h2 g3h2 d4e6|2379|cmabcp|Bird_Opening_Other_variations|game/80tv1zM2/black#36|119
+iY1CH|rnb1k2r/ppp2pp1/4p3/2bp4/5P2/2NPP3/PPP2KBq/R1B1QR2 b kq -|d5d4 f1h1 d4e3 f2f3 h2h1 g2h1|2394|cmbbcqaaaw|Bird_Opening_Other_variations|game/EACGOmze/black#24|134
+tA7TC|1r1qr1k1/4ppb1/2n2n2/pp1p1pN1/2p4Q/PPN1P3/1BPPB1PP/5RK1 b - -|e7e6 c3d5 e6d5 b2f6 d8f6 h4h7 g8f8 f1f5 f6a1 f5f1|2351|cmamarabaucr|Bird_Opening_Other_variations|game/PPMv3Zd4/black#34|151
+D4r2k|r4rk1/1bq1bpp1/p3p2p/1p2P3/3Pp1QN/P1P5/1P1B2PP/R4RK1 b - -|g8h7 d2h6 g7h6 f1f7 f8f7 g4g6 h7h8 g6f7 a8g8 h4g6 g8g6 f7g6 e7g5 a1f1|2341|axcnbbapabaucr|Bird_Opening_Other_variations|game/HWGrqN2Q/black#38|95
+0RlTH|r2r2k1/pbp1qpb1/1pn1pnp1/8/4NP2/1P1PpN2/PBPQB1P1/2KR3R w - -|e4f6 e7f6 b2f6 e3d2|2309|ajcnabcp|Bird_Opening_Other_variations|game/jWolHGD6#29|85
+CM01q|r3r1k1/1ppq1p2/p1n4p/3nP1p1/3P1bb1/2NQ1N2/PPP2BPP/1K1R1B1R w - -|g2g3 c6b4 g3f4 b4d3|2302|cmabcp|Bird_Opening_Froms_Gambit|game/0ezSkzzJ#29|57
+Nhkf6|r3k2r/p1p4p/2p2Qp1/3pPb2/4p3/2P1q3/PP4PP/RN3R1K b kq -|e8d7 f6g7 d7c8 g7h8|2319|cnbdabcp|Bird_Opening_Dutch_Variation|game/8MafTd36/black#34|136
+oTof3|r3k2r/pb1p1ppp/1pn1p3/2b1P3/3N2P1/2P2BBq/PP5P/RN1Q1RK1 w kq -|f3g2 c6d4 f1f2 d4e2|2356|cnabascp|Bird_Opening_Other_variations|game/9lPxK7EX#29|2091
+Xid5z|r1bqkb1r/pp3p1p/2n3p1/3pP3/6n1/P1Q1PN2/1PP4P/RNB1KB1R b KQkq -|c6e5 f1b5 c8d7 b5d7 e5d7 c3h8|2349|cmcqaa|Bird_Opening_Other_variations|game/1eQHcneF/black#18|91
+jQbj4|r3kb1r/ppp2p2/4p2p/3pPbp1/3P4/2P2N2/PP1BBqPP/R2Q3K b kq -|f5c2 e2b5 c7c6 d1c2 c6b5 c2d3|2362|cmcqab|Bird_Opening_Other_variations|game/4cfhz2oz/black#28|90
+z59B0|r1b1kr2/p4pQN/1p2pB2/2q5/1n1p1P2/bPP5/P5PP/1K1N1B1R b q -|d4c3 g7f8 c5f8 f1b5 c8d7 b5d7 e8d7 h7f8|2369|cmaxabaucr|Bird_Opening_Other_variations|game/qi6eU0St/black#36|64
+nVdK7|r3kbnr/pppb2pp/2n5/1q2p1B1/4P3/2N2N2/PPP3PP/R2Q1R1K b kq -|b5c4 c3d5 f8d6 f3d2|2350|cmaacp|Bird_Opening_Schlechter_Gambit|game/Dpy5d4ff/black#22|90
+JZS2d|r1bq1bkr/pp5p/2n3p1/2p5/1P2QR2/8/P1PP2PP/RNB3K1 b - -|c8f5 e4c4 g8g7 c1b2 c6d4 b4c5|2387|cncqab|Bird_Opening_Dutch_Variation|game/2bfKzfrM/black#26|138
+HanQ2|r4rk1/1pp2ppp/p3pn2/2bp4/3PPP2/1PB2QN1/2q3PP/R4RK1 w - -|d4c5 d5e4 g3e4 c2e4 c3f6 e4f3 f1f3 g7f6|2377|cmabcr|Bird_Opening_Dutch_Variation|game/oaiIhyH5#35|65
+eilin|3rr1k1/ppp1qppp/2n5/8/3P1b2/PQPKnP2/1P1N1BPP/4RB1R w - -|d2e4 c6d4 c3d4 d8d4|2389|cmabcp|Bird_Opening_Froms_Gambit|game/8TzOLE9P#31|112
+KmNAz|r4rk1/ppq2ppp/2pb4/3p3n/5PQ1/1P1P1R2/PBPN2PP/R5K1 b - -|g7g6 g4h5 d6f4 h5h4|2372|cmabcp|Bird_Opening_Other_variations|game/cG2uT1nP/black#34|120
+w2K3W|r2qr1k1/pb3pb1/1p2p1pp/2p1n3/4N3/1P1P2P1/PBP1QRBP/5RK1 b - -|e8e7 e4f6 g7f6 g2b7 e5f3 e2f3 f6b2 b7a8|2348|cnamabcr|Bird_Opening_Other_variations|game/kQYQQCEs/black#34|1353
+cnupw|r1b2rk1/2q2ppp/p3p1N1/1ppp4/8/1P2P3/PBPPB1Pb/R3QR1K b - -|f7g6 f1f8 g8f8 e1h4 h2g3 h4h7|2308|cmarcqab|Bird_Opening_Dutch_Variation|game/a0h1Nyaf/black#34|55
+YmS2z|r1bqr1k1/ppp3pp/2n2p2/3pP3/3Pn3/1P1B1N2/PBP3PP/RN1QK2R w KQ -|e5f6 e4c3 f3e5 e8e5 d4e5 c3d1|2369|cmambaaocqaa|Bird_Opening_Other_variations|game/DQT0fGxi#25|55
+8G5Wy|r1b1k2r/ppq2ppp/2n5/1B6/3P2n1/4PN2/PPP3Pb/RNBQK2R w KQkq -|f3h2 c7g3 e1e2 g3g2|2360|cmaacp|Bird_Opening_Froms_Gambit|game/Tkx5VdeK#17|113
+MS1f4|3qrrk1/ppp2pbp/6p1/1P1nB3/2Q2P1N/P2BP2P/2P3P1/R3K2R w KQ -|e5g7 d5e3 c4c5 d8h4|2340|cmabcp|Bird_Opening_Batavo-Polish_Attack|game/OL69PKMe#35|69
+cLdV4|r4r2/1b1nQpk1/p1q1p1pp/1ppp4/2P2P2/1P1BPN1P/P2P2P1/R4RK1 w - -|f3e5 d7e5 c4b5 c6d7 e7d7 e5d7|2325|cmaycqab|Bird_Opening_Other_variations|game/yAhUOqJn#35|76
+YZgpU|rnbqk3/ppp5/8/3Ppp2/3bN1P1/2NP1Q2/PPP3P1/R1B1KB1r w Qq -|c1g5 d4c3 b2c3 f5e4|2388|cmabcp|Bird_Opening_Hobbs-Zilbermints_Gambit|game/9RRLPgrM#25|80
+ZQaWG|r5k1/ppp1b1pp/2b1p3/4B3/6Q1/1P6/P1PN1qPP/1R5K b - -|g7g6 b1f1 f2g2 g4g2 c6g2 h1g2|2308|cncqab|Bird_Opening_Dutch_Variation|game/ARrT3Xi0/black#36|116
+U14Lv|r4rk1/5ppp/p1p1pn2/2p1qb2/2PpP2Q/3P4/PP2N1PP/R1B2R1K b - -|f5g4 e2g3 f6h5 h4g4|2344|cmabbfcp|Bird_Opening_Dutch_Variation|game/lZU8tybe/black#36|75
+CG2Wz|rnbqk2r/ppp2p2/3b4/8/4NNn1/1P2P2p/PBPP3P/R2QKB1R b KQkq -|d6f4 e3f4 d8h4 e4g3|2317|cmbbaacp|Bird_Opening_Other_variations|game/V0AwpxXQ/black#26|324
+6QIqy|rn3rk1/pp3ppp/5n2/q1bp4/3N1P2/2P1B1Pb/PP2B3/RN1QR1K1 b - -|f6e4 b2b4 a5b6 b4c5 b6g6 g3g4|2365|cmbbapcqaa|Bird_Opening_Other_variations|game/F4cnG747/black#28|197
+lD82b|1qkr3r/1p3pp1/2p2n2/2b1n2p/Q7/3P3P/PP2B1P1/RNB2R1K w - -|b1c3 d8d4 c1f4 d4a4|2319|cncsabcp|Bird_Opening_Dutch_Variation|game/50phHl65#33|59
+Eq3sc|rn1qk3/pb2b1Q1/1p5r/2p1N3/3p1P1P/3p2P1/PPP5/R1B1K2R b KQq -|h6f6 g7h8 e7f8 h8h5 e8e7 h5h7 e7e6 h7b7|2324|cmaoabavcr|Bird_Opening_Other_variations|game/r4p2cU4E/black#36|86
+HjaQD|r2qr1k1/pbpp1ppp/1pnb4/8/8/3B1N1P/PPPQ1BP1/R4RK1 b - -|d6f8 f3g5 c6e5 d3h7|2378|cmarabcp|Bird_Opening_Froms_Gambit|game/KGJxGIWi/black#28|147
+lSLQ3|r2qbr1k/5pp1/p2b1n1p/1ppp1Q2/6N1/1P1PP1R1/PBPN2PP/R5K1 b - -|f6g4 f5g4 d8g5 g4g5 h6g5 g3g5|2375|cmcqab|Bird_Opening_Lasker_Variation|game/mdu66qUQ/black#34|1308
+vj72h|r1bq1rk1/ppp2ppp/3b1n2/4p3/2BPn3/2P2N2/PPQ3PP/RNB2RK1 w - -|d4e5 d6c5 g1h1 c8f5|2374|cmbbaacp|Bird_Opening_Froms_Gambit|game/j8WQdErz#19|205
+Fd0SN|2k2bnr/pppr2pp/4p3/4Bp2/5P2/1PN1P1P1/P1Q2KBq/R7 b - -|g8f6 e5f6 g7f6 a1h1 h2h1 g2h1|2363|cmcqabaw|Bird_Opening_Dutch_Variation|game/fJZTmI0b/black#36|194
+gY3kq|1k2r3/ppp4p/2n5/8/3r4/2P1qP2/PPQ1P2P/R3KB1R w KQ -|c3d4 c6d4 c2c3 d4f3 e1d1 e8d8 d1c2 f3d4 c2b1 e3e4 c3d3 e4h1|2344|cnapabascr|Bird_Opening_Froms_Gambit|game/Z36IzUVr#35|165
+pepQe|r2q3r/ppp3pp/2n2nk1/2b1p1N1/2Q1P1b1/2N5/PPPP2PP/R1B1K2R b KQ -|d8d4 c4f7 g6h6 g5h3 d4d3 c2d3|2375|cmcqabbf|Bird_Opening_Froms_Gambit|game/JJHim1Yx/black#20|55
+Veue1|3rr1k1/pppQ1ppp/5q2/8/4nP2/4PNP1/PP5P/RN2KB1R w KQ -|d7c7 f6b2 f1e2 d8c8 c7c8 e8c8|2349|cncqab|Bird_Opening_Dutch_Variation|game/5W2eN15i#35|92
+aoPib|rnb2rk1/1ppp4/p3p2p/b3Pp1Q/2q5/2N5/PP3NPP/R4RK1 b - -|a5c3 h5g6 g8h8 g6h6 h8g8 h6g6|2347|cmaoapcqab|Bird_Opening_Other_variations|game/hn2NNnSC/black#34|133
+2bOsB|3r1rk1/pb3pbp/1p2p1p1/nBp3N1/4Nq2/2PP4/PP4PP/3RQRK1 b - -|f4e5 e1h4 h7h6 g5f7|2361|cncsabcp|Bird_Opening_Other_variations|game/BwzMNofU/black#36|80
+i93N7|2rq1rk1/p1b1npp1/1n2p2p/2p2b2/2N2P2/3PPNPP/PB2Q1B1/R4RK1 w - -|c4b6 f5d3 e2d2 c7b6 f1d1 c5c4|2388|cnbbbecqab|Bird_Opening_Dutch_Variation|game/kQGoEwxB#31|87
+mUQWp|4rr2/p1qn2kp/1pn3p1/2pp1pPP/P4R1N/1P2P1N1/2PP4/R2Q2K1 b - -|d5d4 h5g6 h7g6 h4g6 g7g6 d1h5|2320|axcncqabau|Bird_Opening_Dutch_Variation|game/FKyaJx4c/black#38|174
+BjvMn|rn1qk2r/pp1bbpp1/4p2p/2pnP3/3p1PP1/P2P1N1P/1PP1N3/R1BQKB1R w KQkq -|c2c4 e7h4 f3h4 d8h4 e1d2 d5e3|2343|cnaocqab|Bird_Opening_Dutch_Variation|game/2ohVlE5h#21|124
+QqKft|r1bq4/pp3kpQ/2nbp3/3p1r2/3P4/2P2N1R/PP4PP/R1B3K1 b - -|d8f6 h3h6 f5f3 h6f6|2342|cmcsabascp|Bird_Opening_Dutch_Variation|game/a8HDqZQy/black#36|148
+uqF0F|r4rk1/p3bppp/1p1qpn2/2p5/5P2/1PN2RQ1/PBP3PP/2R4K b - -|a8d8 c3e4 f6h5 e4d6 h5g3 f3g3|2306|cmcqab|Bird_Opening_Other_variations|game/6WdGPNai/black#32|181
+IWQCm|2kr2n1/ppp3Q1/2bq2p1/8/3p4/4P3/PPPP2P1/RNB2RK1 w - -|e3d4 d6g3 f1f2 d8e8 d4d5 c6d5|2353|cmcqabbf|Bird_Opening_Dutch_Variation|game/OPdVuXd2#29|54
+eHZSc|r3k2r/p4pp1/1qp1p3/3pP3/QP3Pp1/2P5/P6P/RN2R2K w kq -|e1g1 h8h2 h1h2 b6f2 g1g2 f2h4 h2g1 h4e1|2362|axcnarabaucr|Bird_Opening_Other_variations|game/iMqfIIAv#35|807
+COEBg|2rr2k1/p4ppp/b1p1pb2/2P1N3/1q1BRP2/2N5/PP4PP/R2Q2K1 w - -|e5c6 c8c6 d4f6 d8d1 a1d1 b4c5|2318|cmaqcqab|Bird_Opening_Other_variations|game/meiroI0M#33|99
+zb3ny|r2qkb1r/1b2ppp1/pp3n1p/2ppN1P1/5P2/1P2P3/PBPP3P/RN1Q1RK1 b kq -|f6e4 g5g6 f7f6 e5f7|2325|cmaacp|Bird_Opening_Dutch_Variation|game/lUkmb8bi/black#22|88

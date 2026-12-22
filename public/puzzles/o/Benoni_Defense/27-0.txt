@@ -1,0 +1,55 @@
+yfCrq|r2qk2r/pp3p1p/2np1np1/4p1B1/2P3b1/2P1PN1P/P4PP1/R2QKB1R b KQkq -|g4f3 d1f3 d8a5 f3f6 a5c3 e1e2 e8g8 a1d1|2710|cnabcr|Benoni_Defense_Old_Benoni|game/VSCcyKvj/black#22|1324
+QMKI1|rnbk1b1r/pp1ppppp/5n2/1N2Nq2/2PQ4/8/PP2PPPP/R3KB1R b KQ -|f6e8 g2g4 f5e6 d4d5 e8d6 b5d6 e7d6 e5f7|2729|cmaacr|Benoni_Defense_Old_Benoni|game/njzgKjw6/black#16|299
+FJ2i1|r1b1k1r1/p4p1p/1bp2q1p/2N1p3/QP6/2P2N2/P4PPP/R3R1K1 b q -|c8h3 f3e5 g8g2 g1h1 g2g5 e5g4 e8f8 c5d7 f8g7 d7f6|2793|cnamapabcr|Benoni_Defense_Benoni_Gambit_Accepted|game/l7IZ5Whw/black#32|362
+rZHev|r1b2k1r/pp1p2bp/2n3p1/1NqN1p2/5R2/3QP3/PP4PP/5RK1 b - -|c6e5 f4f5 f8g8 f5e5 g7e5 b2b4 c5c6 d5e7 g8g7 e7c6|2763|cnaoapabcr|Benoni_Defense_Old_Benoni|game/fwMTpoYu/black#36|268
+Suym6|r4rk1/pR3ppp/2np1B2/2bNp3/P3P1b1/q4N2/2P2PPP/3Q1RK1 b - -|c6d4 d1d2 a3f3 d2g5 d4e6 d5e7 g8h8 f6g7 e6g7 g2f3|2720|cnapabasaucr|Benoni_Defense_Benoni_Gambit_Accepted|game/eJnn3xWh/black#26|527
+1RVNo|r1b1rk2/pp4pp/1qn2n2/4N3/1PBp1B2/2P5/P3QPPP/R4RK1 w - -|b4b5 c6e5 f4e5 d4d3 c4d3 c8g4 e2b2 e8e5|2792|cmcsabcr|Benoni_Defense_Benoni_Gambit_Accepted|game/9IK52TkF#35|256
+DNLsI|Qn1q1rk1/5ppp/p4n2/2p1P3/Np4b1/8/PP4PP/R1B1KB1R w KQ -|e5f6 d8d4 a4c5 f8e8|2764|cmabcp|Benoni_Defense_Kings_Pawn_Line|game/TKqWvvPr#31|207
+q6LDN|r2qk2r/pp2bppp/3pbn2/2pN2B1/2PnP3/5N2/PP3PPP/R2QKB1R b KQkq -|f6e4 g5e7 d8a5 b2b4 a5a3 f3d4 e6d5 d1b3|2742|cmabcr|Benoni_Defense_Old_Benoni|game/kWKpqSwf/black#18|784
+c4sKf|r4rk1/p3n1pp/bp2p3/3qN1B1/3p4/P2N4/1P2K1PP/2RQ1B1R w - -|g5e7 d5e5 e2d2 e5e3 d2c2 f8f1 h1f1 a6d3 d1d3 a8c8 c2b3 e3d3|2703|cnbcaoapabascr|Benoni_Defense_Old_Benoni|game/K2pKhBle#33|2366
+J5faX|r1bq1r2/pp2npp1/2n1p1k1/2bp2N1/6QP/2N1P3/PPP2PP1/R1B1K2R b KQ -|e6e5 g5e6 g6f6 e3e4 f7e6 g4h5 e7g6 c1g5 f6f7 g5d8|2756|cmamaoaaauavcr|Benoni_Defense_Benoni_Gambit_Accepted|game/CUOpPFtr/black#20|658
+ZYO55|r1b1k2r/pp1p1p1p/3Pp1pB/2p1bnQ1/4N3/3B4/PqP2PPP/R4RK1 b kq -|f5d6 c2c3 f7f5 e4d6 e5d6 g5f6|2775|cmbecqabbf|Benoni_Defense_French_Benoni|game/tZJlnSHa/black#32|228
+7m4Iq|r2r2k1/pp2bpp1/1qn4B/3n4/8/P2B1P1P/1PPQ1P2/1R2R1K1 b - -|g7h6 d2h6 f7f5 e1e6 g8f7 h6g6|2773|cnarcqab|Benoni_Defense_Old_Benoni|game/PULM3FtI/black#36|251
+G1c7z|r1n1r1k1/pp1q1ppp/3p1b2/P1pP3b/2P3n1/1PN2NB1/4BPPP/R2QR1K1 w - -|f3h4 f6c3 e2g4 h5g4 d1g4 c3a1|2760|cmapaqcqab|Benoni_Defense_Modern_Variation|game/OEq0p8fN#33|831
+Gm56R|r4rk1/pp3ppp/1q1pb3/3nn3/7B/2PBP3/PP1N1PPP/R1Q1K2R w KQ -|d3c2 d5e3 f2e3 b6e3 e1f1 e5f3 h4f2 f3d2|2765|cmabcr|Benoni_Defense_Benoni_Gambit_Accepted|game/nQZJjIaM#27|216
+NBJXU|2kr1b1r/pp1bqppp/2np4/2pQ2N1/2B1P3/8/PPP2PPP/R1B1K2R w KQ -|g5f7 c6b4 c1g5 e7e8 d5d1 e8e4|2709|cmcqcsaa|Benoni_Defense_Benoni-Indian_Defense|game/2Bbi81nR#21|593
+UCG47|rn2k2r/pb3p1p/4p3/1p4q1/2pP4/2P5/PP1NBPPK/R1B1Q1R1 w kq -|d2f3 g5h5 h2g3 b7f3 g3f4 f3e2|2712|cmcqab|Benoni_Defense_Old_Benoni|game/UNREHsGa#35|287
+QYdNc|2rqnrk1/1p1b2b1/p1n1p1B1/3p1p2/3P1P2/P1P2N1R/1P4PP/R1B1Q1K1 b - -|d8f6 f3e5 c6e5 g6h7 g8f7 f4e5|2712|cmaobearcqaaau|Benoni_Defense_Old_Benoni|game/CoIMZl1e/black#36|1196
+5gDm5|r1b2rk1/pp3pp1/4pB1p/6N1/8/3QPN2/P1P1KPPP/7q b - -|g7g6 f3e5 h1h2 g5f7|2768|cmabcp|Benoni_Defense_Benoni_Gambit_Accepted|game/re23kdz5/black#34|2027
+rjMnT|r4r1k/pb4pB/1p6/2bnp3/6qB/P1N5/1PQ2PPP/3R1RK1 w - -|h4g3 d5c3 b2c3 e5e4|2704|cmbbabcp|Benoni_Defense_Benoni_Gambit_Accepted|game/Zc0yyEsa#35|1606
+lz0SC|rnbq1rk1/1p3pp1/p2p3p/2pPp3/2P1P1Bb/2N5/PP1N1PP1/R2QK2R b KQ -|d8g5 g4c8 f8c8 g2g3 h4g3 f2g3|2775|cmcqabaw|Benoni_Defense_Hromadka_System|game/TduQplXg/black#24|1206
+3ymsz|rn2kbnr/p4ppp/8/3P2N1/1p2p3/4B1P1/1PP1Q2P/R3KN1q b Qkq -|h7h6 e2b5 b8d7 b5c6 a8d8 g5f7|2758|cmakcqcsab|Benoni_Defense_Old_Benoni|game/VEMMicF1/black#28|2265
+879t4|r1b1k1nr/pp1pp2p/2n3p1/8/2BN4/q1N5/P1PQ1PPP/1R2K2R b Kkq -|g8f6 c3b5 a3a5 d4c6 a5d2 e1d2|2724|cmcqab|Benoni_Defense_Benoni_Gambit_Accepted|game/xtkmbMvi/black#26|788
+PGyfX|rqb2rk1/1p2bp1p/p1np2p1/3Np3/2P1N3/1P1BQ3/P4PPP/R2R2K1 b - -|c8e6 d5e7 c6e7 e3g5|2756|cmarabcp|Benoni_Defense_Old_Benoni|game/X1E0WyM5/black#38|180
+wsyMM|r1b1kbnr/5ppp/1p2pq2/3p4/1P3B2/4P3/P1Q2PPP/RN2KBNR b KQkq -|f6a1 c2c6 e8e7 f1d3|2782|cmapabcp|Benoni_Defense_Benoni_Gambit_Accepted|game/cSWilfvX/black#18|142
+k6LHI|rnb1r1k1/pp1p2pp/3b4/2pP1p2/2P3q1/3BBN1P/PP3PP1/R2QK2R b KQ -|g4g2 e1d2 e8e3 d2e3|2782|cmabcp|Benoni_Defense_Modern_Variation|game/AqEoe8g9/black#26|672
+RKsBT|r1bq1rk1/pp4np/2n1p1pB/3pP3/2pN3b/2N5/PPPQBPP1/R3K2R w KQ -|h6g7 h4g5 d2d1 g8g7|2707|cmbeabcp|Benoni_Defense_Old_Benoni|game/3DD2PBsf#27|105
+Qc2Am|r1bqkb1r/pp2pppp/3p4/2pP4/2P1nP2/3Q1N2/PP4PP/RNB1K2R b KQkq -|c8f5 f3g5 d8a5 e1f1 e4g5 d3f5|2737|cmbbcqab|Benoni_Defense_Other_variations|game/6APD7WqX/black#16|337
+G5R14|r1b3k1/1pqpb1r1/p6Q/3Pp3/3p1P2/P2B3P/1PP3P1/1R3RK1 b - -|d7d6 f4e5 d6e5 d5d6 c7c6 f1f3 c6f3 d3c4|2701|cnapabbfaucr|Benoni_Defense_French_Benoni|game/MmQLh8Su/black#38|722
+UD6sw|r1q1rk2/1p3pbp/p2P1np1/2p2PN1/4p3/8/PP4PP/R1BQ1RK1 b - -|e4e3 d6d7 c8d7 g5h7 f8e7 c1e3|2790|ajcmapbdcqcsab|Benoni_Defense_Mikenas_Variation|game/Tt1WmlzB/black#36|280
+kwo0B|Nn3rk1/pp1b1pbp/3P2p1/2p1n2q/8/3B1N2/PP4PP/R1BQK2R w KQ -|d3e2 e5f3 e2f3 h5h4 g2g3 f8e8|2721|cnaocqcsab|Benoni_Defense_Taimanov_Variation|game/aYOWSxFP#33|1048
+UrzsF|rnb2rk1/p1q1nppp/1p1p4/3P4/3Q4/3B1N2/PPP2PPP/R3R1K1 b - -|c8b7 d4h4 e7g6 d3g6 f7g6 e1e7 c7e7 h4e7|2787|cnabcr|Benoni_Defense_French_Benoni|game/GwD5WUiU/black#30|113
+aNc8K|3rr1k1/p4pb1/1p3qp1/2p2b2/2Pn1B2/2N5/PP1QBPP1/2KR2NR w - -|c3d5 d8d5 c4d5 f5c2|2772|cmcsabaucp|Benoni_Defense_Hromadka_System|game/KQ3h4G4d#35|375
+hL9ym|r6r/pp1bk1bp/2nRpp2/1Np4Q/4P2N/6P1/1PPK1P1P/q4B1R b - -|a1b2 d6d7 e7d7 h5f7 c6e7 f1c4|2727|axcnapcqabau|Benoni_Defense_Old_Benoni|game/2I8a2rE2/black#30|111
+7SEzn|2rq1rk1/pp3p2/3p1bBp/3Np3/2Pn4/4QP1P/PP3P2/2KR2R1 b - -|f7g6 g1g6 f6g7 d1d4 e5d4 d5e7|2773|cmarcqab|Benoni_Defense_Other_variations|game/ZDaVz2rB/black#36|120
+uAlUi|r4rk1/ppqn2pp/2n1p3/3pP3/2p5/2P1PNB1/PP2Q1PP/R4RK1 b - -|d7e5 f3e5 c6e5 f1f8 a8f8 e2h5|2715|cnamcqab|Benoni_Defense_Old_Benoni|game/M6cs8t7X/black#32|192
+fbO2g|r1b2rk1/1p1p3p/pqn1pnp1/6N1/4Q3/2NB4/PPP3PP/R4R1K w - -|g5h7 f6e4 f1f8 g8h7 c3e4 c6d4|2738|cnbecqab|Benoni_Defense_Benoni_Gambit_Accepted|game/H8iT4cZj#31|1604
+9lOCV|r5k1/1b1p2bp/ppnP2p1/4p1r1/2P3Bq/B1N5/PP3PPP/R2Q1RK1 w - -|g4d7 c6d4 c3d5 a8d8|2728|cmabbfcp|Benoni_Defense_Old_Benoni|game/9SguOK5J#37|1582
+qvxNl|3rk2r/1p3ppp/p1nQb3/2p2P1q/4P3/2N3P1/PP5P/R3KB1R w KQk -|d6c5 h5f3 f5e6 f7e6 c5g1 c6d4|2731|cmbbcqabau|Benoni_Defense_Hromadka_System|game/os2uXD7F#29|810
+YeWkv|r2qk2r/pp2pp1p/2np1b1B/3P3Q/8/3B1N2/PP3PP1/R3K3 b Qkq -|c6e5 f3e5 d8a5 b2b4 a5b4 h6d2 b4d2 e1d2|2714|cmabcr|Benoni_Defense_Other_variations|game/FOQ8ac75/black#28|486
+7PNf2|r1r3k1/p2bqppp/8/3Q4/4p3/2P1P3/P4PPP/R3KB1R w KQ -|f1c4 e7f6 e1g1 d7e6 d5a8 c8a8|2760|cmcqab|Benoni_Defense_Old_Benoni|game/yllRkldm#33|99
+Grif8|2rq1rk1/1p4pp/pR1p4/P1nPp3/3nN3/Q4B2/2P2PPP/5RK1 w - -|b6d6 d8h4 e4c5 f8f3 g2f3 h4h3 f1e1 d4f3 a3f3 h3f3|2786|cmapabaucr|Benoni_Defense_Old_Benoni|game/JIuzBQsz#37|112
+vXWwA|rnb1r1k1/pp1p1N1p/3B2p1/8/3Q2n1/4P1P1/2PK1P1P/5B1q b - -|g8f7 f1c4 e8e6 d4h8 g6g5 h8f8|2728|cmcqabas|Benoni_Defense_Benoni_Gambit_Accepted|game/7VUcAstD/black#36|911
+adF1P|1r1q1rk1/1p2bp1p/pn4pQ/2p1P3/P7/2PB4/6PP/R1B2R1K b - -|f8e8 f1f7 g8f7 h6h7 f7e6 h7h3|2798|axcnbcarcqabau|Benoni_Defense_Kings_Pawn_Line|game/Y75Sg5gC/black#36|198
+KmLpT|r2qkn1r/pp2n1pp/8/2pP1pN1/4pB2/2N5/PPP1Q1PP/R5K1 b kq -|h7h6 c3b5 h6g5 b5d6 d8d6 f4d6|2710|cmaocqabau|Benoni_Defense_Old_Benoni|game/XsfpojkT/black#28|824
+XmqbC|r1bqr1k1/p2p1pp1/8/2n5/8/2P1PN2/P4PPP/RN1QK2R w KQ -|b1d2 c8a6 c3c4 c5d3 e1f1 d7d5|2729|cmcqabbf|Benoni_Defense_Benoni_Gambit|game/FPh7IGu2#35|1115
+ejE58|r1bq1rk1/p5pp/2p5/3p4/N1P3p1/4P3/PP3PPK/R1BQ1R2 w - -|c4d5 d8h4 h2g1 f8f5 d1g4 h4g4|2791|cmcqab|Benoni_Defense_Benoni_Gambit_Accepted|game/xdbsjCjb#27|662
+MUTmW|3rr1k1/pb3ppp/1p4Q1/2b5/8/1P2nN2/PB2BPPP/2R2RK1 b - -|f7g6 c1c5 b7f3 g2f3|2705|cmabcp|Benoni_Defense_Old_Benoni|game/beLR38gy/black#38|1458
+Ghdej|r3k2r/p1q2ppp/2n1b3/1p2N3/8/1P2bNP1/P5BP/R2Q1R1K b kq -|a8d8 d1c2 d8c8 c2e4 c6e5 f3e5 c7b6 a1e1|2734|cmabcr|Benoni_Defense_Old_Benoni|game/aY7yIHco/black#30|138
+ga0oU|rnbq1rk1/pp4pp/3b4/8/2PNn3/8/PP2BPPP/RNBQK2R w KQ -|e1g1 d6h2 g1h2 e4f2 f1f2 d8h4 h2g1 h4f2|2760|cmaxbcapaaaucr|Benoni_Defense_Modern_Variation|game/Bm2wUmNg#23|762
+MDIR8|r1b1r1k1/p4ppp/1ppQ4/2p3N1/4q3/4P3/PPP2PPP/2KR3R b - -|e4g2 d6f4 f7f6 f4c4 c8e6 g5e6|2703|cncqcsab|Benoni_Defense_Benoni-Indian_Defense|game/9OMeSbnZ/black#28|620
+njKg0|r5k1/ppb2ppp/2nqr3/3p3b/NP2n3/P3PNPP/1B2BP2/R3QRK1 w - -|a4c3 e4g3 f2g3 e6g6 c3b5 g6g3|2729|cmarcqabau|Benoni_Defense_Other_variations|game/eQA7gE1m#35|402
+mocG2|r1bq1rk1/1p3ppp/p1np4/3Np3/8/3B1N2/PPP3PP/R1BQ2K1 b - -|c8e6 d3h7 g8h7 f3g5 h7g8 d1d3|2742|cmaxarcqaaau|Benoni_Defense_Benoni_Gambit_Accepted|game/2Y777XNC/black#24|1062
+k9And|1r3rk1/p5pp/2pq4/2pp1b2/6n1/2P1PN2/PPQN1PPP/R4RK1 w - -|e3e4 d5e4 d2e4 d6f4 f1e1 f8e8 c2d2 e8e4 e1e4 f4e4|2740|cmcsabcr|Benoni_Defense_Old_Benoni|game/hl1Di2pr#29|2142
+U7274|r1bq1rk1/pp3p1R/2n2bp1/3p2N1/5pP1/3B1N2/Pp2KP2/1R5Q b - -|f8e8 e2f1 f6g5 f3g5 d8g5 h7h8 g8g7 h8e8|2723|cmbbarabauavcr|Benoni_Defense_Old_Benoni|game/lHSHZxuI/black#36|513
+cA05E|rnbq1r1k/pp1p1ppB/4p3/4P1N1/7P/4b3/PPP3P1/RN1Q1K1R b - -|f7f6 d1h5 f6g5 f1e2 g5g4 e2e3|2732|cnbbcqaabfau|Benoni_Defense_Benoni_Gambit_Accepted|game/MDrnP3yb/black#22|637

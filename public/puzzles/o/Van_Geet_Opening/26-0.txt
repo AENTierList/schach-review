@@ -1,0 +1,22 @@
+lryEq|r2q1rk1/p1p1bp2/1p2p3/6NQ/3Pb1n1/2PB4/P1P3PP/R4RK1 b - -|e4d3 g5f7 g4f6 f1f6 d8d4 c3d4|2665|cmcqab|Van_Geet_Opening_Hector_Gambit|game/kyplEvOY/black#34|778
+FNeMu|r4qk1/pbpn2bp/1p1p1rp1/4p3/3P4/1P3NP1/PBP2PBP/R2QR1K1 w - -|d4e5 f6f3 e1e3 f3e3 g2b7 e3e5|2629|cncqab|Van_Geet_Opening_Other_variations|game/73VDGtmp#31|1546
+r1BKM|r2q1rk1/4npp1/p1nb1B2/1pp1p2Q/3pPP2/P2P2N1/bPP3PP/R4RK1 b - -|g7f6 h5h6 f8e8 g3h5|2616|cmabcp|Van_Geet_Opening_Other_variations|game/wriC2wiZ/black#32|421
+bVyVv|2r2rk1/p4pbp/2QP2p1/1p3p2/8/2P2N2/PP3qPP/2KRR3 w - -|c6c8 f8c8 d6d7 c8f8 d7d8q g7h6 c1b1 f8d8 d1d8 g8g7|2678|cmaqabbfcr|Van_Geet_Opening_Other_variations|game/OKMJTL8u#35|320
+TCqRu|r3k2r/4bppp/p2p1n2/1p1P1bB1/1q3P1Q/1B6/1PP3PP/2KR2NR w kq -|g1f3 a8c8 f3d4 b4b3|2676|cmcsabascp|Van_Geet_Opening_Novosibirsk_Variation|game/DJ3FIa6C#29|833
+QVC82|rnb1nrk1/pp1ppp1p/6p1/2P1b3/5P2/2N5/PqPBN1PP/R2QKB1R b KQ -|e5g7 a2a3 d7d6 a1a2 b2a2 c3a2|2629|cmaycqaabfaw|Van_Geet_Opening_Other_variations|game/tN93jng7/black#20|2366
+EhFsH|r3kb1r/pbppqppp/1p4n1/4P3/6P1/1P4RN/P1PP1Q1P/R1B1KB2 b Qkq -|e7e5 g3e3 b7e4 d2d4 e5d4 c2c3|2638|cmbbcqaaas|Van_Geet_Opening_Other_variations|game/2YhTe3EE/black#30|1926
+fB7An|r3k2r/pp3p2/2np1q1p/5bp1/8/6B1/PPP1PPPP/R2QKB1R w KQkq -|d1d6 f6b2 a1d1 f5c2|2676|cmabcp|Van_Geet_Opening_Napoleon_Attack|game/RJ9NIcIg#23|208
+c4maC|rnbqk2r/ppp2Npp/5n2/4p3/2B5/8/PPPP1bPP/R1BQK1NR w KQkq -|e1f2 d8d4 f2e1 d4h4 g2g3 h4c4|2677|cmapcqaa|Van_Geet_Opening_Grunfeld_Defense|game/hB70Twks#13|659
+UomYO|5rk1/ppp2pp1/7p/8/3p4/5q2/PPP2P1P/R1B1Q1K1 w - -|c2c3 f8d8 c3d4 d8d4|2670|cmacbfcp|Van_Geet_Opening_Grunfeld_Defense|game/zSJrFgb4#33|465
+9vtEU|3rr1k1/pp3pbp/4b1p1/2pP4/1qB3PP/1PN1B3/P1PQ4/1K1R3R b - -|g7c3 d5e6 c3d2 e6f7 g8f8 d1d2|2680|ajcnapcqcsabau|Van_Geet_Opening_Other_variations|game/9Hp7ZIFn/black#36|1677
+y1brk|r3kb1r/pp5p/2n1pQ2/2q5/3p4/3R1N2/PPP2PPP/2K4R b kq -|c6b4 d3d2 c5e7 f6h8|2654|cmabcp|Van_Geet_Opening_Novosibirsk_Variation|game/oAP76gb1/black#30|443
+LdqOM|r4rk1/pppbqpp1/2n1pb2/8/4N2p/3B1N2/PPQ2P2/2KR3R b - -|c6d4 e4f6 e7f6 d3h7 g8h8 d1d4|2629|cmayamarcqab|Van_Geet_Opening_Dunst-Perrenet_Gambit|game/AKhcDK7Z/black#34|214
+CPfou|r2qr1k1/pb2bppp/1p2pn2/2p5/2P2BN1/2PB4/PP3PPP/R2Q1RK1 b - -|f6h5 g4h6 g7h6 d3h7 g8h8 d1h5|2667|cnarcqabau|Van_Geet_Opening_Other_variations|game/064LC6Ne/black#32|928
+M2VBB|3r1rk1/p1p1Rpbp/2B2np1/3n1qB1/7Q/2N5/PPP2P1P/2K1R3 w - -|c3d5 f6d5 e7f7 g7b2 c1b2 d8b8|2676|cmaxamcqabat|Van_Geet_Opening_Tubingen_Gambit|game/mFGEQVHW#37|411
+8nIDk|r1bqk2r/pppp1p2/2n5/6pp/Qb2n3/2N1P1B1/PPP1NPPP/R3KB1R w KQkq -|h2h4 e4c5 a4b5 a7a6 b5c4 d7d5 e1c1 d5c4|2656|cncsabcr|Van_Geet_Opening_Reversed_Scandinavian|game/gDRL2rFQ#19|1078
+RZixS|r6r/pQpk1ppp/2nbbq2/8/8/5N2/PPP1PPPP/R1B1KB1R w KQ -|e2e3 a7a6 f3d4 c6d4|2632|cmabbfcp|Van_Geet_Opening_Reversed_Nimzowitsch|game/oG4S290N#21|124
+69e5Q|r1bq1rk1/ppp1pp1p/3p3Q/8/2BnP3/P1NP4/1PP2PP1/R3K1N1 b Q -|d4c2 e1d2 d6d5 c3d5 c2a1 g1f3 d8d6 d5e7 d6e7 f3g5 e7g5 h6g5|2682|cmbbarabbfaucr|Van_Geet_Opening_Other_variations|game/1mcJYora/black#22|1434
+XuupG|rn1qr1k1/ppp1b1p1/3p1n2/6P1/3QP3/2N4P/PPP5/R1B2RK1 b - -|f6h5 d4d5 g8h8 g5g6 h5g3 f1f5 g3f5 d5f5 e7g5 c1g5|2639|cnaraabfaucr|Van_Geet_Opening_Reversed_Nimzowitsch|game/b4HIAFs2/black#30|350
+bAjpL|r1b1k2r/pp1p1p2/2n1pp1p/q7/1b2PP1Q/2NB4/PPP3PP/R3K1NR w KQkq -|h4f6 h8h7 e4e5 b4e7 d3h7 e7f6|2607|cmcqcsabbfaw|Van_Geet_Opening_Novosibirsk_Variation|game/gIgLgbYi#19|56
+MDO1U|3r1rk1/pbq1bppp/1pp1p3/8/3PB1N1/2P4R/PP2QPPP/5RK1 b - -|g7g6 e2e3 f7f5 h3h7 g8h7 e3h6 h7g8 h6g6|2677|axcnbcarabbfaucr|Van_Geet_Opening_Other_variations|game/3Aiaq8JL/black#36|1560
+ksY4j|r1b3k1/1pp2pp1/p1np3p/8/4P3/P1PB1PB1/qP2N1PP/2KR3R b - -|a2a1 c1c2 a1a2 c3c4 c6b4 a3b4|2612|cmbbcqabbf|Van_Geet_Opening_Reversed_Nimzowitsch|game/7r0HQAt3/black#34|489

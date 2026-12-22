@@ -1,0 +1,11 @@
+4j6jX|r1b1kb1r/1p2pppp/p7/3pN3/3P3B/2P5/Pq1nBPPP/R2QK2R b KQkq -|b2c3 d1d2 c3a1 e2d1 a1b1 e1g1|3105|cmchbbcqaaau|Caro-Kann_Defense_Other_variations|game/vVbFUdZ8/black#24|3567
+yqtVx|r1b2rk1/6pp/pqpb1n2/2p1N3/3p4/N7/PPPP1PPP/R1BQR1K1 w - -|e5c4 d6h2 g1h2 b6d8 f2f3 f6g4 f3g4 d8h4|3044|aycnaraabfaucr|Scandinavian_Defense_Other_variations|game/dUCHMiHX#25|1185
+JDiC8|r1bq1b1r/pppp1Qpp/5n2/n7/3pkP2/8/PPPN2PP/R1B1K2R b KQ -|e4f5 e1f2 d8e7 g2g4 f5g4 h1g1|3000|axcncqaaas|Scotch_Game_Scotch_Gambit|game/qafJWuFr/black#20|362
+8rpwC|1r1q1bnr/4kppp/pn1p4/3Pp3/Q7/5N2/PP3PPP/R1B1R1K1 b - -|b6d5 f3e5 d6e5 e1e5 e7d6 e5d5 d6d5 c1f4|3016|cnaaaucr|Sicilian_Defense_Open|game/ETtXpNl4/black#30|728
+8IWi4|r1bq1rk1/1p1pnppp/p1n1p3/4P3/1b6/2NBBN2/PP3PPP/R2Q1RK1 b - -|d7d5 d3h7 g8h7 f3g5 h7g6 c3e2|3049|cmaxbbarcqaaau|Sicilian_Defense_Smith-Morra_Gambit_Accepted|game/z5sYDrLb/black#20|1071
+xkAEp|rnb2rk1/pp1n1pp1/4p2p/3pP3/3N2QP/5N2/PqP2PP1/2RK1B1R b - -|b2a2 h1h3 f7f5 g4g6 d7c5 f3g5 h6g5 d4f3 c5e4 f3g5 e4g5 h4g5 a2a4 f1e2 a4d4 d1e1|3024|cnbbaabfaucr|French_Defense_Alekhine-Chatard_Attack|game/9ifDkArI/black#26|3027
+3N9B8|2kr1b1r/ppp2ppp/2n2n2/3P2N1/2P1p2q/8/PP2BP2/RNBQ1RK1 w - -|g5f7 f8d6 f7d6 d8d6 g1g2 f6d7 e2h5 h8f8 f2f4 e4f3|3112|cmciaabfcr|Scandinavian_Defense_Portuguese_Variation|game/U8A0ZJmF#29|4398
+ymXvr|r1b1k1nr/ppppbppp/7q/8/2P5/1PBB2P1/P4P1P/2RQR1K1 b kq -|g8f6 e1e7 e8e7 d1e2 e7f8 c1e1 g7g5 e2b2 d7d6 c3f6|3009|axaycnaabfaucr|Englund_Gambit_Other_variations|game/MX6vwjQj/black#30|1774
+hbXtZ|r2qkb1r/pp2n3/1np2pB1/3b4/3P4/2N5/PP3PPP/R1BQR1K1 b kq -|e8d7 d1g4 f6f5 g6f5 e7f5 c1g5 d8g5 g4g5|3020|cmaaasaucr|French_Defense_Exchange_Variation|game/MfkYCwff/black#26|1248
+3lpkw|r1b1kb1Q/ppp4p/2n5/7n/2Ppp2q/P2B4/1P4PP/RNBK2NR w q -|d3e2 c8f5 h8g8 h5g7|3029|cnbbcsaabfcp|Queens_Gambit_Declined_Albin_Countergambit|game/hwZXY4Kx#27|390
+89tss|r1bq1rk1/ppppbppp/2n2n2/6N1/8/2BB4/PP3PPP/RN1QR1K1 b - -|d7d5 c3f6 e7f6 d3h7 g8h8 g5f7 f8f7 h7g6 h8g8 d1h5 c6e5 e1e5|3003|cmbcaraacr|Italian_Game_Classical_Variation|game/oS5BP7WV/black#28|3999

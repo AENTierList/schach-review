@@ -1,0 +1,108 @@
+p6NKR|r2q2kr/1ppbn3/3b1Q1p/1p1P4/3P4/2N5/PPP1RPPP/4R1K1 w - -|e2e7 d6e7 e1e7 d8e7 f6e7 a8e8|2191|cmaycqabau|Ruy_Lopez_Spanish_Countergambit|game/K0TIPich#37|1388
+MoKfu|q3r1k1/p1pb2pp/3b4/8/8/4Bp2/PPP1Q1PP/2KR3R w - -|e2f3 a8f3 g2f3 e8e3 d1d6 c7d6|1468|cmalcqab|Ruy_Lopez_Spanish_Countergambit|game/Up2okd6Z#31|6184
+or4KF|r1b1kbnr/ppp2ppp/2n2q2/1B1pN3/4P3/8/PPPP1PPP/RNBQK2R w KQkq -|e4d5 f6e5 d1e2 e5e2 e1e2 a7a6 b5c6 b7c6|1728|cmaqaacr|Ruy_Lopez_Spanish_Countergambit|game/4LBhuDi7#9|5254
+VDT9O|r1b1kbnr/ppp2ppp/2n2q2/1B1pN3/4P3/8/PPPP1PPP/RNBQK2R w KQkq -|d1h5 g7g6 h5e2 f6e5 e4d5 e5e2 e1e2 a7a6 b5c6 b7c6|1836|cmaacr|Ruy_Lopez_Spanish_Countergambit|game/T3wnKf04#9|3927
+dFLQi|r1b1k2r/2pqnppp/p1pb4/8/2Bp4/2N5/PPP2PPP/R1BQR1K1 w kq -|d1d4 d6h2 g1h2 d7d4|1113|cnamaraacp|Ruy_Lopez_Spanish_Countergambit|game/vxdi1GYJ#23|4245
+lRrkM|r1b1kbnr/2p2ppp/p1N5/3p4/4P2q/8/PPPP1PPP/RNBQK2R w KQkq -|e4d5 c8g4 d1g4 h4g4|1897|cnaacpaw|Ruy_Lopez_Spanish_Countergambit|game/zqWmv15u#13|3622
+SfmOR|r2r2k1/2p2ppp/1bp1b3/p7/P3PB2/2P2P2/1P2K1PP/RN5R w - -|h1d1 e6c4 e2e1 b6f2 e1f2 d8d1|1434|cmbccqab|Ruy_Lopez_Spanish_Countergambit|game/Hs4B2Tty#29|8350
+L2ZYs|2kr1bnr/pppb1ppp/2n5/1Bq5/3N4/2N1B3/PPP2PPP/R2QK2R w KQ -|d4e6 d7e6 e3c5 d8d1 a1d1 f8c5|1199|cmamaqcqaa|Ruy_Lopez_Spanish_Countergambit|game/nLJDMdbS#17|3658
+C5cVH|3qkb1r/2r3pp/2p2p2/4pbN1/8/1QP5/PP3PPP/R1B1R1K1 b k -|f6g5 e1e5 c7e7 c1g5 e7e5 g5d8|1719|cnapbdbecqab|Ruy_Lopez_Spanish_Countergambit|game/VCNZ00LF/black#34|3286
+akWLG|r6r/p1p1kppp/4bq2/1B6/3PN1n1/2P5/P4PPb/R1BQ1R1K b - -|f6h4 c1g5 e7f8 g5h4|1654|cnapabcp|Ruy_Lopez_Spanish_Countergambit|game/m8iit5FX/black#32|7393
+G7sDN|r1b1kbnr/ppp3pp/5p2/4p3/8/2N2N1P/PPqPQPP1/R1B1K2R b KQkq -|f8b4 e2b5 c7c6 b5b4|999|cmapaacp|Ruy_Lopez_Spanish_Countergambit|game/JtROV9wg/black#16|1353
+Y6GAK|4r1k1/2pqrppp/p3b3/6Bn/3P4/2N3Q1/PPP2PPP/R3R1K1 w - -|g3e3 f7f6 e3c1 f6g5|1640|cmabcp|Ruy_Lopez_Spanish_Countergambit|game/FhADxET4#33|3097
+6HKZ0|1k1rRbnr/ppp2ppp/2n2q2/6B1/3P2Q1/2N5/PPP2PPP/R5K1 b - -|f6g6 g5d8 g6g4 d8e7 g4c8 e8c8 b8c8 e7f8|1909|cmamabataucr|Ruy_Lopez_Spanish_Countergambit|game/mdKjXypl/black#28|1757
+r3IZR|r3kb1r/p1p2ppp/b4n2/8/4p2q/1N1P4/PPP2PPP/RNBQR1K1 w kq -|d3e4 f6g4 d1g4 h4g4|1610|cnaacp|Ruy_Lopez_Spanish_Countergambit|game/zIwD6q9h#23|2321
+LnFyk|3rkbnr/pQ3ppp/2p5/2Bp4/8/3n4/PPqN1PPP/4RK1R b k -|g8e7 e1e7 f8e7 b7e7|1483|bibkabcp|Ruy_Lopez_Spanish_Countergambit|game/f85Q26Gw/black#30|28829
+yBQ6q|3rk2r/p3bppp/2Q1qnN1/6Bb/8/2N5/PPP2PPP/R3R1K1 b k -|e6c6 e1e7|991|bibjabco|Ruy_Lopez_Spanish_Countergambit|game/rJOFkNSR/black#32|1132
+IPGFC|3k3r/2p2pp1/3b1q2/rB2n3/7p/2N3P1/PPPP1PQP/R1B2RK1 w - -|d2d4 e5f3 g2f3 f6f3|885|cmarabcp|Ruy_Lopez_Spanish_Countergambit|game/r0tMqdHe#35|3265
+rPdkI|r1b1kbnr/p1p2ppp/2p5/3qN2Q/4p3/2N5/PPPP1PPP/R1B1K2R b KQkq -|g7g6 c3d5 g6h5 d5c7|1125|cnaacp|Ruy_Lopez_Spanish_Countergambit|game/0CKKpEnB/black#14|11347
+36nYX|2k2bnr/ppp3pp/8/2Nrqp2/6Q1/8/PPP2PPP/R1B1R1K1 w - -|c1f4 e5e1 a1e1 f5g4|1817|cmarabcp|Ruy_Lopez_Spanish_Countergambit|game/ZW1rXIyx#29|1716
+gamDg|r4rk1/p1p1bppp/2B5/7q/6n1/1P3pP1/PBPP1P1P/R2QR1K1 w - -|c6f3 h5h2 g1f1 h2f2|1095|arbibkabcp|Ruy_Lopez_Spanish_Countergambit|game/6EHGN8fM#37|1712
+JPpQD|r1b1kbnr/ppp2ppp/2nq4/1B1pN3/4P3/8/PPPP1PPP/RNBQK2R w KQkq -|e4d5 d6e5 d1e2 e5e2 e1e2 a7a6 b5c6 b7c6|1842|cmaqaacr|Ruy_Lopez_Spanish_Countergambit|game/6WDM2IpJ#9|4108
+hWQ5E|r3kbnr/pbp1qp1p/6p1/3pN3/8/3P4/PPPBQPPP/RN2K2R w KQkq -|e1g1 f7f6 f1e1 f6e5|1741|cmaacp|Ruy_Lopez_Spanish_Countergambit|game/i3mhd7df#19|15691
+9wGs2|r3kbnr/p1p2ppp/b1p5/3q4/B7/8/PPPP1PPP/RNBQK2R w KQkq -|b1c3 d5g2 d2d3 g2h1|1548|cnaacpaw|Ruy_Lopez_Spanish_Countergambit|game/XN0dEgPQ#15|1805
+Td3eE|r4rk1/p1N2ppp/4b3/8/6n1/3B2qP/PPPPQbP1/R1B2R1K w - -|h3g4 g3h4|1276|bibjabco|Ruy_Lopez_Spanish_Countergambit|game/nHEAI5og#29|1346
+H4Alk|r1b1kbnr/p1p2ppp/5q2/3p4/3Np3/2P5/PP1PQPPP/RNB1K2R b KQkq -|f8c5 e2b5 c8d7 b5c5|1114|cmapaacp|Ruy_Lopez_Spanish_Countergambit|game/jGsm04sz/black#16|3170
+AAaV7|2kr3r/ppp3pp/1bq2p2/4pn2/1PP1N1bP/P2P1N2/1B3PP1/R2QR1K1 b - -|b6d4 f3d4 f5d4 d1g4|1868|cmamabcp|Ruy_Lopez_Spanish_Countergambit|game/Af5FxQ2d/black#30|1017
+hXlma|r6r/pp4pp/2p1kn2/8/1b6/2NP4/PP1B1PqP/R2QKR2 b Q -|g2h2 d1b3 f6d5 c3d5 b4d2 e1d2 c6d5 a1e1|1921|cmapabcr|Ruy_Lopez_Spanish_Countergambit|game/zYhqS3Dj/black#28|1089
+GH1wK|r1b1r1k1/p1p1q1pp/2pb4/5p2/3PN3/5Q2/PPP2PPP/R1B1R1K1 w - -|c1g5 f5e4 g5e7 e4f3 e7d6 e8e1 a1e1 c7d6|1670|cmamarabcr|Ruy_Lopez_Spanish_Countergambit|game/XoJwkWjo#31|2242
+iY5BS|r4rk1/ppp2pbp/2B2np1/4p1B1/1q6/5Q1P/PPP2PP1/RN1R2K1 b - -|b7c6 g5f6 g7f6 f3f6 b4b2 b1d2|1469|cnbbcqab|Ruy_Lopez_Spanish_Countergambit|game/3uzyNWOe/black#28|1590
+6d4gI|2kr4/ppp2pp1/2nb1np1/1B1P4/4p3/7r/PPP2P2/RN1Q1RK1 w - -|d5c6 d8h8 d1d6 c7d6|2114|cmabbfcp|Ruy_Lopez_Spanish_Countergambit|game/1AOgKF8v#25|2538
+7eMBb|r4rk1/p1p2ppp/b1N2q2/3P4/4p3/8/PPP2PPP/R2QK2R w KQ -|b2b3 f6c3 d1d2 c3a1|1135|cmbcabcp|Ruy_Lopez_Spanish_Countergambit|game/9V0mVIhm#27|1298
+nL7l7|r4rk1/ppp1bppp/2n5/7b/1PBpq1P1/P4N1P/2P2P2/R1BQ2RK b - -|c6e5 g1e1 e5g4 e1e4 g4f2 h1g2|2436|cmcqab|Ruy_Lopez_Spanish_Countergambit|game/0Ofb5SQ9/black#32|2925
+mHBOH|r4k1r/p1p2ppp/b1Pb4/5q2/3P2n1/6P1/PPP1QPBP/RNB1R1K1 w - -|g2e4 f5h5 e2g4 h5g4|1753|cmabcp|Ruy_Lopez_Spanish_Countergambit|game/d2mZIeMe#31|1184
+zeDDb|r3kbnr/p1p2ppp/8/8/4N3/1N5b/PPPPQP1q/R1B1KR2 b Qkq -|h3f1 e4f6 e8d8 e2e8|1662|baanbibkabcp|Ruy_Lopez_Spanish_Countergambit|game/5d6JOuHn/black#24|3212
+3AVCU|r3kb1r/2p2ppp/p1N2n2/3P4/6q1/6P1/PPPP1P1P/RNB1R1K1 b kq -|e8d7 c6e5 d7d6 e5g4|970|cmapabcp|Ruy_Lopez_Spanish_Countergambit|game/ekhsp7oN/black#22|1029
+4X0Q6|r1b1kbnr/ppp2ppp/4q3/4N3/8/8/PPPP1PPP/RNBQK2R w KQkq -|d2d4 f7f6 e1g1 f6e5|1557|cmaacp|Ruy_Lopez_Spanish_Countergambit|game/RMOZSvhA#13|5639
+PmbGZ|r2q4/p1p2kpp/2Qbrp2/5b2/3P4/8/PPP2PPP/RNB2RK1 w - -|d4d5 d6h2 g1h2 e6c6|1125|cmamabcp|Ruy_Lopez_Spanish_Countergambit|game/RXayhp2o#27|2181
+Sswsv|r1b2rk1/p1p2ppp/2p1qn2/4B3/3Pp3/2N5/PPP2PPP/R2QR1K1 w - -|c3e4 f6e4 e1e4 f7f6|1790|cmabcp|Ruy_Lopez_Spanish_Countergambit|game/OpWiIhhi#23|2183
+e7SFT|2kr1bnQ/ppp5/4qpp1/1B6/4P3/8/PPn1KPPP/RNB4R w - -|b1c3 e6g4 e2f1 d8d1 c3d1 g4d1|1965|cqbiblabau|Ruy_Lopez_Spanish_Countergambit|game/hUgp3nPR#25|14138
+q5vC5|r1b1k2r/1qp2ppp/p1Nb1n2/8/8/2NPB3/PPP2PPP/1R1QK2R w Kkq -|d1f3 c8g4 c6a5 g4f3 a5b7 f3b7|1799|cmcqabaw|Ruy_Lopez_Spanish_Countergambit|game/nedALzEX#23|7044
+qEgoi|r1b1kbnr/ppp2ppp/8/4N3/8/5Q2/PPPP1PqP/RNB1K2R b KQkq -|c8h3 f3f7 e8d8 f7f8|1475|akbcbibkaacp|Ruy_Lopez_Spanish_Countergambit|game/Q5ZdGDAS/black#14|17178
+CLeEC|5rk1/p1p1b1pp/2pq1p2/5n1P/3B4/P1N2N1P/1rP1QP2/2KR3R w - -|c1b2 d6a3 b2b1 f8b8 c3b5 b8b5 e2b5 c6b5|1637|cmabcr|Ruy_Lopez_Spanish_Countergambit|game/PcXnxHNE#33|22400
+mnHGY|2bqkbnr/1pp2ppp/2r5/4p3/8/5N2/PPPP1PPP/RNBQK2R w KQk -|f3e5 c6e6 d2d4 f7f6 d1h5 g7g6|1702|cmcqaaas|Ruy_Lopez_Spanish_Countergambit|game/uLDlTi92#13|11296
+Ylwht|4kbnr/p1p2ppp/6q1/8/4N1b1/5Q2/PPPP1PPP/R1B1R1K1 b k -|g4f3 e4f6 e8d8 e1e8|1656|baanbibkabcp|Ruy_Lopez_Spanish_Countergambit|game/tMMgtAci/black#24|2178
+Hc7hU|r5nr/2pk1Npp/p7/1p6/6b1/1B3Rb1/PPPPK3/RNB5 w - -|f7h8 a8e8 e2d3 g4f3|1237|cmabascp|Ruy_Lopez_Spanish_Countergambit|game/ey1vUk4S#31|2030
+8OidE|q5k1/p1p3pp/3b1r2/3b4/6Q1/4B3/PPP2PPP/R4RK1 w - -|e3d4 f6g6 g4g6 h7g6|1777|cmabcp|Ruy_Lopez_Spanish_Countergambit|game/Gm1Ly2D8#33|275
+P9iDX|r1b1kbnr/1pp2ppp/p1N5/1B1p2q1/4P3/8/PPPP1PPP/RNBQK2R w KQkq -|d2d4 g5g2 d1f3 g2f3|1459|cmaacp|Ruy_Lopez_Spanish_Countergambit|game/T0029lkX#11|203
+kZy4z|Rnkr3r/1p1q1ppp/1Ppb1n2/1N6/5B2/8/1PQ2PPP/4R1K1 b - -|d6f4 b5a7|950|bibjabco|Ruy_Lopez_Spanish_Countergambit|game/scXchtFL/black#34|683
+5rp7w|r4rk1/ppp2ppp/2b2B2/2b1N3/8/2NP4/PPP2qPP/R2QR1K1 w - -|g1h1 f2g2|835|arbibjabco|Ruy_Lopez_Spanish_Countergambit|game/Jvlknl5R#25|325
+mAfl0|r1b1k2r/p1p1bppp/3q1n2/N7/4p3/8/PPPP1PPP/RNBQ1RK1 w kq -|b1c3 f6g4 d1g4 c8g4|1500|aa|Ruy_Lopez_Spanish_Countergambit|game/1m59Gvn0#17|425
+P69Ao|r2qkbnr/1pp2ppp/p1n5/4p3/2B1P1b1/2N2N2/PPP2PPP/R1BQK2R b KQkq -|c6d4 c4f7 e8f7 f3e5|1619|cmakaxaacp|Ruy_Lopez_Spanish_Countergambit|game/4BEYmG34/black#14|362
+xKbmH|2k3nr/ppp4p/2q2p2/5Np1/1bb3Q1/2Nr4/PP1B1P2/R3K1R1 b Q -|h7h5 f5e7 c8d8 e7c6|1064|cnbaanabatcp|Ruy_Lopez_Spanish_Countergambit|game/0w4JSH4v/black#36|382
+MbLJl|r1b1k2r/2p2ppp/p1pb1n2/3PN3/8/2N1B3/PqP2PPP/R2Q1RK1 w kq -|e5c6 b2c3 e3d4 c3c4 f1e1 e8f8|2014|cmbbaqcqab|Ruy_Lopez_Spanish_Countergambit|game/4efBDro8#23|1438
+vZ5wA|r4rk1/p4pp1/b1p1P2p/8/2PQNP1q/1P6/PB4PP/R4nK1 b - -|f7e6 d4g7|973|arbibjabco|Ruy_Lopez_Spanish_Countergambit|game/NmhgzvyO/black#38|347
+LpZjz|2kr3r/p1pb2pp/Q1p5/2N1p3/4n1q1/8/PPP2PPP/3R1RK1 b - -|c8b8 a6b7|899|bibjabco|Ruy_Lopez_Spanish_Countergambit|game/WQm5SEm0/black#38|586
+6nHB8|r1b2rk1/ppp2qpp/8/4n1B1/8/2NQ2R1/PPP2PPP/R5K1 w - -|d3e4 f7f2 g1h1 f2f1 a1f1 f8f1|1140|bqcqbiblabau|Ruy_Lopez_Spanish_Countergambit|game/A0YHswEZ#33|640
+zwKeg|r3kb1r/p1p2ppp/2p5/3pP3/3Pn2q/5P2/PPP1Q1PP/RNB1K2R w KQkq -|e1f1 e4g3 h2g3 h4h1|1232|cnabcp|Ruy_Lopez_Spanish_Countergambit|game/lp9hZOGu#23|1766
+4ZzI9|2r1r1k1/qp3ppp/3b4/3P4/1P4n1/P1NQ4/2PP1PPP/R1B2RK1 w - -|h2h3 g4f2 f1f2 e8e1|2320|cnarabaucp|Ruy_Lopez_Spanish_Countergambit|game/n3hv3NQh#31|1699
+s2ZYp|r6r/p1pk1ppp/5n2/2bp4/1P1p1P2/2P4P/P5P1/RNB1R1K1 b - -|d4c3 b4c5 a8e8 e1e8 h8e8 b1c3|1919|cmaqcqab|Ruy_Lopez_Spanish_Countergambit|game/mlZrqv9N/black#30|308
+d8Y6c|r4rk1/p1p1bppp/3q4/8/4pn2/1N5P/PPPPQPP1/R1B2RK1 w - -|e2g4 f7f5 g4f4 d6f4|2011|cnabcp|Ruy_Lopez_Spanish_Countergambit|game/w8G2lfjq#27|675
+Uo2lS|r1b1k2r/ppp2ppp/2n5/7q/6n1/1BN1P1P1/PPP2PP1/R1BQ1RK1 w kq -|f2f3 h5h2|889|bibjcoaa|Ruy_Lopez_Spanish_Countergambit|game/W85MD8vF#27|572
+FSrXJ|r2q1r2/p1pk4/2nbp1Q1/3P4/8/8/PPP2PPP/RNB3K1 b - -|c6e5 g6e6|1373|bibjabco|Ruy_Lopez_Spanish_Countergambit|game/aL5PWwck/black#30|739
+ufmUA|4kbnr/1pp2ppp/r7/3p4/1N2P3/7b/PPPP1PqP/RNBQKR2 w Qk -|b4d5 g2f1|889|bibjcoaa|Ruy_Lopez_Spanish_Countergambit|game/4ukUJxcW#17|583
+FYrRv|r3k2r/1pp1nppp/5q2/1pb5/4Q3/8/PPP2PPP/RNB1R1K1 w kq -|e4b7 f6f2 g1h1 f2e1|971|bqapbibkabcp|Ruy_Lopez_Spanish_Countergambit|game/PqwigfgT#25|437
+HiNrj|1rb1k1nr/p1p2ppp/6q1/1pPQP3/8/8/PPP2PPP/RNB1K2R w KQk -|e1g1 c8b7 d5b7 b8b7|1715|cmabcp|Ruy_Lopez_Spanish_Countergambit|game/2ieDltkr#19|422
+UJg0h|r3k1nr/p1p1b1pp/b1q5/3pP3/3P4/8/PPP3PP/RNBQR1K1 b kq -|e7h4 d1h5 c6g6 h5h4|870|cmapaacp|Ruy_Lopez_Spanish_Countergambit|game/pNK8bhpT/black#24|897
+VSima|R4rk1/1rp2ppp/5b2/1P3n2/8/2NP4/1PP2PPP/2B1RK2 w - -|c3e4 f8a8 e4f6 g7f6|1216|cmaqabcp|Ruy_Lopez_Spanish_Countergambit|game/NfHhHw25#35|916
+79h89|4r1k1/p3bppp/2p2n2/8/5B2/2N5/PPP2P1P/4RK2 w - -|f4d6 e7d6 e1e8 f6e8|726|cnacaqcp|Ruy_Lopez_Spanish_Countergambit|game/GOnc8tIM#37|563
+0bhGs|2k1rbnr/ppp2ppp/2bq4/4N3/8/2N5/PPPP1PPP/R1BQR1K1 w - -|e5f7 e8e1 d1e1 d6g6|1924|cmaacp|Ruy_Lopez_Spanish_Countergambit|game/LzXOp6es#19|447
+hzfZy|r1b3k1/p1p2ppp/8/8/4qP2/4B1P1/PPP5/2KRR3 b - -|g7g6 d1d8 g8g7 e3d4 e4d4 d8d4|900|cmaccq|Ruy_Lopez_Spanish_Countergambit|game/TR0iwyD9/black#36|237
+5KEdp|r1b1kb1r/p1p2ppp/2pq1n2/4N3/3PpB2/8/PPP2PPP/RN1QK2R w KQkq -|e5g6 d6b4 c2c3 b4b2|1357|cmaacp|Ruy_Lopez_Spanish_Countergambit|game/rznKrupk#15|338
+bXWZy|2kr1b1r/1pp2pp1/p5p1/3N4/2PP1B2/8/PP3P1P/R4K2 b - -|c7c6 d5b6|840|acbibjco|Ruy_Lopez_Spanish_Countergambit|game/bR5GIaBx/black#32|299
+jxNCK|1k1r3r/1pp2ppp/p2b1n2/n4q2/8/2NP4/PPP2PPP/R1BQRBK1 w - -|c1d2 f6g4 c3e4 d6h2|2032|cmarabcp|Ruy_Lopez_Spanish_Countergambit|game/bhEL1lFe#27|291
+1VZyM|1k2rbnr/pppb2pp/2q5/4p3/4N2N/4B3/PPP1QPPP/R4RK1 b - -|c6e4 e3a7 b8a7 e2e4|921|cmamabatcp|Ruy_Lopez_Spanish_Countergambit|game/3wTXLqUa/black#26|252
+lNviq|3r1rk1/5ppp/2p2n2/1p3q2/8/2NP4/PPBB2PP/R2Qb2K w - -|d2e1 f5f1|744|bibjabco|Ruy_Lopez_Spanish_Countergambit|game/7WWPiX34#35|701
+XDTWy|r2q1rk1/2p1b1pp/b4p2/pQ1pP3/5B2/2N5/PPP2PPP/3RR1K1 w - -|b5a5 a6c4 e5f6 e7d6|2689|cmabcp|Ruy_Lopez_Spanish_Countergambit|game/SyYUATe5#31|1581
+1DYgG|2k1rb1r/1pp2ppp/p4n2/3P4/QPq1P3/B7/P2NnPPP/R3R2K b - -|e2c3 a4e8 f6e8 d2c4|1548|cmabcp|Ruy_Lopez_Spanish_Countergambit|game/oiQvpOiD/black#36|519
+mngYu|4kb1r/r1p2ppp/b4n2/8/3qp3/2NP4/PPP2PPP/R1BQR1K1 b k -|f8c5 c3e4 f6e4 e1e4 d4e4 d3e4|1864|cmapcqab|Ruy_Lopez_Spanish_Countergambit|game/my77k4bc/black#22|1235
+T7rh6|3r1rk1/1pp1bppp/p4N2/4q3/8/4Q2P/PP3PP1/R1B1R1K1 b - -|e7f6 e3e5 f6e5 e1e5 d8d1 g1h2|972|cmcqab|Ruy_Lopez_Spanish_Countergambit|game/DtF6amJH/black#36|941
+2j4YW|r1b1k1nr/1pp1bppp/p1nq4/1B1P4/2P5/8/PP3PPP/RNBQR1K1 w kq -|d5c6 a6b5 c6b7 c8b7 d1d6 c7d6|1987|cmcqaa|Ruy_Lopez_Spanish_Countergambit|game/DrFpjVn7#21|1399
+Ki58t|r3r1k1/p1pq1ppp/3b2n1/6B1/1P2Q3/N1P5/P4PPP/3RR1K1 w - -|e4d3 e8e1 d1e1 d6h2 g1h2 d7d3|1460|cnamarcqab|Ruy_Lopez_Spanish_Countergambit|game/2zC7BRm1#33|472
+67wsx|r1b2rk1/p1p2pp1/2pb3p/4pq1P/1nP1N3/3P1N2/PP1BQPP1/R3K2R w KQ -|e4d6 b4d3 e1f1 c7d6 f3h4 f5h7|2004|cmbbbecqab|Ruy_Lopez_Spanish_Countergambit|game/9lwgApYK#35|524
+9Xmc0|2k2b1r/ppp2ppp/2N1bn2/1Bq5/8/2N5/PPP2PPP/R1BR2K1 b - -|b7c6 b5a6 c8b8 d1d8 e6c8 d8c8|1051|cqbiblabccat|Ruy_Lopez_Spanish_Countergambit|game/YjlksH5P/black#22|477
+valSy|2r2rk1/2p2ppp/2p5/8/4n2q/4R3/PPP2PPP/RN1Q2K1 w - -|b1c3 h4f2 g1h1 f2e3|1079|cnapabcp|Ruy_Lopez_Spanish_Countergambit|game/L3tb0Gsd#27|551
+72nfD|4r2r/2pk1pp1/p1pb2q1/8/3P2pP/2N3P1/PPP2P1K/R1BQ1R2 w - -|d4d5 h8h4 h2g2 h4h2 g2h2 g6h5 h2g1 e8h8 d5c6 d7c8 c1h6 h8h6 d1g4 h5g4|2182|cmaxabasbfaucr|Ruy_Lopez_Spanish_Countergambit|game/Ea9ILR1T#31|2776
+lxRQO|r3k2r/2p2p1p/2Q2p2/p3pb2/1b6/3PBN2/qPP2PPP/2KR3R b kq -|f5d7 c6a8 e8e7 e3c5 b4c5 a8h8|1890|cmaqcqab|Ruy_Lopez_Spanish_Countergambit|game/zvL4MWUb/black#28|388
+zJcKW|r4rk1/pppq2pp/4pn2/2b5/8/2N5/PPPP1PPP/R1BQR1K1 w - -|d2d3 c5f2 g1f2 f6g4 f2g1 d7d4 c1e3 g4e3 e1e3 d4e3|2136|axcnanarabaucr|Ruy_Lopez_Spanish_Countergambit|game/J1WmTXSG#25|136
+NpMPN|r4rk1/pbp2ppp/2q5/8/5B2/2n5/PPP2PP1/RN1QR1K1 w - -|b1c3 c6g2|669|arbibjabco|Ruy_Lopez_Spanish_Countergambit|game/upAxTWfE#29|155
+HVQmg|2kr2r1/p1p1bp1p/2pq1p2/7b/4R3/2NP1N1P/PPP2PP1/R3Q1K1 w - -|e4d4 h5f3 d4d6 g8g2 g1f1 d8g8|2479|cmbbarcqabasau|Ruy_Lopez_Spanish_Countergambit|game/e85XTYWz#29|315
+mAOnY|r2qkb1r/pQ1n1ppp/2p5/4P3/4P3/8/PP1P1PPP/RNB1K2R w KQkq -|b7c6 a8c8 c6c8 d8c8|1213|cmabcp|Ruy_Lopez_Spanish_Countergambit|game/wuF87yjc#21|87
+GOUu2|5knr/p1p2ppp/2b5/8/1Pq5/4RQ2/PP1P1PPP/RNB3K1 w - -|f3h3 c4c1 e3e1 c1e1|808|aqarbibkabcp|Ruy_Lopez_Spanish_Countergambit|game/fIswOvt6#27|384
+73zgR|r3k2r/p1p2ppp/3b1n2/3p4/8/2PP2qP/PP2B1P1/R1BQ1R1K w kq -|f1f3 g3h2|848|bibjabco|Ruy_Lopez_Spanish_Countergambit|game/0awa0okl#31|182
+DMpth|2kr1bnr/pppq2pp/5p2/3P4/1nB1N3/5Q2/PPP2PPP/R1B1R1K1 w - -|e4c5 f8c5 d5d6 d7d6|2046|cmaqaacp|Ruy_Lopez_Spanish_Countergambit|game/4fiH3WoR#25|351
+hKxLN|1r2r1k1/2p2ppp/2q5/p7/1bQ5/3P4/PPP2PPP/RNB3K1 w - -|c4c6 e8e1|508|bqbibjabco|Ruy_Lopez_Spanish_Countergambit|game/dZkECBKb#33|797
+CI3SY|3q1nk1/pbp2ppp/8/Q7/3rp3/8/P2P1PPP/RN3RK1 w - -|f1d1 e4e3 f2e3 d4g4|1981|aycnabcp|Ruy_Lopez_Spanish_Countergambit|game/wIzQICDy#33|64
+pcfOG|4r1k1/p1p2ppp/2b2n2/2b5/4B3/2NP4/PPP2PPP/R1B1R1K1 w - -|e4c6 e8e1|694|aqarbibjabco|Ruy_Lopez_Spanish_Countergambit|game/ZMwN2U4P#29|985
+9K0y9|r2qr2k/p4p1p/3b1p2/3p4/3N4/2P2Q2/PP3PPP/R4RK1 w - -|f3d5 d6h2 g1h2 d8d5|964|cnamarabcp|Ruy_Lopez_Spanish_Countergambit|game/obw1x1rn#33|149
+4RRnp|r4kr1/p1p2pbp/2p3p1/5b1q/B2P4/P2Q1PN1/1PP3PP/R3R1K1 w - -|e1e8 a8e8 g3h5 f5d3|1291|cmaqabcp|Ruy_Lopez_Spanish_Countergambit|game/2jS0AmQz#37|473
+R5WcH|2k2b2/p1p5/b1pr2p1/2n5/3PR3/2P5/PP3PPP/RN4K1 w - -|d4c5 d6d1 e4e1 d1e1|400|bqacbibkcp|Ruy_Lopez_Spanish_Countergambit|game/v0k6rF2v#35|139
+ikAiY|4r1k1/p1pb1ppp/3b4/8/4q3/7P/PPP2PP1/R1BQ1RK1 w - -|c1e3 d7c6 d1g4 e4e5 g4f4 e5f4 e3f4 d6f4|2466|cmabbfcr|Ruy_Lopez_Spanish_Countergambit|game/wUSgZ2FC#27|309
+nRPYU|B3kbnr/p4ppp/8/8/4p3/2N4b/PPPP1PqP/R1BQKR2 w Qk -|a8e4 g2f1|755|bibjcoaa|Ruy_Lopez_Spanish_Countergambit|game/jhg61HE2#23|207
+yJB9C|r1b1kbnr/1pp2ppp/p1n5/1B2p3/2P1q3/5N2/PP1P1PPP/RNBQ1K1R w kq -|b1c3 e4d3 d1e2 d3e2|1276|cmaacp|Ruy_Lopez_Spanish_Countergambit|game/1FMyKMmH#13|164
+K6rHL|6k1/p1p2ppp/3b4/8/4q3/8/PPP3PP/R1BQ2K1 w - -|d1f3 e4e1 f3f1 d6h2 g1h2 e1f1|2083|cnbcaccq|Ruy_Lopez_Spanish_Countergambit|game/68abubzJ#33|156
+xyVhN|2kr1bnr/ppp2ppp/2b3q1/8/2N5/2N5/PPPP1PPP/R1BQ1RK1 w - -|c4e5 g6g2|658|arbibjcoaa|Ruy_Lopez_Spanish_Countergambit|game/mcr7XECC#19|419
+7oFIY|r4rk1/1bp1b1pp/2p5/p4p2/5N2/3BB1QP/PqP2PP1/4R1K1 b - -|e7d6 d3c4 f8f7 c4f7 g8f7 e3d4 b2d4 g3b3|2620|aycnarabcr|Ruy_Lopez_Spanish_Countergambit|game/9OHgRGau/black#38|477
+VgMW7|2kr1bnr/p1p2ppp/2pqb3/3pN2Q/4P3/2N5/PPPP1PPP/R1B1K2R w KQ -|e5f7 e6f7 h5f7 g8f6|2029|cmaacp|Ruy_Lopez_Spanish_Countergambit|game/SMy8PhpV#15|146
+aAt4a|r1bk3r/p1p2ppp/2Bb4/4q3/8/8/PPPP1PPP/R1BQ1RK1 w - -|c6a8 e5h2|610|arbibjabco|Ruy_Lopez_Spanish_Countergambit|game/hdWChGgB#23|197
+SwPDC|1r4k1/2p2p1p/2pb1p2/4q3/8/PP6/3P1PPP/RN1Q1BK1 w - -|b1c3 e5h2|600|arbibjabco|Ruy_Lopez_Spanish_Countergambit|game/tXQE3ahI#35|438

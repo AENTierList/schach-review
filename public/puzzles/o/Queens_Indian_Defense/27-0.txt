@@ -1,0 +1,12 @@
+NeA0Z|2r2rk1/p1q2p1p/1p2p1p1/2bn4/2b1N3/6P1/PB1Q1PBP/R1R3K1 b - -|c4a6 c1c5 b6c5 e4f6 d5f6 b2f6 c7d8 f6d8|2783|cnabaucr|Queens_Indian_Defense_Fianchetto_Variation|game/LmjOg2nU/black#38|853
+aYB9P|3q1rk1/pb1rbppp/1p6/n2P4/8/P2B1N2/1B2QPPP/R2R2K1 w - -|d3h7 g8h7 e2e5 f7f6|2742|cmaqcsabcp|Queens_Indian_Defense_Kasparov-Petrosian_Variation|game/OMbWQhSn#35|359
+y277D|r4rk1/1bp2ppp/1p2p3/p2q4/3Bn3/P3P3/1PQ1BPPP/2R2RK1 w - -|c2c7 e4c3 e2f3 c3e2 g1h1 d5f3|2713|cmcqab|Queens_Indian_Defense_Miles_Variation|game/TGl1WAVp#33|1211
+2QE2l|rN2k2r/p3qppp/b7/Q1bP4/2p2B2/2Pn2P1/P4PBP/R4K1R b kq -|d3f4 a5a4 e8f8 b8d7|2766|cnapcsabcp|Queens_Indian_Defense_Fianchetto_Variation|game/Zsy3Wanh/black#36|576
+6jgHx|r2qk2r/p2p1pb1/1pn5/1Bpb2N1/4N1p1/4P3/P1Q2PP1/1R3RK1 b kq -|c6b4 b1b4 c5b4 f1d1|2748|cmcsabaucp|Queens_Indian_Defense_Other_variations|game/KCT1BjjJ/black#36|230
+U3twj|rn1qk2r/pbpp1pp1/1p2p3/2bP4/2PNP3/2N3P1/PP3RBn/R1BQ2K1 b kq -|h2g4 d1g4 c5d4 e4e5 d4f2 g1f2|2722|cmcqaabfau|Queens_Indian_Defense_Classical_Variation|game/uFgsMijW/black#24|196
+IVs7h|rn1qk2r/p3b1pp/1p3p2/2pb2B1/3p4/5NP1/PP2QPBP/R3R1K1 b kq -|f6g5 f3d4 e8g8 d4e6 d5e6 e2e6|2745|cmapcqab|Queens_Indian_Defense_Fianchetto_Variation|game/V9WNMzJS/black#30|2202
+iMP0D|2rqrn2/pbp1b1k1/1p2ppP1/3p2p1/3P2P1/2P1P3/PPQN1P2/1BR1K2R b K -|c7c5 f2f4 f6f5 d2f3 f8g6 g4f5 e6f5 c2f5|2787|cmaacr|Queens_Indian_Defense_Other_variations|game/lS2tYXvW/black#38|184
+zNiSH|2rqkb1r/p4ppp/1pn5/1BpNp3/5B2/P4N2/1P3PPP/2KR3R b k -|e5f4 h1e1 f8e7 f3e5 e8f8 e5c6 c8c6 b5c6|2765|cmabcr|Queens_Indian_Defense_Petrosian_Variation|game/0obGuMzj/black#32|230
+phkhX|2kr3r/pbpnq3/1p1pp2p/8/2PPPp1B/P1PB4/3Q2P1/R3K2R b KQ -|d7f6 d2f4 d8f8 e1g1 f6h5 f4g4|2718|cmchcqab|Queens_Indian_Defense_Kasparov_Variation|game/JX0DxkUL/black#36|351
+Pxax4|r3k3/p1pp1pp1/1p2pq2/2bPn3/2P1P1nr/2NN2P1/PP2QP2/R1B2RK1 w q -|g3h4 f6h4 c1f4 h4h3 d3e5 g4e5 f4e5 e8c8 e2e3 c5e3|2786|cmchabaucr|Queens_Indian_Defense_Fianchetto_Variation|game/ZcBhQq83#31|167
+voowZ|2kr3r/2p1n1p1/1p2p3/5p2/1P4qp/4PbP1/P1QB1P1P/2R1RBK1 b - -|e7d5 c2c6 c8b8 f1a6 d5b4 c6c7 b8a8 e3e4|2788|cmabatbfcr|Queens_Indian_Defense_Spassky_System|game/LRaBvbfR/black#38|923

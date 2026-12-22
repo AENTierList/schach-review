@@ -1,0 +1,649 @@
+[
+ {
+  "key": "phases",
+  "de": "Phasen",
+  "en": "Phases",
+  "themes": [
+   {
+    "key": "opening",
+    "code": "aa",
+    "de": "Eröffnung",
+    "en": "Opening",
+    "descDe": "Eine Taktik in der ersten Phase der Partie.",
+    "descEn": "A tactic during the first phase of the game."
+   },
+   {
+    "key": "middlegame",
+    "code": "ab",
+    "de": "Mittelspiel",
+    "en": "Middlegame",
+    "descDe": "Eine Taktik in der zweiten Phase des Spiels.",
+    "descEn": "A tactic during the second phase of the game."
+   },
+   {
+    "key": "endgame",
+    "code": "ac",
+    "de": "Endspiel",
+    "en": "Endgame",
+    "descDe": "Eine Taktik in der letzten Phase der Partie.",
+    "descEn": "A tactic during the last phase of the game."
+   },
+   {
+    "key": "rookEndgame",
+    "code": "ad",
+    "de": "Turmendspiel",
+    "en": "Rook endgame",
+    "descDe": "Ein Endspiel nur mit Türmen und Bauern.",
+    "descEn": "An endgame with only rooks and pawns."
+   },
+   {
+    "key": "bishopEndgame",
+    "code": "ae",
+    "de": "Läuferendspiel",
+    "en": "Bishop endgame",
+    "descDe": "Ein Endspiel nur mit Läufern und Bauern.",
+    "descEn": "An endgame with only bishops and pawns."
+   },
+   {
+    "key": "pawnEndgame",
+    "code": "af",
+    "de": "Bauernendspiel",
+    "en": "Pawn endgame",
+    "descDe": "Ein Endspiel nur mit Bauern.",
+    "descEn": "An endgame with only pawns."
+   },
+   {
+    "key": "knightEndgame",
+    "code": "ag",
+    "de": "Springerendspiel",
+    "en": "Knight endgame",
+    "descDe": "Ein Endspiel nur mit Springern und Bauern.",
+    "descEn": "An endgame with only knights and pawns."
+   },
+   {
+    "key": "queenEndgame",
+    "code": "ah",
+    "de": "Damenendspiel",
+    "en": "Queen endgame",
+    "descDe": "Ein Endspiel nur mit Damen und Bauern.",
+    "descEn": "An endgame with only queens and pawns."
+   },
+   {
+    "key": "queenRookEndgame",
+    "code": "ai",
+    "de": "Damen- und Turmendspiel",
+    "en": "Queen and Rook",
+    "descDe": "Ein Endspiel nur mit Damen, Türmen und Bauern.",
+    "descEn": "An endgame with only queens, rooks and pawns."
+   }
+  ]
+ },
+ {
+  "key": "motifs",
+  "de": "Motive",
+  "en": "Motifs",
+  "themes": [
+   {
+    "key": "advancedPawn",
+    "code": "aj",
+    "de": "Vorgerückter Bauer",
+    "en": "Advanced pawn",
+    "descDe": "Einer deiner Bauern ist tief in die gegnerische Stellung vorgerückt und droht möglicherweise umzuwandeln.",
+    "descEn": "One of your pawns is deep into the opponent position, maybe threatening to promote."
+   },
+   {
+    "key": "attackingF2F7",
+    "code": "ak",
+    "de": "Angriff auf f2 oder f7",
+    "en": "Attacking f2 or f7",
+    "descDe": "Ein Angriff, der sich auf den Bauern auf f2 oder f7 konzentriert, wie z. B. bei der Fegatello-Variante.",
+    "descEn": "An attack focusing on the f2 or f7 pawn, such as in the fried liver opening."
+   },
+   {
+    "key": "capturingDefender",
+    "code": "al",
+    "de": "Schlage den Verteidiger",
+    "en": "Capture the defender",
+    "descDe": "Ein Verteidiger einer Figur (oder eines Feldes) wird geschlagen, wodurch das eigentliche Ziel die Deckung verliert.",
+    "descEn": "Removing a piece that is critical to defence of another piece, allowing the now undefended piece to be captured on a following move."
+   },
+   {
+    "key": "discoveredAttack",
+    "code": "am",
+    "de": "Abzugsangriff",
+    "en": "Discovered attack",
+    "descDe": "Ziehe eine Figur, die zuvor einen Angriff durch eine andere langschrittige Figur blockierte, wie einen Springer aus dem Weg eines Turms.",
+    "descEn": "Moving a piece (such as a knight), that previously blocked an attack by a long range piece (such as a rook), out of the way of that piece."
+   },
+   {
+    "key": "doubleCheck",
+    "code": "an",
+    "de": "Doppelschach",
+    "en": "Double check",
+    "descDe": "Schachgebot mit zwei Figuren gleichzeitig als Ergebnis eines Abzugsangriffs, bei dem sowohl die abziehende als auch die zuvor blockierte Figur den gegnerischen König angreifen.",
+    "descEn": "Checking with two pieces at once, as a result of a discovered attack where both the moving piece and the unveiled piece attack the opponent's king."
+   },
+   {
+    "key": "exposedKing",
+    "code": "ao",
+    "de": "Exponierter König",
+    "en": "Exposed king",
+    "descDe": "Eine Taktik, bei der der König nur von wenigen Figuren verteidigt wird, was oft zum Matt führt.",
+    "descEn": "A tactic involving a king with few defenders around it, often leading to checkmate."
+   },
+   {
+    "key": "fork",
+    "code": "ap",
+    "de": "Gabel",
+    "en": "Fork",
+    "descDe": "Ein Zug, bei dem eine Figur zwei oder mehr gegnerische Figuren gleichzeitig angreift.",
+    "descEn": "A move where a piece attacks two or more opposing pieces simultaneously."
+   },
+   {
+    "key": "hangingPiece",
+    "code": "aq",
+    "de": "Hängende Figur",
+    "en": "Hanging piece",
+    "descDe": "Eine Taktik, bei der eine gegnerische Figur nicht oder nur unzureichend gedeckt ist und deshalb mit Vorteil geschlagen werden kann.",
+    "descEn": "A tactic involving an opponent piece being undefended or insufficiently defended and free to capture."
+   },
+   {
+    "key": "kingsideAttack",
+    "code": "ar",
+    "de": "Angriff auf den Königsflügel",
+    "en": "Kingside attack",
+    "descDe": "Ein Angriff auf den gegnerischen König, nachdem dieser auf den Königsflügel rochiert hat.",
+    "descEn": "An attack of the opponent's king, after they castled on the king side."
+   },
+   {
+    "key": "pin",
+    "code": "as",
+    "de": "Fesselung",
+    "en": "Pin",
+    "descDe": "Eine Taktik mit Fesselung, bei der eine Figur sich nicht bewegen kann, ohne einen Angriff auf eine höherwertige Figur zuzulassen.",
+    "descEn": "A tactic involving pins, where a piece is unable to move without revealing an attack on a higher value piece."
+   },
+   {
+    "key": "queensideAttack",
+    "code": "at",
+    "de": "Angriff auf den Damenflügel",
+    "en": "Queenside attack",
+    "descDe": "Ein Angriff auf den gegnerischen König, nachdem dieser auf den Damenflügel rochiert hat.",
+    "descEn": "An attack of the opponent's king, after they castled on the queen side."
+   },
+   {
+    "key": "sacrifice",
+    "code": "au",
+    "de": "Opfer",
+    "en": "Sacrifice",
+    "descDe": "Eine Taktik mit kurzfristigem Materialverlust, um nach einer erzwungenen Zugfolge wieder einen Vorteil zu erlangen.",
+    "descEn": "A tactic involving giving up material in the short-term, to gain an advantage again after a forced sequence of moves."
+   },
+   {
+    "key": "skewer",
+    "code": "av",
+    "de": "Spieß (Hinterstellung)",
+    "en": "Skewer",
+    "descDe": "Ein Motiv mit einer angegriffenen, hochwertigen Figur, deren Wegziehen erlaubt, dass eine niederwertige Figur hinter ihr geschlagen oder angegriffen werden kann, das Gegenteil einer Fesselung.",
+    "descEn": "A motif involving a high value piece being attacked, moving out the way, and allowing a lower value piece behind it to be captured or attacked, the inverse of a pin."
+   },
+   {
+    "key": "trappedPiece",
+    "code": "aw",
+    "de": "Gefangene Figur",
+    "en": "Trapped piece",
+    "descDe": "Eine Figur kann dem Schlagen nicht entgehen, weil ihre Zugmöglichkeiten begrenzt wurden.",
+    "descEn": "A piece is unable to escape capture as it has limited moves."
+   }
+  ]
+ },
+ {
+  "key": "advanced",
+  "de": "Fortgeschritten",
+  "en": "Advanced",
+  "themes": [
+   {
+    "key": "attraction",
+    "code": "ax",
+    "de": "Hinlenkung oder \"Magnet\"",
+    "en": "Attraction",
+    "descDe": "Ein Abtausch oder Opfer, der eine gegnerische Figur auf ein Feld einlädt oder zwingt, was eine Folgetaktik erlaubt.",
+    "descEn": "An exchange or sacrifice encouraging or forcing an opponent piece to a square that allows a follow-up tactic."
+   },
+   {
+    "key": "clearance",
+    "code": "ay",
+    "de": "Räumung",
+    "en": "Clearance",
+    "descDe": "Ein Zug, oft mit Tempo, der ein Feld, eine Linie oder Diagonale für ein nachfolgendes taktisches Motiv öffnet.",
+    "descEn": "A move, often with tempo, that clears a square, file or diagonal for a follow-up tactical idea."
+   },
+   {
+    "key": "collinearMove",
+    "code": "az",
+    "de": "Kollinearer Zug",
+    "en": "Collinear move",
+    "descDe": "Zwei gegnerische Figuren stehen sich gegenüber und eine zieht vorbei auf der Angriffslinie vorbei, ohne die gegnerische Figur zu schlagen.",
+    "descEn": "Two opposing pieces face each other, and one slides along the line of attack without capturing the enemy piece."
+   },
+   {
+    "key": "discoveredCheck",
+    "code": "ba",
+    "de": "Abzugsschach",
+    "en": "Discovered check",
+    "descDe": "Bewege eine Figur, um mit einer anderen versteckten Figur ein Schach zu gebe, was oft zu entscheidendem Vorteil führt.",
+    "descEn": "Move a piece to reveal a check from a hidden attacking piece, which often leads to a decisive advantage."
+   },
+   {
+    "key": "defensiveMove",
+    "code": "bb",
+    "de": "Verteidigungszug",
+    "en": "Defensive move",
+    "descDe": "Ein präziser Zug oder eine Zugfolge, die benötigt wird, um kein Material oder einen anderen Vorteil zu verlieren.",
+    "descEn": "A precise move or sequence of moves that is needed to avoid losing material or another advantage."
+   },
+   {
+    "key": "deflection",
+    "code": "bc",
+    "de": "Ablenkung",
+    "en": "Deflection",
+    "descDe": "Ein Zug, der eine gegnerische Figur von einer anderen Aufgabe ablenkt, wie zum Beispiel dem Schutz eines wichtigen Felds. Manchmal auch \"Überlastung\" genannt.",
+    "descEn": "A move that distracts an opposing piece from another duty that it performs, such as guarding a key square. Sometimes also called \"overloading\"."
+   },
+   {
+    "key": "interference",
+    "code": "bd",
+    "de": "Unterbrechung",
+    "en": "Interference",
+    "descDe": "Eine Figur zwischen zwei gegnerischen Figuren ziehen, um eine oder beide gegnerische Figuren ungedeckt zu lassen, wie etwa einen Springer auf einem gedeckten Feld zwischen zwei Türmen.",
+    "descEn": "Moving a piece between two opponent pieces to leave one or both opponent pieces undefended, such as a knight on a defended square between two rooks."
+   },
+   {
+    "key": "intermezzo",
+    "code": "be",
+    "de": "Zwischenzug",
+    "en": "Intermezzo",
+    "descDe": "Anstatt den erwarteten Zug zu spielen, schiebe einen anderen Zug dazwischen, der eine sofortige Drohung aufstellt, welche der Gegner beantworten muss.",
+    "descEn": "Instead of playing the expected move, first interpose another move posing an immediate threat that the opponent must answer. Also known as \"Zwischenzug\" or \"In between\"."
+   },
+   {
+    "key": "quietMove",
+    "code": "bf",
+    "de": "Stiller Zug",
+    "en": "Quiet move",
+    "descDe": "Ein Zug, der weder Schach gibt noch schlägt noch unmittelbar zu schlagen droht, aber eine versteckte unvermeidliche Bedrohung durch einen späteren Zug vorbereitet.",
+    "descEn": "A move that does not check, capture, or create an immediate threat to capture. Instead, it prepares a hidden and unavoidable threat for a later move."
+   },
+   {
+    "key": "xRayAttack",
+    "code": "bg",
+    "de": "Röntgen-Angriff",
+    "en": "X-Ray attack",
+    "descDe": "Eine Figur attackiert oder verteidigt ein Feld durch eine gegnerische Figur hindurch.",
+    "descEn": "A piece attacks or defends a square, through an enemy piece."
+   },
+   {
+    "key": "zugzwang",
+    "code": "bh",
+    "de": "Zugzwang",
+    "en": "Zugzwang",
+    "descDe": "Der Gegner ist in der Anzahl seiner Züge limitiert und jeder seiner Züge verschlechtert seine Stellung.",
+    "descEn": "The opponent is limited in the moves they can make, and all moves worsen their position."
+   }
+  ]
+ },
+ {
+  "key": "mates",
+  "de": "Matts",
+  "en": "Mates",
+  "themes": [
+   {
+    "key": "mate",
+    "code": "bi",
+    "de": "Matt",
+    "en": "Checkmate",
+    "descDe": "Gewinne die Partie mit Stil.",
+    "descEn": "Win the game with style."
+   },
+   {
+    "key": "mateIn1",
+    "code": "bj",
+    "de": "Matt in 1",
+    "en": "Mate in 1",
+    "descDe": "Mattsetzen in einem Zug.",
+    "descEn": "Deliver checkmate in one move."
+   },
+   {
+    "key": "mateIn2",
+    "code": "bk",
+    "de": "Matt in 2",
+    "en": "Mate in 2",
+    "descDe": "Mattsetzen in zwei Zügen.",
+    "descEn": "Deliver checkmate in two moves."
+   },
+   {
+    "key": "mateIn3",
+    "code": "bl",
+    "de": "Matt in 3",
+    "en": "Mate in 3",
+    "descDe": "Mattsetzen in drei Zügen.",
+    "descEn": "Deliver checkmate in three moves."
+   },
+   {
+    "key": "mateIn4",
+    "code": "bm",
+    "de": "Matt in 4",
+    "en": "Mate in 4",
+    "descDe": "Mattsetzen in vier Zügen.",
+    "descEn": "Deliver checkmate in four moves."
+   },
+   {
+    "key": "mateIn5",
+    "code": "bn",
+    "de": "Matt in 5 oder mehr",
+    "en": "Mate in 5 or more",
+    "descDe": "Finde eine lange, mattsetzende Zugfolge.",
+    "descEn": "Figure out a long mating sequence."
+   }
+  ]
+ },
+ {
+  "key": "mateThemes",
+  "de": "Matt-Themen",
+  "en": "Mate themes",
+  "themes": [
+   {
+    "key": "anastasiaMate",
+    "code": "bo",
+    "de": "Anastasia-Matt",
+    "en": "Anastasia's mate",
+    "descDe": "Ein Springer und ein Turm bzw. eine Dame arbeiten zusammen, um den gegnerischen König zwischen dem Brettrand und einer seiner eigenen Figuren einzuschließen.",
+    "descEn": "A knight and rook or queen team up to trap the opposing king between the side of the board and a friendly piece."
+   },
+   {
+    "key": "arabianMate",
+    "code": "bp",
+    "de": "Arabisches Matt",
+    "en": "Arabian mate",
+    "descDe": "Ein Springer und ein Turm arbeiten zusammen, um den gegnerischen König in einer Ecke des Bretts matt zu setzen.",
+    "descEn": "A knight and a rook team up to trap the opposing king on a corner of the board."
+   },
+   {
+    "key": "backRankMate",
+    "code": "bq",
+    "de": "Grundreihenmatt",
+    "en": "Back rank mate",
+    "descDe": "Setze den König auf der Grundreihe matt, wenn er dort durch seine eigenen Figuren blockiert wird.",
+    "descEn": "Checkmate the king on the home rank, when it is trapped there by its own pieces."
+   },
+   {
+    "key": "balestraMate",
+    "code": "br",
+    "de": "Balestra-Matt",
+    "en": "Balestra mate",
+    "descDe": "Ein Läufer setzt Matt während die Dame die verbleibenden Fluchtfelder blockiert",
+    "descEn": "A bishop delivers the checkmate, while a queen blocks the remaining escape squares"
+   },
+   {
+    "key": "blindSwineMate",
+    "code": "bs",
+    "de": "Blinder-Säue-Matt",
+    "en": "Blind Swine mate",
+    "descDe": "Zwei Türme arbeiten zusammen, um den König auf einer Fläche von 2x2 Feldern Matt zu setzen.",
+    "descEn": "Two rooks team up to mate the king in an area of 2 by 2 squares."
+   },
+   {
+    "key": "bodenMate",
+    "code": "bt",
+    "de": "Boden-Matt",
+    "en": "Boden's mate",
+    "descDe": "Zwei angreifende Läufer auf sich kreuzenden Diagonalen setzen den König matt, der durch eigene Figuren behindert wird.",
+    "descEn": "Two attacking bishops on criss-crossing diagonals deliver mate to a king obstructed by friendly pieces."
+   },
+   {
+    "key": "cornerMate",
+    "code": "bu",
+    "de": "Eck-Matt",
+    "en": "Corner mate",
+    "descDe": "Sperre den König in einer Ecke des Bretts mittels Turm oder Dame ein, um dann mit einem Springer Matt zu setzen.",
+    "descEn": "Confine the king to the corner using a rook or queen, and use a knight to deliver the checkmate."
+   },
+   {
+    "key": "doubleBishopMate",
+    "code": "bv",
+    "de": "Läuferpaarmatt",
+    "en": "Double bishop mate",
+    "descDe": "Zwei angreifende Läufer auf nebeneinander liegenden Diagonalen setzen den König matt, der durch eigene Figuren behindert wird.",
+    "descEn": "Two attacking bishops on adjacent diagonals deliver mate to a king obstructed by friendly pieces."
+   },
+   {
+    "key": "dovetailMate",
+    "code": "bw",
+    "de": "Sternmatt",
+    "en": "Dovetail mate",
+    "descDe": "Eine Dame setzt den nebenstehenden König matt, dessen einzigen zwei Fluchtfelder durch eigene Figuren verstellt sind.",
+    "descEn": "A queen delivers mate to an adjacent king, whose only two escape squares are obstructed by friendly pieces."
+   },
+   {
+    "key": "epauletteMate",
+    "code": "bx",
+    "de": "Epaulette-Matt",
+    "en": "Epaulette mate",
+    "descDe": "Zwei benachbarte Fluchtfelder für einen im Schach stehenden König werden von anderen Figuren besetzt.",
+    "descEn": "Two adjacent escape squares for a checked king are occupied by other pieces."
+   },
+   {
+    "key": "hookMate",
+    "code": "by",
+    "de": "Hakenmatt",
+    "en": "Hook mate",
+    "descDe": "Schachmatt mit einem Turm, Springer und Bauern, bei dem ein gegnerischer Bauer den Fluchtweg des Königs blockiert.",
+    "descEn": "Checkmate using a rook, knight, and pawn, where an opposing pawn blocks the king's escape."
+   },
+   {
+    "key": "killBoxMate",
+    "code": "bz",
+    "de": "Killbox Matt",
+    "en": "Kill box mate",
+    "descDe": "Ein Turm befindet sich neben dem gegnerischen König und wird durch die Dame unterstützt, welche ebenfalls die Fluchtfelder des Königs blockiert. Der Turm und die Dame halten den gegnerischen König in einer 3x3 \"Killbox\".",
+    "descEn": "A rook is next to the enemy king and supported by a queen that also blocks the king's escape squares. The rook and the queen catch the enemy king in a 3 by 3 \"kill box\"."
+   },
+   {
+    "key": "pillsburysMate",
+    "code": "ca",
+    "de": "Pillsbury-Matt",
+    "en": "Pillsbury's mate",
+    "descDe": "Der Turm setzt den König Matt, während der Läufer hilft, ihn zu beschränken.",
+    "descEn": "A rook delivers checkmate to the king, while a bishop helps confine it."
+   },
+   {
+    "key": "morphysMate",
+    "code": "cb",
+    "de": "Morphys Matt",
+    "en": "Morphy's mate",
+    "descDe": "Der Läufer setzt den König Matt, während der Turm hilft, ihn zu beschränken.",
+    "descEn": "A bishop delivers checkmate to the king, while a rook helps confine it."
+   },
+   {
+    "key": "operaMate",
+    "code": "cc",
+    "de": "Opern Matt",
+    "en": "Opera mate",
+    "descDe": "Stelle den König mithilfe deines Turms ins Schach und benutze einen Läufer, um den Turm zu verteidigen.",
+    "descEn": "Check the king with a rook and use a bishop to defend the rook."
+   },
+   {
+    "key": "swallowstailMate",
+    "code": "cd",
+    "de": "Schwalbenschwanz-Matt",
+    "en": "Swallow's tail mate",
+    "descDe": "Ein Mattmuster, das dem Erscheinungsbild eines Schwalbenschwanzes ähnelt, ähnlich einer V-Form.",
+    "descEn": "A checkmate pattern that visually resembles the appearance of a swallow’s tail, similar to a V shape."
+   },
+   {
+    "key": "triangleMate",
+    "code": "ce",
+    "de": "Dreiecks-Matt",
+    "en": "Triangle mate",
+    "descDe": "Die Dame und der Turm bilden auf derselben Reihe oder Linie und im Abstand von einem Feld mit dem gegnerischen König ein Dreieck.",
+    "descEn": "The queen and rook, one square away from the enemy king, are on the same rank or file, separated by one square, forming a triangle."
+   },
+   {
+    "key": "vukovicMate",
+    "code": "cf",
+    "de": "Vukovic-Matt",
+    "en": "Vuković mate",
+    "descDe": "Ein Turm und ein Springer arbeiten zusammen, den König matt zu setzen. Der Turm setzt matt zusammen mit einer dritten Figur, und der Springer nimmt dem König die Fluchtfelder.",
+    "descEn": "A rook and knight team up to mate the king. The rook delivers mate while supported by a third piece, and the knight is used to block the king's escape squares."
+   },
+   {
+    "key": "smotheredMate",
+    "code": "cg",
+    "de": "Ersticktes Matt",
+    "en": "Smothered mate",
+    "descDe": "Ein Matt durch einen Springer, in dem der mattgesetzte König sich nicht bewegen kann, weil er von seinen eigenen Figuren umgeben (also erstickt) wird.",
+    "descEn": "A checkmate delivered by a knight in which the mated king is unable to move because it is surrounded (or smothered) by its own pieces."
+   }
+  ]
+ },
+ {
+  "key": "specialMoves",
+  "de": "Besondere Züge",
+  "en": "Special moves",
+  "themes": [
+   {
+    "key": "castling",
+    "code": "ch",
+    "de": "Rochade",
+    "en": "Castling",
+    "descDe": "Bringe deinen König in Sicherheit und den Turm in Angriffsposition.",
+    "descEn": "Bring the king to safety, and deploy the rook for attack."
+   },
+   {
+    "key": "enPassant",
+    "code": "ci",
+    "de": "En passant",
+    "en": "En passant",
+    "descDe": "Eine Taktik, die die Schachregel \"en passant\" einbezieht, bei der ein Bauer einen gegnerischen Bauer schlagen kann, der an ihm mit seinem Doppelschritt aus der Ausgangsstellung vorbeigegangen ist.",
+    "descEn": "A tactic involving the en passant rule, where a pawn can capture an opposing pawn that has just moved next to it with its initial two-square move."
+   },
+   {
+    "key": "promotion",
+    "code": "cj",
+    "de": "Bauernumwandlung",
+    "en": "Promotion",
+    "descDe": "Wandle einen deiner Bauern zu einer Dame, zu einem Turm oder zu einer Leichtfigur um.",
+    "descEn": "Promote one of your pawns to a queen, rook or minor piece."
+   },
+   {
+    "key": "underPromotion",
+    "code": "ck",
+    "de": "Unterverwandlung",
+    "en": "Underpromotion",
+    "descDe": "Umwandlung in einen Springer, Läufer oder Turm.",
+    "descEn": "Promotion to a knight, bishop, or rook."
+   }
+  ]
+ },
+ {
+  "key": "goals",
+  "de": "Ziele",
+  "en": "Goals",
+  "themes": [
+   {
+    "key": "equality",
+    "code": "cl",
+    "de": "Ausgleich",
+    "en": "Equality",
+    "descDe": "Komme aus einer verlorenen Stellung zurück und sichere dir ein Remis oder eine ausgeglichene Stellung. (Bewertung ≤ 200 Hundertstel-Bauern)",
+    "descEn": "Come back from a losing position, and secure a draw or a balanced position. (eval ≤ 200cp)"
+   },
+   {
+    "key": "advantage",
+    "code": "cm",
+    "de": "Vorteil",
+    "en": "Advantage",
+    "descDe": "Nutze deine Chance, um einen entscheidenden Vorteil zu erlangen. (200 Hundertstel-Bauern ≤ Bewertung ≤ 600 Hundertstel-Bauern)",
+    "descEn": "Seize your chance to get a decisive advantage. (200cp ≤ eval ≤ 600cp)"
+   },
+   {
+    "key": "crushing",
+    "code": "cn",
+    "de": "Vernichtend",
+    "en": "Crushing",
+    "descDe": "Finde den gegnerischen Patzer, um einen vernichtenden Vorteil zu erhalten. (Bewertung ≥ 600 Hundertstel-Bauern)",
+    "descEn": "Spot the opponent blunder to obtain a crushing advantage. (eval ≥ 600cp)"
+   }
+  ]
+ },
+ {
+  "key": "lengths",
+  "de": "Längen",
+  "en": "Lengths",
+  "themes": [
+   {
+    "key": "oneMove",
+    "code": "co",
+    "de": "Einzügige Aufgabe",
+    "en": "One-move puzzle",
+    "descDe": "Eine Aufgabe, die nur einen Zug erfordert.",
+    "descEn": "A puzzle that is only one move long."
+   },
+   {
+    "key": "short",
+    "code": "cp",
+    "de": "Kurze Aufgabe",
+    "en": "Short puzzle",
+    "descDe": "Zwei Züge zum Sieg.",
+    "descEn": "Two moves to win."
+   },
+   {
+    "key": "long",
+    "code": "cq",
+    "de": "Mehrzügige Aufgabe",
+    "en": "Long puzzle",
+    "descDe": "Drei Züge zum Sieg.",
+    "descEn": "Three moves to win."
+   },
+   {
+    "key": "veryLong",
+    "code": "cr",
+    "de": "Sehr lange Aufgabe",
+    "en": "Very long puzzle",
+    "descDe": "Vier oder mehr Züge zum Gewinn.",
+    "descEn": "Four moves or more to win."
+   }
+  ]
+ },
+ {
+  "key": "origin",
+  "de": "Herkunft",
+  "en": "Origin",
+  "themes": [
+   {
+    "key": "master",
+    "code": "cs",
+    "de": "Meisterpartien",
+    "en": "Master games",
+    "descDe": "Aufgaben aus Partien von Spielern mit Titel.",
+    "descEn": "Puzzles from games played by titled players."
+   },
+   {
+    "key": "masterVsMaster",
+    "code": "ct",
+    "de": "Partien von Meistern gegen Meister",
+    "en": "Master vs Master games",
+    "descDe": "Aufgaben aus Partien zwischen zwei Spielern mit Titel.",
+    "descEn": "Puzzles from games between two titled players."
+   },
+   {
+    "key": "superGM",
+    "code": "cu",
+    "de": "Super-Großmeister-Partien",
+    "en": "Super GM games",
+    "descDe": "Aufgaben aus Partien, die von den besten Spielern der Welt bestritten wurden.",
+    "descEn": "Puzzles from games played by the best players in the world."
+   }
+  ]
+ }
+]

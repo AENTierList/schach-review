@@ -1,0 +1,39 @@
+xg6WR|rnbqk2r/p3ppbp/3p1np1/2pP4/2B1P2P/2N2P2/PP4P1/R1BQK1NR b KQkq -|c8a6 c4a6 b8a6 d1a4 f6d7 a4a6|1824|cnapcqab|Benko_Gambit_Other_variations|game/5se9tEh1/black#16|7659
+2FmI3|1n3rk1/5pbp/3p1np1/q1pP4/rpP5/5N2/PBQN1PPP/R3R1K1 b - -|a4a2 a1a2 a5a2 e1a1 a2a1 b2a1|1872|cmaycqabaw|Benko_Gambit_Other_variations|game/kbd3OO46/black#34|2257
+RNSIG|rnbqk2r/p3ppbp/3p1np1/2pP4/2B5/2N1PN2/PP3PPP/R1BQ1RK1 b kq -|c8a6 c4a6 b8a6 d1a4 f6d7 a4a6|1840|cmapcqaa|Benko_Gambit_Other_variations|game/APlqNjA7/black#16|2692
+rmcPb|r1b2rk1/p3ppbp/3p2p1/q1pPn3/4P3/2N5/PPQBBPPP/R3R1K1 b - -|c8a6 c3a4 a5d8 e2a6|1836|cnabcp|Benko_Gambit_Other_variations|game/2cZyaEkh/black#28|8592
+hZJaC|rn2kb1r/pb1p1ppp/3P1n2/2p5/1q6/2N5/1P2PPPP/R1BQKBNR b KQkq -|f6e4 a1a4 e4c3 a4b4 c3d1 b4b7|1816|cncqaa|Benko_Gambit_Other_variations|game/dhCmC6Sr/black#20|1762
+aD6hx|r4rk1/4ppbp/1p1p2p1/2pPn3/2P1n3/4P2P/PB2BPP1/RN3RK1 w - -|f2f4 e5f3 g2f3 g7b2 f3e4 b2a1|1891|cmamcqabaw|Benko_Gambit_Other_variations|game/0nv6zvS5#31|8087
+IxJvE|r3qrk1/p2nb1pp/2N1p3/1Npn4/6Q1/8/PP3PPP/R1B2RK1 b - -|e7f6 b5d6 d7e5 c6e5|1857|cnaacp|Benko_Gambit_Other_variations|game/QCLmyRlX/black#30|5299
+DhPJc|r4rk1/1Nn3bp/4pnp1/2pqB3/1p6/5N2/PP2QPPP/R4RK1 w - -|b7c5 d5c5 f1c1 c5b5 e2b5 c7b5|1889|cmaqcqab|Benko_Gambit_Zaitsev_Variation|game/pSIFhoG6#37|1668
+fBPlV|2b1k2r/p3ppbp/3p2p1/q1pP4/2P1n3/2NQ4/PR2NPPP/4K2R w Kk -|e1g1 e4c3 e2c3 a5c3|1896|cmabcp|Benko_Gambit_Other_variations|game/VooSeCpy#29|2055
+3YqBi|r3rbk1/3p1pBp/p1n5/2pR4/2q1P1Q1/6N1/PP3PPP/2K4R w - -|c1b1 f8g7 g3h5 c4e4 g4e4 e8e4|1808|cmapcqcsab|Benko_Gambit_Zaitsev_System|game/SfAlAoJd#35|2508
+oCvqT|3k1b1r/1b1p1ppp/2n2p2/1Bp5/7N/2B5/r4PPP/3RR1K1 b - -|a2c2 c3a5 c6a5 d1d7 d8c8 e1e8|1878|cqbiblabau|Benko_Gambit_Zaitsev_System|game/npeOBznN/black#34|15522
+fMnSi|r4k2/3rppbp/nqN3p1/2pN4/8/8/PP2QPPP/R1B1R1K1 b - -|d7d5 e2e7 f8g8 e7e8 a8e8 e1e8 g7f8 c1h6|1842|cnabasaucr|Benko_Gambit_Other_variations|game/PcsVsUlN/black#34|9122
+YRsEX|rn1qkb1r/3ppp1p/b4np1/1NpP4/8/4P3/PP3PPP/R1BQKBNR w KQkq -|d5d6 a6b5 f1b5 d8a5 c1d2 a5b5|1805|cmapcqaa|Benko_Gambit_Zaitsev_System|game/LO8sGrgP#15|20903
+eY3lo|rn3rk1/p3q1pp/4b3/1Bpp4/4n3/1P2PN2/P4PPP/RN1Q1RK1 w - -|b1d2 e4c3 d1c2 c3b5|1843|cmapaacp|Benko_Gambit_Other_variations|game/XweUklx8#25|651
+kzMTG|r1b1k2r/p2p1p2/n2b4/2pP2Np/1pP1B3/1P2PQP1/P4PP1/qN2K2R b Kkq -|f7f6 e4g6 e8d8 g5f7|1841|cmabcp|Benko_Gambit_Other_variations|game/rQ4ktl2R/black#32|623
+KBdPh|rnbqk2r/3pp1bp/4Pnp1/1Bp5/8/2N5/PP3PPP/R1BQK1NR w KQkq -|c3d5 f6d5 d1d5 d8a5 c1d2 a5b5|1865|cmapcqaa|Benko_Gambit_Zaitsev_System|game/Qx7aDa4q#21|259
+9jhsy|5rk1/1r2ppbp/n2p2p1/q2P4/1Pn1P3/2N2P2/2Q1NBPP/1R3RK1 b - -|b7b4 b1a1 a5c7 a1a6|1850|cmabcpav|Benko_Gambit_Zaitsev_System|game/5MninbUi/black#38|714
+jCrYq|rn1qkb1r/1b1p1p1p/5p2/1ppN4/4P3/8/PP3PPP/R2QKBNR w KQkq -|f1b5 b7d5 e4d5 d8a5 d1d2 a5b5|1845|cmapcqcsaa|Benko_Gambit_Other_variations|game/GJFlCjka#19|284
+L0JGB|rn2r1k1/p2p1ppp/b7/q2N4/2p5/5N2/PP1bBPPP/R2QK2R w KQ -|d1d2 e8e2 e1e2 c4c3 e2d1 c3d2|1815|ajcnamcqabasau|Benko_Gambit_Other_variations|game/AV4g0Y6f#29|893
+XjNub|5rk1/pQ1npp1p/3p2p1/q1pP4/2P1N3/5N2/P4PPP/b3R1K1 b - -|d7e5 e1a1 e5f3 g2f3|1892|cnaqcsabcp|Benko_Gambit_Other_variations|game/MENwwwqu/black#34|646
+Owvic|r3kb1r/4pppp/pqnp4/2pb4/8/5NP1/PPQBPPBP/R3K2R b KQkq -|c6d4 f3d4 d5g2 c2a4|1892|cmcsabcp|Benko_Gambit_Zaitsev_System|game/sl23thvU/black#24|978
+TwQu2|r3k2r/3pbp1p/2n2Np1/2p1P3/1p6/5N2/qP1Q1PPP/4RK1R b kq -|e8f8 d2h6|1807|csbibjabco|Benko_Gambit_Zaitsev_System|game/25G9gdEO/black#32|1584
+jkpZT|rn1r2k1/1b3ppp/pP3q2/3p4/2p1nN2/5P2/PPB3PP/R1BQR1K1 b - -|e4c5 f4d5 b7d5 d1d5|1888|cmcsaacp|Benko_Gambit_Other_variations|game/mdOpuAAP/black#32|883
+cz1Vy|r3k2r/3bbppp/1qn2n2/2pp2B1/8/1PNB4/P3QPPP/R3K1NR b KQkq -|c6d4 e2e7 e8e7 c3d5 e7d6 d5b6|1881|cmaxcqabasau|Benko_Gambit_Zaitsev_System|game/rfYe9SGh/black#32|424
+co7YQ|5rk1/p2q1pbp/3p2p1/2pP1p2/2P3b1/B1nBP3/P1QN1PPP/1R4K1 w - -|b1b3 g4d1 c2c1 d1b3|1833|cmabcpav|Benko_Gambit_Other_variations|game/1A0YbOJC#37|1877
+whUrM|r1bq1rk1/p4pbp/n2p2pB/2pP4/4N3/P2B1N2/3Q1PPP/5RK1 b - -|c8b7 h6g7 g8g7 d2b2 f7f6 b2b7|1877|cmaxapcqab|Benko_Gambit_Other_variations|game/1EUBAB47/black#30|246
+ShFOd|2b2rk1/p2npp1p/3p1np1/q1pP2B1/2B1P3/5N1P/P1Q2PP1/4R1K1 b - -|c8a6 g5d2 a5b6 e1b1 a6c4 b1b6|1870|cmcqcsab|Benko_Gambit_Other_variations|game/NPaAG0xf/black#34|610
+wCkCV|r4rk1/p3ppbp/q2p2p1/2pPn3/4PP2/P1N4P/1PQ1N1P1/RR4K1 b - -|e5c4 c2d3 f8b8 b2b3|1863|cmabcp|Benko_Gambit_Other_variations|game/nkNV4rJE/black#32|429
+5NmBZ|r3r1k1/p4pbp/6p1/qpQP4/2P5/1PNb4/PB2NPPP/2R1K2R w K -|b3b4 g7c3 c1c3 e8e2|1871|cnabascp|Benko_Gambit_Other_variations|game/K6lKHuGj#31|247
+k8zHH|r2q1rk1/p4pbp/4bnp1/2Np4/2P5/RQ1nP3/1P2NPPP/2B2RK1 w - -|c5e6 d3c1 e2c1 f7e6|1884|cmbeabcp|Benko_Gambit_Other_variations|game/YSihklpW#31|1104
+2TSY2|rnbqk2r/p2ppp1p/6p1/1ppP4/2P1B3/1P2PN2/P4PPP/bNBQK2R b Kkq -|e8g8 d5d6 b8c6 c4b5|1877|cmaacp|Benko_Gambit_Other_variations|game/GwSNyIGx/black#16|777
+Zw29S|rnb2rk1/5pbp/2Nq1np1/1ppPp3/5B2/2N3P1/PP3P1P/R2QKB1R w KQ e6|f4e5 f8e8 f1e2 e8e5|1811|cmcsabascp|Benko_Gambit_Zaitsev_System|game/nsF3lfXZ#25|699
+sEy4U|r2q1rk1/3nppbp/3p1np1/2pPP3/1pP5/Pp1Q1N1P/1B2BPP1/R4RK1 b - -|b4a3 e5f6 a3b2 a1a8 d8a8 f6g7|1897|ajcmcqab|Benko_Gambit_Other_variations|game/7qFgjtcp/black#30|1281
+otvTx|rn1q1rk1/pb2b1p1/4p2p/1Np5/2Pp4/5NP1/P2QPPBP/1R3RK1 b - -|a7a6 b5d4 c5d4 b1b7|1851|cmamabcp|Benko_Gambit_Other_variations|game/XzRmZWK8/black#32|330
+fa9O9|r1bq1bkr/6pp/2n1pn2/1Npp2N1/P4B2/8/1P2PPPP/R2QKB1R w KQ -|b5c7 e6e5 c7a8 e5f4|1897|cmcsabaucp|Benko_Gambit_Zaitsev_System|game/tm7z7JNQ#23|169
+Hdmcq|r2qkn1r/pb2b1pp/4pn2/1Ppp2N1/8/2N1P3/PP2BPPP/R1BQK2R w KQkq -|e2h5 f6h5 d1h5 g7g6|1812|cmcsctaacp|Benko_Gambit_Other_variations|game/fItGSbyM#21|490
+i1yhD|1r3rk1/p2Q1ppp/b1n5/2pB4/3q4/8/PP3PPP/4R1KR b - -|b8b2 d7f7 f8f7 e1e8|1841|arbibkabasaucp|Benko_Gambit_Other_variations|game/LpegYx1V/black#36|66
+jpzBt|r1b2rk1/1q2bppp/4p3/2pp4/1n6/4PN2/P4PPP/BBRQ1RK1 b - -|b4a2 d1c2 g7g6 b1a2|1844|cmbeaacp|Benko_Gambit_Other_variations|game/hcBW4zBY/black#36|97
+s2tTZ|rnb1kb1r/p2p1p1p/3Ppp2/2p5/2p1P3/2N5/Pq2NPPP/R2QKB1R b KQkq -|f8d6 a1b1 b2a3 d1d6|1810|cmbeaacp|Benko_Gambit_Other_variations|game/obb40tO1/black#18|197

@@ -1,0 +1,30 @@
+beqPY|1r1rn1k1/pb1pqppp/1p2p3/4P3/2PQN3/6P1/PP3PBP/3R1RK1 b - -|b8c8 e4d6 b7g2 d6c8 d8c8 g1g2|2053|cnapbecqab|Bogo-Indian_Defense_Nimzowitsch_Variation|game/JRNfAv4W/black#32|6932
+Oz1wN|r1bq1rk1/pp3pp1/3p1n1p/2n1p3/2P5/3BPN2/PPQN1PPP/3R1RK1 w - -|d2b3 c5d3 c2d3 e5e4 d3d6 d8d6|2016|cmapcqab|Bogo-Indian_Defense_Exchange_Variation|game/uQlp9bUk#23|8654
+Sk3AM|2r2rk1/pbq2ppp/1p2pn2/8/2PR4/3Q1NP1/PP3PBP/3R2K1 w - -|b2b3 e6e5 f3e5 b7g2 g1g2 c7e5|2093|cmcqab|Bogo-Indian_Defense_Exchange_Variation|game/SB2tW1LA#35|11968
+6iwfi|rn3rk1/p5p1/b1pPp2p/2PnNpq1/1P6/P7/2BN1PPP/R2QK2R w KQ -|d1f3 g5f6 e1c1 f6e5|2084|cmabcp|Bogo-Indian_Defense_Exchange_Variation|game/FOsy62Ua#33|3273
+4m9uT|2r1q1k1/p2r1Npp/1p1P1n2/2P1p3/1nB5/4P3/5PPP/R2QK2R b KQ -|d7f7 a1a7 b4d5 c4d5 f6d5 d1d5|2077|cmcqcsabas|Bogo-Indian_Defense_Vitolins_Variation|game/hDUjMj0n/black#38|6819
+C344G|1nb2rk1/5pp1/r1p1pq1p/pp2N3/P1pPP3/2P3P1/2Q2PBP/R4RK1 b - -|b8d7 e5c6 a6c6 e4e5 f6e7 g2c6|2042|cnamcqcsabau|Bogo-Indian_Defense_Wade-Smyslov_Variation|game/Siy9m9mO/black#30|3240
+YC19i|rn1q1rk1/pbp3pp/1p2p3/5p2/2PPp3/6P1/PPQNPPBP/R2R2K1 b - -|d8d4 d2e4 b7e4 d1d4 e4c2 g2a8|2026|cmamcqab|Bogo-Indian_Defense_Exchange_Variation|game/LYQnXfR3/black#24|5493
+oLs9Z|r1b2rk1/pp3ppp/1qp1pn2/6Q1/N1P5/P7/1P2PPPP/R3KB1R b KQ -|b6f2 e1f2 f6e4 f2e3 e4g5 h2h4|2083|cmaqcqcsab|Bogo-Indian_Defense_Vitolins_Variation|game/qVMAr1et/black#22|11730
+B7Q5f|r2qr1k1/p5pp/2p2p2/3p4/1PbQn3/P5P1/1B2PPBP/2R1R1K1 b - -|d8b6 c1c4 b6d4 c4d4|2043|cncsabcp|Bogo-Indian_Defense_Grunfeld_Variation|game/6WrktnvA/black#34|1768
+wioXk|r4rk1/ppp1qppp/2np4/4p3/2PP2b1/2B1PN2/PPB2P2/R2Q1RK1 w - -|d4d5 e5e4 c2e4 e7e4 f3g5 e4f5|2070|cncqab|Bogo-Indian_Defense_Nimzowitsch_Variation|game/liKPnRU5#27|2107
+7P8ty|r2q2k1/1p3ppp/5n2/p1pr1N2/8/P3P3/1P2QPPP/R2R2K1 b - -|d8d7 d1d5 f6d5 e2g4 d7f5 g4f5|2085|cncqcsab|Bogo-Indian_Defense_Wade-Smyslov_Variation|game/2FD2F41X/black#38|5961
+GQ4RZ|2bq1rk1/2p3pp/5b2/2Ppn3/8/8/3N1PPP/BB1Q1RK1 b - -|g8h8 a1e5 f6e5 d1h5|2098|cncsabcp|Bogo-Indian_Defense_Grunfeld_Variation|game/CdqoLaXL/black#38|4317
+rMd8Z|4r1k1/QR3ppp/3p4/3P1b2/8/6P1/PP2qPBP/2r2RK1 w - -|b7f7 c1f1 g2f1 e2f1 g1f1 f5h3 f1g1 e8e1|2061|axcsbibmabcaaucr|Bogo-Indian_Defense_Exchange_Variation|game/Rk3jWdTr#35|10867
+YLtTk|2rr2k1/pb2qppp/5n2/Q1p1n3/N2p4/4P3/PP2BPPP/2RRN1K1 w - -|e3d4 e5c6 a5c5 e7e2|2008|cmamabcp|Bogo-Indian_Defense_Exchange_Variation|game/sLXjCcCW#35|7387
+4jmm6|r1b1k2r/pppp2pp/2n1p3/8/3Pp3/PN2P3/2Q2PPP/qN2K2R b Kkq -|c6d4 e3d4 a1b1 c2b1|2008|cmabcpaw|Bogo-Indian_Defense_Nimzowitsch_Variation|game/e02K89JQ/black#30|286
+Ljavt|r2q2k1/pbpn2pp/1p1p2r1/5p2/1PPNn3/P2BP3/1BQ2PPP/R4RK1 w - -|d4f5 g6g2 g1g2 d8g5 f5g3 e4g3 f2f3 g3f1|2081|cmaxambaapabaucr|Bogo-Indian_Defense_Grunfeld_Variation|game/m3QTHPIK#31|787
+oPIj2|r1br2k1/ppqn1p1p/3Np1p1/4P2n/1pP5/3B1NP1/PP3P1P/R2Q1RK1 w - -|d6f7 g8f7 f3g5 f7e7|2097|cmbbaqabcp|Bogo-Indian_Defense_Vitolins_Variation|game/NMOebPhn#29|914
+SAYXg|rnb2rk1/1p1pbppp/p1p1p3/qP6/2PP1Q2/P1NBPN2/5PPP/2R1K2R b K -|e7a3 d3h7 g8h7 f4h4 h7g8 f3g5|2067|axcnarcqabau|Bogo-Indian_Defense_Haiti_Variation|game/YzwvDNW0/black#26|681
+uVKu1|r4rk1/2Qp1pp1/pp5p/3b4/6q1/Pn2PN2/1P1N1PPP/R4RK1 w - -|c7g3 g4g3 h2g3 b3a1|2028|cnabcp|Bogo-Indian_Defense_Nimzowitsch_Variation|game/ijGVWBmr#37|251
+y82VM|q2r2k1/p4ppp/2b1p3/8/1ppbP3/2N3P1/PPQ2P1P/R2R2K1 w - -|c3e2 c6e4 c2c4 e4h1 e2f4 e6e5|2064|cmcqabbf|Bogo-Indian_Defense_Retreat_Variation|game/8QNzrGZy#35|221
+Vp2VN|r1b2r1k/pp4pp/1qnp4/3BnN2/2P3P1/P1B4P/1P3P2/R2Q1K1R w - -|c3d4 c6d4 d1d4 c8f5 d4b6 f5d3 f1g2 a7b6|2005|cmabaucr|Bogo-Indian_Defense_Grunfeld_Variation|game/uAs8yLwm#35|223
+N3oK6|2rqr1k1/pb1n1ppp/1p1p1n2/4p3/1PP5/3Q1NP1/P2N1PBP/3RR1K1 w - -|d3d6 e8e6 d6d3 e5e4|2048|cmabcp|Bogo-Indian_Defense_Exchange_Variation|game/X6BQttM5#33|626
+Owp8J|r3r1k1/1pp1qppb/3p1n2/p2P2P1/n1PQpN2/2B2P2/PP2P1B1/R4RK1 b - -|f6h5 f4h5 e7g5 d4g7|2092|cnaqarcsabcp|Bogo-Indian_Defense_Nimzowitsch_Variation|game/nqhZSdiB/black#38|366
+xXqMx|r1b2rk1/pp2bppp/2n5/3BP3/8/5N2/PPQB2qP/1K1R1R2 b - -|c8e6 f3g5 g2g5 d2g5|2058|cmcsabcp|Bogo-Indian_Defense_Retreat_Variation|game/xvhWqpn4/black#32|298
+1D9z5|r3r1k1/ppp2ppp/3q4/3P4/2n2P2/2N1P1P1/PP1Q3P/2R2RK1 w - -|c3b5 c4d2 b5d6 c7d6|2039|cmabcp|Bogo-Indian_Defense_Exchange_Variation|game/lIxLP1jc#33|625
+vSTC8|r1b2rk1/p1q2ppB/2p5/2bpP3/6n1/P4N2/1P3PPP/R1BQR1K1 b - -|g8h7 d1c2 h7g8 c2c5|2095|cmapcsabcp|Bogo-Indian_Defense_Grunfeld_Variation|game/pzj30oJE/black#30|404
+wiRoU|r1r3k1/1p1bqppp/n2p1n2/p2Pp3/1P2P3/PQ1B4/3N1PPP/2R1NRK1 w - -|d2c4 b7b5 c4b6 c8c1|2021|cmcsabcp|Bogo-Indian_Defense_Nimzowitsch_Variation|game/hnUfMiaw#33|1032
+ea7hJ|2r2rk1/pb1nqppp/1p2pn2/3pN1N1/2PP4/1P1B4/P4PPP/1QR1R1K1 b - -|h7h6 d3h7 g8h8 g5f7|2029|cmbcarcsabcp|Bogo-Indian_Defense_Grunfeld_Variation|game/FHxARHay/black#36|53
+v8d5h|rn1qr1k1/pb3ppp/1p6/4N1N1/1bpPpP2/4P3/PP4PP/R1BQ1RK1 b - -|f7f6 d1h5 f6g5 h5f7 g8h8 f7b7|2078|cnapcqcsabau|Bogo-Indian_Defense_Grunfeld_Variation|game/jJxXflQ2/black#28|163
+YR9Xk|r2qr1k1/1bp1bp1p/1p2pnp1/p3N1B1/2PP3Q/P2B4/1P3PPP/3R1RK1 b - -|f6d7 e5f7 e7g5 f7g5|2049|cmcsabcp|Bogo-Indian_Defense_Wade-Smyslov_Variation|game/OyP6vvzX/black#32|143

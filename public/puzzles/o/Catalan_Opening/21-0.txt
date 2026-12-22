@@ -1,0 +1,71 @@
+NhfyY|rn3rk1/2q1bppp/p1p1p3/1pNn4/3B4/5BP1/PP2PP1P/R1QR2K1 b - -|b8d7 c5d7 c7d7 e2e4|2113|cmcsabcp|Catalan_Opening_Closed|game/4ovjQS1k/black#36|2240
+UeTLb|r2r2k1/pp1qbppp/4bn2/3p4/3Q1P2/1PN3PP/PB2P1BK/R4R2 b - -|b7b6 f4f5 e6f5 c3d5 d7d5 g2d5|2144|cnbccqab|Catalan_Opening_Closed|game/d5t4K32q/black#30|3564
+bA3hk|r1bq1r2/1p3Pkp/p2p1bp1/2p1n1N1/P1n1Q2P/2N3P1/1P2PPB1/R1B2RK1 w - -|e4b7 c8b7 g5e6 g7h8 e6d8 b7g2|2153|cmcqab|Catalan_Opening_Other_variations|game/VOCivry0#31|2090
+FPg3Z|2r1nk2/p3qppp/bp3b2/4n3/2P1p2P/1P4P1/PBQ2PB1/R2R2K1 w - -|g2e4 e5c4 b3c4 c8c4|2192|cmabcp|Catalan_Opening_Closed_Variation|game/2weWCIg8#37|1110
+rq3hE|1rbq3r/1pp1npk1/p2b3p/7Q/3PB2N/P1R3P1/1P3P1P/4R1K1 b - -|f7f5 e4f5 c8f5 e1e7 d6e7 h4f5|2151|cmamcqab|Catalan_Opening_Other_variations|game/QBbUPJwL/black#36|2482
+IOUS6|r1b1qrk1/pp4pp/2pb1n2/8/3PN3/2P3P1/P1Q2BBP/R4RK1 b - -|c8f5 c2b3 f5e6 e4d6 e6b3 d6e8|2134|cncqab|Catalan_Opening_Closed|game/9CRwNFLn/black#38|6321
+C28Ur|2r2rk1/1pqbbppp/p1n1pn2/8/P1NP4/2N1B1PP/1P3PB1/R2Q1RK1 b - -|c6d4 e3d4 c7c4 d4f6 e7f6 d1d7|2112|cmalamaqcqcsab|Catalan_Opening_Open_Defense|game/jRqUCgVb/black#28|2885
+abKNV|r4rk1/ppp2ppp/q1b1p3/3nP1BQ/1npPB3/2N3P1/PP3P1P/R4RK1 b - -|g7g6 h5h6 f7f5 e5f6 d5f6 e4g6|2159|cncicqcsctab|Catalan_Opening_Closed|game/sfXnv8t1/black#32|2961
+9sXzr|2rq1rk1/1p1bbppp/p1n1pn2/4N3/2Np1B2/6P1/PP2PPBP/2RQ1RK1 b - -|b7b5 e5d7 f6d7 c4d6 e7d6 f4d6 d7e5 d6f8|2108|cmcsaacr|Catalan_Opening_Open_Defense|game/h8mnduhs/black#26|2109
+GbvlM|r1br2k1/pp2bppp/2n1pn2/2q5/2N5/1PN3P1/P1Q1PPBP/R1B2RK1 b - -|b7b5 c1e3 c5h5 g2c6|2153|cncsaacp|Catalan_Opening_Closed|game/xUq6VTul/black#24|3785
+ack8u|r2r2k1/p1q2ppp/b3pn2/2b5/1nPP4/1N4P1/PP3PBP/RQBR2K1 b - -|a6c4 g2a8 c4b3 a2b3|2108|cmcsabcp|Catalan_Opening_Closed|game/BdMRRZ7B/black#34|1206
+3NWra|3r1rk1/pbq2ppp/1p2pn2/2p1N3/2PP3Q/1P4P1/P4PBP/3RR1K1 w - -|d4c5 d8d1 e1d1 b7g2|2136|cmcsabcp|Catalan_Opening_Closed|game/WEpkzUzV#37|10746
+5Isdm|rn1qr1k1/1b3ppp/p4n2/1p1PN3/1b6/1p3QP1/1B3PBP/RN1R2K1 b - -|b8d7 e5c6 b7c6 d5c6|2104|cmapcsabcp|Catalan_Opening_Open_Defense|game/1N9tY7M0/black#34|3332
+rgN0z|r3qrk1/ppQ2ppp/1n2pn2/8/3Pb3/5NP1/PP1BPPBP/2R2RK1 w - -|f3e5 a8c8 c7d6 e4g2 g1g2 f6e4 d6b4 b6d5|2166|cmapcsabcr|Catalan_Opening_Closed|game/rJiSFgCz#27|3911
+FVtUB|1r3rk1/1ppbqppp/1nn5/p3P3/2p1P3/P4NP1/P2B1PBP/1RQR2K1 b - -|c6e5 f3e5 e7e5 d2f4 e5c5 b1b6|2170|cmcqcsab|Catalan_Opening_Open_Defense|game/4FZhmQOr/black#32|8897
+TzCKe|r4rk1/pbp3pp/1p6/1N1p1p2/1q1Pn3/6P1/PPQ1PPBP/R2R2K1 w - -|c2c7 f8f7 c7c2 b4b5|2110|cmabcp|Catalan_Opening_Closed|game/GVK892qc#31|4293
+z5hlR|r2qk1r1/p1p2pPp/1p1bp3/8/2Q5/6P1/PP2PP1P/RNB2K2 b q -|d8f6 c4b5 e8e7 c1g5|2134|cmabascp|Catalan_Opening_Other_variations|game/IR94hMte/black#26|3379
+xzqoZ|r1b2rk1/pp2bppp/1q2pn2/8/P1Qn4/6P1/1P2PPBP/RNBR2K1 w - -|c4d4 f8d8 d4d8 e7d8 a4a5 b6c7|2142|cmcqcsaa|Catalan_Opening_Closed|game/KOVbHyfb#23|5274
+hrmLL|1r3rk1/2p1qp1p/1p6/p3n1p1/Q7/6PB/PP1BbP1P/R3R1K1 w - -|d2g5 e5f3 g1g2 f3e1|2113|cnapabcp|Catalan_Opening_Closed|game/NleipnuL#35|1486
+h8o4i|r1bq3r/pp1p1ppp/2n5/6k1/2P2Q2/4p1PB/PP2P2P/R1B1b1K1 b - -|g5h5 h3g4 h5g6 f4f5 g6h6 f5h5|2161|cqcsbiblab|Catalan_Opening_Other_variations|game/YiybTa8r/black#34|5701
+hRbnJ|2rr2k1/pb1n1ppp/1q2pn2/1pb5/7Q/4BNP1/PP2PPBP/2RN1RK1 b - -|d7f8 c1c5 c8c5 b2b4 c5c4 e3b6|2109|cncqcsaaau|Catalan_Opening_Open_Defense|game/EXmLw5Gq/black#30|8160
+DbHvh|r2q1rk1/pN1nbppp/2p1p3/8/2pP4/6P1/PPQNnPBP/R2R1K2 b - -|e2d4 b7d8 d4c2 d8c6|2170|cmcsabcp|Catalan_Opening_Other_variations|game/GVxxeZlI/black#32|4705
+yCkQH|1r3rk1/p1q2ppp/1pB1pn2/2P5/2P5/1P4P1/P1Q2P1P/2RR2K1 w - -|d1d6 b6c5 c1d1 b8b6|2168|cnabcp|Catalan_Opening_Closed|game/dnsapAam#37|1625
+BGNVi|r2q1rk1/pp1Qbppp/4p3/8/4n3/5NP1/PPn2PBP/RNBR2K1 w - -|b1c3 e4c3 b2c3 c2a1|2116|cmcsaacpaw|Catalan_Opening_Closed|game/dOSGk0hN#27|2416
+SfdL7|2r1r1k1/pbqnbppp/1p2p3/2pP4/2P3Q1/1P3NP1/PB3PBP/3R1RK1 b - -|e7f6 d5e6 f7e6 d1d7 c7d7 b2f6|2145|cnamcqcsabas|Catalan_Opening_Closed|game/LOtL6UYm/black#32|3297
+LHS8Q|r1bqk2r/1p3ppp/p3pn2/2b5/Q1pN4/6P1/PP2PPBP/R1B2RK1 b kq -|b7b5 d4b5 c8d7 g2a8 a6b5 a4a6|2113|cmcqab|Catalan_Opening_Open_Defense|game/VJLmWAo3/black#22|5846
+s6KeH|1rb1k2r/2p1qpp1/p4n1p/1pb1P3/2p2P2/2N1B1P1/PP2Q1BP/R2R2K1 b k -|f6g4 g2c6 e8f8 d1d8 e7d8 e3c5|2162|cnbccqcsabau|Catalan_Opening_Open_Defense|game/sLaNB9YW/black#36|4689
+dE49d|rnb2rk1/pp3ppp/2p1pn2/q5B1/PbpPP3/2N2NP1/1PQ2PBP/R3K2R b KQ -|f6e4 c2e4 b4c3 b2c3 a5c3 e1e2|2173|cmbbaqcqab|Catalan_Opening_Closed|game/DO3kYfJQ/black#20|2798
+2rUgy|r1bqk3/ppp2pp1/2nb4/8/2P3nr/2N3P1/PP2PPBP/R1BQ1RK1 w q -|g3h4 d6h2 g1h1 d8h4 c1g5 h4g5|2147|cnbearcqaa|Catalan_Opening_Hungarian_Gambit|game/VQQsQ7dI#21|1199
+qEWmu|r1b2rk1/1p1nbppp/p4n2/4p3/2q5/P1N1B1P1/1PQ1PPBP/2R2RK1 b - -|d7c5 c3d5 c4c2 d5e7 g8h8 c1c2|2160|cmcqcsabau|Catalan_Opening_Open_Defense|game/lM5sbaKS/black#34|5963
+08U76|rn3rk1/pb3ppp/1p2pq2/2bn4/8/2N2NP1/PPQ1PPBP/R1BR2K1 w - -|f3g5 f6f2 g1h1 f2g2|2147|cnarcsaacp|Catalan_Opening_Closed|game/WN0ozMuo#23|1862
+VV6oZ|r1b1r1k1/ppq2ppp/8/B1PpN3/P1p5/R3Q1P1/1P2PP1P/5RK1 b - -|c7a5 e5c6 e8e3 a3e3 g8f8 c6a5|2162|cmcqabau|Catalan_Opening_Open_Defense|game/QM4D7fpn/black#32|2082
+0wcgk|1rbq1rk1/2pnbppp/2B1p3/1p2P3/8/NQ4P1/4PP1P/R1BR2K1 b - -|d7c5 b3c2 d8d1 c2d1|2105|cmaacpaw|Catalan_Opening_Open_Defense|game/TkLqA7eU/black#30|1065
+LUlTH|1rb2rk1/p4ppp/2B1pn2/1p6/3q4/3N2P1/PP1QPP1P/R3K2R b KQ -|f6e4 d2f4 c8b7 c6b7 b8b7 f2f3|2125|cncqab|Catalan_Opening_Closed|game/2jUSgZ8C/black#28|3920
+0fHMK|r2qnr1k/p1pp1p1p/bp3n1Q/2bP2B1/4B3/2N3P1/PP2PP1P/R4RK1 b - -|f6e4 g5d8 e4c3 d8f6 e8f6 h6f6|2109|cmapcqab|Catalan_Opening_Other_variations|game/ArDavlKy/black#34|1954
+4vSPF|2rq1rk1/1bpnbppp/pp3n2/3pN3/P2P4/1QN3P1/1P2PPBP/R1B2RK1 w - -|c3d5 b7d5 g2d5 d7e5|2183|cmaacp|Catalan_Opening_Closed|game/SizQHEmz#23|304
+LxXkh|2r2rk1/1bqnbppp/p7/1ppP1R2/2p1P3/2N1B1P1/PP2Q1BP/3R2K1 b - -|d7e5 f5e5 c7e5 e3f4|2197|cmcsabaucp|Catalan_Opening_Open_Defense|game/UFzzlpqv/black#34|794
+xZvl9|r1bqr1k1/2p2ppp/2p2n2/p7/1bQ5/2N2BP1/PP1BPP1P/R4RK1 w - -|c4c6 a8a6 c6a4 d8d2|2191|cmabcp|Catalan_Opening_Open_Defense|game/ajGjOg2r#27|1022
+owakG|1n1q1rk1/r1p2ppp/b3pn2/pp2N3/2pP4/P5P1/1PQNPPBP/R2R2K1 b - -|d8d4 d2c4 d4c5 b2b4 a5b4 a3b4|2165|cmcqab|Catalan_Opening_Open_Defense|game/Z5KgYKMI/black#24|365
+7QfZL|r1bq1rk1/1p1nbppp/p3pn2/2p5/2PP4/4PNP1/P2N1PBP/R1BQ1RK1 b - -|b7b5 f3e5 d7e5 d4e5|2183|cmabcp|Catalan_Opening_Other_variations|game/tsb23K2L/black#20|383
+X4RnH|r6r/p3kppp/2Q1bn2/6q1/8/4P1P1/PP2NP1P/R2R2K1 b - -|a8c8 c6d6 e7e8 a1c1|2189|cmabcp|Catalan_Opening_Closed|game/5tfnQKWX/black#32|250
+52w17|r3qrk1/pppbbpp1/4p2p/n3P1N1/2pP3P/P4NP1/1PQ2PB1/3RK2R b K -|h6g5 h4g5 g7g6 c2e4|2198|cmabcp|Catalan_Opening_Closed|game/08ERjmD4/black#34|652
+zvPn6|3q1rk1/pp2bppp/2n5/3pnN1b/N2Q3P/1P2P1P1/PBr2PB1/R4RK1 w - -|f5e7 d8e7 d4d5 f8d8 d5e4 h5g6|2118|cmcqab|Catalan_Opening_Open_Defense|game/XeTdJOyf#37|229
+cVPCa|r2q1rk1/pb1nbppp/1p6/2pn2N1/2N5/6P1/PPQ2PBP/R1BR2K1 b - -|d7f6 g2d5 b7d5 c4e3|2174|cnabcp|Catalan_Opening_Closed_Variation|game/SlUlpqZq/black#28|240
+PLaUF|3qk2r/3b1ppp/p1p2n2/Prb1N3/3p4/N3P1P1/3B1P1P/R1Q2RK1 b k -|d4e3 a3b5 e3f2 g1g2|2173|cmabcp|Catalan_Opening_Open_Defense|game/9NkidR83/black#32|274
+JrJ2M|3rk2r/pB3ppp/4pn2/1bQ1N3/8/4P1P1/q4P1P/1N3RK1 b k -|b5f1 b7c6 f6d7 c6d7 d8d7 c5c8 d7d8 c8c6|2147|cmabcr|Catalan_Opening_Open_Defense|game/hiAMj6h8/black#36|412
+1eQ4y|r1br2k1/1p4pp/1q2p3/p1b2p2/2P2Qn1/P1BpP1P1/1P3PBP/RN1R2K1 b - -|g4e3 f4e5 d8d7 f2e3|2132|cnbecsabcp|Catalan_Opening_Open_Defense|game/YqMHKpC6/black#34|776
+Uf1u7|2r2rk1/pp2bppp/2n1b3/2Np4/4n3/4BNP1/PP2PPBP/2R2RK1 b - -|b7b6 c5e6 f7e6 g2h3|2180|cmcsabcp|Catalan_Opening_Closed|game/r1Vs1J5S/black#32|1265
+mbJZk|r2r2k1/pp3ppp/8/8/1R2B1b1/4q1P1/P2NP2P/3QK2R w K -|b4b7 d8d2 e4h7 g8h7 d1d2 e3e4 d2d3 e4d3|2121|cmapabcr|Catalan_Opening_Closed|game/qD3Tudh0#33|316
+Hu1jo|r2qr1k1/p5bp/b2p2p1/2pP4/4NB2/3n2P1/PP3PBP/R2QR1K1 w - -|f4d6 d3e1 d1e1 e8e4 e1e4 d8d6|2127|cmalcqab|Catalan_Opening_Other_variations|game/XBxXXU2x#35|208
+IU91F|rnb2rk1/p3bppp/1q6/1p1BN3/2pP4/6P1/1PQ1PP1P/R1B2K1R b - -|c8b7 c2e4 b7d5 e4d5|2110|cmcsaacp|Catalan_Opening_Closed|game/xi1IK0En/black#26|842
+J1F0X|r2q1rk1/p1p2ppp/bp2p3/8/3nP3/1Q1n1NP1/P2N1P1P/1R1R1BK1 w - -|f3d4 d8d4 f1d3 d4d3 b3d3 a6d3|2123|cmcqaa|Catalan_Opening_Open_Defense|game/WIGzlJwf#35|609
+C3a8E|r2qk2r/1pp1Rppp/5n2/p2p4/3n4/P1N2PP1/1P1B1PBP/R2Q2K1 b kq -|d8e7 d1a4 c7c6 a4d4|2183|cmapabcp|Catalan_Opening_Other_variations|game/9dt1HhrN/black#26|2876
+Ea9Ld|r5k1/p1p2ppp/1p1qpn2/8/3P4/4n1PP/PPQNPP2/R4RK1 w - -|f2e3 d6g3 g1h1 g3h3 h1g1 h3g3|2160|cnaoarcqab|Catalan_Opening_Other_variations|game/1fnjdBFq#31|1294
+4okcg|2r2rk1/1bq2ppp/p3p3/1pb5/8/5NP1/PPQ1PPBP/2RR2K1 w - -|f3g5 c5f2 g1f2 c7b6|2175|axcnarcsabaucp|Catalan_Opening_Closed|game/R1q3zhBr#35|1433
+aL9YK|rnb1k2r/ppp2ppp/4pn2/8/1bpq4/5NP1/PPQNPPBP/R1B1K2R b KQkq -|d4e4 c2a4 b8c6 f3h4 e4d5 g2d5|2194|cmapcqaabf|Catalan_Opening_Closed|game/9guGpu1Z/black#14|996
+BGVny|bn1r2k1/4bppp/1qp1p3/1p1nN3/2pPB3/2N1B1PP/1PQ1PP2/3R2K1 b - -|f7f5 e4f5 e6f5 c2f5 c6c5 f5f7|2189|cmarcqab|Catalan_Opening_Open_Defense|game/UIP8DnoY/black#32|1003
+8DMip|rnb2rk1/1p2bppp/p1p1p3/1q6/4NB2/4Q1P1/PP3PBP/2RR2K1 b - -|b8d7 f4d6 e7d6 e4d6|2196|cmabcp|Catalan_Opening_Closed|game/tK8iBsV9/black#38|365
+lOtyH|rn3rk1/pbp1qppp/4pn2/1p2P3/1bpP4/5NP1/PP1NQPBP/R1BR2K1 b - -|b7f3 e5f6 f3e2 f6e7 b4e7 d1e1 c7c6 e1e2|2199|ajcmabcr|Catalan_Opening_Open_Defense|game/tPwDZxEK/black#22|352
+VEmDJ|2rq1rk1/1b2bppp/pn2p3/Bpn5/8/1N3NP1/PPQ1PPBP/2RR2K1 b - -|d8e8 a5b6 c5a4 b6c7|2172|cmbbaqcsctabcp|Catalan_Opening_Closed|game/SaECrI72/black#34|373
+LttKE|1r1q1rk1/p1p2ppp/4p3/1N6/2p5/P1N3P1/1PK1PPBP/R6R w - -|b5a7 b8b2 c2b2 d8d2 b2b1 d2c3|2106|cmaxbccqcsabau|Catalan_Opening_Open_Defense|game/i7BSBAmy#31|519
+cxldM|r1b2rk1/pp2bppp/2p1pn2/q7/N1QP4/6P1/PP2PPBP/R1B2RK1 w - -|f1d1 b7b5 c4c6 c8d7|2142|cmapcsaacp|Catalan_Opening_Open_Defense|game/8PeWxZTX#25|267
+I4Jpl|rnbr2k1/pp4pp/1q2pp2/2bn4/8/1P2PNP1/P2B1PBP/RN1Q1RK1 b - -|d5e3 f2e3 c5e3 g1h1|2117|cmbbaacp|Catalan_Opening_Closed|game/oB6QtuQg/black#24|145
+pUz1d|3r1rk1/pbp2ppp/5n2/7q/2Q2B2/2N3P1/PP2PP1P/R4RK1 w - -|c4c7 d8d7 c7d7 f6d7|2164|cmabcp|Catalan_Opening_Open_Defense|game/iDUpTflf#31|125
+Uemr1|r4rk1/pb3ppp/1p6/2n3Q1/7P/5NP1/PP2qPB1/R4RK1 w - -|b2b3 b7f3 a1e1 e2d3 e1e3 f3g2 e3d3 g2f1|2198|cmabcr|Catalan_Opening_Closed|game/6H9dPFmq#31|456
+9K6no|r1b2rk1/p4ppp/1qp2n2/2bp4/4P3/2N3P1/PP3PBP/R1BQR1K1 w - -|c1e3 d5d4 c3a4 d4e3|2176|cmapcsaacp|Catalan_Opening_Other_variations|game/ZJ2cr3ou#25|134
+ylJTG|r1br2k1/pp2bppp/4p3/q3N3/4BP2/4Q3/PP2PP1P/R4KR1 b - -|a5d2 g1g7 g8g7 e3g3 g7f8 e4h7|2145|cmaxbcarcqabau|Catalan_Opening_Other_variations|game/rwwIGbB9/black#34|85
+Pjc9P|r1bq1rk1/p3bppp/1p2pn2/4n3/2Np1B2/1Q4P1/PP2PPBP/R4RK1 w - -|g2a8 e5c4 b3c4 e6e5 f4e5 c8e6|2135|cmaycqab|Catalan_Opening_Open_Defense|game/SAEN6FQ9#23|84
+7Bsag|r1b2rk1/1p3ppp/2P1pn2/p7/1bN5/B3PNP1/n4PBP/1R1R2K1 w - -|c4a5 b4a3 c6b7 c8b7|2113|cmaqabcp|Catalan_Opening_Other_variations|game/Fxq40JO5#31|189
+cukVp|r1b1r1k1/pp3ppp/1q3b2/8/3N4/2N3P1/PP3PBP/R2Q1RK1 b - -|f6d4 c3d5 b6b2 a1b1|2174|cnabcp|Catalan_Opening_Other_variations|game/wFa0qWae/black#28|117
+QPrlr|3rr1k1/ppp2pp1/2n2q1p/3B4/1b1P2b1/2N1P1P1/PP2NP1P/R2Q1RK1 w - -|d5g2 c6d4 e3d4 b4c3 b2c3 g4e2|2102|cmcqab|Catalan_Opening_Closed|game/CASGxcuh#25|63

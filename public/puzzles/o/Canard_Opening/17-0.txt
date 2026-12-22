@@ -1,0 +1,26 @@
+RB4lR|rnbq1rk1/ppp3b1/3ppP2/7Q/3P1P2/2PBP3/PP4P1/RNB1K3 b Q -|d8f6 d3h7 g8h8 h7g6 g7h6 h5h6 h8g8 h6h7|1798|ambaaoarbibmaacr|Canard_Opening_Other_variations|game/bAkI5k0c/black#24|5004
+uC6tR|r3k2r/pb2bppp/1pn1p3/2p5/B1qPPP2/5N2/PP4PP/R1BQK2R b KQkq -|b6b5 a4b3 c4d4 f3d4|1725|cnabcp|Canard_Opening_Other_variations|game/6GmFzGVA/black#24|1832
+OIlme|4rrk1/pb1n1p2/1p1p1npb/2p3N1/3P3Q/1BP5/PP1Nq1PP/R1B3RK w - -|h4h6 e2g2 g1g2 e8e1 d2f1 e1f1|1720|ayarcqbiblabasau|Canard_Opening_Other_variations|game/TtlMH2iB#35|6855
+Ooyny|r2q1rk1/pb3ppp/3ppn2/2p1P3/1n3P2/1P1B1NQ1/P1PN2PP/R4RK1 b - -|b4d3 e5f6 d8f6 c2d3|1773|cnbeabascp|Canard_Opening_Other_variations|game/WrQfhQcr/black#30|1394
+sVa6O|1r1q1rk1/ppp1bppp/4p3/3pP3/2PPn1b1/1QN1P3/PP1B2PP/R3KB1R w KQ -|c4d5 e7h4 g2g3 e4g3|1709|cnaacp|Canard_Opening_Other_variations|game/c6rQcIlh#21|1548
+CKt20|r3r3/pp3ppk/5n2/3p4/5Bb1/1P4Q1/P2N2PP/q4R1K b - -|f6e4 g3h4 h7g8 f1a1|1766|cnapabcp|Canard_Opening_Other_variations|game/gqnvxwiv/black#38|6655
+m9Wmz|r2q1rk1/1bpn2b1/pp1p2B1/6P1/P2P1pQ1/2P1P1n1/1P4PR/R1B1K3 b Q -|b7e4 g4e6 f8f7 e6f7|1779|arbibkabcp|Canard_Opening_Other_variations|game/NxApD7Gq/black#34|3331
+RUPzl|2r3k1/p2qppbp/1p1p2p1/3nP3/1P1P1P2/B4N2/b1rN2PP/2RQR1K1 b - -|d5c3 d1c2 c3e2 e1e2 c8c2 c1c2|1754|cmaqcqab|Canard_Opening_Other_variations|game/nvccfVjO/black#38|9276
+z5Rw9|r1bq2k1/pp4pp/8/3pP3/3Pp3/1Q2P3/P2B2PP/5RK1 b - -|b7b6 d2b4 c8e6 f1f8 d8f8 b4f8|1782|cnacapcqbf|Canard_Opening_Other_variations|game/OU3fioMI/black#38|2374
+7h5ob|rn1qk2r/pbp1bppp/1p2pn2/3p4/3P1P2/2PBPN2/PP1N2PP/R1BQ1RK1 b kq -|b7a6 d3a6 b8a6 d1a4 d8d7 a4a6|1769|cnapcqaa|Canard_Opening_Other_variations|game/HkyetxUo/black#16|12633
+Ca4rU|rn1q1r1k/ppp3p1/3pQ2p/3P1pb1/2P5/2NBP3/PP1K2PP/4R2R w - -|h1f1 f8f6 f1f5 f6e6|1771|cnabcpaw|Canard_Opening_Other_variations|game/NWz9D3S0#31|2039
+aBwWR|r1bqkb1r/pp1p1ppp/2n5/4p3/3NnP2/3BP3/PPP3PP/RNBQK2R w KQkq -|d4c6 d8h4 g2g3 e4g3 e1d2 g3h1|1715|cmcqaa|Canard_Opening_Other_variations|game/qnZAhP2y#13|10196
+4WPEv|r5k1/ppp1b1pp/4p3/5q2/3PQ3/2P5/PP4PP/R1B3K1 w - -|e4b7 a8f8 b7f3 f5c2|1750|cmacbfcp|Canard_Opening_Other_variations|game/aY7tdQ9f#33|1955
+X2fFB|r6r/2qk1ppp/4p3/pnpp4/1b1p1P2/1Q2P3/1B1N2PP/R3KB1R b KQ -|d4e3 f1b5 d7e7 b3e3|1735|cmaqbeabcp|Canard_Opening_Other_variations|game/2WmA5k4c/black#36|1336
+rbsMJ|r2q2r1/pb1nbp1k/1p2p3/2ppN2p/3P1P2/2P1P2R/PP1N3P/R1BQ3K b - -|d7e5 d1h5 h7g7 h5h6|1740|bwapbibkabcp|Canard_Opening_Other_variations|game/Ta5hnIyI/black#30|8451
+KQ5M7|r3kb1r/pb3ppp/1p3n2/6q1/2N5/3BP3/PP4PP/R1BQ1RK1 w kq -|d1a4 b6b5 c4d6 f8d6 a4b5 g5b5|1754|cnbbapcqaa|Canard_Opening_Other_variations|game/Y4mauHPe#27|509
+RBAg2|r2q1rk1/3nn1bp/1pbp2p1/p3pP2/5P1P/P1NB1NP1/1PPBQ3/R4RK1 b - -|e7f5 d3f5 g6f5 e2c4 g8h8 c4c6|1797|aycnapcqab|Canard_Opening_Other_variations|game/FZ8BaRm7/black#32|789
+2aaPy|r3k2r/pp1n1ppp/2pbp3/q2p1b2/3PnP1N/2P1P3/PP2B1PP/R1BQKN1R b KQkq -|e4c3 b2c3 a5c3 c1d2|1793|cmabcp|Canard_Opening_Other_variations|game/xFDRcYAP/black#20|701
+mjFpi|r2qk2r/ppp2ppp/5n2/5b2/1b1P4/8/PP1BP1PP/R2QKBNR b KQkq -|d8d4 d1a4 c7c6 a4b4|1777|cmabcp|Canard_Opening_Other_variations|game/bCgjyvPG/black#20|293
+O0CNS|rn4k1/ppp4p/3q2p1/3pr3/6P1/3B3P/PPP1Q2K/R1B2R2 w - -|e2f3 e5e2 h2g1 d6h2|1711|baanbibkabcp|Canard_Opening_Other_variations|game/AXSfy5zl#33|501
+FRPik|r1bqkb1r/5ppp/pn2pn2/1p1p4/1P1P1P2/2PBPN2/6PP/RNBQK2R w KQkq -|d3b5 a6b5 a1a8 b6a8|1774|cmaqabcp|Canard_Opening_Other_variations|game/VrnUgN5A#19|134
+FM5Zg|rn2k2r/pp2ppbp/3p2p1/3P1b2/1qN2P2/2N5/P1QB2PP/R3KB1R w KQkq -|f1d3 b4c4 d3c4 f5c2 a1c1 c2f5|1743|cmbbcqab|Canard_Opening_Other_variations|game/XG66vYhK#27|386
+6F8rT|rn4q1/pb4k1/1p1p1bP1/2p5/3P4/2P4Q/PP4PP/RNB3K1 b - -|b8c6 h3h6|1746|bibjabco|Canard_Opening_Other_variations|game/0NPkt7qx/black#38|243
+OUGIY|r1b1qrk1/pp2b1pp/2n1pp2/3p4/3P1P2/2PB1NnP/PPQ3P1/RNB2RK1 b - -|g3f1 d3h7 g8h8 h7g6|1795|cmaraacp|Canard_Opening_Other_variations|game/NRKVfd1I/black#26|76
+Ad51O|r2k1b1r/pp3ppp/4p3/1BppPbq1/3Pn3/2P1P3/PP4PP/RNBQ1RK1 w - -|b1d2 g5e3 g1h1 e4f2 f1f2 e3f2|1716|cmapcqab|Canard_Opening_Other_variations|game/UnyyX9vU#21|180
+TYIae|r1q2r2/pppn1kbQ/3pp3/5p2/3P4/2P1P3/PP4PP/RNB2RK1 w - -|e3e4 f8h8 f1f5 e6f5|1700|cnabcp|Canard_Opening_Other_variations|game/Y43gKB9v#31|168

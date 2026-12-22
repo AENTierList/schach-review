@@ -9,6 +9,9 @@
 /engines/*
   Cache-Control: public, max-age=31536000, immutable
 
+/puzzles/*
+  Cache-Control: public, max-age=86400
+
 /piece/*
   Cache-Control: public, max-age=604800
 

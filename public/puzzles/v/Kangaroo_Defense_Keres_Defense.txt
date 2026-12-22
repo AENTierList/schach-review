@@ -1,0 +1,103 @@
+ZEGVC|r1b3k1/pp4p1/2p1p1rp/4Pp2/2P2Q1P/2q5/P1B2PP1/2R2RK1 b - -|g6g4 f4g4 f5g4 c2h7 g8h7 c1c3|1588|cmamcqabau|Kangaroo_Defense_Keres_Defense|game/gk7v3DqZ/black#38|18445
+kyuoO|rn3rk1/pb3ppp/1q3n2/2p1N3/2Pp4/4PB2/P1Q2PPP/1RB1K2R b K -|b6a5 c1d2 b7f3 d2a5|1345|cnbbaacp|Kangaroo_Defense_Keres_Defense|game/kNiEsMhD/black#30|1764
+Rhfhx|r2q1k1r/5ppp/1p2p3/1Q1nP3/1p1P4/5N2/P4PPP/R2R2K1 b - -|d5c3 b5b4 f8g8 b4c3|1119|cnapabcp|Kangaroo_Defense_Keres_Defense|game/YtlJ1HZI/black#38|1961
+BmlQi|r1bq1rk1/pp2bpp1/2n4p/3p4/3N4/P1B3P1/1P2PPBP/R2QK2R b KQ -|c8g4 d4c6 b7c6 d1d4 e7f6 d4g4|1511|aycncqaa|Kangaroo_Defense_Keres_Defense|game/yDfo35iW/black#26|2255
+q9P2p|r3r1k1/2pn1ppp/bp1ppqn1/p7/P1PPP3/2P2N2/4BPPP/RQB1R1K1 b - -|c7c5 c1g5 f6d8 g5d8|1647|cnabcpaw|Kangaroo_Defense_Keres_Defense|game/SZ9HuGh1/black#34|9265
+UgLbf|rn2k1nr/pp1b1ppp/4pq2/3p4/1b1P4/2N1PN2/PP1B1PPP/R2QKB1R w KQkq -|c3d5 b4d2 f3d2 e6d5|1366|cmbeaacp|Kangaroo_Defense_Keres_Defense|game/SBmLfURs#15|2024
+PFOUf|r1bqk1nr/pp3pp1/2n4p/3p4/3P4/P3PN2/5PPP/R1BQKB1R w KQkq -|f1b5 d8a5 c1d2 a5b5|947|cmapaacp|Kangaroo_Defense_Keres_Defense|game/4TcW2rcQ#19|3343
+utme8|r2qk2r/pb1p1pp1/2p4p/1npPP3/8/P1P2N2/2Q2PPP/1R2KB1R w Kkq -|a3a4 b5a3 c2d1 a3b1|964|cmapabcp|Kangaroo_Defense_Keres_Defense|game/SJeQGudr#31|1486
+PlXKr|rn1r2k1/p4ppp/b3pq2/2Q1N3/P1pP4/2P1P3/5PPP/1R3RK1 b - -|b8d7 e5d7 d8d7 c5c6 f6d8 c6a6|1451|cmapcqab|Kangaroo_Defense_Keres_Defense|game/WJO1tgIj/black#36|4121
+q05vE|r1b2rk1/pp1p4/4p2p/q4pp1/2PQ4/b1PBP1B1/P1R2PPP/4K2R w K -|e1g1 a3c5 g3d6 c5d4|1255|cnabcp|Kangaroo_Defense_Keres_Defense|game/zqzenNEo#31|2499
+DHKuj|rnbqk2r/ppp3pp/4pn2/3p1p2/1bPP4/2N3P1/PPQ1PPBP/R1B1K1NR b KQkq -|d5c4 c2a4 d8d7 a4b4|1133|cnapcsaacp|Kangaroo_Defense_Keres_Defense|game/yJLJeYDN/black#12|3217
+ZUiEs|r2qk2r/p1p2pp1/bp1ppn1p/n7/2PPP3/2PB1N1P/P4PP1/R1BQ1RK1 b kq -|a6c4 d3c4 a5c4 d1a4 d8d7 a4c4|1670|cmapcqaa|Kangaroo_Defense_Keres_Defense|game/LuILeqzZ/black#22|20586
+VDVcZ|rnb1r1k1/p1p1npp1/1p1p3p/3P4/2P1q2B/5N1P/P3BPP1/R2Q1RK1 b - -|b8d7 e2d3 e4f4 g2g3|1871|cnaacp|Kangaroo_Defense_Keres_Defense|game/ULJY5XsK/black#28|8214
+2TuWa|rnbqr1k1/pp1n1ppp/2pP4/8/2Pp4/B1PB1P2/P3N1PP/R2QK2R w KQ -|c3d4 d8a5 e1f2 a5a3|1419|cmapaacp|Kangaroo_Defense_Keres_Defense|game/5kr63Emy#23|4090
+XSHxE|rn3rk1/pbppq1pp/1p3n2/3PppN1/2P4P/2P3P1/P3PPB1/R1BQ1RK1 b - -|h7h6 d5d6 c7d6 g2b7|1427|cmamcsctaacp|Kangaroo_Defense_Keres_Defense|game/fxkoaqGr/black#22|9492
+bpPZM|r5k1/p2p2pp/npn5/3p1r1q/8/2P1BN2/P4PPP/1R1Q1RK1 b - -|c6e5 d1d5 h5f7 d5a8|1644|cnapabcp|Kangaroo_Defense_Keres_Defense|game/wmnStsTW/black#38|1908
+MFPUK|rnbqR1k1/pp1p1pp1/5n1p/8/2P5/B1PQ1N2/P4PPP/R5K1 b - -|d8e8 a1e1 e8e1 f3e1|1174|cmabcp|Kangaroo_Defense_Keres_Defense|game/wuk3rTnT/black#30|1121
+HAja1|Qn3rk1/3pqpp1/2p1pnb1/p6p/P2pP2P/2P2P2/3B2P1/2KR1BNR w - -|a8a5 e7a3 c1c2 f6e4|1997|cnabcp|Kangaroo_Defense_Keres_Defense|game/VA6MYm9F#31|1844
+ArsvZ|r3k2r/2pb1pp1/p1n2q1p/bp1p4/3P4/BBP1PN2/P1Q2PPP/1R3RK1 b kq -|d7g4 b3d5 g4f3 d5f3|1501|cnabcp|Kangaroo_Defense_Keres_Defense|game/SvExDXlD/black#30|2368
+dEfyg|3r1rk1/pp3ppp/3nb3/q1p1N3/2P5/P1PB4/2Q2PPP/2R1K2R b K -|f7f6 d3h7 g8h8 e5g6 h8h7 g6f8 h7g8 f8e6|1434|cnbaanapabcr|Kangaroo_Defense_Keres_Defense|game/fSQ1ytCa/black#34|33771
+F0UUL|r3k2r/1bp2pp1/1p2pq1p/p7/3PPn2/2BB1N2/PPQ2PPP/R4RK1 w kq -|e4e5 f4h3 g2h3 f6f3|1821|cnbcamarabcp|Kangaroo_Defense_Keres_Defense|game/Wcj65FM4#29|4815
+XQJAY|r1b2rk1/1p3p1p/p5p1/q2Pp2n/2p1PP2/2PB4/P2B2PP/R1Q2RK1 w - -|d3c4 a5c5 d2e3 c5c4|1158|cmapabcp|Kangaroo_Defense_Keres_Defense|game/rk45qC87#37|4850
+z3TYO|r1b2rk1/pp1p2pp/4p3/7P/2P5/P1qBQ3/4KP1P/3R3R b - -|c3a3 d3h7 g8h7 e3a3|1194|cnamabcp|Kangaroo_Defense_Keres_Defense|game/hzKdMWdF/black#36|1424
+bCSFN|r1b4k/pp1nr2B/2n1p1QB/q2pP3/3P4/2P5/P4PPP/R4RK1 b - -|e7h7 g6e8 d7f8 e8f8|1145|arbibkabcp|Kangaroo_Defense_Keres_Defense|game/hHqufNhS/black#36|4401
+PBwyZ|rn2r2k/p1pp1ppB/1p1Pp3/6q1/2PP4/B1P5/P1Q2PbP/R3K1R1 w Q -|f2f3 g5e3 c2e2 e3g1|1191|cmapabcp|Kangaroo_Defense_Keres_Defense|game/m7qXNkkI#29|5982
+sWpTv|r1bqk1nr/pp3ppp/2n5/2P5/2Pp4/1QB5/PP3PPP/3RKBNR w Kkq -|g1f3 d8e7 f1e2 d4c3|1461|cmaacp|Kangaroo_Defense_Keres_Defense|game/WgslU7zH#21|15661
+aKuxL|r4rk1/pp3ppp/2n2q2/3Q4/N3R3/1N4Pb/PP5P/R1B3K1 w - -|c1g5 f6f3 d5d2 f3e4|1666|cncsctabcp|Kangaroo_Defense_Keres_Defense|game/2f4RUkrw#37|14009
+iHYM1|rnb2rk1/pp3pp1/2p4p/3p4/3P2nq/2NBPQN1/PP3PP1/R1B1RK2 w - -|d3f5 g4h2 f1e2 h2f3|1249|cmapabcp|Kangaroo_Defense_Keres_Defense|game/GrqFc1N6#29|2537
+9vcl0|rn2r1k1/ppp2ppp/2b1pn2/8/3P4/B1PBP1NP/P1Q2Pq1/R3K2R b KQ -|c6e4 d3e4 f6e4 c2e4 g2e4 g3e4|1416|cmcqab|Kangaroo_Defense_Keres_Defense|game/Gw8VQ2G2/black#24|938
+lbwzN|rn2k2r/pb1p1p2/4pp1p/4q3/2P1N3/P2BP3/6PP/RQ2K2R b KQkq -|h8g8 b1b7 e5a1 e1f2 a1a2 d3e2|2419|cmbbcqabau|Kangaroo_Defense_Keres_Defense|game/ILLzzfQN/black#34|1866
+wgxIG|r2n1k1r/6pp/p2Q1n2/q4pN1/2P1b3/2P1P3/P3BPPP/2B2RK1 b - -|f8g8 c1a3 d8f7 d6e6|2319|cmabasbfcp|Kangaroo_Defense_Keres_Defense|game/SzJTJlPj/black#34|428
+d8bXx|r1b3k1/pp4pp/2n2r2/q1p1p1N1/2P1P3/2PB2P1/P6P/R2Q1RK1 b - -|a5c3 d1h5 c8f5 e4f5 h7h6 g5e4|2206|cncqab|Kangaroo_Defense_Keres_Defense|game/qegp7gli/black#32|692
+5D4k9|rnb3k1/ppb3pp/2p1p3/3p4/1PPP3q/P2B1QP1/5P1P/R4RK1 b - -|h4d4 d3h7 g8h7 f3h5 h7g8 h5e8|1470|axcnarcqabau|Kangaroo_Defense_Keres_Defense|game/9q1xSykA/black#34|383
+d9YPD|rnbqr1k1/ppp2pp1/4p2p/8/3P4/B1nQPN2/P1B2PPP/R3K2R b KQ -|c3d5 d3h7|444|bibjabco|Kangaroo_Defense_Keres_Defense|game/3TsqvpvZ/black#22|258
+Jrz3H|r4r1k/p2p1pp1/1p2p3/n1P3q1/2P1B2n/P1P1PP2/2Q2P1P/1RB2RK1 w - -|g1h1 g5g2|872|bibjabco|Kangaroo_Defense_Keres_Defense|game/08j7nKo3#31|253
+O9HyD|r1N3kr/ppQp1ppp/2n1pn2/8/2P5/6P1/q3PPBP/2B2RK1 b - -|a2a5 c7b7 a8c8 b7c8|2522|cmcsabcp|Kangaroo_Defense_Keres_Defense|game/by8lOuhp/black#28|1971
+1TJgE|r3r1k1/pb4pp/1p2pn2/3qNp2/P2P4/B1P1P3/4QPPP/R4RK1 w - -|c3c4 d5g2|457|arbibjabco|Kangaroo_Defense_Keres_Defense|game/6BbC7kst#35|213
+Wp3ge|2kr2r1/pbp4p/1p2p3/4pp2/P1P1P3/2PB4/4QPPP/1R3RK1 w - -|e4f5 g8g2 g1h1 g2g1 h1g1 d8g8 e2g4 g8g4|1988|axbaanarbibmabcaaucr|Kangaroo_Defense_Keres_Defense|game/glWqmyza#33|300
+cOF69|r4rk1/p3npp1/3p2q1/2p1p2p/2P1P3/2P2B1b/P4PPN/R2Q1RK1 w - -|f3h5 g6g2|587|arbibjabco|Kangaroo_Defense_Keres_Defense|game/SpWAxV6G#35|406
+vVxLH|rnb2rk1/ppp2pp1/6np/3pPqN1/3P1P2/P1P3P1/4B2P/R1BQK2R w KQ -|e2g4 f5g4 d1g4 c8g4|1366|cmabcp|Kangaroo_Defense_Keres_Defense|game/NnfiFGFZ#29|485
+LeS9a|r5k1/ppp3pn/2np3p/4P2q/2PP2b1/3Q2B1/P1B1N1PP/5R1K b - -|g4e2 d3h7|918|arbibjabco|Kangaroo_Defense_Keres_Defense|game/E2VZ9HSV/black#38|320
+YfxnC|rn1q1rk1/pb3ppp/2p1p3/1N2n3/1bpP4/4PB2/PP1B1PPP/R2Q1RK1 w - -|d4e5 d8d2 d1d2 b4d2|1942|cmcsaacp|Kangaroo_Defense_Keres_Defense|game/L4PufkJM#23|597
+DWPNV|r1b1k2r/1pp1qpp1/p1np3p/b2P4/Q7/2NBPN2/PP3PPP/R3K2R b KQkq -|a5c3 b2c3 c8d7 d5c6|1467|cnabcp|Kangaroo_Defense_Keres_Defense|game/V9lEKRKl/black#22|568
+OTTyD|r2qk1nr/pppb1ppp/2n1p3/3pN3/Q1PP4/2P5/P3PPPP/R1B1KB1R b KQkq -|c6d4 e5d7 d8d7 a4d7 e8d7 c3d4|1693|cncqaa|Kangaroo_Defense_Keres_Defense|game/dVDTgoDB/black#14|652
+pCLJv|rn2k2r/pp3ppp/3p1qn1/2pP4/4P1b1/P1P2N2/2Q1BPPP/R1B1K2R b KQkq -|e8g8 c1g5 g4f3 g5f6|1393|cnabcpaw|Kangaroo_Defense_Keres_Defense|game/DomyfClA/black#22|1486
+UZhbJ|r3k1r1/ppBb1p1p/2n1p3/3p1q2/2PPn3/2P2N2/P1Q1PPPP/R3KB1R w KQq -|c7g3 e4g3 c2f5 g3f5|1413|cmabcp|Kangaroo_Defense_Keres_Defense|game/Kgi3p216#23|411
+QwbGm|r3k2r/ppp2ppp/4p3/8/n2P4/B1nBPP2/P4P1P/R4RK1 b kq -|c3d5 d3b5 c7c6 b5a4|952|cmapabcp|Kangaroo_Defense_Keres_Defense|game/SgwsiBMv/black#36|324
+Jg4T3|r2q1rk1/p3n1pp/1n1p4/1PpP2N1/P3QP2/8/6PP/R1B1K2R b KQ -|e7d5 e4h7|1594|arcsbibjabco|Kangaroo_Defense_Keres_Defense|game/5Nycv0DA/black#34|868
+y9dgw|rnb1k2r/p2p2pp/1p1Pqn2/2p1pp2/2P5/B1P2NP1/P3PPBP/R2QK2R w KQkq -|f3e5 e6e5 g2a8 e5c3|949|cmcsctabcp|Kangaroo_Defense_Keres_Defense|game/JDULOqN0#21|529
+IP5ZF|rn2qrk1/pbb2pp1/2p1p2p/1p1nP1N1/2pPN2B/P7/1PQ1BPPP/R4RK1 b - -|d5f4 e4f6 g7f6 c2h7|1131|ayarbibkabaucp|Kangaroo_Defense_Keres_Defense|game/kQuIsJC5/black#30|597
+jm1cf|2r2rk1/pp3ppp/8/q2p4/3P1P2/P3PQ2/R1n1BKPP/1R6 w - -|b1b7 a5e1|839|bibjabco|Kangaroo_Defense_Keres_Defense|game/h2PFwDCC#37|763
+4nZds|r1b1r1k1/pp1q1ppp/2p5/8/2PP1B2/P2BnN1P/2Q3P1/R4RK1 w - -|f3e5 e3c2 e5d7 c2a1 d7f6 g7f6|2073|cmcqab|Kangaroo_Defense_Keres_Defense|game/Oz2D4s2c#35|1813
+eE7TY|2b2rk1/Qp1n1ppp/B1n1p3/q2p4/1P1P4/P3PN2/5PPP/2R1K2R b K -|a5a6 a7a6 b7a6 c1c6|865|cmalabcp|Kangaroo_Defense_Keres_Defense|game/HYk1p3lO/black#34|481
+Kh7Ig|rnb2rk1/ppppnppp/4p1q1/4P3/2PP4/P1P5/5PPP/R1BQKBNR w KQ -|g2g3 g6e4 d1e2 e4h1|864|cmapaacp|Kangaroo_Defense_Keres_Defense|game/N3w7I7Sd#15|691
+o6pdW|r3k2r/pp3ppp/3p4/q4b2/2P1p3/P1P5/3Q1PPP/R3KB1R w KQkq -|d2d6 a5c3 d6d2 c3a1|823|cnapabcp|Kangaroo_Defense_Keres_Defense|game/8VJh6uGS#33|616
+UDsKL|r3qrk1/3n1ppp/bp6/p1pp4/3Pn2B/2P1P3/P1QN1PPP/1BR1R1K1 b - -|e4d2 c2h7|773|arbibjcoaa|Kangaroo_Defense_Keres_Defense|game/XllJgJuu/black#32|290
+iPJ48|rn2k1nr/p1p2ppp/bp2p3/8/3Pq3/2P1BN2/P3BPPP/R2QK2R b KQkq -|g8f6 e2a6 b8a6 d1a4 f6d7 a4a6|1900|cmapcqaa|Kangaroo_Defense_Keres_Defense|game/ZKqJvEX8/black#18|484
+ABWZ9|r4rk1/pp2n1pp/3p4/8/2P2nb1/2P2NB1/P1B2PPP/3R1RK1 w - -|d1d6 f4e2 g1h1 f8f3|1967|cmamarabcp|Kangaroo_Defense_Keres_Defense|game/UVEb2b7f#35|329
+evChE|r1b1k2r/ppp2ppp/2N5/7q/Q1P5/8/P3BPPP/1n2K2R b Kkq -|e8g8 c6e7 g8h8 e2h5|1402|cmarabcp|Kangaroo_Defense_Keres_Defense|game/6Qrr9pto/black#30|728
+R3YHd|rn3rk1/pbp2ppp/1p2pnq1/8/2PP4/4PN1P/P3BPP1/R1BQ1RK1 w - -|f3e5 g6g2|521|arbibjcoaa|Kangaroo_Defense_Keres_Defense|game/i1k8QxUA#25|322
+eLI7c|r4rk1/pb1nqppn/1p2p2p/2p1P3/2P4N/2PQ4/P1B2PPP/R1BR2K1 b - -|d7e5 d3h7|689|arbibjabco|Kangaroo_Defense_Keres_Defense|game/SRfKKTbn/black#32|301
+wJo0i|rn3r2/2ppqppk/1p6/3Q4/p7/2P1PN2/P4PPP/R4RK1 b - -|b8c6 d5h5 h7g8 f3g5 e7g5 h5g5|1523|cncqab|Kangaroo_Defense_Keres_Defense|game/DwqZXrxl/black#28|220
+FBJdR|rnbq1rk1/pp1p1ppp/4pn2/2p3B1/1bPP4/2N2N2/PP2PPPP/2RQKB1R b K -|f6e4 g5d8|799|cncoaa|Kangaroo_Defense_Keres_Defense|game/VvUT5C95/black#12|868
+No4JQ|rn1q1rk1/pbpp2pp/1p2p3/5p2/2PPP2n/P1PB1N2/5PPP/R1BQ1RK1 w - -|c1g5 h4f3 d1f3 d8g5|967|cnarabcp|Kangaroo_Defense_Keres_Defense|game/9u913OwF#21|231
+OkugM|rnbqk2r/4npp1/3pp2p/p1p1P3/P1P5/2P2N2/4BPPP/1RBQK2R b Kkq -|d6e5 d1d8 e8d8 f3e5|1318|cnbeaacp|Kangaroo_Defense_Keres_Defense|game/OYZl0Jp9/black#22|365
+Jxxuo|r1bkr3/1p1p2Qp/p7/q1P1Np2/1nP1n3/4P1P1/1P3P1P/1BKR3R b - -|a5c5 d1d7 c8d7 g7d7|1615|bibkabcp|Kangaroo_Defense_Keres_Defense|game/4Okn79ls/black#38|3319
+2bvuf|r1b1k2r/ppp2ppp/2B1pn2/3q4/1Q1P4/B1P1P3/P4PPP/R3K1NR b KQkq -|d5c6 b4e7|819|bibjabco|Kangaroo_Defense_Keres_Defense|game/iqDcgRWa/black#22|382
+zrmLB|r1bq3k/pp4pB/2p2r1p/4R3/2pP4/2P5/P1Q2PPP/5RK1 b - -|d8c7 e5e8 f6f8 e8f8|573|arbibkabcp|Kangaroo_Defense_Keres_Defense|game/hoDHPppV/black#36|378
+zHmQ4|rn2k2r/pbpp1ppp/1p2p3/4N3/2PPn3/P1P1P1Pq/1B3P1P/R2QKB1R b KQkq -|e4f2 e1f2 h3f5 e5f3|2097|cmbbaqaacp|Kangaroo_Defense_Keres_Defense|game/F6elYJSp/black#28|268
+uOSVB|r3q1k1/1p1b1pp1/p2p1n1p/2pPr3/2P1PR2/2P3QP/P2NB1P1/5RK1 b - -|f6e4 d2e4 e5e4 f4f7 e8e5 g3e5 e4e5 f7d7|1978|cmabcr|Kangaroo_Defense_Keres_Defense|game/yWVl03Da/black#38|299
+HDGPi|rn2r1k1/pp3pp1/2pp1q1p/5b2/2PPPQ1P/2PB1N2/P5P1/R3K2R w KQ -|e4e5 f5d3 f4f6 g7f6|1854|cmaqabascp|Kangaroo_Defense_Keres_Defense|game/IZjBnX1F#31|398
+OOsGT|r1bqk1nr/ppp2ppp/4p3/3p4/1bPn4/1QN5/PP1BPPPP/R3KBNR w KQkq -|b3b4 d4c2 e1d1 c2b4|989|cnapaacp|Kangaroo_Defense_Keres_Defense|game/mlhNVpo5#11|378
+8SxGq|r1b1k2r/pppp1ppp/3b1n2/3Pq3/2B5/2N1P3/PP1B1PPP/R2Q1RK1 w kq -|a1b1 e5h2|721|arbibjcoaa|Kangaroo_Defense_Keres_Defense|game/EsZkBu6q#25|305
+8Uk08|r4rk1/pqp1npp1/4b2p/2p1P3/2p1PB2/P4N2/nP1RBPPP/1Q1R2K1 b - -|a2c3 b2c3 b7b1 d1b1|1222|cnaqabcp|Kangaroo_Defense_Keres_Defense|game/nkUJwrrq/black#36|215
+ZH8SW|rnb1k2r/p1pp2p1/1p2pq1p/5p2/1bPP4/2N1PN2/PP3PPP/R2QKB1R b KQkq -|d7d6 d1a4 c8d7 a4b4|1046|cmapabcp|Kangaroo_Defense_Keres_Defense|game/f3sfO1He/black#16|68
+y2sEa|q6r/p3kppp/1p2pn2/2p5/Q1Pn4/2b3P1/PP2PP1P/R1B2RK1 w - -|b2c3 d4e2|875|arcsbibjabco|Kangaroo_Defense_Keres_Defense|game/azYDaAEo#27|69
+ghhhR|r1b1k1nr/ppppqppp/8/3Pn3/1b6/2N5/PP1BPPPP/R2QKBNR w KQkq -|f2f4 e5d3|1325|bibjcoaaas|Kangaroo_Defense_Keres_Defense|game/vq4FvgEF#13|131
+SMrul|r1bq1rk1/p2nnppp/1p6/3pP3/3P4/3Q1N2/P4PPP/RBB1K2R b KQ -|a7a5 d3h7|825|arbibjcoaa|Kangaroo_Defense_Keres_Defense|game/cxLN8m3Z/black#24|70
+2BpVk|r1b1k1nr/pp3pp1/2p1n2p/4QP2/2P5/2Nq4/PP4PP/R4R1K b kq -|d3c4 f5e6 c8e6 e5g7 e8c8 g7h8|1579|cmalcqabaw|Kangaroo_Defense_Keres_Defense|game/ck7RIkeL/black#34|66
+ZxaIM|r1bqk2r/2n1np2/2p1p3/pp6/1P1PP3/P1NB1N1P/6P1/R2Q1RK1 w kq -|f3e5 d8d4 g1h1 d4e5|1546|cmapabcp|Kangaroo_Defense_Keres_Defense|game/g5NAFsjQ#33|88
+7EFVO|r1bqk1nr/pp1p1ppp/4p3/8/2Pn4/B1P5/P3PPPP/R2QKB1R w KQkq -|c3d4 d8a5 d1d2 a5a3|875|cnapabcp|Kangaroo_Defense_Keres_Defense|game/0ef6CcjD#15|120
+T1kma|rnq1k2r/1pp2pp1/pb1p1n2/3Pp3/2P1PP1p/P1NB3b/1P1BN1P1/R2Q1R1K w kq -|g2h3 c8h3|509|arbibjabco|Kangaroo_Defense_Keres_Defense|game/wXyE8LY3#35|450
+vG2Vp|rn2k1r1/pbpp1p1p/1p2p2p/8/2PP2q1/2P1PN2/P1Q1BPPP/R4RK1 w q -|g2g3 b7f3 e2f3 g4f3|1146|cmabcp|Kangaroo_Defense_Keres_Defense|game/OcykVwbx#23|198
+XI1JZ|r2q1rk1/p1p1npp1/bp1p3p/2nP4/2PQPP2/1B6/PB2N1PP/R4RK1 b - -|c7c6 d4g7|494|arbibjabco|Kangaroo_Defense_Keres_Defense|game/uGOouDax/black#32|196
+xOFWK|rnbqr1k1/pp1pnppp/4p3/8/2Pp4/B1P1PN2/P3BPPP/R2QK2R w KQ -|c3d4 d8a5 d1d2 a5a3|959|cnapaacp|Kangaroo_Defense_Keres_Defense|game/c8Ok2X2q#17|1406
+Qiw2z|r1b1k2r/pp1p1p2/3Bp2p/6p1/1qPn4/2n5/P1QNPPPP/R3KB1R w KQkq -|d6b4 d4c2|782|aqbibjcoaa|Kangaroo_Defense_Keres_Defense|game/JTDXlMLR#25|167
+ImXj8|r1b1k2r/ppppnppp/4q3/4Nn2/Q1P5/2P3P1/P3PPBP/R1BR2K1 w kq -|g2b7 c8b7 a4d7 e6d7|1139|cmaqaacp|Kangaroo_Defense_Keres_Defense|game/x8sQekOD#27|67
+BBN65|r2qk2r/2pn1ppp/1p2p3/p7/P1BPPn2/B1P2P2/2Q2P1P/R4RK1 w kq -|c2d2 d8g5 g1h1 g5g2|1586|arbibkabcp|Kangaroo_Defense_Keres_Defense|game/lja4nOfM#27|64
+NpeDg|rn2k2r/pbp2qpp/1p1pN3/5p1Q/2PPn3/2B1P3/PP3PPP/R3KB1R b KQkq -|f7h5 e6g7 e8d7 g7h5|1095|cmapabcp|Kangaroo_Defense_Keres_Defense|game/IUCfzKP1/black#24|195
+clrWq|rn1q1rk1/pp4pp/8/2p1N3/4p1b1/2b1P3/PPQ2PPP/R1B1K2R w KQ -|c2c3 d8d1|582|bibjabco|Kangaroo_Defense_Keres_Defense|game/bKz1LcAU#25|125
+fRVYN|r4r1k/pbp3pp/1p1ppnq1/P7/2PP2N1/B1P1P3/4BPP1/R2Q1RK1 w - -|g4f6 g6g2|1330|arbibjabco|Kangaroo_Defense_Keres_Defense|game/qm6lIyou#35|106
+XZGSX|r1b1k2r/pp3ppp/2n1p3/2qn4/8/P1B1PN2/1PQ2PPP/3RKB1R w Kkq -|b2b4 c5c3 c2c3 d5c3|1284|cnaacp|Kangaroo_Defense_Keres_Defense|game/AvzKWiHs#25|156
+fgL2S|r3r1k1/ppp2ppp/6q1/8/3P1P2/B1P2P1b/P3P2P/R2QR1K1 w - -|g1f2 g6g2|872|bibjabco|Kangaroo_Defense_Keres_Defense|game/W3Xh7TB5#33|55
+DdDKB|rn1q1rk1/p1pp2p1/1p2p2p/8/2PPB2n/2P2P2/P1Q2P1P/R1B1R1K1 b - -|h4f3 e4f3 f8f3 c2e4 f3f8 e4a8|1491|cmayapcqabaw|Kangaroo_Defense_Keres_Defense|game/m4kig0m9/black#26|76
+natxo|r1bqk1nr/pp3ppp/2n1p3/8/2BP4/4PN2/P4PPP/R1BQK2R w KQkq -|c4b5 d8a5 f3d2 a5b5|1040|cmapaacp|Kangaroo_Defense_Keres_Defense|game/qJvv7SUc#17|160
+JjQ3A|r1bq1rk1/ppp2pp1/2n1p2p/3n4/3P1B2/2PQPN2/P1B2PPP/R3K2R b KQ -|d5f4 d3h7|605|bibjabco|Kangaroo_Defense_Keres_Defense|game/FfJYpPnA/black#22|137
+x0Sc1|4k2r/3p1ppp/1q2p3/3nP1B1/1P1P4/1Qr2N2/5PPP/R4RK1 b k -|c3b3 a1a8 b6b8 a8b8|609|bibkabcacp|Kangaroo_Defense_Keres_Defense|game/4xFYGChB/black#34|217
+X1fk4|r4rk1/pbp3pp/1p1ppnq1/5p2/2PP1P2/PP1QP2P/1B1nB1P1/R4RK1 w - -|d3d2 g6g2|992|arbibjabco|Kangaroo_Defense_Keres_Defense|game/7WdCIo8o#35|158
+hUc14|rn4k1/pp2n2p/3pN1p1/2pP1q2/2P5/2PQB3/P5PP/5RK1 b - -|f5d3 f1f8|495|bibjabco|Kangaroo_Defense_Keres_Defense|game/2gacw8OR/black#36|444
+JGifw|rn3rk1/ppp2ppp/8/q3p3/2PPQ3/3B4/P5PP/2B2RK1 b - -|b8c6 e4h7|609|arbibjabco|Kangaroo_Defense_Keres_Defense|game/C5ayT7Bc/black#36|239
+otAp3|2kr2nr/pppbqpp1/2np3p/4p3/2PP1B2/1QP1PN2/P3BPPP/1R3RK1 b - -|e5f4 b3b7|741|bibjabcoat|Kangaroo_Defense_Keres_Defense|game/ukYF39Xr/black#22|168
+yc5w2|r1br2k1/pp3p1p/4p3/q3np2/5R2/P3P3/1PQNBPPP/4K2R w K -|f4a4 d8d2 a4a5 d2c2|1609|cncsabcp|Kangaroo_Defense_Keres_Defense|game/Zuj0IWRK#33|349
+621GV|r1b1k1nr/pp1p1ppp/2n1p3/2B5/2PPP3/2q5/P3KPPP/R2Q1BNR b kq -|c3c4 e2d2 c4c5 d4c5|2254|cnbbaacpaw|Kangaroo_Defense_Keres_Defense|game/lMVvGpaQ/black#16|176

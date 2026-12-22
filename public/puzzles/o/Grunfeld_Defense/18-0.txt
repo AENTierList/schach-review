@@ -1,0 +1,200 @@
+w2ORR|r1br2k1/pp2ppbp/6p1/2q5/3NP3/2P1Q3/P3BPPP/R2R2K1 b - -|e7e5 d4e6 d8d1 a1d1 c5e7 d1d8 e7d8 e6d8|1811|cmabcr|Grunfeld_Defense_Exchange_Variation|game/fJNgdoow/black#30|12122
+eFPgL|r4rk1/ppq1pBbp/6p1/n7/3P4/BQ2PP1P/P4P2/2R3K1 b - -|g8h8 c1c7 a5b3 f7b3|1810|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/caoTXUM8/black#34|2111
+UxQZ7|r2q1rk1/pp1bppbp/6p1/n7/3PP3/1B2BP2/P3N1PP/R2Q1RK1 w - -|b3a4 a5c4 e3f2 c4b2 d1b3 b2a4|1805|cncqcsaa|Grunfeld_Defense_Exchange_Variation|game/JzuY3jbO#27|3914
+ch4Yu|rnbr2k1/pp2ppbp/5np1/q3Q3/2B2B2/2N1P3/PP2NPPP/R4RK1 b - -|b8c6 e5a5 c6a5 f4c7 a5c4 c7d8|1808|cmayapcqab|Grunfeld_Defense_Brinckmann_Attack|game/KcbSW3UR/black#24|2576
+rGr8u|2r2rk1/pp2ppbp/2n2np1/8/2Pq4/2N2B1P/PB2QPP1/R4RK1 b - -|c6a5 c3d5 d4c4 d5e7|1819|cmarcsabcp|Grunfeld_Defense_Three_Knights_Variation|game/6Odz0HMB/black#28|1470
+eqIXs|rnb2rk1/pp2ppbp/6p1/8/2BPP3/5N2/q2B1PPP/2RQK2R b K -|a2b2 c1b1 b2a3 d2b4 a3b4 b1b4|1852|cncqaaaw|Grunfeld_Defense_Exchange_Variation|game/SZL64iAP/black#24|11518
+z9cwI|r1bq1r2/pp3pk1/2n2np1/3N4/2P4Q/8/PP2PPP1/2KR1B1R b - -|f8h8 h4h8 d8h8 h1h8 g7h8 d5f6|1878|cmcqaa|Grunfeld_Defense_Three_Knights_Variation|game/kmqaDXLt/black#30|3364
+IQtr5|2r2rk1/pp3pbp/4p1p1/2Rq2N1/3P4/1P2Q3/P4PPP/5RK1 b - -|g7d4 e3h3 d5g5 c5g5|1835|cncsabcp|Grunfeld_Defense_Three_Knights_Variation|game/jgiTHYJC/black#38|1700
+oSeaL|r3qrk1/pQB1ppb1/1n2bnpp/8/2pP4/2N1PN2/PP2BPPP/2R1K2R w K -|h2h3 e6c8 b7a8 b6a8|1810|cmcsctabcpaw|Grunfeld_Defense_Brinckmann_Attack|game/Pd0fXmiI#23|1579
+a36mm|r3r1k1/p3Rpbp/6p1/4P3/8/4BQP1/q4P1P/5RK1 b - -|a7a5 e5e6 a2e6 e7e6|1813|cmabcp|Grunfeld_Defense_Exchange_Variation|game/sGAI5WWL/black#36|1896
+TzMOp|r1br1k2/pp2ppbp/n1P3p1/6B1/2PNp3/4P3/PP3PPP/2KR1B1R b - -|b7c6 g5e7 f8e7 d4c6|1837|axcnbecsabcp|Grunfeld_Defense_Three_Knights_Variation|game/VUPXHMw6/black#24|14269
+cI2Hi|r2r2k1/pp3pbp/2n3p1/2pqPb2/8/2B1PN1P/PP2BPP1/R2Q1RK1 w - -|f3h4 d5e4 h4f5 d8d1|1898|cmamabcp|Grunfeld_Defense_Three_Knights_Variation|game/9bg2fK2J#27|4765
+OtBIm|r2r2k1/p4pbp/2p3p1/2P1p1B1/2P1p3/4P3/PP2bPPP/1R2K2R w K -|g5d8 e2d3 d8a5 d3b1 e1d2 b1d3|1874|cmaccq|Grunfeld_Defense_Three_Knights_Variation|game/m8ualIfD#29|2517
+omaJO|3rk2r/pp2pp1p/6p1/2p2bB1/2P5/4PB2/Pb4PP/3R1RK1 b k -|b7b6 f3c6 f5d7 d1d7 d8d7 f1d1|1860|cmcqabasau|Grunfeld_Defense_Stockholm_Variation|game/18dxJuLa/black#34|2163
+g9UKe|r1bq1rk1/pp2ppbp/1n4p1/8/3p1B2/1P1BPN2/P4PPP/2RQ1RK1 w - -|f3d4 e7e5 f4e5 g7e5|1808|cnapaacp|Grunfeld_Defense_Brinckmann_Attack|game/UBHd6PGS#27|1241
+svFDa|r4rk1/p2R1pbp/1p2pqp1/8/2B1P3/1Q5P/P4PP1/3R2K1 b - -|a8d8 e4e5 d8d7 e5f6|1848|cmabcp|Grunfeld_Defense_Exchange_Variation|game/gc17orkx/black#36|2022
+SDZaZ|rn1r2k1/pb3p1p/6pb/1Bp2q2/2P5/4RN2/P2B1PPP/3Q1RK1 w - -|e3e5 b7f3 e5f5 f3d1 f5d5 d8d5|1819|cncqab|Grunfeld_Defense_Exchange_Variation|game/dp1GNq7W#35|3958
+tq1CD|rn1qk2r/pp2ppbp/2p3p1/6B1/2PPp1b1/4P3/PPQ1NPPP/3RKB1R w Kkq -|c2e4 d8a5 e2c3 a5g5|1812|cmapaacp|Grunfeld_Defense_Stockholm_Variation|game/g5WWynBD#19|2586
+VsQ8z|r2r2k1/pp1q1pbp/4p1p1/8/Q2nP3/4BN1P/P4PP1/R2R2K1 w - -|d1d4 d7a4 d4a4 g7a1|1860|cncsabcp|Grunfeld_Defense_Exchange_Variation|game/XqazhpWQ#35|7099
+ggo5K|q2r2k1/p1p1ppbp/6p1/4n3/2pP4/2N1BPPb/PP2P2P/R2Q1RK1 w - -|f1e1 e5g4 e3f2 g4f2 g1f2 g7d4|1880|cmaxarcqab|Grunfeld_Defense_Three_Knights_Variation|game/hKyphjHa#27|3613
+WaOPc|2rq1rk1/pb2npbp/1p2p1p1/4P3/2BP4/4BN2/P2Q1PPP/2RR2K1 w - -|f3g5 c8c4 c1c4 d8d5 f2f3 d5c4|1843|axcncqabau|Grunfeld_Defense_Exchange_Variation|game/fcNDE0H7#31|13060
+Lcgl9|r4rk1/pp3pbp/2n1p1p1/q3P3/3P2b1/1Q2BN2/P3BPPP/2R2RK1 b - -|f8d8 b3b7 g4f3 e2f3 c6d4 e3d4|1853|cncqab|Grunfeld_Defense_Exchange_Variation|game/7BTz8svr/black#28|1451
+4UIei|2rq1rk1/1p1bBp1p/p5p1/2QPb3/2B5/2P1P3/P4PPP/R4RK1 w - -|c5b4 c8c4 b4c4 d8e7|1835|cmbcabcp|Grunfeld_Defense_Three_Knights_Variation|game/vvoJOeqR#31|3137
+g554e|r2q1rk1/pp2ppbp/8/2P4Q/2p1P3/2Nn2PP/PP1B1P2/R4RK1 w - -|h5g4 d3e5 g4d1 d8d2 d1d2 e5f3 g1g2 f3d2|1801|axcnamapabaucr|Grunfeld_Defense_Other_variations|game/LQEzRZVP#31|1993
+7hKLO|r4rk1/pQp1ppbp/1n1q1np1/8/3P2b1/2N1PN2/PP2BPPP/R1B1K2R w KQ -|e1g1 g4c8 b7a8 b6a8|1883|cmabcpaw|Grunfeld_Defense_Three_Knights_Variation|game/sutbMSR1#21|10153
+u8zwh|r2q3k/pQ4bp/n2P2p1/2p2bp1/4r3/2P2N2/P3BPPP/3RR1K1 b - -|g7c3 f3g5 d8g5 b7a8|1830|cmbccsctabcp|Grunfeld_Defense_Russian_Variation|game/VvCdyEb9/black#38|13905
+vghM8|2bq1rk1/3nppbp/r5p1/3N4/3N4/4P3/P4PPP/2RQ1RK1 b - -|g7d4 c1c8 d4c5 c8d8|1830|cmabcp|Grunfeld_Defense_Other_variations|game/oSZYfpd3/black#34|6526
+jEZfj|r1br2k1/pp3pbp/4p1p1/8/1B2P3/8/P3BPPP/2RR2K1 b - -|c8d7 b4e7 d8c8 c1c8 a8c8 d1d7|1871|cmcqab|Grunfeld_Defense_Exchange_Variation|game/r9I3wDVd/black#34|5165
+JJYcI|1r3rk1/pb2pp1p/2p3p1/8/3PP3/1R3N2/P4PPP/5RK1 b - -|c6c5 f1b1 b7e4 b3b8 e4b1 b8b1|1812|cmaccqbf|Grunfeld_Defense_Exchange_Variation|game/nPxwNfrJ/black#34|12923
+ptA6d|3r4/1p1rppkp/6p1/n1P5/p2N4/PbR1P3/1P2BPPP/5RK1 w - -|e2d1 b3d1 f1d1 e7e5|1872|cnabcp|Grunfeld_Defense_Brinckmann_Attack|game/z8j1HNHV#37|1662
+B0Xlq|r7/pp2pkbp/2n3p1/q7/3PP1b1/4B3/P1Q2PPP/R4RK1 b - -|c6d4 e3d4 g7d4 c2c4 g4e6 c4d4|1875|cmapcqab|Grunfeld_Defense_Exchange_Variation|game/lAaaL8ir/black#30|1714
+jW53L|r1b2rk1/pp2ppbp/2n3p1/q1pP4/4P3/2P1B2P/P1Q2PP1/R3KBNR w KQ -|d5c6 a5c3 c2c3 g7c3 e3d2 c3a1|1890|cnapcqab|Grunfeld_Defense_Other_variations|game/72YP7xkd#21|1280
+rohha|3r1rk1/pb1qBpbp/1p4p1/4P3/2BP1P2/1Q4P1/P6P/R4RK1 w - -|e7d8 d7d4 f1f2 d4a1 c4f1 f8d8|1895|cnbcapcqab|Grunfeld_Defense_Exchange_Variation|game/X0apA2pl#37|17566
+StpHN|r4rk1/1p3pbp/p1n1p1p1/2PqP3/3B4/2P2N1P/P4PP1/R2Q1RK1 b - -|c6e5 d4e5 g7e5 d1d5 e6d5 f3e5|1807|alcnamcqab|Grunfeld_Defense_Exchange_Variation|game/qCSUagce/black#34|3963
+EUYiS|r2q1rk1/pp1b1pbp/n3pnp1/1N1p4/3P1B2/P3PN2/1P3PPP/2RQKB1R w K -|f3e5 d7b5 f1b5 d8a5|1869|cnabcp|Grunfeld_Defense_Brinckmann_Attack|game/UZ2oadFM#21|11179
+axLpJ|r1bq1rk1/1ppn1pbp/p5p1/1N2P3/2p2B2/6P1/PP2PPBP/R2Q1RK1 w - -|b5c7 d8c7 e5e6 d7e5|1818|cnbbaqabcp|Grunfeld_Defense_Three_Knights_Variation|game/RrvG9tK8#23|9017
+I3C59|3q2kr/3n1pbp/1pQ3p1/3Np3/1B1Pb3/4P3/PP3P1P/2KR4 b - -|d7b8 d5e7 d8e7 c6c8 e7f8 b4f8|1838|cmapcqabau|Grunfeld_Defense_Other_variations|game/3irhMH1T/black#36|1145
+x6tPf|2rq1r1k/pp4bp/4QBp1/8/3Pb2N/4P3/P4PPP/2R2RK1 b - -|g7f6 c1c8 d8c8 e6e4|1899|cnabcp|Grunfeld_Defense_Three_Knights_Variation|game/3p6t877l/black#38|5858
+mM1MR|2r3k1/pp1qp1bp/6p1/2p5/2nPP1P1/2P1B2P/P3N1P1/R1Q3K1 w - -|d4c5 d7d3 e3f2 d3e2|1802|cnabcp|Grunfeld_Defense_Exchange_Variation|game/lHjLUdc0#33|7694
+p892d|r4rk1/pb2qpbp/1p3np1/2p3B1/4P3/2N2N2/PPQ2PPP/R4RK1 b - -|b7e4 g5f6 e4c2 f6e7|1827|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/jRMzFjMb/black#32|17151
+nUdsY|r2q1rk1/pp3p2/7p/2pBb1p1/4P1b1/6Q1/PP3PPP/R3K2R w KQ -|g3e5 f8e8 e5c3 d8d5|1885|cmabascp|Grunfeld_Defense_Three_Knights_Variation|game/k2Hs0RNX#33|1008
+ppBeT|1r2k2r/p2npp1p/6p1/2q5/4Q3/4P3/PP1B1PPP/R3K2R b KQk -|b8b2 a1c1 e8g8 c1c5|1847|cnabcp|Grunfeld_Defense_Three_Knights_Variation|game/Ybp9zOGv/black#28|15382
+LIDLB|r1b2rk1/pp3p1p/1q3bp1/3Nn3/8/4PN2/PP3PPP/1R1QKB1R b K -|e5f3 d1f3 b6a5 b2b4 a5a2 d5f6|1869|cmcqcsaa|Grunfeld_Defense_Stockholm_Variation|game/vpQW4jvj/black#24|1666
+aXP1f|r4rk1/pp2ppbp/2p2np1/q2n4/3P4/2N1PN1P/PPQ2PPB/R3K2R b KQ -|f6e4 c2e4 d5c3 b2c3 a5c3 e1e2|1813|cnbbaqcqab|Grunfeld_Defense_Brinckmann_Attack|game/Z6wRnEsK/black#28|6718
+f6G5B|r1b2rk1/ppq2pbp/1n2p1pB/3nP1N1/3p4/2NB3P/PP1Q1PP1/R4RK1 w - -|h6g7 d4c3 b2c3 g8g7|1875|cnbeabcp|Grunfeld_Defense_Smyslov_Defense|game/by9XPMjJ#33|3124
+6lLmC|rnb2rk1/1p2ppbp/p5p1/3q4/3p1B2/4PN2/PP2BPPP/R2Q1RK1 w - -|f3d4 e7e5 d4f5 d5d1 f5e7 g8h8 a1d1 e5f4 e7c8 f8c8|1835|cnapaacr|Grunfeld_Defense_Three_Knights_Variation|game/iuIciFhm#21|5278
+zP3S4|r4rk1/pQp1ppbp/1n1q1np1/8/3P2bP/2N1PN2/PP2BPP1/R1B1K2R w KQ -|e1g1 g4c8 b7a8 b6a8|1818|cncsabcpaw|Grunfeld_Defense_Three_Knights_Variation|game/VXWHlQAf#21|6372
+hiolv|3rr1k1/ppqn1pbp/2p2np1/4p3/PPBPN3/B3PQ1P/5PP1/R2R2K1 b - -|f6e4 c4f7 g8h8 f7e8|1800|cmapcsabcp|Grunfeld_Defense_Smyslov_Defense|game/nZEbbRz9/black#32|1719
+UvmDb|3r1rk1/pp2ppbp/2n3pB/q7/3P4/2P2B2/P2Q1PPP/R4RK1 b - -|c6d4 c3d4 a5d2 h6d2|1818|cnabcp|Grunfeld_Defense_Three_Knights_Variation|game/0B4CE2Fm/black#30|1283
+GuyLq|r2r2k1/pbR1ppbp/6p1/8/q2NP3/4BP2/P2Q2PP/3R2K1 b - -|d8d4 e3d4 a8d8 c7b7 g7d4 g1h1|1813|cmbbcqab|Grunfeld_Defense_Exchange_Variation|game/AhxdrA1E/black#36|1586
+jjofP|2rr2k1/p2qppbp/1pn3p1/1Q6/P1NP1B2/4P3/5PPP/2R2RK1 w - -|a4a5 c6d4 b5d7 d4e2 g1h1 d8d7|1827|cnapbecqabau|Grunfeld_Defense_Stockholm_Variation|game/3fGY2cDI#35|1115
+tXBqD|r4rk1/pp1b1pbp/1qn2np1/8/1P1Np3/P1N1P1Q1/4BPPP/R1B2RK1 w - -|c3a4 c6d4 e3d4 d7a4|1834|cnamabcp|Grunfeld_Defense_Three_Knights_Variation|game/HHaFgTlu#37|15056
+Uq3Z7|rn3rk1/pp2pp1p/6p1/3q4/2NP4/1QP5/P4PPP/R4RK1 b - -|f8c8 c4b6 d5b3 a2b3|1826|cmcsabcp|Grunfeld_Defense_Three_Knights_Variation|game/37vEI66n/black#30|11274
+Lf5hD|r4rk1/p3pp1p/2p3p1/8/4P1b1/1Qb1qN2/P3B1PP/2R2R1K b - -|c3d4 f3d4 e3b3 a2b3 g4e2 d4e2|1833|cmcqcsab|Grunfeld_Defense_Exchange_Variation|game/4dGx2JGY/black#38|12006
+5UAZP|r2r2k1/pp2ppbp/2n3p1/q3P3/3P4/8/PB1NQPPP/R4RK1 b - -|c6e5 d2b3 a5b6 d4e5|1800|cmabcp|Grunfeld_Defense_Exchange_Variation|game/hryae7kH/black#30|1818
+TH7iW|3rr1k1/ppp4p/5pp1/3nN3/3PNq2/8/PPQ2PPP/R4RK1 w - -|e5g6 f4e4 c2e4 e8e4|1820|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/QJk7KkUe#37|5438
+KCaHC|5rk1/pp2ppbp/8/qnPrP3/5p2/2P1Q3/PBB2P1P/R3K2R w KQ -|e3e4 d5e5 e1g1 e5e4|1804|cnabascp|Grunfeld_Defense_Other_variations|game/DRwe6S5Q#37|1427
+BQupP|3q1r2/pb3pkp/1p2pnp1/6Q1/3PP3/3B1N2/P4PPP/2R3K1 b - -|f6e4 d3e4 d8g5 f3g5 b7e4 g5e4|1803|cmcqab|Grunfeld_Defense_Exchange_Variation|game/x1uqz07c/black#36|12487
+xQOFY|r2r2k1/pp1bppb1/6p1/q7/3PPN2/1B2P3/P5P1/R2Q1K1R w - -|f4g6 a5a6 f1g1 a6g6|1841|cmapcsabcp|Grunfeld_Defense_Exchange_Variation|game/4EZbTFOZ#37|13117
+7aSyn|rn1q1rk1/p1p1ppb1/6p1/1N3b2/2BPn3/3Q1N2/PP3PP1/R1B1K2R w KQ -|f3h4 e4f2 d3f3 f2h1|1822|cmakcsabcp|Grunfeld_Defense_Three_Knights_Variation|game/0lB1tMti#23|1979
+b3EPf|rqb2rk1/1p3pbp/5np1/1NB1n3/PP2p3/4P3/4BPPP/R2Q1RK1 b - -|e5d3 c5d6 b8d6 b5d6|1848|cmapcsaacpaw|Grunfeld_Defense_Three_Knights_Variation|game/jqk6LbWw/black#34|6974
+yUIuH|r3r1k1/p4pbp/3Q2p1/1p4B1/1n1P4/4P3/Pq1NKPPP/R6R w - -|h1b1 b2d4 d6d4 g7d4 b1b4 d4a1|1811|cmcqabasaw|Grunfeld_Defense_Three_Knights_Variation|game/nGegqBvt#35|14408
+3u43R|r1br2k1/pp5p/4ppp1/q1pPb1B1/4P3/2P5/P2QBPPP/2R2RK1 w - -|f2f4 e5d4 g1h1 f6g5|1810|cmcsabcp|Grunfeld_Defense_Exchange_Variation|game/ekLa7Wbw#31|7557
+MAphw|r4rk1/pp1qp1b1/7p/3pP2Q/3n1N2/2N1B3/PP3PP1/2KR4 b - -|d7f5 d1d4 f5h5 f4h5|1864|cnaqcsabcp|Grunfeld_Defense_Three_Knights_Variation|game/IhesfVqD/black#36|1585
+i66fI|1rb2rk1/3n1pbp/pp2p1p1/q1p1P3/3P1N2/BQP5/P3BPPP/R4RK1 b - -|f8e8 a3b4 c5b4 c3b4|1895|cncsabaucp|Grunfeld_Defense_Exchange_Variation|game/4P62aBfI/black#30|4365
+R6RnQ|r2r2k1/p3ppbp/6p1/8/Nn2nB2/2R1P3/PP2NPPP/4KB1R w K -|f2f3 g7c3 e2c3 b4c2 e1e2 d8d2|1841|aocqcsbiblab|Grunfeld_Defense_Brinckmann_Attack|game/2Ja4Pi0J#31|5860
+ogVF1|r2q1rk1/pp3p1p/2p1p1p1/3n4/3bP3/5BPP/PP1B2P1/R2Q1R1K b - -|d4b2 e4d5 b2a1 d1a1|1854|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/YTJ8036R/black#32|4061
+czj3X|r4rk1/pp1qppbp/2n3p1/3n1b2/3P4/2N1BNPP/PP3PB1/R2QR1K1 b - -|f5h3 g2h3 d7h3 c3d5|1845|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/HTZV8hkv/black#26|2668
+YLM65|r1r3k1/pp1nppb1/6p1/3P4/1q2PQ2/2N2P2/PP2BP2/2R1K2R w K -|e1g1 b4b2 c1b1 b2c3|1877|cncsabcp|Grunfeld_Defense_Three_Knights_Variation|game/VbtwONIc#33|6593
+db7TZ|rnbqk2r/ppp1ppbp/1n4p1/8/2BPP3/2N2N2/PP3PPP/R1BQK2R b KQkq -|c8g4 c4f7 e8f7 f3g5 f7e8 d1g4|1897|cmakaxamcqaaau|Grunfeld_Defense_Three_Knights_Variation|game/W2ZhuSoZ/black#14|15366
+VOWb7|rn2k2r/ppp1ppbp/6p1/5b2/3Pq3/1Q2BN2/PP3PPP/R3KB1R b KQkq -|b8d7 f3g5 f5e6 g5e4 e6b3 a2b3|1802|cncqab|Grunfeld_Defense_Three_Knights_Variation|game/jj7yHzP6/black#18|1678
+OgiaO|r2q2k1/pp3pbp/2p2np1/3Pr3/8/P1NQP3/1P3PPP/R1BR2K1 b - -|f6d5 e3e4 d8e8 e4d5 e5e1 d1e1|1897|cncqab|Grunfeld_Defense_Three_Knights_Variation|game/32gmfMur/black#28|5873
+VH7Qm|r1bqr1k1/p4p1p/n4bp1/2pP4/1p2P3/P1N3N1/1PQ2PPP/R3KB1R w KQ -|f1a6 b4c3 a6c8 c3b2|1827|ajcnabcp|Grunfeld_Defense_Stockholm_Variation|game/sQGeiZRP#27|4364
+5sKhm|2r2rk1/4ppbp/1p4p1/5bB1/4n3/2NR1N2/PP3PPP/R5K1 w - -|c3d5 e4g5 d5e7 g8h8 e7f5 g5f3|1881|cmcqab|Grunfeld_Defense_Stockholm_Variation|game/Fj75YujD#35|2600
+z5o7z|rnb1kb1r/ppB1pp2/6pp/8/2Pqp3/8/PPQ1PPPP/R3KBNR b KQkq -|c8f5 a1d1 b8c6 d1d4|1813|cmaacp|Grunfeld_Defense_Stockholm_Variation|game/IrlEMJVR/black#16|7400
+3mAF5|r2r4/pp1k1pb1/4p1pp/3PP3/2n5/2B2N2/P4PPP/2RR2K1 b - -|e6d5 e5e6 f7e6 c3g7|1874|cnamabcp|Grunfeld_Defense_Exchange_Variation|game/KW2WiyiX/black#38|10580
+v5fll|r1bq1rk1/pp2pp1p/2n3p1/2P5/2B1P3/5N2/P2B1PPP/Q3K2R b K -|c8e6 d2h6 d8a5 f3d2 f7f6 c4e6|1805|cmbbcqab|Grunfeld_Defense_Exchange_Variation|game/L28Qxe81/black#24|11010
+9HHZv|r2qk2r/pp2pp1p/1bn3p1/8/Q3P3/5P2/P2B1PBP/1R2K2R b Kkq -|d8d3 b1b6 a8d8 b6b2|1873|cnabcp|Grunfeld_Defense_Exchange_Variation|game/4aA7o1tV/black#28|8660
+iSo9j|r4rk1/pb2pp1p/1p4p1/8/3qP3/3B1Q1P/P2R1PP1/3R2K1 b - -|a8d8 d3a6 d4d2 d1d2|1862|cmcsabcp|Grunfeld_Defense_Exchange_Variation|game/bWBomb79/black#34|6434
+7c2bi|5rk1/pp2ppbp/6p1/q2Pn3/4P3/4B3/P3BPPP/2Q1K2R w K -|c1d2 e5f3 g2f3 g7c3|1833|aycncsabasaucp|Grunfeld_Defense_Exchange_Variation|game/hsXR0aCd#33|14823
+crFBp|2r1r1k1/1b1qppbp/ppn3p1/3P4/Q1B1P3/B4N2/P4PPP/2RR2K1 b - -|b6b5 d5c6 d7c6 c4f7|1817|cnamabcp|Grunfeld_Defense_Exchange_Variation|game/BzgVYo7n/black#36|5752
+65O0x|r4rk1/p1p1ppbp/1p4p1/n2q4/3P1B2/1P2PN1P/P3QPP1/R3K2R w KQ -|f4c7 d5c6 e1g1 c6c7|1827|cmabcp|Grunfeld_Defense_Brinckmann_Attack|game/9fhsDOEA#25|8582
+ve2Jp|2rqk2r/pp2ppbp/4b1p1/3p4/3P4/3BPNP1/PPQ2PP1/2R1K2R w Kk -|d3b5 e8f8 c2c8 e6c8|1804|cnbbabcp|Grunfeld_Defense_Three_Knights_Variation|game/3JRA84di#31|1560
+QYPs7|r4rk1/1b3pbp/p3p1p1/1p6/3PP3/PQN1q2P/BP4P1/3R1R1K b - -|g7d4 f1f3 e3g5 d1d4|1879|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/YjVMO4Op/black#38|2551
+BBRtA|r5k1/pbBnprb1/4Nnpp/qp6/8/4PN2/PP3PPP/2RQ1RK1 b - -|b7f3 d1f3 a5a2 f3a8|1841|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/yX1MZYqZ/black#32|1071
+QSsLk|rn4k1/pb2pB1p/1p4p1/4b3/8/2P3B1/P5rP/R4R1K b - -|g8f8 f7d5 f8e8 d5b7 g2g3 h2g3|1838|cnambaapcqcsab|Grunfeld_Defense_Other_variations|game/NqnNLDGJ/black#36|1123
+4JyQw|rn4k1/p3pp1p/b5p1/2pr4/B7/4PN2/PR3PPP/2R3K1 b - -|b8d7 a4c6 d5d6 c6a8|1818|cnapcsabcp|Grunfeld_Defense_Three_Knights_Variation|game/RIuq6b7N/black#38|2728
+QWr8d|1r3rk1/pR3p1p/2n3p1/8/3bP3/5P2/P2B1P1P/4KB1R w K -|f1a6 b8b7 a6b7 f8b8 b7c6 b8b1 e1e2 b1h1|1876|cmaycsabauavcr|Grunfeld_Defense_Exchange_Variation|game/rNO48HeH#33|13703
+zP1Qv|r2q1rk1/pp1npp2/2p2bpp/4Pb2/2BP4/2N2N1P/PPQ2PP1/2R1K2R w K -|c4d3 f5d3 c2d3 d7e5 f3e5 f6e5|1809|cmcqab|Grunfeld_Defense_Three_Knights_Variation|game/ste5BAZh#29|1488
+LTNj2|r2r2k1/pR2ppbp/2n3p1/8/P2Pb3/4PNBP/q3BPP1/3Q1RK1 w - -|f3g5 c6d4 e3d4 e4b7|1856|cmamabcp|Grunfeld_Defense_Three_Knights_Variation|game/d4TjroK5#35|14862
+nQVf1|r3r1k1/pp3pbp/2n3p1/1BR1P3/5B2/4PP2/qP3P1P/2Q1K2R b K -|g7e5 b5c6 e5f4 c6e8|1854|cncsabcp|Grunfeld_Defense_Three_Knights_Variation|game/3oiyZ9zl/black#30|1021
+HAV0l|rnbr2k1/pp2ppbp/5np1/q1P5/2B2B2/2N1PN2/PP1Q1PPP/R3K2R w KQ -|b2b4 d8d2 b4a5 d2c2|1873|cmcsabcp|Grunfeld_Defense_Three_Knights_Variation|game/zgHNhg00#19|12508
+3RJ8F|rn3rk1/pp2ppbp/5np1/q1PP4/5B2/2N1PP2/PP3P1P/R2QKB1R w KQ -|d1d4 f6d5 d4d5 g7c3 b2c3 a5c3|1832|cmbcamcqabas|Grunfeld_Defense_Three_Knights_Variation|game/kiIvPyrk#19|1320
+V0F6N|r4r1k/pp4bp/6p1/5p2/2BnR1bq/6N1/PB3PP1/R2Q2K1 w - -|e4g4 h4g4 d1g4 f5g4|1820|cmabcp|Grunfeld_Defense_Other_variations|game/QyLsSlEt#35|3963
+G6Q5g|r3qrk1/pb2p1bp/1p4p1/2pPnpB1/B1P1p3/2N1P3/PP1Q1PPP/R4RK1 b - -|e5c4 d2e2 e8f7 e2c4|1890|cmabcp|Grunfeld_Defense_Stockholm_Variation|game/Rm88HQ5N/black#30|15591
+JShdH|rn2k2r/ppp1ppbp/5np1/4qbN1/2P1p3/2N1B3/PP2QPPP/2KR1B1R b kq -|h7h6 d1d8 e8d8 g5f7 d8c8 f7e5|1869|cmaxbcapcqaaau|Grunfeld_Defense_Three_Knights_Variation|game/oQWkLCtc/black#18|5268
+HLsXW|r1br2k1/pp2pp1p/6pB/8/3b4/8/PP2BPPP/3R1RK1 b - -|b7b6 e2f3 a8b8 h6f4|1822|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/JFj3cX54/black#30|6021
+qA6ap|r4rk1/pp2p1bp/1n1q2p1/3Pn3/4pB2/1RN3QP/PP2BPP1/R5K1 w - -|a1d1 f8f4 g3f4 e5f3 e2f3 d6f4|1828|cmamarcqabau|Grunfeld_Defense_Three_Knights_Variation|game/lyE1nvJO#35|1934
+S9R62|rnqr2k1/p3ppbp/bp4p1/2p5/3PP3/2P1BN2/P3BPPP/1R1QR1K1 w - -|d1c2 c5d4 e2a6 b8a6|1820|cmabcp|Grunfeld_Defense_Exchange_Variation|game/xV6kSvYW#25|2446
+R50W0|r1b1r1k1/1p3p1p/p5p1/8/2Bq4/1QR5/PP3PPP/5RK1 b - -|d4f6 c3f3 c8f5 g2g4 b7b5 c4d5|1872|cncqab|Grunfeld_Defense_Three_Knights_Variation|game/ltzVbbvU/black#36|6587
+Wsj2s|3r1rk1/pbq2pbp/1p4p1/2pBn3/Q3P3/2P3B1/P3NPPP/R3R1K1 w - -|a4a7 d8d5 e4d5 f8a8 a7a8 b7a8|1852|cmaycqabauaw|Grunfeld_Defense_Exchange_Variation|game/c12C1rF4#33|6203
+jhWl6|Bnb2rk1/p3ppbp/1p4p1/4P3/2q5/2p5/3B1PPP/1R1QNRK1 w - -|b1c1 c8a6 e1f3 c4f1|1865|cmcsaabfcp|Grunfeld_Defense_Exchange_Variation|game/0vI2Wze3#31|3474
+iDkcx|r1br2k1/pp2ppbp/6p1/q2n4/NnB5/1PB1PN2/P2Q1PPP/R3K2R w KQ -|c3b4 d5b4 d2d8 a5d8|1801|cnabcp|Grunfeld_Defense_Three_Knights_Variation|game/qj3bFRNt#27|371
+exdUy|1r1qkb1r/pbp1pp2/1p3npp/3P4/1PP1p3/2Nn2P1/P2BNPBP/R2Q1K1R b k -|d3b2 d1b3 b2c4 b3c4|1887|cmabcp|Grunfeld_Defense_Other_variations|game/Wla7CKJz/black#24|435
+NJZ8y|r2qr1k1/p4pbp/2n2np1/8/3p4/1PN2N2/PB1Q1PPP/2RR2K1 w - -|f3d4 c6d4 d2d4 e8e1 d1e1 d8d4|1878|cmbccqab|Grunfeld_Defense_Three_Knights_Variation|game/iIJOXBni#33|944
+KdyR6|r1br2k1/pp2ppbp/6p1/q7/2QNP3/2P1B3/P4PPP/R2R2K1 b - -|a7a6 d4b3 d8d1 a1d1 a5h5 d1d8|1829|cmcqab|Grunfeld_Defense_Exchange_Variation|game/uqEN4IH1/black#30|753
+QSO0D|r4rk1/pp2ppbp/2n3p1/q2B4/3pP3/B1P2Q2/P4PPP/R2R2K1 w - -|d5c6 a5a3 c6b7 a8b8|1830|cnabcp|Grunfeld_Defense_Exchange_Variation|game/dBQ8RCo7#27|264
+4kggf|r4rk1/1bq1p1bp/p5p1/1pP1p3/1P3B2/2Q5/P3BPPP/R3R1K1 w - -|f4e5 g7e5 e2c4 b5c4|1802|cmabcp|Grunfeld_Defense_Russian_Variation|game/b4CzEjM2#35|355
+YcDyL|rn1qkb1r/ppp1pp1p/6p1/5bB1/2PPp1P1/8/PPQ1PP1P/R3KBNR b KQkq -|e4e3 g4f5 e3f2 e1f2|1827|cnaacp|Grunfeld_Defense_Stockholm_Variation|game/x3KAFjMU/black#14|570
+6XerB|r1b1k2r/pp3pbp/2n3p1/3qP3/7B/3BPN2/P4PPP/R2QK2R b KQkq -|c6e5 d3b5 e5c6 d1d5|1861|cnamcsaacp|Grunfeld_Defense_Three_Knights_Variation|game/CmI4Jh5C/black#24|966
+oqHSJ|rn3rk1/ppp1ppbp/6p1/3q1b2/3P4/4PN2/PPQ2PPP/R1B1KB1R w KQ -|f1c4 d5f3 g2f3 f5c2|1844|cmaacp|Grunfeld_Defense_Exchange_Variation|game/zB99ZEgB#17|341
+XsJ1d|r2qk2r/pp2ppbp/2n3p1/2pPP3/6b1/2P2N2/P3BPPP/R1BQK2R b KQkq -|c6e5 f3e5 g7e5 e2g4|1832|cmalamabcp|Grunfeld_Defense_Exchange_Variation|game/OXtOdS3b/black#20|528
+zGACE|r6r/1p1kp2p/5pp1/p2PP3/1n6/q4N1P/P2B1PP1/QR4K1 b - -|b4c2 b1b7 d7c8 a1b1|1848|cncsabcp|Grunfeld_Defense_Exchange_Variation|game/j27YE7E6/black#36|785
+O0akO|3r1r1k/pp2Npbp/8/q1P4p/6n1/4B3/PP3PPP/2RQ1RK1 w - -|d1b3 a5c7 g2g3 c7e7|1833|cmcsabcp|Grunfeld_Defense_Three_Knights_Variation|game/YvsQr645#35|608
+pZ2sA|r1bq1r1k/pp2p1bp/5np1/3P1pB1/8/1Q2PP1P/PP1N4/2KR1B1R b - -|d8d5 g5f6 d5c6 f6c3|1814|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/b5WiDA9a/black#30|204
+H8KNk|r1b2rk1/1pq2pbp/pn3np1/4p3/P1B5/1QN1PN2/1P1B1PPP/R4RK1 w - -|f3e5 b6c4 b3c4 c7e5|1847|cmbeabcp|Grunfeld_Defense_Three_Knights_Variation|game/ffKI1Vxb#27|290
+rHvpr|r2q1rk1/pp2ppbp/4b1p1/7P/1Q1pPN2/2N1B3/Pn3PP1/R3KB1R w KQ -|f4e6 f7e6 e3g5 d4c3|1827|cmcsabcp|Grunfeld_Defense_Exchange_Variation|game/KItVWqVr#31|2184
+QC7PF|2br2k1/4pp1p/6pB/2Q5/1p2P3/2b2N2/P4PPP/3q1RK1 w - -|c5e7 d1f1 g1f1 c8a6 f1g1 d8d1 f3e1 d1e1|1838|axbqbibmabaucr|Grunfeld_Defense_Exchange_Variation|game/M32pEazL#37|571
+bP4bt|3r2k1/1pq1ppbp/pn4p1/2n5/2b1N3/4PN1P/PPB2PP1/R1B1Q1K1 b - -|c4a2 a1a2 c5e4 c2e4 c7c4 e4b1 d8c8 c1d2|1872|cmbbaqabcr|Grunfeld_Defense_Three_Knights_Variation|game/Cs4Mblbs/black#34|407
+DeYgc|2r3k1/p1q2pbp/4rnp1/1B6/P1p5/2N1P2P/1P2QPP1/1R1R2K1 w - -|e3e4 a7a6 b5a6 e6a6|1815|cmabcp|Grunfeld_Defense_Brinckmann_Attack|game/UkVPNhHO#37|1516
+P2YG5|r2r2k1/1p2ppbp/pqn1b1p1/3PP3/5P2/4BN2/P2QB1PP/R4RK1 b - -|d8d5 e3b6 d5d2 f3d2|1805|cmabcp|Grunfeld_Defense_Exchange_Variation|game/gsaEjICy/black#30|525
+0VQVb|r1b2k1r/pp2pBbp/6p1/4q1B1/4P3/1Q6/P4PPP/3R2K1 b - -|g7f6 g5h6 f6g7 d1d8|1827|bibkabcp|Grunfeld_Defense_Exchange_Variation|game/ZPTl1NRN/black#30|422
+howEG|r1br2k1/pp2ppbp/2n3p1/q1P5/3NP3/2P1B3/P2Q1PPP/2R1KB1R b K -|a5c5 d4c6 d8d2 e3c5|1852|cmamaacp|Grunfeld_Defense_Exchange_Variation|game/yy7rz9z3/black#24|664
+oqrwG|r2r2kb/p3pp1p/1p4pB/n1pPP3/q1b2Q2/5N1P/P3BPP1/3R1RK1 b - -|c4b3 a2b3 a4f4 h6f4|1855|cncsabcp|Grunfeld_Defense_Exchange_Variation|game/LwivK2rM/black#38|1047
+iHvdj|2r1r1k1/1p1q1pbp/p1n3p1/5b2/2pP4/1QP1PNBP/P3BPP1/3R1RK1 w - -|b3a4 c6d4 a4d7 d4e2 g1h2 f5d7|1874|cmcqabau|Grunfeld_Defense_Three_Knights_Variation|game/LyDfppE1#33|1488
+t0hvf|2r3k1/p3ppbp/2n3p1/2B5/3P1Q2/2P1PN2/q4PPP/1r1B1RK1 b - -|a2c4 f3d2 c4d3 d2b1|1815|cnapcsabcp|Grunfeld_Defense_Exchange_Variation|game/btAoNKUA/black#34|465
+q0TMq|3rr1k1/ppp2p1p/6p1/5b2/2Bn4/B1Q5/1P1K1PPP/q2R2NR w - -|d1a1 d4b3|1866|baanbibjabcoca|Grunfeld_Defense_Stockholm_Variation|game/1GjT28eg#31|505
+b4hzV|2r2rk1/pp2pp1p/6p1/8/2Bn1P1q/B5Q1/P4P1P/2R2RK1 b - -|c8c4 g3h4 d4f3 g1h1|1877|cnaqcsabcp|Grunfeld_Defense_Three_Knights_Variation|game/RCJPFcZ2/black#38|372
+2HDYf|3rk2r/pp2ppbp/2b3p1/3q4/3P4/1P3N1P/P4PP1/R1BQ1RK1 b k -|g7d4 d1d4 d5d4 f3d4|1882|cmabcp|Grunfeld_Defense_Exchange_Variation|game/a02YKTME/black#26|639
+2GnXN|rnb2rk1/pp2pp1p/6p1/q1pP2B1/2P1p1P1/4P3/Pb2KP1P/1R1Q1BNR b - -|a5a2 d1c2 c8g4 f2f3|1806|cmbbabcp|Grunfeld_Defense_Stockholm_Variation|game/dbAvdoQe/black#22|244
+1sgRX|r1br2k1/p3ppbp/1p4p1/7q/1P1PP3/5N2/P2QBPPP/R4RK1 w - -|f3e5 h5e5 d4e5 d8d2|1809|cncsctabcp|Grunfeld_Defense_Exchange_Variation|game/boQ4Mssd#29|222
+0Tz95|r1bq1rk1/pp3p1p/4p1p1/8/2B1P3/4BQ1P/P4PP1/3R2K1 b - -|d8c7 f3f6 c7e5 f6e5|1816|cnabcp|Grunfeld_Defense_Exchange_Variation|game/GRKC0WWn/black#30|391
+QN9mq|rnb2rk1/p3pp1p/1p4p1/8/2BN4/4P3/PP3PPP/2R1K2R b K -|b8d7 c4d5 c8a6 d5a8|1824|cmabcp|Grunfeld_Defense_Exchange_Variation|game/taazmnJP/black#28|212
+UQCVe|1rr3k1/p3ppbp/2n1b1p1/8/5Q2/3qPN1P/PP3PP1/R1BB1RK1 w - -|d1a4 b8b4 a4c6 b4f4|1804|cmabcp|Grunfeld_Defense_Exchange_Variation|game/6o0LIpek#33|272
+uE5DC|r4rk1/1p2ppbp/1qn3p1/p1PQ1b2/3p4/P4N2/1P2BPPP/1RB2RK1 b - -|f8d8 d5f5 g6f5 c5b6 d4d3 e2d1|1876|cmbbcqab|Grunfeld_Defense_Three_Knights_Variation|game/w3peNDBl/black#28|710
+NXVkI|rnb3k1/ppp1ppbp/6p1/6B1/2P1N3/2q1P3/P3BPPP/1R1R2K1 b - -|c3e5 d1d8 g7f8 g5h6 b8d7 b1d1|1863|cmapcqabas|Grunfeld_Defense_Three_Knights_Variation|game/NztizmiJ/black#26|259
+V5GEB|2r2rk1/1p2ppbp/p1P3p1/4PbN1/5P2/q7/P3B1PP/2RQ1RK1 w - -|c6b7 a3e3 g1h1 c8c1 d1c1 e3e2|1803|cmcqab|Grunfeld_Defense_Exchange_Variation|game/EWLS0zf4#35|441
+XN2sF|3r1rk1/pp1qppbp/n4np1/3b4/2p2NP1/2N4P/PP3PBK/R1BQ1R2 w - -|f4d5 f6d5 d1d5 d7c7|1876|cmabcp|Grunfeld_Defense_Other_variations|game/j9zapAh3#31|758
+8l2zY|rnb2rk1/pp2ppbp/2p3p1/3q4/3P4/4PN2/PP1B1PPP/2RQKB1R b K -|d5a2 f1c4 a2b2 c1b1 b2a3 d2b4 a3b4 b1b4|1834|cmaaawcr|Grunfeld_Defense_Three_Knights_Variation|game/VLRbgZHM/black#18|954
+2Ojfs|r1b2rk1/pp1n1pbp/2p1p1p1/q1PpN3/3PnPP1/2N1P2P/PPQ5/R1B1KB1R b KQ -|b7b6 e5c6 a5c3 b2c3|1845|cnabcpaw|Grunfeld_Defense_Three_Knights_Variation|game/HwGVa0LU/black#22|396
+vj3cy|r4rk1/p3p2p/1p1q4/n2PbB2/3B4/6P1/P4P1P/2RQ1RK1 b - -|e5d4 f5e6 g8h8 d1d4|1849|cnbearcsabcp|Grunfeld_Defense_Exchange_Variation|game/gTBT4OAW/black#38|8341
+n2NQL|r4rk1/pb5p/1p2pbp1/3q2P1/3P1P2/3QB1N1/P4R1P/R5K1 b - -|f6g5 f4g5 f8f2 g1f2|1839|cmabcp|Grunfeld_Defense_Exchange_Variation|game/dAILXyc3/black#38|285
+VOTYi|2b1r1k1/p3npbp/1p2p1p1/3qP1B1/3P4/5N1P/P2QBPP1/3R2K1 w - -|e2c4 d5c4 d1c1 c4a6|1807|cmaqabcp|Grunfeld_Defense_Exchange_Variation|game/xTz782KH#37|1063
+XR92T|r1bq2k1/pp2prb1/1np2npp/4N3/3P1B2/1QN1P3/PP3PPP/R4RK1 b - -|f6d5 e5f7 g8f7 e3e4|1815|cmabascp|Grunfeld_Defense_Three_Knights_Variation|game/CNVWOrta/black#24|384
+iE2Yz|r4rk1/pp2ppbp/4q1p1/8/8/5B2/P2B1PPP/R2QK2R w KQ -|d1e2 g7a1 e2e6 f7e6|1800|cmaqabcp|Grunfeld_Defense_Exchange_Variation|game/VRFbnq6T#35|1011
+N1gLn|rn3rk1/pp2ppbp/6p1/q1pP4/2P3P1/2n1BN2/PP4P1/R2QKB1R w KQ -|b2c3 a5c3 e1f2 c3a1 d1a1 g7a1|1823|cmapcqab|Grunfeld_Defense_Lutikov_Variation|game/ZeIalcKp#23|252
+CVVbX|r1bqr1k1/1ppn1pbp/p1n3p1/2PN4/1P1p4/P3PNBP/5PP1/R2QKB1R b KQ -|d4e3 g3c7 d7f6 c7d8|1808|cmaacpaw|Grunfeld_Defense_Brinckmann_Attack|game/vwPuv3rt/black#24|511
+lrNTd|r1bqr3/p5kp/1p3pp1/n1pP4/2P1N3/3B4/P2B1PPP/Q4RK1 b - -|c8f5 e4f6 d8f6 d2c3 f6c3 a1c3|1871|cmcqabasau|Grunfeld_Defense_Exchange_Variation|game/rjJNBnWO/black#36|339
+WpasB|r4rk1/2p1ppbp/p1n3pB/1p1qPb1P/3P4/1PN2N2/n2QBPP1/2KR3R w - -|c3a2 d5b3 d2b2 g7h6|1873|cncsabcp|Grunfeld_Defense_Three_Knights_Variation|game/sBMHGTEO#35|730
+Kl8vV|1r3rk1/2p1ppbp/6p1/1B2P3/P1p2P2/R1NqP1P1/1P5P/2Q1K3 b - -|f7f6 c3d5 d3d5 b5c4|1825|cncsabasaucp|Grunfeld_Defense_Three_Knights_Variation|game/0XKd62o6/black#38|354
+rExhG|rnbqk2r/pp3pbp/5Np1/2p5/2P1p3/6N1/PP1B1PPP/R2QKB1R b KQkq -|d8f6 d2c3 f6c3 b2c3 g7c3 e1e2|1804|cmcqab|Grunfeld_Defense_Other_variations|game/Dc1Je05h/black#22|509
+tFELE|rn3rk1/pp3pbp/4bnp1/2p5/N1P5/1P3N2/1P2B1PP/R1B2RK1 b - -|b7b6 a4b6 b8c6 b6a8|1836|cmcsaacpaw|Grunfeld_Defense_Other_variations|game/p4PaBieA/black#26|309
+v4C4h|r2r4/pb1qppkp/1pn3p1/8/2BPP3/6N1/P2Q1PPP/2RR2K1 b - -|d7d4 g3f5 g6f5 d2g5 g7f8 d1d4|1814|cmamcqabau|Grunfeld_Defense_Exchange_Variation|game/OZHVlvLP/black#34|599
+TsnvZ|2r1r1k1/1p2Qpbp/p3b1p1/3q4/3P4/4PN2/P3BPPP/RR4K1 w - -|e7b7 c8c1 b1c1 d5b7|1807|cmbcabcp|Grunfeld_Defense_Stockholm_Variation|game/1Vzp0WoY#35|2681
+NEYo6|5r1k/ppp1Q1bp/1n4p1/1B6/3q4/2Nb3P/PP3PP1/R3K2R w KQ -|e7e3 d4e3 f2e3 g7c3 b2c3 d3b5|1810|cmamcqab|Grunfeld_Defense_Exchange_Variation|game/aS5e2AkA#33|633
+OWHcY|r1br3k/1pq1pBbp/p1n2np1/8/3P4/1QN1BN1P/PP3PP1/R3R1K1 w - -|f7e6 c6a5 b3b4 c8e6 e3f4 c7f4|1859|cmcqab|Grunfeld_Defense_Three_Knights_Variation|game/nNvprc6Z#31|630
+YmAJD|r4rk1/p3p2p/1p2PppQ/n7/2p1PP2/q1P5/P3B1PP/R4RK1 b - -|a3c3 f4f5 a8d8 f5g6|1885|cnabcp|Grunfeld_Defense_Three_Knights_Variation|game/BxnFSHOI/black#36|297
+cRnA6|rn1q1rk1/5pbp/p3p1p1/1p1bP3/3P4/2P2N2/2Q1BPPP/R1B2RK1 w - -|e2b5 a6b5 a1a8 d5a8|1817|cmaqabcp|Grunfeld_Defense_Russian_Variation|game/dcQ5OWvb#31|919
+RB5jC|r2N1rk1/ppp2pbp/6p1/8/3P4/2P1P3/P2BbPPP/R4RK1 w - -|f1e1 e2a6 d8b7 a6b7|1810|cmabbfcpaw|Grunfeld_Defense_Opocensky_Variation|game/fgkymssK#27|631
+aZqvS|r1b1k2r/pp2ppbp/1q4p1/1B6/8/1Q6/PP3PPP/R1B2RK1 b kq -|c8d7 b5d7 e8d7 b3f7|1851|cnabcp|Grunfeld_Defense_Exchange_Variation|game/F6QG9SF5/black#26|546
+1Ijs6|2rq1rk1/p3ppbp/1p3np1/3PNb2/8/1QN1B2P/PP3PP1/R4RK1 b - -|f6d7 e5c6 c8c6 d5c6|1885|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/c3hrCAmt/black#32|922
+SdfZ1|r1q2rk1/1p3pbp/2b1p1p1/p5Q1/Pn2NB2/8/1P2BPPP/2RR2K1 b - -|h7h6 e4f6 g8h8 g5h4|1838|cncsabcp|Grunfeld_Defense_Russian_Variation|game/PWyrFtdd/black#38|214
+tnCG8|r2r2k1/p3pp1p/6p1/qppPbb2/8/2P4P/PB1QBPP1/R3K2R b KQ -|d8d5 d2d5 e5c3 e1f1|1877|cmbbapabcp|Grunfeld_Defense_Exchange_Variation|game/9wSMvPXD/black#32|497
+ReJRe|3r1rk1/p4pbp/2b1p1p1/1NP1q3/4P3/1QP1B3/P4PPP/2R2RK1 w - -|b5d6 d8d6 c5d6 e5e4 f2f3 e4e3|1828|alcnarcqab|Grunfeld_Defense_Exchange_Variation|game/hLAlStMo#35|445
+G8Klo|r3r1k1/p2b1pb1/p5pB/2pP4/7Q/P1q2N1P/5PP1/3R1RK1 b - -|c3a3 h6g7 g8g7 f3g5 e8h8 h4f4|1887|cncqab|Grunfeld_Defense_Russian_Variation|game/gHtCP39e/black#38|500
+hM2mJ|r2q1rk1/pR2ppbp/2n3p1/8/3PP1b1/5N2/P3BPPP/2BQ1RK1 b - -|c6d4 f3d4 g4c8 b7b4|1886|cmbbaacp|Grunfeld_Defense_Exchange_Variation|game/nkPZTfdA/black#24|493
+3Wee9|r4k1r/pp1R1bb1/n1p4p/5ppB/1PP2N2/6P1/P3P2P/2KR4 b - -|f7h5 f4e6 f8e8 e6g7|1872|cnbcabcp|Grunfeld_Defense_Stockholm_Variation|game/2SsG4zGG/black#38|123
+k5gI7|r2q1rk1/pp2ppbp/6p1/6B1/3PB3/5b2/PQ3PPP/R3K2R w KQ -|e4f3 g7d4 b2b4 d4a1|1852|cncsabcpav|Grunfeld_Defense_Exchange_Variation|game/JGwsocLb#29|148
+Cbt3w|r1bqr1k1/pp3pbp/2pP1np1/8/4P3/2NQ4/PP2BPPP/R1B1K2R b KQ -|f6e4 c3e4 c8f5 f2f3|1848|cmbbcsaacp|Grunfeld_Defense_Russian_Variation|game/wcGsArii/black#26|196
+H9GUY|r2q2k1/pp1n1rb1/2p1p3/6p1/2BP4/2P5/PB3PPP/R2QK2R w KQ -|c4e6 d8e7 d4d5 c6d5|1873|cmabascp|Grunfeld_Defense_Three_Knights_Variation|game/1DW5FVNy#29|63
+aWUme|r5k1/pp1q1pb1/5npp/3p3r/1P3N2/P3PPP1/1B4bP/R2Q1RK1 w - -|f4h5 f6h5 g1g2 g7b2|1866|cmamabcp|Grunfeld_Defense_Other_variations|game/hq0UjmdB#35|129
+7X2NW|r2q2k1/pp2p2p/6p1/8/2nbPBP1/2P5/P5PP/R4QK1 w - -|c3d4 d8d4 g1h1 a8f8 f4h6 f8f1|1805|cmaccq|Grunfeld_Defense_Exchange_Variation|game/S4ANin2W#33|147
+RMkia|r2qr1k1/pb2p1b1/4PpN1/1p4B1/2pn4/2P2Q2/5PP1/R3KB1R w KQ -|f3b7 d4c2 e1e2 d8d3|1804|apbibkabcp|Grunfeld_Defense_Three_Knights_Variation|game/hxneHuHS#35|717
+48l18|r2q1rk1/pp2ppbp/6p1/3PN3/4P3/8/P3bPPP/1RBQ1RK1 w - -|e5f7 e2d1 f7d8 d1c2|1858|cmcsabcp|Grunfeld_Defense_Exchange_Variation|game/jXk1cRYx#27|162
+Pblds|r2qr1k1/4ppbp/p5p1/npBP4/1Q1NP3/1b1B1P2/6PP/2R2RK1 b - -|e7e6 d4b3 a5b3 b4b3|1809|cmabcp|Grunfeld_Defense_Exchange_Variation|game/iARN7Fsd/black#38|129
+hRJhC|r1br2k1/pp2pp1p/1q4p1/4b3/3P4/4B2P/P3BPP1/1R1Q1RK1 b - -|b6a5 b1b5 a5b5 e2b5|1842|cmabcp|Grunfeld_Defense_Exchange_Variation|game/0GveDKbr/black#32|141
+H2hM2|r2k3r/ppqnp1Qp/6p1/8/2BpP3/2P4P/P4PP1/R3K2R b KQ -|c7c4 g7h8 d8c7 h8d4|1892|cmaqabcp|Grunfeld_Defense_Exchange_Variation|game/QjOy6m7s/black#28|58
+OYDg7|3r2k1/pbp1pp1p/6p1/4P3/8/4P1P1/PP3P1P/R1B3K1 w - -|g1f1 b7f3 c1d2 d8d2|1899|cmacbfcp|Grunfeld_Defense_Exchange_Variation|game/OXisH2qW#33|103
+NjIfI|r1b2rk1/pp3pbp/2n3p1/1q2p1N1/8/2B3P1/PP2PPBP/R2Q1RK1 b - -|f8d8 g2c6 b5b6 c6d5|1893|cncsabcp|Grunfeld_Defense_Three_Knights_Variation|game/OncaxhgH/black#26|90
+HsCom|r2r2k1/p4pbp/bp3np1/2pP4/2P2B2/3B1N2/P2K1PPP/2R4R w - -|a2a4 f6d5 c4d5 d8d5|1844|cnabascp|Grunfeld_Defense_Exchange_Variation|game/v6ihAK6S#35|179
+w8fKj|2q2rk1/p3ppbp/1p4p1/3Pn3/1Qp1P3/2P1BP2/P3KP1P/R6R w - -|b4e7 c8h3 h1g1 h3f3|1875|cmabcp|Grunfeld_Defense_Exchange_Variation|game/Rq9HHCaH#33|432
+zrYe7|r4rk1/pp2ppb1/2n3pp/6N1/1q2nBP1/1B2P2P/PP2QP2/2R2RK1 w - -|c1c4 b4d2 e2d2 e4d2|1810|cncsabcp|Grunfeld_Defense_Three_Knights_Variation|game/aQwVIL7d#33|101
+VDgfJ|rn3rk1/p2q1p1p/2p3p1/1p2P1B1/2B1P1b1/1QP5/P4PPP/1R2K2R w K -|c4e2 g4e2 e5e6 d7d3|1881|cmabcp|Grunfeld_Defense_Exchange_Variation|game/RzKp2AbM#27|62
+MAnMC|r1br2k1/ppq2pbp/6p1/4p3/2BNP3/6B1/P4PPP/2RQ1RK1 b - -|d8d4 d1d4 e5d4 g3c7|1813|cnabcp|Grunfeld_Defense_Exchange_Variation|game/t2hruCUq/black#30|119
+eKxnj|r1b1k2r/p3ppbp/1q4p1/2p5/3PP3/5N2/PB3PPP/1R1QK2R w Kkq -|d4c5 b6b4 f3d2 g7b2 d1c2 a8b8|1839|cnbbcqab|Grunfeld_Defense_Exchange_Variation|game/T3zlF8Q0#25|60
+IhJB2|1r3rk1/pp2pnbp/6p1/q1p5/3P4/1QP1BB2/P4PPP/R4RK1 w - -|e3g5 c5c4 b3c4 a5g5|1812|cmamabcp|Grunfeld_Defense_Exchange_Variation|game/DGxoiUkX#31|163
+YNYDO|r2q1rk1/2p2pbp/p1n3p1/1p6/3P3P/3BPP2/P1Q2P2/R1B1K2R b KQ -|c6d4 e3d4 d8d4 a1b1|1830|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/Y5xoWQlH/black#30|139
+zJQRG|3r1rk1/pp2ppbp/2n2np1/2q5/5Bb1/P1N1PN1P/1P2BPP1/R1Q2RK1 b - -|g4f5 b2b4 c6b4 a3b4|1856|cnabcp|Grunfeld_Defense_Three_Knights_Variation|game/w85bwF5N/black#26|251
+3qpY8|r4rk1/p3ppbp/n5p1/q1pP4/bp2P3/P1PB1P2/1B2N1PP/R1Q1K2R b KQ -|b4c3 b2c3 g7c3 c1c3 a5c3 e2c3|1881|cmcqab|Grunfeld_Defense_Exchange_Variation|game/r51yJ4hg/black#30|186
+2il3k|r1b3k1/ppp1qpbp/1n2r1p1/3nP3/3P4/2N2N1P/PP2BPP1/R1BQ1RK1 w - -|e2c4 d5c3 b2c3 b6c4|1834|cmabcp|Grunfeld_Defense_Three_Knights_Variation|game/FQxRvM8E#25|175
+T38j3|r1br2k1/pp3p1p/6p1/q3p3/2BBP3/5P2/P5PP/1R1Q1RK1 w - -|d4c3 a5c5 g1h1 d8d1|1842|cnapabcp|Grunfeld_Defense_Exchange_Variation|game/poujAXQI#31|119
+BFDYG|r2q1rk1/pp3pbp/2n1pnp1/8/3P2b1/1QN1BN2/PP2BPPP/R4RK1 b - -|d8d7 f3e5 c6e5 d4e5 g4e2 e5f6 e2f1 f6g7|1875|ajcmabaucr|Grunfeld_Defense_Three_Knights_Variation|game/fhzQpNS3/black#24|179
+kPpOq|2rr2k1/pp2pp1p/1qn3p1/5b2/8/2Q1PN1P/PP2BPP1/R2R2K1 w - -|f3h4 c6d4 e3d4 c8c3|1865|cnamcsabcp|Grunfeld_Defense_Three_Knights_Variation|game/rlWlPQP1#33|162
+frp9R|rn1r2k1/pQ2pp1p/6pB/8/3q2b1/3B4/PP3PPP/R2R2K1 b - -|b8d7 d3e2 d4b6 b7b6|1803|ab|Grunfeld_Defense_Three_Knights_Variation|game/r9ccCuX9/black#30|122
+7vz3J|r2q1rk1/p1p2p1p/6p1/3bn1N1/R1p2P2/2P1P3/4B1PP/Q4RK1 b - -|e5d3 e2d3 c4d3 a4d4|1894|cmcsabcp|Grunfeld_Defense_Three_Knights_Variation|game/Cit334q9/black#34|138
+I8Q9y|2rq1rk1/pb3pbp/1p6/n3PB2/3P4/4B3/P5PP/R2Q1RK1 b - -|a5c4 d1h5 h7h6 e3h6 d8d4 g1h1|1882|cmbbcqaa|Grunfeld_Defense_Exchange_Variation|game/dQ9ILZR8/black#36|141
+Vjz4P|rnbq1rk1/p3ppbp/2p2Pp1/8/3P4/1B3N1P/Pp3PP1/R1BQ1RK1 w - -|f6g7 b2a1q g7f8q d8f8|1806|ajcmabcjcp|Grunfeld_Defense_Three_Knights_Variation|game/8TxTaIIi#23|53
+KKP67|rn1qk2r/1bp1ppbp/p5p1/1p1nP3/3P4/1QN2N2/PP3PPP/R1B1KB1R w KQkq -|f1b5 a6b5 b3b5 b7c6|1806|csab|Grunfeld_Defense_Russian_Variation|game/nYdnT0gS#19|91
+MAahv|r2qk2r/ppp1ppbp/4b1p1/8/1n1n4/P1N2NBP/1P2PPP1/R2QKB1R w KQkq -|a3b4 e6b3 f3d4 b3d1|1812|cmaacp|Grunfeld_Defense_Three_Knights_Variation|game/jn47Qczd#19|329
+b0RzN|r1bq1rk1/1pp1ppBp/pn4pQ/4P3/8/1nN5/PP2NPPP/R3K2R b KQ -|d8d2 h6d2 b3d2 g7f8|1811|cmabcp|Grunfeld_Defense_Stockholm_Variation|game/Cb1ls08j/black#26|146

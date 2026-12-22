@@ -281,6 +281,19 @@ export const mockApis = async (
     endTime: number;
   }[] = [];
   const summaries: Record<string, unknown> = {};
+  let puzzleState: unknown = null;
+  const race = {
+    id: "abcdefgh",
+    seed: 42,
+    isPublic: false,
+    isOwner: true,
+    startsAt: null as number | null,
+    nextId: null,
+    players: [
+      { name: "Drachi", score: 0, me: true },
+      { name: "Anna", score: 0, me: false },
+    ],
+  };
   type F = {
     id: string;
     username: string;
@@ -409,6 +422,21 @@ export const mockApis = async (
           added++;
         }
       return json({ added }, 201);
+    }
+    if (p === "/api/puzzles") {
+      if (req.method() === "PUT") {
+        puzzleState = req.postDataJSON();
+        return json({ ok: true });
+      }
+      return json({ state: puzzleState });
+    }
+    if (p.startsWith("/api/races")) {
+      if (p.endsWith("/start")) race.startsAt = Date.now() + 1500;
+      if (p.endsWith("/score")) {
+        race.players[0].score = req.postDataJSON().score;
+        race.players[1].score = 1;
+      }
+      return json({ race, now: Date.now() });
     }
     if (p === "/api/friends" && req.method() === "GET") return json(friends);
     if (p === "/api/friends" && req.method() === "POST") {

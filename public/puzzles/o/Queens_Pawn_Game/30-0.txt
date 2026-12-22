@@ -1,0 +1,6 @@
+C0QMF|1rbq1rk1/p3bppp/4p3/3pN1Pn/1p1P3P/2PB4/PP1NQP2/2K3RR b - -|b4c3 e2h5 g7g6 e5g6 f7g6 d3g6 c3d2 c1d1 f8f7 g6f7|3088|cnaqarabcr|Queens_Pawn_Game_Zukertort_Variation|game/MB584TH5/black#32|1318
+aB9Rx|5rk1/2p3pp/p1nb2p1/1p1p4/3Pn2q/2P1P2P/PPQ2PPN/R1B2RK1 w - -|h2f3 f8f3 g2f3 d6h2 g1h2 e4g5|3023|cnarcqabau|Queens_Pawn_Game_Anti-Torre|game/DlxsgWKm#33|632
+6JQ9s|2k4r/ppp2ppr/3q4/2bp4/7P/2P2NP1/PP2P1B1/R1BQR2K w - -|c3c4 d6g3 e2e3 h7h4 f3h4 h8h4 h1g1 h4h6|3014|cmbbaoarabascr|Queens_Pawn_Game_Chigorin_Variation|game/wqlYBLAb#33|327
+nvZm3|r3kb1r/p1p2ppp/4pq2/3p4/5B2/P5Q1/5PPP/RR4K1 b kq -|c7c5 f4g5 f8d6 g3d6 f6g5 d6c6 e8e7 c6c7 e7f6 b1b3 h7h6 b3f3 f6g6 f3g3|3017|cmapabasbfcr|Queens_Pawn_Game_Chigorin_Variation|game/Q6kdsfmQ/black#36|452
+BPIdt|q4rk1/1b3ppp/2pbp3/1p2NP1Q/n1pPP3/2P1B1P1/6BP/3R2K1 b - -|a4c3 f5f6 d6e5 d4e5 f8d8 d1c1|3046|cmcqab|Queens_Pawn_Game_Other_variations|game/GOoa5Z9E/black#36|118
+YAn7D|2r2rk1/3n1ppp/1qp1p3/3p1b2/Q1PPnB2/P1P1P3/4NPPP/R3KB1R w KQ -|f2f3 e4c5 d4c5 d7c5 a4b4 c5d3|3044|cmcqabau|Queens_Pawn_Game_Other_variations|game/DdGfQuAP#25|1277

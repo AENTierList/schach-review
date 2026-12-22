@@ -1,0 +1,176 @@
+GirOg|1r1qr1k1/2p2ppp/p1n2b2/1p1p4/3P2R1/2PBBP1P/PP1Q4/2K3R1 b - -|b5b4 g4g7 f6g7 e3h6|2031|cnarabaucp|Blackmar-Diemer_Gambit_Teichmann_Variation|game/9DnUZTTe/black#36|1357
+YLElk|r1b2rk1/ppp3pp/2n1p2q/5pN1/2BP2n1/2P3N1/PP4P1/R1BQ1RK1 w - -|f1f5 h6h2 g1f1 f8f5 g3f5 h2h1 f1e2 h1g2|2073|cnbcapbeaacr|Blackmar-Diemer_Gambit_Netherlands_Variation|game/7Q9N6ELK#27|2319
+r50FO|r4k1r/pp1Q1ppp/1q3b2/2p5/3p1B2/8/PPP2PPP/R3R1K1 b - -|a8d8 f4d6 b6d6 e1e8 d8e8 d7d6|2049|cmbecqabau|Blackmar-Diemer_Gambit_Lemberger_Countergambit|game/AC0rWuMv/black#30|8946
+6sUqA|r2k1b1r/pQ1npppp/5n2/8/5B2/8/q3N1PP/3R1K1R b - -|a2c2 b7a8 c2c8 f4c7 d8c7 d1c1|2091|axcnaqcqabas|Blackmar-Diemer_Gambit_Ryder_Gambit|game/Bb6A8Gxl/black#32|4470
+pDAoP|r3kb1r/pppn1ppp/3qp3/1B1N4/6b1/5N2/PPP2PPP/R1BQ1RK1 b kq -|d6d5 b5d7 d5d7 d1d7 e8d7 f3e5 d7e8 e5g4|2003|cmaxapaacrbg|Blackmar-Diemer_Gambit_Other_variations|game/ok4lYfI8/black#20|4439
+07rR1|2kr1r2/ppp3pp/2n2n2/5b2/1q3B2/1BPp1P2/PP2N1PP/R2QR1K1 b - -|d3e2 d1d8 f8d8 c3b4|2020|cmabatcp|Blackmar-Diemer_Gambit_Other_variations|game/K57zJbku/black#30|2109
+VpsQb|r3kbnr/pp1n1ppp/4p3/4q3/4N3/2B5/PPP1QPPP/R3K1NR b KQkq -|f8b4 c3b4 e5b2 b4c3|2016|cnaacp|Blackmar-Diemer_Gambit_Other_variations|game/NAmpnyG8/black#20|1046
+Wfl1L|rnbRkb1r/pp3p1p/2q1Pp2/1p4B1/8/5Q2/PPP3PP/2K3NR b kq -|e8d8 f3f6 f8e7 f6e7|2086|apbibkabcp|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/TuvqZ45K/black#26|2070
+h8iVc|3rk2r/pp3ppp/2n2p2/q2B4/1b6/2N2P2/PPPQ3P/2KR3R b k -|b4c3 d5c6 b7c6 h1e1|2036|cnabcp|Blackmar-Diemer_Gambit_Other_variations|game/2ytyPNgW/black#30|5770
+RajEj|r4rk1/1RQ2ppp/2n5/p5N1/8/7P/2q3P1/5RK1 b - -|c6b4 f1f7 c2c7 f7c7 f8f6 c7g7|2078|cmcqab|Blackmar-Diemer_Gambit_Pietrowsky_Defense|game/khfmTkNx/black#38|1907
+Rru6P|r2q1rk1/ppp1bppp/2n2n2/4p1B1/3P4/1NPB1Q1P/PP4P1/R4RK1 b - -|e5d4 g5f6 e7f6 f3f5 g7g6 f5f6 d8f6 f1f6|2042|cmabcr|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/hEiHfj2C/black#24|3378
+ZTCC0|r2q1rnk/ppp2p2/4pN1p/n3P2Q/2PP4/P7/1P4PP/R4RK1 b - -|g8f6 f1f6 d8f6 e5f6|2037|cnabcp|Blackmar-Diemer_Gambit_Other_variations|game/EPygHFb1/black#36|1551
+XC0AJ|r2q1rk1/ppp1bppp/4pn2/3n2B1/3P2bQ/2NB1N2/PPP3PP/R4RK1 b - -|h7h6 c3d5 d8d5 g5f6 e7f6 h4g4|2091|alcncqab|Blackmar-Diemer_Gambit_Other_variations|game/BEzhZeG7/black#24|1942
+3hteF|r1b2rk1/pp3pp1/4p2p/3pP1q1/8/3B1Q2/PPP4P/1K1R3R b - -|c8d7 h1g1 g5e5 d1e1 e5e1 g1e1|2020|cncqab|Blackmar-Diemer_Gambit_Ryder_Gambit|game/Qa0r05fn/black#32|1590
+GXi9c|rn1q1rk1/pb6/1p2pp1Q/2bn4/8/3B1N2/PPP1N1PP/R4R1K b - -|d8e7 f3g5 f8f7 g5f7|2007|cncsabcp|Blackmar-Diemer_Gambit_Euwe_Defense|game/2xkOP1uD/black#30|1645
+0K0TL|r2q1rk1/1p1nbpp1/p1p1pn1p/8/3PN2B/3B1Q2/PPP2RPP/5RK1 b - -|f6e4 f3e4 f7f5 e4e6|2013|cmarabcp|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/pii0bddR/black#28|1414
+1ER6C|r1b1r1k1/1pp1bp1p/p1n1q1pB/2n1N1P1/8/2NB2QP/PPP5/2KRR3 b - -|c6e5 e1e5 e7g5 e5g5|2050|cmabcp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/x8OS4KLH/black#38|2141
+0VRdx|2k2b1r/p1p2ppp/2N1pn2/1Q6/8/4q3/PPP1N1PP/4K2R b K -|f6e4 b5b8 c8d7 c6e5 d7d6 e5c4|2055|cncqabat|Blackmar-Diemer_Gambit_Ryder_Gambit|game/yRNLPdOW/black#34|11391
+iLoKB|rnb2rk1/pp2qppp/4pn2/2p5/3P3Q/3B1N2/PPPN2PP/R4RK1 b - -|c5d4 d3h7 f6h7 h4e7|2040|cnarabcp|Blackmar-Diemer_Gambit_Gedult_Gambit|game/Faw5nz2d/black#24|1633
+F4rER|5rk1/3R1ppp/4pn2/1B4B1/1b1Pb3/6Q1/qP4PP/5KNR w - -|g5f6 a2b1 f1e2 b1c2 e2e3 b4d2 e3f2 d2f4 g1e2 f4g3|2068|cmambaabascr|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/kGnNnobh#35|1071
+Q1ci5|r2qk1nr/pp2bppp/4p3/2p2bN1/2Bn4/2N1B3/PPP3PP/R2Q1RK1 w kq -|e3d4 d8d4 d1d4 c5d4|2048|cmapaacp|Blackmar-Diemer_Gambit_Zeller_Defense|game/H36L9aVZ#19|1236
+HEZam|3rkb1r/pB1npppp/8/8/3q4/2N2Q1P/PPP3P1/R3KR2 b Qk -|d7e5 b7c6 e5c6 f3f7 e8d7 a1d1|2092|akcnbccqabasau|Blackmar-Diemer_Gambit_Pietrowsky_Defense|game/twTvy4fI/black#26|18042
+Ff1ZW|rn1q1rk1/pbp2N2/1p1bpn1p/6p1/2BP3B/2P5/PP4PP/RN2QRK1 b - -|f8f7 e1e6 d6h2 g1h2 b7d5 c4d5|2066|cmcqaa|Blackmar-Diemer_Gambit_Gedult_Gambit|game/JJLOPwns/black#24|3433
+0DYVi|r2qkb1r/ppp1pppp/2n2n2/3P4/6b1/2N1BN2/PPP3PP/R2QKB1R b KQkq -|c6e5 f3e5 g4d1 f1b5 c7c6 d5c6|2087|cncqaaau|Blackmar-Diemer_Gambit_Teichmann_Variation|game/XUC9GiNX/black#14|1957
+LVfGQ|r1b1r1k1/pp2nppp/3B4/3P4/8/3B1N2/PP3qPP/R3Q2K b - -|f2e1 a1e1 c8f5 d3b5|2024|cmcsabcp|Blackmar-Diemer_Gambit_Gedult_Gambit|game/j1wDqFSL/black#36|1197
+ebD10|r2qk2r/ppp1bppp/2b1pn2/4N3/3P1B2/2N5/PPPQ2PP/R4RK1 b kq -|f6e4 c3e4 c6e4 e5f7 e8f7 f4c7 e7f6 c7d8|2058|akcnambaabascr|Blackmar-Diemer_Gambit_Gedult_Gambit|game/Y3IMPPWK/black#24|2289
+P3SdJ|rn2qrk1/1pp2pp1/p3b2p/3R4/2Q1N3/2N5/PPP3PP/2K1R3 b - -|e6d5 e4f6 g7f6 c4g4 g8h8 e1e8 f8e8 c3d5|2035|aycnarabaucr|Blackmar-Diemer_Gambit_Other_variations|game/d7q4jJQg/black#32|9157
+YbyqM|r5k1/pQ1b1ppp/4pn2/8/q7/P2n4/1PPR2PP/2K3NR w - -|d2d3 d7c6 b7a8 c6a8|2003|cmabcp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/AyvkjhL5#31|1321
+yE8fR|r2qkb1r/ppp2ppp/2n1p3/8/2BP4/5R2/PPP3PP/R1BQ2K1 b kq -|c6d4 f3d3 d8h4 d3d4 f8c5 c1e3 c5d4 d1d4 h4d4 e3d4|2068|cmabbfcr|Blackmar-Diemer_Gambit_Zeller_Defense|game/I7pSTNv7/black#20|1274
+ZUDRk|r1b1k2r/pp2bppp/2n1p3/6B1/2BP2n1/2N2N2/Pq4PP/2RQ1R1K w kq -|g5e7 g4e3 d1e2 b2e2|2024|ab|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/vxNJovvV#25|2228
+1lBwg|2kr3r/ppp2ppp/2n2n2/6B1/2BPpQ2/q1P4P/P1P4P/1K1RR3 b - -|f6d5 f4f5 c8b8 c4d5|2026|cmabcp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/bLKxfRIq/black#34|13301
+Kw2Gz|rn2k2r/ppp2pp1/4pq1p/5b2/1b1PP3/2N5/PPP1Q1PP/2KR1BNR b kq -|f5g6 e2b5 b8c6 b5b7|2075|cmapaacp|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/d1ahC4CA/black#18|3553
+NHrcG|r2q1rk1/ppp2ppp/1b3pb1/8/2BnNQ2/2P5/PP3PPP/2KR2NR b - -|d4e6 c4e6 d8e8 e6f5 g6f5 f4f5|2058|cmcqaa|Blackmar-Diemer_Gambit_Other_variations|game/6e3xRP3v/black#24|1658
+VoTND|rn1qk2r/pp4pp/2pP1p2/4N3/2B3b1/B1P5/P1P1Q1PP/5RK1 b kq -|g4e2 c4f7 e8f8 d6d7 c6c5 a3c5 d8e7 d7d8q|2062|ajambaaobibmabascjcr|Blackmar-Diemer_Gambit_Lemberger_Countergambit|game/SjTAAnol/black#28|7025
+lEf59|4kb1r/pQ2pp1p/2P5/1B2n1p1/4nKb1/8/PPP3PP/R1B1r1NR w k -|f4e5 f8g7 e5d5 g4e6|2033|bibkabcp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/YNECZZd4#31|7211
+dUSLY|r1bq1rk1/ppp2ppp/2nb4/4p1N1/3P2n1/2NBB3/PPP1Q1PP/R4RK1 b - -|g4e3 d3h7 g8h8 e2h5 c8g4 h5h4 d8g5 h4g5|2053|cmarabcr|Blackmar-Diemer_Gambit_Euwe_Defense|game/6csuxV5v/black#22|1266
+SAl2o|r1q1kb1r/ppp2ppp/2n1Pn2/8/2B2Bb1/2N2Q2/PPP3PP/2KR2NR b kq -|g4f3 e6f7 e8e7 g1f3|2057|ajcmakbeaacp|Blackmar-Diemer_Gambit_Zeller_Defense|game/cMwXbvB9/black#20|1030
+yeYdQ|rn3rk1/pbp1qpp1/1p2p2p/4N3/3PNQ2/2PB4/PP4PP/5RK1 b - -|b8d7 e5d7 b7e4 f4e4|2021|cmabcp|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/8o4d4BWf/black#34|4996
+6jNhi|r2qkb1r/ppp1pppp/2n2n2/3P4/6b1/P1N2N2/1PP3PP/R1BQKB1R b KQkq -|c6e5 f3e5 g4d1 f1b5 c7c6 d5c6|2078|cmcqaaau|Blackmar-Diemer_Gambit_Pietrowsky_Defense|game/OA22gFk3/black#14|2400
+OiD3R|r4rk1/pbp3pp/1pnq1b2/3p1BB1/3P3P/P4N1R/1P1Q2P1/2K1R3 b - -|c6d4 f3d4 f6d4 f5e6 g8h8 d2d4|2070|cmbecqab|Blackmar-Diemer_Gambit_Euwe_Defense|game/WpxEUqju/black#36|4614
+iA81z|r2qr1k1/pbp1bppp/1p2pn2/4Q1B1/2BP4/2P5/PP1N2PP/4RRK1 b - -|f6d5 f1f7 e7f6 g5f6|2087|cmabcp|Blackmar-Diemer_Gambit_Gedult_Gambit|game/NfXEAtG5/black#26|1227
+QnPxl|r4rk1/1pn2ppp/pbp1p3/8/BPP1N3/7P/P4P1P/3RK1R1 b - -|a8d8 e4f6 g8h8 f6d7|2000|cmabascp|Blackmar-Diemer_Gambit_Other_variations|game/4fgnFJ4o/black#32|2125
+m41n4|r1b2rk1/pp1n1p2/2pP3p/q5p1/2BN2n1/2PQp1B1/P1P3PP/R3K2R b KQ -|d7c5 d3g6 g8h8 g3e5 g4e5 g6h6 h8g8 h6g5|2020|cmbcapabasaucr|Blackmar-Diemer_Gambit_Lemberger_Countergambit|game/Xi3KNl1Y/black#34|1574
+SxfZv|rnb1kb1r/pp3ppp/4pn2/q1P5/4p3/2N1BP2/PPP1Q1PP/R3KBNR b KQkq -|f8c5 e2b5 a5b5 f1b5 b8d7 e3c5|2031|cmcqaaas|Blackmar-Diemer_Gambit_Other_variations|game/sXosBWhA/black#14|2599
+105iy|r3k2r/pp3ppp/2pbpn2/3q4/8/3BB3/PPP1QPPP/3R1RK1 b kq -|d5h5 e2h5 f6h5 d3e2 h5f4 d1d6|2065|cmayamcqab|Blackmar-Diemer_Gambit_Other_variations|game/jobCNCOV/black#26|1330
+CoOFK|r4rk1/pbpqbpp1/1p2pn1B/8/3P3Q/2NB4/PPP3PP/R4RK1 b - -|f6e8 h6g5 d7d4 h4d4|2037|cmabcp|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/SDVIA49p/black#26|1037
+eMtff|r2qkb1r/pp1b2Qp/2n4n/2pN4/2B1P3/8/PPP3RP/2KR4 b kq -|h6g4 d5f6 d8f6 g7d7|2070|bcbibkabcp|Blackmar-Diemer_Gambit_Other_variations|game/3r1pGQtV/black#30|2751
+pvbmX|r3r1k1/pbpnBp1p/1p2p1p1/3qP3/7Q/P1PB4/2P2RPP/R5K1 b - -|d5e5 f2f7 e5h5 h4h5|2091|cnabcp|Blackmar-Diemer_Gambit_Euwe_Defense|game/ttX0O9kb/black#34|1271
+2vi12|r2q1rk1/1bp1bppp/p3p3/1p1n2B1/3P2nQ/P1NB1N2/1PP3PP/R4RK1 b - -|d5f6 d3h7 f6h7 g5e7|2073|cmarabcp|Blackmar-Diemer_Gambit_Euwe_Defense|game/sqc4QtSN/black#30|1107
+Z4O1d|rnbqk1nr/pp2p2p/2P3p1/5p2/8/2b1BQ2/PPP3PP/2KR1BNR b kq -|d8a5 c6b7 c3b2 c1b1 c8b7 f3b7|2011|ajcnapcqaa|Blackmar-Diemer_Gambit_Netherlands_Variation|game/W480Cw3F/black#18|4818
+ZHaRe|r2qk2r/ppp2ppp/2nbp3/5bN1/2BP4/2P5/P1P3PP/R1BQ1RK1 b kq -|e8g8 f1f5 e6f5 d1h5 h7h6 g5f7|2041|cncqaaau|Blackmar-Diemer_Gambit_Zeller_Defense|game/180j1VK4/black#20|4187
+enSIw|r6r/pppk2pp/3b1n2/6B1/6b1/5N2/PPP1K1PP/3R1B1R w - -|e2d2 f6e4 d2c1 g4f3 g2f3 e4g5|2055|alcncqab|Blackmar-Diemer_Gambit_Lemberger_Countergambit|game/rkrt9GUg#27|6321
+igBlD|r2qkb1r/pp3ppp/2n1b3/1B1p4/4p3/2N3Q1/PPP1N1PP/2KR3R b kq -|d8b6 c3d5 e6d5 d1d5|2062|cncsabcp|Blackmar-Diemer_Gambit_Vienna_Variation|game/s6RxsuiP/black#34|1756
+8uJRY|r2qk2r/1ppbbppp/p1n1pn2/6B1/3P4/2NB1Q2/PPP1N1PP/2KR3R b kq -|b7b5 g5f6 e7f6 d3e4|2015|cmcsabcp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/rMUBS0Oq/black#20|8616
+rY4tX|rn2kb1r/ppp2ppp/6b1/4p3/1q6/2P1BQ1P/P1P1B1P1/2KR2NR b kq -|b4c3 d1d8 e8d8 e3g5|2051|cmaxaaaucp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/mSTakCYm/black#26|3296
+chJnV|r2q1r2/1bpnppkp/p5p1/1p4N1/3P4/PBP4P/2P3P1/R2Q1RK1 b - -|e7e6 f1f7 f8f7 g5e6 g7g8 e6d8|2015|cnapcqabasau|Blackmar-Diemer_Gambit_Bogoljubov_Variation|game/CPLU630z/black#30|8165
+O7tDE|Qn2kb1r/p1pq1pp1/4p2p/8/6b1/2n5/PPP3PP/R1B1KBNR w KQk -|b2c3 d7d1 e1f2 f8c5 c1e3 d1d2 f2g3 d2e3|2012|cnbcaoaaascr|Blackmar-Diemer_Gambit_Other_variations|game/u9wAZx6v#21|3177
+pHEaP|rn1qk2r/pp1bbppp/4pn2/4N1B1/8/2NB4/PPP1Q1PP/2KR3R b kq -|h7h6 g5f6 e7f6 e5d7 b8d7 d3b5|2049|cncqab|Blackmar-Diemer_Gambit_Euwe_Defense|game/t7h5hlpB/black#22|5362
+jyABV|r1bq1r1k/1p3pp1/p1p1pn1p/4B3/3P3P/3B1RQ1/PPP3P1/R5K1 b - -|f6h5 g3g4 f7f5 g4h5|2022|cnabcp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/4lhYjaaq/black#34|5241
+jVGLw|4rqk1/1bpn1rpp/p2bBB2/1p6/3P4/2N5/PPP1Q1PP/4RRK1 b - -|d7f6 f1f6 g7f6 e6f7 f8f7 e2e8|2042|cmamarcqabas|Blackmar-Diemer_Gambit_Gedult_Gambit|game/4y1U0w8D/black#30|5136
+NZk1R|r2q1rk1/ppp1bppp/2n2n2/4p1N1/3P4/2PB1R1P/PP4P1/R1B1Q1K1 b - -|e5d4 f3f6 e7f6 d3h7 g8h8 e1h4 f6g5 c1g5 d8g5 h4g5|2067|cmaraacr|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/x045C3L2/black#26|2757
+eAi1C|r1q1kb1r/pp1n1p1p/4pp2/3N1b2/B7/5Q2/PPP3PP/2KR2NR b kq -|b7b5 d5f6 d7f6 a4b5 f6d7 b5d7|2051|cmcqaa|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/JoA4GDm7/black#24|1784
+Xdg2F|r2qkb1r/pp1n1ppp/2p1pn2/4Nb2/2BP4/2N2Q2/PPP3PP/R1B2RK1 b kq -|f8d6 e5f7 e8f7 f3f5|2067|akcnaaascp|Blackmar-Diemer_Gambit_Ziegler_Defense|game/R35XcRS4/black#20|1842
+9XC2u|3r1rk1/p4ppp/1qp1bn2/1pb5/1n2p3/PBN1B3/1PP1NPPP/R1Q2RK1 b - -|e6b3 e3c5 b6c5 a3b4 c5b4 c2b3|2008|cmcqab|Blackmar-Diemer_Gambit_Other_variations|game/tKjPJwVb/black#28|326
+X1oi4|rn1q1rk1/3b2p1/2pbp1Pp/p7/p2P4/2N1QN1B/1PP5/2KR3R b - -|a4a3 h3e6 d7e6 e3e6 g8h8 h1h6 g7h6 g6g7|2054|ajcnarabaucr|Blackmar-Diemer_Gambit_Rasa-Studier_Gambit|game/keCZk2n4/black#34|218
+XBnqs|r2q1r2/pbpn1pk1/1p1bpn1p/6N1/3P3Q/2PB4/PP1N2PP/R4RK1 b - -|f6h7 f1f7 f8f7 g5e6 g7h8 e6d8|2030|cnapcqabau|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/QBMGkNSu/black#28|439
+btjKO|r1b1kb1r/ppp1pppp/2n2n2/8/6q1/2N1B3/PPP1BQPP/R3K1NR b KQkq -|f6e4 e2g4 e4f2 g4c8|2023|cmaacp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/hriC49EL/black#16|557
+ho99k|r4rk1/ppp2ppp/2n1pnb1/3q4/1b1P2P1/P3BN1P/1PP1NQ2/2KR1B1R b - -|d5c4 e2c3 c4c3 b2c3 b4a3 c1b1|2067|cmcqabbfaw|Blackmar-Diemer_Gambit_Ryder_Gambit|game/Vk6QEkC6/black#26|561
+kHjgy|2kr1b1r/pp1b2pp/1qn5/1N2pp2/2B5/2B2P2/P5PP/1Q1RK2R b K -|a7a6 b5d6 c8c7 b1b6 c7b6 d6f7|2060|cmamcqabat|Blackmar-Diemer_Gambit_Reversed_Albin_Countergambit|game/pBH4nQnD/black#32|540
+ok5e0|r1bqk2r/1pp2ppp/p3pn2/3Pn3/8/2P1B1Q1/P1P3PP/2KR1BNR b kq -|d8d6 g3g7 h8g8 g7f6|2005|cmapaacp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/JZatb4Q5/black#24|600
+jrpxy|r1q1k2r/pb1n1ppp/1p6/2bNp3/3N1B2/5Q2/PPP3PP/4RRK1 w kq -|f4e5 e8g8 e5g7 g8g7|2037|cmchabascp|Blackmar-Diemer_Gambit_Other_variations|game/16fAOsiF#29|1860
+WbSQb|r2qk2r/ppp1Bppp/2n1p3/3n4/8/2NQ4/PP2N1PP/2KR3R b kq -|d5e7 d3g3 e7f5 d1d8|2060|cmamabcp|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/lPi6HfIV/black#24|424
+YD5r9|rnbq1rk1/ppp2p1p/6N1/7Q/1b6/2nB4/PPP3PP/R1B2RK1 b - -|f7g6 d3c4 c8e6 c4e6 g8h8 h5e5|2013|cnarcqaa|Blackmar-Diemer_Gambit_Lemberger_Countergambit|game/7b2OpTl3/black#22|643
+1KGgO|rnb2rk1/ppp2ppp/4p3/4Pq2/3P1N1Q/2B3P1/PP4B1/2KR4 b - -|b8c6 g2h3 f5e4 d1e1 e4e1 c3e1|2066|cncqab|Blackmar-Diemer_Gambit_Other_variations|game/X1EzMz83/black#38|1512
+ZzA69|1k1r1b1r/1pp2ppp/5n2/qN2Qb2/3B4/2P5/P5PP/3RKB1R b K -|f5e6 d4a7 b8c8 b5d6 f8d6 e5a5|2002|cmamcqaaat|Blackmar-Diemer_Gambit_Other_variations|game/JmSEvr4h/black#32|329
+PNZPb|r2qk2r/pppb1ppp/4pnn1/b2P2Q1/8/P1N1B3/1PP1N1PP/2KR1B1R b kq -|d8e7 d5d6 c7d6 g5a5|2060|cmamabcp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/bt7kguaq/black#24|787
+uKsW2|1r4k1/p1pB1ppp/4p3/5b2/Q2P4/P1P5/6rP/3K2NR w - -|g1e2 b8b1 d1d2 b1b2|2024|cmabcp|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/BMISkZsI#35|613
+7eJFM|1r1qk2r/ppp2ppp/3bnn2/8/8/2QBB3/PPPN1RPP/5RK1 b k -|e8g8 f2f6 g7f6 f1f6|2078|cmabcp|Blackmar-Diemer_Gambit_Gedult_Gambit|game/HMc3Szqu/black#28|380
+QTW9f|rnb2rk1/pp2qppp/4pn2/2b1N3/8/3B1Q2/PB1N2PP/R2R3K b - -|b8c6 e5c6 b7c6 b2f6|2016|cmamabcp|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/p0jslr6w/black#28|364
+ca2Ga|r3kb1r/1bp1q3/p3pp1p/3pn3/1P1N1B2/P1N4P/2P3PQ/R4RK1 b kq -|e5c4 d4e6 e7e6 a1e1 c4e5 f4e5|2025|cmcqabasau|Blackmar-Diemer_Gambit_Other_variations|game/03PqSCN2/black#36|312
+O8y8E|r2q1rk1/p2bbppp/1pn1p3/8/1pPPNN2/3B2Q1/PP4PP/R4RK1 b - -|c6d4 f4h5 g7g6 h5f6 e7f6 e4f6 d8f6 f1f6|2073|cnarabcr|Blackmar-Diemer_Gambit_Ryder_Gambit|game/Y4c7SJbV/black#32|1095
+LH7C8|r1bq1rk1/pp1n1ppp/3bpn2/4N3/3P1B2/8/PPB3PP/RN1Q1RK1 b - -|d8b6 e5c4 d6f4 c4b6 f4e3 g1h1|2040|cmcqaa|Blackmar-Diemer_Gambit_Fritz_Attack|game/GzKtcfTW/black#24|349
+iOPhj|r6r/pppbk2p/2n1pp2/5B1Q/8/2q2N2/P4KPP/3RR3 b - -|a8g8 d1d7 e7d7 f5e6|2053|axcnabascp|Blackmar-Diemer_Gambit_Netherlands_Variation|game/HCE1TpfC/black#34|408
+DUQfc|rn1q1rk1/pp2Rp2/5np1/5pQ1/3N4/2P5/PP1N2PP/5RK1 b - -|f6d5 d4f5 d5e7 f5e7|2087|cnarcsabascp|Blackmar-Diemer_Gambit_Gedult_Gambit|game/C7MPHwU5/black#32|844
+0bcD2|r2qkb1r/ppp1pppp/2n2n2/3P4/2B3b1/2N2N2/PPP3PP/R1BQK2R b KQkq -|c6e5 f3e5 g4d1 c4b5 c7c6 d5c6 a7a6 c6c7|2070|ajcnambaaaaucr|Blackmar-Diemer_Gambit_Other_variations|game/srmwGaHL/black#14|811
+LBaE7|rnb1kb1r/ppp1q1pp/5n2/5p2/2p5/2N1BN2/PPP1Q1PP/2KR3R b kq -|f6g4 c3d5 g4e3 d5e7|2020|cmabcp|Blackmar-Diemer_Gambit_Netherlands_Variation|game/zRYiKjNp/black#20|234
+TmThc|r1b1kb1r/1pp1pppp/p1n2n2/1N4q1/2BBp3/8/PPP1QPPP/1K1R2NR b kq -|c6d4 b5c7 e8d8 c7a8|2046|cmapaaascp|Blackmar-Diemer_Gambit_Other_variations|game/pV5GQKqf/black#20|387
+fYD6S|1r1q1rk1/1bp2ppp/p1n1p3/1p6/3P4/2P1BNbP/PPB1Q1P1/R4RK1 b - -|c6e7 c2h7 g8h7 f3g5 h7g6 e2g4 f7f5 g4g3|2046|cmaxayarcsabaucr|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/MUN4qVNz/black#30|840
+PlgIk|r2q1rk1/ppp1bppp/2n1p3/3n2N1/3P2b1/2PBBN2/PP4PP/R3QRK1 b - -|d5e3 d3h7 g8h8 e1h4 e7g5 f3g5 d8g5 h4g5|2016|cnaraacr|Blackmar-Diemer_Gambit_Teichmann_Variation|game/QxBumV3t/black#24|886
+DzShA|rn1qkb1r/pp2pppp/2p2n2/5b2/2BP4/2N2N2/PPP3PP/R1BQ1RK1 b kq -|b8d7 c4f7 e8f7 f3g5 f7g8 f1f5|2091|cmakaxamcqaaau|Blackmar-Diemer_Gambit_Ziegler_Defense|game/rIWyKHcJ/black#14|612
+CauVi|r2q1rk1/ppp3pp/2nppb2/3P4/8/2N2Q1N/PPP3PP/2KR1R2 w - -|d5c6 f6g5 h3g5 d8g5 c1b1 f8f3|2066|cncqab|Blackmar-Diemer_Gambit_Vienna_Variation|game/1vF4JxJx#29|607
+IdFWJ|r4rk1/2p1bp1p/p3p1pB/1p6/2nP4/2PB1R1P/qPQ3P1/3K1R2 b - -|f8d8 f3f7 c4b2 d1e2|2081|cmbbabcp|Blackmar-Diemer_Gambit_Teichmann_Variation|game/g0ErcdMF/black#38|304
+oCsBz|r2qkb1r/ppp1pp1p/2n2p2/1Q3b2/3Pp3/2N5/PPP2PPP/R3KBNR b KQkq -|a8b8 b5f5 c6d4 f5e4 f6f5 e4d3|2085|cmaqcqaa|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/sFIhd4g0/black#14|966
+hRDI4|r4rk1/pp1b1ppp/1qp2b2/8/2B5/3R1Q2/PPP1N1PP/2KR4 w - -|d3d7 b6b2 c1d2 b2b4 c2c3 b4c4|2031|cnapcqab|Blackmar-Diemer_Gambit_Ryder_Gambit|game/sKlP69xy#31|1638
+TjDDW|r1bq1rk1/2pNbppp/p3pn2/1p6/3PN3/3B4/PPPB2PP/R2Q1RK1 b - -|d8d7 e4f6 e7f6 f1f6 d7d4 f6f2|2036|cmarcqaa|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/xNM4xxaw/black#22|527
+Xf20T|1n3r1k/rBp2pp1/p3p3/1p4q1/3P4/2P5/P1P3PP/R2Q1RK1 w - -|b7e4 g5e3 f1f2 e3e4 d1h5 h8g8|2022|cmapcqab|Blackmar-Diemer_Gambit_Ritter_Defense|game/IXyQuW9V#37|843
+cWnti|r2q1rk1/2pbbppp/p4n2/1p1P2B1/3pN1P1/3B1Q2/PPP4P/1K1R3R b - -|f6e4 f3e4 f7f5 e4e7 d8e7 g5e7|2030|cmcqab|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/VFV7fDMV/black#30|205
+dvTya|r3k2r/pppnp2p/4qnp1/1Q3b2/3PN3/4P1N1/PPP3P1/R3KB1R w KQkq -|b5b7 f5e4 g3e4 e6e4 b7e4 f6e4|2039|ab|Blackmar-Diemer_Gambit_Diemer-Rosenberg_Attack|game/vjiScn91#27|747
+tZ6Zm|r3k2r/pppn1ppp/5nb1/1B1Pp3/4p1Pq/B1P2P2/P1P1Q2P/R4KNR b kq -|e4f3 e2e5 e8d8 e5e7 d8c8 b5d7 f6d7 e7h4|2018|cnabascr|Blackmar-Diemer_Gambit_Zeller_Defense|game/u5lAHnkt/black#22|295
+s7m5K|r3kb1r/p3pp1p/2p2p2/Qp6/5P2/4B3/PPP1BKPq/3R4 b kq -|h8g8 e2f3 f8h6 f3c6 e8f8 c6a8|2095|cmapcqab|Blackmar-Diemer_Gambit_Zeller_Defense|game/WvDN5doY/black#30|241
+wDJ9X|r3k2r/p1pb2p1/2p1p2p/2b2N2/3q4/2N1RQP1/PPP4P/R5K1 b kq -|d4f6 f5g7 f6g7 f3h5 g7f7 h5c5|2048|cmaoapcqabau|Blackmar-Diemer_Gambit_Netherlands_Variation|game/RfOqcQxx/black#34|670
+HnG5B|rn1q1rk1/pp2bppp/2p1p3/8/3PB3/2P1B3/PP2Q1PP/4RRK1 b - -|e7g5 e4h7 g8h7 e2h5 h7g8 e3g5|2051|cmaxarcqabau|Blackmar-Diemer_Gambit_Zeller_Defense|game/nFrASarl/black#28|582
+aCOkp|r2q1rk1/ppp2ppp/2n1pn2/6B1/1b1P4/2N5/PPPQN2P/2KR1R2 b - -|b4c3 e2c3 d8d4 d2d4|2075|cmabcp|Blackmar-Diemer_Gambit_Gedult_Gambit|game/XSc7o5sC/black#24|380
+XU5k8|r1bqk2r/ppp1p1bp/5np1/3PnpB1/8/2N5/PPP1Q1PP/2KR1BNR b kq -|e8g8 e2e5 f6e4 e5f4 e4g5 f4g5|2093|cmaqcqaa|Blackmar-Diemer_Gambit_Netherlands_Variation|game/ZH83YwVX/black#20|737
+qYZyu|r2qr1k1/pppbbp1p/2n2np1/4p1B1/3P3Q/2NB4/PPP1N1PP/R4RK1 b - -|e5d4 f1f6 e7f6 g5f6 d8f6 h4f6|2074|cncqab|Blackmar-Diemer_Gambit_Ryder_Gambit|game/AV9YK9PJ/black#28|226
+avu4H|3r1rk1/pbpqbpp1/p4p1p/3P4/2PNN3/P5Q1/1P3PPP/R4RK1 b - -|c7c6 d5d6 e7d6 e4f6 g8h8 f6d7|2043|cmbcarcqabas|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/VBYrpjCd/black#34|755
+iwnfG|r3kb1r/pQpnpppp/5n2/1N6/1q4b1/4B1P1/PPP4P/2KR1BNR b kq -|a8b8 b7b8 d7b8 b5c7|2039|bubibkaaaucp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/eMx7vUHZ/black#20|516
+uHeCp|r1b2rk1/ppp2ppp/2n1p3/8/3Pn3/3QBq2/PPP1N2P/1K1R1BR1 b - -|e4f2 g1g7 g8g7 e3h6 g7h6 d3f3|2060|axcnamarcqaaau|Blackmar-Diemer_Gambit_Rasa-Studier_Gambit|game/sv7Nj8vw/black#26|890
+ZWj9f|rn2kb1r/p3pppp/2P5/1p4q1/B7/6N1/PPP3QP/R3K2R b KQkq -|b8a6 c6c7 a6c7 g2c6|2055|ajaycnabcp|Blackmar-Diemer_Gambit_Vienna_Variation|game/af7kaNzB/black#30|1270
+yMM91|2kr1b1r/1pp1ppp1/pn4p1/8/4p3/qBP1B2P/P1P1QPP1/1K1R3R b - -|b6a4 e2g4 e7e6 b3e6 d8d7 e6d7 c8b8 d7a4|2071|cnabatcr|Blackmar-Diemer_Gambit_Other_variations|game/udxXIOmc/black#30|570
+DVFlQ|2kr1b1r/1ppq1ppp/P4n2/8/P2p4/4B3/6PP/RN1Q1RK1 b - -|d4e3 a6a7 d7d1 a7a8q c8d7 f1d1|2056|ajcmbdbecqabcj|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/WW8koBda/black#34|981
+BGIXp|r2q1rk1/p1b2ppp/2p2n2/2n1p1B1/2N1P1b1/3B1N2/PPPQ2PP/R4RK1 w - -|c4e5 c7e5 f3e5 d8d4 d2e3 d4e5|2059|cmapcqab|Blackmar-Diemer_Gambit_Gedult_Gambit|game/ppOErEi3#29|2422
+EgcSy|r1bq1rk1/pp2bp1p/6pn/2p1n1N1/2Bp4/1Q3N2/PPPB1PPP/R4RK1 w - -|g5f7 e5f3 b3f3 h6f7|2017|cmbeabcp|Blackmar-Diemer_Gambit_Lemberger_Countergambit|game/Ry0NfbRl#23|927
+7NA6f|r1b1kb1r/ppp2ppp/2n2p2/1B6/3qN3/8/PPP2PPP/R2QK1NR b KQkq -|c8d7 d1d4 c6d4 b5d7 e8d7 e1c1|2073|aa|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/j9yH3tmM/black#14|555
+qZN9g|2r1kb1r/1p1n1ppp/p3p1b1/q3N3/8/2P1B1Q1/PP4PP/2KR1B1R w k -|e5d7 c8c3 b2c3 a5c3|2039|bibkabataucp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/e6CWCURe#31|399
+4TKw0|rn2k2r/ppp1q1pp/3b2b1/5p2/3PnP2/2NBB3/PPP3QP/2KR2NR w kq -|g1e2 e4c3 e2c3 e7e3 c1b1 e8g8|2007|cmchbbamcqab|Blackmar-Diemer_Gambit_Gedult_Gambit|game/lEag8zzn#25|606
+LkLFL|5bnr/2Q2ppp/4pk2/5q2/8/2N5/PPn1N1PP/2B3KR w - -|c7d8 f8e7 c3d5 f5d5 d8d5 e6d5|2095|cmbbcqab|Blackmar-Diemer_Gambit_Gedult_Gambit|game/ASJiDx6U#33|433
+j7XF0|rn1qk2r/ppp2ppp/3bpn2/4Nb2/2BP4/2N2Q2/PPP3PP/R1B1K2R b KQkq -|b8d7 e5f7 e8f7 f3f5|2079|cmakaaascp|Blackmar-Diemer_Gambit_Tartakower_Variation|game/vKpXqLvD/black#16|235
+hPLrl|3r1rk1/p3bppp/p1p1pn2/4B3/8/2N2P2/PPP3RP/2K3R1 b - -|f6h5 g2g7 h5g7 g1g7 g8h8 g7f7|2015|cnbcambaarcqab|Blackmar-Diemer_Gambit_Ryder_Gambit|game/7Nu7FNA5/black#34|1183
+Fft5h|rn1q1rk1/ppp2ppp/4p3/3n4/3P2b1/P1PB1N2/2PB2PP/R3QRK1 b - -|b8c6 d3h7 g8h7 f3g5 h7g8 e1h4|2001|cmaxarcqaaau|Blackmar-Diemer_Gambit_Teichmann_Variation|game/VSD5V49Y/black#24|791
+yes6q|r2q1b1r/ppp1kBpp/2n5/6n1/3p2b1/5N2/PPP1Q1PP/RN3RK1 b - -|e7f7 f3g5 f7g6 e2g4 d8g5 g4e6|2078|cmamancqaa|Blackmar-Diemer_Gambit_Diemer-Rosenberg_Attack|game/K7VOOFa5/black#22|880
+aTRJu|rn2kbnr/ppp2ppp/4p1b1/5q2/3P4/2NB1N1P/PPP5/R1BQ1K1R b kq -|f5f6 c1g5 g6d3 d1d3 f6f5 d3f5 e6f5 a1e1|2010|cmabcr|Blackmar-Diemer_Gambit_Zeller_Defense|game/GoCtk62D/black#20|1780
+jPUea|r4rk1/pp1nbppp/4p3/q2p2P1/3B3P/P2B1Q2/1PP5/2K2R1R b - -|e6e5 f3f5 g7g6 f5d7|2093|cnabcp|Blackmar-Diemer_Gambit_Teichmann_Variation|game/tl6Ftwd9/black#34|270
+IWvvi|r1bq1rk1/pp1n1ppp/4pb2/3p4/3P2N1/3BB1Q1/PPP3PP/2KR3R b - -|f6g5 g4h6 g5h6 e3h6|2078|cmarabascpbg|Blackmar-Diemer_Gambit_Ryder_Gambit|game/O1gofts2/black#26|259
+mbJZX|r1b1kbnr/ppq2ppp/2n5/8/2B1N3/2P1Q3/PP3PPP/R1B1K2R b KQkq -|c8f5 e4f6 e8d8 e3e8|2077|baanbibkaacp|Blackmar-Diemer_Gambit_Other_variations|game/NMUrrN3n/black#20|370
+Dg3Dz|1nb2rk1/r2N2pp/2pqpB2/1p3R2/p2P2Q1/1BP5/P1P3PP/R5K1 b - -|a7d7 f6e5 f8f5 e5d6|2017|cnabascp|Blackmar-Diemer_Gambit_Netherlands_Variation|game/ZzZuOylE/black#32|802
+9HLs7|r1b1k2r/1p2bpp1/p3pn1p/q7/7B/1PNB4/1PP1Q1PP/1K1RR3 b kq -|a5h5 e2h5 f6h5 h4e7 e8e7 c3d5 e7d6 d5b6|2024|axcnabascr|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/gbZLiBaU/black#30|390
+s4A3r|3r1rk1/pppbq2p/4p1pQ/4Pp2/8/1BP1R3/P1P3PP/3R2K1 b - -|e7g7 h6g7 g8g7 e3d3|2081|cmabcp|Blackmar-Diemer_Gambit_Euwe_Defense|game/IIfAG1nV/black#36|66
+HiZIy|r3k2r/ppq2ppp/2pbpn2/8/3P4/PP1B3P/2PB2P1/R3QRK1 b kq -|e8g8 f1f6 g7f6 e1h4|2015|cmabaucp|Blackmar-Diemer_Gambit_Teichmann_Variation|game/XDxcBubC/black#36|97
+eb5qH|r1b2k1r/pppq4/3b1p1p/3N1ppQ/2Bn4/8/PPPN2PP/R3R1K1 b - -|f8g7 d5e7 d7e8 e7f5 c8f5 e1e8 h8e8 h5f7|2051|cmamabcr|Blackmar-Diemer_Gambit_Netherlands_Variation|game/82MTvgV7/black#28|107
+mDdgk|r2q1rk1/pp2bppp/2p1p3/3nPRB1/2B5/2N5/PPP1Q1PP/3R2K1 b - -|d5c3 b2c3 e7g5 d1d8|2099|cmabcp|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/oA5Zakpt/black#26|111
+rrgxI|r1b2rk1/pp4pp/4p3/n1q5/5n2/2NB1N2/PPPQ2PP/2KR3R w - -|d3e4 a5c4 c3a4 c5b5 d2e1 b5a4|2002|cncqab|Blackmar-Diemer_Gambit_Netherlands_Variation|game/9s71NJIQ#31|126
+gp57p|r2q1rk1/2p2p1p/p1n1p1pB/1p1n4/3P4/P1PB1RQ1/2P3PP/3R2K1 b - -|f8e8 f3f7 g8f7 d1f1|2029|cmaxabaucp|Blackmar-Diemer_Gambit_Teichmann_Variation|game/RNLjXsje/black#34|65
+QVSfR|rn1qkb1r/pp2pppp/2P2n2/8/5Bb1/2N2Q2/PPP3PP/2KR1BNR b kq -|g4f3 d1d8 e8d8 c6c7|2026|ajcmaxaacp|Blackmar-Diemer_Gambit_Zeller_Defense|game/M1LJaYbp/black#18|342
+NfVKZ|r4rk1/pppbpp2/2n1qnp1/7p/7P/2B2BP1/PPP1N1Q1/1K1R3R b - -|f6g4 e2f4 e6f5 f3e4 g4e3 e4f5|2042|cncqab|Blackmar-Diemer_Gambit_Gedult_Gambit|game/CLVqXrOC/black#32|66
+GgtZz|2kr1b1r/1pp1ppp1/p2q1n2/2PP4/1P5p/P1NQ2P1/4B2P/R4RK1 b - -|d6e5 f1f5 d8d5 f5e5 d5d3 e2d3|2077|cncqabaw|Blackmar-Diemer_Gambit_Gedult_Gambit|game/fIdslEM7/black#34|90
+Gh2lY|r1bqrnk1/ppp1b1pp/4pp2/3nN2Q/3P4/2NBB3/PPP3PP/R4RK1 b - -|d5e3 d3h7 f8h7 h5f7 g8h8 e5g6|2033|arcqbiblabau|Blackmar-Diemer_Gambit_Euwe_Defense|game/XaaST3Sh/black#26|186
+Nq5Iz|r4rk1/pb2bpp1/4pn2/q3N1B1/1p6/2NR4/PPP1Q2P/2K3R1 w - -|g5f6 e7f6 e5d7 f6g5|2051|cmabcp|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/TJPUHvEY#35|80
+ayXEL|r3kbnr/pppqpppp/2n5/5b2/2BP4/2N2N2/PPP3PP/R1BQ1RK1 b kq -|e8c8 d4d5 e7e6 d5c6|2003|cmaacp|Blackmar-Diemer_Gambit_Zeller_Defense|game/AJy3k1Av/black#14|110
+EBc7M|r2qk2r/pp1n1pQp/5pp1/8/8/7P/bPP3P1/2KR1BNR b kq -|h8f8 f1b5 d8b6 b5d7|2096|cmabcp|Blackmar-Diemer_Gambit_Ryder_Gambit|game/4ozdzwTw/black#30|98
+VcW8N|rn1q1r1k/pbp1b1p1/1p2Q2p/3n1p2/3P1B1P/2NB1N2/PPP3P1/2KR3R w - -|f3e5 d5f4 e5f7 f8f7|2016|cmaqabcp|Blackmar-Diemer_Gambit_Euwe_Defense|game/rbXJGhZ5#27|85
+2E3Fx|r4rk1/2p2p2/p1nqp2p/1p4p1/1P1PB1b1/2P2N2/P1Q3PP/4RRK1 b - -|a8d8 e4c6 g4f3 c6f3|2018|cnabcp|Blackmar-Diemer_Gambit_Gedult_Gambit|game/9sTsSYyI/black#36|57
+QPg67|r2qr1k1/pp1n1p1p/2p1p1pB/8/1b1PQ3/3B3P/PPP2RP1/5RK1 b - -|b4f8 f2f7 f8h6 f7h7 d8g5 h7d7|2099|cncqab|Blackmar-Diemer_Gambit_Teichmann_Variation|game/uRbVWGpi/black#30|135
+gnUJU|r3kb1r/ppp1pppp/2n2n2/1N6/1q6/4BQ1P/PPP3P1/2KR1B1R b kq -|b4a5 b2b4 a5a3 b5a3|2076|cnaacp|Blackmar-Diemer_Gambit_Teichmann_Variation|game/z0bDfM2x/black#20|93
+Zl21V|r3kb1r/pppn1pp1/7p/3Q4/5q2/5N2/PPP3PP/1K1R1B1R b kq -|f4d6 d5e4 d6e7 e4b7|2034|cnabcp|Blackmar-Diemer_Gambit_Vienna_Variation|game/1IHutzKz/black#30|69
+kK0Cv|r4rk1/ppp1bppp/2n1pn2/4q1B1/6RQ/2NB4/PPP3PP/R6K b - -|g7g6 a1e1 e5e1 h4e1 f6g4 g5e7 c6e7 e1h4|2019|cmabcr|Blackmar-Diemer_Gambit_Teichmann_Variation|game/ZnQPtPu0/black#30|114
+Wyckv|rnb1kbnr/ppp5/6pp/3QppB1/1q6/2N5/PPP2PPP/3RKBNR b Kkq -|b8c6 f1c4 b4c4 d5c4|2081|cnaabfcp|Blackmar-Diemer_Gambit_Other_variations|game/d3N9VdJa/black#20|89
+J9ojm|r1b1kb1r/ppp1pppp/2n2n2/1N6/6q1/4B3/PPP2QPP/R3KBNR b KQkq -|g4b4 c2c3 b4a5 b2b4 c6b4 c3b4|2043|cmbbcqaa|Blackmar-Diemer_Gambit_Ryder_Gambit|game/VALl5tnQ/black#16|340
+DVLAK|r2q1rk1/p1pn2pp/2Qbp3/8/6b1/2N2N2/PPP3PP/R1B2RK1 w - -|c1g5 g4f3 c6d6 d8g5 d6e6 g8h8 f1f3 f8f3|2061|alcnabascr|Blackmar-Diemer_Gambit_Ryder_Gambit|game/EleRlAti#27|186
+uvrEC|r1b2rk1/ppp1qppp/2n2n2/4p1B1/3PN3/3B1Q2/2PKN1PP/3R3R w - -|d4d5 f6e4 f3e4 e7g5 d2e1 f7f5|2093|cmamcqab|Blackmar-Diemer_Gambit_Ryder_Gambit|game/32g5zjYD#29|122
+kW7es|rnb1k1nr/ppp4p/3q2p1/3NppB1/3bP3/5N2/PPP3PP/R2QKB1R b KQkq -|f5e4 f3d4 d6d5 d4b5|2085|cnaacp|Blackmar-Diemer_Gambit_Netherlands_Variation|game/HEPAJwvW/black#18|178
+BW1Rk|r1bq1rk1/1pp2ppp/p3pn2/6N1/2BP4/7P/PPP1Q1P1/R4RK1 b - -|f6d5 e2h5 h7h6 g5f7|2020|cmabcp|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/uEKOWfHi/black#28|52
+GOMkZ|rnbq1r2/ppp2ppk/3bp3/3n2N1/3P4/4B3/PPP3PP/RN2QRK1 b - -|h7g8 e1h4 d8g5 e3g5|2036|cmaabfcp|Blackmar-Diemer_Gambit_Diemer-Rosenberg_Attack|game/SljsJAZ4/black#20|97
+Q704j|r3r1k1/ppp2ppp/5p2/2q2n2/2B5/P1Q2N2/1PP2K1P/R3R3 w - -|f3d4 c5d4 c3d4 f5d4|2008|cnabcp|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/S6DZ4d1h#31|74
+7vjtc|rn1q1rk1/pp3ppN/3bp1n1/8/3pN3/2PQ4/PP4PP/R1B2RK1 b - -|g8h7 e4g5 h7g8 d3h3 d8g5 c1g5|2007|cmcqaa|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/n59FE501/black#28|160
+FOGCi|r2qk2r/ppp2p1p/4p3/2bpn1p1/8/2NQBP2/PPP1N1PP/R3K2R w KQkq -|d3d2 e5c4 e3g5 f7f6 d2d3 f6g5|2059|cmcqab|Blackmar-Diemer_Gambit_Other_variations|game/nLEjQHDk#23|119
+6kP71|N1bk3r/pp1n1ppp/5n2/4q3/4p3/1Q5P/P1PR2P1/4KBNR w K -|f1b5 e4e3 d2d3 e5g3 e1d1 g3g2|2041|cmaocqab|Blackmar-Diemer_Gambit_Zeller_Defense|game/H0arP0wc#31|180
+8Hdyf|2kr4/1pp2Np1/p3pn2/7r/2qP2p1/P1N1B3/1PPQ1KPb/R4R2 w - -|f7d8 h5f5 e3f4 f5f4 d2f4 h2f4|2042|cmcqab|Blackmar-Diemer_Gambit_Other_variations|game/8DL5b35x#35|122
+tO2AA|3rk2r/pp1nbppp/3p4/1B4Nn/8/2N5/PPP4P/2KRR3 b k -|a7a6 c3d5 e8g8 d5e7|2074|cnabascp|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/EYOuiTuv/black#32|96
+8Sejw|r3k1nr/pppbbppp/2n1p3/1B6/3NN3/4B3/PPP2PPP/3RK2R b Kkq -|c6d4 b5d7 e8d7 e3d4|2003|cmbeabcp|Blackmar-Diemer_Gambit_Other_variations|game/AsOYwXJ7/black#18|145
+8cq3U|r2qk2r/ppp2pp1/4pn1p/2b5/3n3Q/2NBB2P/PPP3P1/R4RK1 b kq -|d4f5 h4a4 d8d7 e3c5 d7a4 c3a4|2046|cmcqab|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/iLuqgxtP/black#26|182
+XiWDL|r1bq1rk1/pp1n1ppp/2pbpn2/4N3/3P4/3B3Q/PPP3PP/RNB2RK1 b - -|d7e5 d4e5 d6e5 f1f6|2077|cmaacp|Blackmar-Diemer_Gambit_Blackmar_Gambit|game/tG0txvwH/black#20|101
+IdMvI|r3kb1r/ppBbnppp/2n1p3/1B6/Q7/2N5/PPP1Nq2/1K1R4 b kq -|g7g6 c3e4 e7d5 e4f2|2075|cmabcp|Blackmar-Diemer_Gambit_Other_variations|game/0UTeFvQH/black#26|110
+T79bF|rn1qk2r/ppp2ppp/3bpn2/5bN1/2BP4/2N5/PPP3PP/R1BQ1RK1 b kq -|h7h6 g5f7 e8f7 f1f5|2004|cmakaaascp|Blackmar-Diemer_Gambit_Zeller_Defense|game/A703R3av/black#16|65
+hdZWF|r4rk1/pp3ppp/4p3/8/2B1n1b1/3Q1N2/PqP3PP/3R1R1K b - -|e4f6 d1b1 g4f5 b1b2|2019|cmabcpaw|Blackmar-Diemer_Gambit_Zeller_Defense|game/s5mOSs17/black#36|141
+4IzBE|r1b2rk1/pp2q1pp/2p5/3pP1b1/5Np1/3B2Q1/PPP4P/1K1R1R2 b - -|e7e5 f4g6 f8f1 d1f1|2085|cmabcp|Blackmar-Diemer_Gambit_Netherlands_Variation|game/Qn4TbYzr/black#34|85
+Muy8A|1r1k1b1r/p2npppp/2Q5/1N6/1q6/4B3/PPP3PP/2Kb1BNR b - -|b8c8 b5a7 b4b2 c1b2 c8c6 a7c6|2064|cmcqaa|Blackmar-Diemer_Gambit_Ryder_Gambit|game/QS643ce0/black#26|68
+mUSDB|rn1qkb1r/pbp1pppp/1p3n2/3P4/4pB2/2N5/PPP2PPP/R2QKBNR b KQkq -|f6d5 f1b5 b8d7 c3d5|2086|cmbeaacp|Blackmar-Diemer_Gambit_Other_variations|game/TPaD5Tzw/black#12|143
+hmyRb|r3r2k/pp2Pp1p/4b3/q1p2p1N/8/2P5/P1P4P/2KR1BQ1 b - -|a5a3 c1d2 e8g8 g1e3|2021|cnabcp|Blackmar-Diemer_Gambit_von_Popiel_Gambit|game/Dh90efti/black#38|79
+dlpWO|r4k1r/1pp2Pp1/p4n1p/n1b5/2B2Bb1/2N2N2/PPP3PP/3R1R1K w - -|f3e5 a5c4 e5g4 f6g4|2091|cmabcp|Blackmar-Diemer_Gambit_Other_variations|game/tsGzmdaD#27|152
+LIkVw|r5kr/ppp1q1p1/4nn1p/8/2BP4/2P5/PPQB2PP/5RK1 b - -|e7d6 f1f6 g7f6 c2g6 g8f8 g6f6|2070|cnarcqabau|Blackmar-Diemer_Gambit_Gedult_Gambit|game/AsgnKSe7/black#38|57
+fUuqh|2kr3r/1ppbqp2/B3p2p/n2P2p1/1b2Q3/7P/PPP1NBP1/2KR3R b - -|b7a6 d5d6 d7c6 e4b4|2093|cmbdabcp|Blackmar-Diemer_Gambit_Zeller_Defense|game/UwHCVAal/black#36|168
+rrG54|rnbq1rk1/pp3p2/3b1n1Q/3p4/4p3/2NB1N1P/PPP3P1/R4RK1 b - -|e4d3 f3g5 d6e5 f1f6 c8f5 f6f5 d8b6 h6b6|2074|cmamabcr|Blackmar-Diemer_Gambit_Lemberger_Countergambit|game/EmDfSP7l/black#26|77
+mcwSt|r4rk1/p1qn2pp/1pp1p3/4Np2/2PP3Q/7R/PP4PP/5RK1 b - -|h7h6 h4e7 a8e8 e7d7 c7d7 e5d7 f8f7 d7e5|2025|cnabcr|Blackmar-Diemer_Gambit_Euwe_Defense|game/hFicilSk/black#38|78
+GLO5U|1k1r3r/p2bq1pp/Q1p2n2/2p5/8/2N2N2/PPP3PP/4RK1R b - -|e7d6 c3b5 d6d3 c2d3|2002|cncsabcp|Blackmar-Diemer_Gambit_Other_variations|game/0SgbVYuq/black#36|166
+rNcYS|rn1qkb1r/ppp2ppp/8/4pb2/2BPn3/2N2Q2/PPP3PP/R1B1K1NR b KQkq -|d8d4 c4f7 e8f7 f3f5 e4f6 g1f3|2052|cmakaxcqaa|Blackmar-Diemer_Gambit_Vienna_Variation|game/m2pExHHR/black#14|65

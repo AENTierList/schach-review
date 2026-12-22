@@ -1,0 +1,200 @@
+6ZBrC|3r1rk1/ppp2ppp/2p1b3/4R3/5q2/2B5/PPP1Q1PP/5RK1 b - -|e6c4 f1f4 c4e2 e5e2|1316|cmabcp|Italian_Game_Scotch_Gambit|game/jB6JgpSL/black#34|1006
+ds5AV|r1bk1b1r/pp3qpp/2p2n2/4B3/4NP2/3P2P1/PPP4P/R2Q1RK1 b - -|c8g4 e5f6 g7f6 d1g4|1302|cmaacp|Italian_Game_Blackburne-Kostic_Gambit|game/unpxpDZO/black#30|11776
+g34Az|r4rk1/ppq1bppp/2n5/4p3/4N3/3P4/PPP2PPP/R1BQ1RK1 w - -|d1g4 f7f5 g4d1 f5e4|1384|cmapabcp|Italian_Game_Other_variations|game/8XS7alnj#33|3620
+4nDke|2k3nr/ppp2ppp/8/3q3b/3PN3/2P2P2/PP2B2P/R5QK b - -|g8f6 g1g7 f6e4 g7h8|1355|cnapabcp|Italian_Game_Other_variations|game/9Zoy2Owy/black#36|12595
+LzUeQ|2kr3r/p1pb1qpp/3pn3/1pb2P2/8/1B3Q2/PPP2RPP/RNB4K b - -|c5f2 f3a8|1347|bibjabco|Italian_Game_Rosentreter_Gambit|game/cuqzF0fp/black#30|2375
+9SqeA|r4r1k/pppqn1p1/1bnp3p/3P4/6bB/2N2N2/PP2BPPP/R2QR1K1 b - -|c6e5 f3e5 d6e5 e2g4|1329|cnamabcp|Italian_Game_Classical_Variation|game/JS59tkEa/black#30|26833
+ITkqf|1k4r1/ppp3q1/2np1p2/2b1p2p/4P3/2NP2P1/PPP1QP1P/R4RK1 w - -|h2h4 g7g3 g1h1 g3h4|1317|arbibkabascp|Italian_Game_Giuoco_Pianissimo|game/6dIBp1Yi#33|2753
+V3xEM|r6r/pppk1pp1/2nP3p/8/1b1P2n1/1BN2N1q/PP3P2/R1BQR1K1 w - -|f3e5 c6e5 c1f4 e5f3 d1f3 h3f3|1383|cmapcqab|Italian_Game_Anti-Fried_Liver_Defense|game/L0yr10c6#29|7432
+ZUDq2|r5k1/ppp3pp/3p4/3Pnr2/6nq/2P4P/P2N1PP1/R1BQ1RK1 w - -|h3g4 e5g4 d1g4 h4g4|1302|cmabcp|Italian_Game_Classical_Variation|game/wBK82JXW#31|16459
+i5quW|r1bq1b1r/pp3B1p/2p1n2k/4p1P1/8/2P2Q2/P1P2PP1/R1B2RK1 b - -|e6g5 f3h5 h6g7 c1g5 d8g5 h5g5|1393|cnbccqaa|Italian_Game_Two_Knights_Defense|game/KOaxB6Zk/black#30|16027
+HClIQ|r1bqkbnr/p1pp1ppp/8/1p2p3/2BnP3/5N2/PPPP1PPP/RNBQ1RK1 w kq -|c2c3 d4f3 d1f3 b5c4|1399|cmaacp|Italian_Game_Blackburne-Kostic_Gambit|game/5c9vPbeb#9|8814
+KCHri|r1bkr3/pp3Qpp/5n2/6N1/1b6/2P1B3/PP3PqP/RN2KR2 b Q -|g2g5 f7e8 d8e8 e3g5|1361|cmaacp|Italian_Game_Two_Knights_Defense|game/ZZjQUpDM/black#26|4521
+WDFnI|k4bnr/1p3ppp/2p5/1N6/4PB2/1b1r4/1P3PPP/R5K1 b - -|f8a3 a1a3 b3a4 a3a4|1392|aqbibkabcacp|Italian_Game_Blackburne-Kostic_Gambit|game/3JY8VDuv/black#36|1317
+Mv5dO|r1bq1r1k/1pp2pp1/p1nb3p/4p1N1/2B1R3/P1PP3P/2P2PP1/R1BQ2K1 b - -|h6g5 d1h5 h8g8 c1g5 d8g5 h5g5|1399|cmbearcqab|Italian_Game_Two_Knights_Defense|game/5suwDHeh/black#26|1019
+Jx5Wv|r4rk1/ppp1qppp/2n5/3p4/3P4/B2B1Q2/P1P2PPP/R5K1 b - -|e7a3 d3h7 g8h7 f3a3|1377|cmamabcp|Italian_Game_Scotch_Gambit|game/wK7SsCUp/black#26|2207
+C55W8|r1bq1b1r/pp2k2p/2p2p2/4p2Q/2BP4/2N5/PPn2PPP/R4RK1 b - -|c2d4 h5f7 e7d6 c3e4|1378|bibkabcp|Italian_Game_Two_Knights_Defense|game/Oj5Utrvn/black#28|1891
+FfStW|5r1r/pppkb2p/3p3Q/4p1N1/3nP1n1/3P2P1/PP3PKP/2B4R w - -|h6h3 f8f2 g2g1 d4e2|1313|bibkabcp|Italian_Game_Paris_Defense|game/fybWzUNj#35|1426
+ow5XX|r1b1k2N/ppp3pp/3q1n2/4pn2/2B5/2P5/PP1P1bPP/RNBQ1K1R w q -|h8f7 f5e3 f1f2 e3d1|1326|cnabcp|Italian_Game_Two_Knights_Defense|game/uUMZrwUI#21|4292
+I8Hyk|r1b1k2r/pp1pqppp/5n2/2b1P3/3Q4/5N2/P4PPP/RNB2RK1 w kq -|e5f6 c5d4 f6e7 d4a1|1308|cmaacpaw|Italian_Game_Evans_Gambit|game/ddvaUwZe#27|2160
+PNboa|r2q1rk1/ppp1b1p1/2nppn1p/4p3/1P2P2B/P2P1N1P/2P2PP1/RN1Q1RK1 b - -|f6e4 h4e7 c6e7 d3e4|1383|cmbeaacp|Italian_Game_Giuoco_Pianissimo|game/tKqZuC95/black#22|8751
+uwvv2|r2q1rk1/ppp2p2/1bn1b2p/3n2p1/2BP4/2N2NBP/PP3PP1/R2QR1K1 w - -|a2a3 d5c3 b2c3 e6c4|1336|cmamabcp|Italian_Game_Giuoco_Piano|game/7WDviO3u#29|1514
+3Lrdo|r4k1r/ppp3pp/2P2q2/4pb2/2B3n1/8/PPPP2PP/RNB2QKR w - -|c6b7 f6b6 d2d4 b6d4 c1e3 d4e3 f1f2 e3f2|1376|arbibmabcr|Italian_Game_Two_Knights_Defense|game/uLHZwfCQ#23|7162
+wiWuu|r2q3k/ppp2B1p/3p1p1B/2b1p3/4P3/3P2R1/PPn4P/R2K4 b - -|c2a1 h6g7|1344|bibjabco|Italian_Game_Giuoco_Pianissimo|game/AnNsPWHL/black#34|1072
+2y39f|r1bq1rk1/2p2pp1/pb1p2nB/1p2p3/1P1nP3/P1NP2Q1/B1P2PPP/R3NRK1 b - -|g7h6 g3g6 g8h8 g6h6|1342|cnarabascp|Italian_Game_Anti-Fried_Liver_Defense|game/Sszk4LER/black#26|1798
+w4Kak|r1bq1rk1/ppppnp2/8/3n2N1/8/2PB4/P4PPP/R2QR1K1 b - -|e7g6 d1h5 d8g5 h5g5|1355|cnaacp|Italian_Game_Classical_Variation|game/xUmDWlvF/black#32|14516
+03bHo|r1bqk2r/ppppnppp/8/3P4/1bB5/5N2/PP1N1PPP/R2Q1RK1 b kq -|d7d6 d1a4 c8d7 a4b4|1315|cmapaacp|Italian_Game_Classical_Variation|game/XeCEtEr4/black#20|6557
+kIm0F|2kr1b1r/Qpp2Bp1/2bp1n2/N7/4P2p/3P1P1q/PPP1K3/R1B2R2 w - -|f7g6 h3g2 f1f2 g2g6|1331|cmapabcp|Italian_Game_Schilling-Kostic_Gambit|game/zAqTmd16#37|1722
+s77iz|r2q1r2/ppp1np2/3p2kp/2b1p1pN/4P3/1PPP1NP1/1P3PP1/R2Q1RK1 b - -|g6h5 f3e5 g5g4 d1g4|1342|ambibkabcp|Italian_Game_Giuoco_Piano|game/TLhb3uHr/black#32|2160
+JzgaW|r3r1k1/ppp1qppp/5n2/2bP2N1/6b1/1BP2n2/P1Q2PPP/RNB1R1K1 w - -|g5f3 e7e1 f3e1 e8e1|1349|arbibkabcp|Italian_Game_Two_Knights_Defense|game/husJxsqu#31|1353
+OYIt8|r1bqk2r/ppppb1Pp/2n2n2/7Q/2BP4/8/PPP2PpP/RNB1R1K1 b kq -|f6h5 g7h8q|1305|ajaqbibjcoaacj|Italian_Game_Rousseau_Gambit|game/5YDG4mLl/black#20|1316
+zb90O|r3k1nr/pp3ppp/1bpp1q2/3P4/1P2P3/P1N2Q2/5PPP/R1B1K2R w KQkq -|f3g3 b6f2 g3f2 f6c3|1384|akcnbcapabcp|Italian_Game_Classical_Variation|game/edHYv82S#29|22521
+n0gap|2k3rr/p1p1qp2/1pn1bp1p/1N1Bp3/1P2P3/2P1Q3/P4RPP/R5K1 b - -|e7d7 d5c6 d7c6 b5a7 c8b7 a7c6|1376|axalcnapcqab|Italian_Game_Deutz_Gambit|game/fnzuhyAJ/black#36|38635
+wPW4O|r4k1N/p3qBpp/8/1pp1p3/4n1b1/BQP5/P2P2PP/R4K1R w - -|b3d5 e7f6 f1e1 f6f2|1390|bibkabcp|Italian_Game_Two_Knights_Defense|game/Woucgrv4#33|10501
+j9OyQ|r1bq2nr/ppp3pp/3bk3/n2P4/8/5N2/PPPPQPPP/RNB1K2R b KQ -|e6d7 e2e6|1346|bibjcoaa|Italian_Game_Other_variations|game/vXVmBVyM/black#16|12417
+ddTGT|r4rk1/pppq1ppn/6b1/4R1B1/2B5/P1PP1Q1P/2P2P2/R5K1 w - -|e5e7 h7g5 e7d7 g5f3|1305|cmaqarabcp|Italian_Game_Anti-Fried_Liver_Defense|game/oYgGKTDO#35|1784
+cnCUL|r1b2r1k/ppp1Nppp/8/1B1p4/7q/6b1/PPP2P2/RNBQR1K1 w - -|e7c8 h4h2 g1f1 h2f2|1359|arbibkabcp|Italian_Game_Scotch_Gambit|game/E94WMovO#25|1700
+cXlAl|r1b2rk1/pp1p1pp1/2p3np/4P3/3Nq3/1BP1B2P/P1PQK1P1/R6R w - -|g2g4 g6f4 e2d1 e4h1|1305|cmabcp|Italian_Game_Anti-Fried_Liver_Defense|game/gW4WmP2k#29|33604
+nbjxK|r1b2br1/pp1pk1pp/2p5/2q1P3/3n1P2/2P5/PP1P2PP/RNBQ1RK1 b - -|d4c2 d2d4 c5d5 d1c2|1319|cmbbaacp|Italian_Game_Blackburne-Kostic_Gambit|game/VKpJ29Xl/black#22|18643
+s5yVC|r3k2r/ppp2pp1/1b2b2p/nPq1N3/8/P1NP4/2P2PPP/R1B1QRK1 w kq -|c1e3 c5e5 e3b6 e5e1|1354|cmaqabcp|Italian_Game_Two_Knights_Defense|game/kBuSxIQO#27|1163
+ui1Sq|r3k1r1/bppq1p2/p2p1n1p/P7/1PBpP1bN/4BP2/3NQ1P1/R4RK1 w q -|e3h6 d4d3 e2f2 a7f2|1300|cnambaarabcp|Italian_Game_Classical_Variation|game/DYrXsj37#37|2881
+Qdmwi|1k1r2nr/1ppqb2p/p7/QN2P1p1/4p3/7P/PPP2PP1/R1B2RK1 w - -|e5e6 d7b5 a5b5 a6b5|1328|cmabcp|Italian_Game_Hungarian_Defense|game/I3WxLENb#31|1763
+Miie1|r5k1/1pp2pq1/3p1pn1/p1b1p3/2BPP3/2P2N1b/PP3PP1/R2QR1K1 w - -|g2h3 g6f4 f3g5 g7g5|1375|cmambaarabcp|Italian_Game_Giuoco_Piano|game/BFmZCSFy#29|2651
+IFcwG|r1bqr1k1/p1pp1pp1/1p1n3p/2b5/3N1P1n/1B1QB3/PPP3PP/RN3RK1 b - -|h4f5 d4f5 e8e3 f5e3|1399|cmaacp|Italian_Game_Anti-Fried_Liver_Defense|game/JWRwouBA/black#30|26272
+FIfJF|2r2rk1/pp3pp1/2np4/2bN2Q1/2P1qp2/7P/PPP2PP1/R4RK1 b - -|e4c4 d5f6 g8h8 g5h4|1397|arbibkabascp|Italian_Game_Giuoco_Pianissimo|game/CMO3nD44/black#36|14835
+L8cjX|r3k2r/p1p1b1pp/1np2p2/8/3P4/1P3N1b/P1PNQPqP/R1B1KR2 b Qkq -|b6d5 f1g1 g2g6 g1g6|1388|cnabcpaw|Italian_Game_Two_Knights_Defense|game/3Uuci2og/black#28|26279
+3dGfT|r5kr/b1p1n1pp/p1nq4/1p4N1/3P2Q1/8/PP3PPP/RNB1R1K1 b - -|d6d4 g4e6 g8f8 e6f7|1312|arbibkabcp|Italian_Game_Classical_Variation|game/EGiYURCg/black#32|5986
+vIAeA|r1b2Qnr/pppp2pp/1bk5/4q3/1P2P3/2N5/P1PP2PP/R1B1K2R b KQ -|b6d4 b4b5 c6b6 c3d5 e5d5 e4d5|1378|cnaocqab|Italian_Game_Jerome_Gambit|game/oHDKazZp/black#24|8815
+9VUOF|r3k2N/ppp3pp/8/2bBp2b/4P1nq/5P2/PPnP2QP/RNB2K1R w q -|f3g4 h4e1|1322|bibjabco|Italian_Game_Two_Knights_Defense|game/edZLy3l3#25|1823
+aUaCS|r4rk1/pp2bpp1/1qppbn1p/3P4/4P3/1PN2N1P/1P3PP1/R1BQR1K1 b - -|c6d5 e4d5 f6d5 c3d5|1353|cmabcp|Italian_Game_Two_Knights_Defense|game/bOshHNUl/black#28|12714
+vIz7p|r1b1kb1r/p1p2ppp/2N2q2/8/4n3/8/PPPP1PPP/RNBQK2R w KQkq -|f2f3 f6h4 g2g3 e4g3|1354|cnaacp|Italian_Game_Other_variations|game/K2lFE9fg#15|1515
+hmXZO|r2qr1k1/1pp1b1pp/p1n1pn2/3pp3/P3P3/1QPP1N2/1P1N1PPP/R1B1R1K1 w - -|b3b7 c6a5 b7a8 d8a8|1308|cmaacpaw|Italian_Game_Other_variations|game/tZVzYaMd#23|26467
+9mZsL|r1bqr1k1/ppp2Bpp/8/7R/8/B4Q2/P1P2PPP/b5K1 b - -|g8h8 h5h7 h8h7 f3h5|1347|axarbibkabaucp|Italian_Game_Two_Knights_Defense|game/EkeTFVew/black#34|4290
+gUyqn|r1bq1rk1/ppp3pN/1b6/3p4/3nN3/1B5P/PP3PP1/R2Q1RK1 b - -|g8h7 d1h5 h7g8 b3d5 d8d5 h5d5|1387|cmcqaa|Italian_Game_Classical_Variation|game/EatNQhp0/black#28|3850
+QCkOJ|r1bqrbk1/ppp2pp1/2n2n1p/3P4/2BP4/1P3N2/PB3PPP/RN1QR1K1 b - -|f6d5 e1e8 d8e8 c4d5|1372|cnaacp|Italian_Game_Hungarian_Defense|game/TOxodTBG/black#24|7050
+uHOf6|1k3b1r/pppr2p1/2n1p1qp/3np1B1/2B3QP/2NP4/PPP2PP1/R3K2R w KQ -|h4h5 g6g5 g4g5 h6g5|1343|cmabcp|Italian_Game_Two_Knights_Defense|game/K0aX4vKX#27|6913
+rumCD|2kr1b1r/pppq2pp/4b3/3nPp2/2B1p3/8/PPP1QPPP/RNBR2K1 w - -|b1c3 d5c3 d1d7 c3e2|1332|cnaacp|Italian_Game_Two_Knights_Defense|game/PFFjRg8w#25|11701
+2SQsd|r1b1k2N/ppp3pp/2n5/3pp3/2Bq4/5K2/PPPP2PP/RNBQ3R w q -|f3g3 d4f4|1363|bibjabco|Italian_Game_Two_Knights_Defense|game/TklaIZy5#21|6781
+m6oMx|r1bk1b1r/ppp2pp1/1n5p/2P1p3/4N3/8/PPP2PPP/RNB2RK1 b - -|b6d5 f1d1 d8e7 d1d5|1365|cnabascp|Italian_Game_Two_Knights_Defense|game/9GJxhhoQ/black#22|1086
+imKQa|r5k1/p1p3pp/2p2r2/8/2P2q2/2NP4/PP2RbPP/R2Q3K w - -|c3e4 f4h2 h1h2 f6h6|1322|axarbibkabcaaucp|Italian_Game_Classical_Variation|game/HS2TL4zZ#35|2637
+wG9Vk|r2qkb1r/p4pp1/2p5/n3p2p/B5bR/3P1N2/PPP2P2/RNBQK3 b Qkq -|g4f3 d1f3 d8h4 a4c6 a5c6 f3c6|1373|cnapcqab|Italian_Game_Two_Knights_Defense|game/U4GxT88T/black#28|3585
+fjcDU|r2qkbnr/ppp2pp1/3p3p/4N2b/2BnP3/2N4P/PPPP1PP1/R1BQR1K1 b kq -|h5d1 c4f7 e8e7 c3d5|1300|akbibkaacp|Italian_Game_Anti-Fried_Liver_Defense|game/DN8mATtF/black#16|3419
+8EISu|r1bk4/ppp1n3/3p4/8/4P3/7Q/P2q1PPP/1R3RK1 w - -|f1d1 d2d1 b1d1 c8h3|1327|cnabcp|Italian_Game_Classical_Variation|game/9PZvGvia#37|1503
+575p7|r2qr1k1/1bp1bpp1/p1np3p/3P4/Pp1P4/1B3N1P/1P2QPP1/R1B1R1K1 b - -|e7f6 e2e8 d8e8 e1e8 a8e8 d5c6|1336|cmarcqaa|Italian_Game_Paris_Defense|game/Q6F0KGLP/black#30|4440
+QcVM1|r1b2k1r/ppp3pp/5n2/2P1q3/8/8/PPP2PPP/R1BQR1K1 b - -|e5c5 d1d8 f8f7 d8h8|1368|cmabcpav|Italian_Game_Two_Knights_Defense|game/FRuC0kTl/black#26|15210
+sA9j3|r3k2r/pppqb3/2np1n1p/4p1p1/4P3/2NP1NBP/PPP3P1/R2Q1RK1 b kq -|f6h5 f3e5 d6e5 d1h5|1395|cmamabcp|Italian_Game_Two_Knights_Defense|game/XMOW7iTV/black#26|1447
+Q1ZZM|r5r1/1pp2p1k/2np1p1p/p1b1p3/P1B1P1q1/2PP1N2/1P1N1P1K/R2QR3 w - -|e1g1 g4h5 f3h4 h5h4|1317|bibkabcp|Italian_Game_Classical_Variation|game/lsJOZml3#33|6193
+QSieu|r7/ppp1B1pp/1bk5/4pr2/1PB1b3/2P5/P4PPP/3R1RK1 b - -|a8e8 b4b5|1355|bibjabco|Italian_Game_Classical_Variation|game/XWeCYbwN/black#34|4878
+RMXxQ|r1bq1b1r/pppp2pp/2k2n2/5P2/1nB2B2/2NPQ3/PP3PPP/R2K3R b - -|d7d5 c4b5|1339|bibjabco|Italian_Game_Rousseau_Gambit|game/d1pHZRAE/black#30|2412
+pD0Mf|r2q1rk1/pp2bp1b/2p2n1p/3pN1p1/3P1B2/1B4QR/PP3PPP/R5K1 b - -|g8g7 f4g5 h6g5 g3g5|1304|cnabcp|Italian_Game_Hungarian_Defense|game/MHTP8PiF/black#38|5713
+Y1TBj|r2q1bnr/ppp2kpp/8/3Pp3/4P1Q1/8/PPn2PPP/RNB2K1R b - -|c2a1 g4e6|1334|bwbibjabco|Italian_Game_Paris_Defense|game/0ozfe1p0/black#18|1003
+JJY6n|r1b1kr2/ppp2Npp/2n5/3pp3/2Bq4/3P4/PPP4K/RNBQ3R w q -|c2c3 d4f2|1395|bibjcoaa|Italian_Game_Two_Knights_Defense|game/i6UBd5Fl#27|4231
+bc5BK|r1b2rk1/ppp3pp/3p1nq1/4p1B1/4P3/1PP2N1P/P4PPK/R2QR3 b - -|f6e4 d1d5 c8e6 d5e4 g6e4 e1e4|1353|cmcqab|Italian_Game_Rousseau_Gambit|game/VwIL3WL3/black#28|1679
+L76yd|B1b3k1/p1p1nrp1/7p/4p3/1P6/2P5/P2P1bPP/RNB2K1R w - -|c1a3 c8a6 b4b5 a6b5 c3c4 b5c4 d2d3 c4d3|1382|bibmabcr|Italian_Game_Birds_Attack|game/EAFQ68LA#29|3188
+qDMXc|2k1r2r/ppp3pp/1nnq1pb1/8/3P2PB/2P1Q2P/PP1N1P1K/R3RB2 w - -|h4g3 e8e3 g3d6 e3e1 a1e1 c7d6|1375|cncqab|Italian_Game_Two_Knights_Defense|game/rhw5nlEG#37|4311
+oP2Ki|r1bq1rk1/ppp2ppp/1n1b4/6N1/5p2/1PNP4/1PP3PP/R1BQ1RK1 w - -|c1f4 d6f4 f1f4 d8g5|1329|cmalaacp|Italian_Game_Two_Knights_Defense|game/JhFXWwg9#27|19322
+sXtOT|r2qr2k/pppb1Qpp/3p3B/3B4/3P4/P1n4P/5PP1/3RR1K1 b - -|g7h6 e1e8 d8e8 f7f6|1308|arbibkabcp|Italian_Game_Giuoco_Piano|game/G7H2qtda/black#36|27628
+VByCp|r1bq1r2/ppp1k1pp/2P5/4p1N1/6Bb/8/PPPP2PP/RNBQ1K1R w - -|f1g1 d8d4|1337|bibjcoaa|Italian_Game_Two_Knights_Defense|game/GBiF3XD0#21|5955
+ZMccW|2k2r1r/ppp3p1/2nbR2p/5qB1/3p4/5N2/PPP1QPPP/4R1K1 w - -|e6e8 f8e8 e2e8 h8e8 e1e8 c8d7|1310|cncqcsab|Italian_Game_Scotch_Gambit|game/mRiFKs34#31|3115
+IIq3A|r2q2nr/ppp3pp/1bn2k2/3p1bN1/3PN3/1QP5/PP3PPP/R1B2RK1 b - -|d5e4 b3f7|1339|bibjcoaa|Italian_Game_Giuoco_Piano|game/GxpMMkcJ/black#26|1202
+yHwI4|r3k2r/ppp2pp1/8/3P3p/2PBpPq1/2N2n1b/PPP2QP1/R4RK1 w kq -|g1h1 h3g2 f2g2 g4h4 g2h3 h4h3|1379|apcqbiblabau|Italian_Game_Two_Knights_Defense|game/XRoUt6ir#35|20389
+XDvKr|r3k2r/pp1qbppp/2pp1n2/3N3b/P1BpP3/1PP2N1P/3P1PP1/R2Q1RK1 b kq -|c6d5 c4b5 d7b5 a4b5|1331|cmabascp|Italian_Game_Hungarian_Defense|game/gVQT3Jtl/black#24|4852
+ENdlz|r2qkbnr/1pp2ppp/3p4/4N3/PpB1P1b1/2N5/2PP1PPP/R2QK2R b KQkq -|g4d1 c4f7 e8e7 c3d5|1340|akbibkabcp|Italian_Game_Paris_Defense|game/0VvaJ81X/black#18|5542
+MKzPv|r1b1k2r/p1p2Npp/2nb1n2/1B1qp3/8/8/PPPPQPPP/RNB1K2R b KQkq -|e8f7 b5c4 c6d4 c4d5|1308|cmabascp|Italian_Game_Two_Knights_Defense|game/fSriBwx1/black#16|34427
+erJj5|r1b1kb1r/ppp2pp1/2qp1n1p/4P3/2B5/2N5/PPP2PPP/R1BQ1RK1 b kq -|d6e5 c4b5 c8d7 b5c6|1398|cnaaascp|Italian_Game_Anti-Fried_Liver_Defense|game/HcjdGZVi/black#18|15720
+oIW2z|r3k2r/pp3p1p/3p1p2/q1PQ4/2B1P3/5b2/PPK2P1P/R6R b kq -|f3h1 d5f7 e8d8 f7f6|1310|akcnabcp|Italian_Game_Giuoco_Pianissimo|game/EPTRcQem/black#32|19031
+IVxgY|r4k1r/p3q1pp/5n2/4p3/1Q2b3/2N5/2PP1P1P/R1B1K1R1 w Q -|c3e4 e7b4 c1a3 b4a3 a1a3 f6e4|1305|cmaqcqab|Italian_Game_Two_Knights_Defense|game/88pysq6b#37|5605
+lx2S0|r2qr1k1/pppb1ppp/8/3p4/B2n4/B1Q2N2/P4PPP/R4RK1 w - -|a4d7 d4e2 g1h1 e2c3|1306|cnapabcp|Italian_Game_Classical_Variation|game/yKBQNGxC#29|15719
+R8xSH|r4rk1/p1p2ppp/8/3p4/8/4Pbq1/PPP3P1/RNQ3RK w - -|g2f3 g3h3|1380|bibjabco|Italian_Game_Two_Knights_Defense|game/33dqAh1L#35|4158
+C2vnz|r1bq1r2/ppp1bkpQ/2n4B/3p4/8/2p2N2/PPP2PPP/R3R1K1 b - -|e7f6 f3g5 f6g5 h7g7|1330|bcbibkabasaucp|Italian_Game_Scotch_Gambit|game/Z5dTQd0M/black#28|5899
+1so4r|r4rk1/pQp1n1pp/4p3/2b1p3/8/2Pq1N2/PP3PPP/RN3RK1 w - -|f3e5 c5f2 f1f2 d3d1 f2f1 f8f1|1333|arcqbiblabau|Italian_Game_Classical_Variation|game/VILobDn8#25|13583
+3AJuH|2k2b1r/ppp3p1/6q1/3nPp1p/8/3B1PBb/PPPQNP1P/R5K1 w - -|e2f4 d5f4 d2f4 h5h4|1376|cmabascp|Italian_Game_Blackburne-Kostic_Gambit|game/PtuYwRYp#33|5101
+pvRg7|r1bq1bnr/pppp3p/4k1N1/4Q3/4P3/8/PP1P1PPP/nNBK3R b - -|e6f7 g6h8|1328|aqbibjcoaa|Italian_Game_Blackburne-Kostic_Gambit|game/smrYuwtC/black#18|8773
+qI0ET|r1b2bnr/ppppkBpp/8/4N2Q/3nP3/8/PPPP1PqP/RNB1K2R w KQ -|h1g1 g2g1|1380|aqbibjcoaa|Italian_Game_Blackburne-Kostic_Gambit|game/zZf8lDGO#13|1619
+mSB4w|r1bq1rk1/1p3pp1/1p3n2/3pp1B1/1PB5/P2P1Q1P/2P2P2/R3K2R w KQ -|c4d5 d8d5 f3d5 f6d5|1339|cmabcp|Italian_Game_Anti-Fried_Liver_Defense|game/vlwxRSFY#33|2720
+QtPox|r3r1k1/ppp1qpp1/4bn1p/4R1B1/3N4/2P5/PPQ2PPP/3R2K1 w - -|d4f5 e6f5 c2f5 e7e5 f5e5 e8e5|1399|cmamcqab|Italian_Game_Giuoco_Pianissimo|game/3ReOShv6#35|2506
+wICgx|r1b1k2r/b3npp1/p1pp1q1p/1p1B1P2/3pPB2/1N1P4/PPP3PP/R2Q1R1K w kq -|e4e5 d6e5 f4e5 f6e5 d5c6 e7c6|1378|cmcqab|Italian_Game_Blackburne-Kostic_Gambit|game/BCfIQCbb#27|2537
+jP8vl|r3kq2/ppp5/6p1/3Pp1Q1/6b1/8/PPPPnKPP/RNB4R w q -|f2e3 f8c5 d2d4 c5d4|1331|bibkabcp|Italian_Game_Two_Knights_Defense|game/D8zNqpRI#31|13743
+IBcuh|r2q1rk1/1pp2ppp/p1n5/3np3/PPN5/2PPPN2/6PP/R2Q1RK1 w - -|f3e5 c6e5 c4e5 d5e3 d1f3 e3f1|1367|cmapcqab|Italian_Game_Classical_Variation|game/xRmXofrz#27|26124
+EThKo|r1bq2nr/pppp2pp/1bn3k1/6N1/3PP1Q1/8/P4PPP/RNB1K2R b KQ -|d7d5 g5e6 g6f7 e6d8|1327|cmambaaacp|Italian_Game_Evans_Gambit|game/smPbQg1F/black#20|2789
+jO3Qu|r1b1r1k1/pppp1p2/8/3Nn3/4P2q/1B6/PP4P1/R2QR1K1 b - -|e5g4 d1g4 h4g4 d5f6|1395|cmarabaucp|Italian_Game_Scotch_Gambit|game/ztss7mkf/black#36|2583
+lDKi8|r1b1r1k1/ppp2pbp/5q2/4Np2/3p4/6R1/PP3QPP/RNB3K1 w - -|e5g4 f5g4 f2f6 g7f6|1339|cnaacp|Italian_Game_Two_Knights_Defense|game/LzfPjmOr#37|2817
+VrnS9|r3k2r/pp4pp/3p4/2bQpqN1/3n4/6KP/PB4P1/RN2R3 w kq -|b2d4 f5f4|1369|bwbibjabco|Italian_Game_Classical_Variation|game/FW2AQuos#35|1865
+eI9tn|r1b2k1r/ppp3p1/2n2n1p/q3p3/2P5/1Q1P1N2/PP1N1PPP/R4RK1 b - -|c8e6 b3b7 a8b8 b7c6|1309|cmapabcp|Italian_Game_Two_Knights_Defense|game/6AtDJPCa/black#28|1008
+NK25S|r1bq1b2/ppp4Q/2n1kpp1/8/2pPp3/2P5/PP3PPP/RN2K2R b KQ -|d8d5 h7g8 e6d6 g8f8|1348|cmapabcp|Italian_Game_Rousseau_Gambit|game/Kw6wWEm6/black#24|8289
+B3KnW|r1b2b1r/p5pp/3k1q2/1p1pp3/3P4/6P1/PPP1QP1P/R1B2K1R b - -|c8a6 d4e5 f6e5 c1f4|1397|cnapabascp|Italian_Game_Two_Knights_Defense|game/RF5Rga5C/black#30|19496
+K1ivg|r2qk2r/ppp2pp1/3bb2p/7n/2BQ4/8/PPP2PPP/RNB1R1K1 w kq -|c4e6 d6h2 g1h2 d8d4|1362|cmamaraacp|Italian_Game_Anti-Fried_Liver_Defense|game/kDZw48OO#21|10991
+EA5wN|r4rk1/ppp1np2/1b1p3p/4p1p1/2B1Pq1N/2P2N2/PP2QP2/R5RK b - -|g8h7 f3g5 h6g5 e2h5 h7g7 g1g5|1383|aycnbecqabau|Italian_Game_Rosentreter_Gambit|game/dsIIkHpY/black#38|7775
+P92cm|r1bq1bnr/ppp1kBp1/7p/4p3/4P3/8/PPP2PPP/RNBQK2R w KQ -|b1c3 d8d1 c3d1 e7f7|1332|cmaacp|Italian_Game_Anti-Fried_Liver_Defense|game/AL90e3Y5#15|2402
+Feikc|r1bq1rk1/ppp1bppn/7p/4P3/2B5/4Q3/PPP3PP/RNB2RK1 w - -|e3g3 d8d4 c1e3 d4c4|1313|cmapaacp|Italian_Game_Anti-Fried_Liver_Defense|game/mz2KE2DM#23|2102
+PB2RR|r1bq1rk1/ppp1bpp1/2np3p/4p2n/2B1P2B/P1NP1N2/1PP2PPP/R2Q1RK1 w - -|f3e5 c6e5 h4e7 d8e7|1376|cmaqaacp|Italian_Game_Giuoco_Piano|game/kVMrDypr#19|3620
+BbF2x|3rr1k1/ppp2ppp/8/8/5R2/2P2Q2/PPqN1PPP/R1B3K1 w - -|f4f7 e8e1 d2f1 e1f1 g1f1 d8d1 f3d1 c2d1|1321|axarbibmabaucr|Italian_Game_Classical_Variation|game/2QrCI7gB#37|9841
+151rm|r1b2rk1/p1p3pp/2p3q1/2b2p2/4P3/5Q2/PPP2PPP/RNB1R1K1 w - -|b1c3 f5e4 f3e4 c5f2|1372|cnarabcp|Italian_Game_Two_Knights_Defense|game/KabC06W7#25|15574
+l14uy|r3k2r/ppp2ppp/3p3n/2b1p3/2BnP1Pq/3P4/PPP1N1PP/R1BQK2R w KQkq -|g2g3 d4f3 e1f1 h4h3|1327|csbibkabcp|Italian_Game_Giuoco_Pianissimo|game/GHfuX8yB#19|27393
+0qj2h|r3k2r/1p3pp1/pp1p4/5N1p/PP2P1nq/2P2n1P/4RPP1/R1BQ2K1 w kq -|g1f1 g4h2|1327|bibjabco|Italian_Game_Anti-Fried_Liver_Defense|game/5pHdgzyy#35|1574
+p0iYR|r4rk1/2p3p1/p3pq1p/1p1n4/8/b2PB3/BPPQ1PPP/2KR3R w - -|b2a3 f6a1 a2b1 a1a3|1334|apbibkabcp|Italian_Game_Anti-Fried_Liver_Defense|game/DEOfFxOP#33|4055
+hbQlS|r1bqr3/ppk4p/2pb4/4Q1B1/2Bn4/N7/PPP2PPP/R4RK1 w - -|e5d4 d6h2 g1h2 d8d4|1363|cmamarabcp|Italian_Game_Two_Knights_Defense|game/X9BSXA0d#31|10668
+w8Dvx|3r1rk1/p1p3pp/3bbq2/4N3/3Q4/2N5/PPP2PPP/R3R1K1 w - -|e5f3 d6h2 g1h2 d8d4|1343|cmamarabcp|Italian_Game_Rousseau_Gambit|game/dJ1rzBGb#33|1960
+CY5sb|r2q1rk1/ppp1bppp/2p2n2/4N1B1/3P2b1/2NQ4/PP3PPP/R4RK1 b - -|h7h6 g5f6 e7f6 e5g4|1328|cmalabcp|Italian_Game_Classical_Variation|game/QYHAzVPy/black#26|1926
+SLDCl|3rkb1r/pQp2pp1/3q1n1p/3Bn3/4P3/8/PPP2PPP/RNB1K2R w KQk -|b7b5 c7c6 b5e2 c6d5|1362|cmbbapaacp|Italian_Game_Other_variations|game/8U4vpRXW#21|4782
+zfDOj|r3k2r/ppp2ppp/3p1q2/2b1p3/2B1P3/2NP1n2/PPP1QP1P/2KR3R b kq -|c5d4 c3d5 f6g5 c1b1 g5g2 d5c7|1322|cmbbcqab|Italian_Game_Giuoco_Pianissimo|game/JdEGjOpy/black#22|3442
+vCzFU|r1b1k1r1/ppp3Pp/2n2p1B/2b4q/2pp4/2N2N2/PPP2PPP/R2QR1K1 b q -|e8f7 f3e5 h5e5 e1e5|1371|cnabcp|Italian_Game_Two_Knights_Defense|game/oN4uPEdC/black#24|2894
+rjuKR|r1b1kb1r/pppp2p1/1nq4p/3Np3/2P1P3/1P3N2/P4PPP/R2Q1RK1 b kq -|f8c5 f3e5 b6d5 e5c6|1340|cmabcp|Italian_Game_Rousseau_Gambit|game/3n60WDhm/black#24|8761
+hy4oD|r3k2r/1pp5/p2p3p/2b1N2q/1P1nP1b1/P2P4/2P2PP1/R1BQ1RK1 w kq -|d1g4 d4e2 g4e2 h5e2|1392|cmarabcpbg|Italian_Game_Giuoco_Pianissimo|game/NwJSfdSi#29|13160
+40jXX|r1bqk2r/ppp2ppp/5n2/3P2N1/1bPp4/2P5/P4PPP/RNBQK2R b KQkq -|d4c3 d1a4 d8d7 a4b4|1365|cnapaacp|Italian_Game_Two_Knights_Defense|game/IinYcMzM/black#18|19407
+YZEnG|r1b1k2r/ppppqppp/2n5/2b1P3/2BP2n1/5N2/PP2QPPP/RNB1K2R b KQkq -|c6d4 f3d4 c5d4 e2g4|1389|cmamaacp|Italian_Game_Classical_Variation|game/rvDlUmdF/black#16|2318
+lNkix|r1b1k2r/ppp1qppp/1bnP4/8/2B1n3/BQP2N2/P4PPP/RN3RK1 b kq -|e4d6 f1e1 e7e1 f3e1 d6c4 b3c4|1395|cmcqaaas|Italian_Game_Evans_Gambit|game/hebmKOTp/black#22|4765
+WOUcL|1r1k1b1r/p1p2ppp/2Q5/4p1q1/B2P2b1/8/PP1PnPPP/RNB2R1K b - -|e2d4 c6e8|1318|bibjabco|Italian_Game_Two_Knights_Defense|game/qphOeDJY/black#28|2315
+yA25h|r2k1b2/ppp4p/4bpr1/3Np3/3n4/1B6/PPPP1PPP/R1B2KR1 w - -|c2c3 d4b3 a2b3 e6d5|1353|alcnabcp|Italian_Game_Two_Knights_Defense|game/Zc4srNxK#29|32693
+VxKaI|r1b1k2r/pppp2pp/8/4Np2/2q1n3/8/PPP2PPP/RN1Q1RK1 b kq -|c4b5 d1h5 g7g6 e5g6 h7g6 h5h8|1360|cncqab|Italian_Game_Rousseau_Gambit|game/tGa1S7B1/black#22|28579
+qDg7L|r2q1k1r/pp2n1pp/5Q2/3pN2B/3b4/8/PP3PPP/RNB1R1K1 b - -|g7f6 c1h6 f8g8 h5f7|1336|bibkaacp|Italian_Game_Classical_Variation|game/YSAYFkwZ/black#32|3547
+p2WQ7|r1bqk2r/pppp1pp1/1b5p/1P2P3/2N5/2P5/P2P1nPP/RNBQ1RK1 w kq -|f1f2 b6f2 g1f2 d8h4 f2g1 h4c4|1322|cmaxapcqaa|Italian_Game_Classical_Variation|game/J1xiRMVC#21|7197
+2Knvp|r1bk4/ppp1nBp1/3p4/6p1/8/8/P3QPPP/qN2R1K1 b - -|a1e5 e2e5 d6e5 e1d1|1361|cmabcp|Italian_Game_Evans_Gambit|game/2vtcAw12/black#38|9361
+bd2Jy|r2q1rk1/ppp1bppp/1nn3b1/4p3/2B5/2PP1NNP/PP3PP1/R1BQR1K1 w - -|f3e5 c6e5 e1e5 b6c4|1367|cmaacp|Italian_Game_Giuoco_Piano|game/M2NDIJNF#25|8339
+O040k|r1bk1b1r/p3n1pp/1q6/3p4/p2P1B1Q/8/PP3PPP/2R1R1K1 b - -|c8e6 f4c7 b6c7 c1c7 d8c7 e1e6|1353|cmapcqab|Italian_Game_Two_Knights_Defense|game/Ryd0BxP4/black#38|36261
+nI5eW|r5k1/ppp2ppp/5n2/3P4/2B5/2N1q3/PP4PP/R2Q2K1 w - -|g1f1 e3f4 d1f3 f4c4|1335|cmapabcp|Italian_Game_Classical_Variation|game/KaBYylch#33|8849
+ixTTA|r2qkbnr/ppp3pp/5p2/4p3/2B1P3/1Q3P2/PPn2P1P/RNB2RK1 b kq -|c2a1 c4f7 e8d7 b3e6|1372|bibkaacp|Italian_Game_Other_variations|game/4ZxPXkfj/black#20|31934
+CpZy9|r1bqkb1r/pppn1p2/3P3p/4n3/2B5/2P2Q2/PP3PPP/RNB1R1K1 b kq -|f8d6 f3f7|1395|akbibjcoaaas|Italian_Game_Two_Knights_Defense|game/javJBKwn/black#22|7147
+jo1vM|r1bq1r2/pppp1p2/2n4k/8/2B1P1QP/8/P4PP1/R3K2R b KQ -|f8g8 g4f4 h6g7 f4f7|1387|cmabcp|Italian_Game_Classical_Variation|game/Q1jVGAil/black#34|6969
+dCB8I|r1bqr1k1/2p2pp1/p4n1p/2p1N3/Pp2PP2/2PP3P/3Q2P1/R1B1R1K1 w - -|c3b4 d8d4 d2f2 d4a1|1333|cmapabcp|Italian_Game_Anti-Fried_Liver_Defense|game/X2c8Lmny#31|12452
+bxd2y|r1b1kb1r/ppppqpp1/2n2n1p/5N2/2B1P3/8/PPP2PPP/RNBQ1RK1 b kq -|e7e4 f1e1 e4e1 d1e1|1310|cnaaascp|Italian_Game_Anti-Fried_Liver_Defense|game/0X5Zwwxw/black#14|30820
+LGhIQ|r1b2rk1/1ppp1ppn/p1B5/3Np3/4P3/3P4/PPPK1PP1/R6R b - -|b7c6 d5e7 g8h8 h1h7 h8h7 a1h1|1393|boaxarcqbiblabau|Italian_Game_Giuoco_Pianissimo|game/SrVLI6vs/black#28|6882
+xq5sK|1r1q1rk1/p3bppp/2p5/n2npb2/4N3/2NP4/PPP1BPPP/1RBQ1RK1 w - -|e4g3 d5c3 b2c3 b8b1|1371|cmalcsaacp|Italian_Game_Two_Knights_Defense|game/HpYgnUI5#29|5219
+oqCWs|r4rk1/p4ppp/2bN4/q3p3/2p5/2P1Q3/PP3PPP/R4RK1 w - -|d6c4 a5d5 f2f3 d5c4|1359|cnabcp|Italian_Game_Two_Knights_Defense|game/PgvRGljf#37|16948
+exgSj|r1b1k2r/ppp1qNp1/1b1p3n/7Q/2BnP3/4B3/PP3PPP/RN3RK1 b kq -|h6f7 c4f7 e7f7 h5h8|1310|akcnaacp|Italian_Game_Giuoco_Piano|game/RiYObZMp/black#22|17633
+NO5Gc|r2q3r/ppp3k1/2npp2p/2b1p1p1/4P3/2NP1NP1/PPPQ1PPR/2K4R w - -|f3g5 d8g5 d2g5 h6g5 h2h8 a8h8 h1h8 g7h8|1322|cnabcr|Italian_Game_Giuoco_Pianissimo|game/u77I2EbL#29|11861
+cd4yC|r3r1k1/bppq1pp1/p6p/P7/1PQ3n1/2PP4/1B1NRPPP/R5K1 w - -|a1e1 a7f2 e2f2 e8e1|1386|cnbcapabcp|Italian_Game_Giuoco_Pianissimo|game/TGtSlusZ#37|6784
+8HROb|r1b1k2r/1p2npp1/1b1Q3p/pP6/P1q5/2P2N1P/5PP1/RN2R2K b kq -|b6c5 e1e7 e8f8 d6d8|1309|bibkaacp|Italian_Game_Classical_Variation|game/txTRg1qa/black#36|2840
+3y7iO|r2qkb1r/pppb2pp/2n2n2/1B1N4/3Np3/8/PPP2PPP/R1BQ1RK1 b kq -|f6d5 d1h5 g7g6 h5d5|1377|cmapaacp|Italian_Game_Rousseau_Gambit|game/how2LWBz/black#18|8913
+P1Fq7|r1b1kb1r/pppp1ppp/2n2n2/8/2BPq3/2P5/PP3PPP/RNBQ1RK1 b kq -|d7d5 f1e1 e4e1 d1e1|1351|cmaaascp|Italian_Game_Blackburne-Kostic_Gambit|game/ayd3cZd9/black#18|28918
+4Wh4P|r3k1nr/b1pq1pp1/p1np3p/1N1Bp3/4P1b1/2P2N2/3P1PPP/R1BQR1K1 w kq -|a1a6 a7f2 g1f2 a8a6|1321|cmamabcp|Italian_Game_Classical_Variation|game/N5offb8T#29|15223
+xJQMf|r1bk3r/pppp1Bpp/2n2n2/b4q2/3N4/BQP5/P4PPP/RN1KR3 b - -|c6d4 a3e7|1381|bibjcoaa|Italian_Game_Evans_Gambit|game/w2hXZVij/black#24|17159
+4Qmf3|r3k1nr/ppp3R1/3p3q/2b5/3pP1Q1/3P4/PPP3PP/RN4K1 b kq -|g8f6 g4e6 e8d8 e6e7 d8c8 e7c7|1365|aocqbiblab|Italian_Game_Blackburne-Kostic_Gambit|game/Ha7Unahy/black#30|1684
+8hvo8|r1bqk2r/1pp2ppp/p2p1n2/2b1p3/2BnP3/2NPBN2/PPP2PPP/R2Q1RK1 w kq -|f3d4 e5d4 e3g5 d4c3|1313|cmapaacp|Italian_Game_Giuoco_Piano|game/Ss7feuT7#15|6708
+xM8LA|r1b1k2r/ppp2pp1/2np1q1p/2b1p3/2B1P3/2NP1N2/PPPQ1PPP/R3K2R b KQkq -|c6a5 c3d5 f6d8 d2a5|1373|cmamabcp|Italian_Game_Giuoco_Pianissimo|game/kQ414bLm/black#16|25318
+iB39V|r2qr1k1/5ppp/p2p1b2/1ppN4/3nPP2/3Q2BP/PP4P1/3RR1K1 b - -|c5c4 d5f6 d8f6 d3d4 f6d4 d1d4|1325|cnarcqab|Italian_Game_Hungarian_Defense|game/lNSlgKDL/black#38|3055
+PnaLO|r1b2rk1/ppp2ppp/3p1n2/3P2B1/2Bpq3/1Q6/P4PPP/RN2N1K1 w - -|g5f6 e4e1 c4f1 g7f6 b3g3 g8h8|1309|cmaqbecqab|Italian_Game_Evans_Gambit|game/OSn3wivU#27|2813
+tDQTH|2kr1b1r/pppq2pp/2n1bp2/3np3/2B5/2PP1N2/PP3PPP/R1BQRNK1 b - -|d5c3 c4e6 c3d1 e6d7|1391|cmaaasatcp|Italian_Game_Two_Knights_Defense|game/XRnK3wat/black#20|5439
+FQsBE|3r1rk1/p4ppp/1qp5/n3p3/8/3Q1N1P/PPPP2P1/RNB2K2 w - -|d3e3 b6e3 d2e3 d8d1 f1e2 d1c1|1391|cmapcqab|Italian_Game_Two_Knights_Defense|game/jarRDunt#33|7671
+9vgQx|r3k2r/ppp2pp1/1bnp3p/4p2q/2B1P1b1/1QPPBN2/PP1N1PK1/R5R1 w kq -|g1h1 g4f3 d2f3 h5g4|1326|cmabcp|Italian_Game_Giuoco_Pianissimo|game/hewnYmZ0#29|4684
+y2J7z|r3k2r/pbp3pp/5n2/4n3/1b6/1B6/PP1N1PPP/R1B1R1K1 b kq -|b4d2 e1e5 e8d7 c1d2|1324|cmaqbeabcp|Italian_Game_Paris_Defense|game/vr9swez9/black#34|5614
+XQ3Vr|r1bq1rk1/ppp2p2/2np1n1p/2bNp1N1/2B1P2B/3P3P/PPP2PP1/R2Q1RK1 b - -|h6g5 h4g5 f6d5 g5d8|1300|cnaacp|Italian_Game_Giuoco_Pianissimo|game/jENMQtr6/black#22|7985
+BNUZp|r3kb1r/ppp2pp1/3p3p/4n3/3NP1nq/1BN5/PPP1Q1P1/R1B1R1K1 w kq -|d4f3 e5f3 g2f3 h4g3 e2g2 g3e1|1389|aa|Italian_Game_Anti-Fried_Liver_Defense|game/WVsU8y0P#29|1536
+AgO39|r1b4r/pp1k2pp/2p5/4R3/2B5/2P5/P4PPP/1R4K1 b - -|h8e8 b1d1 d7c7 e5e8|1352|cnbcaccp|Italian_Game_Two_Knights_Defense|game/ZhhfyZZw/black#38|16973
+dq5fW|3r1rk1/ppp2ppp/1n6/4q3/8/1B1Q3P/PP3PP1/RNB3K1 w - -|d3f3 e5e1 g1h2 e1c1|1337|cmapabcp|Italian_Game_Classical_Variation|game/hmPRtTXK#31|2791
+0mRGl|r1bq1b1r/pppp1kpp/6n1/3Q4/8/3p4/PPP2PPP/RNB1K2R b KQ -|f7f6 c1g5|1338|bibjcoaa|Italian_Game_Rousseau_Gambit|game/sjMGFrk9/black#18|6778
+Qbv1i|r2qk2r/ppp2ppp/2np4/2bP4/6b1/5N2/PP2BPPP/R1BQ1RK1 b kq -|c6e5 f3e5 d6e5 e2g4|1337|cmalamaacp|Italian_Game_Giuoco_Piano|game/SV6Cm4mf/black#20|4686
+7YCi6|r1b2rk1/1ppp1p1n/p1n4Q/4p3/2B1P1qP/2NP4/PPP2P1K/R4R2 b - -|c6d4 f1g1 d4f3 h2h1 f3g1 a1g1|1376|cmcqabasau|Italian_Game_Two_Knights_Defense|game/jxG5mUiM/black#30|2093
+igH3f|r1b2k1r/pppp1Bp1/2n2q2/4p1N1/4P3/2NP4/PPP2QP1/R1B3K1 w - -|f7b3 h8h1 g1h1 f6f2|1341|cmbcarabcp|Italian_Game_Anti-Fried_Liver_Defense|game/jlh6fb8v#27|5168
+1BvjM|3rk2r/pp1qnpp1/1b1P3p/n1p5/8/B4N2/P4PPP/RN1QR1K1 w k -|e1e7 d7e7 d1a4 e7d7|1328|cmabcp|Italian_Game_Evans_Gambit|game/g5oXCMdV#35|1163
+BiMyw|1q3rk1/p2pbNpp/br6/1ppQ1P2/4PB1n/4R3/PPP3PP/RN4K1 b - -|b8f4 f7h6 g8h8 d5g8 f8g8 h6f7|1327|baanarcqbiblabaucg|Italian_Game_Hungarian_Defense|game/dbcgn0jR/black#34|11892
+bVnhb|2kr2r1/1pp5/p1np3B/4p2p/P3P2q/1NPP1P2/1P4P1/R2Q1RK1 w - -|d3d4 g8g2 g1g2 d8g8 h6g5 g8g5|1354|axarcqbiblabau|Italian_Game_Two_Knights_Defense|game/yA03NdBX#37|13510
+1tDvf|r3k1nr/ppp2ppp/3p2q1/6B1/1nB1P3/5Q2/P4PPP/1N3RK1 b kq -|g6g5 f3f7 e8d8 f7f8 d8d7 f8a8|1389|cmakcqabav|Italian_Game_Evans_Gambit|game/PWcRUJIf/black#26|4742
+qNw5o|r1br2k1/ppp2pp1/2n2n1p/4p3/2B1P3/2N1PN1P/PPP3P1/R2R2K1 w - -|f3e5 d8d1 a1d1 c6e5 d1d8 g8h7|1309|cmbecqab|Italian_Game_Giuoco_Pianissimo|game/hjT5RKXf#27|10052
+5gEQ1|r2q1k1r/p5pp/2p1Bb2/2p1P3/6b1/2n3Q1/PPP3PP/R1B2RK1 w - -|e5f6 c3e2 g1h1 e2g3|1389|cmapabcp|Italian_Game_Scotch_Gambit|game/H7cUtk3h#33|4492
+WfiSq|r2qk2r/p1p3pp/2p2n2/2b2b2/4p3/2N5/PPP1QPPP/R1B1K1NR b KQkq -|e8g8 e2c4 f6d5 c4c5|1373|cmapaacp|Italian_Game_Rousseau_Gambit|game/r5o9LudP/black#22|1155
+aoanB|r1bq1rk1/pp2n1pp/1b3p2/3p4/3P3B/2PB4/P3QPPP/RN2R1K1 b - -|c8f5 d3f5 e7f5 e2e6 g8h8 e6f5|1345|cmapcqaa|Italian_Game_Blackburne-Kostic_Gambit|game/wxYieTMD/black#28|33839
+1A0Qj|r1k4r/ppp3pp/2qbb3/4p1Q1/8/3P4/PPP2PPP/RNB2RK1 w - -|g5g7 h8g8 g7g8 e6g8|1379|cmabcp|Italian_Game_Two_Knights_Defense|game/DsP5WjRy#27|2726
+Wd4Rr|r2q1rk1/pQpnbpp1/3p3p/n3p3/4P3/2PPBN1P/PP3PP1/RN3RK1 w - -|b7d5 c7c6 d5b3 a5b3|1375|cnaacpaw|Italian_Game_Two_Knights_Defense|game/47AkRLrz#23|4775
+IlM7c|r2nk1nr/ppp2pp1/3p4/3Pp1N1/2B1P1b1/2PQR1P1/PP1N4/R1B2K1q w kq -|f1f2 h8h2|1354|bibjabco|Italian_Game_Other_variations|game/4Kkc87Ip#33|4136
+DGbom|r2q1rk1/pbp2ppp/2pb4/3pN3/3P2Q1/2P5/P4PPP/R1B1R1K1 b - -|d8f6 e5d7 f6g6 g4g6 h7g6 d7f8|1378|cmapcqab|Italian_Game_Classical_Variation|game/2lspHBs2/black#30|8033
+EBvDH|r3r1k1/ppp1qpp1/3p3p/2b5/3NnP2/1BN1Q1Pb/PPP4P/R3R1K1 b - -|c5d4 e3d4 e4c3 e1e7|1343|cmamabcp|Italian_Game_Anti-Fried_Liver_Defense|game/t18iTtwC/black#34|3046
+vSJHo|3rk2r/ppp2pp1/1q2Bn1p/1N2R3/3P4/7P/PPP3P1/R2Q2K1 b k -|f7e6 e5e6 b6e6 b5c7 e8d7 c7e6|1330|axcnbcaoapcqabau|Italian_Game_Giuoco_Pianissimo|game/zuYsMbaL/black#38|1826
+5jiRe|r1bq1rk1/ppp2ppp/3b1n2/8/2B5/2PP4/PP3PPP/RNBQR1K1 b - -|d6h2 g1h2 f6g4 h2g1|1331|cmbbaqaacp|Italian_Game_Hungarian_Defense|game/ZIaC3Nw7/black#22|5224
+Xj1WV|2kr3r/1pp5/3b3p/p2qpp1b/PnN3p1/2QPB2P/2P2PPN/1R2R1K1 b - -|g4h3 c4b6 c8b8 b6d5|1301|cmabasatcp|Italian_Game_Two_Knights_Defense|game/MDyzhLgV/black#36|7810
+7HfnP|r1bqk2r/ppppb1pp/2n5/5pNQ/2B1n3/2p5/PPP2PPP/R1B1R1K1 b kq -|g7g6 c4f7 e8f8 h5h6|1376|bibkaacp|Italian_Game_Scotch_Gambit|game/UZQ3jD6t/black#18|12884
+6Orxb|r2q1r1k/ppp2p2/1b1p2pp/4Pb1N/3n1Q2/3B1P2/PP3P1P/R1B2RK1 b - -|f5d3 f4h6 h8g8 h6g7|1346|arbibkaacp|Italian_Game_Classical_Variation|game/wVP0BejG/black#36|20193
+onTDA|r1bqkb1r/ppp2ppp/8/2nBn1N1/8/8/PPP2PPP/RNBQK2R w KQkq -|d5f7 e5f7 d1d8 f7d8|1372|cmaacp|Italian_Game_Two_Knights_Defense|game/2MtTmwu5#15|2316
+O8HKC|r2q3r/pp1k1pp1/2pNb2p/4p3/PQ1n4/3P4/1PPB1PPP/2R1K2R b K -|d8e7 b4b7 d7d6 d2b4 c6c5 b4c5 d6c5 b7e7|1318|axcnbcabaucr|Italian_Game_Two_Knights_Defense|game/ct3DuO5E/black#32|1587
+wGuha|r1bqr1k1/pp3p1p/2p2pn1/2bp4/2BNP3/2N4P/PPP2PP1/R2QR1K1 w - -|e4d5 e8e1 d1e1 c5d4|1367|cmaraacp|Italian_Game_Giuoco_Piano|game/j10E5dX5#27|30484
+Xt314|Q1b1rk2/p2p1pn1/1pp2NpB/2b3P1/2Bq4/8/PPP2P1P/R3R1K1 w - -|f6e8 d4f2 g1h1 f2f3|1314|arbibkabcp|Italian_Game_Anti-Fried_Liver_Defense|game/EKDMF3ws#37|21421
+N3aCw|r3r2k/3q1pp1/p1p2n1p/1pb1pP2/8/P2P1Q1P/BPP2P2/R1B1K1R1 w Q -|c1d2 e5e4 f3g2 e4d3|1302|cmambaabcp|Italian_Game_Giuoco_Pianissimo|game/JCp6gO0d#37|6429
+uGaQV|r1b1r1k1/ppp1bppp/5n2/1P2N3/P7/1QPq4/3N1PPP/R1B1K2R b KQ -|e7c5 b3f7 g8h8 f7e8 f6e8 e5d3|1346|cnarcqaa|Italian_Game_Classical_Variation|game/9EucWJR5/black#28|3995
+nXhOs|r1bqr1n1/bp3k2/p1pp3Q/4p1N1/1PP1P3/P2P4/5PPP/R4RK1 b - -|f7e7 h6g7|1343|bibjabco|Italian_Game_Giuoco_Piano|game/y5iL6IUf/black#34|1967
+k147u|3r1rk1/ppp2pp1/2n1bq1p/8/4n3/2P2NB1/PPQ2PPP/R3R1K1 w - -|e1e4 e6f5 c2e2 f5e4|1388|cmabcp|Italian_Game_Anti-Fried_Liver_Defense|game/yPdI6Rix#31|2150
+qMrGb|r2q1rk1/1pp2ppp/2n5/p2Bp2b/P3P2b/2PP1N1P/1PQNK1P1/R4R2 b - -|d8g5 g2g4 h5g4 h3g4|1335|cmabcp|Italian_Game_Hungarian_Defense|game/FiDnjWyF/black#32|12687
+0D3Pa|r1b1k2r/pppp1ppp/1qn2n2/2b5/1PB1P3/2PPBQ2/P4PPP/RN2K1R1 w Qkq -|b4c5 b6b2 f3e2 b2a1|1314|cmaaascpaw|Italian_Game_Blackburne-Kostic_Gambit|game/uIYKVzG2#23|28118
+mpmEL|r2q1r2/ppp1bp2/2np1k2/4p1Q1/2b1PP2/2NP4/PPP3PP/R4RK1 b - -|f6e6 g5f5|1300|bibjabco|Italian_Game_Giuoco_Pianissimo|game/AlvycMo1/black#30|9589
+dfMl2|r4rk1/ppp3pp/1n1b4/nP3p2/P3P3/2P4q/2BN1PN1/R1BQ1RK1 w - -|d2f3 f5e4 c2e4 f8f3|1350|cmamabcp|Italian_Game_Giuoco_Pianissimo|game/4QJqnyIU#37|5831
+FrADJ|r1bqkb1r/ppp4p/2n2p2/4p1NQ/8/3P4/PP3PPP/R1B1K2R b KQkq -|e8e7 h5f7 e7d6 g5e4|1310|bibkaacp|Italian_Game_Rousseau_Gambit|game/CObP2ohY/black#20|1186
+EIPF9|r3k2r/ppp3p1/5q1p/2bp4/3p4/1BP2P2/PP3QPP/RNB3K1 w kq -|c3d4 c5d4 c1e3 d4b2|1387|cmabascp|Italian_Game_Anti-Fried_Liver_Defense|game/wbHbf3BC#31|2221

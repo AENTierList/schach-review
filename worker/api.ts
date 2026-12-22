@@ -11,6 +11,7 @@ import {
   toBase64,
   verifyPassword,
 } from "./crypto";
+import { handlePuzzles } from "./puzzles";
 
 export interface ApiEnv {
   DB: D1Database;
@@ -44,7 +45,7 @@ interface UserRow {
   pro_since?: number | null;
 }
 
-class HttpError extends Error {
+export class HttpError extends Error {
   constructor(
     public status: number,
     public code: string
@@ -53,7 +54,7 @@ class HttpError extends Error {
   }
 }
 
-const json = (data: unknown, status = 200, headers: HeadersInit = {}) =>
+export const json = (data: unknown, status = 200, headers: HeadersInit = {}) =>
   new Response(JSON.stringify(data), {
     status,
     headers: {
@@ -120,7 +121,7 @@ const readCookie = (request: Request, name: string): string | undefined => {
   return undefined;
 };
 
-const readJson = async <T>(request: Request): Promise<T> => {
+export const readJson = async <T>(request: Request): Promise<T> => {
   if (!request.headers.get("Content-Type")?.includes("application/json")) {
     throw new HttpError(415, "json_required");
   }
@@ -166,7 +167,7 @@ const getSessionUser = async (
   return user ? { user, tokenHash } : null;
 };
 
-const requireUser = async (env: ApiEnv, request: Request) => {
+export const requireUser = async (env: ApiEnv, request: Request) => {
   const session = await getSessionUser(env, request);
   if (!session) throw new HttpError(401, "not_logged_in");
   return session;
@@ -360,6 +361,8 @@ const deleteAccount = async (env: ApiEnv, request: Request) => {
     env.DB.prepare(
       "DELETE FROM friendships WHERE requester_id = ? OR addressee_id = ?"
     ).bind(user.id, user.id),
+    env.DB.prepare("DELETE FROM puzzle_state WHERE user_id = ?").bind(user.id),
+    env.DB.prepare("DELETE FROM puzzle_race_players WHERE user_id = ?").bind(user.id),
     env.DB.prepare("DELETE FROM sessions WHERE user_id = ?").bind(user.id),
     env.DB.prepare("DELETE FROM users WHERE id = ?").bind(user.id),
   ]);
@@ -733,6 +736,8 @@ export const handleApi = async (request: Request, env: ApiEnv): Promise<Response
       if (action === "/stats" && method === "GET") return await friendStats(env, request, otherId);
       if (!action && method === "DELETE") return await removeFriend(env, request, otherId);
     }
+    const puzzles = await handlePuzzles(env, request, path);
+    if (puzzles) return puzzles;
     const summaryMatch = path.match(/^\/api\/analyses\/([^/]+)\/summary$/);
     if (summaryMatch && method === "GET" && GAME_ID_RE.test(summaryMatch[1]))
       return await getSummary(env, request, summaryMatch[1]);

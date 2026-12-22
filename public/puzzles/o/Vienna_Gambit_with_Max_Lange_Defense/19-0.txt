@@ -1,0 +1,36 @@
+847xW|r1b1kb1r/ppp2ppp/2n2q2/8/2PP1p2/5N2/PP2BKPP/R1BQ3R b kq -|c6d4 d1d4 f6d4 f3d4 f8c5 h1d1|1968|cmbbcqaa|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/hZkeAzLB/black#20|1468
+G7ksC|B1b2knr/p1p2p1p/1b1p4/8/3NPppq/2N5/PPP3PP/R1BQK2R w KQ -|e1f1 c8a6 c3e2 f4f3|1979|cmaacp|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/FmcOX5YL#23|1453
+OxGrZ|r1b1k2r/pp2bp2/2p2n2/6Qp/3q1p2/2N2B2/PPP3PP/R1B2R1K b kq -|f6e4 g5f4 e4f2 f1f2|1910|cnaacp|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/X2XSFfAF/black#28|1463
+plWSx|r2qkb1r/2pbn1pp/p2p1p2/np2NP2/4P3/1BN5/PPPP2PP/R1BQ1RK1 b kq -|a5b3 d1h5 g7g6 f5g6 h7g6 h5h8|1917|cmcqab|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/8AjBx0i5/black#20|3309
+7rYrm|r1b3k1/ppp2rp1/2n2q1p/4p2Q/2B2P2/2bPB3/P1P3PP/1R3RK1 b - -|c3d4 f4e5 d4e3 g1h1|1957|cmcsctabasaucp|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/ErXFcfmc/black#28|1178
+yy7BP|r1b1k1nr/pp3p1p/8/3N4/4P2q/1B2b1B1/PPP3PP/1K1R1R2 b kq -|h4e4 d5c7 e8f8 f1f7|1981|apbibkabcp|Vienna_Gambit_with_Max_Lange_Defense_Pierce_Gambit|game/xQ1xH9uj/black#32|5542
+HaEGu|2kr3r/pppq1p1p/2p1b2b/2BnP1p1/P2P1p2/1PNQ1N2/2P3PP/R4RK1 b - -|b7b6 d3a6 c8b8 c3b5 c6b5 a4b5 d7b5 a6b5|1982|cmabasataucr|Vienna_Gambit_with_Max_Lange_Defense_Pierce_Gambit|game/LD5tAfpV/black#28|2309
+SR1Jj|r2qkb1r/2p3pp/p1np1pn1/1p2N3/3PPBb1/1BN5/PPP3PP/R2Q1RK1 b kq -|g4d1 b3f7 e8e7 c3d5|1934|bibkabcp|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/IakcnRq1/black#22|2928
+Jg5FT|r4rk1/pbp2ppp/1p6/2bNN2Q/2P1P3/8/qPP3PP/3R1R1K b - -|f7f6 d5f6 f8f6 f1f6|1948|cnarabcp|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/MOglKHVm/black#36|2894
+saJ53|r1bq3r/pp4b1/2p2nkp/4B1N1/1nBP2pP/3Q4/PPP3P1/R4RK1 b - -|b4d3 c4f7|1938|bibjabco|Vienna_Gambit_with_Max_Lange_Defense_Hamppe-Allgaier_Gambit|game/tc0Ugstc/black#32|1732
+pzs5k|r1bqk1nr/ppp2pb1/2np3p/8/2BPPN2/5Q2/PPP3PP/R1B2RK1 b kq -|c6d4 c4f7 e8f7 f3h5|1963|cmakaxcsaaaucp|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/MHkFLKa9/black#20|1135
+GwIEo|2krr3/Q1p2ppp/1bp2q2/5n2/4P1b1/P1NP1NP1/1PPB3P/2KR1R2 w - -|d2g5 f6g5 f3g5 b6a7|1904|cmabcp|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/9RAzJ6ll#35|240
+f0sP1|r1b2rk1/ppqp1pp1/2pb2np/6NQ/3P1p2/3B3P/PPP3P1/R1B2RK1 w - -|d3g6 f7g6 h5g6 h6g5|1912|cmaacp|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/PO7ZucA3#27|716
+qhPse|r1bq1knr/pppp4/7b/3N3Q/3PP3/8/PPP3PP/R1B3K1 b - -|c7c6 c1h6 h8h6 a1f1 h6f6 d5f6|1986|cnaocqab|Vienna_Gambit_with_Max_Lange_Defense_Hamppe-Muzio_Gambit|game/xQsxkP3W/black#26|407
+TB5MU|r1b2rk1/pppp1ppp/5nq1/2b5/4P3/2N2NP1/PPP1K1B1/R1BQ3R w - -|f3e5 g6g3 d1f1 g3e5|1931|cmapaacp|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/77pg8eDS#23|490
+xPUgf|r4k2/ppqb1pbQ/2np2n1/1B4N1/3P1p2/2P5/PP1B2PP/4R1K1 b - -|a8e8 e1e8 d7e8 h7g6 f7g6 g5e6 f8e7 e6c7|1950|cmapabaucr|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/rprMzjGU/black#36|224
+R7CUd|4k2r/1rp1bppp/3p2n1/1N1Q4/4P3/4qPB1/PPP4P/R4RK1 w k -|g1g2 e3e2 g2h1 e2b5 d5b5 b7b5|1905|cmcqab|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/k8aaaYBx#33|682
+4gyAg|r1b1k1nr/ppp2ppp/3p4/2b5/3NPp1q/2N5/PPP1K1PP/R1BQ1B1R w kq -|d1e1 h4e1 e2e1 c5d4|1941|cmaacp|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/zP7pD3u5#15|220
+J2LHA|2k2r1r/pppqbRp1/2n1p3/3pP1B1/3P2p1/2N3P1/PPPQ3P/R5K1 w - -|a1f1 f8f7 f1f7 e7g5 f7d7 g5d2|1993|cmcqab|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/qb7CxGll#33|377
+4FHMh|r1b1k1nr/pppp1ppp/8/4P3/1b2q3/2N3P1/PPP1Q2P/R1B1KBNR b KQkq -|b4c3 b2c3 e4h1 g1f3|1954|cmbbaaaucp|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/Onf2NN96/black#16|865
+Fs7es|r2q1rk1/ppp2ppp/3p4/4p3/1PPNnPb1/P7/2P1B1PP/R1BQK2R b KQ -|g4e2 d4e2 d8h4 g2g3|1934|cmabcp|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/iUWEhqaE/black#22|345
+4MlXX|r1b2bnr/ppp3k1/2n2q1p/3B4/3PPppP/2N5/PPP3P1/R1BQ1RK1 b - -|f6d4 d1d4 c6d4 c1f4 f8e7 f4e5|1949|cmcqaa|Vienna_Gambit_with_Max_Lange_Defense_Hamppe-Allgaier_Gambit|game/dNB8iATD/black#22|207
+sp05S|r3k1nr/p1p2ppp/2p5/2b5/4P2q/2NP4/PPP3PP/R1BQK2R w KQkq -|e1d2 h4f4 d2e1 f4f2|1986|bibkabcp|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/On8U9pmO#21|424
+Ef8Zx|2kr3r/pp2qppp/2p2n2/4p1Bb/4P3/P2B3P/1PP2Q2/R3KR2 b Q -|h7h6 f2f5 d8d7 g5f6 e7f6 f5h5|1937|cmalamcqab|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/a191AKMb/black#36|851
+4ioLz|r2q1rk1/ppp1nppp/8/1B1pP1B1/3n2Q1/2P5/P1P3PP/R4RK1 b - -|d4b5 g5f6 e7g6 f6d8|1902|cmabascp|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/r3tO1wTo/black#26|637
+Pbp6H|r4rk1/ppp1nNpp/1b2b3/3N4/2BPP3/5QP1/PPP4q/R3KR2 b Q -|f8f7 d5e7 g8f8 f3f7 e6f7 f1f7|1951|cmarcqab|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/mUDxttLq/black#28|236
+3si2L|r1b1k1nr/ppp3pp/3p4/2b5/4pp2/2NK1N2/PPP2qPP/R1B1QB1R w kq -|c3e4 f2e1 f3e1 c8f5 d3e2 f5e4|1900|cmcqaa|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/5XCuWWbF#21|580
+uTyt3|r3r1k1/ppp1q1pp/1nn1bp2/3p4/1b1P1B1N/2NBQ3/PPP1R1PP/R5K1 b - -|e6g4 d3h7 g8h7 e3d3 h7g8 e2e7|1927|cmaxamarcqabau|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/u1NK1tXr/black#30|271
+ogQnS|2kr3r/ppp2ppp/8/2bB4/3qPp2/5Q2/PPP1K1PP/R1B4R w - -|c1f4 d8d5 e4d5 h8e8 e2f1 d4c4 f3d3 c4f4|1969|cmbcaoabaucr|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/2sKBmSrZ#29|113
+9q7Rg|r3k3/pppbqp1p/2np1nr1/8/3PP2B/2NQ3P/PPP1K1P1/4RB1R w q -|c3d5 f6d5 h4e7 d5f4 e2e3 f4d3|1955|cmaoapcqabasau|Vienna_Gambit_with_Max_Lange_Defense_Cunningham_Defense|game/fchjMo7w#27|50
+X7MbR|r1bk1bnr/pppp1p1p/2n5/3N2Nq/3PPppP/8/PPP1K1P1/R1BQ1B1R b - -|h7h6 d5f4 h6g5 f4h5|1903|cmcsaacpaw|Vienna_Gambit_with_Max_Lange_Defense_Steinitz_Gambit|game/Xx1UUPzI/black#18|478
+PdIRT|2kr2nr/ppp2ppp/5q2/8/4N1b1/3P1pP1/PPP3BP/R1BQK2R b KQ -|f3g2 d1g4 c8b8 h1g1 f6b6 g1g2|1953|cmaqcqab|Vienna_Gambit_with_Max_Lange_Defense_Other_variations|game/6HbYzWI3/black#26|64
+su7OQ|r1bk1b1r/p1pp1p1p/1p2BR2/1N6/4P3/8/PPP3PP/R1B3K1 b - -|f7e6 f6f8 h8f8 c1g5|1953|cmabaucp|Vienna_Gambit_with_Max_Lange_Defense_Hamppe-Muzio_Gambit|game/nbl86Yeu/black#26|96
+HZkVk|r3kb1r/ppp3pp/2n5/3n4/3Pq1b1/2P2N2/PP1B2PP/R2QR1K1 b kq -|g4f3 d1f3 e4e1 a1e1|1987|cmaaascp|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/jwzRZzXL/black#26|132
+lffh4|r1b1kbR1/pppp1p2/2n5/8/3PPp2/2N2p2/PPPK1qP1/R1BQ1B2 w q -|c3e2 f2e3 d2e1 f3f2|1905|ajbibkaacp|Vienna_Gambit_with_Max_Lange_Defense_Knight_Variation|game/sNsNg6bj#21|82
+SmIqy|r1bq1k1r/ppp3pp/2np1n2/6NQ/8/2N5/PPPP3p/R1B2R1K b - -|d8e8 f1f6 g7f6 h5h6|1989|cmaaaucp|Vienna_Gambit_with_Max_Lange_Defense_Cunningham_Defense|game/1JDNvJMC/black#26|71

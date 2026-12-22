@@ -1,0 +1,200 @@
+P4Yer|4rrk1/1pqb3p/p1nbpnB1/3p2B1/3P4/2P2NP1/2QN1P1P/R3R1K1 b - -|h7g6 c2g6 g8h8 g5f6 f8f6 g6f6|1229|cnaoarcqab|Sicilian_Defense_Mengarini_Variation|game/of0wnqzF/black#36|2752
+xOIzY|rn1q1rk1/p5pp/3bp3/2p3N1/2P3n1/P1BP4/5PPP/RN1Q1RK1 w - -|g5e6 d6h2 g1h1 d8h4 d1g4 h4g4|1826|cmarcqab|Sicilian_Defense_Mengarini_Variation|game/aBZbKEDy#29|1064
+QzASK|r1b2rk1/p3pp2/1p3qpQ/nPp3p1/3P2B1/P1N5/2P2PPP/R3R1K1 b - -|c8g4 c3d5 a8e8 d5f6|1755|cmarabcp|Sicilian_Defense_Mengarini_Variation|game/3jZFZxNw/black#34|2920
+38mbY|r1b2rk1/1p2bppp/p3pn2/2p1N3/2Bq1B2/P2P4/1PPQ1PPP/R4RK1 b - -|e7d6 c2c3 d4e5 f4e5|1607|cmabcpaw|Sicilian_Defense_Mengarini_Variation|game/kimHu8yz/black#30|13319
+MHo2j|r1bq1rk1/pp2p1bp/2np1pp1/2p3BP/4P3/P1NP1B2/1PPQ1PP1/R3K2R w KQ -|g5h6 g7h6 d2h6 g6g5|1986|cnbbabcp|Sicilian_Defense_Mengarini_Variation|game/6aLLHvbu#23|1063
+5cPW1|r1bqkb1r/1p1n1ppp/p2Pp3/4P3/8/2N1QN2/2P3PP/R3KB1R b KQkq -|g7g6 c3b5 f8g7 b5c7|2136|cmcsaabfcp|Sicilian_Defense_Mengarini_Variation|game/VzoAaiYL/black#30|1859
+wXF0B|rn3b1r/pp2pkpp/5n2/4p3/1P2q1b1/1QP2N2/3P1PPP/RNB2K1R b - -|e7e6 f3g5 f7e8 g5e4|1097|cmapaacp|Sicilian_Defense_Mengarini_Variation|game/Xjnyenoq/black#22|1959
+bJ2mD|rnb1kbnr/pp3ppp/4p3/2pq4/1P6/P7/2PP1PPP/RNBQKBNR w KQkq -|b4c5 d5e5 g1e2 e5a1|1401|cnapaacp|Sicilian_Defense_Mengarini_Variation|game/gbo5khgQ#9|5085
+MQRKf|r1b1kbnr/3pp1pp/p1q5/2P2p2/4P3/P1N5/2PP1PPP/R1BQK1NR w KQkq -|e4f5 c6g2 d1f3 c8b7 f3g2 b7g2|1576|cmcqaa|Sicilian_Defense_Mengarini_Variation|game/ENRCnsRv#15|3073
+eFvY8|r1b2rk1/ppb2ppp/8/2pBn3/8/P2P1N1P/1qPN1PP1/R2Q1RK1 w - -|f3e5 b2e5 d2f3 e5d5|1764|cmaacp|Sicilian_Defense_Mengarini_Variation|game/WPWajIwD#27|5971
+9KGEO|3q1rk1/pb2bppp/1p1pp3/3nP3/1P1N1P2/2rBBR2/2P1Q1PP/R5K1 b - -|d5b4 d3h7 g8h7 f3h3|1542|cmaxarabaucp|Sicilian_Defense_Mengarini_Variation|game/i5tRzFj4/black#30|1566
+wWZmQ|rnb1kb1r/1p1p1ppp/p3p3/qPpnP3/P1B5/5N2/1BPP1PPP/RN1QK2R b KQkq -|d5b6 b2c3 b6c4 c3a5|1116|cnaacpaw|Sicilian_Defense_Mengarini_Variation|game/lr5M74bM/black#18|3979
+0pAyD|r1b1k2r/pp1pnppp/1q6/1Pb1p3/2PnP3/5P2/1B1P2PP/RN1QKBNR w KQkq -|g1e2 d4f3 g2f3 c5f2|1647|aybibkaaaucp|Sicilian_Defense_Mengarini_Variation|game/OW8vvbmo#17|10466
+HktKt|r1b2rk1/1p2ppb1/pq1p1npp/2p5/3nPP2/P1NP3P/BPP3PN/R1B1QR1K w - -|c3e2 d4c2 e1d1 c2a1|1165|cnapaacp|Sicilian_Defense_Mengarini_Variation|game/1u1pXm0b#27|6361
+i6Rqn|r2q1bnr/pbN2ppp/p1kP4/1B2p3/1Q6/B1P5/5PPP/4K1NR b K -|a6b5 b4b5|1677|csbibjabco|Sicilian_Defense_Mengarini_Variation|game/cuMLPlr1/black#36|5694
+iELFN|R1b1kb1r/1p2pppp/2n5/3P1q2/1pP5/2n3B1/3Q1PPP/4KBNR w Kk -|d5c6 f5b1 d2c1 b1c1|1335|bibkabcp|Sicilian_Defense_Mengarini_Variation|game/43fOy0N8#31|11656
+5IaVF|r1q1kb1r/3npppp/1pN2n2/pN1P4/8/4Q3/2P2PPP/R1B2RK1 b kq -|f6d5 b5d6|1269|csbibjcoaaas|Sicilian_Defense_Mengarini_Variation|game/RRs9BZ3n/black#32|1106
+SB8W5|r1bqkb1r/pp2p1pp/5p2/1N1Pn3/5P2/2P5/4Q1PP/R3KBNR b KQkq -|e5d7 b5d6|1128|bibjcoaaas|Sicilian_Defense_Mengarini_Variation|game/bqZTA7YA/black#28|2173
+zm6kk|1r1q1rk1/4ppb1/2np2p1/pbp3N1/4P3/1BPPQ3/1P1N1PP1/R4RK1 b - -|g7h6 g5f7 h6e3 f7d8|1898|cmambaapabcp|Sicilian_Defense_Mengarini_Variation|game/tMlKY9PU/black#36|10739
+AWSjz|r1bq2k1/pp2p1bp/3p2p1/3Qn1N1/1P6/8/R1PP1PPP/4K2R b K -|g8f8 g5h7 f8e8 d5g8 e8d7 g8g7|1517|cnapcqab|Sicilian_Defense_Mengarini_Variation|game/8yylDa9M/black#32|24770
+fS2eZ|r2qr1k1/pb3p1p/1p1p2pB/1Pp1n1Nn/4PR2/P1PB4/2P1Q1PP/5RK1 w - -|g5f7 h5f4 f1f4 e5f7 f4f7 g8f7|1625|cmbecqab|Sicilian_Defense_Mengarini_Variation|game/lx51IdOU#31|5484
+aGGCC|3r1rk1/pb1P1ppp/1p1p4/1Pp5/2N1P3/P1qP4/2P1Q1PP/R4RK1 w - -|c4d6 c3d4 g1h1 d4d6|1142|cnapabcp|Sicilian_Defense_Mengarini_Variation|game/arBLFfT9#37|1823
+5shQM|rn2k1r1/pb1qbppN/1p2p2p/1Ppn3Q/2B1N3/P7/1BPP1PPP/2KR3R w q -|b2g7 g8g7 c4d5 g7h7 d5b7 d7b7|2207|cmaqcqab|Sicilian_Defense_Mengarini_Variation|game/wNE9nmQ0#31|1628
+qyCD1|2r1kb1r/p2b2pp/3p4/B2Ppp2/1PB1n3/5N2/5PPP/RN2K2R w KQk -|c4d3 c8c1 e1e2 c1h1|968|cmabcpav|Sicilian_Defense_Mengarini_Variation|game/tyZOXb66#35|1696
+6qtlD|r1b1r1k1/5ppp/p1nq1b2/1ppB4/8/P1NP1N2/1PPQ1PPP/R4RK1 w - -|c3e4 d6d5 e4f6 g7f6|1249|cmaqabcp|Sicilian_Defense_Mengarini_Variation|game/tzK1Ktrv#29|1399
+mW9Wa|r1bqk1nr/pp1p1ppp/2n1p3/2b5/4P3/P7/1BPP1PPP/RN1QKBNR b KQkq -|f7f6 d1h5 e8f8 h5c5|930|cmapaacp|Sicilian_Defense_Mengarini_Variation|game/7dwrIogn/black#10|1649
+jRjhh|1rb1k1nr/p2p1p1p/2nNp1p1/2p3q1/2B1P3/P4Q2/2PP1PPP/b1B1K2R b Kk -|e8d8 d6f7 d8e7 f7g5|1099|cmapabcp|Sicilian_Defense_Mengarini_Variation|game/tbpefh8e/black#22|3787
+Cgq1Z|1r1q1rk1/3bppb1/3p2p1/p1pB2B1/1p2P3/P1PP1Q1P/1P4P1/R4RK1 b - -|b4c3 d5f7 g8h7 f3g3 f8f7 f1f7|2081|cnarcqab|Sicilian_Defense_Mengarini_Variation|game/KkAOevAj/black#36|1262
+eBFe6|r3k1nr/1b1p1q1p/p7/1pp1Q3/3nP3/P1NP4/1PP2PP1/RB2K1N1 b Qkq -|d4e6 e5h8 e8c8 h8e5|1649|cmaqabcp|Sicilian_Defense_Mengarini_Variation|game/Dn1m0E2o/black#30|3827
+MFzjn|r1b2rk1/pp5p/1nn1p1p1/3p4/1bP2q2/3B1N1Q/1B1PNPPP/1R2K2R b K -|e6e5 e2f4 c8h3 f4h3|1609|cmcsabcp|Sicilian_Defense_Mengarini_Variation|game/yjwYwElb/black#30|13871
+WHkeF|r4rk1/p2qp1np/1p4p1/1Pp1pp2/2P5/P2P1N2/2Q2PPP/R3K2R w KQ -|f3e5 d7d4 e1g1 d4e5|1539|cmapabcp|Sicilian_Defense_Mengarini_Variation|game/SlxOtj1x#33|2056
+1BXh4|r2qkbnr/pQ1b1ppp/4p3/1B6/8/R7/2nP1PPP/1NBK2NR b kq -|c2a3 b5d7 d8d7 b7a8|1209|cmaacp|Sicilian_Defense_Mengarini_Variation|game/APqyiTNH/black#20|1165
+OBR32|r2q1rk1/3n1ppp/4p3/pp1b4/1b6/3PQNP1/1BP2PBP/R4RK1 b - -|a5a4 e3d4 f7f6 d4b4|1678|cmcsabcp|Sicilian_Defense_Mengarini_Variation|game/cr2ewGcT/black#34|15017
+AUOVW|r1bqk1nr/1p3ppp/p3p3/3Pp3/1bP1PP2/8/1B1N2PP/R2QKB1R b KQkq -|g8h6 d1a4 c8d7 a4b4|1104|cnapabcp|Sicilian_Defense_Mengarini_Variation|game/DIfUOQcW/black#26|7016
+soUH4|r1b1k3/1pNp1pp1/p1nq1b2/2p1p2Q/4P3/PB1P4/1PP2PP1/R1B1K3 b Qq -|d6c7 h5f7 e8d8 f7f8|1339|akbibkabcp|Sicilian_Defense_Mengarini_Variation|game/BYDkGQSX/black#30|11964
+3MV1Y|4r1k1/pp1n1pbp/4bnp1/8/1P3q2/P4B2/1B3PPP/RN1Q1RK1 w - -|f3b7 f6g4 g2g3 f4h6 h2h4 g7b2|1822|cmcqab|Sicilian_Defense_Mengarini_Variation|game/2iYlPOzF#33|3134
+4seob|r4rk1/pp2ppbp/1n4p1/1Pn5/6P1/2N2Q2/BBPq1Pp1/3RR1K1 b - -|d2c2 e1e2 c2d1 c3d1|1725|cmabcpaw|Sicilian_Defense_Mengarini_Variation|game/IDWlmBE2/black#36|3891
+1HokN|r1b1kbnr/pp2pppp/2n5/1N6/3q4/B7/2P2PPP/R2QKBNR b KQkq -|d4d1 a1d1 c8d7 b5c7 e8d8 c7a8|1058|cmapcqaa|Sicilian_Defense_Mengarini_Variation|game/E9fpwajj/black#18|1444
+8tZJ2|3r1rk1/pp2bppp/1qn5/2p5/2b1P3/P1B2NP1/1P4BP/R1Q1R1K1 b - -|c6d4 c3d4 c5d4 c1c4|1628|cmamcsabcp|Sicilian_Defense_Mengarini_Variation|game/JTPmQUgB/black#34|6637
+yHWGt|r1b1kb1r/1p2pppp/p4n2/1N1qN3/8/2P5/3PQPPP/R1B1K2R b KQkq -|d5d8 e2c4 f6d5 c4d5 d8d5 b5c7 e8d8 c7d5|2050|cmaxapaaaucr|Sicilian_Defense_Mengarini_Variation|game/fXbSqViT/black#24|6383
+Sb2ME|r3k2r/5ppp/p1p1p3/3n4/2R2B2/P7/1PP1NbPP/2KR4 w kq -|c4c6 d5f4 e2f4 f2e3 c1b1 e3f4|1502|cnapcqcsab|Sicilian_Defense_Mengarini_Variation|game/b1ctzG74#35|2589
+6EgXM|r2qk1nr/pp1b1ppp/2n1p3/1B1Pp3/1bP5/5N2/1B1N1PPP/R2QK2R b KQkq -|c6d4 b5d7 d8d7 f3e5|1875|cmaacp|Sicilian_Defense_Mengarini_Variation|game/6cV8GCMA/black#26|3180
+o2qS8|rnb1k2r/pp2pp1p/3q1np1/3P4/1PP5/8/2P2PPP/R1BQKBNR w KQkq -|c1b2 d6b4 d1d2 b4b2|1156|cmapaacp|Sicilian_Defense_Mengarini_Variation|game/0kRaJZUc#17|10708
+1Vs59|N1b3nr/pp1k1ppp/3b4/8/3nq3/8/4BPPP/R1BQK1NR w KQ -|d1d3 d4c2 e1d2 e4d3 d2d3 c2a1|1673|cmapcqab|Sicilian_Defense_Mengarini_Variation|game/J1f0RZaN#27|18192
+75k0u|r1bqkb1r/ppN2ppp/2nBp3/8/2PP1Q2/8/5PPP/n3KBNR b Kkq -|e8d7 f4f7 d8e7 d6e7|1616|cmaacp|Sicilian_Defense_Mengarini_Variation|game/kyBGAKwt/black#30|2707
+QOy7m|r1b2r1k/pp3Pbp/1qn1p3/4P1N1/1Pp2Pn1/P1Pp4/2BPQ1P1/RNB1K2R b KQ -|d3e2 h1h7|1169|arbibjabcocc|Sicilian_Defense_Mengarini_Variation|game/SCPLOASj/black#30|1256
+yrOGK|r1b1k2r/3pppbp/1qp2np1/8/p1P1P3/PN1P1N2/1P3PPP/R1BQ1RK1 w kq -|c1e3 b6b3 d1b3 a4b3|1062|cmabcp|Sicilian_Defense_Mengarini_Variation|game/wXGciBG7#25|2129
+xMxND|r1bq1rk1/5pp1/p1n1p3/1p1nP1pQ/3P4/P2B4/2P3PP/R1B2RK1 b - -|g7g6 d3g6 f7g6 h5g6|1118|cnarabcp|Sicilian_Defense_Mengarini_Variation|game/YInjWM27/black#32|1024
+lw6cw|r1b2r2/ppqn1ppk/2n1p3/3pP1N1/3P4/b1P5/3N1PPP/R2Q1RK1 b - -|h7g8 d1h5 f8e8 h5f7|1645|cnaraacp|Sicilian_Defense_Mengarini_Variation|game/8tiyaz8d/black#30|1483
+joTrk|5r2/ppk1r1pp/5p2/2N1p3/3n2P1/P1P5/1P3P1P/2KR3R b - -|d4e6 d1d7 e7d7 c5e6 c7b6 e6f8|1693|cnbcacapcqcsau|Sicilian_Defense_Mengarini_Variation|game/8tO3IWA2/black#38|11841
+syVqX|5r1k/pp3ppp/2n5/2pB4/1PN5/PQPP2qb/4r1P1/R1B2RK1 w - -|c1f4 e2g2 g1h1 g2h2|1501|arbibkabcp|Sicilian_Defense_Mengarini_Variation|game/uz7191kB#37|24965
+SP7Za|r3k2r/pp4pp/2n2q2/2b2b2/3Np3/P7/1BP2PPP/RN1Q1RK1 w kq -|d1h5 g7g6 d4f5 f6b2 f5g7 b2g7 h5c5 g7a1 b1c3 a1b2|2148|cnbbabcr|Sicilian_Defense_Mengarini_Variation|game/DIL2Z6Fw#25|6205
+Mwoyv|r4rk1/1pqbbppp/p2ppn2/1P6/2B1PP2/2NP1Q2/1BP3PP/R4RK1 w - -|b5a6 c7b6 g1h1 b6b2|1801|cnapabcp|Sicilian_Defense_Mengarini_Variation|game/E4B5uu98#27|2906
+PQvRb|r1bq1rk1/pp1pbppp/5n2/2p1p1B1/2BnP3/P1NP3P/1PP2PP1/R2QK1NR w KQ -|c3d5 f6d5 c4d5 e7g5|1365|cnamaacp|Sicilian_Defense_Mengarini_Variation|game/GZhKtLsD#15|1504
+3s6tj|rn1q2kr/pp1b1ppp/8/1BBNp3/P7/3P4/4Q1PP/R3K1Nn b Q -|d7b5 d5e7 d8e7 c5e7|1309|cmarabcp|Sicilian_Defense_Mengarini_Variation|game/jrRq3isO/black#28|1927
+sSrl3|r5k1/1b1p1r1n/p1n1p2Q/1pp3P1/4Pq2/P2P4/BPP1NP2/R3K2R b KQ -|f4g5 h1g1 g5g1 e2g1|1515|cnabascp|Sicilian_Defense_Mengarini_Variation|game/meOxh9Ie/black#38|28279
+tD2Zt|r2qk2r/pp1b1ppp/4pn2/1B6/Q7/B1Pn4/4KPPP/R5NR b kq -|f6e4 b5d7 d8d7 a4e4|1530|cmabcp|Sicilian_Defense_Mengarini_Variation|game/1TeOlZ2j/black#28|2368
+h6uu5|r1bk1b1r/Bp1p1ppp/3P2nn/4q3/8/2P2B2/4NPPP/R2QK2R b KQ -|e5d6 d1d6 f8d6 a7b6 d6c7 b6c7 d8c7 a1a8|1635|cmaacr|Sicilian_Defense_Mengarini_Variation|game/Ja2QRXRp/black#32|1424
+v22RI|2k4r/pp3pb1/4qn1p/2pr4/3P3Q/P4N2/1P1N1PPB/2RK4 b - -|h8d8 h4g3 c8d7 g3g7|1963|cmcsctabcp|Sicilian_Defense_Mengarini_Variation|game/GWviicvb/black#38|2713
+6jLmP|r1b2rk1/pp2npb1/3qp1p1/2p3BP/4P1Q1/P2P4/BpP2P2/3R1K1R b - -|e6e5 g4h4 e7f5 e4f5|2195|cmabbfcp|Sicilian_Defense_Mengarini_Variation|game/Q6S1PR8k/black#38|1714
+Njpwj|r3rbk1/pp1q1pp1/7p/2p1nN1Q/3pN3/P2P4/1PP2PPP/R4RK1 b - -|e5g6 f5h6 g7h6 e4f6 g8g7 f6d7|1521|cnapcqabau|Sicilian_Defense_Mengarini_Variation|game/2WkEMNUp/black#36|1556
+dPgWw|r3kb1r/pp3ppp/3pb3/2p1pq2/1PBn4/P1NP1N2/5QPP/R1B2K1R w kq -|c3d5 e6d5 f3d4 f5f2 f1f2 d5c4|1624|cncqab|Sicilian_Defense_Mengarini_Variation|game/vldGsoDN#25|6807
+LSOu5|r1bqk1nr/pp2ppbp/2np2p1/1Bp5/4P3/P2P3P/1PP2PP1/RNBQK1NR w KQkq -|g1f3 d8a5 b1c3 g7c3 b2c3 a5b5|1519|cnapcqaa|Sicilian_Defense_Mengarini_Variation|game/WJMr2rIp#11|4360
+iMoZb|2bq1rk1/rpNpn1pp/pn1Bp3/4Pp2/2P5/5N2/3P1PPP/Q3KB1R b K -|b6a8 c7b5 e7c6 b5a7|2189|cmabcpaw|Sicilian_Defense_Mengarini_Variation|game/E8Or6b9N/black#30|1940
+EdRPy|r4rk1/1p3pp1/p2pbq1p/3Np3/2P1Pn2/2PB3P/5PP1/R2Q1RK1 b - -|f4h3 g2h3 f6g5 g1h2|1663|cmbbabcp|Sicilian_Defense_Mengarini_Variation|game/VDkGAyTB/black#34|1820
+RltMd|r1bqkb1r/1p2n1pp/p4p2/3Np3/2PN4/P7/1P3PPP/R1BQR1K1 w kq -|e1e5 f6e5 d1h5 e7g6|1889|cmbbaqcsaacp|Sicilian_Defense_Mengarini_Variation|game/RtoVc6aG#27|13123
+JE0FC|r1bqkbnr/pp4pp/2n5/3ppP2/1P3P2/8/2PP2PP/RNBQKBNR w KQkq -|f4e5 d8h4 g2g3 h4e4 d1e2 e4h1 e2g2 h1g2|1515|cnapaacr|Sicilian_Defense_Mengarini_Variation|game/ywqEhByw#13|4038
+pKA9l|r2q1rk1/3n1ppp/pp1ppb2/1Np1P3/1PB5/P2P1QP1/2P2PP1/R4RK1 w - -|b5d6 d7e5 f3a8 d8a8|1148|cmabcp|Sicilian_Defense_Mengarini_Variation|game/lqHVPleQ#29|2338
+At72h|1nbk2nr/1p1ppp1p/pN4p1/2p5/1P1b4/P7/2PPBPqP/1R1QK1NR w K -|e2f3 g2f2|927|akbibjabco|Sicilian_Defense_Mengarini_Variation|game/m6Qog85I#23|1717
+yixqt|r4rk1/pp3ppp/2nqb3/2pp2N1/3P4/P1P5/B1P2PPP/R2QR1K1 b - -|f8e8 d1h5 h7h6 e1e6 d6e6 g5e6|1970|cncqab|Sicilian_Defense_Mengarini_Variation|game/yvnIs94g/black#28|2478
+1KrLJ|rnb1kb1r/pp2nppp/3qp3/1P6/2P5/8/3P1PPP/RNBQKBNR w KQkq -|c1a3 d6e5 f1e2 e5a1|972|cnapcsaacp|Sicilian_Defense_Mengarini_Variation|game/KZCNRTKs#17|1442
+nOGMO|r1b1kb1r/1pBp1ppp/p3p3/3n4/3Q1Pn1/8/6PP/R3KBNR w KQkq -|c7b6 f8b4 e1e2 b4c3 d4d1 d5b6|2551|cmapcqaa|Sicilian_Defense_Mengarini_Variation|game/mgMiGwD5#33|3723
+AERsF|r1bqk2r/pp2ppbp/3p2p1/2p4n/2BnP2P/P1NP1P2/1PP1N1P1/R1BQK2R w KQkq -|g2g4 d4f3 e1f2 c8g4 c4b5 e8f8|1531|aa|Sicilian_Defense_Mengarini_Variation|game/2tpLHRg0#17|1456
+9db7f|r1b1k1nr/ppqpp2p/6p1/8/4P3/2PP4/n2BNPP1/bN1QKB1R b Kkq -|d7d6 d1a4 b7b5 a4a2|1198|cmapaacp|Sicilian_Defense_Mengarini_Variation|game/cmAZ7dpQ/black#22|2877
+VBkHB|2r2r2/pp1qbppk/7p/3PQ3/3p4/P2P3P/1PPB2P1/R4RK1 w - -|e5d4 e7c5 d4c5 c8c5|1162|cncsabascp|Sicilian_Defense_Mengarini_Variation|game/7gtwL9Bl#37|2337
+HtqOD|r2q1rk1/4bppp/p4n2/1p6/1Pp5/N1P5/1B1P1PPP/R2QR1K1 w - -|a3b5 a6b5 a1a8 d8a8|1177|cmaqabcp|Sicilian_Defense_Mengarini_Variation|game/tNQBgHvM#33|2920
+q5Pgi|r1b1kb1r/pp1pq2p/3n1pp1/3BN3/2pP4/PnP5/QP3PPP/RNB1R1K1 w kq -|e5f3 e7e1 f3e1 b3c1 a2c4 d6c4|1585|cmcqaaaw|Sicilian_Defense_Mengarini_Variation|game/C4mceaUZ#25|2112
+NxDpF|r1b1k2r/pp1nbpBp/4p1p1/4N3/B2q4/8/2Q2PPP/1R4K1 b kq -|e7f6 g7f6 e8g8 e5d7|2031|cnabascp|Sicilian_Defense_Mengarini_Variation|game/iH4hrbFI/black#36|3707
+Nli6Q|r2q2kr/3b2pp/p7/1ppPN1P1/3n4/P2P4/2P3PP/R2Q1RK1 b - -|d7e8 c2c3 d8d5 c3d4 d5d4 g1h1|1931|cmcqabaw|Sicilian_Defense_Mengarini_Variation|game/SWA38smi/black#34|1492
+pFg80|r1bq1rk1/7p/2p1p3/p1pp2pQ/5P1b/P1NP4/1PP4P/R1B2RK1 w - -|f4g5 f8f1 g1f1 d8f8 c1f4 f8f4|1432|cmaxarcqab|Sicilian_Defense_Mengarini_Variation|game/PjMI9JW0#35|5639
+ha97S|r1b1kb1r/p2ppppp/1q6/3P4/2Q2B2/8/5PPP/R3K1NR b KQkq -|b6f6 a1a7 f6a1 a7a1|1692|cnabcp|Sicilian_Defense_Mengarini_Variation|game/I09yCruN/black#30|3286
+saQ5l|r4rk1/p3ppbp/1pn3pn/1Bpq4/4N3/P2PBQ1P/1PP2PP1/1R2R1K1 b - -|c6e5 e4f6 e7f6 f3d5|1091|cnamabcp|Sicilian_Defense_Mengarini_Variation|game/pahm26bL/black#30|4615
+Qv1WS|r4rk1/p1q1bppp/1p2pnN1/3b4/3P1Q2/2P5/5PPP/RNB1R1K1 b - -|c7f4 g6e7 g8h8 c1f4|1596|ab|Sicilian_Defense_Mengarini_Variation|game/ps3yzgL4/black#32|5639
+e6VmH|r3kb1r/pp1q1ppp/1n2p3/1Np5/2P2Q2/P7/1P1P2PP/R1B2RK1 b kq -|a7a6 b5c7 e8d8 c7a8|1288|cmapabcp|Sicilian_Defense_Mengarini_Variation|game/AxtzQPPr/black#30|3000
+V2CBY|r1b1kb1r/2B2ppp/p1n1p3/2p5/8/P2P1qP1/4NP1P/R2QKBR1 b Qkq -|f8e7 f1g2 f3g2 g1g2|1409|cmabcp|Sicilian_Defense_Mengarini_Variation|game/RkF78T2d/black#34|1436
+1JaNQ|r2qkb1r/1p3ppp/p1N5/1N1n4/4p3/2P3B1/4bPPP/R2QK2R b KQkq -|a6b5 c6d8 e2d1 a1a8|2269|cmalabcp|Sicilian_Defense_Mengarini_Variation|game/ZrkQujMq/black#32|3062
+brdKg|r2q1rk1/1b2bpp1/p3pn1p/1pp5/4N3/P1PP1Q1P/BP1B1PP1/R3R1K1 b - -|c5c4 e4f6 e7f6 f3b7|1378|cmamabcp|Sicilian_Defense_Mengarini_Variation|game/S5bZG0je/black#32|8281
+Hmxc2|q2k2nr/1p3ppp/4p3/1B1P1b2/1b1Pp3/6B1/5PPP/2Q2KNR b - -|e6d5 c1c7|1126|bibjabco|Sicilian_Defense_Mengarini_Variation|game/DgKwkPHr/black#30|3407
+A6AH5|1r3rk1/4bppp/p1bp1n2/q1pNp3/P3P3/3P1N2/1BPQ1PPP/1R3RK1 b - -|a5d2 d5e7 g8h8 f3d2|1544|cmapaqbeabcp|Sicilian_Defense_Mengarini_Variation|game/6dt03ynZ/black#30|3865
+Lhgal|N1bk2nr/pp1p1ppp/2nb4/2q1p3/2P1P3/8/5PPP/R1BQKBNR w KQ -|c1a3 c5a5 d1d2 d6b4 a3b4 a5a1|1903|cmayazcqaaas|Sicilian_Defense_Mengarini_Variation|game/GWTdLmfA#27|2401
+KYnPs|r2qkbnr/1Q2pppp/B7/2p2b2/1P6/P7/2nP1PPP/RNBK2NR b kq -|c2a1 a6b5 f5d7 b5d7 d8d7 b7a8|1284|cmcqaa|Sicilian_Defense_Mengarini_Variation|game/42Q62DLC/black#18|6173
+iMGBn|rnb1kb1r/pp3ppp/2q1pn2/2P5/1P6/2N2N2/3PBPPP/2BQ1RK1 b kq -|f8e7 e2b5 e8g8 b5c6|1083|cmaaascp|Sicilian_Defense_Mengarini_Variation|game/C3yosOCt/black#22|1626
+kpQCl|r4rk1/4bppp/p1p1p2n/1q1pPb2/2pN1P2/P2P3P/1PPBN1P1/R1Q1K2R b KQ -|b5a4 b2b3 c4b3 c2b3 a4d4 e2d4|1843|cncqabaw|Sicilian_Defense_Mengarini_Variation|game/XK3eznox/black#28|11508
+YcZCX|rn1qk2r/pp3ppp/4p3/3n4/1b4b1/2P2N2/3PBPPP/RNBQ1RK1 b kq -|b4d6 d1a4 b8c6 a4g4|1551|cnapaacp|Sicilian_Defense_Mengarini_Variation|game/lVzXxeN5/black#18|2709
+Ob7Ln|r1bq1rk1/pp3pbp/4p1p1/2p1n2P/4P3/P1P2N2/BP2QPP1/R1B1K2R w KQ -|c1g5 e5f3 e2f3 d8g5|1529|cmabcp|Sicilian_Defense_Mengarini_Variation|game/L4kgpmdv#27|1721
+FDgk3|r1br2k1/1p3pbp/p2Bp1p1/q7/P3P1n1/1BN5/1PPQ1PPP/R4RK1 w - -|d6b4 a5c7 d2d8 c7d8|2167|cmabcp|Sicilian_Defense_Mengarini_Variation|game/MUEH2Ohk#33|2221
+eZLBB|r3k1nr/pp1bbp2/3p3p/1P1Bp3/Q2pP2q/P4PpP/1B1P2P1/RN2NRK1 w kq -|d5b7 d7h3 g2h3 h4h3|1192|cmabcp|Sicilian_Defense_Mengarini_Variation|game/uxoqFaGM#31|2425
+rRvqp|r1b1kb1r/pp1p1ppp/8/1PnPP3/4n2q/5P2/6PP/RNBQKBNR w KQkq -|e1e2 h4f2|1103|bibjcoaa|Sicilian_Defense_Mengarini_Variation|game/Swqxr1IF#23|3313
+3GJ9Y|r1b1r1k1/pp3ppp/8/1P1nN3/R2P1P2/1QB5/5P1P/4KB1q b - -|d5c3 b3f7 g8h8 f7e8|744|bqapbibkabcp|Sicilian_Defense_Mengarini_Variation|game/QLhjnbOv/black#36|1593
+xtO0j|2bqkb1r/Np2p2p/8/1B1Pp1p1/8/2P5/5PPP/3QK2R b Kk -|c8d7 d1h5|1033|bibjabco|Sicilian_Defense_Mengarini_Variation|game/krtevqog/black#34|2091
+BgIYB|r2qk2r/1p1B1pbp/4pnp1/p1p1p1B1/3nN3/P2P1Q2/1PP2PPP/R3K1NR b KQkq -|f6d7 e4d6 e8f8 f3f7|1457|bibkabcp|Sicilian_Defense_Mengarini_Variation|game/rhhnuBxV/black#24|3611
+XRMbV|3r1rk1/p1q2ppp/1p3b2/4p3/1PN1Q3/P7/4BPPP/R3K2R w KQ -|c4e3 c7c3 e1f1 c3a1|1111|cnapabcp|Sicilian_Defense_Mengarini_Variation|game/eC87iaaf#35|4086
+yy0hO|r1bqk2r/pp3pbp/2nP2p1/8/1P2PPn1/2N5/2PQ2PP/R1B1KBNR w KQkq -|h2h3 d8h4 e1d1 g4f2|1333|cnaacp|Sicilian_Defense_Mengarini_Variation|game/rgHKF5N8#23|24974
+NJzY9|r1bqkbnr/1p3ppp/p1n5/1N2P3/5B2/2P5/5PPP/R2QKBNR b KQkq -|c8d7 e5e6 f7e6 b5c7|1975|cmaacp|Sicilian_Defense_Mengarini_Variation|game/3pjdx9cs/black#22|4246
+LL25C|r2qkb1r/4pppp/bp1p1n2/1Np1n3/Q1P1P3/P2P4/5PPP/R1B1KBNR b KQkq -|d8d7 b5c7 e8d8 a4d7 f6d7 c7a8|1313|cmamcqabas|Sicilian_Defense_Mengarini_Variation|game/iG1gZeSZ/black#20|11673
+AdctR|r2q1r1k/pp3ppp/3p4/2pNn1b1/3nP3/P2P2BP/BPP2QP1/R4RK1 w - -|c2c3 e5d3 c3d4 d3f2|1582|cmcsabcpaw|Sicilian_Defense_Mengarini_Variation|game/cylV2ivm#31|1993
+6UbHE|2k1r2r/pp3ppp/3q1b2/2pp4/3n4/P1NP4/BPP2PPP/R2QR1K1 w - -|c3d5 e8e1 d1e1 d4c2 e1d1 c2a1|1477|cnapcqab|Sicilian_Defense_Mengarini_Variation|game/HmX5JXZb#29|8578
+dmL32|r1b1k2r/p2nbppp/2n1p3/qpppP3/N4P2/P1PP1N2/1P2B1PP/R1BQK2R w KQkq -|b2b4 a5a4 d1a4 b5a4|1651|cmaacp|Sicilian_Defense_Mengarini_Variation|game/CFHeZaEX#21|2840
+cxEou|r1bqkb1r/pp2pp1p/2n1P1p1/1B1n4/3Q4/2P5/6PP/RNB1K1NR b KQkq -|d5f6 b5c6 b7c6 e6f7 e8f7 d4d8|1889|ajcmakcqaa|Sicilian_Defense_Mengarini_Variation|game/2IzeFv2A/black#26|7685
+v2TxS|r1b2rk1/p3nppp/2pQ4/8/2B4q/2P5/5PPP/R1B1R1K1 w - -|c4f7 f8f7 g2g3 h4f6 d6f6 g7f6|2125|cmaqcqab|Sicilian_Defense_Mengarini_Variation|game/yuwUMiTM#35|1554
+1MaAA|r2q3r/pb1p1k1p/1pn1p1nQ/4P1p1/1b2B3/6P1/1BPP1P2/RN2K1NR w KQ -|e4g6 h7g6 h6h8 d8h8 h1h8 a8h8|1281|cmcqab|Sicilian_Defense_Mengarini_Variation|game/g8GZ7sFq#35|2694
+5LzsG|rnbqkb1r/pp2pppp/3p1n2/4P3/2B5/P1p5/1P3PPP/RNBQK1NR b KQkq -|d6e5 c4f7 e8f7 d1d8 c3b2 c1b2|1516|akcnbccqaa|Sicilian_Defense_Mengarini_Variation|game/Aw2PVRjn/black#12|12244
+yZRPQ|r2qkbnr/1p1b1ppp/2P1p3/1p6/3P1B2/2P5/5PPP/R2QKBNR b KQkq -|a8a1 c6d7 d8d7 d1a1|1543|ajcmbeabcp|Sicilian_Defense_Mengarini_Variation|game/2Ap3c1mG/black#22|6140
+YxF44|r1b2k1r/ppN1nppp/2nQ4/4P3/8/2P1P3/4B2P/2KR2Nq b - -|h1e4 d6d8 c6d8 d1d8|1274|bqbibkabaucp|Sicilian_Defense_Mengarini_Variation|game/xmSbeRht/black#32|4515
+ZADbk|R1bk1b1r/1p3ppp/2n1pq2/1p6/2PP1NP1/5P2/3Q3P/4KB1R w K -|d4d5 f8b4 d5c6 b4d2|1686|cnabascp|Sicilian_Defense_Mengarini_Variation|game/bVUJ27Uh#35|2445
+FbsNd|r2q1rk1/1b2Bpp1/p2p4/1pp1pP2/8/P1PP1n1P/B1P5/R2Q1RK1 w - -|f1f3 b7f3 d1f3 d8e7|1372|cmcsabcp|Sicilian_Defense_Mengarini_Variation|game/AaV9bDfA#33|1156
+bSlmt|r1b1kbnr/pp1p1p1p/4p1p1/3PP3/4q3/2P5/3K2PP/RNBQ1BNR w kq -|g1f3 f8h6 f3g5 h6g5|1617|bibkaacp|Sicilian_Defense_Mengarini_Variation|game/MG5CxIAm#21|1670
+UDAHU|3r1rk1/ppq2pp1/5R1p/2pb3Q/8/P2P3P/1PP3P1/R1B3K1 w - -|c1h6 c7g3 f6f2 g7h6|1937|cncsabcp|Sicilian_Defense_Mengarini_Variation|game/JmlOMisK#35|4886
+CoOh8|r3k2r/1p2ppbp/p7/q2Pn1p1/6b1/N1P2NB1/5PP1/R2QKB1R w KQkq -|a3b5 e5f3 g2f3 g7c3 b5c3 a5c3 d1d2 c3a1|1883|cmbcamapabcr|Sicilian_Defense_Mengarini_Variation|game/BUAMjeSo#33|1082
+FJYI6|r2qr1k1/pb3p1p/1pnp2pB/2p2p1P/8/P1bP1P2/BPPQN1P1/R3K2R w KQ -|d2c3 c6d4 e1d1 e8e2|1893|cmabcp|Sicilian_Defense_Mengarini_Variation|game/aO48RUTe#29|3029
+Ozn2z|Qn1q1rk1/p3ppbp/3p2p1/1n6/1P1P4/8/5PPP/RNB1K1NR w KQ -|g1f3 d8c7 e1g1 b8c6|2167|cmabcp|Sicilian_Defense_Mengarini_Variation|game/mVR1fgRi#27|2227
+OGWfO|rn3rk1/1b1qbppp/p2ppn2/1p2P3/1P6/P2P1NP1/1B2NPBP/2RQ1RK1 b - -|d6e5 f3e5 b7g2 e5d7|1098|cnaacp|Sicilian_Defense_Mengarini_Variation|game/Met8OA8r/black#28|2286
+Mkngp|r3k2r/pb1p1p2/1pn1B2p/2p3NQ/4Pq2/P1NP4/1PP3P1/1K1R4 b kq -|h6g5 h5h8 e8e7 c3d5|1551|cmaqabcp|Sicilian_Defense_Mengarini_Variation|game/Em51qqXq/black#32|1501
+siM8D|2r1k2r/pp4pp/2nppb2/qB6/4P3/P1N4P/1P3PP1/R2QK2R w KQk -|a1c1 f6c3 c1c3 a5b5|1176|cmabcp|Sicilian_Defense_Mengarini_Variation|game/fU990KCM#29|3931
+gmOl8|r1bq1r2/pp1nb1pk/2n1pp2/3pP1N1/3P3P/2P5/5PP1/RNBQK2R b KQ -|f6g5 h4g5 h7g8 h1h8 g8h8 d1h5 h8g8 g5g6 d7f6 e5f6 f8f6 h5h7 g8f8 h7h8|2412|axambabibnaaaucr|Sicilian_Defense_Mengarini_Variation|game/1pBbljK7/black#26|2955
+O8XQA|r4rk1/1b1n1ppp/p3p3/N1p3q1/8/P2Pn3/BP2NPPP/2RQ1RK1 w - -|f2e3 g5g2|1145|arbibjabco|Sicilian_Defense_Mengarini_Variation|game/ARGbORiF#33|4395
+nRHGf|r1b4r/3pkppp/ppq2nn1/1N2p1B1/4P3/2PQ1N2/5PPP/R3KB1R w KQ -|c3c4 a6b5 a1a8 c6a8|1716|cmabcp|Sicilian_Defense_Mengarini_Variation|game/8Wn3u0xy#31|2185
+Y1vRx|rn1q1rk1/pb3pbp/1p1p1np1/2p1P3/1P3p2/P1NP2P1/2P1N1BP/R1BQ1RK1 b - -|b7g2 e5f6 g7f6 g1g2|1839|cmbecsabcp|Sicilian_Defense_Mengarini_Variation|game/IFoITHvO/black#22|1385
+O6GWQ|r2qkb1r/pp2ppp1/5n2/2p1N2p/2BpP1bP/P5N1/1PPP1PP1/R1BQK2R b KQkq -|g4d1 c4f7|1092|akbibjabco|Sicilian_Defense_Mengarini_Variation|game/zRBaChrx/black#18|1355
+6VMxY|r3k2r/pp1bppbp/1q1p2p1/n1pn2B1/4P3/P1NP1N1P/1PPQ1PP1/2KR3R w kq -|c3d5 b6b2|1335|bibjabcoat|Sicilian_Defense_Mengarini_Variation|game/3uk8roCS#23|2635
+uimBa|r2k1b1r/1p3ppp/p7/1N2n3/4B1b1/2P2NP1/5PP1/R2K3R w - -|e4b7 a8b8 b7a6 e5f3 g2f3 g4f3|1946|cmcqabas|Sicilian_Defense_Mengarini_Variation|game/IA8vat6e#35|6521
+FfADX|r4rk1/p2n1ppp/1pq5/3p4/8/R4B2/2PP1PPP/Q4RK1 w - -|a3a7 a8a7 a1a7 f8a8 a7a8 c6a8|1409|aycncqabaw|Sicilian_Defense_Mengarini_Variation|game/ul3mPX5Q#37|3138
+c2kLj|r2qkb1r/pp3ppp/3ppn2/1P6/3nP3/2N2P2/2PP1P1P/1RBQKB1R w Kkq -|c3e2 d4f3|963|bibjcoaacg|Sicilian_Defense_Mengarini_Variation|game/6vyt6koJ#19|4130
+Yap0D|r1b1k2r/pp1p1ppp/8/1PbP4/4n2q/2NB4/3BN1PP/R2QK2R w KQkq -|g2g3 c5f2 e1f1 h4h3|1689|bibkaacp|Sicilian_Defense_Mengarini_Variation|game/93g3LCV6#31|1954
+n0jS8|7r/prqpkp1p/1p4pB/2pQ4/5b2/P1P5/1PP2PP1/4R2K b - -|e7d8 h6f4 c7f4 d5b7|1850|cmabcp|Sicilian_Defense_Mengarini_Variation|game/EEYCP9gG/black#36|1962
+5mQSN|r1b2r2/pp1pbp2/1qn1p1pk/3nP1NP/4Q3/8/1BPP1PP1/RN2K2R b KQ -|b6b2 g5f7 f8f7 e4g6|2249|csbibkabcp|Sicilian_Defense_Mengarini_Variation|game/o325Eqd1/black#28|7594
+L8riN|r1bkr3/1p1p2Qp/p3pP2/6N1/5n2/P1PB4/1q1P1PPP/RN2K2R w KQ -|d3h7 b2c1|1472|bibjabco|Sicilian_Defense_Mengarini_Variation|game/gwRHyesX#35|8683
+6Ckhk|r1bq1rk1/1p1pbpp1/p6p/3n1P2/1P1P4/3B4/6PP/RNBQ1RK1 b - -|e7b4 d1b3 d5f6 b3b4|1871|cmaacp|Sicilian_Defense_Mengarini_Variation|game/DyzsQ0AY/black#30|3817
+Y7DBf|1r2r1k1/pp1qbp2/2nppn1Q/8/4P3/P2P1NN1/1P3PPP/R3R1K1 b - -|f6h7 g3h5 e7f8 h6h7 g8h7 h5f6 h7g7 f6d7 b8d8 d7f8|1800|cmaxapcsctabbfaucr|Sicilian_Defense_Mengarini_Variation|game/g6uQo89b/black#32|2805
+MGhWF|rn3k1r/pp1b1p1p/3pp1p1/3N4/1PB1P1Pq/B2P4/2P1N1Pb/1R1Q1R1K w - -|g2g3 h2g3 h1g2 h4h2|1032|cmambaarabcp|Sicilian_Defense_Mengarini_Variation|game/8KWZfBfZ#31|4176
+WqQHb|r3k2r/pp1q1p2/2np1p1b/2p1p2p/2B1P3/P2P1N1P/1PP2P1K/RN1Q1R2 w kq -|f1g1 h6f4 h2g2 h8g8 g2f1 d7h3|1225|ab|Sicilian_Defense_Mengarini_Variation|game/Orz5ncDl#23|1663
+IqhLK|r1bq1rk1/pp2nppB/1bn1p3/4p3/2PP3P/P4N2/5PP1/RNBQK2R b KQ -|g8h7 f3g5 h7g6 h4h5|1661|cmaacp|Sicilian_Defense_Mengarini_Variation|game/lQVhz6o4/black#24|1797
+7mKAS|rbbRk2r/ppP2ppp/5n2/1N2p3/2B5/2P1B3/4KP1P/8 b kq -|e8e7 e3c5|1191|bibjabcbco|Sicilian_Defense_Mengarini_Variation|game/tvdjgpNq/black#34|7928
+NpgV3|2r1kb1r/pp1bnpp1/3p2np/q2N4/3NP3/B4QR1/B1P2PPP/4R1K1 w k -|d5e7 a5e1|982|aqarcsbibjabco|Sicilian_Defense_Mengarini_Variation|game/GOLpl8qM#33|2017
+E6HWn|1rbn2k1/2q1b1pp/p2pp3/1pp4Q/4P3/P1NP2PB/1PP4P/R1B2K2 b - -|e7f6 h5e8|1129|bibjabco|Sicilian_Defense_Mengarini_Variation|game/NT538CkM/black#36|1698
+h1hHl|r1b1k1nr/ppqppp1p/6p1/3P4/4P3/N1P5/3B2Pb/R2QKBNR w KQkq -|g1e2 h2g3 e2g3 c7g3 e1e2 d7d6|1878|cmbbaocqaa|Sicilian_Defense_Mengarini_Variation|game/D6g6q2Ir#23|3417
+pD0UU|r3r1k1/1bqnnpbp/p3p1pB/1p1pP3/1P1p4/P1P2N2/2BQ1PPP/RN2R1K1 w - -|c3d4 g7h6 d2h6 c7c2|1621|cmabcp|Sicilian_Defense_Mengarini_Variation|game/dSp70BeB#33|13900
+dqa90|2rq1rk1/pb1p1ppp/1p2p1n1/1Pb5/Q3PP2/P1N2NP1/1BP2n1P/2K1RBR1 b - -|f2e4 c3e4 c5g1 f3g1|1590|cmabcp|Sicilian_Defense_Mengarini_Variation|game/i7z0vhfS/black#30|6404
+WCxBl|r1b2rk1/pp3ppp/2nb4/1Bpqp3/8/P2P1N1P/1PP2PP1/R1BQ1RK1 b - -|a7a6 b5c4 d5c4 d3c4|1332|cnaacpaw|Sicilian_Defense_Mengarini_Variation|game/F1y7VpUn/black#20|4148
+Tc6dJ|r2qk1nr/1b5p/pp1pnppb/2p5/1PP1P3/P2B1N2/1B1NQPPP/R3K2R w KQkq -|e1g1 e6f4 e2d1 f4d3|1041|cmabcp|Sicilian_Defense_Mengarini_Variation|game/Bmet5jez#29|7098
+hhw59|r1br2k1/pp2qppp/2n1p3/2p5/4P1n1/P1NP4/BPP1NBPb/R1Q2R1K b - -|e7f6 f2g3 f6g6 g3h2 g6h5 c1f4|1684|cmcqab|Sicilian_Defense_Mengarini_Variation|game/nD9I2Kxc/black#28|14685
+Z1EJy|r4rk1/2q2pp1/bp3n1p/p3p3/8/b1P1BQ1P/1P1N1PP1/2KR1B1R w - -|f1a6 c7c3 c1b1 c3b2|1399|bibkabasatcp|Sicilian_Defense_Mengarini_Variation|game/taLxo2y2#35|7800
+k7u9l|5rk1/p3bppp/1p2pn2/1Pp5/P1b1q3/6P1/1B1PNP1P/R2Q1RK1 w - -|f1e1 c4d5 f2f3 e4f3|1421|cnabbfcp|Sicilian_Defense_Mengarini_Variation|game/DKzO3QkJ#31|16772
+1J1yE|rn1q1rk1/1p3ppp/p3pN2/2p5/2B2b1P/P2P4/1PP2P2/RN1QK2R b KQ -|g7f6 d1g4 g8h8 g4f4|1118|cnapabcp|Sicilian_Defense_Mengarini_Variation|game/vyf3yYmc/black#24|1184
+zz97X|N1bk1b1r/1p1q2pp/p1n2p2/3n2Q1/8/B1P5/5PPP/R3KBNR w KQ -|g5d5 d7d5 a1d1 d5d1 e1d1 f8a3|1439|cmaqcqaa|Sicilian_Defense_Mengarini_Variation|game/6EtQS05a#33|14395
+898Q2|r1b2rk1/1pqp1pbp/p1n1p1p1/8/4P1n1/P1N2N2/BPP1QPPP/R1B2RK1 w - -|h2h3 c6d4 h3g4 d4e2|1493|cmarabcp|Sicilian_Defense_Mengarini_Variation|game/pcOy6UVw#23|1556
+k8yfm|r3k2r/1p2ppbp/3p1np1/qbpP4/4P3/P1N2P2/1B2N1PP/1R1Q1RK1 b kq -|e8g8 c3b5 a5b5 b2f6 b5b1 d1b1|1241|cmamcqab|Sicilian_Defense_Mengarini_Variation|game/L4C5oQ9a/black#32|2881
+pAz2Z|r4k1r/1p1bbNpp/pqn2p2/8/2BPQ3/2P5/5PPP/R3K1NR w KQ -|f7h8 b6b2 g1e2 b2a1 e1d2 a1b2|2458|cmcqab|Sicilian_Defense_Mengarini_Variation|game/YTaz6iF1#31|2952
+56CYk|r2qr1k1/pbb2ppp/1p3n2/8/1P2P1N1/P2B1Q2/1BP3PP/R4RK1 b - -|f6g4 f3f7 g8h8 b2g7|1130|arbibkabcp|Sicilian_Defense_Mengarini_Variation|game/kwrlD3xv/black#32|3710
+v0myT|3k1b1r/r3p1pp/ppB2n2/4q3/1P1N2b1/P4Q2/2P2PPP/1N1R2K1 b - -|g4f3 d4e6 d8c8 d1d8|1921|anbibkabcp|Sicilian_Defense_Mengarini_Variation|game/5mP02iTg/black#36|2049
+XufyA|r1bq1rk1/1p2bppp/p1nppn2/2p5/2B1P3/P1NPBN1P/1PP2PP1/R2QK2R w KQ -|e1g1 d6d5 c4a2 d5d4|1515|cmaacp|Sicilian_Defense_Mengarini_Variation|game/ugyUxjvf#17|5629
+HF11D|r1b2rk1/3pppbp/p1n2np1/q2P4/4P3/1RN1BP2/2B1N1PP/3QK2R b K -|c6e5 e3b6 a5b6 b3b6|1626|cnabcpaw|Sicilian_Defense_Mengarini_Variation|game/WNlEOlLn/black#32|2729
+UTQ2k|r1bqk1nr/pp1pppbp/2n3p1/1Bp5/4P3/P6P/1PPP1PP1/RNBQK1NR w KQkq -|d2d3 d8a5 b1c3 g7c3 b2c3 a5b5|1552|cmapcqaa|Sicilian_Defense_Mengarini_Variation|game/sdPJPW9n#9|18805
+XDQRF|r2qkbnr/pp1b3p/2n1ppR1/3pP2Q/3P4/8/2P2PPP/1NB1KBNR b Kkq -|h7g6 h5g6 e8e7 c1a3 c6b4 a3b4|1881|aocqbiblaa|Sicilian_Defense_Mengarini_Variation|game/Lvw8ek1p/black#22|1437
+qlR5D|r4rk1/p2qnp1p/bp2p1pB/2p1P3/2P5/P2P1Q2/B5PP/R4RK1 b - -|a6b7 f3f6 d7d4 g1h1 e7f5 f1f5|1531|cmbbcqab|Sicilian_Defense_Mengarini_Variation|game/yMm2b0R0/black#32|3085
+NThgW|r1b2rk1/1p3pbp/p3pnp1/7q/2BQ4/P1N1BP2/2P3PP/R3K1NR w KQ -|d4d2 h5h4 e3f2 h4c4|1374|cmapaacp|Sicilian_Defense_Mengarini_Variation|game/LZ96O8Tz#27|3157
+zwT6Z|r2qkb1r/pp2pppp/8/1N1P1b2/4n3/2PQ4/5PPP/R1B1K1NR b KQkq -|e4d6 b5d6 d8d6 d3f5|1123|cmabcp|Sicilian_Defense_Mengarini_Variation|game/qFKwiaLs/black#28|8183
+iMs54|r2q1rk1/3bp2p/4n1pb/p1p2p2/4Q3/P2P1N2/1BP2PPP/RN3RK1 w - -|e4e5 h6g7 e5d5 g7b2|1510|cnaacpav|Sicilian_Defense_Mengarini_Variation|game/RcEeUcsB#33|1071
+B7NiR|r1b1k2r/1pP2ppp/p3p3/2b5/2N1nP2/2P2N2/8/R2QK1Bq b Qkq -|c5g1 d1d8|1211|bibjabco|Sicilian_Defense_Mengarini_Variation|game/CNG7SrjQ/black#36|2177
+PcPis|r2qkb1r/1p1b1ppp/p4n2/1N1P2N1/4p3/1QP5/5PPP/R3KB1R b KQkq -|h7h6 d5d6 h6g5 b5c7 d8c7 d6c7|1994|ajcmapcqabau|Sicilian_Defense_Mengarini_Variation|game/ikW3tBAT/black#30|1084
+qBA3z|r1bq1rk1/pp2npb1/2np4/2p1ppBQ/2B1P3/P1NP4/1PP3PP/R4RK1 b - -|f5f4 c3d5 e7d5 g5d8|1887|cmcsctabcp|Sicilian_Defense_Mengarini_Variation|game/dKbOs8UR/black#24|3425
+Uowwp|1rb3nr/ppN1kppp/2n5/2b1P3/4q3/2P1B3/4BPPP/R2QK1NR b KQ -|c5e3 d1d6|1447|bibjcoaa|Sicilian_Defense_Mengarini_Variation|game/u82TP2uB/black#26|5987
+LHppW|r2qkb1r/pp2pppp/2n2n2/2p1P3/6b1/P1P2N2/3P1PPP/RNBQKB1R b KQkq -|c6e5 f3e5 g4d1 f1b5 f6d7 b5d7 d8d7 e5d7|2231|cmabaucr|Sicilian_Defense_Mengarini_Variation|game/j4pUjy5e/black#14|1025
+qc7wB|r1b1kb1r/1pq1pppp/p2p4/8/3PN3/5N2/2nB1PPP/R2QKB1R w KQkq -|e1e2 c7c4|1171|csbibjcoaa|Sicilian_Defense_Mengarini_Variation|game/adWZ8gDs#21|1116
+trRDV|r3r1k1/1p3ppp/p1n1bn2/2q5/2Pp4/P2P2P1/1B2QPBP/RN3RK1 b - -|e6c4 e2c2 c5f5 c2c4|1819|cmabcp|Sicilian_Defense_Mengarini_Variation|game/M184laRw/black#32|1343
+7oNjb|rn2kb1r/pb1p1ppp/1p2p3/2pnq3/1PB5/P1N2Q2/1BPPNPPP/R3K2R b KQkq -|d5c3 f3b7 e5e4 b7c8|2109|cmaqabcp|Sicilian_Defense_Mengarini_Variation|game/GYmhs9cn/black#18|1582
+JhnIs|Qnb1k2r/p3qppp/1p6/1Pp5/2Pp4/P2n4/4BPPP/RN2K1NR w KQk -|e1d2 e7g5 d2d3 c8f5|2139|cnaaaucp|Sicilian_Defense_Mengarini_Variation|game/ndBLCuKY#25|1544
+U9v58|r2qk1nr/pp3pb1/3p2p1/2p3Bp/4P1bP/P1NP1Np1/1PP1Q3/R4RK1 b kq -|g8e7 c3d5 g7d4 g1g2 f7f6 g5f6|2275|cmbbcqab|Sicilian_Defense_Mengarini_Variation|game/vvo1YrzQ/black#26|1182
+LLYuY|r1bq1rk1/b4pp1/p3p3/1p1pP1N1/6Q1/PP6/6PP/R1B2K1R b - -|d8b6 g4h4 b6f2 h4f2 a7f2 f1f2|1735|cmcqabbf|Sicilian_Defense_Mengarini_Variation|game/UqZP4Mki/black#34|5620
+k8aDg|rnbq1rk1/pp2npp1/4p3/4p1NQ/1bP5/8/1B1P1PPP/RN2K2R b KQ -|b4d2 b1d2 d8d3 d2e4 d3e4 g5e4|1909|cncqcsaabf|Sicilian_Defense_Mengarini_Variation|game/lu4yvQRP/black#26|14845
+t8uTr|r1b2rk1/pp1pnppp/2n1p3/4P3/2P3QP/3B3R/1q1N1PP1/1R2K1N1 b - -|c6e5 d3h7 g8h7 g4h5 h7g8 b1b2|1755|cmaxarcqcsabau|Sicilian_Defense_Mengarini_Variation|game/tVtX9kgt/black#26|6348
+1Ou2X|r1bqk2r/1p2bp2/1nn1p3/3pP1N1/5PRp/p7/3PB1PP/BN1Q1RK1 b kq -|c8d7 g5f7 e8f7 d1c2|2306|cmakcsabaucp|Sicilian_Defense_Mengarini_Variation|game/srYsaEbH/black#38|1620
+JQyIb|r1bq1rk1/pp3p1p/2nbp1pQ/8/2PnN1P1/3B4/1B1P1P1P/R3K1NR b KQ -|d6e5 e4g5 d8g5 h6g5|1535|cmcsabcp|Sicilian_Defense_Mengarini_Variation|game/CZw9eDBK/black#30|6158
+3IvBq|r2qk2r/1p1bppbp/p2p2p1/2p5/2B1PQ2/P2P3P/1PP1NPP1/R3K2R b KQkq -|d8a5 b2b4 c5b4 f4f7 e8d8 f7g7|2017|cmakbbapcqab|Sicilian_Defense_Mengarini_Variation|game/KctndpQQ/black#28|1214
+zm0A2|rbb1k1nr/1p3ppp/p1n1p3/1N6/2BP3q/2P3N1/4QPPP/R1B2RK1 b kq -|a6b5 a1a8 b5c4 d4d5 g8e7 d5c6|2107|cncqabas|Sicilian_Defense_Mengarini_Variation|game/O3xfgAzx/black#28|3693
+bkcKe|2bqkb1r/Bp3ppp/3p1nn1/3P4/5P2/2P2N2/6PP/1N1QKB1R b Kk -|g6f4 d1a4 c8d7 a4f4|1521|cmapabcp|Sicilian_Defense_Mengarini_Variation|game/MLYJHtlp/black#26|14205
+Fqanm|1r1qk2r/3bnppp/3B4/3n4/5P2/2P1Q3/6PP/RN2KBNR w KQk -|d6e7 d5e3 e7d8 e3c2 e1f2 c2a1|1731|cmaoapcqab|Sicilian_Defense_Mengarini_Variation|game/vqksYUFl#37|13217
+mLmal|r3kb1r/1p3pp1/p2p2bp/3Np3/3pP1q1/P2P1N2/BPP2P2/R2QR1K1 w kq -|g1f1 g4h3 f1e2 g6h5|1272|cmabcp|Sicilian_Defense_Mengarini_Variation|game/BdSNW2AP#31|1179
+Q2jpL|r4rk1/ppqbbppp/2nppn2/1Bp5/4PP2/P1NP1N2/1PP1Q1PP/R1B2RK1 w - -|c1d2 c6d4 f3d4 c5d4 b5d7 d4c3|1620|cncqab|Sicilian_Defense_Mengarini_Variation|game/TvpqYZiP#19|23162
+ftQC7|2rq1r2/pb2nppk/1pn1p3/4P1N1/8/2P5/5PPP/RN1QR1K1 b - -|h7g8 d1h5 d8d3 e1e4 d3e4 g5e4|1928|cmcqaabf|Sicilian_Defense_Mengarini_Variation|game/EwpNrP2i/black#32|7547
+uvHVZ|r1b2br1/pp1kn3/2n1NBpp/3pPp2/3P2P1/2qB3Q/3N1P1P/R4RK1 b - -|d7e6 d3f5 g6f5 h3c3|1870|cmamcsabcp|Sicilian_Defense_Mengarini_Variation|game/HQ24CW7W/black#36|1009
+8rVYB|2bqkbnr/Qp1npp1p/3p2p1/3P4/4P3/2P1B3/5PPP/1N2KBNR b Kk -|g8f6 f1b5 f8g7 e3b6 d8b6 a7b6|1751|cncqaaas|Sicilian_Defense_Mengarini_Variation|game/mqyKEsQV/black#22|10094
+vaI1Q|r2qkbnr/pp2p2p/2n2p2/3p1b2/3P1P2/2PB4/6PP/RNBQK1NR b KQkq -|d8d7 d1h5 f5g6 d3g6 h7g6 h5h8|1380|cmcqaa|Sicilian_Defense_Mengarini_Variation|game/nPW2sznj/black#20|1330
+UvrD4|2kr3r/pb3p2/1p3q1p/2ppp1b1/2B1P2P/P2P2P1/1PP1QP2/R3K2R w KQ -|h4g5 h6g5 h1h8 d8h8 e1c1 d5c4|1579|ab|Sicilian_Defense_Mengarini_Variation|game/V0eifoef#35|1209
+ZJrqD|r2q1k1r/1p1b1ppp/pbn1p1n1/3pP1NQ/3P4/2PB4/5PPP/RNB1K2R b KQ -|d8e7 c1a3 f8g8 a3e7|2077|cnabascp|Sicilian_Defense_Mengarini_Variation|game/Ql5m2kwX/black#28|2055
+nGFy7|1b2rrk1/1p1q1pp1/p1n2np1/2p3N1/2P3P1/P1NP3P/1P2B3/R1BQ1RK1 w - -|c1f4 d7d4 g1h1 b8f4|1542|cmarcsaacpcu|Sicilian_Defense_Mengarini_Variation|game/mDd1HpHo#33|9477
+vadxC|r1b1k2B/pp1p1p1p/2n1p3/8/1q1PN3/5N2/5PPP/3QK2R w Kq -|d1d2 b4b1 d2d1 b1e4|1105|cmapabcp|Sicilian_Defense_Mengarini_Variation|game/y7IZvNWz#29|1331
+WypfG|r1b1kb1r/pp1npppp/3p1n2/3P4/2P1PP2/4q3/1BQ1N1PP/RN2KB1R b KQkq -|f6e4 b2d4 e3d4 e2d4|1571|cmaacpaw|Sicilian_Defense_Mengarini_Variation|game/5Q2HwILR/black#24|4360
+5OZNB|r2q1rk1/pp2bppp/3p1n2/3P2B1/6b1/2PBQ3/3N1PPP/R4RK1 b - -|f6d5 e3e4 g7g6 g5e7 d5e7 e4g4|2087|cmapcqcsab|Sicilian_Defense_Mengarini_Variation|game/Pbj5w3Xu/black#30|8661
+sofkF|5rk1/1p1nbppp/3ppn2/8/q3P3/2N2N2/2PPQPPP/2B2RK1 b - -|a4c2 f3d4 c2c3 d2c3|1461|cncsabcpaw|Sicilian_Defense_Mengarini_Variation|game/5hxZm0I2/black#28|10664

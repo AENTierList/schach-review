@@ -1,0 +1,35 @@
+SGn4Z|2kr3r/ppp2ppp/2nb1n2/7q/3P2b1/2N1BN2/PP2BPPP/2RQ1RK1 w - -|c3b5 d6h2 f3h2 g4e2 b5a7 c6a7|2045|cmapcqab|Danish_Gambit_Declined_Sorensen_Defense|game/1eq3Ukto#23|3841
+Q8VmX|r2k1b1r/ppp2ppp/5n2/8/6b1/1BPnBN2/PP1NK1PP/R6R b - -|g4f5 f3h4 f5d7 e2d3|2098|cnabcp|Danish_Gambit_Declined_Sorensen_Defense|game/RYbDhxTy/black#24|4802
+GcxqW|2kr3r/ppp2ppp/2nb1n2/7q/3P2b1/2N1BN2/PP2BPPP/R2Q1RK1 w - -|c3b5 d6h2 f3h2 g4e2|2095|cnarabcp|Danish_Gambit_Declined_Sorensen_Defense|game/oRu6ZhSQ#21|2843
+D8YxA|r2r2k1/ppp1bppp/2n1bn2/7q/3N1Q2/2P1B2P/PP2BPP1/RN1R2K1 b - -|c6d4 e2h5 f6h5 f4d4|2097|cmbecsabcp|Danish_Gambit_Declined_Sorensen_Defense|game/0zamnaVY/black#28|1247
+cmQA4|r5k1/2R3pp/p1nq2r1/3p4/3P3n/2P1B2B/P4PPP/3Q1RK1 w - -|c7b7 g6g2 h3g2 d6g6 d1f3 h4f3|2030|aycnarcqabasau|Danish_Gambit_Declined_Sorensen_Defense|game/tegRH9YK#37|9231
+kHBYf|r1b1rk2/ppp2ppB/2n5/3p4/3P4/2N1q3/PPQ3PP/R4R1K b - -|c6d4 f1f7 f8f7 c2g6 f7f8 a1f1|2050|cmaxcqabau|Danish_Gambit_Declined_Sorensen_Defense|game/nlGOhxsh/black#36|1052
+FBsQS|2kr3r/ppp2ppp/8/3n1q2/1b1Q2b1/2N5/PP2BPPP/R1B2RK1 b - -|b4c3 d4g4 f5g4 e2g4 c8b8 b2c3|2072|cmcqab|Danish_Gambit_Declined_Sorensen_Defense|game/sLIFvDnD/black#26|2040
+9SALq|2kr2nr/ppp2ppp/8/8/3n4/2q1B3/P3BPPP/2RQ1K1R b - -|c3b4 c1c4 d4e2 d1d8|2078|cmcsabatcp|Danish_Gambit_Declined_Sorensen_Defense|game/DtFDpaAz/black#28|9728
+gI0Bg|2kr1bnr/ppp2ppp/8/4n3/Q1P1B3/5P1q/PP3P2/RNB2RK1 b - -|d8d6 a4e8 d6d8 e8e5|2037|cmapaacp|Danish_Gambit_Declined_Sorensen_Defense|game/H3i4Ba8M/black#26|5512
+5Jpo0|rnbqk1nr/ppp2pp1/7p/8/1bBPp3/2N1B3/PP3PPP/R2QK1NR b KQkq -|g8f6 d1a4 b8c6 d4d5|2088|cmapaacp|Danish_Gambit_Declined_Sorensen_Defense|game/VyWhUuC0/black#14|1234
+cjjwB|2k3r1/p1p2p1p/1pbr1B2/2b5/8/2P1pP2/PP2N1PP/RN3RK1 w - -|f6e7 d6g6 g2g3 c5e7|2065|cmamabcp|Danish_Gambit_Declined_Sorensen_Defense|game/pT4OkZjm#31|3863
+2wJzF|r3kb1r/pppnqppp/2n5/1B1pP3/5Q2/2P2P2/PP3P1P/RNB2RK1 b kq -|e7e5 b5c6 b7c6 f4e5 d7e5 f1e1 f8d6 f3f4|2095|cmbecsaaascr|Danish_Gambit_Declined_Sorensen_Defense|game/O6um7oZw/black#20|2194
+mvkR4|r2qk1nr/2pbbppp/p1n5/1p4B1/4Q3/NBP5/PP3PPP/R3K1NR b KQkq -|h7h6 e4d5 d7e6 d5c6|2081|cmaacp|Danish_Gambit_Declined_Sorensen_Defense|game/ZOTEqjAk/black#20|2462
+y43OC|2kr2nr/ppp2ppp/2nb4/7q/3P2b1/2N1BN2/PP2BPPP/R2Q1RK1 w - -|c3b5 d6h2 f3h2 g4e2 b5a7 c6a7|2040|cnapcqaa|Danish_Gambit_Declined_Sorensen_Defense|game/G1EMJpbz#21|10508
+m8psa|r3k2r/1ppb1p1p/p1n2p2/4q3/Q1B1p3/8/P2RNPPP/5RK1 b kq -|c6d4 c4f7 e8e7 a4d4 e5d4 d2d4|2025|cmakamcqab|Danish_Gambit_Declined_Sorensen_Defense|game/DUGGCxKY/black#32|1570
+F4r8y|r1b2rk1/1pp2pp1/p2b2qp/3Pn3/4N3/1B6/PP2NPPP/R2Q1RK1 w - -|b3c2 e5f3 g1h1 g6h5 h2h3 c8h3|2096|cnarcqaaas|Danish_Gambit_Declined_Sorensen_Defense|game/sM3sp2fx#27|2469
+N2mex|rnbq1r1k/ppp5/6Q1/2bpP1B1/8/2P5/P4PPP/RN3RK1 b - -|d8d7 g5f6 f8f6 e5f6 d7h7 g6e8|2063|cmarcqab|Danish_Gambit_Declined_Sorensen_Defense|game/ORoll8pK/black#30|6130
+Wb4q7|rn3rk1/ppp2ppp/8/3q4/1b1Pn1b1/2NBBN2/PPQ2PPP/R3K2R b KQ -|e4c3 b2c3 g4f3 g2f3|2079|cmabcp|Danish_Gambit_Declined_Sorensen_Defense|game/IpKKV7Zd/black#20|1126
+vvSVI|R5nr/1pk2ppp/2p5/8/1b1r4/1PN2B2/1P3PPP/5RK1 b - -|d4d8 c3b5 c6b5 f1c1 c7d7 c1d1|2031|cncqabau|Danish_Gambit_Declined_Sorensen_Defense|game/PUrmrfqk/black#32|1264
+3BP7o|3r1rk1/pp2Rppp/n1p2n2/6q1/8/2N2QB1/PP3PPP/R5K1 b - -|a6c5 e7e5 g5d2 e5c5|2029|cmbdabcp|Danish_Gambit_Declined_Sorensen_Defense|game/eX4ks7c9/black#36|1129
+ekhcT|r1bq1rk1/1p2nppp/p1n5/2p1P1B1/3p4/3B1N2/PP2QPPP/R4RK1 b - -|c8g4 e2e4 g4f5 e4f5 e7f5 g5d8|2029|cmcqab|Danish_Gambit_Declined_Sorensen_Defense|game/JBSuHn8V/black#26|523
+jbdER|r2q1rk1/ppp1nppp/2n5/2bpP1B1/6b1/2PB1N1P/P2N1PP1/R2QK2R b KQ -|c6e5 d3h7 g8h7 h3g4 h7g8 f3e5|2034|cmamarcqaa|Danish_Gambit_Declined_Sorensen_Defense|game/pDatlAHa/black#20|374
+ojGlE|r2q1rk1/ppp3pp/2n5/2bp3Q/4N3/3B3P/PP3PP1/R1B1R1K1 b - -|d5e4 d3c4 g8h8 h5c5|2023|cnabcp|Danish_Gambit_Declined_Sorensen_Defense|game/xdq41JMN/black#28|739
+DjRki|2kr3r/1ppq1pp1/p1nb1n2/7p/Q2P2b1/2N1BN2/PP2BPPP/2R2RK1 w - -|e2a6 g4f3 a6b7 c8b7|2043|cmcsabcp|Danish_Gambit_Declined_Sorensen_Defense|game/48OJmBsP#25|355
+OAcsp|2krr3/ppp2ppp/6b1/2qP4/1nP5/1Q3N1P/P3BPP1/R3R1K1 w - -|f3d4 c5d4 e2g4 f7f5 g4f5 g6f5|2011|cnaqcqab|Danish_Gambit_Declined_Sorensen_Defense|game/t3eHMykb#37|415
+Butew|r1b1kb1r/pp3ppp/2n2n2/qB1P4/3Q4/2N5/PP3PPP/R1B1K1NR b KQkq -|a5b5 d4e3 c8e6 c3b5|2006|cnbecsctaaascp|Danish_Gambit_Declined_Sorensen_Defense|game/LjhFdBRL/black#18|612
+MqVvS|2kr3r/ppp2ppp/8/3PN2q/2PQn3/4B3/P4PPP/5RK1 b - -|e4d6 g2g4 h5e5 d4e5|2089|cnabcp|Danish_Gambit_Declined_Sorensen_Defense|game/niFQWyxD/black#32|740
+uuoh4|r3kb1r/pp2qppp/5n2/1bppP1B1/3Q4/2P5/PP2NPPP/RN3RK1 w kq -|e5f6 e7e2 d4d1 e2f1 d1f1 b5f1 f6g7 f8g7|2071|cmaqaraacr|Danish_Gambit_Declined_Sorensen_Defense|game/c5cNmYVi#21|436
+N3jfm|r3r1k1/ppp2ppp/8/3P1b2/4N3/P3bP2/1PK3PP/2R2BNR b - -|e8e4 f3e4 f5e4 c2d1 e3c1 d1c1|2021|cmcqab|Danish_Gambit_Declined_Sorensen_Defense|game/kXbEndV1/black#38|581
+Oftm9|3r1rk1/ppp2ppp/2n2n2/8/5Nb1/2PB4/PP1N1PPP/R3R1K1 w - -|d2c4 g7g5 d3e2 g5f4 e2g4 f6g4|2010|cncqab|Danish_Gambit_Declined_Sorensen_Defense|game/4jvRk6x1#27|133
+LlVg3|2k4r/1p2bppp/B3n3/Q1p4q/8/4BP2/PP3P1P/2KR4 b - -|e7d8 a6b7 c8b7 a5b5|2074|axcnabataucp|Danish_Gambit_Declined_Sorensen_Defense|game/ICltkv3y/black#36|66
+AEYDw|3rkb1r/2p2ppp/8/p1pQP3/bP2n2q/2P1BP2/P3K1PP/RN4NR w k -|d5e4 a4b5 c3c4 b5c4 e4c4 h4c4|2095|cncqabbg|Danish_Gambit_Declined_Sorensen_Defense|game/gQdxwgPR#27|112
+oDBsZ|r1b1k1nr/ppp2ppp/3b4/4n3/5B2/2N5/PP3PPP/2KR1BNR b kq -|c8f5 f4e5 d6e5 d1e1 f7f6 f2f4 e8c8 f4e5|2024|cnaaascr|Danish_Gambit_Declined_Sorensen_Defense|game/AbtWbTWM/black#20|65
+35dsY|rnb2rk1/p4Bpp/2p5/1pb5/8/1QP1qN2/PP4PP/RN3R1K b - -|f8f7 f3e5 c8e6 b3e6|2091|cnaaascp|Danish_Gambit_Declined_Sorensen_Defense|game/ECH29ORS/black#28|65
+Ofi8K|3r2k1/pb3ppp/1p6/2p3b1/4P3/1NPr1P2/PPN3PP/3RK2R w K -|e1e2 b7a6 d1d3 a6d3|2099|cmabbfcp|Danish_Gambit_Declined_Sorensen_Defense|game/ETSMwHke#35|55

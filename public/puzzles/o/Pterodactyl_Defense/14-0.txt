@@ -1,0 +1,39 @@
+cgaIz|r4knr/pp2pp1p/3p2p1/1BP1n3/N3Pq2/1Q3P2/PP3P1P/R4R1K w - -|c5d6 e5f3 b3f3 f4f3|1456|cnarabcp|Pterodactyl_Defense_Western|game/XrIG8YvB#35|3390
+IeUD2|r1b2rk1/pp1pppbp/2n3p1/q1P5/4P3/P1N1QN2/1PP2PPP/R3KB1R w KQ -|b2b4 c6b4 a3b4 a5a1|1434|cmcsaacp|Pterodactyl_Defense_Sicilian|game/KSZ1idNJ#19|1261
+NcSHy|r3k2r/1p2ppb1/p2p2p1/3qn1N1/8/3BB3/PPP1Q1P1/R4RK1 w kq -|c2c4 d5d3 e2d3 e5d3|1476|cmabcp|Pterodactyl_Defense_Western|game/VygzPB6K#35|8644
+BLPno|rn3rk1/p4p1p/1p1p1qp1/2pPbb2/2P1N3/1Q2BB1P/PP3PP1/3R1RK1 b - -|f6h4 e3g5 h4e4 f3e4|1456|cnabcpaw|Pterodactyl_Defense_Queen_Pterodactyl|game/2cOGMxLE/black#38|20336
+jCQP1|2rq1rk1/1p1nppbp/p2p2p1/3N4/1P2P3/P2P3P/3BQPP1/2R1R1K1 b - -|e7e6 c1c8 d8c8 d5e7 g8h8 e7c8|1425|axcnapcqab|Pterodactyl_Defense_Eastern|game/zkVn7xO2/black#38|32676
+t2uKv|rnb2rk1/pp2ppbp/3p2p1/8/2BP4/2P1BN2/P1P2PPP/1R3RK1 b - -|b7b6 c4d5 b8c6 d5c6|1457|cmcsabcp|Pterodactyl_Defense_Sicilian|game/fgexNnYB/black#24|1814
+Y32OM|r2qr1k1/4ppb1/pp3np1/2pPQ2p/P7/2N4P/1PP2PP1/R1B1R1K1 b - -|f6d5 e5d5 g7c3 d5d8 e8d8 b2c3|1426|cmcqab|Pterodactyl_Defense_Eastern|game/gXJlpiMG/black#32|1843
+TbqcE|rnb4r/p1Nkpp1p/1p1p1np1/2pPq3/4P2P/5P2/P1PB2P1/R2QKB1R w KQ -|c7a8 e5g3 e1e2 c8a6 c2c4 a6c4 e2e3 f6g4|1441|aobibmabascr|Pterodactyl_Defense_Eastern|game/U4BdGGo4#27|6247
+Fiqp2|r1q1k1nr/1b2ppb1/p2p2pp/1p2n1N1/3BP3/1BN5/PPP1QPPP/R3K2R w KQkq -|d4e5 g7e5 g5f7 e5c3|1491|cmabcp|Pterodactyl_Defense_Eastern|game/nhSCeb8E#27|1454
+s6Ews|r2q1rk1/pp2ppbp/5np1/3n4/P2P4/1PN1BB1P/5PP1/2RQ1RK1 b - -|a8c8 c3d5 f6d5 c1c8 d8c8 f3d5|1422|cmamcqaa|Pterodactyl_Defense_Queen_Pterodactyl|game/IvKtJMKK/black#30|4817
+ntI6C|3r1rk1/1p2qpb1/p2p1npp/2pPn3/P6B/5N1P/1PP2PP1/R2QRBK1 b - -|e5f3 d1f3 e7e1 a1e1|1490|cncsabcp|Pterodactyl_Defense_Eastern|game/LK2e2NVQ/black#34|1261
+FfsjO|r1b2rk1/1p1nppbp/p2p1np1/q7/3NP3/2PBBN1P/PP3PP1/R2Q1RK1 b - -|d7c5 b2b4 a5c7 b4c5|1492|cmapcsabcp|Pterodactyl_Defense_Western|game/OzBJmaLc/black#24|1968
+j1Muh|2rr2k1/p3ppbp/1pP3p1/nP1q1b2/3Pn3/P3BN1P/4BPP1/2RQ1RK1 b - -|a5b3 e2c4 b3c1 c4d5|1408|cmcsabcp|Pterodactyl_Defense_Queen_Pterodactyl|game/LMb86v7M/black#34|3456
+WMwWS|3rr3/ppqb1pkp/2n2np1/3pp2N/4P3/2PB1N1P/PP1Q1PP1/R4RK1 b - -|g6h5 d2g5 g7f8 g5f6|1422|cmbcabcp|Pterodactyl_Defense_Western|game/eD30FE8g/black#38|2753
+jfYlW|r1bk3r/ppNpnp1p/2nQp1p1/6B1/8/8/P3qPPP/R4RK1 b - -|e2e5 g5e7 c6e7 d6e5|1428|cnabcp|Pterodactyl_Defense_Western|game/TlwbVJX4/black#32|2174
+ZoT7M|N1bk3r/pp1p1pb1/P4np1/4p1p1/3BP3/q7/P1P2PPP/R2QKB1R w KQ -|d4e5 a3a5 c2c3 a5e5|1401|cmapcsctabcp|Pterodactyl_Defense_Eastern|game/OnGwP5Ed#33|13648
+e4nFW|r6r/pp1kp1bp/n2p2p1/1Npq1p2/8/8/PP1BQPPP/1R3RK1 b - -|a6c7 b5c7 d7c7 e2e7|1463|cmaxabcp|Pterodactyl_Defense_Fianchetto|game/0atKSMcH/black#38|45641
+d5lFX|2r2rk1/pp2pp1p/2npbnp1/q7/4P3/2N1QN1P/PPP1BPP1/1K1R3R w - -|f3d4 c6d4 e3d4 c8c3|1475|cnamcsabcp|Pterodactyl_Defense_Eastern|game/0hlxIpNI#25|475
+jxMlh|1r1q1rk1/1p3pbp/p2pb1p1/2n4n/2P2B2/1PN2N1P/P1BQ1PP1/R4RK1 w - -|f4d6 g7c3 d2c3 d8d6|1440|cmabcp|Pterodactyl_Defense_Queen_Pterodactyl|game/lmVqS4PY#33|679
+F7MhL|r4rk1/1p3p2/p2p2pQ/n3pb2/4q2P/1B3N2/PPP2PP1/2KR3R w - -|f3g5 a5b3 c1b1 e4c2|1442|bibkabatcp|Pterodactyl_Defense_Eastern|game/WkfE4aeZ#37|203
+eIVmo|r1b2rk1/4ppbp/p1qp1np1/8/2B1P3/1QP1BP2/PP4PP/R4RK1 b - -|f6d7 c4d5 c6c7 d5a8|1437|cmabcpav|Pterodactyl_Defense_Western|game/zwIfVbzh/black#30|357
+pF3Vf|r1b2rk1/pp2ppbp/2np1np1/7q/4P3/2P1BN1P/PPQNBPP1/R4RK1 w - -|f3d4 c6d4 c3d4 h5e2|1447|ab|Pterodactyl_Defense_Western|game/EjsCE93v#23|474
+iyYfy|rnbq1r2/4p2Q/p2p1kp1/1ppPn3/4P3/2N2P2/PPP3P1/R3KBNR w KQ -|g1h3 f8h8 h7h8 d8h8|1422|cmcsaacpaw|Pterodactyl_Defense_Eastern|game/xcuDaHI6#31|475
+xzopx|Q7/pp1knp1p/4b1p1/2p5/2P5/2q5/P4PPP/R1B1K2R w KQ -|e1f1 e6c4 f1g1 c3e1|1400|bibkabcp|Pterodactyl_Defense_Queen_Pterodactyl|game/bbbs7fER#33|1503
+U33Mg|r1b1k2r/p2ppp1p/1pnq2p1/8/4B3/8/P1P2PPP/1R1QR1K1 b kq -|c8b7 d1d6 e7d6 e4c6 e8d8 c6b7|1409|cmambacqab|Pterodactyl_Defense_Sicilian|game/7ZnbZDSB/black#32|245
+yFJPt|r4rk1/pp2n2p/4b1pQ/4p3/3qN1P1/5PK1/PPn5/R4BNR b - -|c2e3 h6h7|1469|arbibjabco|Pterodactyl_Defense_Eastern|game/vYmBKLd6/black#34|583
+BUcRl|r1bq1k2/1p1p2bQ/p1nPpr2/6p1/2P2p2/3B2B1/PP1N1PPP/R4RK1 w - -|d2e4 f6h6 h7h6 g7h6|1400|cnabcpaw|Pterodactyl_Defense_Queen_Pterodactyl|game/MXBdqTgy#37|797
+VUFZ3|rnb2r2/pp1p1Bbk/1q4pp/4P3/1P4nN/2P5/P1QN2PP/R4R1K b - -|g4f2 f1f2 b6f2 c2g6|1480|cnbcabcp|Pterodactyl_Defense_Western|game/j4mAc3ZD/black#36|2199
+BJZuV|2r1k2r/1p1bppbp/1pnp4/3N1p2/4nP2/1B5P/PPP3P1/R2Q1RK1 w k -|d5b6 g7d4 g1h2 d4b6|1480|cmapabcp|Pterodactyl_Defense_Eastern|game/2abL4L1c#29|61
+ThuQ3|r4rk1/1p2pp1p/p4np1/2q5/P1Pn2b1/3B1N1P/2PBQPP1/1R3RK1 w - -|e2e5 d4f3 g2f3 c5e5|1436|cmarabcp|Pterodactyl_Defense_Eastern|game/EAKBekIw#31|144
+xRn33|r1b1k2r/pp1ppp1p/1q4p1/2pPb3/1nP3n1/1QN1PN2/PP1B1PPP/R3KB1R w KQkq -|a2a3 b4d3 f1d3 b6b3|1427|cmamabcp|Pterodactyl_Defense_Queen_Pterodactyl|game/7bplnZbp#19|162
+XyHfc|rnbqr1k1/pp2N1b1/6p1/2p1p1N1/2B1P2P/8/PPPB1P2/R3K2R b KQ -|g8f8 e7g6|1423|bibjabco|Pterodactyl_Defense_Sicilian|game/lXmIMjkL/black#32|232
+NX8D2|r1br2k1/3npp1p/1pnp2pB/q7/4PP2/2PB3P/P1PQN1P1/R4RK1 w - -|d3c4 a5c5 g1h2 c5c4|1442|cmapabcp|Pterodactyl_Defense_Eastern|game/cFlxMIV3#31|109
+raYJR|r1b1k2r/p1nppp1p/1pn3p1/8/4P2P/PBb5/2P2PP1/1R1Q1KNR w kq -|h4h5 c8a6 g1e2 c6d4|1499|cmcsctaaascp|Pterodactyl_Defense_Eastern|game/g6Sx5JUR#31|184
+cOW4j|r1bqk2r/pp2ppbp/2np1np1/8/4P2P/2N1B3/PPP1BPP1/R2QK1NR b KQkq -|c8g4 e2g4 f6g4 d1g4 g7c3 b2c3|1471|cmcqaa|Pterodactyl_Defense_Eastern|game/VhCrHSEL/black#16|64
+VdFvV|r1b1k2r/pp1pppbp/1qn3p1/6B1/4P1n1/2N5/PPPQ1PPP/R3KBNR w KQkq -|a1b1 g7c3 b2c3 b6b1|1400|cmalcsaaascp|Pterodactyl_Defense_Eastern|game/jPfSIOgm#17|107
+JIaHh|rnb1k1nr/pp1ppp1p/6p1/2pP4/2PqP3/8/P1QB1PPP/R3KBNR b KQkq -|g8f6 d2c3 d4e4 c2e4 f6e4 c3h8|1447|cmcqaa|Pterodactyl_Defense_Fianchetto|game/IaAkiRF8/black#16|57
+Xjm4I|r4rk1/1p3pbp/p2pp1p1/P1pP3n/2Q1PP1q/2N5/1PPB2PP/R4RK1 w - -|d5e6 g7d4 c4d4 c5d4|1429|cmabcp|Pterodactyl_Defense_Eastern|game/LkUzikMV#35|92
+FT1an|rnb1k1nr/pp1pppbp/2q3p1/8/4P3/2N1BN2/PPP2PPP/R2QKB1R w KQkq -|f1b5 g7c3 b2c3 c6b5|1495|cmaacp|Pterodactyl_Defense_Sicilian|game/Ay25kqZX#13|101

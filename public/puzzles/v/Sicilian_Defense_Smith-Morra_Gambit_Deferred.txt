@@ -1,0 +1,200 @@
+f05xj|rnbq1rk1/pp2bppp/4pn2/4N3/3P4/3B4/PP3PPP/RNBQ1RK1 b - -|d8d4 d3h7 f6h7 d1d4|1093|cmamaraacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ND0O8Ynd/black#18|1744
+dS7jH|r1br2k1/p4ppp/1pn2q2/3p4/4n3/1B3N2/P1QB1PPP/2R1R1K1 b - -|c8e6 c2c6 e4d2 f3d2|1647|cmaqabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/jxR3s8aM/black#32|1198
+nEbEP|r1bq1rk1/b3nppp/ppn1p3/3pP3/N7/4BN2/PPB2PPP/R2QR1K1 b - -|c6a5 c2h7 g8h7 f3g5|1680|axcnaraaaucp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/5XGkWGoG/black#28|3171
+lt2in|r1bq1bk1/pp3rnR/2n1p1QB/6N1/3p4/P1N5/1P3PP1/R3K3 b Q -|c6e5 h7h8 g8h8 g6h7|1857|axarcsbibkabaucp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/TxQCao7o/black#36|23655
+6IMT9|r4rk1/1p3ppp/p1n2n2/q2p2N1/5B2/2PB2Q1/P4PPP/3R2K1 b - -|a5a2 g5h7 f6h7 f4h6 g7g6 d3g6|2163|cmcqabasau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/4jZNHl2l/black#34|2018
+j5Ba3|r1b1k2r/1pqn1pbp/p3p1p1/4p1Q1/2P1N3/3B2B1/PP3PPP/R3R1K1 b kq -|c7d8 e4d6 e8f8 g5d8|1096|bcbibkabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/4bQJOhbF/black#34|2984
+6fBIr|r1b2rk1/3pqpp1/2p1p2p/P7/8/3B4/1P2QPPP/R2R2K1 b - -|c6c5 e2e4 g7g6 e4a8|1472|cnabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/fRQOcG1q/black#38|34173
+yQ9Yn|1qr1k2r/Nb2bppp/1pn1p3/4P3/Q3B3/2P5/P4PPP/R1B2RK1 b k -|b8a7 e4c6 b7c6 a4a7|1152|cnbecsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/jqaQHlzh/black#32|6692
+VbBgo|r1b1kb1r/3p1ppp/p1p1pn2/4q1N1/4N3/5Q2/PP3PPP/R1B1R1K1 b kq -|f8e7 g5f7 e8f7 e4g5 e5g5 c1g5|2270|cmakaxcqaaau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/YP2XbOIB/black#26|9992
+KcJSV|1br1r1k1/1p3pp1/p1nq1n1p/3p1B2/3P4/2N1BQ1P/PP3PP1/R3R1K1 w - -|f5c8 d6h2 g1f1 c6d4 g2g3 d4f3|2346|cnarcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/SVAa9Zyl#37|3418
+7oBhj|r2q1rk1/pp2b1pp/2n2p2/3N1b2/3P1B2/3N1Q2/PP3PPP/R3R1K1 b - -|c6d4 d5e7 d8e7 f3d5 e7f7 d5d4 a8d8 f4d6|2113|cnapabcr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/8powMt60/black#32|2145
+2ZjJy|r1b1qr2/1p2b1p1/p1n1p3/3p2kP/3P4/2N1Q3/PP3PP1/R3K2R b KQ -|g5f6 e3f4|1535|bibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/9Jzq0Kkb/black#36|13823
+FAlpQ|rnbqrknQ/pp3pp1/3Pp3/6N1/8/B1P5/P4PPP/R3K2R b KQ -|c8d7 g5h7|1064|bibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/f0UK1Osh/black#30|1364
+yfkQ6|r1b2rk1/1p2nppp/p7/3P1qP1/2P1p1nP/3B1N2/P2B1P2/R2Q1RK1 w - -|f3d4 f5e5 d1g4 c8g4|1748|cncsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/hOvkuosJ#33|5952
+PgcHK|3rr1k1/1bqnbp2/p3pn1Q/1p2p1NP/8/2PB2N1/PP3PP1/3RR1K1 b - -|e7f8 d3h7 f6h7 h6h7|1199|arbibkabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/dinxL3PL/black#38|3544
+ws9d0|r3k2r/pp1q1ppp/4pn2/8/1b1Pp3/8/PP1B1PPP/RN1QK2R b KQkq -|d7d4 d1a4 f6d7 a4b4 d4b4 d2b4|1601|cmcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/zpapmkhg/black#24|6123
+kltvQ|r1b1k2r/1p3ppp/p2qpn2/8/1P6/N1PB3P/P4PP1/R2Q1RK1 b kq -|e8g8 d3h7 g8h7 d1d6|879|cnamarabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/B0IJfDtK/black#28|1180
+yElkS|r1b1k1r1/bpqp1p2/p3pB2/7Q/2PnN3/3B3P/PP3PP1/R4RK1 w q -|h5h7 d4f3 g1h1 c7h2|1327|arcsbibkabascp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/qYBRi84u#35|6172
+yjTcK|r1b1q1k1/pp2b1p1/2n1prP1/4N3/3PB3/8/PP3PP1/R2QK2R b KQ -|c6e5 h1h8 g8h8 d1h5 h8g8 h5h7 g8f8 h7h8|1871|axbibmabaucr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/tBIjDTTD/black#32|18130
+rLXh1|r3k2r/p1qbbp1p/4pp2/3N4/Q7/5N2/PP3PPP/2RR2K1 b kq -|c7c1 d5f6 e7f6 a4d7 e8f8 d1c1|2026|cncqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/8rjiOEsk/black#30|6027
+LRryq|rn1qk2r/1p3ppp/p3bb2/3p4/8/1BN2N2/PP2QPPP/R3K2R w KQkq -|b3d5 f6c3 b2c3 d8d5|1193|cnbeabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/539UYGW4#23|6567
+x1mRX|r4rk1/pb3p1p/1pnqp1N1/7Q/3PB3/2P5/P4PPP/R3R1K1 b - -|f7g6 e4g6 d6d7 e1e6|1627|cmamabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/FLNxLEbF/black#34|2014
+LW54L|r1b1k2r/pp1n1ppp/2nqp3/8/2P1Q3/2N2N2/PP3PPP/R3KB1R w KQkq -|f1d3 d7c5 e4e3 c5d3|2077|cncsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/Z4lnvmhL#25|8523
+05RTW|r4rk1/1bqnbppp/pp1ppn2/8/2N1PB2/P1PB1N1P/1P2QPP1/R2R2K1 w - -|c4d6 e7d6 f4d6 c7d6 e4e5 b7f3 e5d6 f3e2|1700|cmabcr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/TZPRrTQ7#27|2179
+wS2yx|r1bk2nr/1pbpq1p1/p1nNppQp/4P3/P1B4P/5N2/5PP1/R2R2K1 b - -|c6e5 f3e5 f6e5 d6f7 d8e8 f7h8|1617|cmambaapcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/Lkq1M8sa/black#36|3634
+b8KNq|r1bq1rk1/pp1p1p2/2n1p1nQ/8/2B1P3/2P2N2/P4PPP/R4RK1 b - -|c6e5 f3g5 d8g5 h6g5|1324|cnabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/1WW9aM9e/black#26|31925
+ox5te|r1b1k2r/pp1p1pp1/4p3/2B4p/4P1n1/1BP5/P3KPP1/R2QR2q b kq -|h1g2 d1d6 e8d8 d6e7|1645|cnabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/gpeUAM0H/black#36|1702
+LrTj3|r4rk1/1bqpn1pp/p1n1pp2/1pbN4/4P2B/1B3N2/PP2QPPP/2R2RK1 b - -|e6d5 e4d5 c6a5 d5d6 a5b3 d6c7|1773|ajcmambacqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ilTOebJl/black#28|4048
+RC5hs|5rk1/4bppp/1p1pb3/nN2p3/1P2n3/5NB1/P3BPPP/2R3K1 b - -|a5b7 c1c7 f8c8 c7e7 c8c1 e2f1|1709|cmbbapcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/VjEnXAwr/black#38|10805
+QHQ8c|r1bqr3/3p1kb1/2pB2pp/p2R4/2B5/8/PP2QPPP/R5K1 b - -|e8e2 d5f5 f7e8 c4f7|1815|baanbibkabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/HUwawPRB/black#34|3804
+WY2QY|r1bqkb1r/pp1p1ppp/2n1p1n1/1N6/4P3/5NB1/PP3PPP/R2QKB1R b KQkq -|a7a6 b5c7 d8c7 g3c7|1657|cnapaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/wrn2kXsM/black#16|1810
+L0H3R|2r1k2r/p4ppp/bpn1p3/3p4/2q1nQ2/P4N2/1P2BPPP/R1B1R1K1 b k -|c4c2 e2a6 c2f2 g1h1 g7g5 f4e3|2036|cmcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/5XEpkTtO/black#36|2692
+lggsR|r1b2rk1/1p2npp1/p1nqp2p/8/PPB4B/2Q2N2/5PPP/R2R2K1 b - -|d6b4 c3b4 c6b4 h4e7|1263|cmalabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/v7zXB5Af/black#32|1816
+tMxn2|r1bq1rk1/1p2nppp/p1n1p3/b2pP3/Q7/P1NB1N2/1P1B1PPP/R4RK1 b - -|b7b5 d3h7 g8h7 a4h4 h7g8 f3g5|2014|axcnarcqabau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/AwKB2JcB/black#24|6769
+Y0JXw|r1b1k2r/pp2np1p/1qn3pQ/4p1N1/3pP3/3B4/PP2NPPP/2KR3R b kq -|c6b4 h6g7 h8g8 g7f7|1696|cmakabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/a9A6tnsN/black#28|2238
+zyr5o|r1bq1rk1/pp2bppp/2nnp3/8/4N3/3Q1N2/P1B2PPP/R4RK1 b - -|c6b4 e4f6 g7f6 d3h7|1077|amarbibkabaucp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/k7tNzROk/black#30|2175
+ga5O9|r3kbnr/ppR4p/4p1p1/P2qp1B1/3p1P2/8/1P4PP/3Q1RK1 b kq -|e5e4 d1a4 d5c6 c7c6|1192|cnabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/q28yaAD5/black#34|1459
+iXuIT|r1b1kr2/ppqn1pQp/4p2B/3p4/4n3/1B3N2/PP3PPP/R4RK1 w q -|g7h7 d7f6 h7g7 f8g8 g7g8 f6g8|1474|cmcqabaw|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/d6oxDXMm#25|1524
+lnDE6|rn1q1k1r/1b1pb1pp/p3pn1P/4N3/4P3/2p2Q2/PP3P2/R1B1KB1R b KQ -|b7e4 h6g7 f8g7 c1h6|1970|ajaxcnaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/nFMegfrz/black#28|4230
+rMXjB|r1bqk2r/pp1n1ppp/2n1p3/1B1pP3/Q7/2P2N2/P4PPP/R1B2RK1 b kq -|d8a5 b5c6 a5a4 c6a4|1290|cmaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/CnkZ82Ts/black#22|1259
+fJNbY|2rq1rk1/pp1n1ppp/4p3/3nN3/3P4/1QB5/PP3PPP/2R2RK1 b - -|d8b6 e5d7 b6b3 a2b3|1190|cmapaqabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/0pUaaHih/black#32|1578
+8paQt|r1b2rk1/2q1bppp/p1p2n2/4p3/4P3/2PBBN2/PP4PP/R2Q1R1K w - -|f3h4 f6g4 e3g1 e7h4|1601|cnamcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/RuWuPLQp#29|14353
+xXC8r|r1bq1rk1/pp1p1ppp/2n1p3/4P3/3P4/3B1N2/P2B1PPP/3QK2R b K -|a7a6 d3h7 g8h7 f3g5 d8g5 d2g5|1560|cmaxarcqabau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/3eJzdCKF/black#24|1791
+cYTbP|r1b2rk1/pp3pnp/2n1p1p1/3p1qB1/7N/2P5/P3BPPP/R1Q1R1K1 b - -|f5e4 e2b5 e4e1 c1e1|1985|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/aKLncFBO/black#38|14239
+Nj6Ng|rnb1k2r/p2pnppp/1q2pb2/1B6/4P3/4BNP1/PP2QP1P/R4K1R b kq -|c8a6 e3b6 a6b5 e2b5|1239|cmcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/tH3F8DQB/black#24|1081
+pqm4a|r1b2rk1/1pq3pp/pn1b4/5pB1/2PRp2Q/2N5/PPB2PPP/4K2R b K -|b6c4 d4c4 c7c4 c2b3 c8e6 b3c4|2019|cmaxcqcsabasau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/jYQeCbGm/black#34|11593
+Qmw0D|rnbq1k2/pp3rp1/3bp1Qp/8/8/2NB4/PP3PPP/R1B2RK1 w - -|c1h6 d8h4 h6g7 f7g7|2154|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/xvm6yrFO#27|1471
+SoMkG|rn3rk1/3Nqppp/p3p3/1p6/3Q4/8/PP3PPP/3R1RK1 b - -|f8d8 d7f6 g7f6 d4d8 e7d8 d1d8|1205|cmamarcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/zJhCHjcJ/black#34|2233
+2HFwG|r1b2rk1/ppN1bppp/2n1p3/4n3/8/1B2BN2/PP3PPP/R2R2K1 b - -|a8b8 f3e5 c6e5 e3a7|1782|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/vCKe7qXa/black#30|2038
+aQdKQ|r1b1k2r/pp1p1ppp/3Pp3/n7/3Bn3/2P2N2/Pq3PPP/R2QKB1R w KQkq -|d4g7 b2f2|1031|akbibjcoaa|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/fgflsnq0#23|2038
+zs5D3|r1bq1r2/pp1p1pkQ/3PnN2/4pp2/1bB5/5N2/PP3PPP/2R2RK1 b - -|g7f6 h7h6|1091|bxcsbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/qg51o3OS/black#36|1236
+Wif5l|r4rk1/pp3p1p/2nQ1p2/q3p3/4P3/5R2/PP2BPPP/5RK1 b - -|c6d4 f3g3 g8h8 d6f6|1276|arbibkabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/LtsiADAf/black#32|2639
+WKFGl|r1b1k2r/p1q4p/1p2pppQ/1B6/3P4/2P3P1/P2K1PP1/R6R b kq -|e8f7 h6h7 h8h7 h1h7 f7g8 h7c7|1156|cncqcsabauav|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ba1LgJkv/black#34|2215
+CnYkc|r1b1k2r/pp2nppp/1qn1p3/3pP3/3P4/2BB1N2/5PPP/2RQ1RK1 b kq -|e8g8 d3h7 g8h7 f3g5 h7g8 d1h5|1453|axaycnarcqaaau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/Jidb8hbY/black#26|13998
+jhqdt|3rk2r/pp1n1ppp/4p3/1B3q2/2Q5/B5P1/P4P1P/3R2K1 b k -|a7a6 b5d7 d8d7 c4c8 d7d8 d1d8|1146|cqbiblabca|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ji3rupu2/black#36|3216
+UPP6I|r1bn3r/1p1pkppp/1q6/1p6/8/4BN2/PP3PPP/R2Q2K1 b - -|b6a5 e3c5 e7e8 d1d6|1859|cnabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/64IO1Eez/black#28|2167
+aP9uP|r1bq1r1k/pp3Pp1/2np2Qp/6N1/5P2/8/P5PP/bN3RK1 b - -|h6g5 g6h5|1118|bibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/5Cx8guFK/black#36|1263
+XNx2A|r2qkbr1/1b3p1p/p3pp2/P4n2/1p1P4/4BNP1/1P2BP1P/R2Q1RK1 w q -|e2d3 d8d5 d3f5 e6f5|2040|cmcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/hoKX1WO5#31|1239
+G4VhJ|1br2r1k/pp4pp/3qB3/3p4/3Bn3/2P4P/PP3PP1/R2QR1K1 w - -|e6c8 d6h2 g1f1 e4g3|1782|arbibkabascp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/sfJ3oI8x#37|18342
+9rWGj|r1bq1r2/pp1p1pk1/4p3/1P2Pn2/2BbN1QP/P7/5PP1/R3K2R b KQ -|g7h7 e4f6 d8f6 e5f6|1411|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/vR0BDq2f/black#32|1413
+c5D6U|rqb1k2r/1p2bppp/p1nppn2/1N2P3/2B2B2/5NP1/PP2QP1P/R4RK1 b kq -|d6e5 f3e5 a6b5 e5c6 b7c6 f4b8|1753|cmamcqcsabaw|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/MZ8Iwdp8/black#24|12122
+bGVd0|rqb2bkr/pp4pp/2nN4/4B3/4P3/5Q1P/PP3PP1/R2R2K1 b - -|c6e5 f3b3 e5c4 b3c4 c8e6 c4e6|1480|arcqbiblab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/2BAiYJT9/black#32|3832
+VSZjp|r4rk1/pp2bpp1/4b2p/q2p4/8/P1BB4/1PQ2PPP/3R1RK1 b - -|a5c7 d3h7 g8h8 c3g7 h8g7 c2c7|1175|cmamarcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/wd2rOzoh/black#34|2663
+3wdxn|r2qr1k1/5pp1/p2b1n1p/5Q2/3P4/3B1P2/PP3P1P/R1B1R1K1 w - -|c1f4 e8e1 a1e1 g7g6 f4d6 g6f5|2211|cmcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/tWI7nz8j#35|1335
+c3hfs|r1b2bkr/1p1p2pp/p7/n5N1/2q5/5Q2/PB3PPP/R4RK1 b - -|h7h6 f1c1 h6g5 c1c4|2097|cnabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/XdncWxzR/black#30|1397
+mGOPK|r1br2k1/1p3ppp/p1nB1b2/q2B4/1P6/5N2/P2R1PPP/R2Q2K1 b - -|c6b4 d6b4 a5b4 d5f7 g8f7 d2d8|1582|cnamcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/UIioBYGL/black#32|3113
+Xkl64|rn2k2r/pb1q1p1p/1p2pp2/8/1P2PQ2/5N2/P4PPP/2R2RK1 b kq -|d7e7 c1c7 e7d8 c7b7|1590|cmbdabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/FHTl4ECQ/black#32|30530
+xh8p4|rnb1k2r/pp1p1ppp/4p3/q3P3/1b1Pn3/P4N2/1P1N1PPP/R1BQKB1R b KQkq -|b8c6 a3b4 a5a1 d2e4|1551|cnaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/Bvqh79T0/black#16|3340
+T7NF1|rnbqk2r/pp1n1ppp/4p3/3pP3/1b6/2NB1N2/PP1B1PPP/R2Q1RK1 b kq -|e8g8 d3h7 g8h7 f3g5 h7g8 d1h5|1466|axaycnarcqaaau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/jeHbXg1T/black#18|1801
+jF8Kh|r1bq1rk1/pp3p1p/5b1Q/2n1p3/8/2N5/PPB2PP1/R4RK1 b - -|e5e4 c3e4 c8f5 e4f6 d8f6 h6f6|1266|cmarcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ZB43Sr9e/black#34|3091
+iSVUu|r2q1rk1/3b1pp1/p1n4p/1p1p4/8/5N2/PP2QPPP/1BR1R1K1 w - -|c1c6 f8e8 e2d3 e8e1 f3e1 d7c6|2341|cmcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/9ZWNWF3f#37|1979
+A2qgb|rnb2rk1/2q2ppp/p3p3/1p1p2Q1/1b1P4/2NB1N2/PP3PPP/2R2RK1 b - -|c7e7 d3h7 g8h7 g5h5 h7g8 f3g5 e7g5 h5g5|1622|cmaxarabaucr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/4U5lQvGA/black#26|3689
+zStax|r1b2r2/ppq1npp1/3b2k1/3Pp1N1/7P/2P5/P4PP1/R1BQR1K1 b - -|f7f6 h4h5 g6h6 g5e6|1798|cnamabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ZfQzjROw/black#32|1468
+1gEC2|rnb1k2r/ppqpnppp/4p3/8/4P3/2N2N2/PP3PPP/2RQKB1R b Kkq -|a7a6 c3d5 e7d5 c1c7|1456|cmamcsaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/nPjCHhYm/black#16|3444
+ve7Pi|Nnk2bnr/pp3pp1/4b2p/1BqRQ3/8/2B2N2/P4PPP/4K2R b K -|e6d5 e5e8|1173|bibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/d1yn3RRm/black#32|1977
+wNgDy|r3k2r/pp2bpp1/2b1pn2/q3B2p/8/2NB2Q1/PP3PPP/R3R1K1 w kq -|g3g7 h8g8 e5f6 g8g7|1402|cncsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/4SQacEq2#29|1850
+kN6ah|r1bq1r2/pp3ppk/2n1pb2/4p1N1/7P/2N5/PP2QPP1/R3K2R b KQ -|h7g8 e2h5 d8d3 c3e4 f6g5 h4g5 d3e4 e1f1 f7f6 g5g6 e4g6 h5g6|1972|cmabaucr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/x53Jgu28/black#26|3103
+H8sBf|rnb1k1nr/pp1p1ppp/4p3/8/P3q3/4BN2/5PPP/2RQK2R b Kkq -|g8f6 c1c8 e8e7 c8h8|1147|cmaqaacpav|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/hyxXWiqk/black#22|1237
+UGrc8|r1b2b1r/3k2pp/p1nPpp2/1p6/3PN1P1/3BPN2/P6P/2R2RK1 b - -|f8d6 e4d6 d7d6 c1c6 d6c6 d3e4 c6b6 e4a8|1950|cmaxabauavcr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ujtV4L2m/black#38|1306
+iAJF1|r1br2k1/1pq1npb1/6pp/p2pp3/4P3/2PBBN2/PP2QPPP/3RR1K1 w - -|e2d2 d5e4 d3e4 d8d2|1400|cnamcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/v5cHXX2n#35|1975
+lERR2|r1r3k1/pp3p1p/1qn1b1p1/3p4/8/1NBBbN2/PP2Q1PP/1K1R1R2 w - -|c3a5 c6a5 b3a5 b6a5 e2e3 d5d4 e3e6 f7e6|1500|cmabcr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/G55jUZsy#35|8328
+Ip2qz|r1bk1bNr/1p3Qpp/2np4/q3p3/2p1P3/8/PP3PPP/R4K1R b - -|a5c7 f7f8 d8d7 f8g7|2176|cmaqbdabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/A5KlskPY/black#32|4525
+7L3pJ|r3k2r/pp1bnppp/2n1p3/q2pP1Q1/3P4/2NB1N2/PP3PPP/R3K2R b KQkq -|e8g8 d3h7 g8h7 g5h5 h7g8 f3g5|1374|axcnarcqabau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/HHWbDNK4/black#22|2553
+KtPGQ|3r1rk1/pp2bppp/q1np1n2/1N2p3/2B1P3/4BP1P/PP2QP2/2RR2K1 b - -|c6a5 b5c7 a5c4 c7a6|1341|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/RlXzmKWS/black#38|8576
+CvEeK|r1b2rk1/4qppp/p3pn2/3p2B1/8/2N5/PP2QPPP/R4RK1 b - -|h7h6 c3d5 f6d5 g5e7|1502|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/P8b4Eo5x/black#30|2379
+ejNdf|r3k2r/pp1n1pRp/4p3/1N6/3P1n2/P4N1q/1P3P2/2RQK3 b kq -|e8f8 g7f7 f8f7 f3g5 f7e7 g5h3|1615|axcnapcqabau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/OkowNhrw/black#36|1821
+uQPPO|rnb1k2r/p1qp1ppp/4p2n/4P1Q1/2p5/B1P2N2/P4PPP/R4RK1 b kq -|c7d8 g5g7 h8g8 g7h6|1205|cmapabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/JpJEV2VX/black#26|1902
+h412x|r1bqk2r/pp2bpp1/2n1pn1p/1B2N3/7P/2N1B3/PP3PP1/R2QK2R b KQkq -|d8a5 e5c6 b7c6 b5c6|1675|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/E5ckGAiM/black#22|7150
+ItY2S|r1b1k2r/1pqp1ppp/p1n5/2R3B1/6P1/5p2/PP2BPP1/3Q1RK1 b kq -|f3e2 d1e2 e8f8 f1e1|2426|cnbbabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/908l6ZDR/black#28|2898
+Mucvn|r1b2r2/pp1p1pp1/4N1k1/q3n3/8/2b3Q1/P4PPP/1RB2RK1 b - -|g6h7 g3g7|1193|bibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/CpD3yNzZ/black#32|2245
+KvGE5|2r1qbnr/1b1k3p/p1n1p3/1p1p2N1/6QB/3B4/PP3PPP/R4RK1 b - -|h7h6 g5e6 e8e6 d3f5 e6f5 g4f5|1597|cmcqcsabasau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/9BSRQ5LH/black#32|8167
+phiQX|Q1b2rk1/2q2p2/p2pp1pp/1p6/3P2PP/2PB4/P4P2/R3K2R w KQ -|e1g1 c8b7 a8a7 f8a8 a7a8 b7a8|1676|aycncqabaw|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/gr3nGHmA#35|3726
+aHQj4|r4rk1/3bbppp/2p1p3/p2pPn2/Nq1P4/5N2/PPQB1PPP/R4RK1 b - -|f5d4 d2b4 d4c2 b4e7|1832|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/RjXVLTp2/black#32|2297
+zvMsj|r1bqk2r/1p4pp/p1nbpn2/3pN1P1/3P1B2/2N5/PP3P1P/R2QKB1R b KQkq -|f6g8 d1h5 g7g6 e5g6 h7g6 h5h8 d6f4 h8g8|1316|cncsabasawcr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ImxHZlOn/black#22|1255
+dgonq|rnbqk2r/pp2bppp/3ppn2/4P3/8/2NBBN2/PP3PPP/R2QK2R b KQkq -|f6g4 d1a4 b8c6 a4g4|1725|cmapaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/5xGZSjrV/black#16|5401
+RqYFr|rqb2rk1/3n3p/p2bpp2/1p1Npp2/7Q/5N2/PPB2PPP/2R1R1K1 b - -|e6d5 c2f5 f8f7 f5e6|1619|cmabascp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/iJBcIJXi/black#36|21024
+5wx5u|r1bqkb1r/pp2nppp/2n1p3/3pP1B1/8/2NB1N2/PP3PPP/R2Q1RK1 b kq -|c8d7 c3b5 d8b8 b5d6 b8d6 e5d6|1663|cmcqaa|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/Hhw6M6uC/black#18|1385
+0L6Te|r3r1k1/pR3ppp/2pqp3/3p4/3N4/2P2Q2/P4PPP/5K2 b - -|c6c5 f3f7 g8h8 f7g7|1065|acarbibkcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/i3Huleo4/black#36|1104
+nZtNY|r1bq1r2/pp4p1/3bp1k1/3p1pNP/6Q1/2P5/PP3PP1/R4RK1 b - -|g6h6 g5f7 h6h7 g4g6 h7g8 f7d8|1980|cmaocqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/AVkXqNel/black#34|2111
+TLlfa|2rq1rk1/1p2bp1p/p1bp2p1/7n/3N4/P3B3/1PQ2PPP/1BR2RK1 b - -|c6g2 c2c8 d8c8 c1c8 f8c8 g1g2|1774|cncqcsaa|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/1J1Vxswq/black#34|3135
+v3khj|r2q1rk1/4bppp/p1nppn2/1p4N1/3P1B2/1B6/PP2QPPP/R3R1K1 b - -|d6d5 g5e6 f7e6 e2e6 g8h8 e6c6|1557|cmapcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/rYlkp6WF/black#28|1651
+QPdDD|r4rk1/pp3pp1/7p/3p4/3Nn2q/1NPn4/PP2QPPP/R3R1K1 w - -|e2d3 h4f2 g1h1 f2e1|1647|cmarcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/4hCT61ww#35|1566
+fmVm6|r6r/pp1k1ppp/2n1p3/qB2Q3/8/2N5/PP3PPP/2K4R b - -|a8d8 b5c6 d7c6 e5a5|1702|cnamcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/6ejH1XwZ/black#30|1527
+UhVZK|r1b2rk1/p1q2pp1/1np1p2p/6NQ/4N3/2P5/PP3PPP/R2R2K1 b - -|f7f5 h5g6 h6g5 e4g5|1865|cnabaucp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/diayREAi/black#34|14925
+OOWvf|rnbq2k1/pp4pp/3ppr2/5p2/6n1/B1PB1N1P/P1Q2PP1/R5RK w - -|h3g4 f6h6 f3h2 h6h2 h1h2 d8h4|2182|axarcqbiblabau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/fZioJK5u#29|4471
+XXOjk|r1bq1rk1/pp1p2pp/2n5/2b5/2P1n2Q/3B1N2/PP3PPP/R1B1K2R w KQ -|d3e4 d8h4 f3h4 c5f2|1822|akcncsctaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/xGbir24T#27|13553
+IVpY6|r3kb1r/pb1n1Npp/1p1pp3/4P3/3q1B1P/3B4/P4PP1/R2Q1K1R b kq -|h8g8 f7d6 f8d6 d3g6 h7g6 d1d4|1638|cnamaoapcqcsabau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/FrCCcCro/black#28|8919
+5oJ7s|2k2b1r/p5pp/1qp1p3/n2p4/3pnB2/2P4P/PP2QPP1/RN2R1K1 w - -|f2f3 d4c3 g1h2 c3b2|2364|ajcnambaabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/xgwlUD5j#35|1329
+klgia|3rqrk1/1bnpb1pp/ppn1p3/4PpB1/2P4P/P1N2N1R/1P1Q1PP1/2KR1B2 b - -|d7d6 g5e7 e8e7 e5d6|1730|cmcsctabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/33NkcnaE/black#32|16669
+JYE9Y|r2q1r2/pp1b1pkp/2n1p1p1/8/2N5/3B4/PPQ2PPP/R4RK1 b - -|c6b4 c2c3 d8f6 c3b4|1206|cmapabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ECRTnCQa/black#36|1217
+v8fvS|Qn2k2r/2qp1ppp/pp2p3/2b5/PPn5/2N4P/5PP1/R1B1R1K1 b k -|c5b4 c3d5 c7c8 d5b4|1477|cnabascp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/dQFHsmsk/black#30|2589
+G5MLB|r1b2rk1/2q1bppp/p1nppn2/1p4B1/2N1P3/2PB1N2/PP2QPPP/2RR2K1 w - -|g5f6 b5c4 f6e7 c4d3|2029|cmcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/CGeCY6KO#25|1132
+OS5UX|r2q1rk1/pp1bb1pp/2n1pn2/8/2B2B2/2N2N2/PP3PPP/R2Q1RK1 w - -|d1b3 c6a5 c4e6 g8h8 b3c2 d7e6|1686|cmbbcqcsab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/FGZlG1hw#23|15422
+kIbH3|r1bqkb1r/pp1p1p1p/2n1pN1p/4P3/8/5N1P/PP3PP1/R2QKB1R b KQkq -|e8e7 d1d6|1209|bibjcoaa|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/vp92YJyY/black#20|1316
+tqLSi|q4rk1/1b3ppp/3Qpn2/2B5/4P3/5NP1/2n2PBP/5RK1 b - -|f6e4 d6f8 a8f8 c5f8|905|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/rumigwUq/black#36|845
+840FV|r1b1k2r/pp3pp1/4p2p/q1b1Q3/2B5/2N5/PP3PPP/R3R1K1 b kq -|c5f2 g1f2 a5e5 e1e5|572|cmaqabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/4Yl1v7br/black#30|860
+yhjV1|r4knr/1b1p1pp1/pq1P3p/4Q3/2B5/8/PP3PPP/R3R1K1 b - -|b6d8 e5f5 d8f6 f5d7 b7g2 g1g2|2238|cmcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/9txdZWJb/black#34|637
+m4nWG|r1b1k3/pp3p2/4p2B/2Qn4/1n6/8/PP3PqP/2KR3R b q -|c8d7 c5f8|933|bibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/dizm2obw/black#36|355
+AVDyT|rnb1k2r/pp1pnp1p/4p1p1/q3N3/4PB2/2P2Q2/P4PPP/3R1RK1 b kq -|b8c6 e5c4 a5c5 c4d6|2381|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/TXsxxyTt/black#26|2007
+Nk2CH|r2q1rk1/1p1b4/p1nbpn2/3p2B1/B7/2N5/PP3PPP/R2QR1K1 b - -|d8e7 c3d5 e6d5 e1e7|1710|ab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/7YqQjbac/black#32|701
+T8bGK|r1b2rk1/pp3Npp/2n5/2b5/6n1/1B6/PB3PPP/RN2RK2 b - -|f8f7 e1e8 c5f8 b2a3 c8e6 e8a8|1882|cmcqabas|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/4fDswDlm/black#30|411
+xlxus|rnbqk2r/pp3ppp/4p1n1/3pP3/1b1N4/2NQ4/PPB2PPP/R1B2RK1 b kq -|b7b6 d3b5 c8d7 b5b4|1106|cnapaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/bso9qStV/black#22|371
+UDYbS|rnb1k2r/pq1p1ppp/4P3/1p1p4/3B4/5N2/P3QPPP/2R3K1 b kq -|e8g8 e6f7 f8f7 f3g5 d7d6 g5f7|2696|ajaxcnarcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/9KmMPOTe/black#36|1638
+MPMAe|r2q1rk1/p2p1ppR/b1n1p3/4P3/1b2NBP1/2p2N2/PP2KPP1/R6Q w - -|e2e3 d8b6 f3d4 b6d4|1370|cncsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/6jTa0QAV#29|604
+Dorp4|r1bq1rk1/pp2bppp/2n5/3np3/8/1PPB1N2/P2NQPPP/R1BR2K1 w - -|d2c4 d5c3 d3h7 g8h8|2118|cmapcsaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/vFjJSkZR#23|868
+b7WAL|r3k2r/1R3ppp/p1n1b3/q1bpP1B1/N7/5N2/5PPP/3Q1RK1 b kq -|e8g8 g5d2 c5b4 f3d4|2608|cmcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/SnZRhXqO/black#34|1644
+kxCSK|r2qr1k1/1p1b1pp1/pbnPp3/3p2pQ/1P1P4/P2BB3/5PPP/R4RK1 b - -|g7g6 d3g6 f7g6 h5g6|1387|cmarabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/QFu2D1rL/black#36|411
+ZAgbd|r1b1k2r/3p1ppp/p3p3/1pb3B1/3NP1n1/PBN5/1P2RPPq/R2Q2K1 w kq -|g1f1 h2h1|615|bibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/IhveIWKR#27|334
+3BKSp|rnb1k2r/bp1p1ppp/p2Ppq2/P3n3/1P2P2P/2N2N2/1B3PP1/R2QKB1R w KQkq -|f3e5 f6f2|1143|akbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/qkhMxYTE#29|399
+1kSv8|r1b1kbnr/1p3ppp/p3P3/3P4/2q5/4B3/PP4PP/R2QR1K1 b kq -|f7e6 d1h5 g7g6 h5e5 c4d5 e5h8|2290|cmcqabaw|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/XsjWszAT/black#30|208
+IRBwE|2qr1rk1/1b2bppp/p1npp1n1/1p6/1P2P3/PB3NN1/1B1Q1PPP/2RR2K1 b - -|c8a8 b2g7 g8g7 g3h5 g7h8 d2h6 f8g8 f3g5 e7g5 h6g5|2296|cmaxarabaucr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/Q5X8moWf/black#36|1417
+xPXKZ|r1bq3r/1p1kn1pp/p1n1p3/2RpP1BQ/8/P2B4/1P3PPP/5RK1 b - -|c6e5 g5e7 d8e7 h5e5 e7c5 e5g7 c5e7 g7h8|1523|cmamapabcr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/8QpFt2CI/black#34|1512
+TCLDb|r1b1k2r/pp2nppp/1qn1p3/3pP3/1b1P4/5N2/PP1BBPPP/RN1Q1RK1 b kq -|c6d4 f3d4 b6d4 d1a4 e7c6 e2b5 e8g8 b5c6 b7c6 a4b4|2319|cmaaascr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/eetLvANi/black#18|2359
+KQMGc|r1bqr1k1/pp3p1p/1nn1p1pB/4P1N1/1b3Q2/2p5/PPB2PPP/R4RK1 b - -|f7f5 e5f6 b6d5 f6f7|1543|ajcmciarabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/jCnBjNSr/black#32|341
+Ovk4m|2r2rk1/1p1bbppp/p1n1pN2/1q2P3/3P4/P2Q1N2/1P4PP/1BR2RK1 b - -|e7f6 d3h7|1312|arbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/Ce0djgYj/black#36|383
+ktwCF|r4r2/pbqn1ppk/1p6/4p1N1/3P4/2P1P2P/P5P1/2RQ1RK1 b - -|h7h6 d1g4 f7f5 g4h4 h6g6 h4h7|2423|cnaocqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/qdoxyOJ5/black#36|661
+tM0TM|1q2kbnr/rb1p1ppp/pNn1p3/1B4B1/4P3/5N2/PP3PPP/2RQ1RK1 b k -|a6b5 d1d7|808|bibjcoaa|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/q3LwQkEa/black#24|447
+3UGjT|r1bqk1r1/3pb3/p1n1pp2/1p4Pp/4P1nP/P1N1BQPN/1P4B1/3R1RK1 b q -|f6g5 f3f7|1073|bibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/AAsGZiqA/black#34|265
+uOCvQ|r2qk2r/1b2bpp1/p2pp2p/7n/1n1PP3/2N1BN2/1P2QPPP/1B1RK2R b Kkq -|a6a5 e2b5 e8f8 b5h5|1995|cnapcsctabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/VFnVGv3D/black#30|259
+4JfWt|r3k2r/1b3ppp/p1nq4/1p1B4/8/5N2/PP1Q1PPP/R4RK1 b kq -|e8g8 d5f7 f8f7 d2d6|800|cnamarcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/L21Her9l/black#32|605
+gzmYG|r1b1k2r/1pqpbpp1/p3p2p/8/P1BnP1n1/2N2N2/1P1BQPPP/R2R2K1 w kq -|f3d4 c7h2 g1f1 h2h1|629|arbibkabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/9ifYX5bA#25|283
+MBxEZ|r1bq1k1r/1p1p3p/p1nP1p2/4p2Q/2B3p1/8/PB4PP/R5K1 b - -|d8e8 h5h6|1308|csbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/vBagNmQr/black#38|663
+FH2ym|r1bqrk1Q/pp4p1/2nbp3/6N1/3P4/2P5/P2B1PPP/R4RK1 b - -|f8e7 h8g7|733|bxbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/xC150ojb/black#36|751
+4CFPY|r1bk4/1p1pn1pp/p2Np3/8/3B4/3B1r2/P4PPP/2R1R1K1 b - -|f3d3 d4b6|1529|bibjabcbco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/OskkHsbD/black#36|2828
+J127S|rnbqr2k/pp2nQp1/4p2p/3p2N1/2B1P3/B1P5/P4PPP/R4RK1 w - -|g5e6 c8e6 f7e6 d5c4|1459|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/cVtWPNGc#25|630
+oNJKy|2rqk1nr/1p1b3p/p3N1pP/3pP1b1/1n1N2p1/8/PP3P2/RBBQK2R b KQk -|d7e6 d4e6 c8c1 b1g6 h7g6 a1c1|2596|cmamaocqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/463VCCd5/black#32|2090
+u76x3|r1br2k1/2qn3p/p1n1Rpp1/1p4B1/3P4/3Q1N2/PP3PPP/RB4K1 b - -|f6g5 e6g6 h7g6 d3g6|1377|cnarabaucp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/qzh1Orbc/black#38|712
+dAuJi|r1b2rk1/1pqpbppp/p1n4B/3pP3/1P4Q1/2P2N2/P4PPP/RN3RK1 b - -|c6e5 g4g7|616|arbibjcoaa|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/7AFsTCL4/black#26|558
+N32u2|rqb3k1/pp2nrpp/8/1N1R4/1bB1P3/5Q2/PP3PPP/R5K1 b - -|f7f3 d5d8|745|baanbibjabcoca|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/MlyNcz6U/black#32|1176
+ZXZJQ|r1bq1k1r/pp1p2pB/2n1pnQ1/6B1/8/5N2/P4PPP/2R2RK1 b - -|h8h7 g5f6 d8f6 g6h7|1174|alcnbeabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/5E8eOQZN/black#30|247
+sTNLo|r1b2rk1/pp1p1ppp/4p3/8/8/PQ1Bq3/1P4PP/1R3R1K b - -|d7d5 d3h7 g8h7 b3e3|876|cmamabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/BZWLptjg/black#36|731
+jA1N0|rb2k2r/pp2nppp/3qbn2/3p4/3N4/2PB4/PP2QPPP/RNB1R1K1 w kq -|d4e6 d6h2 g1f1 h2h1|947|arbibkaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/v6jUoHQQ#25|232
+jE1wi|r1bq1rk1/p3bpp1/2p1p2p/3n3Q/3BN3/2PB4/PP3PPP/R4RK1 b - -|d5f4 h5e5 f7f6 e5f4|2288|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/A1nE7LBz/black#28|621
+2wRoG|r1bqk2r/pp3ppp/2n1p3/8/3p1B2/2nB1N2/P1Q2PPP/R3R1K1 b kq -|d8f6 f4g5 f6f3 g2f3|1453|cnabcpaw|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/StuAVDLi/black#26|2078
+pBhLZ|2r1kb1r/pp1b1ppp/1q2p2n/n2pP3/3P4/2N2N2/PP3PPP/RBBQ1RK1 w k -|c3a4 c8c1 d1c1 d7a4|1977|cmbccsctaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/J7r1qFGD#21|1020
+FZDwH|r1b2rk1/3pbppp/p1n1p3/1pN5/8/2BB4/Pq3PPP/2RQR1K1 b - -|b2a2 d3h7 g8h7 d1h5 h7g8 c3g7|2278|axcnarcqaaau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/cua4By2f/black#34|308
+maqGq|r1b2rk1/pp3Bpp/8/8/3q4/1Q6/PP3PPP/2R1R1K1 b - -|f8f7 e1e8|831|bibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/dTcLy5jq/black#34|569
+68jVo|r3k2r/3p1ppp/pqnBp3/1p1bP3/8/P1PQ1N2/5PPP/1R3RK1 b kq -|d5c4 d3c4 b5c4 b1b6|1396|cnabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/2dl4YyP5/black#36|780
+VkFyr|1r1qk1r1/1p2bp2/pNbp1p1N/4p2p/4P3/1Q6/PP3PPP/3RR1K1 b - -|g8g6 b3f7|790|akbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/QykiOp6f/black#36|324
+JNEiN|r1b2r1k/pp2b1pp/1qn2p2/4p3/4Q2N/1B5R/PB3PPP/5RK1 b - -|c8h3 h4g6 h7g6 e4h4|1222|ayarbibkabaucp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/LYqDCMvm/black#36|382
+to8E9|r1bq1rk1/pp4p1/1nn1p3/3pPpPQ/5B2/2PB4/P4PP1/R2R2K1 b - -|d8e8 g5g6 e8g6 h5g6|1207|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/RFVkh1kh/black#34|278
+2q13I|1r3rk1/pp3qpp/2n1R3/8/8/1Q3N2/PP3PPP/R5K1 w - -|f3g5 f7f2 g1h1 f2f1 a1f1 f8f1|744|bqcqbiblabau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/VRasPp60#33|505
+TEVHO|r1q1k2r/pp2bppp/4p3/7n/8/2N1BQ2/PP4PP/3R1RK1 b kq -|g7g6 f3f7|679|akbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/Rpp80IRF/black#34|411
+oa0tB|r1b1k2r/pp1p1ppp/1qnPp3/4P3/1b2n3/2N2N2/PP1B1PPP/R2QKB1R w KQkq -|f1d3 b6f2|604|akbibjcoaa|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/QAXh7ncv#21|577
+8hPC0|r2qkb2/1b1p1pr1/p3p3/1p1n4/8/3B1N2/PP2QPPP/RNB2RK1 w q -|c1h6 g7g2 g1g2 f8h6|1739|cmamaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/9omSIjeS#29|394
+W7y9H|r2qr1k1/4b3/p1n1pn1Q/1p1p2N1/3P4/2NB3P/PP3PP1/R5K1 b - -|e7f8 d3h7 f6h7 h6h7|1614|arcsbibkabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/0ZmMWdzk/black#34|884
+6Ruyl|rn3rk1/pb3ppp/1pq1pn2/8/2PP4/4BN2/P3BPPP/R2Q1RK1 w - -|f3e5 c6g2|628|arbibjcoaa|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/GXcfzZsF#25|226
+x3ysX|r3k1r1/pp1bbp1p/2n1p2p/3q4/3N4/N1P3P1/PPQ1BP1P/R4RK1 w q -|e2f3 c6d4 f3d5 d4c2|1384|cnabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/89bT8MOo#31|936
+oGNPP|2rq1rk1/1b2Bppp/p3p3/1p1n4/8/1PN2N2/1P2QPPP/2RR2K1 b - -|d8e7 c3d5 b7d5 c1c8 f8c8 d1d5|1673|cmambecqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/vDzlXeN3/black#36|857
+9F9x3|r4rk1/1b2bppp/p3Bn2/q7/1p1B4/2N5/PP2QPPP/2RR2K1 w - -|d4f6 e7f6 c3d5 f7e6 e2e6 g8h8 d5f6 f8f6|2021|cnabcr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/j7GGQGEh#35|229
+EkuRX|r1b2rk1/p1qpbppp/1p2pn2/8/4NP2/2PBBR2/PP2Q1PP/R6K b - -|c8b7 e4f6 e7f6 d3h7 g8h7 f3h3|1281|cmaxamarcqabau|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/wllrtmKb/black#30|824
+uk5Pt|r1b2rk1/pp2nppp/2pQpq2/4P3/8/BB3N2/P4PPP/5RK1 b - -|e7f5 d6f8|475|arbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/1r0dpDQ4/black#28|311
+yeW7Z|4k1nr/1bqp1pp1/3Qp3/1Nr1P1p1/4P3/P7/1P4PP/3R1RK1 b k -|c7c6 d6b8 b7c8 b5d6|1816|cncsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/PKNoawXL/black#36|468
+HEFF4|2r2rk1/1p2qppp/p3pn2/2n5/3Q4/B1P2N2/P4PPP/1R1R2K1 b - -|f8d8 a3c5 d8d4 c5e7 d4d1 b1d1|1307|cmcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/uYQUBNvm/black#34|586
+RLFA1|r3k2r/3q1pp1/p3p2p/1p4BQ/3nR3/8/PP3PPP/3R2K1 b kq -|h6g5 h5h8 e8e7 h8h5|2481|cnaqabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/NJ3bkiAY/black#36|3021
+DRqnh|r6r/p3kppp/3bp3/1p1nq3/Q3N3/2P5/PP3PPP/R1B2RK1 w - -|a4c2 e5h2|609|arbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ojP9xGBy#33|365
+SmaSO|r4rk1/1p3pp1/p1nb2qp/3N3b/3P4/1B3N1P/PP3PP1/R2QR1K1 w - -|b3c2 h5f3 c2g6 f3d1 a1d1 f7g6|1337|cnbecqabas|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/hBSP7Qz5#33|239
+tyflG|r1bq1rk1/pp4pp/2nb4/3BNp2/4nQ2/8/PB3PPP/RN4K1 b - -|g8h8 e5g6 h7g6 f4h6|1888|arbibkabasaucp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/j1zlwGsg/black#30|489
+WL8VW|r1bq1rk1/p2pnpp1/1pn1p2p/4P3/8/2NQ1N2/PPB2PPP/R4RK1 b - -|c8b7 d3h7|586|bibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/74MFEvid/black#28|621
+Pf3Xf|r3k2r/1p1b1ppp/pq2pn2/2b5/P7/2P2N2/1PQ2PPP/RNB1R1K1 b kq -|c5f2 c2f2 b6f2 g1f2|986|cmcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/Cs9qTC9D/black#24|544
+dWAFy|r3k2r/ppqb1p1B/2n1p1p1/6N1/8/8/PPQ2PPP/3R1RK1 w kq -|h7g6 c7h2|858|arbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/3iG01t1n#35|217
+G1X5W|5rk1/p3qppp/1p1p4/n2b4/4N3/5N2/PP2QPPP/4R1K1 b - -|f8e8 e4f6 g7f6 e2e7 e8e7 e1e7|866|cmamarcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/DbYr6TSk/black#36|345
+dpm63|r1b1k1nr/pp1p1ppp/2n1p3/q7/1b2P3/P1N2N2/1P1B1PPP/R2QKB1R b KQkq -|b4c3 d2c3 a5c3 b2c3|1206|cnaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/DrBr1qV8/black#16|620
+IKbVE|r1b2rk1/2q1bppp/p1n1p2B/1p2p2n/6Q1/NBP2N2/PP3PPP/3RR1K1 b - -|h5f6 g4g7|672|arcsbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/ByGkkJkQ/black#36|621
+YUtDH|r3kb1r/1b3pp1/pp5p/3qN3/8/3B3P/PP3PP1/R2Q1RK1 w kq -|d1h5 d5g2|582|arcsctbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/6LIbjLRd#31|1147
+4gXGg|rq2k2r/1b1pbpp1/p3p3/1p5p/1P1nP1n1/PBN2N1P/3BQPP1/2RR2K1 w kq -|f3d4 b8h2 g1f1 h2h1|819|arbibkabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/VzbfAWtv#35|343
+bzm6D|r3k2r/pp1nbpp1/4p2p/4N3/2P4P/3B3R/P2BQPq1/R3K3 w Qkq -|h3g3 g2h1 e2f1 h1f1|1228|cmcsabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/KKGr5qFT#35|296
+5030F|rn2kbnr/pp1B1ppp/3qp3/8/8/5N2/PB3PPP/RN1Q1RK1 b kq -|b8d7 d1d6 f8d6 b2g7|1541|cmaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/hO1i4icw/black#22|399
+6Lw5D|r6r/pb2kppp/4pn2/1N6/1b6/P1N1B3/1P3P1P/2KR2R1 b - -|b4c3 e3c5 e7e8 b5c7|1326|bibkabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/zW3mQcbM/black#34|984
+zpLs1|r1b1kb1r/pp3ppp/1qn1p3/3pP3/3n4/P1NB1N2/1P3PPP/R1BQ1RK1 b kq -|d4b3 c3a4 b6d8 d1b3|1634|cncsaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/lzrEkPMg/black#20|546
+JNyC2|r3kb1r/1bqp2p1/p1n1p3/1p3p1p/3NP1n1/1PPBBN1P/P4PP1/R2Q1RK1 w kq -|e4f5 c6d4 c3d4 b7f3 e3f4 c7f4|1744|cmamcqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/R2MePyf3#29|215
+NpVde|r1b2rk1/1p1pbppp/p3pn2/7q/2P1PP2/2NBB3/PP2Q1PP/2R2RK1 w - -|e2f2 f6g4 f2g3 g4e3|1909|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/zjy2Iqzd#27|966
+wNUsF|r1b1kbnr/3pqppp/p1N5/1p1Q4/4P3/8/PB3PPP/RN3RK1 b kq -|d7c6 d5c6 c8d7 c6a8|881|cmapaacp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/6lJM9Yvz/black#22|806
+QevAl|r1b2rk1/3pbppp/p1n1p3/qp2P3/4Q3/2PB1N2/PB3PPP/R2R2K1 b - -|c8b7 e4h7|501|arbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/kFdQt12r/black#28|273
+ftJZD|r1b1r1k1/pp2qpp1/2n2n1p/4B3/2B1P3/2P2N2/P3QPPP/3R1RK1 w - -|f1e1 c6e5 f3e5 e7e5|1202|cmabcp|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/eIy3PtP5#29|208
+LsI7q|r1bq1rk1/pp1nbppp/8/4Q3/8/2N2N2/PB3PPP/3R1RK1 w - -|d1d7 c8d7 c3d5 e7f6 d5f6 d8f6 e5f6 g7f6|2213|cmaqabcr|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/tK3SvOC7#27|338
+X77WG|rnb1k2r/1p4p1/p2qB3/2N2n2/8/8/PP3PPP/R2Q1RK1 w kq -|e6c8 d6h2|1361|arbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/obO4paVl#31|427
+m9i56|r1b1k2r/1pqpbppp/p1n1p3/8/2P1P1n1/2N1BN2/PP2BPPP/R2Q1RK1 w kq -|f3d4 c7h2|748|arbibjcoaa|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/RpGlm6TY#21|438
+CJYLi|r3k2r/pb3ppp/1p1bp3/3P3q/2Pn4/3B1N2/P2B1PPP/R2Q1RK1 w kq -|f3d4 h5h2|842|arcsbibjabco|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/LPiLw5FY#29|876
+Cuj5u|r2q1rk1/1b1pPppp/p5n1/1p6/5b2/1B5P/PP2Q1PN/R1BR2K1 b - -|d8e7 e2e7 f4h2 g1h2 g6e7 d1d7|1191|cncqab|Sicilian_Defense_Smith-Morra_Gambit_Deferred|game/jlJKvIVV/black#34|1197

@@ -16,36 +16,86 @@ import {
   trainingStats,
 } from "@/lib/training";
 import { COLORS } from "@/sections/appShell/theme";
+import { useBoardWidth } from "@/hooks/useBoardWidth";
+import Puzzles from "@/sections/puzzles";
 import ReviewBoard from "@/sections/review/reviewBoard";
 import { MoveClassification as C } from "@/types/enums";
 import { Icon } from "@iconify/react";
-import { Box, Button, CircularProgress, Typography } from "@mui/material";
+import {
+  Box,
+  Button,
+  CircularProgress,
+  Tab,
+  Tabs,
+  Typography,
+} from "@mui/material";
 import { useQuery } from "@tanstack/react-query";
 import { Chess } from "chess.js";
 import { useRouter } from "next/router";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useMemo, useState } from "react";
 import { Arrow } from "react-chessboard/dist/chessboard/types";
 import { tx } from "@/lib/i18n";
 
 type Answer = { correct: boolean; uci: string; san: string } | null;
 
-const useBoardWidth = () => {
-  const ref = useRef<HTMLDivElement>(null);
-  const [w, setW] = useState(320);
-  useEffect(() => {
-    const update = () => {
-      const width = ref.current?.clientWidth ?? 320;
-      const vh = window.visualViewport?.height ?? window.innerHeight;
-      setW(Math.max(240, Math.min(width, vh - 330)));
-    };
-    update();
-    window.addEventListener("resize", update);
-    return () => window.removeEventListener("resize", update);
-  }, []);
-  return { ref, w };
+/** Training mit zwei Reitern: eigene Fehler und Puzzles. */
+export default function TrainingPage() {
+  const router = useRouter();
+  if (!router.isReady) return null;
+  const puzzles = router.query.tab === "puzzles";
+  if (puzzles && router.query.v)
+    return (
+      <>
+        <PageTitle title={`${APP_NAME} – Puzzles`} />
+        <Puzzles />
+      </>
+    );
+  return puzzles ? (
+    <Box px={2} pt={2} pb={2}>
+      <PageTitle title={`${APP_NAME} – Puzzles`} />
+      <Typography variant="h5">Training</Typography>
+      <TrainingTabs />
+      <Puzzles />
+    </Box>
+  ) : (
+    <MyMistakes />
+  );
+}
+
+const TrainingTabs = () => {
+  const router = useRouter();
+  const tab = router.query.tab === "puzzles" ? "puzzles" : "mistakes";
+  return (
+    <Tabs
+      value={tab}
+      variant="fullWidth"
+      onChange={(_, v: string) =>
+        router.replace(
+          v === "puzzles" ? "/training?tab=puzzles" : "/training",
+          undefined,
+          { shallow: true }
+        )
+      }
+      sx={{ mt: 1, mb: 2, borderBottom: 1, borderColor: "divider" }}
+    >
+      {[
+        ["mistakes", tx("Meine Fehler", "My mistakes"), "mdi:target"],
+        ["puzzles", "Puzzles", "mdi:puzzle"],
+      ].map(([value, label, icon]) => (
+        <Tab
+          key={value}
+          value={value}
+          label={label}
+          icon={<Icon icon={icon} width={20} />}
+          iconPosition="start"
+          sx={{ textTransform: "none", minHeight: 48, fontWeight: 800 }}
+        />
+      ))}
+    </Tabs>
+  );
 };
 
-export default function TrainingPage() {
+function MyMistakes() {
   const router = useRouter();
   const stats = useQuery({
     queryKey: ["stats"],
@@ -138,6 +188,7 @@ export default function TrainingPage() {
       <Box px={2} pt={2} pb={4}>
         <PageTitle title={`${APP_NAME} – Training`} />
         <Typography variant="h5">Training</Typography>
+        <TrainingTabs />
         <Typography color="text.secondary" fontSize={14} mt={0.5}>
           {tx(
             "Deine eigenen Fehler aus analysierten Partien – finde diesmal den besseren Zug. Was du falsch machst, kommt öfter wieder.",

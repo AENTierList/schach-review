@@ -1,0 +1,62 @@
+C1nXs|r3k1r1/pppqnpB1/4b2p/8/8/3B4/PPP2PPP/R2Q1RK1 w q -|g7h6 d7c6 f2f3 e6h3|2629|cmabascp|Nimzowitsch_Defense_Declined_Variation|game/aPxAEupU#31|1946
+mv5Qh|r3rbk1/pppb1p1n/3p1qn1/3P3Q/4N3/3B1N1P/PPP2PP1/R3R1K1 b - -|f6f5 f3g5 h7g5 e4g5 g6f4 d3f5 f4h5 f5d7|2675|cmabcr|Nimzowitsch_Defense_Other_variations|game/0crZuG6J/black#36|277
+dU3Yn|r4rk1/pbp3pp/2q1p3/8/1b6/2N2NB1/PPP3PP/R2Q1RK1 w - -|c3e2 a8d8 e2d4 d8d4 d1d4 b4c5 g3f2 c5d4|2680|cmaxabasaucr|Nimzowitsch_Defense_Scandinavian_Variation|game/2SMHAYgw#35|963
+f5wr4|2k4r/ppp2ppp/2n5/2br3q/Q5n1/5N2/PP2BPP1/RNB2RK1 w - -|b1c3 d5d4 a4c6 b7c6|2694|cmabcp|Nimzowitsch_Defense_Declined_Variation|game/yzmgSTpW#25|444
+VvUR7|r2k1bnr/ppp2Q1p/6n1/1q1Pp1B1/4P3/8/PPP3PP/RN3RK1 b - -|d8c8 f7f5 b5d7 f5f8 g6f8 f1f8 d7e8 f8e8|2638|cnabaucr|Nimzowitsch_Defense_Kennedy_Variation|game/HEAluSSk/black#30|970
+OE6Am|r2q1rk1/ppp2pp1/3p3p/2bPpB1Q/8/1R6/P1P2PPP/5RK1 b - -|g7g6 b3g3 d8f6 f5g6 f7g6 g3g6|2636|cnarcqabas|Nimzowitsch_Defense_Kennedy_Variation|game/w85sjo4j/black#34|1935
+OjV5T|r1bqkb1r/pp3pp1/3Pp2p/3n4/5P2/1Q2BN2/PP4PP/R3KB1R b KQkq -|d5e3 f1b5 c8d7 b5d7 d8d7 f3e5 e3c2 b3c2|2669|cmaacr|Nimzowitsch_Defense_Mikenas_Variation|game/AH8s4Qxd/black#26|1054
+a39Ci|r1bq1rk1/2p1p2p/pp1pP1p1/2n3n1/3B2P1/2NB4/PPPQ3K/R4R2 b - -|g5e6 d3g6 e6f4 f1f4 e7e5 f4f8|2697|ab|Nimzowitsch_Defense_Mikenas_Variation|game/ZBH6eY6n/black#36|995
+YrEu8|r1b2rk1/pppp2pp/8/3PpP2/N1Pbq3/6P1/PP2BR1P/R1B2QK1 w - -|e2d3 e4f3 a4c3 d4f2 f1f2 f3d3|2680|cmarcqabas|Nimzowitsch_Defense_Kennedy_Variation|game/rG0gNUpN#29|467
+scvrk|4k3/pQ2p3/2p2ppq/4Pb2/8/8/PP1K1PPP/n5NR w - -|d2e2 h6c1 b7b4 c1c2 b4d2 c2c4 e2d1 c4f1|2643|cmaccr|Nimzowitsch_Defense_Scandinavian_Variation|game/HxVghENy#33|236
+rD2VP|r1b2b1r/pppk2p1/4p3/3pP1Q1/8/1N1qB3/P4PPP/R1R3K1 b - -|b7b6 g5f4 d3f5 f4a4 d7d8 a4c6|2694|cncqab|Nimzowitsch_Defense_Franco-Nimzowitsch_Variation|game/8OFzcpsv/black#34|1033
+xZq9j|2k4r/ppp3pp/7r/7q/3P1Pp1/2N5/PPP3P1/R2Q1RK1 w - -|c3e2 h5h2 g1f2 h6h3 a2a4 h3f3 f2e1 h2g2|2678|cmaybcarcsabasbfcr|Nimzowitsch_Defense_Declined_Variation|game/JkmLrqTF#31|919
+jKqUJ|3r1rk1/p1p1ppbp/2q3p1/1p1n2N1/7n/P1PP3P/BP2QPP1/R1B2RK1 w - -|d3d4 d5c3 e2g4 d8d4|2601|cmamcsabcp|Nimzowitsch_Defense_Other_variations|game/WItlfpW0#33|1230
+mYx3f|r1b2r1k/pppp1p1p/7p/3P1P2/6Q1/2PB4/P5PP/qN2K2R b K -|a1a2 f5f6 f8e8 e1d1 e8g8 g4e4 a2a4 e4a4|2690|cnbbabcr|Nimzowitsch_Defense_Other_variations|game/V7WuDYXH/black#32|762
+4UpdM|r1bq1rk1/ppp1ppb1/2n3pB/8/3Pp3/5N2/PPPQ1PP1/R3KB1R b KQ -|c6d4 f3d4 d8d4 d2d4 g7d4 h6f8 d4b2 a1d1|2608|cmbbaacr|Nimzowitsch_Defense_Williams_Variation|game/ka9UgYQU/black#22|654
+cOsDd|r1bqkb1r/pp2nppp/2pp4/1B1PN3/3Qn3/8/PPP2PPP/RNB1K2R w KQkq -|d5c6 d8a5 b1d2 a5b5 d2e4 e7f5|2673|cmapcqaa|Nimzowitsch_Defense_Kennedy_Variation|game/cgZRCGzr#15|560
+5ZaCJ|rr4k1/p1p4p/3ppqpB/1p1n4/6PP/1Q3P2/PPP5/2KRR3 b - -|a7a5 h6g5 f6f7 d1d5|2625|cmcsabcp|Nimzowitsch_Defense_Declined_Variation|game/DI8raoVg/black#38|159
+Gl41Y|r2q1rk1/b2pnpp1/p2Q1n1p/1p6/8/2P2P2/PPB2P1P/RNB2RK1 w - -|c1h6 a7b8 d6d4 d8c7 d4h4 g7h6|2621|cmcqaa|Nimzowitsch_Defense_Franco-Nimzowitsch_Variation|game/VubRlKqR#29|102
+3JWPr|r2qk2r/2pbnppp/1pn1p3/1N1pP3/P2P4/2QB1N2/3B1PPP/4K2R b Kkq -|e8g8 d3h7 g8h7 f3g5 h7g6 h2h4|2608|axcnbbarcqabau|Nimzowitsch_Defense_Franco-Nimzowitsch_Variation|game/lsiYWtYk/black#28|1181
+YRZBy|2kr3r/pbp1npbp/1pnp1qp1/1B4N1/2Q1PP2/2N1B2P/PPP3P1/R4RK1 w - -|g5f7 d6d5 c3d5 e7d5 e4d5 c6a5 c4e2 f6f7|2687|cmabcr|Nimzowitsch_Defense_Kennedy_Variation|game/uL7si6Zc#29|134
+9kHub|2kr2r1/pppb1p2/2nbqp1p/3N4/2P5/P4N2/1P2BPPP/R2Q1RK1 w - -|f1e1 g8g2 g1g2 e6h3 g2h1 d7g4 f3e5 c6e5 d5f4 h3h4|2692|axaycnarcsabaucr|Nimzowitsch_Defense_Kennedy_Variation|game/rcFKTo0x#29|124
+DbxSM|2kr4/pppb1pr1/2nb1p2/6qp/3P3N/2P2B1P/PP3PP1/RN1Q2RK w - -|f3c6 d7c6 h4f3 g5f5 b1d2 d6f4|2680|cncqab|Nimzowitsch_Defense_Scandinavian_Variation|game/yljJyG0V#29|105
+hPgvN|2kr1b1r/ppp1pppp/2n5/7q/6n1/2N2N2/PPPPBPP1/R1BQ1RK1 w - -|g2g3 h5h3 f1e1 c6d4 e2c4 d8d6|2648|cmbbcqaa|Nimzowitsch_Defense_Declined_Variation|game/X4m9AWK2#19|135
+trFY9|2kr1bnr/ppp2ppp/4p3/4n3/3qB3/2N5/PPP1QPPP/R1B2RK1 b - -|g8f6 e4b7 c8b7 f1d1 d4c4 d1d8 c4e2 c3e2|2661|cmaaauavcr|Nimzowitsch_Defense_Scandinavian_Variation|game/ZZhWZYze/black#20|565
+i878q|r1bqr1k1/1pp2pp1/p2p1nn1/2bP3p/2P1PP2/2NB2NP/PP5K/R1BQ1R2 w - -|g3h5 f6g4 h2g2 d8h4 f4f5 g4f2|2601|aycncqaa|Nimzowitsch_Defense_Kennedy_Variation|game/iiGhEzv7#29|899
+vPoVd|r4rk1/ppp2ppp/2n5/4p1N1/1b6/3PBQ2/PqP1NP1P/3K2R1 b - -|a8d8 f3h5 h7h6 g5e4 d8d6 e4d6 b2a1 e2c1 b4d6 e3h6|2614|cmabasbfcr|Nimzowitsch_Defense_Other_variations|game/xFIIFcGi/black#28|175
+NxyIg|r1bqk2r/bpp2p2/p1n1p2p/P2pP1N1/1P1Pn2B/2PB4/5PPP/RN1QK2R w KQkq -|g5f7 d8h4 g2g3 e4c3 g3h4 c3d1|2611|cmaqcqab|Nimzowitsch_Defense_Scandinavian_Variation|game/07iuH8RF#25|213
+tOHRl|3r1rk1/ppp1bppp/4p3/4p1PP/2B1b3/1QP1qN2/PP1N4/2KR1R2 w - -|f3e5 e7g5 f1e1 e3f4 e1e4 f4e4|2661|cncqabas|Nimzowitsch_Defense_Kennedy_Variation|game/4YOift5C#37|140
+NFqfr|2kr1bnr/ppp2q2/7p/3PQ1p1/2PB4/1NN5/PP3P1P/5RK1 b - -|f8d6 e5h8 d8e8 f2f4|2677|cmaqabcp|Nimzowitsch_Defense_Scandinavian_Variation|game/yuMcQZu3/black#36|1166
+wr49c|r2q1rk1/p1ppbpp1/1p5p/3bR3/8/2BB4/PPP2PPP/R2Q2K1 b - -|d5b7 e5f5 g7g6 d1g4|2617|cmabascp|Nimzowitsch_Defense_Declined_Variation|game/rPAwT7J8/black#30|184
+GQlWN|r4rk1/1pp1p1bp/p1np2pB/8/3Pn1q1/2NB3b/PPPQNRP1/R5K1 w - -|d3e4 f8f2 g1f2 g4h4 g2g3 g7h6 g3h4 h6d2|2657|cmaxabascr|Nimzowitsch_Defense_Other_variations|game/7SQ2AU26#29|113
+qaQyB|r2q1b1r/pp4pp/5nk1/2p2pB1/2Bp1P2/P4Q2/NPP3PP/5RK1 b - -|h7h6 g5f6 d8f6 f1e1 g6h7 e1e6|2656|cmcqabbf|Nimzowitsch_Defense_Scandinavian_Variation|game/lfrW31UL/black#34|100
+kfOlq|1r4k1/p1pqb1pp/2p1p3/1b1pN3/1P1P1r2/1QP3K1/P2N2PP/R3R3 b - -|d7e8 g3f4 e8h5 d2f3 e7h4 f3h4 h5h4 f4e3|2616|cmbbaqabbfcr|Nimzowitsch_Defense_Scandinavian_Variation|game/ybdogwDk/black#38|1179
+7V5V9|r1b2rk1/pp1p2pp/2p3p1/3np1Q1/1bB1P3/2B3PN/PqP2P2/RN2K2R w KQ -|e4d5 b4c3 e1f1 b7b5 c4b3 c6c5|2629|cnbbcqab|Nimzowitsch_Defense_Kennedy_Variation|game/BQ6RIepy#29|85
+y7Uid|r1b1k2r/ppp2ppp/1nn1p3/q3P3/1b1P4/2NBBN2/PPP2PPP/R2QK2R w KQkq -|d1d2 b6a4 e1g1 a4b2|2623|cmabcp|Nimzowitsch_Defense_Scandinavian_Variation|game/Hu1fAUzX#19|168
+NkeND|2kr1bnr/ppp1ppq1/8/6Bp/8/2NB1QP1/PPP2P2/R5K1 b - -|g7g5 d3a6 b7a6 f3a8 c8d7 a1d1 d7e6 d1d8|2651|cnbcabatauavcr|Nimzowitsch_Defense_Declined_Variation|game/2exlPL0R/black#32|101
+a11Uu|r1bq1r2/1pp3p1/2n1p1k1/p2p2N1/1b3PQ1/1N2p2P/PPP3P1/R4RK1 b - -|e6e5 g5e6 g6f6 f4f5|2641|cmbbamapabcp|Nimzowitsch_Defense_Kennedy_Variation|game/BRmsEy0L/black#30|67
+INJTY|r3k2r/ppp1n1pp/3bQ3/5N2/8/2N1B3/PPP1KPP1/q7 b kq -|a1b2 f5d6 c7d6 e3g5 b2c2 e2f1 c2d3 f1g1|2684|cnbbcsabcr|Nimzowitsch_Defense_Declined_Variation|game/uY3it7ml/black#36|359
+HQJY8|r3kbnr/ppp2ppp/2n5/1B6/3N4/6N1/PPb2PPP/R1B1K2R b KQkq -|f8b4 e1e2 c2d3 e2d3 e8c8 b5c6|2640|cmbbcqcsaaas|Nimzowitsch_Defense_Scandinavian_Variation|game/GQjMGlok/black#20|299
+kBDOA|2kr1b1r/ppp1n1p1/6q1/3pP1Pp/3Q1PbP/1NP5/PP6/R1B1KB1R w KQ -|d4a7 g6e4 e1f2 e7c6 a7a8 c8d7|2684|cnapcqcsab|Nimzowitsch_Defense_Colorado_Countergambit_Accepted|game/M1YuiR9r#29|302
+ulo8K|2k1rb2/ppp3p1/8/3NqbB1/6n1/8/PPPQ1P2/2KR3B b - -|f8c5 g5f4 e5e2 d5e7 e2e7 d2d5|2641|aycncqabau|Nimzowitsch_Defense_Colorado_Countergambit_Accepted|game/z2Vhp6kv/black#32|182
+rTm1B|1r3rk1/pp3p1p/2n2Qb1/1q2p3/4P1P1/P4N1P/1PP2P2/2KR3R b - -|a7a5 f3h4 f8d8 h4f5 d8d1 h1d1 g6f5 g4f5|2635|cmabbfcr|Nimzowitsch_Defense_Kennedy_Variation|game/cgFBx0e2/black#36|101
+c4wfF|2kr3r/ppp2p2/3b3p/PP1p4/3Pn1bq/3Q2P1/B1P2P2/RNB2RK1 b - -|g4h3 g3h4 h8g8 c1g5 e4g5 g1h1 h3f1 d3f1|2654|cnaqabcr|Nimzowitsch_Defense_Other_variations|game/OG6GEWNY/black#38|1107
+2ZZNF|r2k3r/pbp1b1Rp/1p1p1n2/3P3q/Q3PB2/2NP1P2/PP2K2P/6R1 b - -|h5h4 g7e7 d8e7 g1g7 e7f8 f4g3 h4h3 g7c7|2665|cmaxabaucr|Nimzowitsch_Defense_Other_variations|game/hvE1omv9/black#38|1497
+TWino|r4b1r/pQp4p/5pk1/2N1nq2/8/8/PPP2PPP/3RK1NR w K -|b7a8 f8c5 g1f3 c5f2|2639|akcnaqabcp|Nimzowitsch_Defense_Scandinavian_Variation|game/UIID0oze#33|256
+HRO7K|r2q1rk1/pp4pp/3p4/1N1Ppbbn/1P5n/P2BB3/4NPPP/2RQ1RK1 w - -|b5c7 g5e3 d3f5 f8f5|2668|cncsctabcp|Nimzowitsch_Defense_Kennedy_Variation|game/gHDtVHKl#33|788
+dXDuV|r3kb1r/1pp2ppp/p3p1b1/3pN3/B2PnBP1/2P4P/P4P2/qN1Q1RK1 b kq -|c7c6 a4c6 b7c6 d1a4 a8c8 a4a6 e4d6 e5g6|2690|cmayabasaucr|Nimzowitsch_Defense_Declined_Variation|game/GkgHEQJ1/black#28|144
+qvS3U|2k3r1/ppp2p2/3rp2p/4Q3/2PP2p1/7q/PP2BP2/R4RK1 w - -|c4c5 g4g3 f2g3 d6d5 f1f3 d5e5|2642|cncqab|Nimzowitsch_Defense_Declined_Variation|game/M3NOTrFv#37|1037
+g4GT1|r1q4r/2p1kpp1/3p1n2/pNpPp3/2P1P1p1/P7/1P2QPPN/R4RK1 w - -|a1c1 h8h2 g1h2 c8h8 h2g1 h8h7|2662|cmaxcqabau|Nimzowitsch_Defense_Kennedy_Variation|game/D5Cq1auk#35|198
+LQuZM|r3k2r/ppp2ppp/3bp3/7q/3nN1n1/5N2/PPPPBPP1/R1BQR1K1 w kq -|e4g3 d6g3 f2g3 h5c5|2670|cmabcp|Nimzowitsch_Defense_Declined_Variation|game/5Tfc8LK6#21|168
+2LdmW|r3kb1r/p1Q1p1pp/8/8/1q6/8/PP1B1P1P/R3KN2 b Qkq -|b4b2 c7c6 e8f7 d2c3 b2b8 c6f3|2619|cmapcqab|Nimzowitsch_Defense_Colorado_Countergambit|game/zoe2a3fe/black#36|330
+iahnq|2k4r/ppB3pp/2n2pq1/3N4/1P4n1/5N2/P1P2PP1/3RR1K1 b - -|g4e5 c7e5 f6e5 b4b5 h8e8 b5c6|2675|cncqab|Nimzowitsch_Defense_Kennedy_Variation|game/ASkkLFJj/black#36|90
+kr121|2kr1b2/ppp4p/2n5/3ppb2/5q2/2QP1N2/PPP1B1PP/RN2K2R w KQ -|e1g1 f8b4 c3b3 c6a5 b3a4 f5d7|2684|cmcqab|Nimzowitsch_Defense_Other_variations|game/KPaVxTdS#25|317
+4Md1j|2kr1b1r/pppb1ppp/8/3PN3/1n6/3BB3/PPP3PP/2KR3R b - -|b4d5 e3a7 d7e6 e5f7 e6f7 d3f5|2685|cncqab|Nimzowitsch_Defense_Scandinavian_Variation|game/jby291pT/black#26|106
+MLY7b|4r1k1/ppp1q2p/3p2p1/5r2/3b4/P3P2P/1P1NQ1P1/4RRK1 w - -|f1f5 e7e3 e2e3 e8e3 e1e3 g6f5 g1f2 f5f4|2660|cmarabascr|Nimzowitsch_Defense_Williams_Variation|game/IbFb7sZW#35|106
+xAhNQ|r2q2k1/1ppbb1p1/p3p3/4PppQ/3Pp3/2P5/PP3PPP/R1B1R1K1 w - -|e1e3 g5g4 h5g6 d8c8 e3h3 g4h3|2629|cncqabbf|Nimzowitsch_Defense_Scandinavian_Variation|game/Mf8c8Qfw#35|1010
+KINwS|rn2k2r/pp2qppb/2pp3p/2b5/2P1PNP1/1Q4BP/PP2B3/2KR3R b kq -|e7e4 e2d3 e4e3 c1b1 e8g8 h1e1 h7d3 d1d3 e3e1 g3e1|2619|cmbbabawcr|Nimzowitsch_Defense_Kennedy_Variation|game/cXk1g7ei/black#36|126
+Xp7qm|r1bqr1k1/ppp1bppp/3p1n2/3P1P2/2P1PNP1/2N5/PP5P/R2QKB1R w KQ -|g4g5 f6e4 c3e4 c8f5|2640|cmalaacp|Nimzowitsch_Defense_Kennedy_Variation|game/ejUKyRdb#23|121
+LruvG|r4b1r/ppNk1ppb/2B2n2/7Q/3Pp3/2N5/PPP2Pq1/R1B1K2R b KQ -|d7c7 h5f7 c7d8 h1h7|2625|cnamabcp|Nimzowitsch_Defense_Scandinavian_Variation|game/vwF4y3QF/black#28|92
+wd8K9|2krr3/ppp2ppp/5n2/3P1b2/2PQ4/P7/1PqBBPPP/R3K2R w KQ -|a1c1 e8e2 e1e2 f5d3 d4d3 d8e8|2639|cmaxcqabau|Nimzowitsch_Defense_Scandinavian_Variation|game/AmpmfZdV#31|122
+tmGFI|2Q1k1nr/p2r1ppp/4p3/3pP3/6P1/5N2/PP3K1P/RN5q b k -|e8e7 b1d2 h1a1 f3d4 a1c1 c8c1|2673|cncqabbfau|Nimzowitsch_Defense_Scandinavian_Variation|game/nDg9xbs1/black#36|1108
+wSK0r|r2q1rk1/1bpp1p1p/p5pb/1p3nN1/3nN3/P2P4/BPP3PP/R1BQ1RK1 b - -|b7e4 g5f7 f8f7 a2f7 g8f7 d3e4|2667|cnarcqab|Nimzowitsch_Defense_French_Connection|game/huxUnso0/black#32|159

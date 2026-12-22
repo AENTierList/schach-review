@@ -1,0 +1,43 @@
+M2mir|r1bq3r/pp1k1ppp/5n2/3pQ3/1b6/2N5/PPP2PPP/R1B1KB1R b KQ -|h8e8 f1b5|752|brcsbibjcoaa|Sicilian_Defense_Taimanov_Variation|game/HPGYXYb7/black#24|3049
+sv8DQ|4r1k1/1p3p2/pn1bpB1R/8/2qP4/2P2P2/PPB2P2/RNQ1K1r1 w - -|e1d2 d6f4|784|brbibjabco||game/KQffx4B4#49|2104
+FhXDw|r1b2rk1/1p3p2/p1n2Q2/2bq2N1/8/3B3P/PPP2PP1/R4RK1 b - -|c5d4 d3h7|735|brbibjabco|French_Defense_Knight_Variation|game/PB5pg0P6/black#32|2384
+GPPPt|1r3rk1/p1p1bp1p/1p2p1p1/4P2P/6Q1/2Pq1P2/P2B1P2/2KR3R w - -|h5g6 e7a3|740|brbibjabco|Rat_Defense_Small_Center_Defense|game/x6qpQw6h#35|3596
+6VWOG|r5k1/pp3ppp/2n2b2/8/8/P1P1Pq1P/5P1B/1b1RKQR1 w - -|d1b1 f6c3|742|brbibjabco||game/L4b9qhAh#47|1677
+9CWln|2rq1k2/pp5p/2n1Q1p1/3nP3/3PP3/8/PP5P/R1B3K1 b - -|d5b4 c1h6|724|brbibjabco||game/ZWJebav6/black#42|1789
+sqOzb|2k1q3/1p2p3/p2pQn2/2pPbP2/2P1P3/3K4/PP1BN1r1/8 b - -|c8d8 d2a5 b7b6 a5b6|784|brbibkabcp||game/qwsKCSOe/black#58|1729
+uZ6a4|r2qk2r/pp1n3p/3PQ1p1/2pp4/8/8/PP3PPP/n1B2K1R b kq -|e8f8 c1h6|792|brbibjabco|Caro-Kann_Defense_Other_variations|game/YbICbAQH/black#32|1533
+U24V5|rnb3kr/ppp4p/3p1p1Q/2b5/8/4PN2/PqP2PPP/RN2KB1R b KQ -|b2a1 f1c4 d6d5 c4d5 c8e6 d5e6|786|brarcqbiblaa|Englund_Gambit_Other_variations|game/uHmEYsBT/black#22|1524
+rxiME|2kr3r/p1pn1ppp/bp6/3pP3/3P3P/q1N2P2/3B1QP1/2KR2NR w - -|c1b1 a6d3|768|brbibjabco|Owen_Defense_Other_variations|game/T597tfe5#35|1061
+rG9MU|r5k1/ppp4p/4Q1p1/2qp4/4p3/3P4/PPn2rPP/1RBK3R b - -|g8f8 c1h6|742|brbibjabco|Italian_Game_Two_Knights_Defense|game/osTRNDFI/black#36|1241
+7S14a|r1bq3r/pp2kp1p/6p1/3PQ3/3N4/8/PPP2nPP/2K2B1R b - -|e7d7 f1b5|782|brbibjabco|Modern_Defense_Other_variations|game/SaLn4dWV/black#32|1123
+yNMaa|6k1/1p4r1/p1ppB2Q/4b3/4P3/6qP/6P1/5R1K b - -|g7f7 e6f7|792|braccsbibjco||game/FLPaNKUv/black#76|1487
+DP3ak|Q4n1k/6pp/3p4/4p1b1/1Pq5/RN3P2/3K1P1P/R5r1 w - -|f3f4 g5f4|786|brbibjabco||game/p6ME00UV#63|1701
+KAQXz|r1b2k1r/1p3pp1/p7/4p3/2PpPn1p/1P2qPP1/P2NB2P/R3QK1R w - -|g3f4 c8h3|760|brbibjabco||game/r6Tq3bbu#39|1596
+dm67D|r1b2k1r/pp6/2B1pnQp/q2p2p1/3b4/5PB1/PPP1K1PP/R6R b - -|b7c6 g3d6|796|brbibjabco|Indian_Defense_Omega_Gambit|game/zb6XR4aX/black#34|1225
+1lPPg|2r3k1/8/4bpQ1/p5p1/8/1Pb1P1B1/P4PPP/5qNK b - -|g8f8 g3d6|780|brbibjabco||game/rZNdklzD/black#84|1436
+O4qtG|4Q3/5ppk/p1p4p/3P2bn/8/1P3P1q/P3N3/3R2K1 w - -|e8f7 g5e3|745|bracbibjco||game/B1HHEHz6#55|1366
+BfLho|r3k2r/pp3ppp/8/2bpp3/8/2P1Bn1q/PP2B2P/R2Q2KR w kq -|e2f3 c5e3|740|braqarbibjabco|Scandinavian_Defense_Modern_Variation|game/Tt3dsrtW#33|576
+kgCGZ|r3k2r/ppp2pp1/2n5/2bpp3/8/PP1PP1Pq/1BPN2KP/R2Q3R w kq -|g2g1 c5e3|757|brarbibjabco|Nimzo-Larsen_Attack_Modern_Variation|game/AAhaypJK#31|649
+xMgym|4r1k1/pp1b1p1p/6p1/3p4/8/1P2qP1n/P3B1PP/R2QRK2 w - -|g2h3 d7h3|792|brbibjabco||game/sisjmOpT#45|764
+FB7i1|3qk1nr/p2n2b1/3Q1p2/6p1/2PP2bp/2NBPN2/Pr3PPP/R3K2R b KQk -|g4f3 d3g6|791|brbibjabco|Queens_Pawn_Game_Modern_Defense|game/yxf7mH0b/black#28|361
+tmV22|2kr3r/Q1p5/2pp3p/6p1/8/4PqB1/PbP2P1P/3RKR2 w - -|d1b1 b2c3|790|brbibjabco|Englund_Gambit_Hartlaub-Charlick_Gambit|game/pTtOxGN8#35|1519
+EOhU0|r1b2k2/p2p4/2p1p1Q1/2B1p3/7P/6K1/P1P3P1/q7 b - -|d7d6 c5d6|761|bracbibjco||game/4CPT2Iqd/black#52|915
+uHNVO|2kr1b1r/3bnppp/2pQ1n2/5P2/P3P3/2qB1N2/2P3PP/R4RK1 b - -|e7f5 d3a6|785|brbibjabco|Scotch_Game_Other_variations|game/HrRxMdf7/black#34|851
+z6aZ4|3kq3/2p1b3/3pQ2p/1p1Pp1pP/6P1/7K/8/4B3 b - -|c7c6 e1a5|771|bracbibjco||game/JTEZmPLo/black#114|698
+gLAYt|r2qr1k1/ppp1np2/1b1pN2Q/3Bp3/4P3/3P4/PPP2PPP/R4RK1 b - -|f7e6 d5e6|731|brarbibjabco|Four_Knights_Game_Italian_Variation|game/zwvm6gTa/black#28|1829
+b7sOy|2kr3b/Qpp2p1p/3pp3/8/PP6/N1n1Pq2/3P1P1P/R3KR2 w Q -|d2c3 h8c3|716|brbibjabco|Polish_Opening_Other_variations|game/A5WsJUsy#31|1775
+BEFZ5|r3qb1r/3kn1pp/p2pQ3/1p1P4/8/4B2P/PP2nPP1/RN3R1K b - -|d7d8 e3b6|780|brbibjcoaa|Ruy_Lopez_Cozio_Defense|game/GMm3uCHU/black#34|482
+fUjen|5rk1/pQp2ppp/5p2/2b5/8/1PNq4/P2Pr1PP/2KR3R w - -|c3e2 c5a3|796|brcsbibjabco|Nimzo-Larsen_Attack_Classical_Variation|game/SaXbeD4E#31|547
+6nLrQ|r2q2kr/pppnn2p/3p2pQ/3Pp3/4P1B1/2N4R/PPP3PP/R5K1 b - -|d7f6 g4e6|739|brbibjabco|Modern_Defense_Standard_Defense|game/TG5jF4b8/black#34|956
+qQM7R|5k1r/pp1Q2pp/8/8/4P3/2P1q2N/bP4PP/2K4R w - -|c1d1 a2b3|779|bracbibjco||game/0EEwsyZM#43|2192
+Xkkof|3R4/p1p2p2/4PNp1/1pkP1bP1/2P5/4q1P1/P3B3/4RK2 w - -|e6e7 f5h3|792|braccsbibjco||game/5yHuhTKf#65|790
+d8cGA|4kq2/1p3p2/4pQ2/3pP1p1/8/2r1P3/4BKP1/8 b - -|b7b5 e2b5 c3c6 b5c6|733|bracbibkcp||game/aeU4COyn/black#84|1071
+eKpLQ|2r1R1k1/1p6/p4p1Q/8/3p2P1/3q4/2b3BP/7K b - -|c8e8 g2d5 e8e6 d5e6|780|bracbibkcp||game/Vk4nH8Wu/black#68|859
+IqYAO|r2qr1k1/ppp1bp2/2npNn1Q/4p3/2B1P3/3P4/PPP2PPP/RN3RK1 b - -|f7e6 c4e6|748|brarbibjcoaa|Italian_Game_Two_Knights_Defense|game/9nZl8Q2R/black#22|1386
+XOGqW|3krb1r/pp2p1p1/2p1Qn2/3p3p/qP6/3PB2P/P4PP1/R3R1K1 b - -|a7a6 e3b6|745|brbibjabco|Caro-Kann_Defense_Other_variations|game/zale8uAO/black#38|1101
+dV11q|r1b2rk1/ppp2ppp/3p4/8/8/P1B1qPP1/1PP1P2P/R2QR1K1 w - -|g1f1 c8h3|733|brbibjabco|Englund_Gambit_Complex_Englund_Gambit|game/mFq1wo8B#29|733
+GLQ59|r2qr1k1/ppp1np2/1b1pN2Q/3Bp3/4P3/3P3P/PPP2PP1/R3K2R b KQ -|f7e6 d5e6|760|brarbibjabco|Italian_Game_Giuoco_Pianissimo|game/WQ2VLepc/black#28|966
+msO4r|2r4k/1p4p1/5n1Q/1PB5/P3P3/2K2P2/4B1p1/1q6 b - -|h8g8 e2c4 f6d5 c4d5|759|bracbibkcp||game/wOkY6uLd/black#78|1121
+QEPdi|2rk4/2p2p1p/2Q1p3/3p4/8/2PbB3/1P1K1P2/7q b - -|d3e4 e3g5 f7f6 g5f6|796|bracbibkcp||game/NN09gCvg/black#52|1282
+lJrCz|4kb2/2q2b2/2p1pQ2/B1Pp4/B2PpP2/P3K1P1/8/8 b - -|c7a5 a4c6|739|bracbibjco||game/Rlj8Tu0a/black#74|255
+o81f1|2r1k1nr/pp3ppp/2n1p1b1/1BbpN3/6P1/1P2PP1q/PBP4P/RN1Q2KR w k -|e5g6 c5e3|769|brarbibjabco|Queens_Pawn_Game_Other_variations|game/Sp1aX4os#25|516

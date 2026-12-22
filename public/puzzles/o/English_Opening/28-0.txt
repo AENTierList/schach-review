@@ -1,0 +1,27 @@
+4jWFE|r2q1rk1/p1pp1ppp/1p6/3Q4/2n5/4P1P1/PP2NP1P/R3K2R b KQ -|c4b2 d5b5 d8f6 a1b1 b2a4 b5a4|2818|cmcqab|English_Opening_Other_variations|game/4XCE7jta/black#28|2976
+b7L1W|r3k1r1/1p3p1p/p1n1p3/3p1Pq1/3P4/1Q4PP/PP1N2P1/2R2RK1 b q -|g5d2 f5e6 e8c8 c1c6 b7c6 f1f7 d2e1 g1h2 e1g3 b3g3|2800|cnabcr|English_Opening_Caro-Kann_Defensive_System|game/6zH95HtL/black#38|1844
+kYiCO|r5k1/pp1rppbp/2p3p1/2q5/2P1P3/1P1nB1PP/P1Q2PB1/R2R2K1 b - -|c5d6 a1c1 a8d8 g2f1 d3c1 d1d6|2899|cncqabbf|English_Opening_Anglo-Grunfeld_Defense|game/DyBnphb8/black#36|2086
+kwnN9|r2q2k1/pp1n2pp/2pb3r/3p1p2/3P2nN/3BP3/PPQ1NPP1/R1B2RK1 w - -|h4f5 d6h2 g1h1 d8g5 f5h6 g5h6|2818|cmcqabau|English_Opening_Agincourt_Defense|game/UEeldR0N#27|288
+S0DZp|3r1rk1/ppp3pp/8/2P5/5q2/P1Pp3P/1B3PK1/R2Q1R2 w - -|c3c4 f8f5 g2h1 f4e4 f2f3 e4h4 d1d2 d8e8|2826|cnbbabcr|English_Opening_Kings_English_Variation|game/vdUfAp5z#35|2222
+cI5PQ|2r1k2r/p4pp1/1pbQp3/6qn/1PP4p/2N1PP1P/P5P1/3RKB1R w Kk -|b4b5 g5e3 c3e2 c6d5 c4d5 e6e5 d6b4 h5g3 b4b3 e3b3 a2b3 g3h1|2850|cmapcsabbfaucr|English_Opening_Anglo-Indian_Defense|game/RvACKb3N#37|456
+nhJdY|r1b2rk1/ppp2p1p/2n1p1p1/4PPN1/8/3B4/P5PP/q1BQ1R1K b - -|c6e5 g5h7 e5d3 f5g6 a1c1 d1d3 c1h6 h7f8|2871|cnbeabcr|English_Opening_Anglo-Indian_Defense|game/i3eVIils/black#32|2671
+T4NP1|r2r2k1/1bq2ppp/pp1bpn2/8/2PN4/1P5P/PBB1QPP1/3RR1K1 b - -|c7c5 d4e6 c5c6 d1d5 d8e8 e2d3|2891|cmaycqcsab|English_Opening_Agincourt_Defense|game/qDwrDCJH/black#36|495
+l8Y78|r2k3r/1p1b2p1/p1p3p1/3P4/3P1pnq/2N1BQ1P/PP3PBb/R3R2K w - -|e3d2 g4f2 h1h2 f2h3 g2h3 d7g4 c3d1 a6a5 f3a3 g4h3 a3e7 h4e7|2827|azcnarabbfaucr|English_Opening_Anglo-Indian_Defense|game/u0d18egV#37|84
+YLqAp|r2r1k2/pp3ppp/2n1pn1N/2q3N1/2P4Q/8/PP3PPP/R3R1K1 b - -|g7h6 g5e6 f7e6 h4f6 f8e8 f6e6 e8f8 e6f6 f8g8 e1e3|2800|cnbbamabcr|English_Opening_Caro-Kann_Defensive_System|game/tCo1bVMA/black#38|1392
+KKbq7|r3k2r/p3ppbp/B1p1bnp1/2Pp2q1/3P2P1/P4P2/3RN2P/2BQK2R b Kkq -|h7h5 h2h4 h5g4 d1a4 a8d8 h4g5|2801|cmcqab|English_Opening_Great_Snake_Variation|game/ouljvXDb/black#28|996
+JSEHt|2kr3r/p4ppp/2pP4/4p2q/2P5/2nQ1P2/P4P1P/R1B2RK1 b - -|d8d6 d3d6 h5f3 h2h3 h8d8 d6e5|2802|cncqabbf|English_Opening_Anglo-Scandinavian_Defense|game/81NYhIbo/black#34|1268
+a7RtR|r1bq2k1/pp4pp/3p1p2/4n1N1/2P2P2/2Q5/PB4PP/4R1K1 b - -|e5g4 c3a5 c8e6 a5d8 a8d8 g5e6|2876|cncqab|English_Opening_Symmetrical_Variation|game/tgXiiBEY/black#38|594
+ZMdo5|r1b1kb1r/pp1p1ppp/2n1pn2/q1p5/2PP4/1P3N2/PB2PPPP/RN1QKB1R w KQkq -|b1c3 c5d4 f3d4 f8a3 d4c6 a3b2 c6a5 b2c3 d1d2 c3d2|2894|cnapaaasaucr|English_Opening_Symmetrical_Variation|game/Ofl1X8Od#11|2477
+dVfGT|r2q1rk1/pp1nppbp/3p1np1/3P4/2P2P2/2NB3P/PP2Q1P1/R1B1R1K1 w - -|e2e7 d8b6 e7e3 a8e8 e3b6 e8e1 g1f2 e1c1 b6d6 c1a1|2805|cmayabauavcr|English_Opening_Symmetrical_Variation|game/IZJOMQvf#29|196
+qUwIY|r2bk1nr/5pp1/p1pR3p/1P2n3/4P1qP/P3B1P1/1PQ1NP2/2KR4 b kq -|c6b5 f2f3 g4c8 d6d8 c8d8 d1d8|2851|cnapcqab|English_Opening_The_Whale|game/SbLsAlRX/black#38|1289
+8UPja|4rrk1/ppp1b1pp/8/1P1Np2n/2P5/3P2Bq/P3PP1P/1R1Q1RK1 w - -|d5c7 h5f4 g3f4 f8f4 f2f3 f4h4 f1f2 e7c5 d3d4 c5d4|2820|cmabascr|English_Opening_Anglo-Dutch_Defense|game/NMfzFaY3#35|294
+9gvHO|r1b1r1k1/ppp1qpp1/2nb3p/8/3P4/P2BPN2/2Q2PPP/R1B2RK1 w - -|e3e4 c8g4 e4e5 c6d4 f3d4 e7e5|2838|cmalbccqaa|English_Opening_Kings_English_Variation|game/zWCpEKHQ#25|726
+FKtgc|2k4r/ppp2ppp/8/6q1/1b1nn3/4N3/PP1PQPPP/R1B2RK1 w - -|e2c4 d4f3 g1h1 g5h4 g2f3 b4d6 e3g4 h4h3 c4e2 e4f6 g4e5 d6e5|2898|cmabasaucr|English_Opening_Kings_English_Variation|game/PxfB2NyP#31|754
+p2h9i|r4rk1/1b3pp1/pq2p2p/1pb3NQ/1n2P3/NP6/PB3PPP/2RR3K b - -|b4a2 b2g7 g8g7 d1d7 c5e7 d7e7 h6g5 h5g5|2820|cnarabaucr|English_Opening_Agincourt_Defense|game/ZFvcIwHe/black#36|1705
+e8jGb|r1b2r1k/p2pq1pp/n1pN4/1pP5/2n2B2/1Q3NPB/PP2P1KP/2R4R b - -|f8f4 g3f4 a6c5 c1c4 e7e2 g2g3|2834|cnaqcqab|English_Opening_Kings_English_Variation|game/eDPOWSeD/black#38|1305
+Hwnze|r3kb1r/ppp2ppp/3qb3/6B1/QnP5/2pB1N2/P4PPP/R3R1K1 b kq -|b7b5 c4b5 b4d3 b5b6 c7c6 a1d1|2826|cmambacqcsabau|English_Opening_Mikenas-Carls_Variation|game/hKEcwhuS/black#28|743
+AQ20l|3r3r/BQpk1pp1/3bp3/4q2n/8/3P1BP1/PP2P1KP/R4R2 w - -|d3d4 h5f4 g2f2 f4d3 e2d3 h8h2 f3g2 e5g3|2817|cnabaucr|English_Opening_Anglo-Scandinavian_Defense|game/Is1nEkDy#35|496
+rkq5W|q4rk1/p3ppbp/3p2p1/8/2P3n1/2N2PPb/PP2P2P/R1BQ1RK1 w - -|d1a4 g7d4 e2e3 d4c3|2851|cnabcp|English_Opening_Symmetrical_Variation|game/XRlMYhL5#25|1493
+IwMD4|2kr3r/ppp1qppp/8/3pP3/2P1n1b1/1P2P3/PQ3PPP/R1B1KB1R w KQ -|f2f3 g4f3 g2f3 e7h4 e1e2 h4f2 e2d3 f2f3|2843|cnbcaocsabaucr|English_Opening_Kings_English_Variation|game/kBTLRTKR#23|197
+BxqmN|rn4rk/1pp2p1p/3p1N2/p3p2Q/2P1P3/PP3N2/1B1P1bq1/2K2R2 b - -|g2f1 c1c2 g8g7 f3e5 d6e5 f6h7 f1e2 h5e2|2880|cmabcr|English_Opening_The_Whale|game/gcXFtoEA/black#36|1185
+Z4bmR|r1q3k1/pp2b1pp/3pN3/2nP4/8/P3P1P1/1P4PP/R1B2QK1 w - -|f1f5 c5b3 a1b1 c8c4|2847|cmayabcp|English_Opening_Kings_English_Variation|game/dqodepJS#37|209

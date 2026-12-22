@@ -1,0 +1,30 @@
+kvkx2|2q1r1kr/ppp2ppp/1bb5/6B1/8/5N2/PP1Q1PPP/3RR1K1 b - -|e8e1 d2e1 h7h5 d1d8 c8d8 g5d8|2374|cnapcqab|Reti_Opening_Reti_Accepted|game/VAvJ7406/black#38|4317
+aVYvv|rn1qkbnr/1b2pppp/8/1Q6/2p1P3/5N2/1P1P1PPP/R1B1KB1R b KQkq -|d8d7 a1a8 d7b5 a8b8 e8d7 f1c4|2355|cmcqaaas|Reti_Opening_Reti_Accepted|game/zgzFYN80/black#18|1722
+j6wHg|r2q1rk1/1p2bppp/2p1p1b1/p1nnN3/7P/2N3P1/PP2QPB1/R1BR2K1 b - -|c5d7 e5d7 d8d7 h4h5 g6f5 g3g4 f5g4 e2g4|2345|cmcsaaawcr|Reti_Opening_Other_variations|game/wMUOUVSC/black#32|2404
+a5iDx|rq3rk1/p1p1bppp/2P2n2/1P6/Q3b3/4PP2/PB5P/2KR1BR1 w - -|a4e4 f6e4 g1g7 g8h8 f3e4 e7a3 b2a3 h8g7|2321|cnbccsabcr|Reti_Opening_Advance_Variation|game/4HtTamYF#33|1417
+uLDKu|2kr1bnr/ppp3pp/8/4pq2/2Qn4/3P4/PP2PPPP/RNB1KB1R w KQ -|e2e3 b7b5 c4c3 f8b4|2305|cnaaascp|Reti_Opening_Reti_Accepted|game/TaqK8EpW#19|1131
+R1fz6|rnb2rk1/5ppp/p3p3/1pbqP3/8/P2B1N2/1P3PPP/R1BQ1RK1 w - -|d3h7 g8h7 f3g5 h7g8 d1h5 d5d3|2352|cmaqcqaa|Reti_Opening_Reti_Accepted|game/mn4zrSlx#25|1550
+BUhFp|r2qkb1r/pbp1pppp/1pn2n2/4N3/2Pp4/6P1/PPQPPPBP/RNB2RK1 b kq -|d8d6 c2a4 f6d7 g2c6 b7c6 a4c6|2313|cmcqaaas|Reti_Opening_Advance_Variation|game/z5s78nwO/black#14|3928
+JB7HG|r3kb1r/1p1b1ppp/1q6/pN2p3/Q1Pn2n1/2N3P1/PB1PPPBP/R4RK1 w kq -|c3d5 d4e2 g1h1 b6f2 d5f6 g7f6|2349|cnbcamarcqab|Reti_Opening_Advance_Variation|game/L5ZnAtTZ#27|2137
+GlXeD|2r2rk1/1b1n1ppp/p3pn2/qp1p4/1N1P4/1P3NP1/P3PPBP/2RQ1RK1 w - -|d1d2 f6e4 b4c6 e4d2 c6a5 d2f1|2325|cmcqab|Reti_Opening_Anglo-Slav_Variation|game/Rk26G4zz#27|924
+KqKQe|r1q1r1k1/1p3p1p/5bp1/P1pPn3/2P1p3/PNN1P2b/2Q1BPP1/R4RK1 w - -|g2h3 e5f3 g1g2 f3h4 g2h2 f6e5 f2f4 e4f3|2319|cnambaciarabcr|Reti_Opening_Advance_Variation|game/R6dc9hTH#37|400
+BLUjA|2rqrbk1/p5pp/bp3p2/2Np1N2/4nP2/1P2P3/PBB3PP/R2Q1RK1 b - -|a6f1 c5e4 d5e4 g1f1|2370|cmbecsabcp|Reti_Opening_Anglo-Slav_Variation|game/WsynDLwf/black#38|3575
+c8NmV|rnbq4/p3pkbQ/1p3ppn/8/1PP5/2Np4/PB1P1PPP/R3KB1R w KQ -|c3d5 b8d7 f1d3 d7f8 h7g7 f7g7|2300|cmcqaabfaw|Reti_Opening_Reversed_Blumenfeld_Gambit|game/ecDaE0e4#25|1446
+wq8dv|3r1rk1/1bq1bppp/pp3n2/2nP4/3N4/2N3P1/PB3PBP/2RQ1RK1 b - -|f6d5 c3d5 b7d5 d4f5|2333|cmabcp|Reti_Opening_Anglo-Slav_Variation|game/KqEKaUMe/black#36|1127
+khum3|1b2r1k1/pp3ppp/5n2/3p4/3Pp2q/BP2P2P/P3BPP1/2Q2RK1 b - -|g7g5 e2b5 g5g4 b5e8 g4h3 g2g3|2344|cncqab|Reti_Opening_Other_variations|game/KcD3EpSX/black#38|248
+1Jile|r2q2kr/pp1nb1pp/3p1n2/6Q1/2B5/4P3/PB1P2PP/R4RK1 b - -|d6d5 g5d5 f6d5 c4d5|2391|arbibkabaucp|Reti_Opening_Advance_Variation|game/oBA0a7zr/black#34|966
+Ssd2j|r2qk2r/pp3ppp/4bn2/4Q1B1/3nP3/2N5/PP3PPP/R3KB1R w KQkq -|g5f6 d4c2 e1e2 g7f6 e5b5 e6d7|2312|cnapbecqaa|Reti_Opening_Other_variations|game/umpNEOca#25|558
+En0GZ|1n1r2k1/2q2ppp/5n2/1P2p3/1b2P3/5P2/1P1B1P1P/R2QKBR1 w - -|a1c1 d8d2 c1c7 d2b2|2391|cmambaabaucp|Reti_Opening_Reti_Accepted|game/pv4LUher#33|986
+dVwSa|2kr1b1r/1p2pp1p/P1p2np1/4n3/P7/2N1P1N1/3PQPq1/R1B1KR2 b Q -|e5d3 e2d3 d8d3 a6a7 f8g7 a7a8q|2313|ajcmcqabcjau|Reti_Opening_Reti_Accepted|game/q2G22Q7P/black#34|666
+F8xrg|r4k1r/ppp3pp/5n2/4n1P1/2b1B3/2BqP2P/P2P1Q2/R3K2R w KQ -|g5f6 d3e4 f6g7 f8e7|2312|cnbbcsabcp|Reti_Opening_Advance_Variation|game/OH6UKD9v#37|323
+zdkpg|r3r1k1/1pp2ppp/5n2/p7/2Pq2b1/3PRBP1/PP5P/RNBQ2K1 w - -|g1g2 e8e3 c1e3 g4f3 d1f3 d4b2 b1d2 b2a1|2377|cnapcsabcr|Reti_Opening_Advance_Variation|game/LesTC3ab#29|2499
+uCfDr|r2qkb1r/pQpn1ppp/5n2/3p1b2/8/5NP1/PP1PPP1P/RNB1KB1R w KQkq -|f1g2 d7c5 b7b5 c7c6 b5c6 f5d7 c6a8 d8a8|2397|cmbbaaawcr|Reti_Opening_Other_variations|game/FsVQ5gt3#13|3295
+POi9n|r4rk1/1bq2ppp/1p2pn2/p1b1N3/2B1P3/PPQ5/1B3PPP/3RR1K1 b - -|f6e4 e1e4 b7e4 d1d7 c5f2 g1f2|2341|cncqabau|Reti_Opening_Reti_Accepted|game/QuyXSs16/black#36|1205
+taUlw|r2q1b1r/1pp1pQp1/p1nkBn1p/8/8/2N1P3/PP1P1PPP/R1B1K2R w KQ -|e1g1 c6e5 c3e4 d6c6 e6d5 d8d5|2368|cmcqaa|Reti_Opening_Reti_Gambit|game/zKyKzaHs#25|162
+DodlH|r3kb1r/ppp1ppp1/2n5/8/6b1/2N2PP1/PP1PPKBq/R1BQ1R2 b kq -|h8h3 c3e4 g4f5 f1h1 f5e4 h1h2|2361|cncqabbfaw|Reti_Opening_Other_variations|game/Yslvcynt/black#26|195
+N4dvf|r2q1r1k/1pp3pp/p1nbQ3/8/8/4PN2/PP3PPP/R1B2RK1 w - -|b2b3 f8f3 g2f3 d8g5 g1h1 g5h5|2312|cmarcqabau|Reti_Opening_Reti_Accepted|game/2ze7RsIe#27|1087
+i8lyH|r4rk1/2qn1ppp/p2bpn2/8/Q1BP4/N3PP2/1P1B1P1P/R4RK1 w - -|f3f4 d7b6 a4a5 d6a3 a1a3 c7c4|2330|cmalcqab|Reti_Opening_Reti_Accepted|game/a4vSeBWK#29|104
+r1CTJ|r3kb1r/ppp3pp/2n2q2/2nNp3/8/1B6/PP1P1PPP/R1BQR1K1 b kq -|f6d6 d2d4 c5b3 d4e5|2314|cmaaaucp|Reti_Opening_Reti_Accepted|game/h8m3NgAX/black#24|214
+UGe35|Q4b1r/p3kppp/1q2pn2/2p5/3nP3/2NBK3/PP1P1P1P/R1B4R w - -|f2f3 g7g6 e3f2 f8g7|2367|cmaybbabbfcp|Reti_Opening_Reti_Accepted|game/jowrdFSk#27|98
+FyJnD|4kbnr/q2bpppp/2n5/8/1NB5/4PQ2/1P1P1PPP/2B1K2R b Kk -|e7e6 b4c6 a7c7 c6e5|2308|cmabcp|Reti_Opening_Reti_Accepted|game/qvcSCD0Z/black#28|132
+1OiJf|2b1kb1r/Q2n1ppp/4pq2/2p5/2P2Pn1/4P3/P5PP/RNB1KB1R w KQk -|a7c7 c8a6 c7c6 f6a1|2344|cmabcpaw|Reti_Opening_Reversed_Blumenfeld_Gambit|game/PpauZun0#27|72

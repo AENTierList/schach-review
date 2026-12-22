@@ -1,0 +1,174 @@
+3I5G8|r3k2r/p5pp/b1p5/q1bp4/4n3/2N1QN2/PPPB1PPP/R3K2R w KQkq -|f3d4 a5b6 c3e4 c5d4 e4d6 e8d7|2463|cmcqab|Kings_Pawn_Game_Damiano_Defense|game/f98Wc5I0#27|1428
+x8vaG|rn2k1nr/ppp2ppp/1b1p2q1/4P3/3P2b1/5N2/PP2BPPP/RNBQ1RK1 b kq -|g8e7 f3h4 g4e2 d1a4 b8c6 h4g6|2431|cmcqaaau|Kings_Pawn_Game_McConnell_Defense|game/sKmdSuoN/black#18|5577
+vEyo7|rnb1k2r/pppp3p/6n1/2B1pp1Q/2B4P/3P4/PqP2PP1/RN2K1NR b KQkq -|b2a1 h5f5 d7d6 f5c8|2424|cnabcp|Kings_Pawn_Game_Wayward_Queen_Attack|game/RSNYQwUP/black#26|4356
+SLgq5|rnb1kb1r/pp1p1ppp/2p5/3N4/3qn3/2N1B3/PPP1Q1PP/R3KB1R b KQkq -|e4c3 e3g5 c3e2 d5c7|2426|ambabibkaaaucp|Kings_Pawn_Game_Alapin_Opening|game/Ch2Prrih/black#18|6112
+R5nLG|rn2k2r/ppp2pp1/2q1b3/4QP2/4p1Pp/2P4P/PP6/RNB1K2R b KQkq -|e4e3 e1g1 b8d7 e5e3 e8g8 f5e6|2449|cmchcqab|Kings_Pawn_Game_Other_variations|game/Hfb0GYxI/black#30|4341
+Yqdjp|r4rk1/1pp1qppp/p1pbbn2/8/4P3/2QP1P2/PPP1N1PP/RNB2RK1 w - -|e4e5 d6b4 e5f6 g7f6|2499|cmabaucp|Kings_Pawn_Game_Wayward_Queen_Attack|game/InvuOgf1#21|1038
+cuwEP|r1b1Q1nN/ppppb1pp/5k2/8/3nN3/Pq6/1P1P1P1P/R1K3R1 b - -|f6f5 e8h5 f5e6 h5f7 e6e5 f2f4 e5e4 g1e1 e4f3 e1e3|2441|cmapabaucr|Kings_Pawn_Game_McConnell_Defense|game/zQfEgkuT/black#34|1062
+agqU0|4r1k1/p1p2ppp/8/6q1/2npB3/5Q2/PP3PPP/R2K2NR w - -|f3e2 d4d3 e4h7 g8f8 h7d3 e8e2|2495|cnbbcqab|Kings_Pawn_Game_Macleod_Attack|game/JytiGQ0D#35|2056
+gW9y5|r7/1p1q1k2/3p1bbp/p3n3/6p1/1P1P2P1/PBPQ3P/2KR1B1R w - -|f1g2 f6g5 h1f1 e5f3 d2g5 h6g5 g2f3 g4f3|2431|cmbbabascr|Kings_Pawn_Game_Leonardis_Variation|game/aowKqGng#37|1514
+9LrmE|r3k2r/ppp2pp1/1b1p1n1p/4p3/1P1nP3/P1NP3q/2P1BP1N/R1BQ1RK1 w kq -|c1e3 h6h5 f1e1 f6g4 e2g4 h5g4 d1g4 h3h2|2490|cnarabbfcr|Kings_Pawn_Game_Tayler_Opening|game/eqQn4LIT#31|2646
+IFF2R|r3k2r/1pp1qppp/2np4/p3P2b/4n3/2P2N1P/PP2BPP1/RN1Q1RK1 b kq -|c6e5 f3e5 h5e2 d1e2 e7e5 f1e1|2465|cmbbcqab|Kings_Pawn_Game_Macleod_Attack|game/kwOuEvpH/black#22|3419
+Odjk7|r1br2k1/ppp2ppp/2n2P2/2b5/2P5/3P1N2/PP1KBqPP/RNBQ3R w - -|b1c3 d8d3 d2d3 c8f5|2446|cmaxaaasaucp|Kings_Pawn_Game_MacLeod_Attack|game/252kd5V9#23|1781
+EnSDs|2kr3r/ppp4p/2n2p2/2p1pqp1/2N2n2/1PPP1B2/P1Q2PPP/3R1RK1 b - -|d8d3 c4e3 f5g6 f3g4 c8b8 g4f5|2447|cmcqab|Kings_Pawn_Game_Leonardis_Variation|game/S0oUMnQv/black#34|4977
+5MIc8|r1b1k2r/q2n1pp1/2pp3p/p3P3/P7/5N1P/B1PQNbP1/1R3K1R b kq -|d7e5 d2d6 e5f3 d6c6|2485|cmabcp|Kings_Pawn_Game_Busch-Gass_Gambit|game/5Lr7T1H8/black#34|1560
+Pk0K4|r3k2r/ppP3p1/4p2n/6Bp/3n4/6KP/PPP3P1/RN2R3 b kq -|d4c2 e1c1 h6f5 g3h2 e8g8 c1c2|2478|cmbbcqab|Kings_Pawn_Game_Busch-Gass_Gambit|game/vZcbU5Tw/black#36|1268
+yVSXO|r2qr1k1/ppp2ppp/2n2b2/8/Q2P1Nb1/2PBB2P/P5P1/2K1R2R b - -|g4h5 f4h5 f6g5 e3f4 g5f4 h5f4|2423|azcnaqcqcsab|Kings_Pawn_Game_Kings_Head_Opening|game/pyxvqTY4/black#32|1643
+PvvaH|rnb2r1k/ppqp1N1p/2p3p1/4Pn2/2B1Q3/2P4P/PP3P2/R3K2R b KQ -|h8g7 e4f5 c7d8 f5f4 d7d5 e5d6|2457|cncicqabbf|Kings_Pawn_Game_Gunderam_Gambit|game/CeK1Etyj/black#38|2014
+VeXnT|rnbq1rk1/ppppb1pp/8/4N2n/3P4/4B3/PPP3PP/RN1QKB1R b KQ -|d7d6 d1h5 d6e5 f1c4 g8h8 c4d3 g7g6 d3g6|2443|cnaaascr|Kings_Pawn_Game_Leonardis_Variation|game/GXSCqjmn/black#18|1459
+Uzfhg|r2q1rk1/pp2bp2/2pp1nbQ/4p1NP/3nP3/2NP4/PPP2PP1/R2BK2R b KQ -|g6h7 h1h3 d4e6 h3g3 g8h8 g5e6|2435|cmcqaabf|Kings_Pawn_Game_Leonardis_Variation|game/z0C4cHsd/black#28|1907
+T4dGQ|4r1k1/pppb1pp1/2n4p/3n2P1/1P1p4/P2P1Q1P/q1PB1PB1/1NKR4 w - -|g5h6 c6b4 a3b4 d7a4 f3f7 g8f7 g2d5 a2d5|2457|aycnabaucr|Kings_Pawn_Game_Other_variations|game/LJEis1rU#37|5745
+OfINM|r4rk1/pp1bqppp/8/2p2P2/2Ppn3/P2B4/1B1P2PP/R2Q1RK1 b - -|d7c6 f1e1 a8e8 d3e4 c6e4 d2d3|2416|cmcqab|Kings_Pawn_Game_Dresden_Opening|game/RZxFtR5k/black#32|4515
+P486h|r3r1k1/1bpn1ppp/p1n5/1p2p1B1/1P6/P1Pq1NQP/B2N1RP1/4R1K1 w - -|f3e5 d3g3 a2f7 g8h8 f7e8 c6e5|2445|cmcqab|Kings_Pawn_Game_Napoleon_Attack|game/riPtJ474#35|4191
+tZVuH|r2q1rk1/ppp2pp1/1bn1b2B/4P3/4N3/3B1N1P/PPP1Q1P1/R6K b - -|g7h6 e4f6 g8g7 f6h5|2482|cnarcsabcp|Kings_Pawn_Game_Leonardis_Variation|game/thKvwBOG/black#34|508
+k1VJK|rnb2r1k/pp2Nppp/8/8/4PKn1/1B3N2/PPP2qPP/R2Q3R w - -|e7c8 g4e3 d1g1 e3g2 g1g2 f2g2|2457|cmcqab|Kings_Pawn_Game_Busch-Gass_Gambit|game/CzvSfLql#29|799
+piZiJ|r1b2b2/ppp1kBp1/3pnn2/5QN1/4P3/2N5/4qPPP/5RK1 b - -|e2b2 f7e6 b2c3 e6c8 c3e5 f5g6 a8c8 g6f7 e7d8 g5e6 e5e6 f7e6|2450|cmapabcr|Kings_Pawn_Game_Wayward_Queen_Attack|game/SPYpERiz/black#38|2133
+HNxyX|b2r1rk1/5ppp/8/1B6/4n3/N1P1P1qP/PP2Q1P1/R1B1R1K1 w - -|b2b4 e4g5 e3e4 g5h3|2400|cmaraaascp|Kings_Pawn_Game_Gunderam_Gambit|game/gCmQ8huq#37|2432
+LFcRq|N1bk3r/pp3ppp/5n2/8/3p4/8/PqP2PPP/R2QKB1R w KQ -|a1b1 b2c3 d1d2 h8e8 f1e2 f6e4 d2c3 e4c3|2492|cmabcr|Kings_Pawn_Game_Beyer_Gambit|game/mv5ZAF6A#27|353
+inRgb|r3k2N/pp2q1pp/2p2n2/3B4/Q2nP1b1/2P5/PP1P1bPP/RNB2K1R w q -|d5c6 b7c6 c3d4 e7e4 a4c6 e4c6|2415|cncqab|Kings_Pawn_Game_Busch-Gass_Gambit|game/ecyinnzl#21|824
+xPO5w|r1b2rk1/pp2qppp/3p2n1/3QP3/2B5/4PN2/PP3RPP/5RK1 b - -|g6e5 f3e5 c8e6 f2f7 e6d5 f7e7 d5c4 e5c4|2429|cnamabcr|Kings_Pawn_Game_Macleod_Attack|game/iKSGpzdH/black#38|1842
+aqt0E|rn3rk1/pppq1ppp/8/3P4/1KB1n3/8/PPPP2PP/RNBQ1R2 w - -|d2d3 d7d6 b4b3 d6b6 c4b5 b6b5|2449|cncqaa|Kings_Pawn_Game_Busch-Gass_Gambit|game/y2mhNGf2#27|868
+i4Tqs|r4rk1/ppp2ppp/3q1n2/4N3/1R1n4/PP1B4/5PPP/R2Q2K1 w - -|d3h7 f6h7 d1d4 a7a5 b4c4 b7b5|2495|cmcqab|Kings_Pawn_Game_Macleod_Attack|game/cddQFpWs#37|2011
+7IArn|r1b1k1nr/ppNpq1pp/q7/2p1P1N1/2Qn1P2/B7/P5PP/5RK1 b - -|e8f8 c7a6 b7b5 c4d5 c8b7 d5b7|2490|cmcqab|Kings_Pawn_Game_McConnell_Defense|game/OC1rvSUC/black#34|2173
+vDuCl|r1b1k2r/ppp2ppp/1qn2n2/4p3/8/P1BP1N1P/1PP2PP1/R2QKB1R w KQkq -|c3e5 c6e5 d1e2 e8g8 f3e5 b6b2|2439|chcncqaa|Kings_Pawn_Game_Leonardis_Variation|game/RkEzCWCI#19|266
+YoToN|2r2rk1/ppp2ppp/5n2/b2qNPB1/8/2P4P/PPQ1BPn1/R4K1R w - -|g5f6 g2e3 f2e3 d5h1 f1f2 h1h2|2436|cnamcqab|Kings_Pawn_Game_Tayler_Opening|game/KuKFHMQq#33|285
+ev3DM|r2q1rk1/ppp1bppp/5n2/4P3/1n6/4BN1P/PP1N1PP1/Rb1QK2R w KQ -|e5f6 b1c2 f6e7 d8e7 d1e2 c2d3|2491|cmcqaaau|Kings_Pawn_Game_MacLeod_Attack|game/DWpxWN65#27|677
+dbxiv|rnb2k1r/ppqp1Npp/8/2p5/2B1P3/8/PPP1K1PP/R1B2R2 b - -|d7d5 f7d6 f8e7 f1f7 e7d8 c1g5|2420|cnambacqab|Kings_Pawn_Game_Busch-Gass_Gambit|game/JOZNoUYg/black#28|848
+wtzB2|2kr3r/ppp1qp2/4bnp1/2b1p1Bp/3nP1P1/P1NP1N1P/1PP3Q1/R2K1B1R b - -|d4f3 g2f3 e6g4 h3g4 h5g4 f3g2|2475|cmcqab|Kings_Pawn_Game_Leonardis_Variation|game/k2qxqfgY/black#28|411
+z0bPl|3r3r/p1kbnpp1/Bpp2q2/2p4p/1Q2P3/4BP2/PPP3PP/2KR3R w - -|e3c5 f6g5 b4d2 g5d2 d1d2 b6c5|2424|cmcqabat|Kings_Pawn_Game_McConnell_Defense|game/0FO1NIMt#33|459
+rFZWg|r1b2r2/pp1p1ppk/2n5/6N1/8/2N5/PPP2qPP/R2Q3K b - -|h7h6 c3e4 f2f4 g2g3 f4e4 g5e4|2422|cncqab|Kings_Pawn_Game_Leonardis_Variation|game/cXjawSPl/black#30|287
+Dw44L|r3k2N/ppp3pp/8/3qnb2/4n3/3PQ3/PPP3PP/RNB3KR w q -|d3e4 d5d1 g1f2 e5g4 f2g3 d1h1|2400|cmapcqab|Kings_Pawn_Game_Busch-Gass_Gambit|game/29zatA0c#25|845
+IXWRL|rnbqkbnr/pp4pp/2p2p2/4p3/4p2N/1BP5/PP1P1PPP/RNBQK2R b KQkq -|g7g5 d1h5 e8d7 h4g6|2416|cmaacp|Kings_Pawn_Game_Damiano_Defense|game/H6Ltkc8m/black#12|4246
+LFyxz|rnb1k2r/ppp2ppp/4qn2/3p2B1/4P3/1B3N2/P1PN1PPP/Q3K2R b Kkq -|f6e4 a1g7 e4g5 e1d1|2472|cmbbabaucp|Kings_Pawn_Game_McConnell_Defense|game/o2yK41uh/black#20|889
+W0DQ9|r1b2rk1/2p1q1p1/p2p3p/2bPp3/1pP1Np2/3P1Q1P/PP1N1PP1/2KR3R b - -|a6a5 e4c5 d6c5 d5d6 c7d6 f3a8 c8b7 a8a5 f8a8 a5b6|2410|cmamabcr|Kings_Pawn_Game_Napoleon_Attack|game/lMmkdUoS/black#32|1044
+4GRw2|rnbqk1nr/pp4P1/5b1p/3p4/4p1P1/8/PPPP4/RNBQKBNR w KQkq -|g7h8q f6h4 h1h4 d8h4 e1e2 c8g4 e2e3 h4g3|2421|cmbdaacr|Kings_Pawn_Game_Other_variations|game/VedTWUWj#21|2698
+KvyIV|rn2k2N/1pp3p1/p2p4/P3p2p/2B1Pp1q/2PP3b/1P3bP1/RNBQ3K w q -|h8g6 h3g2 h1g2 h4g3 g2f1 f4f3|2413|axcnbaanapcqabau|Kings_Pawn_Game_Busch-Gass_Gambit|game/kZEXGXBi#29|3983
+lYyaQ|r1b1r1k1/2p2p2/p1np3B/1pbNp3/4P2q/3P1Q1P/PPP2PP1/R4RK1 b - -|c5b6 f3f6 h4f6 d5f6 g8h8 f6e8|2489|cmapcqab|Kings_Pawn_Game_Leonardis_Variation|game/n1fS34KI/black#28|309
+tHF4w|rn1qk2r/p4ppp/3bbn2/1p1pN3/8/1BN2Q2/PPPP1PPP/R1B1K2R w KQkq -|b3d5 f6d5 c3d5 d6e5 d5e3 b8d7|2427|cnbbcqaa|Kings_Pawn_Game_Gunderam_Gambit|game/yqZqmmEI#17|1658
+3MGzq|Q1b2rk1/1r1pbpp1/p1p2n1p/8/2qNPB2/P1N4P/1PP2PP1/2KRR3 w - -|d4f5 e7a3 b2a3 c4c3 e1e3 c3b2 c1d2 d7d5|2432|cmbcabatcr|Kings_Pawn_Game_McConnell_Defense|game/vJSAQGPG#33|1426
+zR27A|rn1qk1nr/pp1bbppp/8/1Q1p4/3Pp3/1B3N2/PPP2PPP/RNB1K2R w KQkq -|b5b7 d7c6 b3a4 c6a4|2429|cmaacp|Kings_Pawn_Game_Gunderam_Gambit|game/VuJJM1Di#17|1238
+ktwje|rnb2r1k/pp3Bpp/2P2n2/4N2q/8/4QKP1/PPPP4/RNB1R3 w - -|f3g2 h5h3 g2g1 b8c6|2431|cmaacp|Kings_Pawn_Game_Busch-Gass_Gambit|game/qvS5fCxy#31|280
+q6pkL|2kr3r/ppp1n3/3pqp2/2b1p2n/4P3/2PP2Pp/PP2QPBK/R1B2RN1 w - -|g2h3 h5g3 f2g3 c5g1|2409|cmabascp|Kings_Pawn_Game_Leonardis_Variation|game/X78P0nB9#35|715
+5FAyF|r4rk1/ppp2p2/4b1np/1Bbpp1q1/4P3/2PP1QNP/PP3PP1/RN3RK1 w - -|e4d5 g6h4 f3e4 e6h3|2482|cncsabcp|Kings_Pawn_Game_Napoleon_Attack|game/5KDMgBPS#27|1066
+z0vwK|r4r2/p1p3k1/2pqbnp1/2b1p1Qp/2PpP3/1P3PN1/PB4PP/RN3R1K w - -|b1d2 f6h7 g3h5 g7h8|2449|cmbbabcp|Kings_Pawn_Game_Leonardis_Variation|game/ae2fMWuN#31|529
+cbzyY|r1bq1r1k/p1p3p1/1pn3Pb/2n1p3/2B1p3/2P5/PP2QP2/RNB1K2R b KQ -|c8e6 c1h6 g7h6 e2h5 h8g7 h5h6 g7f6 g6g7|2442|ajcmambaarabcr|Kings_Pawn_Game_Leonardis_Variation|game/oAFRG2h8/black#34|257
+txRhh|N4k1r/pp3ppp/2np4/4pQ2/3P4/3KPP2/PPP2q1P/R4B1n b - -|e5d4 f5c8 f8e7 c8b7 e7f6 b7c6|2439|cmapcqabas|Kings_Pawn_Game_Leonardis_Variation|game/AuwyNGnM/black#30|263
+aAA1H|r2q1rk1/pp1n1ppp/2pbbn2/3pp3/4P1P1/3PBP2/PPPNN1BP/R2QK2R b KQ -|e6g4 f3g4 f6g4 e3g1|2465|cmaacp|Kings_Pawn_Game_Kings_Head_Opening|game/oTg9A3e7/black#18|1577
+F6eZQ|r1b1k2r/ppp2ppp/5q2/3p4/1Q2n3/2N5/PP3PPP/R1B1KBNR w KQkq -|c3d5 f6f2 e1d1 f2f1 d1c2 f1g2 c1d2 c7c5|2494|cmakbcapaacr|Kings_Pawn_Game_Macleod_Attack|game/9AeJRPNj#19|1465
+jTLQt|r2q1r1k/ppp3p1/3b1nPp/8/2B1p1bQ/P7/1PP2PPP/RNB1K2R w KQ -|c1h6 d6g3 b1c3 g3h4|2438|cnabcp|Kings_Pawn_Game_Mengarinis_Opening|game/0Xs5YD9i#29|1764
+QqpQx|r1b2rk1/pp2bppp/7B/2p1p3/2P5/3P3q/PP1QB2P/2K3RR b - -|e7f6 h6g7 f6g7 d2g5 c8g4 g1g4|2423|cncqabau|Kings_Pawn_Game_Leonardis_Variation|game/7Eyeh9UJ/black#34|607
+RN3mC|3r3r/ppp3Q1/3pk2p/2b1n3/3pn3/7P/PPP2PP1/R1B2RK1 w - -|g1h2 d8g8 g7c7 c5b6 c7b7 e4c5 b7b6 a7b6|2458|cmabauawcr|Kings_Pawn_Game_Busch-Gass_Gambit|game/K6eGzEzc#37|257
+O2zqJ|r1b1r1k1/ppp2p2/2p2q1p/8/2BP4/2P5/P1PK1PPP/R2Q3R w - -|h1e1 f6f2 e1e2 f2f4|2402|cmabcp|Kings_Pawn_Game_Busch-Gass_Gambit|game/QgKjHWC1#27|297
+RXvO1|r3k2r/pppb1ppp/2n5/1BbpP3/4nP1q/4BQN1/PPP3PP/RN3RK1 b kq -|c6d4 b5d7 e8d7 f3d1 e4g3 h2g3|2470|cmcqab|Kings_Pawn_Game_Alapin_Opening|game/5XkILfsm/black#20|467
+LIDhI|r3k2r/pp3ppp/2n2q2/3pp2Q/8/P1Pn2bP/1PKN2P1/RNB2R2 b kq -|c6d4 c3d4 a8c8 b1c3|2408|cmabcp|Kings_Pawn_Game_Macleod_Attack|game/zo7SmA9x/black#34|348
+jUyW6|r2qk2r/pp3ppp/2p3b1/3pnP2/4n3/P7/1PP1B1PP/RNBQ1RK1 w kq -|f5g6 d8b6 g1h1 e4g3 h2g3 h7g6|2462|cmambacqaaau|Kings_Pawn_Game_Mengarinis_Opening|game/QleEB51z#29|860
+dHRVv|rnb1kbnr/pp4pp/2p5/4p2Q/4P3/q6P/2PB1PP1/3RKB1R b Kkq -|e8e7 h5e5 c8e6 f1c4 a3d6 d2g5|2468|cmcqaaas|Kings_Pawn_Game_Maroczy_Defense|game/lu8LiEEj/black#28|527
+WNVRp|r1bqk2r/ppp4p/3p2p1/8/8/2P1B1b1/PP2B3/RN1Q1RK1 w kq -|e3h6 d8h4 e2b5 c7c6 d1e2 g3e5|2450|cmbbcqaa|Kings_Pawn_Game_Leonardis_Variation|game/7DM8XBR3#27|766
+lfVj9|r2qk3/pppb1p1Q/2np2n1/5P2/4P3/2N5/PrP3PP/R4RK1 b q -|d8f6 f5g6 f6d4 g1h1 e8c8 g6f7|2468|ajcmcqab|Kings_Pawn_Game_Busch-Gass_Gambit|game/5bbj1KNT/black#28|229
+cJqDB|r3k1nr/p2nB1pp/2p2pb1/1p6/2N1P3/1P3B2/q1P3PP/1R1Q1R1K b kq -|g8e7 b1a1 a2a1 c4d6 e8f8 d1a1|2419|cmaobecqabau|Kings_Pawn_Game_Leonardis_Variation|game/5fNmSQy0/black#34|2276
+5cTbv|r4rk1/p7/7p/1p4q1/1nppP1PN/3P4/PPP1QP2/R3K2R w KQ -|f2f3 c4d3 c2d3 a8c8 e2d2 b4c2 e1e2 c2a1 d2g5 h6g5|2480|cmaoapabbfcr|Kings_Pawn_Game_Leonardis_Variation|game/e2BTlrnF#37|319
+Ah76M|r4rk1/ppp1qppp/3p4/4P3/2B1Q1b1/2N2n2/PPP2PK1/R4R2 b - -|e7h4 f1h1 g4h3 g2f3|2490|cmabcp|Kings_Pawn_Game_Busch-Gass_Gambit|game/6ltpkYJi/black#34|254
+Tvxph|2kr4/p1pqb2Q/2p1b1p1/3p4/3PP3/8/PPP2PPP/RN2K2R w KQ -|h7g6 d8g8 g6h5 e6g4 h5e5 e7d6 e5f6 d7h7|2473|cmayabcr|Kings_Pawn_Game_Damiano_Defense|game/vPEU8EsA#25|67
+6isbb|r1b2rk1/ppp3pp/7q/8/3p1p2/1P1P1BP1/PBP2PK1/R2Q1R2 w - -|f3g4 f4g3 f2g3 f8f1|2488|cnamabcp|Kings_Pawn_Game_Leonardis_Variation|game/askfqpub#33|121
+uyGNF|r4k1r/pQ2n1pp/2p5/8/4n3/7P/PPP2qP1/2KR1B1R b - -|f8f7 f1c4 f7g6 c4d3 g6h6 d3e4|2461|cmcqabas|Kings_Pawn_Game_Alapin_Opening|game/oa0p4IxS/black#32|987
+8UmHJ|6r1/1pp2p1k/2np1p1p/p1bNpq2/6P1/3P4/PPPQ1P1P/R4RK1 w - -|h2h3 f5f3 d5f6 f3f6|2457|cnabcp|Kings_Pawn_Game_Leonardis_Variation|game/RQXplWcq#35|196
+9Ei7Y|r4rk1/p6p/pqPR1bp1/4pb2/8/2N2Q2/PPP2PPP/2K3NR w - -|c3d5 f6g5 d5e3 b6c5|2466|cmabcp|Kings_Pawn_Game_Maroczy_Defense|game/6bBUpg5J#27|1016
+7Op8I|r1bqk2r/5ppp/1pp1P3/p1bp1n1Q/8/2N5/PPP3PP/R1B1R2K b kq -|d8h4 e6f7 e8d7 h5f5 d7c7 c1f4 c7b7 f5e5|2470|ajcmakbaanbdabcr|Kings_Pawn_Game_Schulze-Muller_Gambit|game/RDwLS9W1/black#32|127
+ZqrhM|r2q1rk1/ppp2pp1/3p1n2/4p1B1/2PbP3/P1N4P/1PP2P2/R2QK2R b KQ -|a7a6 c3d5 d4f2 e1e2 f6d5 g5d8|2481|cnbbcqab|Kings_Pawn_Game_Mengarinis_Opening|game/Jejq2heX/black#26|105
+xFDgx|rn3rk1/ppp3pp/1b2pq2/8/4p3/P7/1PPPQPPP/RNB1K1NR w KQ -|a1a2 b6f2 e1d1 f6g6|2406|cmakaacp|Kings_Pawn_Game_Wayward_Queen_Attack|game/rBsgWETN#23|107
+tNqXR|r4rk1/2p2ppp/pnn5/8/2b1N2q/P4B2/P1Q3PP/R1BR2K1 b - -|a8d8 c1g5 d8d1 c2d1 h4g5 e4g5|2483|cnapcqabaw|Kings_Pawn_Game_Alapin_Opening|game/UGGxsDjS/black#36|142
+Pb3PR|r4rk1/1pp2ppp/pbnp1n2/8/1P1PPP2/P1N1BN1q/2B5/R2Q1RK1 w - -|f1f2 f6g4 c3d5 g4e3 d5e3 c6d4 f3d4 h3e3|2456|cmapabcr|Kings_Pawn_Game_Macleod_Attack|game/3iqGqA64#31|115
+vapAQ|rnbk1bnr/pp1p1Bpp/2p5/4P1B1/8/2p2N1q/PPP2P1P/R2QK1R1 b Q -|f8e7 g5e7 g8e7 f3g5 h3h6 g5e6 h6e6 f7e6|2424|cmaaascr|Kings_Pawn_Game_McConnell_Defense|game/85NWM9oh/black#20|155
+LBDyU|r2k2nr/pp4pp/n1pPQ3/2q2Np1/8/8/PP3PPP/R3K2R b KQ -|g8f6 f5h6 f6d7 h6f7|2454|cnabbfcp|Kings_Pawn_Game_McConnell_Defense|game/GQTRmqgP/black#36|82
+tbHLk|3rr1k1/ppp2ppp/1q3n2/2b2Q2/8/P2B3P/1PP2PP1/1RB2RK1 b - -|c5a3 c1e3 e8e3 b2a3|2490|cmbeabcp|Kings_Pawn_Game_Leonardis_Variation|game/ygsqjq4V/black#38|1836
+5tDpx|r1b2k1r/pppn2pp/3P1p2/8/3Q4/BP5N/P2P1PPP/4qBK1 b - -|e1e8 d6c7 f8f7 f1c4 f7g6 h3f4 g6h6 f4e6|2408|ajcmambaabcr|Kings_Pawn_Game_Napoleon_Attack|game/fq27sKc1/black#32|102
+j7w0k|r1b1k2r/3q1pp1/p1pb4/1p1Np1N1/1P2P1p1/P2P4/2P1B1P1/R2Q1RK1 w kq -|d5b6 d6c5 b4c5 d7d4 f1f2 g4g3|2483|cmaycqabau|Kings_Pawn_Game_Leonardis_Variation|game/gDHRnzX9#33|58
+smY5G|r1b2rk1/b1p2pp1/p1n2n2/1p1qp1P1/1P6/2P3Q1/PB1P1PP1/RN2KB1R b KQ -|f6e4 g3h2 a7f2 e1d1 f2h4 h2h4 e4f2 h4f2|2484|cnaacr|Kings_Pawn_Game_Napoleon_Attack|game/IoRgCRdC/black#26|1813
+K6ZHc|r4rk1/ppp2pp1/2np3p/2b1p3/2B1P1Q1/2PP4/PP3qPP/RN1K2NR w - -|g1f3 f2b2 f3h4 c6e7 h4f5 e7f5|2499|cncqabbf|Kings_Pawn_Game_Napoleon_Attack|game/cLVYnR7j#21|371
+RtcNN|2kq3r/ppp3pp/2n1b3/2b1p2Q/2P1P3/P2p3P/1P1N1PP1/2KR1BNR w - -|b2b4 d8d4 g1e2 d3e2|2469|ajcnabcp|Kings_Pawn_Game_Leonardis_Variation|game/Gi90Gccr#31|401
+j4kcm|r4b1r/2kb1npp/1Np2p2/4p3/1p2P3/1B2BP2/1PP3PP/1K4NR b - -|a8b8 b6d7 b8d8 e3b6 c7d7 b3f7|2455|aycncqab|Kings_Pawn_Game_Maroczy_Defense|game/6X3VHOEX/black#32|757
+3ZjD1|rn4kr/ppp2ppp/2q5/4N3/1Q3B2/2p5/P4PPP/4R1K1 b - -|c6b6 b4e7 h7h6 e7f7 g8h7 f7f5|2450|cnarcqab|Kings_Pawn_Game_Busch-Gass_Gambit|game/2rUhopEy/black#36|150
+jFyUj|r2n1r2/4qpkp/p2p1nP1/1pp1p3/4P1P1/NbPPQP2/PP6/R3K1NR b KQ -|b3e6 e3h6 g7g8 g6g7|2459|ajcnabcp|Kings_Pawn_Game_Wayward_Queen_Attack|game/WeFPtCaY/black#36|1683
+HkepO|r3k1nr/ppp2pp1/2np1qb1/2b1p1p1/2B1P2P/2PP1N2/PP3P2/R1BQKN1R b KQkq -|h8h4 h1h4 g5h4 c1g5 g6h5 g5f6|2411|cncqabaw|Kings_Pawn_Game_Busch-Gass_Gambit|game/Ia2Vjyoy/black#22|121
+02Fdp|3k3r/pp1P1ppp/r1p3q1/1N3n2/6n1/8/PP3PPP/2RQR1K1 b - -|g6f6 d1g4 c6b5 c1c8 d8d7 c8h8|2409|cnaocqabav|Kings_Pawn_Game_Macleod_Attack|game/RC6zVLF7/black#38|59
+fVlzE|r3k2r/ppp2ppp/1b1p1n2/4p3/1P1nP3/P1NPBN1q/2P1BP2/R2Q1RK1 w kq -|f3h2 h7h5 f1e1 f6g4 e2g4 h5g4 d1g4 h3h2|2413|cnarabbfcr|Kings_Pawn_Game_Leonardis_Variation|game/9QiFMK9n#23|88
+pdSBK|2k3rr/pppq1p2/2np1n2/2b1p1Np/P3P3/2PPN1P1/1P3PKP/R1BQR3 w - -|g5f3 c5e3 c1e3 h5h4|2471|cmabcp|Kings_Pawn_Game_Leonardis_Variation|game/vdn5Rw5m#29|154
+yUTug|2kr3r/1p1b1pq1/2pp4/4p2p/PRB1P1p1/2NP1Q1P/2P2PP1/5RK1 w - -|h3g4 h5g4 f3e3 g7h7 f2f4 g4g3 e3g3 d8g8|2466|cmabcr|Kings_Pawn_Game_Wayward_Queen_Attack|game/oVUBMmtw#37|195
+Vffdj|r1r5/ppp2k1p/2nbqp2/3N4/2Q1PP2/6P1/PPP4P/2KR3R b - -|c6e7 f4f5 e6e5 d5e7 f7e7 d1d5|2443|cmayamcqab|Kings_Pawn_Game_Damiano_Defense|game/MPdlp8MJ/black#34|162
+iTpjm|1k4r1/ppp2p1p/2P2p2/4p3/4P3/5N2/P1P2PbP/R2B1RK1 w - -|f3h4 g2e4 h4g2 g8g2 g1h1 g2f2 h1g1 f2g2|2416|cnbcambaacarcr|Kings_Pawn_Game_Leonardis_Variation|game/QXKynLyr#33|83
+WGU8P|r1bq1rk1/pp3ppp/2n2n2/8/2B1P3/5N2/PPP1QKPP/RNB4R w - -|c1g5 d8b6 f2e1 b6b2 g5f6 g7f6 c2c3 b2a1|2443|cmabasawcr|Kings_Pawn_Game_Gunderam_Gambit|game/it5ThQLp#19|141
+eoOZe|1Q1bk2r/pp4pp/2r2n2/4p3/3qPp2/1P1P1P2/1P4PP/1K1R1BNR w k -|b8b7 d4c5 d3d4 c5c2 b1a2 c6b6 f1b5 e8f8|2495|cmbbapabcr|Kings_Pawn_Game_Leonardis_Variation|game/cyYipoI6#33|349
+2yNK7|r3k2r/pRp2pp1/3p1n2/7b/2BpP2q/3P3P/P1PB1P2/4KQ1R w Kkq -|b7c7 a8b8 c4b3 f6e4 f1g2 e4d2 g2c6 e8f8 c7c8 b8c8 c6c8 f8e7|2451|cmabbfcr|Kings_Pawn_Game_Busch-Gass_Gambit|game/5BBMACZ7#33|1066
+NoK6m|r4rk1/1ppq1ppn/p1np3p/3bpN2/4PB2/1BPP1Q1P/PP3PP1/R4RK1 b - -|d5b3 f3g4 d7f5 e4f5|2480|cmabcp|Kings_Pawn_Game_Napoleon_Attack|game/3xBegiAL/black#32|2818
+6tMUu|rnb1k1nr/pp2bpp1/2p3q1/3Pp3/2B5/2N2NP1/PP5P/R1BQ1RK1 w kq -|f3e5 e7c5 g1h1 h8h2 h1h2 g6h7 h2g2 c8h3|2446|cmaxaraaaucr|Kings_Pawn_Game_McConnell_Defense|game/ApxmiFJ7#25|1060
+98kmo|r1b1k2r/ppp2ppp/5n2/3Pn3/1b3P2/2N5/PPP3PP/R1B1KBNR b KQkq -|f6d5 f4e5 d5c3 a2a3 b4c5 b2c3|2470|cncqaa|Kings_Pawn_Game_Kings_Head_Opening|game/eHtnSgA9/black#16|2710
+ZlDyn|5rk1/1pp2ppp/2n5/4nB2/r7/2BP4/q1PQ2PP/2KR2NR w - -|d2g5 c6d4 f5h7 g8h7 g5h4 h7g8 h4d4 a4d4|2408|cmabcr|Kings_Pawn_Game_Leonardis_Variation|game/I3Cpj3zD#31|108
+nKPc4|r1bqk2r/ppp2pp1/3p4/2b4n/3NPPp1/2N1B3/PPP1B1P1/R2Q1RK1 w kq -|d4f5 c8f5 e3c5 d8h4 e4f5 g4g3|2481|cmcqaabfau|Kings_Pawn_Game_Busch-Gass_Gambit|game/qmI4HwtH#25|865
+ZlKas|r2q1rk1/pbp2p1p/1p4p1/2b1N3/2Bn4/3PB2P/PPP1nPP1/RN1Q1R1K w - -|c2c3 d8h4 h1h2 d4f3 e5f3 c5d6|2479|cncqaaau|Kings_Pawn_Game_Wayward_Queen_Attack|game/5I2glti3#27|1283
+J5z2a|rn2k2r/ppp2ppp/5q2/4Nb2/3K4/2N5/PPP3PP/R1BQ1B1R w kq -|c1f4 f6b6 d4c4 b8a6|2401|cmbbaacp|Kings_Pawn_Game_Busch-Gass_Gambit|game/N6PBqIm0#21|51
+dOCNx|r6k/ppp4p/5np1/4p3/4P3/bnP3Q1/b2KBPP1/R5NR w - -|d2e3 a3c5 e3d3 a8d8 d3c4 b3a1 c4c5 f6e4|2484|cnambaabcr|Kings_Pawn_Game_Napoleon_Attack|game/Sen5Dp7e#37|809
+D5kCz|1nb1k1nr/5pp1/2pp1q1p/1p2p3/4P3/1B1P1N1P/NPP3P1/r1BQ1RK1 b k -|f6g6 f3h4 g6g3 b3f7 e8d8 h4g6|2479|cmakcqab|Kings_Pawn_Game_McConnell_Defense|game/tzOYMqdH/black#30|51
+zUYf8|rnb1k1nr/pppp1p1p/6p1/2q1P3/2B2B2/PPP2Q2/4K1PP/RN6 b kq -|b7b5 c4f7 e8d8 f4g5 g8e7 f3f6 h8e8 f7e8|2407|cmakayabcr|Kings_Pawn_Game_Mengarinis_Opening|game/MLyu1e6T/black#26|1325
+noLuA|r2k3r/pppn1p2/2Bp3p/8/3b1B1q/2N2Q2/PPP3K1/4RR2 b - -|b7c6 f4g3 h4g5 f3c6 a8c8 f1f7|2445|cmambecqab|Kings_Pawn_Game_Leonardis_Variation|game/5Fu2oh1U/black#38|158
+lp1A4|r3k2r/pp3ppp/2p5/4qb2/Q2n4/4N3/PP1R1PPP/2K2B1R b kq -|e5c5 a4c4 c5c4 f1c4|2487|cmbbabcp|Kings_Pawn_Game_Busch-Gass_Gambit|game/zsm9cQY1/black#32|65
+WiptC|r1bq1rk1/pp1n1ppp/3b1n2/2pP2B1/2B4Q/2N2N2/PPP2PPP/R3K2R w KQ -|c3e4 d8e8 f3d2 f6e4|2472|cmabascp|Kings_Pawn_Game_Beyer_Gambit|game/q0dGGOXt#19|70
+4DKLw|r1bkr3/p1qpnBQp/1p4p1/4p3/4P3/8/PPnP1PPP/1RB2KNR w - -|f7e8 c7c4 g1e2 c2d4 d2d3 c4d3 c1g5 d3b1|2478|cnabcr|Kings_Pawn_Game_Wayward_Queen_Attack|game/c0bMiRNR#31|386
+GGm2e|rnb1r1k1/ppp3pp/3q1p2/3p4/1b1P3N/3B4/PP1N1PPP/R2Q1RK1 b - -|d6f4 d1h5 g7g6 d3g6|2463|cmaacp|Kings_Pawn_Game_MacLeod_Attack|game/jnodXgV3/black#24|540
+97paK|3rkr2/pp2n1pp/1b2P3/2n1Q3/1P5q/5B1P/P4PP1/R1B2RK1 b - -|c5d3 e5b5 e7c6 c1g5|2465|cnabcp|Kings_Pawn_Game_MacLeod_Attack|game/RMrEO5gt/black#36|452
+0buxP|r3kb1r/1pp2p2/p1q2np1/3pp3/PPn1P3/2PQ2Pp/2BPRP1P/RNB3K1 w kq -|a4a5 d5e4 e2e4 c6e4 d3e4 f6e4|2476|cncqaa|Kings_Pawn_Game_Alapin_Opening|game/fbgoMG1s#35|98
+glcAS|rnbq1r1k/ppp1n1p1/1b5B/3p4/2BPN3/5N1P/PP1Q1PP1/R4RK1 b - -|d5e4 d2g5 e7f5 h6g7 h8h7 g7f8 d8g5 f3g5|2484|cmapabcr|Kings_Pawn_Game_Busch-Gass_Gambit|game/UShJYrbH/black#26|1349
+4wBy0|r3kb1r/pppq1ppp/2n5/4Pb2/3Pp3/1QP5/PP4PP/R1B1KBNR w KQkq -|b3b7 a8b8 b7a6 c6d4|2404|cncsaacp|Kings_Pawn_Game_Leonardis_Variation|game/hUVbgZj9#21|73
+Xy1dz|r1b1k2r/pp1n1pp1/3Q4/2P1P3/1q3Knp/2N2N1P/PPP3P1/R1B2B1R w kq -|f4g5 f7f6 g5g6 d7f8 g6g7 h8h7 g7g8 c8e6 d6e6 f8e6|2456|cncsabcr|Kings_Pawn_Game_Busch-Gass_Gambit|game/GzTVEYF1#27|118
+eBJsH|2kr2r1/pppq3p/2n1b3/2b1p3/2P1Np2/P2P3P/1P2BPPB/R2Q1RK1 w - -|e4f6 d7g7 f6g8 e6h3|2489|cnabasaucp|Kings_Pawn_Game_Leonardis_Variation|game/YsV3yU6q#35|1260
+X2RxW|r1bq2k1/2p2p1p/3p1npb/8/pp2P3/2PP2Q1/PP3PPP/RN1BK2R w KQ -|e1g1 h6c1 a2a3 c1b2 a1a2 b4c3 a2b2 c3b2|2450|ajcmabcr|Kings_Pawn_Game_Napoleon_Attack|game/PBwfPsrp#29|101
+oGYSs|rn2k2r/p4ppp/2pp1n2/2b5/1p2P3/1B1P1q1P/PPPBNP1K/R2Q1R2 w kq -|d2g5 f6g4 h3g4 h7h5 b3f7 e8f7|2445|cncqabau|Kings_Pawn_Game_Busch-Gass_Gambit|game/sNvkYwPE#29|801
+12kNa|r1bq3r/2p2kp1/1p1p3p/p1bNpP2/4P1Q1/3P3P/PP4P1/n1BK3R b - -|c8b7 g4g6 f7f8 f5f6 g7f6 h1f1|2426|cmcqab|Kings_Pawn_Game_Leonardis_Variation|game/JsukubDX/black#28|1376
+J4O0Y|r1b1r1k1/pp1p1ppp/1q6/2p5/n1P2Q2/P2B4/1B1R1PPP/2K4R b - -|b6b3 d3h7 g8h7 f4f7 e8e7 f7e7|2403|cmbcarcqab|Kings_Pawn_Game_Dresden_Opening|game/lSAIE9Wb/black#30|563
+F5r6x|7r/5ppp/N3k3/4P3/5Pn1/8/PPP2bbP/R1BKR3 w - -|e1e2 h8d8 c1d2 g2f3 a6c5 f2c5|2416|cmcqabas|Kings_Pawn_Game_Busch-Gass_Gambit|game/No8PrzX9#35|208
+DYD0H|5r1r/pp1kb1p1/2pp1nq1/6Np/1n2PB2/2NP1Q1P/PPP3PK/R4R2 w - -|f3f2 f6g4 h3g4 e7g5|2490|cnamabcp|Kings_Pawn_Game_McConnell_Defense|game/CDZClC7B#31|1364
+dJYM6|1r1qk3/ppp2p1Q/4b2p/8/8/P2P3P/P1B2Pr1/R3K1NR w KQ -|h7h6 d8d4 e1c1 g2f2 g1e2 f2e2|2409|cmcqab|Kings_Pawn_Game_Napoleon_Attack|game/cQse5vKn#31|165
+FHdlq|2kr2r1/pppq1p1p/5n2/2b1n3/4P3/PBP2Q1N/1P3PP1/R1B2RK1 w - -|f3f6 g8g2 g1g2 d7g4 g2h2 e5f3 f6f3 g4f3|2475|axcnarabaucr|Kings_Pawn_Game_Busch-Gass_Gambit|game/7xTs9nUN#35|552
+3p1kh|r2qr1k1/ppp2p1p/6N1/8/8/1P1P1QP1/PbP4K/R4R2 b - -|h7g6 f3f7 g8h8 f1h1 e8e5 h2g2 e5h5 h1h5|2416|cmambaabbfcr|Kings_Pawn_Game_Other_variations|game/rDX6s1Yw/black#38|4252
+1hYmi|2kr1r2/ppp2p1p/2np2p1/3Np3/4P3/5Q1P/Pq2NPP1/R1R3K1 w - -|c1c6 b7c6 f3c3 b2c3|2434|cmaqabcp|Kings_Pawn_Game_Wayward_Queen_Attack|game/v6P7Vgps#33|301
+Rw0rt|r1b2r2/ppppNpkp/6pP/8/2Bq4/5Q2/PPP2P1P/2K4R b - -|g7h6 e7f5 g6f5 h1g1 d4g4 g1g4|2457|cncqabbfau|Kings_Pawn_Game_Busch-Gass_Gambit|game/LWa5a2h5/black#38|836
+D5Fbx|1k1r1br1/p1p2p1p/1p3n1p/4p3/2B1P2N/1NP3Pq/PP2QP1P/R3R1K1 w - -|h4g2 f6g4 e2f3 f8c5|2468|cmabcp|Kings_Pawn_Game_Leonardis_Variation|game/FAx54DmC#35|1689
+9SoaA|4rrk1/ppp3pp/2nq1n2/8/4B3/2P4P/PP2QP2/RNB2R1K w - -|f2f3 f6e4 f3e4 f8f1 e2f1 e8f8|2478|aycnamaoarcqab|Kings_Pawn_Game_Leonardis_Variation|game/QpTltxIv#37|1633
+aoGyu|rnb2rk1/pp3p1p/2pp2p1/4b1N1/2B1P1n1/2NPB3/PPP3PP/R4RK1 w - -|g5f7 e5h2 g1h1 g4e3|2459|cmarabcp|Kings_Pawn_Game_Wayward_Queen_Attack|game/jmTFJmZx#25|186
+U6aXx|2k3nr/Qpr2pp1/1p1p1q2/3P4/4P2p/5b2/PP3PPP/1RB2RK1 w - -|g2f3 h4h3 a7a8 c8d7 f1e1 f6f3|2496|cncqab|Kings_Pawn_Game_Busch-Gass_Gambit|game/gCHbtsb7#33|785
+5MFDA|5rk1/pp4pp/3p4/2bNp3/3np2q/2PP1B2/PP3PPP/R2QK2R w KQ -|d3e4 d4f3 e1e2 h4e4|2464|cnbeabcp|Kings_Pawn_Game_Other_variations|game/Qr8TYf98#29|6856
+RiX9G|r1b2rk1/ppp2pq1/3b1R2/3p2B1/3p3Q/3P4/PP4PP/5RK1 b - -|d6e7 f1f3 a7a5 f3g3 a8a6 f6a6|2465|cmcqabbf|Kings_Pawn_Game_Busch-Gass_Gambit|game/AlzMeIQG/black#38|82
+WSpup|rn2k1r1/pp3p2/2pp1pqp/2N5/3pP3/5NPb/PPP1BP1P/R2Q1RK1 b q -|h3f1 c5b7 f1e2 d1e2|2447|cmabcp|Kings_Pawn_Game_McConnell_Defense|game/9ImI4Sfo/black#30|101
+9lc0c|rn3rk1/pp2qppp/2pp3n/4p2P/2P1P2R/2N1PN2/PPP1K1Q1/R7 b - -|e7e6 a1g1 e6f6 h4f4 e5f4 e4e5 f6g6 h5g6|2415|cnabbfaucr|Kings_Pawn_Game_McConnell_Defense|game/Ktk4YxLM/black#36|138
+7hvUZ|2kr2nQ/ppp4p/4b3/3n4/4q3/8/PPP1NPPP/RN2KB1R w KQ -|b1c3 d5b4 f2f3 b4c2 e1f2 e4e3|2487|cmapcqab|Kings_Pawn_Game_Beyer_Gambit|game/EGXwSDD2#27|171
+0nVXN|rnb2rk1/pp1p1ppp/2p2n2/2b2N2/2q1P3/2N1B3/PPP2PPP/R2QK2R b KQ -|f6e4 d1g4 g7g6 c3e4 c5b4 c2c3 d7d5 e4f6|2416|cmbeaaascr|Kings_Pawn_Game_Busch-Gass_Gambit|game/c2Yzne77/black#20|3205
+BViIu|r4rk1/4bppp/p3qn2/2p5/5B2/1P3PQ1/P1PP1P1P/RN2K2R w KQ -|e1d1 f6h5 h1e1 e6f6 f4e5 h5g3 e5f6 e7f6|2443|cmayabcr|Kings_Pawn_Game_Wayward_Queen_Attack|game/H3loRERi#29|1185
+4sgGf|2kr1b2/Qpp2p2/6p1/8/5q2/2B5/PPP2PPP/RN3K1R w - -|c3f6 f4c1 f1e2 c1c2|2451|cnabcp|Kings_Pawn_Game_Wayward_Queen_Attack|game/vloQnp53#37|129
+rAKy6|r1b2rk1/pp3pbp/8/2pq2R1/3p4/3P4/PPPQBP1P/2KR4 b - -|d5a2 g5g7 g8h8 d2h6 c8f5 d1g1|2474|aycnbbcqab|Kings_Pawn_Game_Leonardis_Variation|game/UO8Zhp8J/black#32|1235
+VF2cr|rnbq1rk1/pp2bp2/3p1n1Q/2p1p3/4P3/2NP1N2/PPP1BPPP/R3K2R b KQ -|f6h7 h2h4 f8e8 f3g5 e7g5 h4g5 d8g5 h6h7|2447|cmarabbfcr|Kings_Pawn_Game_Leonardis_Variation|game/qwCnHiHM/black#18|994
+amQy8|4r1k1/ppp2pp1/3b3p/3P4/3P2q1/7b/PPPQ1PPP/RN3BK1 w - -|c2c4 d6f4 d2c3 h3g2 f1g2 g4d1|2493|cmarcqabasau|Kings_Pawn_Game_Busch-Gass_Gambit|game/GCnKwv73#35|152
+J6gVf|3r2nr/pppk1ppp/2npb3/3Nq3/4P3/1BP2Q2/PP3PPP/3R1RK1 b - -|c6a5 f3e2 e6d5 d1d5|2458|cmabbfcp|Kings_Pawn_Game_McConnell_Defense|game/XVIqaoEY/black#28|1341
+HVldH|r1b5/ppp1kp1Q/3p2n1/8/3Pq2b/2P4P/PP4K1/RNB2BNR w - -|g1f3 e4c2 c1d2 g6f4 g2h2 c2h7 d2f4 h7e4 f4g3 h4g3 h2g3 e4e3|2448|cmamapabascr|Kings_Pawn_Game_Wayward_Queen_Attack|game/ZRklIaZL#31|139
+bFLjQ|r1b1k1nr/p1pp1ppp/1pq5/3Np1Q1/1P2P3/3P4/P3KPPP/n4BNR b kq -|g8f6 g5e5 c6e6 d5c7 e8e7 c7e6|2455|cnbcapcqabas|Kings_Pawn_Game_Leonardis_Variation|game/JiDGGhrb/black#22|237
+80Yw8|4rk1r/pbpp2pp/1p6/4q3/8/2P5/P1P1B1PP/R2Q1RK1 b - -|f8g8 d1d7 e5e3 f1f2|2420|cnabcp|Kings_Pawn_Game_Leonardis_Variation|game/Sd3FzwBP/black#38|1850
+6dtCs|2k1rr2/ppp4p/n2p3n/2b1P3/8/3P2pP/PPP2PB1/R2Q1RK1 w - -|g2c6 c5f2 g1h1 b7c6|2400|cmabcp|Kings_Pawn_Game_Busch-Gass_Gambit|game/s93WqnsA#35|57
+NGOcn|r2qr1k1/2p2ppp/ppp5/2b3Q1/4n1b1/2NP3P/PPP2PP1/R1B1K1NR w KQ -|c3e4 e8e4 e1f1 d8d4|2435|cmaacp|Kings_Pawn_Game_Wayward_Queen_Attack|game/uj11CzRX#27|128
+92aaH|r1bq1rk1/pppp2pp/8/2b2P2/3n4/8/PPP2QPP/RNB1KBNR w KQ -|c1e3 f8f5 g1f3 d4f3|2438|cmcsaacp|Kings_Pawn_Game_Kings_Head_Opening|game/izZQMSIi#19|1557
+Dwb14|rnbq1rk1/pp3pp1/2pp1n2/4P1P1/3N4/P1bQ4/1PP2PP1/2KR1B1R b - -|c3b2 c1b2 d6e5 d4f5 c8f5 d3d8|2479|cnamcqaa|Kings_Pawn_Game_Gunderam_Gambit|game/qKQleCJu/black#24|1462
+2zd74|r3r1k1/ppp2pBp/8/2qP4/5Qb1/2P1nR2/PP4PP/RN5K w - -|f3g3 e3d1 g7e5 d1f2 f4f2 c5f2 g3g4 g8f8 e5g7 f8e7|2460|cmabcr|Kings_Pawn_Game_MacLeod_Attack|game/YNVNdNDG#35|261
+8tm9V|rnb4r/3pnkp1/2p4p/pp6/4N3/4RN2/PPP2PPP/3R2K1 b - -|f7g6 f3h4 g6h7 e4f6 g7f6 e3e7|2440|cnamcqab|Kings_Pawn_Game_McConnell_Defense|game/PAY1SVFP/black#30|197
+gpzGT|r4r1k/1p4pp/1pnQ4/2p1p3/2B1Pnb1/2P2P1q/PPKN3N/R6R b - -|a8d8 d6f8 d8f8 h2g4 h3g3 a1g1|2408|cmcqab|Kings_Pawn_Game_Leonardis_Variation|game/5sllJMz2/black#36|111
+WS0RR|rn4nr/ppk2Qpp/2pp4/6q1/2BbP3/2N5/PP3PPP/2R2RK1 b - -|b8d7 c3b5 c6b5 c4b5 c7b6 f7d7|2488|cmbcambacqabau|Kings_Pawn_Game_McConnell_Defense|game/iLElTU8U/black#30|69
+zi0if|r7/p1p5/1pnk2P1/2b1pQ2/4p1nq/2PP4/PP6/RNB1KBN1 w Q -|e1d2 c5e3 d2c2 e3c1|2439|cnapabcp|Kings_Pawn_Game_Leonardis_Variation|game/9YxhQ9WZ#35|91
+WcwQn|r4rk1/1ppq1bp1/p1nb1p2/4pN1p/4N1P1/P2PB2P/1PP2P2/R2QR1K1 b - -|h5g4 e4f6 g7f6 d1g4|2469|cmbearabcp|Kings_Pawn_Game_Leonardis_Variation|game/f9Rgddnm/black#36|63
+Fafp9|rn1q1rk1/1p6/1p1pP1Q1/2p2n2/4p2P/8/PP3PP1/R3KB1R b KQ -|f5g7 e6e7 d8e7 f1c4 f8f7 h4h5|2407|ajcmbbaocqabas|Kings_Pawn_Game_Macleod_Attack|game/gszJdMfO/black#36|2581
+QmzYa|rnb2rk1/ppp3pp/3p1q1n/3P1p2/8/2BB2QP/PP3PP1/4RRK1 b - -|f6f7 g3h4 b8d7 e1e7|2444|cmabcp|Kings_Pawn_Game_McConnell_Defense|game/Nfi3Lkuh/black#34|92
+9NLCe|r1bq1rk1/ppppbppp/8/4Q3/8/8/PPPP1PPP/RNB1KB1R w KQ -|d2d4 f8e8 c1e3 e7b4 c2c3 e8e5|2440|cmamcqaabf|Kings_Pawn_Game_Wayward_Queen_Attack|game/W0ZQd2A1#15|169
+5ITNd|r1bqr1k1/ppp2pp1/5n1p/4n1B1/4P3/2Q2P2/PPBN2PP/R3K1R1 w Q -|g5f4 f6d5 e4d5 e5d3 e1f1 d3f4|2439|cmbaanaocqabau|Kings_Pawn_Game_Kings_Head_Opening|game/kyFECiWA#29|247
+894q3|r1b1r1k1/p1R2ppp/5n2/8/8/q4N2/P3BPPP/3Q1RK1 b - -|a3a2 e2c4 a2a5 c4f7 g8h8 d1d6 c8e6 f7e8|2413|cnapabcr|Kings_Pawn_Game_Leonardis_Variation|game/iiiLku6R/black#36|105
+JcVmg|r1b2rk1/pp1pqpbp/2p2np1/2P1p1B1/4P3/2N2Q2/PPP1NPPP/2KR3R b - -|b7b6 d1d6 b6c5 h1d1 e7d6 d1d6|2422|aycncqabbf|Kings_Pawn_Game_Wayward_Queen_Attack|game/egyGawJh/black#22|970
+GiztX|r4rk1/ppp2ppp/8/2b1p3/4Pq2/2NP1b1P/PPP2PR1/R1BQ2K1 b - -|c5f2 g1f2 f4h4 f2f3|2432|cmaqabcp|Kings_Pawn_Game_Busch-Gass_Gambit|game/eIKYsEDE/black#30|111
+HYZV2|r3r1k1/p1p3pp/1p6/5pqb/3n1p2/2NP1P2/PPPNB1PP/R2QR1K1 w - -|d2c4 h5f3 e2f3 e8e1 d1e1 d4f3 g1h1 f3e1|2453|cmaxarabascr|Kings_Pawn_Game_Leonardis_Variation|game/yfm0mW81#33|123
+vy2s1|r1bqk2r/1p2bppp/p4n2/n2BQ1N1/8/2N2P2/PPPP2PP/R1B1K2R b KQkq -|f6d5 c3d5 f7f6 e5e7 d8e7 d5e7|2461|cmcqaa|Kings_Pawn_Game_Kings_Head_Opening|game/unEH78MJ/black#20|1426
+YjOIB|3k3r/1p1bbp1q/pN3np1/4B3/2B5/8/PP3PPP/3R1RK1 b - -|h7h5 f1e1 e7c5 e5f6|2459|cmabbfcp|Kings_Pawn_Game_Wayward_Queen_Attack|game/FroPbPdi/black#38|157
+XZ4zQ|r4rk1/1pp2p1n/p6p/2bNp3/2B1P2q/P2P1Q2/1PP2P2/2K4R b - -|h4f2 f3h3 c5e7 d5e7|2437|cmabcp|Kings_Pawn_Game_Mengarinis_Opening|game/c71MCH7H/black#34|114
+b9lQP|r4rk1/ppp2ppp/8/8/1b1q4/5B1P/PPQ2PP1/3R1K1R b - -|f8e8 a2a3 d4c5 c2d3 b4a5 b2b4 a5b4 a3b4|2434|cmapabcr|Kings_Pawn_Game_Macleod_Attack|game/Dvv8adiv/black#32|1018

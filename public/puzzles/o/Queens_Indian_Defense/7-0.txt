@@ -1,0 +1,83 @@
+UncFe|q3k2r/p1pp1ppp/1p2pb2/4P3/8/2N3P1/PP3P1P/R1BQ1bK1 w k -|e5f6 a8g2|787|bibjabco|Queens_Indian_Defense_Fianchetto_Variation|game/XB0XXvxO#27|1644
+cs1Nj|r2q1rk1/pbpnbppp/1p2p3/8/2PPp3/1P3NP1/P1QBPPBP/R4RK1 w - -|f3g5 e7g5 d2g5 d8g5|792|cmabcp|Queens_Indian_Defense_Riumin_Variation|game/XmTYWaf4#23|312
+CjupN|r2q1rk1/p3bppp/np6/3Q1N2/8/6P1/PP3P1P/R1B2RK1 b - -|d8d5 f5e7 g8h8 e7d5|792|cnapaqcsabcp|Queens_Indian_Defense_Classical_Variation|game/H2t4tu7S/black#32|1272
+UtAPu|r4rk1/1b1q1pp1/ppnP3p/2pBp3/P4P2/6PN/1P2P2P/R2Q1RK1 b - -|d7d6 d5f7 f8f7 d1d6|799|cmamarabcp|Queens_Indian_Defense_Buerger_Variation|game/QQFcfZ99/black#36|664
+VFsqr|r2q1rk1/1b1p1pp1/np2pb1p/p5N1/2P5/P1N3P1/1PQ1PPBP/R4RK1 b - -|b7g2 c2h7|796|bibjabco|Queens_Indian_Defense_Classical_Variation|game/wrrx2Dmi/black#30|362
+c0Z6T|r2q1rk1/pbp3p1/1p2pb1p/6N1/3P4/P1P3P1/2Q2PBP/R4RK1 b - -|b7g2 c2h7|765|bibjabco|Queens_Indian_Defense_Classical_Variation|game/mqNok5f0/black#34|371
+TYW4f|r4rk1/pbpn1pp1/1p1ppq1p/6N1/2PP4/2P3P1/P1Q1PPBP/R4RK1 b - -|b7g2 c2h7|769|bibjabco|Queens_Indian_Defense_Kasparov_Variation|game/wwvwfqCb/black#24|272
+6yhWB|rn2k2r/p1pp1pp1/1p5p/3b4/5q2/2PB1N2/PKQ2PPP/3R3R b kq -|e8g8 d3h7 g8h8 d1d5|773|cmamcsabcp|Queens_Indian_Defense_Kasparov_Variation|game/o8xTAyfj/black#28|2452
+h5PN6|rn2k2r/p2pqppp/bp3n2/2pP4/1b6/5NP1/PPQNPP1P/R1B1KB1R w KQkq -|f1g2 e7e2|796|csbibjcoaa|Queens_Indian_Defense_Fianchetto_Variation|game/FVh8tzrc#17|426
+pAasj|r1q4k/1b4Rp/pp2Br2/8/8/bPN1P3/2Q2PPP/1K5R b - -|c8e6 c2h7|727|bibjabco|Queens_Indian_Defense_Kasparov-Petrosian_Variation|game/V1EaGafA/black#36|250
+OiViY|r2q2k1/1bpn2pp/1p1pp3/p4p2/P1PP4/BP1BP3/2QN1P1P/R4RrK w - -|h1g1 d8g5|774|bibjabco|Queens_Indian_Defense_Spassky_System|game/6YsFXMr4#35|228
+w2kxg|r2q1rk1/pb1nbppp/1p6/2pn2N1/8/2N3P1/P1QBPPBP/R4RK1 b - -|d5c3 c2h7|729|arbibjabco|Queens_Indian_Defense_Riumin_Variation|game/9MBoTqkk/black#28|436
+4wP4A|4rrk1/pbp3pp/1p1qpn2/4Q3/1Pp1N3/P5P1/1B2PPBP/R4RK1 b - -|f6e4 e5g7|765|arbibjabco|Queens_Indian_Defense_Classical_Variation|game/sbQqYOMP/black#34|497
+JPsDm|1nq2rk1/2p1b1pp/1p1pN3/3P1p2/1PP5/6P1/4PPbP/Q1B2RK1 b - -|g2f1 a1g7|797|arbibjabco|Queens_Indian_Defense_Classical_Variation|game/3bNNTlQI/black#32|452
+4bUT1|rn1qkb1r/pb1p1p1p/1pp3p1/3NP1B1/2P1n3/5N2/PP3P1P/R2QKBR1 b Qkq -|d8c7 d5c7|756|aqcsbibjabco|Queens_Indian_Defense_Other_variations|game/WJu492WU/black#22|993
+VGCHj|r4rk1/pb2bppp/1p2pn2/1B1q2B1/3P4/P1N5/1P3PPP/R2Q1RK1 w - -|g5f6 d5g2|719|arbibjabco|Queens_Indian_Defense_Petrosian_Variation|game/gtPSN1uE#29|342
+ftyrt|rn1qnrk1/pb1pbppp/1p2p3/4P1N1/2Pp4/6P1/PPQN1PBP/R1B2RK1 b - -|b7g2 c2h7|701|arcsctbibjabco|Queens_Indian_Defense_Fianchetto_Variation|game/TqkrPvA0/black#22|403
+Tyx3v|r4rk1/1b1nqppp/1p2p3/p1p1P1N1/2P3n1/2N3P1/PPQ2PBP/R4RK1 b - -|b7g2 c2h7|746|arbibjabco|Queens_Indian_Defense_Yates_Variation|game/4YMLuHGx/black#30|224
+lgY4g|rnbq1r1k/p3bNpB/1p3n1p/2pp2N1/3P4/6P1/PPQ1PP1P/R1B2RK1 b - -|f8f7 g5f7|710|aqarbibjcoaa|Queens_Indian_Defense_Fianchetto_Variation|game/Uzafl52S/black#32|201
+L92Kp|r2q1rk1/pb1nbpp1/1p3n1p/3p2B1/2pP3P/P1NBPN2/1PQ2PP1/2KR3R w - -|d3h7 f6h7 g5e7 d8e7|730|cncsabcp|Queens_Indian_Defense_Kasparov-Petrosian_Variation|game/kaLQ1Ksu#25|380
+oLxNn|r4rk1/pb1n1pbp/1pq1pnp1/1Np3B1/2P5/5NP1/PP2PPBP/2RQR1K1 w - -|f3e5 c6g2|715|arbibjabco|Queens_Indian_Defense_Other_variations|game/ptHK7HpD#27|217
+nvJcg|1nq2rQk/p1p1b1pp/1p3p1N/8/3P4/6P1/PP2PP1P/R1B2RK1 b - -|f8g8 h6f7|748|bibjabcocg|Queens_Indian_Defense_Classical_Variation|game/YK7BvJjM/black#36|780
+Lb7xw|r4rk1/pbpnqppp/1p1p4/6N1/2P5/6P1/PPQ1PPBP/R4RK1 b - -|b7g2 c2h7|747|arbibjabco|Queens_Indian_Defense_Riumin_Variation|game/Fqww2Clu/black#28|206
+Dn2ao|r1q2rk1/pb2b1pp/1p2pn2/2p1B1N1/2P5/P7/1PQ1BPPP/R4RK1 b - -|f6g4 c2h7|779|arbibjabco|Queens_Indian_Defense_Petrosian_Variation|game/NPVJrxE3/black#34|300
+hxSmR|rn3rk1/1bpp1pp1/1p2pq1p/p5N1/1bPP4/6P1/PPQ1PPBP/RN3RK1 b - -|b7g2 c2h7|727|bibjabco|Queens_Indian_Defense_Yates_Variation|game/snxkANNx/black#22|385
+SkiZA|2rq1rk1/p4pp1/1pn1p2p/3b4/3PN3/3Q4/PPB2PPP/R3R1K1 b - -|c6b4 e4f6 d8f6 d3h7|787|ayarbibkabaucp|Queens_Indian_Defense_Spassky_System|game/7qhrCmSc/black#34|1597
+5uCqk|r1b2rk1/p1p3pp/1pNq4/3p1p2/2PPn1n1/P3P3/2Q1BPPP/R1B2RK1 w - -|c4d5 d6h2|742|arbibjabco|Queens_Indian_Defense_Spassky_System|game/mJso17yV#29|371
+930De|r4rk1/pb1p1ppp/1p2p3/1Nn5/n1PN4/PK2PP2/1P3qPP/2R1QB1R w - -|b3a2 f2b2|791|bibjabco|Queens_Indian_Defense_Kasparov-Petrosian_Variation|game/B5LMVd6H#35|217
+bjSKD|rn4Qk/p1p3pp/1p3n1N/8/1b1P4/2N3PP/PP2PP2/R1B2bK1 b - -|f6g8 h6f7|758|bibjabcocg|Queens_Indian_Defense_Kasparov_Variation|game/GbskJSDR/black#36|288
+HRyTC|rn6/p3kp1p/1p3nr1/3q4/2p1N2Q/4P3/PP3PPP/R1B2RK1 w - -|e4f6 d5g2|727|arbibjabco|Queens_Indian_Defense_Spassky_System|game/7hQ5nHG0#35|315
+QmjQa|r4rk1/2ppqppp/1pn5/p3p3/2PPQ3/P2BP3/1P3PPP/2R2RK1 b - -|e5d4 e4h7|743|arbibjabco|Queens_Indian_Defense_Kasparov-Petrosian_Variation|game/SKnsRWLV/black#28|444
+nWZAI|rn1q1rk1/pbpp1p1n/1p2p2Q/6N1/2PP3p/2P3P1/P3PPBP/R3K2R b KQ -|b7g2 h6h7|717|arcsbibjabco|Queens_Indian_Defense_Kasparov_Variation|game/rqGU4KFE/black#24|966
+uZYx0|r2q1rk1/pbp2ppp/1p1bp3/6N1/3P1P2/8/PPQ1PPBP/2R2RK1 b - -|b7g2 c2h7|767|arbibjabco|Queens_Indian_Defense_Classical_Variation|game/DIirLskx/black#28|427
+Olq8b|2rq1Nk1/2p1bppp/pp6/8/3P4/2n3P1/PPQ2PbP/R1BR2K1 b - -|c3d1 c2h7 g8f8 h7h8|768|arbibkabaucp|Queens_Indian_Defense_Classical_Variation|game/50nw3DMt/black#30|584
+EWpTF|r4rk1/3n1pp1/ppbpp2p/b1p3q1/2PP4/PN2P3/1PQ1BPPP/1NRR2K1 w - -|b3a5 g5g2|707|arbibjabco|Queens_Indian_Defense_Other_variations|game/DS7topaK#35|203
+gcAk8|r4rk1/pb1nqppp/1p2p3/2p3N1/3P4/6P1/PPQ1PPBP/R2R2K1 b - -|b7g2 c2h7|754|arbibjabco|Queens_Indian_Defense_Capablanca_Variation|game/RulN37Kl/black#28|296
+PPZm9|r1q2rk1/pb3ppp/1p2p3/2p1P1Nn/2P5/6P1/PPQ2PBP/R3R1K1 b - -|b7g2 c2h7|760|arbibjabco|Queens_Indian_Defense_Fianchetto_Variation|game/IqbO0HvP/black#34|125
+0PwC5|2rq1rk1/pb2bpp1/1p2N2p/8/2B1n1Q1/P3P3/1P1B1PPP/2R2RK1 b - -|d8d2 g4g7|740|arbibjabco|Queens_Indian_Defense_Other_variations|game/xo9c0iVT/black#36|558
+Ma5nJ|r4rk1/pbpq1p2/1p2p3/3p2p1/2PPn3/4QPB1/PP2P1P1/R3KB1R b KQ -|e4g3 e3g5|736|arbibjabco|Queens_Indian_Defense_Kasparov_Variation|game/jxaJ5I2R/black#30|259
+549NJ|r2q1rk1/pb3p2/1p3B2/3p3Q/8/2pB4/P4PPP/R4RK1 b - -|d8f6 h5h7|792|bibjabco|Queens_Indian_Defense_Other_variations|game/rzfnEIRV/black#36|166
+y7Mtr|r3r1k1/2p2ppp/5b2/pp1q4/3Pb3/2B3P1/PP1NQPBP/R3R1K1 b - -|e4g2 e2e8 a8e8 e1e8|711|bqbibkabcp|Queens_Indian_Defense_Classical_Variation|game/ec3arO39/black#38|227
+Xc71h|r4rk1/pb2bppp/1p2p3/2nq4/8/1P3NP1/PB2PPBP/R2Q1RK1 w - -|f3e5 d5g2|798|arbibjabco|Queens_Indian_Defense_Classical_Variation|game/MVIV8wLT#25|155
+acrpE|rq2nrk1/pb1n1ppp/1p1pp3/1Np1P1N1/2PP4/6P1/PPQ2PBP/R2R2K1 b - -|b7g2 c2h7|727|arbibjabco|Queens_Indian_Defense_Fianchetto_Variation|game/nxMRc8Ut/black#28|140
+r38Pv|2r2rk1/pb3pp1/1p5p/1B1pq3/6n1/P1N1P3/1P3PPP/RQ3RK1 w - -|b5e2 e5h2|719|arbibjabco|Queens_Indian_Defense_Other_variations|game/kdf7RJtd#35|1177
+D8puw|rbr3k1/pb3ppp/4pn2/1NB5/q1B5/P3PN2/4QPPP/R2R2K1 b - -|c8c5 d1d8 f6e8 d8e8|780|bqbibkabcp|Queens_Indian_Defense_Kasparov-Petrosian_Variation|game/YY9lmOQh/black#34|88
+XVRWu|r2q1rk1/p3bpp1/5n1p/2ppQ3/1n6/1P1b1NP1/PB1R1PBP/RN4K1 b - -|f6e4 e5g7|717|arbibjabco|Queens_Indian_Defense_Fianchetto_Variation|game/mxSNlWg6/black#32|97
+7Qs0W|r2q1rk1/pbpnbpp1/1p1pp2p/4P1N1/2PP4/2N3P1/PPQ2PBP/R1B1R1K1 b - -|b7g2 c2h7|718|bibjabco|Queens_Indian_Defense_Classical_Variation|game/VfgRx5DW/black#24|118
+pXLuI|r2r2k1/p1p2ppp/npN1p3/3q4/3P4/2Q5/PP3PPP/2KR3R b - -|d8d6 c6e7 g8h8 e7d5|762|cnapabcp|Queens_Indian_Defense_Kasparov_Variation|game/mBCEVT8x/black#28|83
+p4q3P|r4rBk/pbpnbpp1/1p1pp3/6q1/3P4/2P1P3/PPQN1PP1/R3K2R b KQ -|h8g8 c2h7|779|bibjabco|Queens_Indian_Defense_Other_variations|game/h5NI5eXp/black#28|173
+1GPUC|r2q1rk1/pb2npp1/1p2p2p/2b1P1N1/2P5/P5P1/2Q2PBP/R1B1R1K1 b - -|b7g2 c2h7|749|bibjabco|Queens_Indian_Defense_Kasparov_Variation|game/Rjdg1Kcg/black#34|140
+aRHEq|rn1qnrBk/p2p1pp1/1p2p3/2p3P1/2PP4/2P1PP2/P1Q2P2/R3K2R b KQ -|h8g8 c2h7|790|bibjabco|Queens_Indian_Defense_Kasparov_Variation|game/9upPNPPs/black#28|147
+NuBVK|r2q1rk1/pbp2pp1/1p1p1N1p/3Pn3/2P4P/P1PQP3/2B2P1R/R1B1K3 b Q -|d8f6 d3h7|772|bibjabco|Queens_Indian_Defense_Spassky_System|game/HhxKajgt/black#36|84
+wnFVd|rn1q1rk1/1bp2ppp/pp1bp3/6N1/3P4/P1P3P1/2Q1PPBP/R1B2RK1 b - -|b7g2 c2h7|738|arbibjcoaa|Queens_Indian_Defense_Fianchetto_Variation|game/5ij1hiE4/black#24|249
+l1XIi|r3qrk1/p1pnb1pp/1p1p1n2/4p1N1/2P5/2N3P1/PPQ1PPKP/R1BR4 b - -|f6g4 c2h7|726|arbibjabco|Queens_Indian_Defense_Classical_Variation|game/TWf3eRBG/black#26|110
+wwuEF|rn1qkb1r/pb3ppp/1p2p3/2ppN3/2PPn3/P1N1PQ2/1P3PPP/R1B1KB1R b KQkq -|e4c3 f3f7|707|akbibjcoaa|Queens_Indian_Defense_Petrosian_Variation|game/VKie9AQk/black#16|566
+MQNtK|r2q1rk1/pb1pbppp/np3n2/2pN2N1/2P5/6P1/PPQ1PPBP/R1B1K2R b KQ -|f6d5 c2h7|719|arcsbibjcoaa|Queens_Indian_Defense_Anti-Queens_Indian_System|game/GoDiCaYl/black#20|101
+RKY4w|r1bq1r1k/p1ppbpBn/1p2p3/4P2Q/2Pn4/2NB4/PP3PPP/R3K2R b KQ -|h8g7 h5h7|780|bibjabco|Queens_Indian_Defense_Kasparov_Variation|game/UkJO19Sv/black#28|168
+RVUek|rn1q1rk1/4bppp/p3p3/1ppbP1N1/2pP3P/P1P3P1/2Q2PB1/R1B1R1K1 b - -|d5g2 c2h7|756|arbibjabco|Queens_Indian_Defense_Classical_Variation|game/Q6Uww05W/black#30|113
+SKKAg|rn1q1rk1/pbp2ppp/1p2pb2/6N1/2pP4/6P1/PPQ1PPBP/RN3RK1 b - -|b7g2 c2h7|784|arbibjabco|Queens_Indian_Defense_Classical_Variation|game/IXqjg9Gg/black#20|103
+YftLC|r2q1rk1/3n1ppp/ppb5/2p3N1/3P4/6P1/PPQ2PBP/R4RK1 b - -|c6g2 c2h7|772|arbibjabco|Queens_Indian_Defense_Anti-Queens_Indian_System|game/UXeO5bbr/black#34|175
+2YHlq|rb1q1rk1/1b1n1p1p/pp2p1p1/1N1n4/1P1Q4/P2BPN2/1B3PPP/R3K2R b KQ -|a6b5 d4g7|729|bibjabco|Queens_Indian_Defense_Kasparov-Petrosian_Variation|game/QVUJyuWX/black#30|78
+Cijpm|r3k2r/pbp2pp1/1pnqpn1p/3pN3/Q1PP4/2BBP3/PP3PPP/R3K2R w KQkq -|c3b4 d6b4 a4b4 c6b4|702|cmabcp|Queens_Indian_Defense_Spassky_System|game/gcbeE9DO#21|306
+rZtYT|r2q1rk1/pb2bppp/2n1p3/1p1nP3/2pPQ3/5N2/PPBN1PPP/R1B2RK1 b - -|c4c3 e4h7|794|arbibjcoaa|Queens_Indian_Defense_Spassky_System|game/dKZ9tvuS/black#28|68
+4snpx|rn3rk1/pbp3pp/1p1pp3/5pq1/2PP4/B1PBP3/P1Qn1PPP/R4RK1 w - -|c2d2 g5g2|764|arbibjabco|Queens_Indian_Defense_Other_variations|game/xHhTxV9t#25|114
+Wbisp|rn3rk1/p1p2ppp/1p1qp3/3b2N1/3P4/P2Q4/1P1R1PPP/4KB1R b K -|h7h6 d3h7|775|bibjabco|Queens_Indian_Defense_Kasparov_Variation|game/B1SYBz36/black#30|74
+11wE5|r1q2rk1/p3bppp/1p2p3/2nb2N1/5B2/6P1/PPQ1PPBP/3R1RK1 b - -|d5g2 c2h7|765|arbibjabco|Queens_Indian_Defense_Riumin_Variation|game/q0kDGAgO/black#30|195
+yKlZR|rn1q1rk1/p4pp1/1p2p2p/3P2N1/1P6/P5P1/2QN1PBP/b4RK1 b - -|a1f6 c2h7|727|bibjabco|Queens_Indian_Defense_Petrosian_Variation|game/mSv7QKzv/black#36|720
+mKLPa|r2qr1k1/pbpnbp1p/1p2p1pB/3P4/4P3/P1QB1N2/1P3PPP/R3K2R b KQ -|e6d5 c3g7|763|bibjabco|Queens_Indian_Defense_Kasparov-Petrosian_Variation|game/3wyyD6HG/black#28|247
+zy6yH|rn1q1rk1/pbp1bppp/1p1pp3/6N1/2PP4/2n3P1/PPQ1PPBP/R1B1R1K1 b - -|b8d7 c2h7|710|arcsbibjcoaa|Queens_Indian_Defense_Fianchetto_Variation|game/5vmewroz/black#20|956
+UtYhP|rn4k1/pbp3pp/1p2p3/4P3/2P4q/2PQP3/P5PP/R4RK1 b - -|h4e4 d3d8|775|bibjabco|Queens_Indian_Defense_Spassky_System|game/B9hKLKLi/black#36|55
+5si48|r2q1rk1/pbpnbpp1/1p2p2p/4P1N1/2P3n1/2N3P1/PPQ2PBP/R1B2RK1 b - -|b7g2 c2h7|767|bibjcoaa|Queens_Indian_Defense_Fianchetto_Variation|game/4z2grUxV/black#24|180
+KkpkO|3r1rk1/pbq2ppp/1p2pn2/2b1P3/2N5/6P1/PPQ2P1P/RBB2RK1 b - -|f6g4 c2h7|718|arbibjabco|Queens_Indian_Defense_Kasparov_Variation|game/IExeu1Uo/black#36|387
+dhD25|rn1q1r1k/pbn2p1p/1pp2Pp1/3p1N2/6Q1/6P1/PP3PBP/RNB1R1K1 b - -|g6f5 g4g7|758|bibjcoaa|Queens_Indian_Defense_Classical_Variation|game/odlB01aC/black#30|718
+x9Zvm|1k1r3r/1b3pb1/np1ppqpp/pNp5/2PPP3/P2Q1N2/1P2BPPP/1K1R1R2 w - -|d4d5 f6b2|744|ab|Queens_Indian_Defense_Kasparov-Petrosian_Variation|game/brPg15EC#29|115
+cQBiY|r4rk1/pb2bppp/1p2p3/2nq4/5B2/4PNP1/PP3PBP/R2Q1RK1 w - -|f3d4 d5g2|719|arbibjabco|Queens_Indian_Defense_Classical_Variation|game/wy37bNmX#25|83
+M7Zqh|r2q1rk1/pb2bppp/1pp5/4B3/1n1PN1Q1/6P1/PP3PBP/2R2RK1 b - -|f7f5 g4g7|793|arbibjabco|Queens_Indian_Defense_Riumin_Variation|game/iywKot3n/black#32|110
+h5Dit|r4rk1/pq3ppp/1p3n2/2p5/1P6/P1Q1P3/1B3PPP/R4RK1 b - -|f6e4 c3g7|768|arbibjabco|Queens_Indian_Defense_Kasparov-Petrosian_Variation|game/RDEN6ygm/black#36|94
+UUjjt|4rrk1/pbpnqppp/1p2p3/4P1N1/2P3nP/6P1/PPQN1PB1/R4RK1 b - -|b7g2 c2h7|761|arcsbibjabco|Queens_Indian_Defense_Capablanca_Variation|game/zb2l78Bc/black#28|138
+mqx5k|1r1q1rk1/p3bppp/bn1p4/2pPp3/2P1P1n1/P4NP1/2QN1PBP/R1B1R2K w - -|f3g1 g4f2|789|arbibjabcocg|Queens_Indian_Defense_Capablanca_Variation|game/VGWAqxrp#35|181
+itWvu|2kr3r/pbp2p2/1p2pp2/8/2PN4/4P1Pq/P1B2P1P/R2Q1RK1 w - -|f2f3 h3h2|780|arbibjabco|Queens_Indian_Defense_Other_variations|game/4vIg2hZT#35|163
+I0FKz|rn2r1k1/2p1bp1p/1p1p2p1/p2Pp3/2P1P1n1/2N3Pq/PP1B1PNP/R2Q1RK1 w - -|f2f3 h3h2|796|arbibjabco|Queens_Indian_Defense_Classical_Variation|game/9vVfudyT#31|152
+anIeZ|r2q1rk1/1bpnbppp/1p2p3/p5N1/P2P4/2P3P1/2Q1PPBP/R1B2RK1 b - -|b7g2 c2h7|772|arbibjabco|Queens_Indian_Defense_Classical_Variation|game/Yr341xMR/black#24|146
+UdAUv|r4r2/p2n1kpQ/1p2pq1p/2pn4/3P4/2P5/P1B2PPP/R1B2RK1 w - -|c2g6 f6g6 h7g6 f7g6|739|cnabcp|Queens_Indian_Defense_Spassky_System|game/STyWbNRq#37|1058

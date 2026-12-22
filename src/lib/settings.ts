@@ -65,3 +65,16 @@ export const boardThemeAtom = atomWithStorage<BoardThemeKey>(
   "boardTheme",
   "standard"
 );
+
+/** Puzzles: Schwierigkeit relativ zur eigenen Wertung, Farbe, Wertung an/aus */
+export interface PuzzleSettings {
+  difficulty: number;
+  color: "w" | "b" | null;
+  rated: boolean;
+  autoNext: boolean;
+}
+
+export const puzzleSettingsAtom = atomWithStorage<PuzzleSettings>(
+  "puzzleSettings",
+  { difficulty: 0, color: null, rated: true, autoNext: false }
+);

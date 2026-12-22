@@ -1,0 +1,30 @@
+Arcsw|r2qk2r/pp2bp2/2p2p1B/7Q/7N/6P1/PPb2PBP/4R1K1 b kq -|d8d2 e1e7 e8e7 h5c5 d2d6 c5c2|2506|ab|Kings_Indian_Attack_Other_variations|game/9WUKu6dm/black#32|1972
+pWV6o|r1b3k1/p4r1p/1pnq2pQ/2p2p2/2P4R/3P2P1/PP3PBP/R5K1 b - -|c8b7 g2d5 c6e5 h6h7 g8f8 h7h6|2546|cmarcqabas|Kings_Indian_Attack_Sicilian_Variation|game/6KTA5sFa/black#36|588
+P2k6a|4k2r/p2q1ppp/4b3/2bBp1B1/Q7/6P1/Pr2PP1P/3R1RK1 b k -|d7a4 d5c6 e6d7 d1d7 e8g8 c6a4|2522|cmcqab|Kings_Indian_Attack_French_Variation|game/lS5cRXOz/black#30|1290
+O9Mrb|r3kb1r/pp4p1/1qp2p1p/4nb2/4N3/2Q3P1/PP3PBP/R1B1R1K1 b kq -|f8b4 e4f6 g7f6 e1e5 e8d8 c3f3|2542|cmamaocqcsctabas|Kings_Indian_Attack_Other_variations|game/qH4OUjMS/black#30|1266
+HNJaI|2r2rk1/1p1q1ppp/8/Q1b4n/4pB2/2N3P1/PP2PPK1/R4R2 w - -|e2e3 h5f4 e3f4 d7d3 c3e4 d3e4|2530|cncqab|Kings_Indian_Attack_French_Variation|game/YMSqozxX#35|1068
+K5luW|2kr3r/pNb1qpp1/2p1b2p/7Q/8/2P3P1/PP3PBP/R3R1K1 b - -|c8b7 h5b5 b7c8 b5a6 c8b8 a6c6|2523|cncqabas|Kings_Indian_Attack_Other_variations|game/c0LFnbiI/black#36|749
+uXZFw|r3k2r/ppp2ppp/2nqp3/5b2/2Pp4/1P1PnNPP/PB1QP1B1/RN4KR w kq -|f3d4 d6g3 h1h2 f5h3 d4f3 h3g2|2525|cmcqab|Kings_Indian_Attack_Other_variations|game/nuklnLhy#23|341
+MEQRg|B2k1bnr/p3n3/1P2b3/2p1q1p1/Q1Pp4/P2P2p1/4PP1P/RN3RK1 w - -|f2g3 e5e3 g1h1 e7f5|2553|cnabcp|Kings_Indian_Attack_Sicilian_Variation|game/AyQrLhKI#35|1605
+vDgOg|r1b2rk1/pp2ppbp/1qp2np1/8/4P3/1P1P1NP1/P4PBP/R1BQ1RK1 b - -|f6e4 d3e4 f8d8 c1d2 g7a1 d1a1|2522|cmaqcqabbf|Kings_Indian_Attack_Wahls_Defense|game/viJae5fq/black#22|1235
+pVTMv|r1b1r1k1/2qnbp1p/2n1pP2/1p1p4/2p2B1P/pP1P1NP1/P1P2PB1/R2QR1K1 b - -|e7d6 f3d4 d7f6 d4b5 d6f4 b5c7|2513|cmcqcsab|Kings_Indian_Attack_Sicilian_Variation|game/9PqWVv3c/black#34|284
+cf0Hx|r1b3k1/pp1n2p1/2p1p2B/4P3/2P1q3/6P1/PP2PQ1P/5RK1 b - -|e4e5 f2f7 g8h7 f1f4|2529|cmaybbcsabascp|Kings_Indian_Attack_Other_variations|game/oKHbGDTU/black#36|887
+tlfxi|r1bq1rk1/pp4p1/2pbp2p/5p2/3P4/2N3P1/Pn1BQPBP/R4RK1 b - -|d8a5 c3d1 a5a3 d2c1 a3d3 e2b2|2590|cmamcqab|Kings_Indian_Attack_Other_variations|game/638yVPSO/black#32|297
+pFbhE|1rb2rk1/2q1bppp/2n2n2/3p4/1p1N4/2P2NP1/1PQ2PBP/R1B1R1K1 b - -|b4c3 c2c3 b8b6 e1e7 c7e7 d4c6|2577|cmbccqaa|Kings_Indian_Attack_Other_variations|game/pwS9Hrgq/black#32|1446
+V7wAB|r2q1rk1/3b1ppp/4p3/np6/2PP2n1/R3BNP1/2Q2PBP/5RK1 b - -|a5c4 f3g5 d8g5 e3g5|2519|cmcsabcp|Kings_Indian_Attack_Other_variations|game/ujxn3QLt/black#38|2252
+5Adax|r4rk1/pp3ppp/2p1pn2/4q2b/N1P5/5PP1/P2N2BP/R2Q1RK1 w - -|d1e1 e5a5 a4b2 a5b6 f1f2 b6b2 d2b3 b2a3|2506|cmapabcr|Kings_Indian_Attack_Yugoslav_Variation|game/vMe3ACpR#35|384
+pZkji|2rq1rk1/pb3p1p/1p2pb2/3p2p1/2PB2n1/1PN3P1/P1Q2PBP/R2R2K1 w - -|c4d5 e6e5 d4e3 g4e3 f2e3 e5e4|2510|cnbbcqab|Kings_Indian_Attack_Other_variations|game/R0IGvI8V#35|1338
+6adSS|2kr3r/ppq2pp1/2p5/P2p3p/6bP/2P3P1/1P1N1bB1/R1BQ1K1R w - -|g2f3 c7g3 f3g4 h5g4 a1a4 f7f5|2563|cnbbcqab|Kings_Indian_Attack_Other_variations|game/gbctn8yg#37|1775
+E1Xjm|r3r3/pp3kp1/2p2pp1/2b5/8/6P1/PPPB1P1P/3RRK2 b - -|e8h8 d2e3 c5e3 d1d7 f7g8 e1e3|2595|cmayacbecqau|Kings_Indian_Attack_Other_variations|game/ynvUhrr8/black#38|179
+bVmyP|r2nk2r/ppbq1ppp/5n2/1PP1p3/Q2p4/5BPP/P2P1P2/RNB1R1K1 w kq -|f3b7 d8b7 c5c6 d7h3 c6b7 e8g8|2539|cmchbbaqcqcsaa|Kings_Indian_Attack_French_Variation|game/pH7BLo01#29|141
+A40oI|r2qkbnr/1p1bpppp/1n6/pQ1pN3/P7/6P1/1P1PPPBP/RNB1K2R w KQkq -|g2d5 d8c7 d5f7 e8d8 b5b3 c7c1|2521|cmapcqaaaw|Kings_Indian_Attack_Keres_Variation|game/1V8tdsxM#19|456
+qFOuq|r2k1b1r/pp1N1p2/6b1/2pPp3/3n2p1/3P2p1/PPP2PBK/R1BQR3 w - -|h2g3 d4f5 g3g4 h8h4 g4g5 d8d7 e1e5 f8h6 g5f6 h6g7|2511|cmaoabcr|Kings_Indian_Attack_Sicilian_Variation|game/cgCOZubk#33|97
+O4qV8|r3r1k1/pbq1bpp1/1pn1p1n1/2ppP1PQ/5BN1/3P2P1/PPP2PB1/R3R1K1 b - -|g6f4 g3f4 c6d4 e1e3|2569|cmbbabcp|Kings_Indian_Attack_Sicilian_Variation|game/F2yjuMoG/black#34|161
+Rp6W9|r3k2r/1pp1n1p1/p2bqp2/3p1p2/2Pn4/4N1P1/PP1BP1BP/R2Q1RK1 w kq -|e3d5 d4e2 g1f2 h8h2|2529|cnbcarcsctabcp|Kings_Indian_Attack_Other_variations|game/MLgvGSxm#33|121
+V0Cq3|r1b2rk1/pp3ppp/8/3Qq3/4B3/6P1/PPP4P/R4R1K b - -|e5b2 f1f7 f8f7 a1f1 b2f6 f1f6|2578|cncqabasau|Kings_Indian_Attack_Other_variations|game/M83jG8fM/black#36|1186
+Pt3Rq|r1q2rk1/pp1b1pbp/4pnp1/3p4/P1PQ4/1PN3PP/1B2PPBK/R4R2 b - -|f6e4 c3d5 g7d4 d5e7 g8g7 b2d4|2518|cnapbecqabau|Kings_Indian_Attack_Symmetrical_Defense|game/HKdTXIMg/black#28|2280
+EKc3i|3r1rk1/pp2ppbp/1q4p1/4P1Nn/2p5/2Pn2PP/PP2QPB1/R1BR2K1 w - -|e5e6 h5g3 e2e3 d3c1 a1c1 b6e3 e6f7 g8h8 f2e3 g3e2 g1h1 e2c1|2511|cmapabascr|Kings_Indian_Attack_French_Variation|game/Bn98uo1Q#37|217
+Lwprw|r1b1r1k1/ppq3b1/2n3pp/2N1pp2/2Pp4/B2P2P1/4PPBP/1R1Q1RK1 b - -|b7b6 g2d5 g8h8 d1a4 c8d7 c5d7|2592|cmcqab|Kings_Indian_Attack_Symmetrical_Defense|game/Psa78XXD/black#34|265
+z5yb7|r4rk1/p1bq1pp1/4bn1p/1p2pP2/1P1p4/P2P2P1/1N1B1PBP/2RQ1RK1 b - -|e6f5 g2c6 d7d8 c6a8|2537|cmapabcp|Kings_Indian_Attack_French_Variation|game/Yd5g8NGO/black#36|180
+8bOV8|r3k3/ppp1qpp1/2n1b3/6N1/4p1nP/1P6/PBP1PPBb/R2Q1R1K w q -|g5e6 f7e6 e2e3 e7h4 d1g4 h4g4|2580|cmcqab|Kings_Indian_Attack_Other_variations|game/iVH2wOXS#29|270
+vmPuC|r3r1k1/1b1qbppp/8/p1ppB3/Pp4n1/1P1P1QPB/2PNRP1P/R5K1 b - -|g4e5 h3d7 e5f3 d2f3 e7f6 d7e8 f6a1 e2e7|2559|cmcsabcr|Kings_Indian_Attack_Spassky_Variation|game/9g5bTmQ7/black#34|144

@@ -1,0 +1,200 @@
+S3yHh|3r3r/ppk3pp/2n2n2/2p5/2Q1Pb2/2N5/PPP2PPP/R5K1 b - -|b7b6 c3d5 f6d5 e4d5|2202|cnapabcp|Russian_Game_Cochrane_Gambit|game/boNkbQxn/black#30|7254
+qXrXR|r4rk1/pppq1ppp/2p2P2/2bb4/8/2PB4/P1P1Q1PP/R1B2R1K b - -|d7h3 c3c4 c5d6 c1f4 d6f4 f1f4|2211|cmcqab|Russian_Game_Stafford_Gambit|game/MMLI76Pg/black#28|2776
+ZnJtS|r2q1rk1/1p3ppp/p1p5/3p1B1b/3B1b2/2P2P1P/PPP2P2/R2QR2K b - -|d8g5 e1g1 g5g1 h1g1|2241|cmabcp|Russian_Game_Nimzowitsch_Attack|game/E9EKgnNN/black#38|4159
+8jv4h|2krr3/ppp2ppp/5q2/2bP4/3nB1b1/3Q1N2/PP3PPP/RNB1R1K1 w - -|e1d1 e8e4 d3e4 d4f3 g2f3 g4f3|2255|cmarcqab|Russian_Game_Stafford_Gambit|game/59t7xKZA#25|2348
+oljcJ|r1b1k2r/ppp2pp1/2p5/4q2p/4P1n1/2NP3P/PPP1BPP1/R2Q1RK1 w kq -|h3g4 h5g4 f2f4 e5d4 f1f2 g4g3|2287|cnarcqab|Russian_Game_Stafford_Gambit|game/iZGY0UEC#23|5850
+ZKwns|rnb2k1r/ppp2pp1/5q2/2bP3p/4RB2/1B4PP/P1PQ1P2/RN4K1 b - -|f6a1 d2e1 c8d7 f4e5 a1e5 e4e5|2245|cmcqabbfaw|Russian_Game_Italian_Variation|game/PgdSs9OH/black#32|3623
+hkXPx|1k4rr/pppq1p2/2p2Q2/8/4N3/3P4/PPP2PPP/R4RK1 w - -|a1e1 g8g2 g1g2 d7h3 g2g1 h3h2|2213|axarcqbiblabau|Russian_Game_Stafford_Gambit|game/GhmCVE4M#35|3748
+hVU3s|r1b4r/ppp2kpp/2p2n2/2b1P3/3q4/8/PPPP1PPP/RNBQ1RK1 w - -|e5f6 c8g4 c2c3 d4f2 f1f2 c5f2 g1f2 g4d1|2204|cmarabaucr|Russian_Game_Stafford_Gambit|game/zd1kjJVQ#17|6126
+4IlQN|r1b1k2r/ppp2ppp/5q2/2b5/2B5/2Pp3P/PB3PP1/R2QR1K1 b kq -|c8e6 e1e6 f7e6 d1h5|2293|cmabaucp|Russian_Game_Three_Knights_Game|game/Vc733nQx/black#28|2243
+Gufj1|r1b1k2r/pppp1ppp/5q2/8/3bP1Q1/8/PPP2PPP/RNB1KB1R w KQkq -|g4e2 d4b2 e4e5 f6b6 c1b2 b6b2|2202|cmcqaa|Russian_Game_Other_variations|game/Dze680hV#17|5904
+AqrSn|r2q1rk1/pp2bpp1/2npbn1p/2p5/4N3/1P1B1N2/PBPPQPPP/R3R1K1 b - -|e6g4 e4f6 e7f6 e2e4 g7g6 b2f6 d8f6 e4g4|2297|aycnarabcr|Russian_Game_Millennium_Attack|game/FB5gtkz2/black#24|1556
+Dibyj|rnb2k2/ppp2ppp/8/6q1/3P4/4Q3/PPP2PPP/2KR3R b - -|g5g2 h1e1 c8e6 d4d5|2263|cnabbfcp|Russian_Game_Nimzowitsch_Attack|game/n8v8p4tf/black#28|1439
+dmMvi|r2k1b1r/ppp2Qpp/2b1P3/2p5/2B1n2q/8/PPP2PPP/RNB1K2R w KQ -|e1g1 e4d6 f7f4 h4f4 c1f4 d6c4|2213|alcnapcqaa|Russian_Game_Stafford_Gambit|game/WPQ33jlv#25|4955
+3gCr2|2krr3/ppp2p2/1b1q4/2pP1p1p/2B1P3/2P2P2/PP4PP/R2QK2R w KQ -|d1d3 f5e4 f3e4 d6f4 e1d1 e8e4|2230|cmbecqab|Russian_Game_Stafford_Gambit|game/MYWjF0M8#31|1114
+wDNc4|5r1k/p1p3pp/4Q3/2b3q1/8/8/PPP2PPP/RN2R1K1 w - -|e1f1 f8f2 e6c8 f2f8 g1h1 f8c8|2224|cnambacqab|Russian_Game_Italian_Variation|game/c774BIKs#33|9402
+Iayus|1r1qr2k/p1p2ppb/2pp1b1p/8/6Q1/3PB3/PPP1BPPP/1R3RK1 b - -|f6b2 b1b2 b8b2 e3d4 d8g5 d4b2 g5g4 e2g4|2230|cmaxabcr|Russian_Game_French_Attack|game/XeuTeQuy/black#34|6712
+zSbrM|r5k1/pppq1ppp/2nb4/3N3Q/3p4/7P/PPPB1PP1/4R1K1 b - -|a8e8 d5f6 g7f6 h5g4 d7g4 e1e8 g8g7 h3g4|2251|cmbcbearabaucr|Russian_Game_French_Attack|game/f3CdUICi/black#36|3533
+cqBtg|r3k2r/pppb1ppp/8/2b1P2q/2Bp4/3Q2PP/PPP3K1/RNB4R w kq -|d3f3 h5f3 g2f3 d7c6|2224|axcnabcp|Russian_Game_Stafford_Gambit|game/yty3FXgs#25|3413
+vetSf|2kr3r/pppq1pp1/1bn1b3/4p2p/QPP1P1n1/5NP1/P2NRPBP/R1B3K1 b - -|e6c4 d2c4 d7d1 a4d1 d8d1 g2f1|2201|cnbbaqcqab|Russian_Game_Other_variations|game/2r2UQC80/black#28|3543
+zwft1|r2q1rk1/p1p1bppp/2p2n2/6B1/2Bp2b1/8/PPP2PPP/RN1QR1K1 w - -|g5f6 g4d1 f6e7 f8e8|2220|cmaacp|Russian_Game_Modern_Attack|game/jhPQlxWX#21|10735
+XEHkM|r1b1k2r/ppp2pp1/2p5/8/4P3/2NB2p1/PPPP1KPq/R1BQR3 w kq -|f2f3 h2h5 f3g3 h5h4 g3f3 c8g4|2241|cncqab|Russian_Game_Stafford_Gambit|game/DO9tXLTE#25|1572
+j6jFk|r2q2k1/pp1n1r1p/2p1RbpQ/3p1p2/8/B1PB1P2/P1P3PP/4R1K1 b - -|d8a5 e6e8 d7f8 a3f8 a8e8 e1e8|2245|cnarcqab|Russian_Game_Modern_Attack|game/sbcrMEtS/black#32|6386
+HtZe3|2kr1b1r/pbppq1pp/1p6/4n3/4B3/P4N2/1PP2PPP/R1BQ1RK1 w - -|c1g5 e5f3 d1f3 e7e4 f3e4 b7e4 g5d8 c8d8|2251|cnamaraacr|Russian_Game_Modern_Attack|game/WTBXbKGW#27|9388
+H47s0|2kr2r1/pppbq2p/1b1p1p2/3P1n2/3n1B2/2N2N1P/PPP1BPP1/R2Q1RK1 w - -|f1e1 e7g7 e2f1 d4f3 d1f3 f5h4|2287|cncqabas|Russian_Game_Stafford_Gambit|game/QEWsw39y#33|4233
+UkENR|r5r1/ppp1kp1p/2p1qn2/2b5/4P3/3P3P/PPP1BPP1/R1BQ1RK1 w - -|d3d4 e6h3 e2g4 g8g4 d1g4 h3g4|2275|cncqabas|Russian_Game_Stafford_Gambit|game/YQxRf2YG#25|1163
+p8OYD|rn2r1k1/ppp1qppp/3b4/3P4/2P1n1b1/2N2N2/PP1PBPPP/R1BQ1RK1 w - -|h2h3 g4f3 e2f3 e7e5 g2g3 e4g3|2215|cmcqaa|Russian_Game_Other_variations|game/AFAEKju0#23|8372
+f901m|r1bq1rk1/pp2bpp1/2p5/2npP2Q/5B2/2P3R1/PP1N1PPP/R5K1 b - -|f7f6 g3g7 g8g7 f4h6 g7h7 h6f8 h7g8 f8h6|2258|axcnbbambaarabauavcr|Russian_Game_Modern_Attack|game/0WoigZWr/black#30|2693
+3VZKQ|r6r/pppq1pp1/2nb2k1/3p2N1/3P2P1/2P5/PPQB1P2/R3R1K1 b - -|g6f6 g5h7 h8h7 g4g5|2267|bibkabaucp|Russian_Game_Classical_Attack|game/gJLuOQnd/black#34|4514
+xErcx|r1b2rk1/ppp2ppp/2p5/3q4/4nB2/2PP1K1P/PP4P1/RN1Q1B1R w - -|c3c4 d5h5 g2g4 c8g4 h3g4 h5h1|2229|cnaocqaa|Russian_Game_Stafford_Gambit|game/ZAuUhFY8#21|5375
+8CDxH|r1b1r1k1/p3bppp/2p2n2/1pPpN1B1/5P2/q1PB3P/P5P1/R2Q1R1K b - -|a3c5 g5f6 e7f6 d3h7 g8f8 d1h5|2267|cmarcqab|Russian_Game_Nimzowitsch_Attack|game/42RPj2kL/black#34|1030
+kPKPc|r1b1k2r/ppp1qpp1/2p5/2b4p/2Q1P3/2N5/PPPP1PPP/R1B2RK1 w kq -|d2d3 b7b5 c3b5 c6b5|2220|cmabcp|Russian_Game_Stafford_Gambit|game/XT5egHF5#21|2184
+MGtJh|rnbq1b1r/ppp1kN1p/5pp1/3p3Q/2B1n3/8/PPPP1PPP/RNB1K2R w KQ -|f7d8 g6h5 c4d5 e4d6|2209|cmbbaacp|Russian_Game_Italian_Variation|game/VCbDgk03#15|1814
+lR3oS|3rkb1r/p1pb1ppp/Q7/4P1n1/3q4/8/PPP2PPP/RNB1KB1R w KQk -|c1g5 d4d1 e1d1 d7g4 d1c1 d8d1|2279|axbaancqbiblaaccau|Russian_Game_Stafford_Gambit|game/p6xOUPMz#23|3868
+EDgxo|r1b2rk1/pppp1ppp/1nn5/2q1P1N1/3p4/1B3Q2/PPPN1PPP/R4RK1 b - -|c6e5 f3h5 h7h6 g5f7 e5f3 h5f3|2219|cmcqab|Russian_Game_Modern_Attack|game/6Igi1nww/black#24|6253
+gtBbh|2kr4/ppp2qp1/3p3p/Q2Np3/2Pn4/3P1r2/PP3PPP/R4RK1 w - -|a5a7 d4e2 g1h1 f3h3 a7e3 h3e3|2284|cmarcqab|Russian_Game_Italian_Variation|game/vxPeBXof#35|5164
+8zcrT|r4rk1/ppp2ppp/2N5/4b3/5nb1/P1Qq4/1PPN1PPP/R1B2RK1 w - -|c6e5 d3d5 d2f3 f4e2 g1h1 e2c3|2276|cmapcqab|Russian_Game_Modern_Attack|game/yCfwzjkD#27|8575
+2qUHD|rn3rk1/5ppp/5q2/p1pPbP2/1p6/3BBP2/PPPQ3P/2KR3R w - -|h1g1 e5b2 c1b1 b2a3 c2c3 b4c3|2226|cncqabatbf|Russian_Game_Nimzowitsch_Attack|game/CCFLaM6t#35|1347
+MeMvK|r1b1k2r/ppp1qp1p/3p4/1Q1PN3/6p1/7P/P1P2PP1/R1B3K1 b kq -|e8d8 e5f7 e7f7 c1g5|2260|cncsabaucp|Russian_Game_Modern_Attack|game/hE4J8uCm/black#34|4142
+UCnCr|1kr4r/pp2qBp1/3b3p/8/1nQ5/4B2P/PPP2P1P/2KR3R w - -|c4b3 c8c2 c1b1 e7e4|2208|cnabatcp|Russian_Game_Italian_Variation|game/pTUUiglm#35|1089
+Y9JrL|2k1r3/ppp2p2/2p3p1/3rP2R/5qP1/3P4/PPP1Q1P1/4RBK1 w - -|h5h3 d5e5 e2f3 f4d4 f3f2 d4f2 g1f2 e5e1|2290|cnarabcr|Russian_Game_Stafford_Gambit|game/frDK4oiQ#35|1740
+WEmFr|r2q1rk1/ppp2ppp/4bn2/3pQ1B1/8/1BNP4/PPP3PP/R6K b - -|d5d4 c3e4 f6g4 e5e6|2233|cmabcp|Russian_Game_Italian_Variation|game/82ElG2zy/black#26|2717
+KtyKz|r2qk2r/ppp1bppp/8/8/3nR3/5Q2/PPP2PPP/RNB3K1 w kq -|f3g4 f7f5 e4d4 f5g4|2219|cmapabcp|Russian_Game_Classical_Attack|game/CL9C8lBf#23|4666
+1F4pS|2kr2r1/ppp1bp1Q/4b1p1/3p4/q2B4/P1PB1P2/1PP2P1P/2KR2R1 w - -|d3g6 g8g6 g1g6 e6f5|2251|cmabaucp|Russian_Game_Nimzowitsch_Attack|game/tsavyM7R#33|4458
+E9qs9|2r1k1r1/pQ3p2/2p1bq2/7p/1P6/P1P4P/2P2PP1/2KR1B1R w - -|f1c4 f6f4 d1d2 f4c4 h1e1 e8f8|2299|cmbbapcqab|Russian_Game_Stafford_Gambit|game/Q1b4NWtJ#37|8953
+TRl6u|3r1rk1/ppp1q1pp/2p5/4nb2/8/2NPP1QP/PPPK2P1/R4B1R w - -|a1d1 e5c4 d2c1 c4b2 c1b2 e7b4 b2c1 b4c3|2283|cmaxbcabasaucr|Russian_Game_Stafford_Gambit|game/1Ur3T2PC#29|5710
+pIXhB|r4rk1/pp6/2pp3p/1q2ppp1/1Pb1P1n1/2PBPNB1/P3K1PP/R2Q3R w - -|h2h3 f5e4 h3g4 c4d3|2230|cncsabascp|Russian_Game_Italian_Variation|game/LELKUwAN#37|2644
+EQ8FU|rn5r/pp2q1k1/2p1bb1p/2Np3Q/3P3p/8/PPP2PPP/2KR1B1R b - -|b8a6 f1a6 e6f7 h5g4 f6g5 f2f4|2240|cmcqab|Russian_Game_Cochrane_Gambit|game/dHrqdz4i/black#30|3430
+eJwGR|rn3rk1/pp3ppp/3b1q2/3p3b/P2P4/2PB1N1P/5PP1/R1BQR1K1 b - -|b8c6 g2g4 h5g4 h3g4|2232|cnabcp|Russian_Game_Classical_Attack|game/gNUeV1az/black#28|1273
+uqbEN|r2q1r1k/ppp2p1p/2np4/4pp2/1PBbP3/P1NP1P1P/2PQ1P1K/R5R1 b - -|d4c3 d2h6 f8g8 g1g8 d8g8 a1g1|2233|cmaycqab|Russian_Game_Three_Knights_Game|game/hAJhmOXc/black#32|3456
+igMky|1r1q1rk1/ppp2pp1/3p3p/4n3/4BBPb/2P5/PPPQ1P2/2K3RR b - -|h4g5 f4g5 d8g5 f2f4 e5c4 f4g5 c4d2 c1d2|2266|axcnapabcr|Russian_Game_Nimzowitsch_Attack|game/5PFzDudT/black#32|4128
+fonJY|4r1k1/1ppq1pp1/4bn1p/1P2R3/5n2/2PP4/3N1PPP/B2Q1BK1 w - -|d2e4 f6g4 e5e6 d7e6|2237|cmcsabcp|Russian_Game_Other_variations|game/tNRWtmbp#37|3441
+NpFnk|2kr2r1/pppn1p1p/2p1b3/8/3bPQ2/q1NP3P/P1RBBPP1/5RK1 b - -|e6h3 c3b5 d4e5 b5a3 e5f4 d2f4|2289|cmcqab|Russian_Game_Stafford_Gambit|game/2oof0ABn/black#38|2557
+TKie9|rn1q1b1k/pp4pp/2p1Q2B/3NP3/3P4/8/PPP3PP/5RK1 b - -|c6d5 h6g5 b8c6 g5d8|2229|cncsabcp|Russian_Game_Cochrane_Gambit|game/JmFP6JFm/black#34|1855
+6wChj|r3k2r/1bppqppp/p1n2n2/1pb3B1/4P3/1Q1B1N2/PPP2PPP/RN3RK1 w kq -|b1c3 c6a5 g5f6 g7f6 c3d5 a5b3 d5e7 b3a1|2229|cnabawcr|Russian_Game_Modern_Attack|game/XJUX4ZiQ#19|1251
+SdFR1|rnb1k2r/pp2qp2/1b1p4/6pp/6n1/1N1B2B1/PPP2PPP/RN1Q1RK1 w kq -|g3d6 e7d6 d3b5 e8e7|2277|cmbbaqaacp|Russian_Game_Modern_Attack|game/xSorwBRR#25|4571
+0usYl|r4rk1/ppp2ppp/2nb1q2/3Q4/4n3/4BB1P/PPP2PP1/RN3RK1 b - -|a8e8 f3e4 c6b4 d5f5 f6f5 e4f5|2280|cncqab|Russian_Game_Modern_Attack|game/WR2UCiP7/black#24|4509
+YjeKj|r2q2k1/ppp1rpp1/4b2n/3p3p/8/1BNP2QP/PPP2PP1/2K1R2R w - -|b3d5 e6d5 e1e7 h6f5 g3c7 f5e7 c7d8 a8d8|2203|cmapabaucr|Russian_Game_Italian_Variation|game/1Nlhl18G#31|2603
+ZeZ4P|r1bqkr2/ppp2pQp/2p5/2b1P3/4n3/8/PPPPBPPP/RNB1K2R w KQq -|e1g1 c5f2 f1f2 d8d4 g7g3 e4g3|2245|cmarcqaaau|Russian_Game_Stafford_Gambit|game/jMxcDulK#19|5324
+cxM19|r1br2k1/ppp1bppp/2n5/8/2P1qB2/1Q3N2/PP2BPPP/R4RK1 w - -|f4c7 d8d7 c7g3 e4e2 f1e1 e2d3|2255|cncqab|Russian_Game_Other_variations|game/FuBiWUCH#27|2623
+XnLsq|r3r3/p1p1qkpp/2Qb4/3P4/2PPn3/2Nn4/PP3PPP/R1B2RK1 w - -|c4c5 d6h2 g1h2 e7h4 h2g1 e4f2 c6c7 f7g8|2271|axcnbbarabaucr|Russian_Game_Cochrane_Gambit|game/qzCXhkTm#31|1606
+CL5yb|2kr3r/ppp2pp1/2p1bq2/2B5/4P2p/3P4/P1PNB1PP/1R1Q2K1 w - -|d1f1 f6g5 c5b4 a7a5 d2f3 g5e3 f1f2 e3f2 g1f2 a5b4|2241|cmapabcr|Russian_Game_Stafford_Gambit|game/0syYOl8D#31|2528
+UL84d|2kq3r/ppp2pp1/8/4P2p/3b2n1/8/PP1NQPPP/3R1RK1 w - -|d2b3 d8h4 h2h3 h4g3 e2g4 h5g4|2254|cncqabas|Russian_Game_Stafford_Gambit|game/IKyuvKkk#33|4495
+Xosc9|r1b1k2r/ppp2p1p/2p2qpQ/2b5/2B1n3/3P4/PPP2PPP/RNB2RK1 b kq -|c5f2 g1h1 f2e3 f1f6 e3h6 c1h6 e4f6 h6g7|2248|cmaaaucr|Russian_Game_Stafford_Gambit|game/5zh4t4pT/black#18|5621
+BVsRB|r1bq3r/pppp1kpp/5P2/2b5/8/5Q2/PPP2PPP/RNB1K2R b KQ -|d8f6 f3h5 f6g6 h5c5|2298|cmapabcp|Russian_Game_Stafford_Gambit|game/etqXmnYs/black#18|3956
+Ev2vW|2krr3/p1p2pp1/4bn2/qpp1P1Bp/3b1P2/P1NP3P/1PPQB1P1/1K1R3R w - -|e5f6 b5b4 c3b5 a5b5|2215|cmcsabcp|Russian_Game_Stafford_Gambit|game/lC9KnHv1#31|1589
+MrFPY|r1bq1rk1/p1p2pp1/2p2n1p/2bp4/4P3/2NP1P2/PPP1Q1PP/R1B1KB1R w KQ -|c1e3 c5e3 e2e3 d5d4 e3d2 d4c3|2288|cmapcqaa|Russian_Game_Stafford_Gambit|game/XnqZ7zVX#17|8735
+fd1lM|r2qkb1r/p1p2ppp/1p1p1P2/6B1/2B5/2N5/PPn2P1P/R3R2K b kq -|c2e1 c4b5 c7c6 b5c6 d8d7 a1e1 e8d8 f6g7|2240|ajcnambaapabascr|Russian_Game_Three_Knights_Game|game/hJcQV08v/black#26|3532
+WCuo7|3r2k1/p1p2ppp/b1p2n2/2P1p3/4P3/2NrK2P/PPPB1PP1/3R3R w - -|c2d3 d8d3 e3e2 d3h3 c3b5 a6b5 e2e1 h3h1|2281|ambabdbibmabcacr|Russian_Game_Three_Knights_Game|game/otXroqmd#29|10002
+Yp1Lu|rn1r2k1/pp3pp1/3q1b1p/2pp1P2/8/2PBNQ2/PP3PPP/R2R2K1 w - -|d3e4 d5e4 f3e4 d6c6 d1d8 f6d8|2263|cmcqab|Russian_Game_Three_Knights_Game|game/cE68Y7XU#37|1642
+Rh0aL|rn1q1r2/ppp1bkpp/4b3/3nP3/2BP4/2N5/PPP3PP/R1BQK2R b KQ -|d5c3 d1h5 f7g8 c4e6 g8h8 b2c3|2219|cnbccqaa|Russian_Game_Cochrane_Gambit|game/2tGZILoX/black#20|2415
+0XjqC|2r2rk1/ppp3p1/2p2q2/4p3/3P2Qb/2P4P/PP4P1/RNB3KR w - -|d4e5 h4f2 g1h2 f6e5 c1f4 f8f4|2256|cnbearcqab|Russian_Game_Stafford_Gambit|game/jx3h0TKn#33|3548
+ccrD8|r4rk1/pp2bpp1/1q3Bp1/3B4/4p1P1/2N2n1P/PPP2P2/1R1Q1RK1 w - -|g1h1 b6c7 d1f3 e4f3 f6e7 c7e7|2292|cmcqab|Russian_Game_Italian_Variation|game/K9eRYi32#35|4823
+Wzx1C|rnbq1rk1/ppp2pp1/3p2P1/2b1p2Q/2B1P3/2NP4/PPP3P1/R1B1K2n b Q -|c5f2 e1d2 d8g5 h5g5|2202|cnbbabcp|Russian_Game_Three_Knights_Game|game/KLoEBhbC/black#22|2522
+U6JjM|r3k2r/ppp1qppp/5n2/4N1B1/1b1p2b1/3P4/PPPN1PPP/R2QKB1R w KQkq -|d1g4 b4d2 e1d2 e7b4 d2c1 f6g4|2282|cmaxcqabas|Russian_Game_Three_Knights_Game|game/Ky8FwYv6#23|2563
+7mVCD|3r1r1k/p1pnq1pp/2p5/1p3bP1/N2P1P2/PQ2B2P/1P2B3/R3K2R w KQ -|a4c5 d7c5 d4c5 d8d3 b3d3 f5d3|2224|aycncqab|Russian_Game_Stafford_Gambit|game/Ebhk4x1B#37|5186
+8nEoV|3q3r/Q1p1b1kp/5np1/4p3/8/2NP4/PrP2PPP/2R2RK1 b - -|e7b4 c3d1 b4a3 a7a3|2272|cmabcp|Russian_Game_Cochrane_Gambit|game/zUZfabP9/black#32|4848
+Wqift|4r1k1/ppp1qpp1/2nb3p/3p1B2/3P4/2P5/PP1Q1PPP/R1B3K1 w - -|g1f1 c6d4 c3d4 d6b4|2299|cmabaucp|Russian_Game_Classical_Attack|game/4Ivlbtmg#31|3205
+26JFw|r2q1rk1/ppp2ppp/1b1p4/3n2Bb/3P4/5N1P/PPB2PP1/R2Q1RK1 b - -|h5f3 d1d3 g7g6 g5d8|2239|cnaacp|Russian_Game_Three_Knights_Game|game/I5czFDjg/black#30|15537
+5BuVT|r3k2r/pppq1pbp/2n3p1/1N1Bp3/6b1/3PBQ2/PPP2PPP/R3K2R w KQkq -|d5c6 b7c6 b5c7 e8d8 f3g3 d8c7|2289|cmcqab|Russian_Game_Damiano_Variation|game/MCMDxqFj#25|7161
+lPl6t|r1bk3r/ppp2Qpp/2pn4/8/2B2B1q/2N4P/PPP3P1/3R2K1 b - -|c8d7 f7g7 h4f4 g7h8|2270|cnabcp|Russian_Game_Stafford_Gambit|game/fOmJhudb/black#28|1106
+5o8UV|rn2kb1r/ppp2ppp/3p1n2/8/3P4/5N2/PPb1BPPP/RNB1R1K1 b kq -|c2g6 e2a6 e8d7 a6b7|2274|cmambaaacp|Russian_Game_Other_variations|game/R5Gl8ulF/black#18|10880
+KWUOu|rnb5/pppp2kp/3b2B1/3q4/6Q1/2P1P3/PPK1Nr1P/R5R1 b - -|h7g6 g4g6 g7f8 a1f1 d5f5 g6f5 f2f5 f1f5|2257|cnabascrbg|Russian_Game_Three_Knights_Game|game/yAFGDgTF/black#38|3106
+1Xf35|rnbq1rk1/ppp2ppp/3p1n2/8/1b1PP3/2NN4/PPP1QPPP/R1B1KB1R b KQ -|f6e4 d3b4 e4c3 b2c3 f8e8 c1e3|2262|cnbbaqcqaa|Russian_Game_Other_variations|game/5DA0iB7j/black#14|3798
+UmTiC|r2q1rk1/p4pp1/1p1b1np1/3p2B1/Q2P4/2PB4/P4PPP/1R2R1K1 b - -|d6h2 g1h2 f6g4 h2g3 d8g5 f2f4 g5d8 g3g4|2228|cmaqabcr|Russian_Game_Classical_Attack|game/dov544Bl/black#36|6061
+YcsRw|2k3r1/ppp1rp2/2np1p1p/8/6b1/3P1N2/PPP1BPPP/4RRK1 w - -|g1h1 g8e8 e2d1 e7e1 f1e1 e8e1 f3e1 g4d1|2263|cnarabbfcr|Russian_Game_Cozio_Attack|game/FuZa3BFR#31|2627
+nST1v|rnb1qr2/ppp3k1/3p2p1/3Q2P1/2B5/2P1p3/PPP2PP1/2K4R b - -|e3f2 d5d4 e8e5 h1h7 g7h7 d4h4 h7g7 h4h6|2218|axbibmabasaucr|Russian_Game_Nimzowitsch_Attack|game/zx73WVRf/black#34|5471
+3yeQ0|2k4r/pppr2pp/2p5/4PQ2/3b3q/7P/PPP2PP1/R1B2RK1 w - -|f1d1 h4f2 f5f2 d4f2 g1f2 d7d1|2203|cnarcqab|Russian_Game_Stafford_Gambit|game/9Miku8RJ#37|1735
+BjkDO|rn4kr/1pb3p1/2p1n3/p2p1N1p/3P4/2P5/PP3PPP/R1B1R1K1 b - -|g7g6 e1e6 g6f5 e6e8 g8g7 e8e7 g7f6 e7c7|2257|cmaoapabcr|Russian_Game_Italian_Variation|game/Cly9sYRC/black#36|1731
+777ts|r3k2r/ppp2pp1/2p2n2/4q2p/4P1b1/2BP3P/P1P1BPP1/1N1Q1RK1 b kq -|e5g5 c3f6 g7f6 h3g4|2238|cmabcp|Russian_Game_Stafford_Gambit|game/bq2WuQph/black#26|1407
+Q56nh|r4rk1/ppp2ppp/2p5/8/3P4/3B1q2/PPP5/RNB1Q2K w - -|h1g1 f8e8 e1h4 f3d1 g1g2 d1c1|2289|cmaoapcqab|Russian_Game_Stafford_Gambit|game/ZSHaVhVL#29|1474
+ipH49|rnb2rk1/pp3ppp/2p2q2/3pN2Q/8/2PPR3/PP3PPP/R1B3K1 b - -|b8d7 e3h3 h7h6 e5g4|2266|cnabbfcp|Russian_Game_Three_Knights_Game|game/0qXayfJT/black#24|1347
+xx4HW|r5k1/1bpq1ppp/1p1p1n2/p1nP2N1/2P1N3/8/PPB1QPPP/R5K1 b - -|a8e8 e4f6 g7f6 e2h5 f6g5 h5h7|2289|cnarcqabau|Russian_Game_Classical_Attack|game/CALJnuNS/black#38|860
+hThR0|r5k1/p1pbrp2/1pn4p/4P1p1/5B2/2PB2R1/P1P3PP/4R1K1 w - -|f4g5 h6g5 g3g5 g8f8 d3h7 e7e8|2248|cmcqab|Russian_Game_Three_Knights_Game|game/01JPut6b#37|306
+45IK8|r4rk1/pp4pp/2p3q1/4bp1b/6P1/6BP/PPP1BP2/R2QR1K1 b - -|f5g4 e2c4 g8h8 e1e5|2213|cnamcsabcp|Russian_Game_Other_variations|game/M68pHj72/black#38|1822
+uXQiL|r1q1k3/1pp1bp2/p2p2rp/P2Pp3/4n3/2P2N2/P4PP1/RNBQ1RK1 w q -|d1d3 c8h3 c1g5 g6g5 f3g5 h3d3|2235|cncqabas|Russian_Game_Italian_Variation|game/tMlmAsPO#35|905
+5joBQ|4rrk1/pp2n1p1/1bpqpn1p/3p4/3P3B/2P5/PPB1QPPP/RN2R1K1 w - -|e2e6 d6e6 e1e6 e7g6 c2g6 e8e6|2241|cmamcqab|Russian_Game_Other_variations|game/sbUW3W8B#35|212
+x3ieZ|4rrk1/ppp1b1pp/2npRn2/8/8/3B4/PPPP1PPP/RNB3K1 w - -|d3b5 c6d4 b5e8 f8e8 e6e1 d4c2|2222|cmapcqabau|Russian_Game_Other_variations|game/A8FVLTw6#27|3003
+EWjTP|rn2kb1r/ppp3pp/3qbp2/3Np3/2BPQB2/8/PPP2PPP/R3K2R b KQkq -|e6d5 c4d5 c7c6 d5b3|2232|cmbbabascp|Russian_Game_Damiano_Variation|game/HoxNCJhw/black#20|248
+c61Ij|2kr3r/ppp2bp1/1b3p2/2p2q1p/3P1B1P/2P2BP1/PP2QK2/RN2R3 w - -|d4c5 b6c5 f2g2 h8e8 f3b7 c8b7|2238|cncqab|Russian_Game_Stafford_Gambit|game/j4zY3LQH#35|286
+xwz5i|rnbqkb1r/ppp2ppp/8/3pN3/3Pn3/2N5/PPP2PPP/R1BQKB1R b KQkq -|c7c6 c3e4 d5e4 f1c4|2205|cnaacp|Russian_Game_Modern_Attack|game/pUEpt3ko/black#10|261
+IEkQ5|r1br2k1/p1p2ppp/1p3n2/2pN4/2B1P3/8/PPP2RPP/5RK1 b - -|f6e4 f2f7 c8e6 d5e7 g8h8 c4e6|2231|cnamarcqab|Russian_Game_Stafford_Gambit|game/6cPT0W35/black#26|1078
+6ECiV|r1b1r3/ppp2pkp/2np4/3q4/8/2PBB2P/PPPQ1P2/2K3R1 b - -|g7h8 e3d4 c6d4 d2h6 e8e1 g1e1|2281|cmaycqabau|Russian_Game_Nimzowitsch_Attack|game/EnncJugg/black#30|263
+6mAl4|1r3r1k/2pp2pp/B7/4n3/1p2p2q/1P1P3P/P1P3P1/1RBQR1K1 w - -|c1b2 e5f3 g1h1 h4g3|2240|cmabcp|Russian_Game_Three_Knights_Game|game/fNznphPg#37|1625
+tgWIZ|2k1r2r/ppp2p2/2p5/8/3q2Pp/3P1BK1/PPP3P1/R1BQR3 w - -|g3h3 d4d6 e1e5 d6e5 d1e1 e5e1|2291|cncqab|Russian_Game_Stafford_Gambit|game/qc3Dan3J#35|527
+Qkqd6|r1b1k2r/pppp1Np1/2n5/7p/2B1P1nq/2N5/PPPP2PP/R1BQ1K1R w kq -|d1e2 c6d4 g2g3 h4f6 f1e1 d4e2|2259|cmcqaa|Russian_Game_Three_Knights_Game|game/E78gXudb#17|811
+Pclkq|r2qk2r/pp2bppp/3p1n2/2p1n3/4P1b1/2N1BN2/PPP1BPPP/R2Q1RK1 w kq -|e3c5 g4f3 g2f3 d6c5|2221|cmbeaacp|Russian_Game_Three_Knights_Game|game/D3KZ9Vhe#19|452
+kOlko|r4rk1/pppq1pp1/1bnp1n1p/1B1P4/7B/P1N2N1b/1PP2PP1/R2QR1K1 b - -|h3g2 g1g2 d7g4 h4g3|2243|cmaqabcp|Russian_Game_Damiano_Variation|game/t2tJsgqS/black#30|248
+Bj7Up|1r1k1b1r/p1p2pp1/2Bp2b1/4p2p/4P1Pq/3P1Q2/PPP2PK1/R1B2R2 w - -|f1h1 h4h1 g2h1 h5g4 h1g2 g4f3|2266|cnambacqabau|Russian_Game_Italian_Variation|game/HBUZGnKz#31|266
+gR4xC|rn3b1r/ppp2kpp/3p1n2/5b2/3Pq3/5B2/PPP2PPP/RNBQ1RK1 b - -|e4c2 f3b7 c2d1 f1d1|2261|cmaacp|Russian_Game_Other_variations|game/xCd5E4xf/black#16|1195
+QuLSw|r1b1r1k1/ppppbpp1/n6p/1NqN4/2P5/8/PPP1QPPP/R1B2RK1 w - -|b5c7 a6c7 b2b4 c5d6 c1f4 d6e6 e2e6 c7e6 d5e7 e8e7|2256|cmaacr|Russian_Game_Italian_Variation|game/e6RlhgAY#27|1753
+LGTj7|r1b1k2r/ppp2ppp/2p5/2P5/2B1P2q/2P4P/P1P3P1/R1B2RK1 b kq -|h4e4 c4f7 e8f8 f7g6|2214|akcnambaabcp|Russian_Game_Stafford_Gambit|game/LbCY0Jsx/black#22|236
+jRnXu|r3r3/p1pbbkpp/1p1q1n2/1BpP4/8/1QN2P2/PPP1R1PP/4R1K1 b - -|a7a6 b5d7 f6d7 c3e4 d6f4 d5d6|2248|cmambacqab|Russian_Game_Cochrane_Gambit|game/dCSsaK7E/black#36|739
+OaCU0|r1b1r1k1/ppp2ppp/2p5/2b1P3/2Q2P1q/7P/PPP3P1/RNB1KB1R w KQ -|e1e2 e8e5 f4e5 h4c4|2262|cnaacp|Russian_Game_Stafford_Gambit|game/2HilLTkw#23|2627
+CBvE5|r3k2r/ppp2ppp/2p2n2/2b5/3qP1b1/3P2Q1/PPP2PPP/RNB1KB1R w KQkq -|g3e3 d4b4 e3d2 f6e4|2269|cmbcabcp|Russian_Game_Stafford_Gambit|game/9KbhSnZd#15|579
+ANooQ|r2q1k1r/pp3p2/2nb1p1p/1B1p3b/8/2NP1N1P/PP3PP1/R2QR1K1 w - -|c3d5 h5f3 d1f3 c6d4 f3e4 d4b5|2226|cmapcqab|Russian_Game_Other_variations|game/brZVtyvK#31|745
+wAY58|2rq1rk1/pp2bppp/4b3/3pB1N1/2p4P/2P1Q3/PPP2PP1/1K1R3R b - -|e7c5 e3g3 c5f2 g3f2|2224|cncsabbfcp|Russian_Game_Nimzowitsch_Attack|game/aggfKmZi/black#34|524
+I7gkx|r1bq1rk1/ppp2ppp/2np4/2b5/8/2PB1N2/PPP2PPP/R1BQ1RK1 w - -|d3h7 g8h7 f3g5 h7g8 d1d3 g7g6|2286|cmbbaqcqaa|Russian_Game_Stafford_Gambit|game/uau6k9Uw#17|338
+bXxGq|r1b1k2r/ppp2ppp/2pb1q2/8/2BPn3/8/PPP2PPP/RNBQ1RK1 w kq -|f1e1 f6f2 g1h1 f2h4 e1e4 h4e4|2278|cnarcqaa|Russian_Game_Modern_Attack|game/nOCeX8Jf#15|247
+owTXs|r3k1nr/pppbqppp/2nb4/8/8/1Q3N2/PPP1BPPP/RNB1K2R b KQkq -|d7e6 b3b7 a8b8 b7c6 e6d7 c6d5|2282|cnapcqaa|Russian_Game_Modern_Attack|game/gUdIUac3/black#20|523
+EUOd9|rn3rk1/ppp2ppp/5q2/5b2/1b2p3/2N2N2/PPPBQPPP/R3KB1R w KQ -|c3e4 f6b2 d2b4 b2a1 e2d1 a1d1 e1d1 f5e4|2283|cmaacr|Russian_Game_Damiano_Variation|game/CLOX6oNp#19|423
+EhRWB|r2qr1k1/ppp3p1/2p4p/2b1p3/4P1n1/3P4/PPPBNPPP/R2Q1RK1 w - -|e2g3 d8h4 h2h3 g4f2|2212|cmabcp|Russian_Game_Italian_Variation|game/lWFygxrW#25|416
+yzjHJ|r2q1rk1/pp3ppp/2pp1b2/4n3/3BBQ2/2P2P1P/PPP2P2/R3K1R1 b Q -|d6d5 d4e5 f6e5 f4e5 g7g6 e1c1|2293|cmchbbcqab|Russian_Game_Nimzowitsch_Attack|game/9piRwPM9/black#30|1410
+qoubc|rnb2rk1/pp3p1p/5p2/2p1N3/3PB3/P1q5/2P1KPPP/R2Q3R w - -|e5f3 f8e8 d1d3 c3d3 e2d3 c5c4 d3c3 e8e4|2240|axcnbcabascr|Russian_Game_Three_Knights_Game|game/lFTaUq9J#25|2179
+CBkWd|r1b2qk1/ppp2p2/8/8/4P1n1/3B3P/PPP2bP1/R2Q1RK1 w - -|g1h1 f8d6 e4e5 d6e5|2240|cmabcp|Russian_Game_Other_variations|game/ZUQHyqRw#29|764
+MnGMS|2kr3r/pp3ppp/2pP4/q1p2b2/1nP5/N7/PP1B1PPP/R2QKB1R w KQ -|d2c3 h8e8 f1e2 f5d3 e1g1 d3e2|2226|cmcqab|Russian_Game_Stafford_Gambit|game/a8t0P1gO#25|369
+hiTXE|r3k2r/2p1bppp/p7/1p1pqb2/8/1BP1B3/P1P2PPP/R2Q1RK1 w kq -|b3d5 e8c8 c3c4 b5c4 d5c4 d8d1|2270|cmchcqab|Russian_Game_Other_variations|game/tDR1x3sQ#31|593
+i32Du|r1b1kb1r/ppp2ppp/7n/4q3/2BpN3/2P2P2/PP4PP/R1BQK2R b KQkq -|f7f5 c3d4 e5e7 c1g5 e7b4 e4d2|2212|cmbbcqaa|Russian_Game_Stafford_Gambit|game/4hYuOKE6/black#22|990
+lhIsR|r1b2rk1/pp3p1p/1q3np1/3pb1B1/7Q/2NB4/PP3PPP/R3R1K1 b - -|e5d4 c3a4 d4f2 h4f2 b6f2 g1f2|2216|cncqab|Russian_Game_Other_variations|game/4ZKPJGGC/black#30|1076
+s3wod|r3k2r/ppp1b1pp/3p4/7q/4PPnn/1BN1B3/PPP2QPP/R4R1K w kq -|f2e2 h4f5 e2g4 h5g4|2200|cmabcp|Russian_Game_Three_Knights_Game|game/ulmK8lOJ#31|910
+gX0Mv|2kr3r/ppp1qpp1/2p5/7p/4P1n1/2PP1Q2/PP4PP/RNB3KR w - -|h2h3 e7c5 g1f1 d8d3|2206|cmabcp|Russian_Game_Stafford_Gambit|game/pDcnTE8h#23|657
+VxNmO|r3r1k1/pp3pp1/3b3p/3N4/3Pn3/2PB1qPb/P1Q2P1P/R1B1R1K1 w - -|d3e4 f3g2 e4g2 e8e1 g2f1 e1f1|2218|azarcqbiblabccau|Russian_Game_Paulsen_Attack|game/3AAakE6k#37|362
+tjwK0|r3q1k1/p1bn1ppp/8/3Q1b2/3P4/3B1N2/PP1n1PPP/R1B3K1 w - -|c1d2 f5d3 a1e1 e8d8|2251|cmbbaqabcp|Russian_Game_Classical_Attack|game/bDFbWIZb#31|3177
+sORa0|r1bq1rk1/1pp2ppp/3p4/p1nPb3/2PNn3/1P6/PBB2PPP/RN1Q1RK1 w - -|f2f3 d8h4 f3f4 e5f4 f1f4 h4f4|2233|cmcqcsab|Russian_Game_Kaufmann_Attack|game/uZBwsdT3#27|454
+wtzFR|r1b1k2r/ppp2pp1/2pq4/2b5/4P1B1/3P2p1/PPP2P1P/RNBQ1R1K w kq -|h2h3 h8h3 g4h3 c8h3|2233|cmaraacpbg|Russian_Game_Other_variations|game/s6rjbYRJ#21|811
+dEyKR|r5k1/ppp3pp/2nq3r/1B1P1p2/4nN2/8/PPP2PPP/R2QR1K1 w - -|d5c6 d6f4 e1e4 f4h2 g1f1 f5e4|2240|cnarcqab|Russian_Game_Other_variations|game/KLIJLhYf#33|912
+WtmMq|rnbq1k1r/ppp2Bpp/3p4/4N3/4n3/2P5/PPP2PPP/R1BQK2R w KQ -|e5f3 d8e7 e1g1 e7f7|2290|cmaacp|Russian_Game_Three_Knights_Game|game/D3POkIk1#15|796
+0BHBN|rn1qr3/ppp3k1/7p/3B1bp1/3PR3/6P1/PPP2PP1/RN1Q2K1 w - -|d1h5 f5e4 h5f7 g7h8 d5e4 e8e4|2233|cmcqab|Russian_Game_Italian_Variation|game/JrqhAu2W#31|1010
+28g5P|rnqb2k1/1p4pp/p1pp1r2/4pN2/N3P3/7P/PPP2PP1/R2Q1RK1 b - -|b7b5 a4b6 c8b7 b6a8|2271|cmabcp|Russian_Game_Three_Knights_Game|game/El9PWRIQ/black#30|871
+J1sif|3r3r/1Qpk1ppp/2p1b3/8/4q3/2P4P/PP3PP1/RN3RK1 w - -|a2a4 e6d5 f2f3 e4e3 g1h1 d8b8 b7b4 b8b4|2205|cnabbfcr|Russian_Game_Stafford_Gambit|game/bEv0i9N4#33|736
+N7foF|2kr3r/ppp2pp1/2p5/8/4n1p1/2qPPN2/P1P1B1P1/R2Q1RK1 w - -|f3h2 g4g3 e2g4 c8b8|2229|cmbbabcp|Russian_Game_Stafford_Gambit|game/I9IiV7Au#29|620
+yFKwS|r4rk1/1p1b1ppp/1p1p4/4q3/P2Nn3/2P2B2/5PPP/R2QR1K1 b - -|e4c3 e1e5 c3d1 e5e7 d7a4 f3d1|2237|cmbecqab|Russian_Game_Other_variations|game/eIxUqihQ/black#36|220
+pfK2r|2r1r1k1/1p1b1ppp/p4n2/3Pp3/P3P3/4Q2P/2q1BPP1/R1B2RK1 b - -|f6e4 e2d3 c2c3 a1a3|2272|cmabcp|Russian_Game_Three_Knights_Game|game/Yfi3wSiz/black#38|1614
+G5ske|N1bk3r/pp1pb1p1/3n2q1/4Q1pp/2B4P/3PR3/PP3PP1/nN1K4 b - -|h8e8 e5a5 b7b6 a5a7|2232|cnabcp|Russian_Game_Italian_Variation|game/54SK8lie/black#34|1605
+Zv0us|r4rk1/pp3ppp/1npb1q2/3p1b2/3P2n1/2P2NP1/PPB4P/RNBQ1RK1 b - -|f8e8 c2f5 f6f5 f3e5|2265|cmabcp|Russian_Game_Italian_Variation|game/BqHkWjqU/black#32|790
+rqVy0|r1b2rk1/1p1p1pp1/p1p4p/q1b1Q3/4P3/2P1N2P/PP2BPP1/R3K2R b KQ -|a5b6 e3f5 f7f6 e5g3 c5f2 g3f2|2212|cncqab|Russian_Game_Other_variations|game/zJVwpuWT/black#30|912
+l5Qw2|r4rk1/ppp1bqpp/2np3B/4p3/8/2P2P1P/PPP1QP2/2KR2R1 b - -|f7f3 g1g7 g8h8 g7g8 f8g8 e2f3|2220|cmbcarcqab|Russian_Game_Other_variations|game/sCgxPSmp/black#34|905
+hkqio|r2qkb1r/pp1b1pp1/1n1p1n1p/8/2p1P3/1QN2NP1/PPP2PBP/R1B1K2R w KQkq -|b3b4 a7a5 b4b6 d8b6|2208|cnaacp|Russian_Game_Three_Knights_Game|game/tdtSrFbT#21|2102
+M2xLn|2k4r/pppr1pp1/5n2/2Q4p/4P3/7P/Pq1B1PP1/2RR2K1 b - -|b7b6 c5c6 c8b8 d2f4|2231|cnabcp|Russian_Game_Stafford_Gambit|game/6J2p6AJW/black#34|202
+q4B7g|r1b1k2N/pppp2pp/8/2q5/2Bnn3/8/PPP3PP/RNBQ2KR w q -|g1f1 c5f5 d1f3 d4f3|2220|cnabcp|Russian_Game_Italian_Variation|game/ZkwWCP5a#19|811
+IGL78|r1b1r1k1/ppp3pp/2p5/5P1q/6n1/2NPB1Q1/PPP3PP/5RKR w - -|h2h3 g4e3 f5f6 h5f7|2267|cmabcp|Russian_Game_Three_Knights_Game|game/7I1MR5cC#33|3267
+I9Fuj|r1b1k2r/ppp2p2/2p5/2b5/3PPpPp/2N4q/PPP1BP2/R2Q1RK1 w kq -|d4c5 f4f3 e2f3 h8g8 f3g2 g8g4 d1g4 h3g4|2290|cnabascr|Russian_Game_Stafford_Gambit|game/rIynh6CS#29|1126
+ZSEiR|r4rk1/pp1b1qpp/2p2pn1/3p4/5P2/1BN3Q1/PPP3PP/3RR1K1 b - -|f8e8 c3d5 c6d5 b3d5 d7e6 e1e6|2244|cmcqabas|Russian_Game_Italian_Variation|game/QS3Hl3Sf/black#36|1887
+LrqKX|r4rk1/ppp3pp/2pb4/8/3P1p1q/2P5/PP1NRPPP/R2Q2K1 w - -|d2e4 f4f3 g2g3 h4h3 d1f1 h3f1|2256|cmarcqab|Russian_Game_Stafford_Gambit|game/SR3VYLeC#33|592
+8CM4c|rnbqr1k1/1ppp1ppp/5n2/p1b3B1/2BNP3/P1N5/1PP2PPP/R2QK2R b KQ -|f6e4 c4f7 g8f7 d1h5 f7g8 g5d8 e4f6 h5e8|2287|cmaxaraaaucr|Russian_Game_Italian_Variation|game/3CSQw9bc/black#16|247
+1tF0Z|r2k3r/ppp2Qp1/2p5/7p/2BPP2q/2N3bb/PPP2nP1/R1B2RK1 w - -|g2h3 g3h2 g1h2 h4h3 h2g1 h3g3|2279|axaobearcqbiblabau|Russian_Game_Three_Knights_Game|game/CKedmGQH#27|8387
+2dfL8|r3k2r/ppp3pp/2n1bp2/3q4/7P/2N1Q3/PPPP1PP1/R1B1K2R b KQkq -|d5g2 e3e6 e8f8 e6h3 a8e8 e1d1|2218|cnbbaqcqab|Russian_Game_Italian_Variation|game/dcfDWREU/black#28|739
+SXEeM|2k2b1r/ppp2ppp/5q2/3r4/1n2R3/8/PPP2PPP/RNBQ2K1 w - -|e4e8 c8d7 d1e2 f8c5|2257|cnbbabcp|Russian_Game_Other_variations|game/daIxcQRd#29|1420
+oXuht|r3k2r/ppp2pp1/2p5/6qp/4P1b1/8/PPP1BKPP/RN1QR3 w kq -|f2g1 a8d8 d1c1 g5c1 e1c1 g4e2|2215|cmcqab|Russian_Game_Stafford_Gambit|game/h6MgyI07#21|414
+2l9wF|rnbq3r/pppp2pk/7p/3NP3/2Q5/5N2/PPP3PP/R1B1K2n b Q -|b8c6 d5f6 d8f6 e5f6|2287|cncsabcp|Russian_Game_Modern_Attack|game/hCD5amiM/black#22|581
+sZEQ5|r1b1k2r/ppp2ppp/2p5/2q5/4PQn1/3PP3/PPP1B1PP/RN2K2R b KQkq -|g4e3 e1d2 e3c2 h1c1|2229|cmayabcp|Russian_Game_Stafford_Gambit|game/gp1P2TdG/black#20|854
+tPiqy|r1bk3N/pppp1Bpp/8/2b1n3/4n2q/5Q2/PPPP1PPP/RNB2RK1 w - -|f3e2 e5g4 h2h3 g4f2 f1f2 c5f2 g1f1 e4g3 f1f2 g3e2|2227|cnambaapabcr|Russian_Game_Italian_Variation|game/a1BmSf8E#19|853
+zvedi|rnb1k2r/pp1pq1pp/2pn1p2/3QN1B1/2B5/2P5/PPP2PPP/2KR3R w kq -|e5c6 b7c6 d5d6 e7d6 d1d6 f6g5|2209|cmcqab|Russian_Game_Three_Knights_Game|game/xOLbLktH#19|307
+SwcoW|r2qr1k1/2p2pp1/bpn2n1p/p3p3/2PbP3/BP3NPP/P3QPB1/RN1R2K1 b - -|f6e4 f3d4 e5d4 g2e4|2213|cmamabcp|Russian_Game_Other_variations|game/pwwf6qTP/black#28|1063
+pe75k|r1bk1b1Q/pppp2q1/2n3p1/6N1/2BP4/2P1R3/PP3PPP/2K4n b - -|c6e7 g5f7 d8e8 e3e7 e8e7 h8h4 g7f6 h4e4 f6e6 c4e6|2256|cmaxabasaucr|Russian_Game_Italian_Variation|game/SISY4YVZ/black#32|225
+m9Rie|r1b1k2r/ppp1qppp/2p5/2b5/2B1P1n1/2N2Q2/PPPP1PPP/R1B1K2R w KQkq -|e1g1 g4e5 f3g3 e5c4|2203|cmapaacp|Russian_Game_Stafford_Gambit|game/NeUNKTZi#15|2739
+y3aja|rnbq1rk1/pp3pp1/2p4p/3N1N2/2B1P1n1/8/PPP2bPP/R1BQR2K b - -|f2e1 d5e7 g8h8 d1g4 c8f5 e7f5|2215|cmarcqaa|Russian_Game_Italian_Variation|game/qhvvkbDt/black#22|307
+2Tfxt|r1b1r1k1/ppp2pp1/2nb3p/3N4/3P4/PN1B2nq/1PP2P1P/R1BQ1RK1 w - -|h2g3 c8g4 d5f4 d6f4 d1g4 h3g4|2242|cmcqaaasaw|Russian_Game_Classical_Attack|game/4BcO752X#35|247
+thSRd|rnbq1rk1/ppp2pp1/3p1n1p/4P1N1/2B5/2PQ4/P1P2PPP/R1B2RK1 b - -|d6e5 d3d8 f8d8 g5f7|2285|cmaacp|Russian_Game_Three_Knights_Game|game/3BYZesAw/black#20|1862
+3MNlT|rn4kr/pp4p1/1qpp3p/4N3/4P3/3Pn1N1/PPP3PP/R2Q1RK1 w - -|d1h5 e3f1 g1f1 d6e5|2275|cmbbambaarabcp|Russian_Game_Three_Knights_Game|game/gtxEE5zp#29|1261
+ow8cJ|rn2r1k1/pp3pp1/1q2bn1p/1N1p4/1b6/PBNQ3P/1BP2PP1/R3R1K1 b - -|b4c5 c3a4 c5f2 g1f1 b6d8 f1f2|2226|cmbbcqab|Russian_Game_Three_Knights_Game|game/jFEcljAL/black#32|972
+OdiWs|r4rk1/ppp3pp/5nb1/3q4/3Pn3/3B1P1P/PP1NQ3/R1B2K1R w - -|f3e4 f6e4 f1e1 e4d2|2204|cnambaabcp|Russian_Game_Classical_Attack|game/1BOHyMGA#35|2330
+wX73g|2kr2nr/Qpp2ppp/2b5/4q3/1b6/4B3/P1PN1PPP/3RR1K1 b - -|g8f6 d2c4 e5d5 d1d5|2288|cnabcp|Russian_Game_Modern_Attack|game/rdt1CeEz/black#30|2101
+Ifaxs|rnb2rk1/ppppbp1p/6N1/7Q/5B2/3B2P1/PqP4P/RN2K2R b KQ -|f7g6 h5d5 g8g7 f4e5 b2e5 d5e5|2211|cmapcqaa|Russian_Game_Modern_Attack|game/UjkIf5wh/black#22|670
+FWcDX|2kr3r/ppp2pp1/2pqbn2/7p/3P4/2P2B1P/PP3PP1/R1BQ1RK1 w - -|d1d3 f6g4 g2g3 g4e5 d3e2 e5f3|2251|cnarcqab|Russian_Game_Stafford_Gambit|game/brp3doUt#27|803
+yaz9a|r3k2r/p1p3pp/q3p3/2bp4/8/1P6/P1P2PPP/RN1QR1K1 w kq -|d1d5 c5f2 g1f2 e8g8|2230|chcnambaarabaucp|Russian_Game_Other_variations|game/Y19G4SN9#33|253
+DqUJQ|r3k2r/ppp2ppp/2p5/2b1n1q1/4P3/2N2B1b/PPPP1PP1/R1BQ1RK1 b kq -|h3g4 d2d4 e5f3 g2f3 g5g6 f3g4|2261|cmapcqab|Russian_Game_Stafford_Gambit|game/VlFjGvDk/black#20|615
+RCYDS|2k3rr/ppp1qp2/2p1bn2/6Bp/3bP3/2NP1Q1P/PPP1BPP1/R3R1K1 w - -|h3h4 g8g5 h4g5 f6g4|2212|cmabaucp|Russian_Game_Stafford_Gambit|game/tjxHZDVz#25|437
+Zr4MA|1k1r1b1r/ppp1qpp1/2np1n1p/8/Q5b1/2PPBN2/PP1NBPPP/R4RK1 b - -|f6d5 a4g4 d5e3 f2e3 e7e3 f1f2|2278|cnaqcqab|Russian_Game_French_Attack|game/ooTTeODE/black#24|923
+drZIl|Qn2kb1r/p1pnqpp1/4b3/4R1p1/2BP4/8/PPP2PPP/RN4K1 b k -|d7e5 a8b8 e7d8 b8d8 e8d8 c4e6|2218|cmaqcqab|Russian_Game_Damiano_Variation|game/J2UAVhad/black#24|629
+7k1Za|rnb1r1k1/ppp3p1/3b3p/3P4/2BqNPnB/3P4/PPP3PP/R2Q1R1K b - -|e8e4 c2c3 g4e3 c3d4 e3d1 d3e4|2217|cmcqaa|Russian_Game_Cochrane_Gambit|game/Ri7gAtps/black#32|608
+xuUTX|r1b1k2r/ppp1bpp1/2p4n/4P1qp/3P4/6BP/PPP1BPP1/RN1Q1RK1 w kq -|b1c3 h5h4 c3e4 g5g6 e2d3 c8f5|2263|cmcqaa|Russian_Game_Stafford_Gambit|game/PzJL6No1#25|758
+m2OHZ|2kr3r/pppn1ppp/3b4/3p4/3P3q/3B1P1P/PPP3K1/RNBQR3 w - -|f3f4 g7g5 d1g4 h4e1|2266|cmabcp|Russian_Game_Other_variations|game/ZfvTxnAD#27|403
+Ltr7q|r4rk1/ppp3p1/2nb2qp/3pp1NB/7P/3P1p2/PPPB1PK1/R2Q1R1N w - -|g2g1 g6h5 h1g3 h5g4|2239|cnaqabcp|Russian_Game_Three_Knights_Game|game/uwuNka5K#33|616
+wxwAo|r1b1k2r/ppp2pp1/2pq4/2b5/3PP1p1/2N4P/PPP2PP1/R1BQ1RK1 b kq -|g4h3 d4c5 d6g6 g2g3 h3h2 g1h1|2201|cmcqabbf|Russian_Game_Stafford_Gambit|game/XaVCggqv/black#22|2272
+tDdim|r2q1rk1/ppp2ppp/1n1b4/7b/3P4/2PB1N1P/P4PP1/R1BQR1K1 b - -|d8f6 g2g4 h5g4 h3g4|2260|cnabcp|Russian_Game_Classical_Attack|game/SdSodUaO/black#28|435
+xoZ38|r1bq1rk1/pppp1ppp/2n2n2/3Np1Q1/4P3/3P1N1P/PPP2PP1/R3KB1R w KQ -|f3e5 f6d5 g5d8 c6d8 e4d5 f8e8|2260|cmcqaaas|Russian_Game_Three_Knights_Game|game/JogyVZBb#21|423
+eYTzg|r1b2rk1/p5pp/1qp2p2/1pnp4/8/1BPNPQ2/PPP3PP/R4RK1 w - -|b3d5 c6d5 f3d5 c5e6|2229|cnbbabascp|Russian_Game_Italian_Variation|game/ONYArzt3#29|1850
+7gT12|2kr3r/pppbqpp1/2pb4/8/2B1P1p1/2NP2Q1/PPP2PP1/R1B2RK1 w - -|c1f4 d6f4 g3f4 e7h4 f2f3 g7g5|2238|cncqab|Russian_Game_Stafford_Gambit|game/Wm0YOmug#25|224
+YnW2F|r2q2k1/p2b1pp1/2pN3p/8/3p4/1P1P4/1PP1RPPP/4R1K1 b - -|d7g4 e2e8 d8e8 d6e8|2241|cmacapcp|Russian_Game_Italian_Variation|game/ipwVRxAP/black#36|304
+JgmJP|rn2k2r/pp2b1pp/5p2/2pp1q2/8/2P2N2/PPP2PPP/R1BQR1K1 b kq -|e8f7 f3h4 f5d7 d1h5|2201|aycnabcp|Russian_Game_Nimzowitsch_Attack|game/bDVaYpCp/black#26|233
+W9xAP|r4rk1/pbq2pbp/1p4p1/2B1n1N1/4B3/2P2Q1P/P1P2PP1/1R3RK1 w - -|f3f4 b7e4 f4h4 h7h6 c5f8 h6g5 h4e4 a8f8|2268|cmcsabcr|Russian_Game_Nimzowitsch_Attack|game/w4zTy8K2#35|1342
+8QL2C|2kr1b1r/ppp1q1p1/2n4p/5p2/2NPn3/1Q3N2/PP3PPP/R1B1R1K1 b - -|c6d4 f3d4 d8d4 c1e3|2274|cmaacp|Russian_Game_Other_variations|game/s1znD1Rf/black#28|468
+dcjq4|r1b1kb1r/ppp2ppp/2p5/4P3/2Bqn3/3P4/PPP2PPP/RNBQK2R b KQkq -|e4f2 d1f3 d4e5 e1f2|2234|cmaacp|Russian_Game_Stafford_Gambit|game/pMCZ94qe/black#14|3040
+EK4Cf|r4rk1/p3bppp/2p1b3/qp2p3/7P/2PBB3/PPP1QPP1/1K1R3R w - -|c3c4 e5e4 d3e4 e6c4 e4h7 g8h7|2262|cnbccqab|Russian_Game_Nimzowitsch_Attack|game/w6myS5mu#31|3137
+kX0f5|rnb1k2r/ppp2ppp/3b1q2/8/5B2/2N2Q2/PPP2PPP/R3R1K1 b kq -|e8f8 c3d5 f6f4 d5f4|2263|cnabcp|Russian_Game_Italian_Variation|game/OxHBDitW/black#24|511
+34sY5|2kr1b1r/ppp2ppp/8/4Pb2/3nNB2/P2B4/1PP2PPP/R3K2R w KQ -|e1c1 f5e4 d3e4 d4e2 c1b1 d8d1 h1d1 e2f4 g2g3 f4e6|2268|cmbbbcamapcsabcr|Russian_Game_Damiano_Variation|game/hwRjbdj0#25|348
+eIjAr|rn3rk1/p1p2ppp/7q/Np4Rb/3p4/3P4/PPPQ1PPP/2K2B1R w - -|g5b5 f8e8 f1e2 h6d2 c1d2 e8e2|2273|cmaxcqabatbf|Russian_Game_Three_Knights_Game|game/oXFnzXQh#31|830
+ADV8D|rnb2r2/pp2qkpp/2p5/2bn4/2B5/8/PPPP1PPP/RNBQR1K1 b - -|e7g5 d2d4 g5h4 c4d5 c6d5 d4c5|2262|cmcqaa|Russian_Game_Italian_Variation|game/o7CAkzin/black#20|2304
+ajbXg|r1b1k2r/pppp1p1p/6p1/2b1P3/2B1n2q/5QP1/PPPP3P/RNB1K2R b KQkq -|e4g3 c4f7 e8d8 h2g3|2255|akcnbeaacp|Russian_Game_Stafford_Gambit|game/y7PlO9Js/black#18|1552
+I6qsw|r4rk1/ppp1b1pp/4b3/2P1Pp2/q7/2P1B1P1/PP2QP1P/1K1R1B1R w - -|b2b3 a4e4 e2c2 e4h1 f1c4 h1c6|2239|cmapcqab|Russian_Game_Stafford_Gambit|game/6mEZxoi7#33|2836

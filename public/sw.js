@@ -1,5 +1,5 @@
 /* ChessCheck Service Worker: Offline-Modus, schnelle Starts, Benachrichtigungen. */
-const VERSION = "v21";
+const VERSION = "v22";
 const STATIC = `static-${VERSION}`;
 const PAGES = `pages-${VERSION}`;
 const DATA = `data-${VERSION}`;
@@ -41,7 +41,7 @@ self.addEventListener("message", (event) => {
 
 const isStatic = (url) =>
   url.origin === self.location.origin &&
-  /^\/(_next\/static|piece|sounds|icons|engines)\//.test(url.pathname);
+  /^\/(_next\/static|piece|sounds|icons|engines|puzzles)\//.test(url.pathname);
 
 const isAsset = (url) =>
   url.origin === self.location.origin &&
@@ -49,7 +49,7 @@ const isAsset = (url) =>
 
 const isData = (url) =>
   (url.origin === self.location.origin &&
-    /^\/api\/(me|stats|analyses|friends)/.test(url.pathname)) ||
+    /^\/api\/(me|stats|analyses|friends|puzzles)/.test(url.pathname)) ||
   url.hostname === "api.chess.com" ||
   (url.hostname === "lichess.org" && url.pathname.startsWith("/api/"));
 

@@ -1,0 +1,200 @@
+EVyPL|r2k3r/p3nppp/1q2p3/1NbpP3/Q2N1P2/3bB3/PP4PP/R4RK1 w - -|f1e1 d3b5 d4b5 c5e3|1800|cnabcp|Caro-Kann_Defense_Advance_Variation|game/GfwNRKvd#31|1452
+cLyvK|2r1k2r/pp3ppp/2nbp1b1/q5N1/3Pp1P1/P1N1B2P/1PPQ1P2/2KR3R w k -|g5e4 d6a3 b2a3 a5a3|1812|cmabatcp|Caro-Kann_Defense_Other_variations|game/pXIdKbBQ#29|2500
+wMxmS|2rq2k1/1p2r1Pp/p2bpp2/3pNn1Q/3n1P2/1BN5/PPP4P/R1B2R1K w - -|e5g6 h7g6 h5h8 g8f7 h8d8 c8d8|1890|cncqab|Caro-Kann_Defense_Hillbilly_Attack|game/ErYc9yji#33|1073
+B2NzN|rn2kb1r/pp2pppp/2p2n2/5b2/3qP3/2N5/PPPN2PP/R1BQKB1R b KQkq -|f6e4 d2e4 d4d1 e1d1|1836|cmaacp|Caro-Kann_Defense_Other_variations|game/NK5XKX1c/black#14|1092
+Pt6b7|r1bqk2r/pp2nppp/4p3/1NnpP3/8/P4Q2/1PP2PPP/R3KBNR b KQkq -|d8a5 b2b4 a5b5 f1b5|1808|cmbbapaacp|Caro-Kann_Defense_Advance_Variation|game/dakYonTr/black#20|1709
+RZZIp|r1bq1r2/pp1n2kR/5bB1/4p3/3p1B2/1QP2N2/PP3PP1/R3K3 b Q -|g7g6 b3c2 d4d3 c2d3 e5e4 d3e4|1892|aocqbiblab|Caro-Kann_Defense_Other_variations|game/0p8WwZDz/black#32|1237
+jqTKV|3rkb1r/pR3ppp/2n1p3/1B1nP3/5Bb1/2q2N2/P4PPP/1Q3RK1 b k -|d5f4 f1c1 f4e2 b5e2|1803|cmabcp|Caro-Kann_Defense_Advance_Variation|game/Y74f3SoT/black#32|3993
+PsTLo|r2q1r2/pp1b1p1k/1b2pn2/4N1Q1/3p3P/1P6/1PP1NPP1/2KR3R b - -|f8g8 e5f7 g8g5 h4g5 h7g8 f7d8|1861|cmambaaocqabau|Caro-Kann_Defense_Hillbilly_Attack|game/DiH8zoFw/black#34|3470
+91sgX|rn3QBr/pp1kp3/1qpp4/6bp/3PP2R/2N5/PPP2PP1/R3K3 b Q -|g5h4 g8e6 d7c7 f8h8 b8d7 h8a8|1885|cmamcqab|Caro-Kann_Defense_Other_variations|game/ZXFj0RNF/black#30|1029
+HRClh|5rr1/p2nk2p/1p2pq1p/3p3Q/3P1b2/5N2/PPPN1PPP/R3R1K1 w - -|a1d1 f4d2 d1d2 f6f3 h5f3 f8f3|1846|cmamcqabas|Caro-Kann_Defense_Advance_Variation|game/uRzwu8hy#37|165422
+GkWFN|rn2k2r/pp2qpp1/5n1p/3pQ3/1b6/1BNP1b2/PPP2PPP/R1B1K2R w KQkq -|e5e7 e8e7 g2f3 d5d4 e1f1 d4c3|1845|cmcqaa|Caro-Kann_Defense_Hillbilly_Attack|game/pdahk1Fl#21|16158
+gShOL|r3k2r/p3bppp/2p1pn2/6q1/3PN3/8/PPQ2PPP/R3K2R b KQkq -|g5g2 c2c6 e8f8 c6a8 f6e8 e1c1|1823|cmchbbapcqab|Caro-Kann_Defense_Panov_Attack|game/3awH8LFb/black#30|14661
+CxGnA|r2qk2r/pp2nppp/2nbb3/1B1N4/3P4/PQ3N2/1P3PPP/R1B1R1K1 w kq -|c1g5 e6d5 b3d5 d6h2 g1h2 d8d5|1825|cmamarcqab|Caro-Kann_Defense_Other_variations|game/tIbaZCxZ#27|140492
+YZWuw|r3k2r/1p3ppp/p1n1pn2/2b5/1qB5/4BP2/P1QN1P1P/1R3RK1 b kq -|b4a5 d2b3 a5a4 e3c5|1855|cmabcp|Caro-Kann_Defense_Other_variations|game/7f3BgNRk/black#32|19210
+xxPeE|7r/pp2kp2/2nqpnp1/3p2N1/3P2Pr/2P2Q1P/PP1N1P2/4RRK1 w - -|d2b3 h4g4 f3g4 f6g4|1866|cmarabcp|Caro-Kann_Defense_Exchange_Variation|game/a0eYB4X2#33|1829
+uVvqC|r3kb1r/pp2nppp/1qn1p3/3pPb2/3P4/N2B1N1P/PP3PP1/R1BQ1RK1 b kq -|c6d4 f3d4 f5d3 d1d3|1826|cnaacp|Caro-Kann_Defense_Advance_Variation|game/8sLa3ati/black#20|6257
+PqyQM|r3k2r/1p3pp1/p1nQpn1p/q7/2P5/2PB3P/P4PP1/3RR1K1 b kq -|a8d8 e1e6 f7e6 d3g6|1832|bibkabaucp|Caro-Kann_Defense_Other_variations|game/BtknPlvs/black#36|4482
+ksrWi|r4rk1/p3nppp/1q2p3/3pP3/5P2/3Q4/PP1N2PP/2R2R1K b - -|b6b2 c1b1 b2a2 b1a1|1875|cmabcp|Caro-Kann_Defense_Advance_Variation|game/oZH8Yg4Y/black#32|1547
+wTn7y|r2q1b2/pp1kp1p1/4pr2/2pp2NQ/3P3P/N7/PP3n2/R1B1K2R w KQ -|h5e2 f2h1 e2b5 d7c8|1872|cmbbaqabcp|Caro-Kann_Defense_Advance_Variation|game/abCcylOX#33|4055
+m6nF2|1r2kbnr/1p3ppp/p1q1p3/1N5b/Q2P4/5N1P/PP2BPP1/R3K2R b KQk -|a6b5 e2b5 h5f3 g2f3|1860|cmabascp|Caro-Kann_Defense_Accelerated_Panov_Attack|game/rO3H5jOT/black#26|1818
+nUkiU|r3k2r/1p3pp1/1q2p2p/2PpBn2/p7/2P5/PPQ2PPP/R3R1K1 b kq -|b6c5 c2f5 e6f5 e5d6 e8d7 d6c5|1880|cmambacqabau|Caro-Kann_Defense_Other_variations|game/XwHGHS6f/black#36|7830
+5vpep|1br2rk1/1p2qppp/p3pn2/n2p2B1/P2P4/2NB1QPP/1PP2P2/R3R1K1 b - -|h7h6 c3d5 f6d5 g5e7|1852|cnabcp|Caro-Kann_Defense_Other_variations|game/uFOQnWbn/black#34|7910
+F7TXQ|r3kb1r/ppqnppp1/2p2np1/4N3/3P1B2/8/PPP2PPP/R2QR1K1 b kq -|c7b6 e5c4 e8c8 c4b6|1855|cmaacp|Caro-Kann_Defense_Classical_Variation|game/sfO4eM0w/black#24|2208
+9xLVT|r2qkb1r/1p3pp1/p1n1pn1p/3p4/3P2b1/1QPB1N2/PP1N1PPP/R1B2RK1 w kq -|b3b7 c6a5 d3b5 a6b5|1809|cmabcp|Caro-Kann_Defense_Exchange_Variation|game/J1cSFKAv#19|3756
+fstKK|r1b1kb1r/pp2pppp/5n2/8/3n1B2/2N5/PP3PPP/2KR1BNR b kq -|d4c6 c3b5 c8d7 b5c7 e8d8 c7a8|1812|cmapcqaa|Caro-Kann_Defense_Panov_Attack|game/XHYv0oXM/black#18|7220
+fAI6G|r1bq1r1k/pp4pB/2nb1p2/3p2N1/3P3P/8/PP1BQPP1/R3K2R w KQ -|e2h5 d8e8 h5e8 f8e8|1891|cmcsabcp|Caro-Kann_Defense_Panov_Attack|game/ac71MGfp#31|11597
+6uzmn|r2qk1nr/pp3ppp/8/1Nb5/P2n4/3PpB1P/1PP3P1/R1BQK2R w KQkq -|b5d4 d8h4 g2g3 h4g3 e1f1 g3f2|1836|aoapcqbiblaa|Caro-Kann_Defense_Other_variations|game/2KR3LJRS#27|4687
+JOoRf|r4r1k/1pqn1ppp/2p1bp2/8/p1PP1b2/P2B1N1P/1P2QPP1/R1B2R1K b - -|f8e8 e2e4 f6f5 e4f4 c7f4 c1f4|1870|cncqab|Caro-Kann_Defense_Tartakower_Variation|game/3aahMGWZ/black#32|9601
+6rWst|r2qkb1r/1b3ppp/p3pn2/1p2N3/8/3B4/1PPPQPPP/R1B1K2R w KQkq -|d3b5 a6b5 e2b5 f6d7 a1a8 b7a8 e5d7 d8d7 b5b8 d7d8|1870|cmcsaacr|Caro-Kann_Defense_Two_Knights_Attack|game/MMbNnptt#25|6304
+fFkzs|3rk2r/1p2np2/2p3bp/p3b3/PqpP4/RP6/NBP2PPP/3QR1K1 b k -|d8d4 b2d4 b4a3 d4e5|1807|cmabcp|Caro-Kann_Defense_Advance_Variation|game/Be0BmPrT/black#36|5358
+CzC2J|r3k1nr/pp3pp1/1q2p1p1/2bp4/N2n2P1/4B2P/PPP2P2/R2QKB1R b KQkq -|b6b4 c2c3 d4f3 d1f3 b4a4 e3c5|1813|cmbbapcqab|Caro-Kann_Defense_Two_Knights_Attack|game/7LaG2O4O/black#26|2517
+4mLkk|rn3rk1/1p2b1pp/p1p1p3/3pP2q/PP1n2P1/2P2N2/3NKQP1/R1B2B1R w - -|f3d4 f8f2 e2f2 h5h1|1818|cmaacp|Caro-Kann_Defense_Advance_Variation|game/tIbeqCwB#31|3089
+c0mdc|2rq1rk1/pp1nbppp/4pn2/1Q1pN1B1/3P4/2N5/PPP2PPP/R3R1K1 b - -|d8b6 e5d7 b6b5 c3b5|1813|cnapabcp|Caro-Kann_Defense_Exchange_Variation|game/NQyyUGQm/black#24|3304
+YL86D|r3k1nr/pp1nbpQ1/2p5/q5p1/8/5B2/PPP2PPP/R1B1R1K1 w kq -|e1e7 e8e7 g7g5 a5g5|1899|cmaqabcp|Caro-Kann_Defense_Main_Line|game/g1xb8uP7#25|1163
+ykAvO|r2qkbnr/pp1n1ppp/4p3/3pP3/3B4/1P1Q1N2/P1P2PPP/RN2K2R b KQkq -|d7c5 d4c5 f8c5 d3b5 d8d7 b5c5|1819|cmapcqaa|Caro-Kann_Defense_Advance_Variation|game/lA5lonMp/black#18|21124
+cog75|r1bqr1k1/pp1nppbp/2p2np1/8/2B5/P1NP1N2/1PPB1PPP/R2Q1RK1 b - -|b7b6 c4f7 g8f7 f3g5 f7g8 g5e6 c8a6 e6d8|1895|axcnaraaauawcr|Caro-Kann_Defense_Two_Knights_Attack|game/CS2dGE5x/black#20|3752
+qZdrp|1qQ1k1nr/rP1n1pp1/p3p2p/3pP1b1/8/5N1P/PPP2PP1/RN3RK1 b k -|e8e7 f3d4 b8b7 d4c6 b7c6 c8c6|1863|cnapcqab|Caro-Kann_Defense_Other_variations|game/IO7EWsPx/black#32|4859
+a4Rnw|r2qk2r/pp1b1pp1/2nb1n2/3BpP1p/8/3P4/PPP1N1PP/RNBQ1RK1 w kq -|c1g5 d8b6 g1h1 f6d5|1851|cmaacp|Caro-Kann_Defense_Hillbilly_Attack|game/t2Ce7E43#21|18755
+sjsBF|3rr1k1/pp2pp1p/6pb/5nB1/2Bn2P1/2N4P/PPP2P2/2KR3R w - -|f2f4 h6g5 f4g5 f5e3|1837|cmabcp|Caro-Kann_Defense_Two_Knights_Attack|game/WtbxjUOH#31|10050
+xLuR7|1r2k2r/p2nnppp/3q4/8/4Q3/8/P1P2PPP/3RR1K1 b k -|d7f6 e4a4 d6d7 d1d7|1818|cmabcp|Caro-Kann_Defense_Other_variations|game/cl8Q9AKh/black#36|20459
+GFmQg|2rq1rk1/pp3ppp/3bp1n1/3p1n2/3P4/2P2BB1/PPQNRPPP/5RK1 w - -|g3d6 f5d4 d6f8 d4c2|1890|cmabcp|Caro-Kann_Defense_Other_variations|game/IoM9kQAR#33|11048
+7afQV|2r2bk1/pp3ppp/2n1p1b1/qB4P1/3PpB2/1QP4P/PP3P2/R3K2R w KQ -|h3h4 c6d4 b3a4 a5b5 a4b5 d4b5|1825|cmcqabas|Caro-Kann_Defense_Other_variations|game/IHifMs9k#35|12634
+cdxcl|2kr3r/pp1n1pp1/1qp1pn2/7p/8/2Q1B1P1/PP2B1P1/3R1R1K b - -|f6d5 d1d5 e6d5 e3b6|1849|cnabascp|Caro-Kann_Defense_Classical_Variation|game/aXYf2tsj/black#38|5331
+Fy6hR|2kr2nr/pp6/1qpbPn1p/3pN1pb/8/6BP/PPPNB1P1/R2QKR2 w Q -|e2h5 b6e3 d1e2 e3g3|1834|cnapaacp|Caro-Kann_Defense_Other_variations|game/1PWHGoVF#33|13982
+4Df47|r3kb1r/p5pp/2p1ppb1/3q4/3P2P1/2P3BP/PP2NR2/R2Q2K1 b kq -|f8d6 c3c4 d5c4 g3d6|1850|cmbcabcp|Caro-Kann_Defense_Exchange_Variation|game/w4yFtcMM/black#34|20531
+cq7H8|r3k2r/p4ppp/b3p2n/2ppP1N1/5Q2/1PB5/q1P2PPP/2KR3R b kq -|e8g8 c1d2 a6d3 d2d3|1811|cmabcp|Caro-Kann_Defense_Advance_Variation|game/O0si8yFv/black#30|2614
+pmBBg|2k3r1/pp1nQp1p/2p2p1b/8/2B5/1P3P1P/PBPP1q2/2KR4 w - -|c4f7 f2d2 d1d2 g8g1 e7e1 g1e1|1871|cqbiblabasatau|Caro-Kann_Defense_Two_Knights_Attack|game/L2xHvHKi#31|1632
+E0cax|r4rk1/3n1ppp/b3p3/p1qp4/Pp4nB/1B1P1N1P/1PPQ1PP1/2KR3R b - -|g4e5 f3e5 d7e5 d3d4 e5d3 d2d3|1896|cnapcqab|Caro-Kann_Defense_Other_variations|game/3Fl2ifuu/black#36|3243
+enuLA|r2qkb1r/pp2pppp/2n2n2/1B1p4/5B2/2N2Q1P/PPP2PP1/R3K2R w KQkq -|c3d5 d8d5 f3d5 f6d5 b5c6 b7c6|1829|cncqab|Caro-Kann_Defense_Exchange_Variation|game/pocdH3MX#19|1490
+XyY6f|r3kb1r/pp3ppp/4p3/3p1QB1/3q4/1P6/P1P2PPP/RN2R1K1 w kq -|b1a3 d4a1 e1a1 e6f5|1809|cnabcp|Caro-Kann_Defense_Exchange_Variation|game/YNRJkE2i#25|2832
+DDw2X|r2qkb1r/pp3ppp/2n1pn2/8/2BP2b1/2N2N2/PP3PPP/R1BQK2R b KQkq -|c6d4 d1d4 g4f3 d4d8 e8d8 g2f3|1839|cncqaa|Caro-Kann_Defense_Hillbilly_Attack|game/8dC9Fb3L/black#18|5745
+UZYU9|r2qk2r/pp1bbppp/2n1p3/1B1p4/3PnB2/2NQ1N1P/PPP2PP1/R3K2R w KQkq -|c3e4 d5e4 d3e4 d8a5 f4d2 a5b5|1862|cmapcqab|Caro-Kann_Defense_Other_variations|game/wggExtBu#19|16972
+yseO0|r4rk1/pp4pp/4pnp1/3p4/1q1n2B1/P1N5/1PP2PPP/R2QR1K1 b - -|b4b6 c3a4 b6c6 d1d4|1891|cmabcp|Caro-Kann_Defense_Other_variations|game/r4dPECz1/black#30|5460
+7wgET|rn2k2r/pp3pp1/2p1p2p/8/1b2N2q/1P2BQ2/1P3PPP/R4RK1 b kq -|a7a6 a1a4 e8g8 a4b4|1874|cmabcp|Caro-Kann_Defense_Other_variations|game/lUaOSobU/black#30|1991
+vrM4a|2kr4/pp1n1p2/2p2p2/4q3/5B2/2P2QP1/PP4P1/2KR1B1r b - -|e5h5 f3c6 b7c6 f1a6|1836|bibkabataucp|Caro-Kann_Defense_Classical_Variation|game/3UIq72re/black#38|13204
+LhDmz|2kr3r/pp3pp1/2p2n2/7p/1b6/2N1BNP1/PPP1QK1P/3R1B1q b - -|h8e8 f1h3 f6g4 h3g4 h5g4 d1h1|1888|cncqab|Caro-Kann_Defense_Maroczy_Variation|game/pVlDQy9d/black#34|5001
+GWbHF|r1bq1b1r/pp2pk2/2p1p1pp/3nP3/2P5/3B4/PP3PPP/R1BQ1RK1 b - -|d5b4 d3g6 f7g6 d1d8|1808|cnamaacp|Caro-Kann_Defense_Karpov_Variation|game/RDb2FALX/black#24|10661
+OOGLA|r4rk1/pp2bpp1/2p1p2p/3q4/3P1B2/2PQ1N2/PP3PPP/R5K1 b - -|e7d6 c3c4 d5f5 d3f5 e6f5 f4d6|1841|cmcqab|Caro-Kann_Defense_Classical_Variation|game/ab9XwX6q/black#34|2343
+YmSlg|r2k1b1r/pp2pPp1/1np2n2/3p2B1/1P1P2qp/2N2N2/P1P2PB1/R2QR1K1 w - -|g5f6 h4h3 f3h4 h8h4 d1g4 h4g4|1850|cmcqabas|Caro-Kann_Defense_Campomanes_Attack|game/mziYVwfE#33|10764
+Sa4ix|Q4rk1/1b2n1bp/1p1q2p1/nPp1p1B1/3pP3/5N1P/PP2BPP1/R2R2K1 w - -|e2c4 g8h8 a8f8 g7f8|1886|cmbbabcp|Caro-Kann_Defense_Accelerated_Panov_Attack|game/rlLi1MvA#37|1840
+Xo43N|r4rk1/pp3p1p/3bpp2/8/2qnN1b1/P4NP1/1P3P1P/2RQ1RK1 b - -|c4d5 e4f6 g8h8 f6d5 d4f3 g1h1|1876|cmbbapcqab|Caro-Kann_Defense_Panov_Attack|game/YoabYnlz/black#30|2102
+LnNpm|r3k2r/pp1n1pp1/2pbpnp1/q7/3P1P2/2N3P1/PPPBB2P/R2Q1RK1 b kq -|e8c8 c3b5 a5b5 e2b5|1856|cmabcp|Caro-Kann_Defense_Exchange_Variation|game/LlEZZg1O/black#24|1834
+VwyJ4|r3k2r/pp3pp1/2P3bp/qB2p3/6P1/2P4P/P1P2P2/R2QK2R b KQkq -|a5b5 d1d7 e8f8 c6b7 b5d7 b7a8q|1882|ajcmcqabcj|Caro-Kann_Defense_Exchange_Variation|game/9W6PvsH2/black#32|1367
+D3jtI|rn3rk1/pp3pp1/1bp1p3/4Pn1B/1P1PN2q/P3B3/2P2PP1/R2Q1RK1 w - -|g2g3 h4e4 h5f3 f5e3 f3e4 e3d1|1839|cmaqcqab|Caro-Kann_Defense_Advance_Variation|game/fzFTzNSU#33|10669
+fwplQ|r4rk1/pR2bppp/4pn2/3p2BP/3n4/2qBQP2/P2N1P2/4K2R b K -|e7c5 d3h7 f6h7 e3c3|1850|cmamabcp|Caro-Kann_Defense_Exchange_Variation|game/5iCjL9oo/black#32|1896
+MQCvm|r4rk1/pp3ppp/1qp1b3/3nn1BQ/3pN3/1B6/PPP3PP/R4R1K b - -|e5g6 b3d5 e6d5 e4f6 g7f6 g5f6|1841|cmarcqabau|Caro-Kann_Defense_Maroczy_Variation|game/nz7PjJoW/black#30|2518
+ytArH|2r1kbnr/pp3ppp/4P3/3pq3/8/1P2B3/P3Q1PP/1R3RK1 b k -|f7e6 f1f8 e8f8 e3c5 c8c5 e2e5|1859|cmaxamaocqabau|Caro-Kann_Defense_Advance_Variation|game/aoKxuep7/black#36|16076
+Odbl7|2r2rk1/1p2bppp/pqn5/3Q4/3p4/P2B3P/1PPB1PP1/1R3RK1 b - -|e7f6 d5f5 g7g6 f5f6|1825|cnabcp|Caro-Kann_Defense_Exchange_Variation|game/Sh60EV2B/black#34|1812
+VJjR8|r1q1nr1k/pp1n2p1/4R1pp/3Q4/3P1bPB/2P2N1P/PP1N1P2/5RK1 w - -|d2c4 e8c7 d5e4 c7e6|1823|cmapcsabcp|Caro-Kann_Defense_Exchange_Variation|game/y2znKpbm#35|1592
+mNFAT|3r1rk1/ppq2ppp/2p2n2/8/4P3/2NPQ3/PP4PP/R4R1K w - -|a1d1 c7h2 h1h2 f6g4 h2g1 g4e3|1886|axcnapcqabau|Caro-Kann_Defense_Other_variations|game/OfguaVo7#31|1896
+S9tTv|r6r/ppqk1pp1/2p2np1/8/3P1b2/2N5/PPPQ2PP/4RRK1 w - -|f1f4 g6g5 f4f5 c7h2|1887|cmarcsabcp|Caro-Kann_Defense_von_Hennig_Gambit|game/9hbPRMRf#31|1638
+dX2pu|2r2rk1/p2n1pp1/1p1q1n1p/3P2B1/3P4/1Q3B2/P4PPP/2R2RK1 w - -|g5h4 c8c1 f1c1 d6f4|1837|cmabcp|Caro-Kann_Defense_Exchange_Variation|game/Bx29obK4#33|5955
+bIGw2|2krr3/pp1n1p2/2p1pn1p/4B3/1bPP2p1/1P3NN1/1PK1RPPP/3R4 w - -|e5f6 g4f3 e2e3 d7f6|1826|cmbeabcp|Caro-Kann_Defense_Classical_Variation|game/6X73qtGY#35|2248
+jwLr3|3r1rk1/pp2bppp/2pqpn2/4N3/3P3B/2P4P/PP2QPP1/R3R1K1 b - -|f6d7 e5c4 d6c7 h4e7|1897|cnabcp|Caro-Kann_Defense_Karpov_Variation|game/bX4sbPGo/black#34|14704
+NF80i|2r2rk1/pp3ppp/4pb2/qPPp1b2/P1nP1B2/2N5/4BPPP/R3QRK1 w - -|c3d5 e6d5 e1a5 c4a5|1815|cmaqabcp|Caro-Kann_Defense_Advance_Variation|game/6DZFLpoV#33|2093
+2auei|2r1k2r/1p1bppb1/pnn3p1/7p/7P/5NN1/PPPBBPP1/1K1RR3 b k -|e8g8 d2e3 b6a4 d1d7|1855|cmamcsabcp|Caro-Kann_Defense_Main_Line|game/1zg9iPYZ/black#34|1772
+MkUXu|rn2k1nr/pp3ppp/4p3/1NbpPb2/3B4/5N2/PqP2PPP/R2QKB1R b KQkq -|b2b4 c2c3 b4a5 d4c5|1844|cnbbabcp|Caro-Kann_Defense_Advance_Variation|game/RX19ZCng/black#18|10691
+nWO5a|rn2kbnr/pp3ppp/2p1p3/6B1/4B3/5Q2/PqP2PPP/3RK1NR b Kkq -|b2b4 c2c3 b4b6 d1d8 b6d8 g5d8|1827|cmbbcqaa|Caro-Kann_Defense_Classical_Variation|game/fHcUVv03/black#18|8433
+zMCvv|rn2kbnr/pp2p1p1/2p3pp/8/2qP2Q1/2P3N1/PP3PPP/R1B1K2R b KQkq -|g8f6 g4c8 e8f7 c8b7 c4a6 b7a8|1856|cmcqaaaw|Caro-Kann_Defense_Classical_Variation|game/VeWPgAA1/black#22|2010
+YvlYN|r3kb1r/5ppp/pqp1p3/2ppP3/Q2P2b1/2P1PN2/PP1N2PP/R4RK1 b kq -|f8e7 d4c5 e7c5 a4g4|1813|cmamabcp|Caro-Kann_Defense_Other_variations|game/NXmeNQu7/black#26|10644
+u6rFF|2r2knr/pp4pp/4p1b1/5q2/QN6/1BN5/PP1B1PPP/2KRR3 w - -|b3e6 f5b1|1838|bibjabcoas|Caro-Kann_Defense_Advance_Variation|game/K5xbmOnN#35|5284
+4iZRX|r2qk2r/3nbppp/1pQ1p3/p2p4/1P1P4/5N2/P4PPP/RNB1K2R w KQkq -|f3e5 a8c8 e1g1 c8c6|1859|cmabcp|Caro-Kann_Defense_Exchange_Variation|game/bhbmwVM0#25|3777
+mjePQ|rq5r/Np2kpp1/3bpnp1/4NnB1/Q2P4/8/PP3PPP/R2R2K1 b - -|a8a7 a4d7 e7f8 d7f7|1863|bibkabascp|Caro-Kann_Defense_Accelerated_Panov_Attack|game/nGIzl3tW/black#38|9163
+009XT|rn1qk2r/pp3ppp/3bp1b1/3p4/3Pn2N/3BB3/PPP2PPP/RN1Q1RK1 w kq -|h4g6 d6h2 g1h1 h7g6|1896|cnbeaacp|Caro-Kann_Defense_Exchange_Variation|game/bf23N8Ng#19|17287
+UedAl|rnb2rk1/p4ppp/1pp1pn2/3P2q1/2P5/P2B3R/1BP3PP/R2Q3K b - -|e6d5 b2f6 g7f6 h3g3 g5g3 h2g3|1857|cmcqabas|Caro-Kann_Defense_Two_Knights_Attack|game/XdzXDe0Y/black#36|1295
+uCZ9I|2r1k1nr/1p3p2/p1nqp1p1/3p2QP/3P4/P1N2P2/1PP1N3/2KR3R b k -|g6h5 g5g7 h8h6 g7g8|1880|cnabcp|Caro-Kann_Defense_Exchange_Variation|game/5oGzaRny/black#36|5225
+iFK93|r4rk1/pp3pp1/2p1pn1p/7P/3P4/3Q1N2/PPP2qP1/2KR3R b - -|f2g2 d1g1 g2f2 h1h2 f2g1 f3g1|1804|cmcqabaw|Caro-Kann_Defense_Classical_Variation|game/ZbCh7Vxb/black#36|2371
+MlxgS|r4rk1/p3q1pp/2Q2n2/6B1/2NpP3/3n4/PP4PK/R4R2 b - -|e7e4 f1f6 e4c6 f6c6|1840|cmcsabcp|Caro-Kann_Defense_Maroczy_Variation|game/mnGDdr2f/black#36|16212
+yu3aA|1r1qr1k1/1pbn1ppp/p1p5/2P2p2/3P4/1Q2B2P/PP1NRPP1/R5K1 w - -|a1e1 f5f4 e3f4 e8e2 e1e2 c7f4|1842|cncqab|Caro-Kann_Defense_Tartakower_Variation|game/p1OktbVY#33|3297
+uoZAx|3q1rk1/1p2b1p1/p1r1Rn1p/3p4/3B4/2NB3Q/PPP3PP/6K1 b - -|d8d7 e6f6 d7h3 f6f8 g8f8 g2h3|1882|cmarcqab|Caro-Kann_Defense_Exchange_Variation|game/ZmIGTNpJ/black#36|11919
+6MRtc|r3q1k1/ppb2ppp/2p2p2/2P5/2Qn4/4B2P/PP3PPN/R5K1 b - -|e8e5 h2g4 d4f3 g2f3|1848|cmabcp|Caro-Kann_Defense_Tartakower_Variation|game/Sa2vTUGq/black#36|4518
+SndE3|r1k2b1r/pp2pp1p/2p2p2/q7/8/4BQPB/1PP2P1P/2KR4 b - -|e7e6 f3f6 a5a1 c1d2 f8b4 d2e2|1851|cnbbcqcsctab|Caro-Kann_Defense_Bronstein-Larsen_Variation|game/97IM4KuC/black#32|2032
+s1wGN|rnb1k1nr/pp2ppb1/1q1p3p/2pP2p1/2P1P3/3BBN2/PP3PPP/RN1QK2R w KQkq -|b1c3 b6b2 c3b5 b2a1 d1a1 g7a1|1808|cmcqaa|Caro-Kann_Defense_Other_variations|game/Jrh6RMi0#17|1668
+GJthx|rnb1k1nr/1p2ppbp/p1p3p1/q7/3PNB2/5N1P/PPP2PP1/R2QKB1R w KQkq -|c2c3 a5f5 f4e3 f5e4|1821|cmapcsaacp|Caro-Kann_Defense_Gurgenidze_System|game/dwkQjQzL#15|6303
+KPb1v|r1b2rk1/pp2ppbp/6p1/q1n5/2BNQB1P/2P5/PP3PP1/2KR3R w - -|e4c2 e7e5 f4e5 g7e5|1892|cnapcsabcp|Caro-Kann_Defense_Two_Knights_Attack|game/9Huc4Aq7#27|3424
+y3JPR|r1b1k2r/pp1n1ppp/3b1n2/q2N2B1/3Q4/5N2/PPP2PPP/R3KB1R w KQkq -|c2c3 a5d5 d4d5 f6d5 a1d1 d7b6|1872|cmbbcqaa|Caro-Kann_Defense_Other_variations|game/oiNTQWT9#19|7177
+x47OH|2r2rk1/1p2qpp1/pn2p2p/8/3PQ3/5N2/PP3PPP/2R1R1K1 b - -|b6d5 c1c8 f8c8 e4d5 e6d5 e1e7|1854|cmamcqab|Caro-Kann_Defense_Other_variations|game/KPLA1XCl/black#36|4788
+JwR53|2r1k2r/p2q1ppp/1pn1p1n1/3pP1B1/1P1P4/P7/2B2PPP/R2Q1RK1 b k -|c6d4 c2g6 h7g6 d1d4|1860|cnbeabcp|Caro-Kann_Defense_Advance_Variation|game/bOQId5qy/black#34|7413
+vbeXi|r3k2r/pp1q1ppp/2n1p1b1/1B1pR3/Q1PPnB2/7P/PP3PP1/RN4K1 b kq -|f7f6 c4d5 f6e5 d5c6 b7c6 b5c6|1845|cmcqabas|Caro-Kann_Defense_Exchange_Variation|game/eGnODQ5i/black#30|3232
+5bYxi|r3kb1r/1p3pp1/p3p3/P1PpqnBp/7P/2PQ4/1PN2PP1/R4K1R b kq -|f8c5 a1e1 e5c7 d3f5|1816|cnabascp|Caro-Kann_Defense_Advance_Variation|game/ZAEGdcjj/black#32|2634
+npskD|r1bqkb1r/p4pp1/2n1p2p/2Pp4/3P1Q2/2N2N2/P4PPP/R3KB1R b KQkq -|f8e7 f1b5 c8d7 b5c6|1807|cnaaascp|Caro-Kann_Defense_Other_variations|game/rHlPBrWU/black#24|1317
+NU6yM|rnbq1b1r/pp1k2pN/2p5/3pPp1Q/3P4/8/PPP2P1P/RNB1K2R w KQ -|h7f6 g7f6 h5f7 d8e7|1894|cmabcp|Caro-Kann_Defense_Advance_Variation|game/XNeNTmml#23|1189
+jCADg|r4rk1/2q1bppp/p1p5/2npP3/8/2N1BNPb/PPQ2P1P/R3R1K1 b - -|f8c8 e3c5 e7c5 f3g5|1806|cmabcp|Caro-Kann_Defense_Panov_Attack|game/t6yb1RTr/black#32|7471
+dteaa|3rrnk1/pp1q1ppp/2pbbp2/8/2PP4/4BN1P/PPQ2PP1/1B1R1RK1 b - -|e6h3 g2h3 d7h3 c2f5 h3f5 b1f5|1868|cmcqaa|Caro-Kann_Defense_Tartakower_Variation|game/O9VCkedx/black#30|4936
+CVkxt|r2qk1nr/pp3ppp/2n1p3/3pP3/8/2NQbN2/PPP2PPP/R3K2R w KQkq -|d3e3 d5d4 f3d4 d8d4 e3d4 c6d4|1869|cmapcqab|Caro-Kann_Defense_Advance_Variation|game/HB3qmk3i#19|2196
+LA5nK|rnbq1b1r/pp2pkp1/2p2n1p/8/3P4/5N2/PPP2PPP/R1BQKB1R b KQ -|d8d5 f1c4 d5c4 f3e5 f7g8 e5c4|1821|cmaxapcqaaasau|Caro-Kann_Defense_Alien_Gambit|game/HO2y8Ja5/black#14|6471
+AFOHT|r4r2/pp3pkp/1qp2pp1/2b1nb2/7Q/1P6/P1P2PPP/R1B1RBK1 b - -|g7h8 h4f6 h8g8 c1h6 e5f3 g2f3|1887|cnapcqab|Caro-Kann_Defense_Alekhine_Gambit|game/xslioEvB/black#36|1843
+aLtdy|r4rk1/pp1q2pb/1np1Rn1p/2b5/2N2B2/3P1BP1/PPP1QP1P/R5K1 b - -|d7d4 f4e3 d4d7 e3c5|1837|cmabcpav|Caro-Kann_Defense_Hillbilly_Attack|game/zNxzSbkA/black#34|1797
+hb17O|1k1r3r/pp2p1bp/1qp3p1/3p4/PP2nPB1/2P5/3BQ1PP/1R3R1K b - -|g7c3 d2c3 e4c3 e2e5 b6c7 e5c3|1831|cmapcqab|Caro-Kann_Defense_Advance_Variation|game/8q4Zb2oP/black#36|5335
+JTf7V|r2q1rk1/pp3pp1/2n2n1B/2bp1N2/8/3Q4/PP3PPP/RN3RK1 b - -|g7h6 d3g3 f6g4 g3g4 d8g5 f5h6 g8h7 g4g5|1839|cnaraaascr|Caro-Kann_Defense_Panov_Attack|game/h4LGnLtx/black#26|4098
+eLnu5|rn2kbnr/pp3ppp/2p5/8/3P1qb1/3B1N2/PPK3PP/RNBQ3R b kq -|g4f3 d1e1 f4e4 d3e4|1891|cmaacp|Caro-Kann_Defense_Maroczy_Variation|game/w3Iff9GW/black#20|1025
+eFHDm|r2qk2r/pp3ppp/2n1pnb1/b2pN1B1/3P3P/P1N5/1PPQBPP1/R3K2R b KQkq -|d8b6 b2b4 c6b4 a3b4|1850|cnabcp|Caro-Kann_Defense_Other_variations|game/1teGsKgl/black#24|1333
+PdqFg|rnb1k2r/5ppp/p3pn2/2qpN3/8/R7/1PPBQPPP/4KB1R b Kkq -|c5c2 a3c3 c2b1 c3c1 b1c1 d2c1|1897|cmbbapcqab|Caro-Kann_Defense_Gurgenidze_Counterattack|game/3FXYF8cV/black#26|2267
+AiEAq|r1bq1bnr/pp1kpQ1p/5np1/8/2B5/2N5/PPPP1PPP/R1B1K2R b KQ -|d8e8 c4b5 d7d8 b5e8|1800|cnaacpav|Caro-Kann_Defense_Apocalypse_Attack|game/I787vwo7/black#20|2033
+znWlu|4rk1r/pp3ppp/1b3n2/1q1p1Q2/1P6/P3BN1P/2P2PP1/R3K2R w KQ -|f5d3 b5d3 c2d3 d5d4 f3d4 b6d4|1800|cncqabas|Caro-Kann_Defense_Advance_Variation|game/xSikmcIY#35|5843
+zYAGs|rn1r2k1/p4pp1/1ppNp2p/3n3B/3P3P/2Pq2N1/PPbQ1PP1/R3K2R w KQ -|h5f7 g8f8 d6b7 d8d7 f7e6 d7b7|1816|cmbbapcqabaw|Caro-Kann_Defense_Other_variations|game/JoG5JzJX#35|1105
+mf3FG|r7/pp2kp2/3Np2p/3p2n1/1n1P2Pq/4B2P/PPP1K3/R4BNR b - -|e7d6 e3f2 h4f2 e2f2|1821|cnabcpaw|Caro-Kann_Defense_Exchange_Variation|game/0sWK96dw/black#36|9464
+NgQYe|2rqk2r/1p3ppp/pb2p3/2n1P3/3N1P2/1P3R2/1P1QB1PP/R5K1 w k -|g1h1 c5e4 d2b4 d8d4 b4d4 b6d4|1825|cncqcsab|Caro-Kann_Defense_Advance_Variation|game/G4ZwiFoZ#37|1426
+rWzGr|r3k2r/1p1nbppp/p3p3/1B2P3/2N3b1/1P2B3/1P3PPP/R4RK1 b kq -|g4e2 b5d7 e8d7 c4b6|1821|cmaxabcp|Caro-Kann_Defense_Exchange_Variation|game/Er43Kmh8/black#34|1048
+c4xCk|2kr1b1r/pp1n1p2/2pBppq1/8/3PN2p/3Q3P/PPP2PP1/1K1R3R w - -|g2g3 f6f5 d6f8 f5e4|1823|cmabcp|Caro-Kann_Defense_Bronstein-Larsen_Variation|game/CE53dxQd#33|2820
+tf3Fb|2rqk2r/1p3ppp/p2bpn2/3pQPB1/3P4/2N5/PPP3PP/R4RK1 w k -|g5f6 d6e5 f6d8 e5d4|1863|cmabcp|Caro-Kann_Defense_Two_Knights_Attack|game/vwv3VtBI#27|4917
+zzrqN|r5k1/pp3pp1/2pb1pp1/8/2PP4/2B1rP1q/PPQ4N/R4RK1 w - -|c2g2 h3g2 g1g2 e3e2 f1f2 e2f2 g2f2 d6h2|1872|cmaxaoarabcr|Caro-Kann_Defense_Tartakower_Variation|game/mfXcCJsi#35|4372
+8ewI1|r1b2r1k/1p3pp1/p3pb1p/6q1/4Q3/2NB4/PP3PPP/3RR1K1 b - -|g5f5 e4b4 f8g8 d3f5|1807|cnamabcp|Caro-Kann_Defense_Panov_Attack|game/eGSc4zPL/black#38|17210
+cYB8E|r1q1k2r/p2nbpp1/1p2P1p1/4P3/3p4/1QNB4/PP3PPP/R3K2R b KQkq -|d4c3 e6d7 c8d7 d3b5 e8c8 b5d7|1845|ajaxcncqabas|Caro-Kann_Defense_Advance_Variation|game/8rdsBMpG/black#28|11810
+tt2f2|r2k3r/pR1n1p1p/2Q1bnp1/4p3/4P3/3P4/q3BPPP/1NR3K1 b - -|a2e2 b7d7 f6d7 c6a8 d8e7 a8h8|1842|cmamaocqabav|Caro-Kann_Defense_Two_Knights_Attack|game/YA8Y6AnS/black#38|9565
+GbDl2|rnbq1bnr/pp1pk1pp/2p5/4p2Q/2B1P3/1P6/P1PP1PPP/RN2K1NR b KQ -|g8f6 h5e5|1895|bibjcoaa|Caro-Kann_Defense_Euwe_Attack|game/MkCfFFRx/black#12|4734
+1VDDC|r3kb1r/pp3p1p/2p1pn2/4q3/8/5Q2/PPPBBPP1/R3K2R b KQkq -|e8c8 d2c3 f8b4 c3b4|1805|cncsctabcp|Caro-Kann_Defense_Classical_Variation|game/70qzhIqO/black#32|9078
+dxUJP|r2q1k1r/pp1n1ppp/3b1n2/7b/4B3/5N1P/PPPPQPP1/RNB2RK1 w - -|e2d3 d7c5 d3e3 c5e4|1850|cmaacp|Caro-Kann_Defense_Other_variations|game/iUk26AMd#23|5889
+zLP01|r2qkbnr/1p3pp1/p1n1p2p/5b2/2BP4/1Q3N1P/PP3PP1/RNB2RK1 w kq -|b3b7 c6a5 c4b5 a6b5 b7b5 d8d7|1825|cmapcqab|Caro-Kann_Defense_Panov_Attack|game/C4bK5WwA#19|5674
+4s230|2r2rk1/p4pp1/3b1q1p/3pNp2/8/2P5/PP3PPP/R2QR1K1 w - -|d1d5 c8c5 e5d7 c5d5 d7f6 g7f6|1868|cmcqab|Caro-Kann_Defense_Exchange_Variation|game/CehKe72l#33|1320
+pp9yJ|r3kb1r/pp2pppp/2n5/q7/2BP2b1/2N1PN2/PP4PP/R2QK2R b KQkq -|a5b4 c4f7 e8f7 f3g5 f7e8 d1g4 b4b2 e1g1|1889|akaxchcnbbamaaaucr|Caro-Kann_Defense_Panov_Attack|game/0vUcpoAw/black#20|4020
+sbnEa|r2qr1k1/ppb3p1/2n1pn2/6B1/2BPb3/5N1P/PP3P2/R2QR1K1 b - -|c7b6 e1e4 f6e4 g5d8|1817|cmabcp|Caro-Kann_Defense_Hillbilly_Attack|game/7ZDHmCpl/black#36|3835
+nGeRR|r1bQ1br1/1p1n1kp1/2p2np1/p3p3/8/2N1B3/PPP2PPP/R3K2R w KQ -|d8c7 f6e8 c7d8 f8e7|1804|cmabcp|Caro-Kann_Defense_Endgame_Offer|game/DCuIu9w6#23|3107
+EI0rU|r2q1rk1/1b1n1p2/p3R2p/1p4p1/3P4/P1PQ2B1/B4PPP/R5K1 b - -|f7e6 d3g6 g8h8 g6h6|1878|cnarabascp|Caro-Kann_Defense_Panov_Attack|game/mBjz5jnz/black#38|4393
+Bx0bj|r4rk1/1pbn1pp1/p2qpn1p/3pN3/3P3B/P1N5/1PP2PPP/1R1Q1RK1 b - -|d7e5 d4e5 d6e5 h4g3 e5f5 g3c7|1860|cmcqabav|Caro-Kann_Defense_Hillbilly_Attack|game/xkAePmIt/black#30|3924
+xpm4C|r2q1b1r/pp2kppp/5n2/1BP1N3/3p4/2N5/PP3PPP/R1BKR3 b - -|d4c3 e5d7 f6e4 e1e4|1885|ambabxbibkabcp|Caro-Kann_Defense_Panov_Attack|game/nTY9zQE7/black#24|4601
+QDroo|2r2rk1/5ppp/1p2p3/p2pPb2/nn1P4/1R6/PP1NBPPP/R3N1K1 w - -|a2a3 b4c2 e1c2 c8c2|1873|cmabcp|Caro-Kann_Defense_Advance_Variation|game/0e7IfRSG#37|3765
+OaV3g|r3k1nr/1p3ppp/p1q1p3/b4b2/3P4/P1N2N2/1P3PPP/R1BQ1RK1 w kq -|c3e2 f5c2 d4d5 c2d1 d5c6 d1e2|1876|cmcqaaaw|Caro-Kann_Defense_Other_variations|game/2M5BmC2s#25|16395
+NQjz3|3r1rk1/ppqnBppp/4pn2/2p1N3/3P4/3QR3/PPP2PPP/R5K1 w - -|e3h3 d7e5 e7d8 f8d8 d4e5 d8d3|1884|cncqab|Caro-Kann_Defense_Classical_Variation|game/kx8UhtCG#31|4086
+Af9um|r4rk1/p3b1pp/2p2p2/2Pppb2/1q1P4/1PN3B1/P2Q1PPP/3RR1K1 b - -|e5d4 c3d5 b4d2 d5e7 g8f7 d1d2|1806|cnapcqabau|Caro-Kann_Defense_Panov_Attack|game/n1mus6AG/black#36|13664
+UNfuz|r4rk1/p2n1ppp/4p1n1/2qpP3/8/PRNP1N2/5PPP/3Q1RK1 b - -|d7e5 f3e5 g6e5 d3d4|1809|cmabcp|Caro-Kann_Defense_Advance_Variation|game/GHfeOyoz/black#32|13584
+2z4Wm|r1bq2rk/pp1n3Q/2pb2pB/5p2/3P4/2PB4/PP2NPP1/R3K2R b KQ -|h8h7 h6f8 d6h2 h1h2 d8h4 h2h4|1850|ambacqbiblabca|Caro-Kann_Defense_Tartakower_Variation|game/QZ1jUkJu/black#32|4824
+4Xyob|r1b1kbnB/1p3p1p/1Pp1p3/p1Pp2P1/q7/3B4/4Q1PP/1N2K1NR w Kq -|d3h7 a4h4 e2f2 h4h7|1807|cnapabcp|Caro-Kann_Defense_Advance_Variation|game/7tmyxlqf#31|9891
+sZRBn|r4rk1/pp3pp1/2p1pn1p/3n2q1/3P4/2NB2RQ/PPP3PP/5R1K b - -|g5h5 c3d5 c6d5 f1f6 h5h3 g2h3|1852|cmcqabas|Caro-Kann_Defense_Rasa-Studier_Gambit|game/dwFvkDTG/black#36|2192
+xkEoD|r2qr1k1/1p1n1pb1/p1p1p2p/P2nP1p1/1BQP4/1N3N2/1P3PPP/R4RK1 w - -|f3d2 b7b5 a5b6 d7b6 c4e2 d5b4|1890|cmcqcsab|Caro-Kann_Defense_Advance_Variation|game/x22YJOyf#35|6420
+dUdey|r1b2rk1/pp3ppp/1qn2b2/6NQ/2B5/8/PP3PPP/R1B1R1K1 b - -|f6g5 h5f7 f8f7 e1e8|1878|arbibkaaasaucp|Caro-Kann_Defense_Exchange_Variation|game/jPPUSM2e/black#28|1843
+5NDyz|1r3rk1/pp3pp1/2n1pq1p/3p3b/3P1n2/PQP4P/1P3PP1/RBB1RNK1 b - -|f4e2 e1e2 h5e2 b3c2|1883|cmabaucp|Caro-Kann_Defense_Other_variations|game/tdd8L4OH/black#36|5092
+fosXu|r1b2rk1/1pq2pp1/p3pn1p/3pb3/8/2PB1QNP/PP3PP1/R1B1R1K1 b - -|b7b5 e1e5 c7e5 c1f4|1816|cmabaucp|Caro-Kann_Defense_Exchange_Variation|game/fuQqPTMI/black#32|1091
+2qYWX|r2q1rk1/5pp1/3bp2p/ppB5/8/2P2bN1/PPBQnPPP/R4RK1 w - -|g3e2 d6h2 g1h2 d8d2|1847|cnamarabcp|Caro-Kann_Defense_Karpov_Variation|game/xw5Nz7xS#37|2231
+7syZG|Q4rk1/pn3ppp/nq2p3/3pP3/1P1N4/4B3/P4PPP/RN2K2R w KQ -|d4e6 b6b4 b1d2 f8a8|1836|cmabcp|Caro-Kann_Defense_Advance_Variation|game/W1lbzS2a#31|1774
+dTHEF|r4rk1/pp3pbp/3Bpnp1/n1Np4/3P4/2PB1Q1P/Pq3PP1/R3R1K1 b - -|f8c8 c5a4 b2a1 e1a1|1833|cmabcp|Caro-Kann_Defense_Exchange_Variation|game/dif3oIyK/black#30|1325
+oXiMi|r2q1rk1/1b2bpp1/p3p2p/1p1p4/3Pn2N/2PB2N1/PP2QPPP/R4RK1 w - -|g3e4 d5e4 d3e4 b7e4 e2e4 e7h4|1855|cncqab|Caro-Kann_Defense_Exchange_Variation|game/En62tvMm#33|3958
+O6Cl2|3r1rk1/1bqnbppp/p1p1p3/1p2Pn2/3P1B2/PBNQ4/1P2NPPP/2R1R1K1 w - -|e2g3 d7c5 d3f5 e6f5|1805|cnabcp|Caro-Kann_Defense_Advance_Variation|game/eQKSD1Nx#35|1740
+Q0GBF|r2q1rk1/pp1n1pp1/2pbp2p/8/3PQ2P/2P2N2/PP3PP1/R1B2RK1 w - -|c1f4 d7f6 e4e3 f6d5 f4d6 d5e3|1860|cmcqab|Caro-Kann_Defense_Classical_Variation|game/zbnDYEhx#27|1062
+IAvlJ|3r1knr/1pN1bppp/p7/4Pb2/8/8/PP1B1PPP/R3KB1R w KQ -|f1c4 d8c8 d2a5 e7d8 a5b4 g8e7|1831|cmaycqab|Caro-Kann_Defense_Advance_Variation|game/I7yJX9t3#31|8656
+Nvq5G|2k4r/ppqn1Bpr/2pb2p1/8/P2Pp1n1/2P1Q1NP/1P3PP1/R1B2RK1 w - -|h3g4 h7h1 g3h1 d6h2|1827|arbibkabaucp|Caro-Kann_Defense_Classical_Variation|game/u77BqfJY#35|3364
+4IMVb|3q1rk1/1Q2bppp/4p1n1/2npP3/6r1/2P2NP1/PP3PBP/R1B1R1K1 w - -|b7a7 g4a4 a7a4 c5a4|1852|cmabcpaw|Caro-Kann_Defense_Other_variations|game/BPtARgAE#33|9898
+7tkoU|r2qk1nr/pp3ppp/2n1p3/1B1pPb2/Qb1P4/2N5/PP3PPP/R1B1K1NR b KQkq -|g8e7 a4b4 a7a6 b5c6|1875|cmaaascp|Caro-Kann_Defense_Advance_Variation|game/C3f4zWf1/black#16|4585
+QpuMH|r4rk1/pp1n1ppp/3qp3/3p2Bb/3Pn3/2P2N1P/PP2BPP1/R2QR1K1 w - -|f3e5 h5e2 d1e2 e4g5|1812|cmabcp|Caro-Kann_Defense_Other_variations|game/N79CZ1j0#29|18933
+gqKTU|r3k2r/ppq1bppp/2n1pn2/3p3b/3P4/2PQBN2/PPBN1PPP/R3K2R w KQkq -|e1g1 h5g6 d3e2 g6c2|1823|cnabcpav|Caro-Kann_Defense_Other_variations|game/hHD0Fa8J#21|1091
+WiboB|r1b2rk1/1pq2pp1/p1nbp1np/3p2NQ/3P4/2PB4/PP3PPP/R1B1RNK1 w - -|d3g6 f7g6 h5g6 h6g5|1832|cmaacp|Caro-Kann_Defense_Exchange_Variation|game/pEE9xSZK#25|8485
+BgG1V|r1b1kb1r/pp3p1p/2p1pnp1/q5B1/2BP4/5Q2/PPP1NPPP/R3K2R w KQkq -|c2c3 a5g5 h2h4 g5f5|1843|cmaqabcp|Caro-Kann_Defense_Goldman_Variation|game/2bWaNETS#21|1791
+B7cuY|3rk2r/ppqn1pb1/4pn1p/2p5/3P3P/BPP2N2/P1Q2PP1/R3R1K1 b k -|c5d4 e1e6 f7e6 c2g6|1809|bibkabaucp|Caro-Kann_Defense_Classical_Variation|game/fliUYlOA/black#34|1147
+Fr6u9|rn2k1r1/pp3p1p/4ppb1/2q5/6P1/4QN1P/PPP1BP2/R3K2R b KQq -|c5c2 a1c1 c2c1 e3c1|1848|cnabcp|Caro-Kann_Defense_Two_Knights_Attack|game/CFdXrwtg/black#30|1705
+J8TNK|r2q1rk1/1p2bppp/p7/3p2B1/3nN3/1BR2P2/PP3P1P/3Q1RK1 b - -|d4b3 g5e7 d8e7 d1d5 b3d4 d5d4|1834|cncqab|Caro-Kann_Defense_Hillbilly_Attack|game/YKjjZ6P7/black#32|2278
+AL9QI|r3r1k1/ppq2ppp/3b4/3QN3/3n1B2/8/PP3PPP/R3R1K1 b - -|d6e5 f4e5 c7d8 d5d4 d8d4 e5d4|1878|cnapcqab|Caro-Kann_Defense_Other_variations|game/asGQ4Jh4/black#34|1191
+We1It|3rk2r/1p2nppp/p1n1p3/2qpP3/1PP5/P2Q1N2/3N1PPP/R4RK1 b k -|d5c4 d3d8 e8d8 b4c5|1850|cmabcp|Caro-Kann_Defense_Advance_Variation|game/VbBHUMpP/black#30|3212
+8N4Gt|r5k1/1pq3pp/p1n1R1p1/3Bn1B1/P5Q1/2NP3P/1PP2rPb/R6K b - -|e5g4 e6e8|1826|anbibjabco|Caro-Kann_Defense_Hillbilly_Attack|game/HvAOVaRd/black#36|3848
+ULVnz|r4rk1/1Q3pp1/p2b1q1p/3P4/6b1/P4N2/1P2BPPP/R4RK1 w - -|h2h3 g4f3 e2f3 f6f4 g2g3 f4f3|1874|cncqab|Caro-Kann_Defense_Panov_Attack|game/A9DfYW1q#37|5036
+wItVh|r3r1k1/1pq2ppp/2nb1n2/p2pN2b/P2P1B2/1BP3QP/1P1N2P1/4RRK1 b - -|h5g6 e5g6 e8e1 f1e1 h7g6 f4d6|1825|cncqab|Caro-Kann_Defense_Hillbilly_Attack|game/gJoIFHpX/black#34|1782
+79Qra|r4b1r/pp2kpp1/4p1p1/qBnnP3/3Q4/2N3B1/PP3PPP/R3K2R b KQ -|d5c3 d4d6|1886|bibjabco|Caro-Kann_Defense_Advance_Variation|game/ntxOAhGI/black#28|2084
+lnwLj|r2qkbnr/pp2pppp/2n5/3p4/3P1Pb1/3B1N2/PPP3PP/RNBQK2R b KQkq -|c6d4 f3d4 g4d1 d3b5|1846|cmaaaucp|Caro-Kann_Defense_Other_variations|game/3QbqGHxZ/black#12|19511
+02DAl|1r3rk1/pp1b1ppp/3np3/q2pQ3/3P4/3B1P2/PPP3PP/1K1R2NR b - -|d6c4 d3c4 f7f6 e5d6 d5c4 d6d7|1856|cncqab|Caro-Kann_Defense_Exchange_Variation|game/8AMaRs2L/black#30|1466
+rezDB|2rqk1nr/3n1p1p/ppB3p1/2bpP3/4N1Q1/5P2/PP3P1P/R1B2RK1 w k -|e4f6 g8f6 e5f6 c8c6 f1e1 e8f8|1899|cmbbcqaa|Caro-Kann_Defense_Other_variations|game/Qey2k2mA#29|7773
+5V9Zt|r2k1b1r/pp1n4/2p1Q3/3pP1B1/3n3P/2NP4/Pq3P2/2R1K2R b K -|d8c8 e6e8 c8c7 c3d5|1852|bibkabasatcp|Caro-Kann_Defense_Advance_Variation|game/rkxTEw6J/black#36|1903
+RfEWK|3q3r/p2nkppp/Q2Np1b1/2b1P3/8/5N2/Pr2BPPP/R2R2K1 b - -|d8b6 d6c8 h8c8 a6c8 c5f2 g1f1|1880|cnapcqab|Caro-Kann_Defense_Other_variations|game/ohWJbUKt/black#34|1403
+T07Ul|2krr3/pp1n1pp1/2p1pn1p/q6P/3P1B2/2P3N1/PP2QPP1/1K1R3R w - -|g3e4 a5f5 f2f3 f5f4|1829|cmcsabcp|Caro-Kann_Defense_Classical_Variation|game/8ppuIxH6#33|2464
+upEVc|r1bq2k1/pp2nr1p/2p1p1pQ/2n1B3/2B5/P4P2/1PP1N3/R4K1R b - -|e7f5 h6g6 g8f8 h1h7 f7h7 g6h7|1826|cnbcamarcqab|Caro-Kann_Defense_Maroczy_Variation|game/PMtN03Gi/black#38|2238
+pLBTA|r3k1nr/p4ppp/2p1p3/3pq3/1b6/1PN2Q1P/PB1K1PP1/R6R b kq -|d5d4 f3c6 e8e7 c6b7 e7f6 b7b4|1897|cmapcqab|Caro-Kann_Defense_Advance_Variation|game/b54fgPHm/black#28|1672
+UM6DH|r1b1k2r/pp3pp1/2p1pn2/6q1/5P2/2BQ4/PPP3PP/2KR3R b kq -|g5d5 d3g3 d5h5 g3g7|1875|cmabcp|Caro-Kann_Defense_Other_variations|game/h0bzf33v/black#28|3401
+mq7C8|r2qkbnr/pp2p1pp/1n2p3/3pN3/3Q4/8/PPP2PPP/RNB1K2R b KQkq -|g7g6 e5g6 h7g6 d4h8|1877|cmamaacpaw|Caro-Kann_Defense_Advance_Variation|game/IRE8sFWk/black#18|1725
+kMie4|2r1kbnr/pp1n1ppp/4p3/1B2P3/4p3/2B4P/PPP2PP1/2KR3R b k -|c8d8 d1d7 d8d7 h1d1|1839|cmabasaucp|Caro-Kann_Defense_Other_variations|game/kiW2naBQ/black#30|4074
+i5bnt|r2q1rk1/pp2bpp1/2n1p2p/3p4/1PPPn2B/P2Q3P/3N1PPN/2R1R1K1 w - -|d2e4 d5e4 d3e4 e7h4|1873|cmabcp|Caro-Kann_Defense_Exchange_Variation|game/pQmLM3tg#35|2755
+AgEm7|6r1/pp1qkp1p/2nb1p2/3pp3/3P4/2NQ1N1P/PPP2P2/R4R1K w - -|d4e5 d7h3 f3h2 h3g2|1881|arbibkabcp|Caro-Kann_Defense_Other_variations|game/iBCt4Roo#31|1946
+u5Wmu|r4rk1/1b2bppp/p3p3/1p2q3/3pN3/P2B1Q1P/1PP2PP1/4RRK1 b - -|e7d6 e4d6 e5d6 f3b7|1831|cnamabcp|Caro-Kann_Defense_Other_variations|game/EKycEz7C/black#32|8309
+QYtLv|r2qk2r/pp3pp1/2pbp2p/3nN2P/3P4/5QN1/PPP2PP1/R4RK1 b kq -|d8f6 g3e4 d6e5 e4f6|1818|cmapabcp|Caro-Kann_Defense_Classical_Variation|game/GI8CZX1Z/black#30|1284
+Jl2M8|r4r1k/pp3ppp/1qnb1n1B/3pp3/3P4/P1NB1P1P/1PPQ1P2/1R2K1R1 b - -|f8g8 h6g7 g8g7 g1g7|1883|cmapabcp|Caro-Kann_Defense_Other_variations|game/GNCjHftu/black#28|1293
+iOwaD|2kr3r/pp2nppp/2p1p3/4P3/3q4/5B2/P2BRPPP/R2Q2K1 w - -|d1c2 d4a1 e2e1 a1d4|1839|cmaqabcp|Caro-Kann_Defense_Advance_Variation|game/IEdOcxEx#37|2759
+RGhH4|r4rk1/pp1n2bp/2p1b3/4pp2/4B2N/2P1B1P1/PP3P1P/R2R2K1 w - -|e4f5 f8f5 h4f5 e6f5|1831|cmabcp|Caro-Kann_Defense_Bronstein-Larsen_Variation|game/4xXnnkZE#31|5066
+IJ5Mh|r2q1rk1/pp1n1ppp/2pb1p2/5N2/8/3P3P/PPP1QPP1/R1B2RK1 b - -|f8e8 e2g4 g7g6 f5d6|1802|cncsabcp|Caro-Kann_Defense_Other_variations|game/xNErqrPB/black#24|1761
+SszvC|r1b1k2r/pp2nppp/1qp1p3/3p3P/1bnPPB2/2N2P2/PPP1N1P1/1K1RQB1R w kq -|f4c1 c4a3 b1a1 a3c2|1809|cmbcaaatcp|Caro-Kann_Defense_Other_variations|game/okD54hIl#25|1712
+Vf9gA|r4rk1/ppq1bppp/2n5/3Q4/8/2PB3P/P4PP1/R1B1R1K1 b - -|e7f6 d5f5 g7g6 f5f6|1874|cnabcp|Caro-Kann_Defense_Panov_Attack|game/csBgQoET/black#32|9246
+FF7D1|r3kbnr/1p3ppp/pqn1p3/1B6/P7/4BQ2/1P3PPP/RN3RK1 b kq -|f8c5 b5c6 b6c6 f3c6 b7c6 e3c5|1883|cncqaa|Caro-Kann_Defense_Exchange_Variation|game/1hb7R1Ez/black#24|1596
+jXW60|r4rk1/ppq2ppp/2n2P2/2bpn2Q/3p4/3B3P/PP1B2P1/RN2R1K1 b - -|e5d3 h5g5 c7g3 g5g3|1853|cmabascp|Caro-Kann_Defense_Other_variations|game/HvOS8D0Z/black#32|1645
+qqqcT|r3k1nr/pp1q1pp1/2n5/1Bb1Pb1p/N2p3P/1Q3N2/PP3PP1/R1B1K2R b KQkq -|f5e6 a4c5 e6b3 c5d7|1802|cnaqabcp|Caro-Kann_Defense_Advance_Variation|game/WpcLQAPP/black#24|5909
+8Oldm|r3k2r/1p3ppp/pq2p3/3P2b1/3N4/P2Q4/1P3PPP/R3R1K1 b kq -|g5f6 d4e6 f7e6 e1e6 b6e6 d5e6|1892|cnapcqab|Caro-Kann_Defense_Other_variations|game/eICrETeM/black#30|1840
+MxsDj|r1b2rk1/pp3p1N/2n1pn1Q/4q3/8/3B1p2/PP3PPP/R2R2K1 b - -|f6g4 h6f8|1831|arbibjabco|Caro-Kann_Defense_Main_Line|game/8eYEeAWp/black#36|2424
+JseRY|r5k1/pp3pp1/1q3n1p/3pr3/8/2PB1Q2/PP4PP/RN3RK1 w - -|g1h1 e5e3 f3f2 e3d3 f2b6 a7b6|1856|cmbdcqab|Caro-Kann_Defense_Other_variations|game/9h1xl1cM#35|2444
+lMaAu|r3kbnr/pp3ppp/1qn1p3/3pP3/3P4/1Q2BB2/PP3PPP/RN2K2R b KQkq -|c6d4 b3a4 b6c6 a4d4|1873|cmbccsaacp|Caro-Kann_Defense_Advance_Variation|game/aTznq5Uh/black#20|2202
+wJHxh|2kr3r/pp3ppp/2n2b2/1N1ppP2/P7/3B2Q1/1qP3PP/3R1R1K b - -|a7a6 d1b1 b2a2 b1a1 a2a1 f1a1|1802|cmcqab|Caro-Kann_Defense_Exchange_Variation|game/Bcfwy855/black#34|1701

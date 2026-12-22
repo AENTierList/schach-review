@@ -1,0 +1,200 @@
+toqTs|r1b1kb1r/pp3pp1/1qp1pn1p/8/2B1P3/2B2PQ1/PPP3PP/R3K1NR b KQkq -|f8b4 g3g7 b4c3 b2c3|1426|cmapabcp|Caro-Kann_Defense_Goldman_Variation|game/o0GPOKJT/black#24|1784
+Uywe7|rnbqkb1r/pp2pppp/8/3NP3/3p1Bn1/5Q2/PPP2PPP/R3KBNR b KQkq -|b8c6 e5e6 c8e6 d5c7|1846|cmaacp|Caro-Kann_Defense_Goldman_Variation|game/6gK7HGnM/black#14|5846
+Kakpf|rnbqkb1r/pp2pppp/2p2n2/8/3PN3/5Q2/PPP2PPP/R1B1KBNR b KQkq -|c8g4 e4f6 g7f6 f3g4|1013|cmaacp|Caro-Kann_Defense_Goldman_Variation|game/yBVdEsfy/black#10|2222
+DxnaZ|r1bqk2r/1p2nppp/p2b4/2p1pP1N/P1PpP3/8/1PP1Q1PP/R1B1K1NR b KQkq -|g7g6 h5f6 e8f8 c1h6|1195|bibkabcp|Caro-Kann_Defense_Goldman_Variation|game/lKxm3a57/black#26|3534
+pLYR5|4r1k1/p2n1ppp/2Q2p2/2b5/8/3P4/PPP1qPPP/R1B2RK1 w - -|c6d7 e2f2 f1f2 e8e1|1635|ayarbibkabasaucp|Caro-Kann_Defense_Goldman_Variation|game/5nXwXOjs#29|2318
+6H9u2|1rbq1rk1/1p1nbppp/p4p2/2p5/P6P/2BB1Q2/1PP2PP1/2K1R1NR b - -|b7b5 f3e4 f6f5 e4e7 d8e7 e1e7|1915|cmcqab|Caro-Kann_Defense_Goldman_Variation|game/SdR9QRib/black#28|3125
+1PyoI|r3r1k1/p4p1p/p1p1bQp1/8/3N4/1Pq5/P1P2PPP/R4RK1 w - -|a1d1 c6c5 d1d3 c3b2 d4e6 b2f6|1781|cncqcsab|Caro-Kann_Defense_Goldman_Variation|game/TSoCGoJ5#37|1709
+c9fWb|r3k3/pp2bp1p/2p1pn1Q/4Nb2/2BP1B2/2q4P/PP3r2/2KR3R w q -|b2c3 e7a3|1695|csbibjabcbco|Caro-Kann_Defense_Goldman_Variation|game/KI1D9Ljm#33|8419
+fDByA|r6r/ppqbkpQp/2p1pp2/4b2N/2P2P2/8/PPP3PP/R1B2RK1 b - -|a8g8 f4e5 g8g7 e5f6 e7d8 f6g7|1666|ajcmapcqabau|Caro-Kann_Defense_Goldman_Variation|game/icKJbvGF/black#30|1341
+lMAVf|1r3rk1/1b1nRp1p/2pq1pB1/pp6/3P1N2/2P3Q1/PP3PPP/R5K1 b - -|f7g6 e7g7 g8g7 f4h5 g7f7 g3d6|2121|cmaxamarcqabasau|Caro-Kann_Defense_Goldman_Variation|game/QDGOTdWv/black#36|2742
+UM4Sv|r4k1r/pp6/2p2pp1/2n4p/1Q1b4/5P1B/PPP2q1P/R1BK1R2 b - -|a8d8 f1f2 d4c3 f2d2 d8d2 c1d2|1863|cncqabas|Caro-Kann_Defense_Goldman_Variation|game/Wok2iE4E/black#34|11011
+93yR4|r1b4r/pp2bkp1/2p2n1p/4N3/8/3P4/PPP2PPP/R1B2RK1 b - -|f7f8 e5g6 f8g8 g6e7 g8f7 e7c8|1509|cnbcapcqab|Caro-Kann_Defense_Goldman_Variation|game/B720wtX3/black#36|1998
+RDxFT|r1bqk2r/pp1n1Nb1/2p1p2p/5p2/2B5/3P4/PPP1QPPP/R1B1K2R b KQkq -|e8f7 e2e6 f7f8 e6f7|1206|bibkaacp|Caro-Kann_Defense_Goldman_Variation|game/02ttC5A4/black#22|3078
+6KNrR|r2qkb1r/pp3ppp/2p1pn2/5b2/2BP4/2P5/PPQ1NPPP/R1B1K2R w KQkq -|c2b3 b7b5 c4b5 c6b5|1649|cmcsaacpaw|Caro-Kann_Defense_Goldman_Variation|game/evxPsckG#21|13829
+jexbW|r1b1kb1r/pp2pppp/1np2n2/8/4N3/3B1Q2/PqPBNPPP/R4RK1 b kq -|c8g4 e4f6 b2f6 f3g4|1404|cmabcp|Caro-Kann_Defense_Goldman_Variation|game/x2xKH8D8/black#20|4670
+S9Iwc|4rrk1/pb3pb1/n1q4p/2p2pp1/N7/1B1PBP1Q/PPP3PP/3R1RK1 w - -|f1e1 e8e3 e1e3 g7d4|1895|cmcsabasaucp|Caro-Kann_Defense_Goldman_Variation|game/7GA75QTa#37|1197
+yTtdd|r1b1k2r/1p3p1p/4p1p1/p1qpP3/1n3P1P/5NQ1/PPP3P1/2KR1B1R w kq -|a2a3 c5c2|1133|bibjabcoat|Caro-Kann_Defense_Goldman_Variation|game/OmIub3Gw#31|2719
+4VeQb|4r1k1/pp2qppp/2p2pn1/3b3N/3P3P/2PB2Q1/PP3PP1/R5K1 b - -|d5e4 a1e1 f6f5 f2f3 e4d3 e1e7|1706|cncqab|Caro-Kann_Defense_Goldman_Variation|game/18DfjFmy/black#36|2659
+2HBD9|r1bqk2r/pp1nbppp/2p1pn2/8/2BPN3/5Q2/PPP1NPPP/R1B1K2R w KQkq -|c1g5 f6e4 g5e7 d8e7 f3e4 e7b4|2111|cmcqcsab|Caro-Kann_Defense_Goldman_Variation|game/SHQjhsyt#15|8040
+eqfAu|r1bqr1k1/pp3ppp/1npb1p2/8/2PP4/1B3Q2/PP2NPPP/R1B2RK1 b - -|c8e6 c4c5 e6b3 a2b3|1616|cnapcsaacp|Caro-Kann_Defense_Goldman_Variation|game/IUw8qcNG/black#22|11403
+Tmeap|r1bqk3/pp3p1Q/2pb1r1p/4p3/2P1P1P1/2N5/PP2N1PP/R3K2R b KQq -|c8g4 h7g8 d6f8 g8g4|1453|cnapcsctabcp|Caro-Kann_Defense_Goldman_Variation|game/pJp1WWwF/black#38|27347
+BOdzI|rnbq1rk1/pp1n2pp/4pP2/3pP3/1b1p4/2NB1Q1N/PPPB1P1P/R3K2R b KQ -|d7e5 d3h7 g8f7 f3h5|1987|cnarcsabcp|Caro-Kann_Defense_Goldman_Variation|game/1HVCt9iq/black#22|1417
+zL9RS|r1b2r2/ppkn2pp/2pqp3/8/2BPQ3/5N2/PPP2PPP/R3K2R w KQ -|e4e6 d6e6 c4e6 f8e8 e1g1 e8e6|1946|cmcqabas|Caro-Kann_Defense_Goldman_Variation|game/CEKvJgey#25|5849
+uXec6|r1bq1b1r/ppkn1Bpp/2p5/4p3/4QB2/3P4/PPP2PPP/R3K1NR w KQ -|f4e5 d7e5 e4e5 f8d6|1334|cmaacp|Caro-Kann_Defense_Goldman_Variation|game/EbY5SjfO#19|7006
+Sdor0|r1bq1rk1/p4ppp/2p1p3/1p1n4/3P1N1P/3B2Q1/PPP2PP1/2KR3R b - -|d8c7 f4d5 c7g3 d5e7 g8h8 f2g3|1738|cnbecqabau|Caro-Kann_Defense_Goldman_Variation|game/HF1yRG09/black#30|2103
+3YmgW|r3k2r/pp3ppp/2p1p3/q4b2/2BPnQ2/2P4P/PP3PP1/2KR2NR w kq -|c4b3 e4c3 f4d2 c3a2 b3a2 a5a2|1445|cncqabat|Caro-Kann_Defense_Goldman_Variation|game/MRjFVE82#27|1882
+ydk8K|r1b1kbnr/pp3ppp/2n1p1q1/2p5/2BpP3/3P1NQ1/PPP1NPPP/R1B1K2R w KQkq -|g3c7 g6g2 h1g1 g2f3|1145|cmapaacp|Caro-Kann_Defense_Goldman_Variation|game/3OEADoHm#17|1081
+11Ukp|rn1qkb1r/pp2pppp/2p2n2/5b2/8/2N3P1/PPPPQP1P/R1B1KBNR b KQkq -|f5c2 d2d3 c2d3 e2d3 d8d3 f1d3|1468|cmcqaabf|Caro-Kann_Defense_Goldman_Variation|game/gGUtm4IK/black#12|4306
+4kdM2|r4rk1/pp1n1ppp/5p2/1Np5/4P3/1P2BP2/1bP3PP/R3K2R w KQ -|a1a7 a8a7 b5a7 f8a8 e1e2 a8a7|1827|aycncqab|Caro-Kann_Defense_Goldman_Variation|game/6Ey7LBe6#33|1660
+mOx5E|r1bqk2r/pp1nb1p1/2p1B2p/8/4Q3/3P4/PPP2PPP/R1B1K2R b KQkq -|d7f6 e4g6 e8f8 g6f7|956|bibkaacp|Caro-Kann_Defense_Goldman_Variation|game/tLocI3IE/black#22|1071
+dW3Xz|rnb2b1r/1pk1p1pp/2pqP3/p7/PPB5/2n1BQ2/2P2PPP/R3K1NR b KQ -|c8e6 e3f4 e6c4 f4d6 e7d6 f3c3|1378|cmcqabas|Caro-Kann_Defense_Goldman_Variation|game/N63kmKjZ/black#28|32375
+0Vxgw|r1bqkbnr/pp1n1ppp/2p5/4p1B1/4N3/3P1Q2/PPP2PPP/R3KBNR b KQkq -|f8e7 e4d6 e7d6 g5d8|1098|cnaacp|Caro-Kann_Defense_Goldman_Variation|game/CT1t7eIn/black#14|2070
+MXkGI|r2q2nr/pp1npkb1/2p3p1/3p2Bp/3P2b1/2NBQN2/PPP2PPP/2K1R3 b - -|g4f3 e3e6 f7f8 d3g6|1972|cnbcabcp|Caro-Kann_Defense_Goldman_Variation|game/Xpm0PPOF/black#26|1823
+r414M|r1b1k1nr/ppQ1bppp/4p3/2p1N3/4P3/2P1P3/Pq2N1PP/3RK2R b Kkq -|b2b6 d1d8 e7d8 c7f7|1343|akbibkabaucp|Caro-Kann_Defense_Goldman_Variation|game/mqomCNzA/black#28|1160
+BZmfx|rnbq1rk1/pp2npbp/3Np1p1/3pP1B1/3p4/3B1Q1N/PPP2PPP/R3K2R b KQ -|g7e5 d6c8 d8c8 g5e7|1940|cmabcp|Caro-Kann_Defense_Goldman_Variation|game/TES1yNJF/black#20|2001
+HC470|rnbqk2r/pp3p2/2p1p1pp/2b4n/2BpPNQ1/3P4/PPP1NPPP/R1B1K2R b KQkq -|e6e5 c4f7 e8f7 g4g6|1289|cmakaxaacp|Caro-Kann_Defense_Goldman_Variation|game/89wnKARR/black#20|1651
+g77Lr|r3r1k1/pbq2p1p/2pbp1pQ/1p1n2B1/3P4/3B2N1/PPP2PPP/R2R2K1 w - -|g3h5 d6f8 h5f6 d5f6|2038|cmabcp|Caro-Kann_Defense_Goldman_Variation|game/ii3qEkpZ#35|1572
+xJb6Y|r5n1/pp2bkp1/1qp1p2r/3pPp1p/3P1N1B/6QP/PPP2PP1/2KR3R w - -|h4g5 h5h4 g5h4 e7h4|1749|cmcsabcpbg|Caro-Kann_Defense_Goldman_Variation|game/gGWjT8lJ#35|6500
+Hvx7k|rnb1k2r/pp3pp1/1n2N2p/2bpP1qQ/8/2NB4/PPP2PPP/R1B1K2R b KQkq -|g5h5 e6g7 e8f8 g7h5|1177|cmapcsaacp|Caro-Kann_Defense_Goldman_Variation|game/albzCbwi/black#22|1346
+FFI48|rnb2rk1/p3qppp/2p1p3/1p6/2B1Q3/3P1N2/PPP2PPP/R3K2R w KQ -|c4b5 f7f5 e4a4 c6b5|2311|cmbeabcp|Caro-Kann_Defense_Goldman_Variation|game/z4ebJSg1#21|5700
+hRGM2|2krr3/p2b3p/p1pQ1p1b/4pq2/3P4/2P3B1/PP2NPPP/R3K2R w KQ -|e1g1 h6f8 d6f8 e8f8|1718|cmabcpaw|Caro-Kann_Defense_Goldman_Variation|game/g28gkssp#33|1492
+0zim0|2kr1br1/p2n1p1p/4p3/1Bp2p2/3P1B2/5P2/PPP2P1P/2KR2R1 b - -|g8g1 b5a6|1014|btbibjabco|Caro-Kann_Defense_Goldman_Variation|game/k8ofwJbv/black#32|3021
+gmFYm|rn5Q/pp2kp1p/2p1bn2/3p4/8/b1q1BN2/1PP2PPP/2K1RB1R w - -|b2a3 c3a1 c1d2 f6e4|1501|cncsabatcp|Caro-Kann_Defense_Goldman_Variation|game/TrXSlgKk#27|1634
+cX4Zw|r1bqk2r/pp1nbppp/2p1pn2/6B1/2BPN3/5Q2/PPP2PPP/2KR2NR b kq -|f6d5 e4d6 e7d6 g5d8|1296|cnaacp|Caro-Kann_Defense_Goldman_Variation|game/6ixhRKeC/black#16|34552
+7pMMM|r1bqk2r/5ppp/2p1pn2/1pb5/p7/2PP2Q1/PPB1NPPP/R1B1K2R b KQkq -|d8b6 g3g7 h8g8 g7f6|1861|cnapaacp|Caro-Kann_Defense_Goldman_Variation|game/yG4JI4po/black#24|12070
+jAewb|r1bqr1k1/p3bp2/1pp1pn1Q/6N1/3P4/2PB4/PP3PPP/R4RK1 b - -|e7f8 d3h7 f6h7 h6h7|1176|arcsbibkabcp|Caro-Kann_Defense_Goldman_Variation|game/0U42VedC/black#30|1120
+9aDuf|Q2b1rk1/p4p1p/8/4npp1/2B3bq/3P2N1/PPP2PPP/R1B2RK1 w - -|f2f3 d8b6 g1h1 f8a8 c1g5 h4g5|1595|cmamcqcsctab|Caro-Kann_Defense_Goldman_Variation|game/ph6zLhhB#31|5484
+NdZVp|r3r1k1/1p3ppp/p1p1bp2/8/n1PP4/2P5/P2N1PPP/2RK1B1R w - -|f1d3 a4b2 d1c2 b2d3 c2d3 e6f5|1475|axcnapcqcsab|Caro-Kann_Defense_Goldman_Variation|game/NtV7HD9P#35|3336
+q74zp|r3kb1r/p1q2ppp/Q1p1bp2/1p6/8/2P1B3/PPP2PPP/2KR2NR w kq -|g1e2 e6c8 e3f4 c7f4 e2f4 c8a6|1617|cmcqab|Caro-Kann_Defense_Goldman_Variation|game/v5t4PEjN#27|14002
+1C3ZZ|r1bq1rk1/pp1nb1pp/2p1p3/3n2N1/2BP1p2/2P3Q1/PP2NPPP/R1B2RK1 w - -|c4d5 f4g3 d5e6 g8h8 g5f7 f8f7|1356|cmcqaa|Caro-Kann_Defense_Goldman_Variation|game/GsVG8tj0#23|1525
+nNti5|2r3k1/pb3ppp/1p2pq2/2rn4/8/1BP3Q1/PP1RNPPP/3R2K1 w - -|f2f3 d5e3 g3f4 e3d1 f4f6 g7f6|1994|cmcqab|Caro-Kann_Defense_Goldman_Variation|game/y9lD7PmC#37|2317
+KFWYM|rnR2b1r/p3kp1p/1pp1pp2/B6Q/2B5/8/PPP2qPP/2K3NR w - -|h5d1 f8h6 c1b1 h8c8|1649|cmamcsaacp|Caro-Kann_Defense_Goldman_Variation|game/FJd2c8TE#25|11430
+dLv2A|rnb1k1nr/pp4p1/2p1p1Bp/3pP3/8/2q1PQ2/P1P1K1PP/1R5R b kq -|e8d8 f3f8 d8c7 f8d6|1288|bibkabcp|Caro-Kann_Defense_Goldman_Variation|game/fsgTxvXE/black#30|19214
+Tk00k|rnbq3r/pp1nkpN1/2p1p1pp/3pP3/1b1P4/2N2Q2/PPPB1PPP/R3KB1R b KQ -|h8h7 c3d5 e6d5 d2b4|1674|cnamcsaacp|Caro-Kann_Defense_Goldman_Variation|game/ZuftTiXk/black#20|11317
+bR0PX|rn1q1rk1/pb2bppp/1pp1pn2/8/4N3/1B3QN1/PPPP1PPP/R1BR2K1 b - -|c6c5 e4f6 e7f6 f3b7|1176|cmamaacp|Caro-Kann_Defense_Goldman_Variation|game/6RUbrr3I/black#20|2888
+sWIqK|r1bqk2r/pp1nbppp/2p1pn2/6B1/2BPN3/5Q2/PPP2PPP/R3K1NR w KQkq -|g1e2 f6e4 g5e7 d8e7 f3e4 e7b4|2082|cmcqab|Caro-Kann_Defense_Goldman_Variation|game/oSAcrhLr#15|1234
+1gYVy|rnb3r1/pp4p1/2pk2qp/4p1B1/4P2Q/2P2N2/PPP2PPP/2KR4 b - -|d6c7 g5d8 g8d8 h4d8|1353|bibkabcp|Caro-Kann_Defense_Goldman_Variation|game/rUtM8fsZ/black#32|18895
+rx4PU|r2qk2r/pp1n1ppp/2pbp3/4N2b/3P1QP1/2PB3P/PP3P2/R1B1K2R b KQkq -|h5g6 d3g6 d7e5 d4e5 h7g6 e5d6|1392|cncqab|Caro-Kann_Defense_Goldman_Variation|game/kLW0A0xz/black#26|2632
+7lv2E|r2q1rk1/1p2bp1p/1np2pp1/3b3N/p2P1Q2/2P5/PPB2PPP/R1B1R1K1 b - -|f8e8 f4h6 e7f8 e1e8 d8e8 h5f6 g8h8 h6h7|2148|apcsbibmabascr|Caro-Kann_Defense_Goldman_Variation|game/n0Bx3LFq/black#32|2870
+AxVHi|r1b2r1k/pp2bpPp/2p2p2/8/2P5/4Q3/PqPB1PP1/R3K1NR b KQ -|h8g7 e3h6 g7h8 h6h7|1225|bibkabcp|Caro-Kann_Defense_Goldman_Variation|game/N05bMU3Y/black#30|2261
+BgG1V|r1b1kb1r/pp3p1p/2p1pnp1/q5B1/2BP4/5Q2/PPP1NPPP/R3K2R w KQkq -|c2c3 a5g5 h2h4 g5f5|1843|cmaqabcp|Caro-Kann_Defense_Goldman_Variation|game/2bWaNETS#21|1791
+UO1uj|r1bqkbnr/pp2p1pp/1np1Pp2/3p2N1/3P4/2N2Q2/PPP2PPP/R1B1KB1R b KQkq -|f6g5 f3f7|950|bibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/8TeP4MSH/black#16|1611
+ETm0q|r1b2rk1/ppq2pp1/4p2p/2bn4/8/3B1QN1/PPPB1PPP/R2R2K1 b - -|d5b4 d2b4 c5b4 f3e4|2045|cnabcp|Caro-Kann_Defense_Goldman_Variation|game/iU9DuXZe/black#32|6454
+HmUFe|r1b2qk1/4prbp/2p3p1/pp1n2B1/3P4/1BP3Q1/PP2NPP1/2KR3R w - -|h1h7 g8h7 d1h1 h7g8|1499|cmbbaqabcp|Caro-Kann_Defense_Goldman_Variation|game/AwycQPij#33|1394
+aQ8DA|2b2rk1/p3qppn/2p1p2p/2Np4/1r1P1Q2/1P4N1/P1P2PPP/R3R1K1 w - -|a2a4 e7c5 d4c5 b4f4|1555|cmabcp|Caro-Kann_Defense_Goldman_Variation|game/Gg1XS6yV#35|7507
+na7F6|rn2kb1r/pp2pppp/2p1q3/5b2/7Q/2P2N2/PP1PBPPP/R1B1K2R b KQkq -|f5d3 f3d4 e6e4 h4h3 b8d7 h3d3|2114|cmcqcsaa|Caro-Kann_Defense_Goldman_Variation|game/0KUZ8XYY/black#18|4885
+GJde3|r2qkb1r/p2b1pp1/2n1p3/7p/B1ppnQ1P/5N2/PPP1NPP1/R1B2RK1 b kq -|f8d6 f4e4 f7f5 e4c6 d7c6 a4c6|1871|cnaqcqab|Caro-Kann_Defense_Goldman_Variation|game/KAeKzmQc/black#28|2937
+HGRek|rnb1k2r/pp3p2/2p1p1p1/6Bp/7P/3B2Q1/q2NKPP1/7R b kq -|b8d7 g3d6 a2a3 d6a3|1289|cncsabcp|Caro-Kann_Defense_Goldman_Variation|game/a8JdTDNY/black#30|1572
+5lV36|r1b2rk1/pp2qppp/2p2n2/8/3PB3/5Q1N/PP3PPP/R3R1K1 b - -|c8h3 e4h7 f6h7 e1e7|1365|cmamarabcp|Caro-Kann_Defense_Goldman_Variation|game/GhoC7is1/black#28|2031
+0EBY1|rnb1k2r/p4ppp/2p1p3/1p6/1b1qP3/1BpP1Q2/PPP2PPP/R1B2KNR w kq -|b2c3 d4c3 c1b2 c3b2|1648|cmaacp|Caro-Kann_Defense_Goldman_Variation|game/RVlAfxjH#19|1751
+G2vFg|2kr3r/5pp1/2p1p2p/pp2P3/Pb4Q1/1Bnq4/4NPPP/RN3K1R w - -|g4f3 d3d1 b3d1 d8d1|1209|bibkabaucp|Caro-Kann_Defense_Goldman_Variation|game/mEU1Sh56#35|2290
+JRf1u|r2qk2r/pp2Bppp/2p1p1b1/8/2BPn3/2P2NQ1/PP3PPP/2KR3R b kq -|e4g3 e7d8 g3h1 d8h4 h1f2 h4f2|1814|cmcqcsctabbfaw|Caro-Kann_Defense_Goldman_Variation|game/HlqTASpB/black#28|1046
+Yw0M2|r1b1kb1r/pp1n1pp1/2p1pq1p/3n4/3P1B2/2N2NQ1/PPP2PPP/R3KB1R w KQkq -|c3e4 f6f4 g3f4 d5f4|1536|cncsaacp|Caro-Kann_Defense_Goldman_Variation|game/rPE4YXMS#19|2123
+YiI7T|r1bq1b1r/pp3B1p/k1p1P3/2n3p1/1Q6/6B1/PPP2PPP/R3K1NR w KQ -|a1d1 c5d3 d1d3 f8b4|1052|cnamabcp|Caro-Kann_Defense_Goldman_Variation|game/BOUyUAc4#27|4304
+VfUqR|rn2k1r1/pp2pp1p/2p4Q/3p4/3PP1b1/2N5/PqP2PPP/R3KBNR w KQq -|h6h7 b2c3|1629|aqbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/C3Le7yEI#19|4335
+tgNen|r1bqr1k1/pp4pp/2n5/2B1pp2/8/2PB1Q2/PP3PPP/2KR3R w - -|d3f5 d8g5 c5e3 g5f5 f3f5 c8f5|1518|cmcqab|Caro-Kann_Defense_Goldman_Variation|game/x523D6LE#33|5941
+eyFzW|r1b1kb1r/pp3ppp/2p1pn2/8/2Bq4/4B2N/PPP1QPPP/R3K2R b KQkq -|f8b4 c2c3 b4c3 e1f1|2172|cmbbapabcp|Caro-Kann_Defense_Goldman_Variation|game/cJGrZ58h/black#20|3333
+qBJqS|rn1q1r2/pp4kp/2p1QNp1/8/3n4/1P6/PBPP1PPP/R3K2R b KQ -|d8f6 e6f6 g7f6 b2d4|1618|ab|Caro-Kann_Defense_Goldman_Variation|game/0mLFNPQw/black#30|1022
+hrl6g|r1bk3r/pp1n1p1p/4p1p1/3pP3/N2n4/3B4/PPP3PP/R1B2K1R b - -|d7e5 c1g5 d8d7 g5f6 e5d3 c2d3|2237|cmapcqcsab|Caro-Kann_Defense_Goldman_Variation|game/25PRa9Yt/black#32|1855
+vgG7g|r3kr2/pp1b1p1p/1qn5/3pP1QN/3p1P2/2pP4/PPPB2PP/R4RK1 b q -|c3d2 h5g7|1189|bibjabco|Caro-Kann_Defense_Goldman_Variation|game/Fy3dIzTM/black#36|1621
+bkY6J|r1b2rk1/p3qppp/2p1p3/1p1n4/3P4/3B1NQ1/PPP2PPP/2KR3R b - -|d5b4 d3h7 g8h7 f3g5 h7g8 g3h4 e7g5 h4g5|1492|axcnarabbfaucr|Caro-Kann_Defense_Goldman_Variation|game/lWFeacCb/black#28|4650
+eFLdn|r1b1kb1r/pp1npppp/2pB4/6N1/1q4P1/2p2Q2/PPP1BPP1/3RK2R b Kkq -|e7d6 f3f7 e8d8 g5e6|1056|akbubibkabcp|Caro-Kann_Defense_Goldman_Variation|game/luRRuWVN/black#26|1227
+W1kUR|rnb1kb1r/pp1q1ppp/1n2p3/1NppP1N1/3P4/5QP1/PPP2P1P/R1B1KB1R w KQkq -|g5f7 d7f7 f3f7 e8f7|961|cmaacp|Caro-Kann_Defense_Goldman_Variation|game/ubCs2Ufd#19|1165
+7Ach1|2r1k2r/pp3p1p/2b1p1p1/q3b1B1/3N4/3P2Q1/PPP2PPP/2KR3R w k -|g3e3 e5d4 e3d4 a5g5 f2f4 e6e5 d4e5 g5e5|2096|cnamabcr|Caro-Kann_Defense_Goldman_Variation|game/SYek6umr#33|1150
+kP1Y9|r1bqkbnr/pp1n1ppp/2p1p3/6B1/3PN3/5Q2/PPP2PPP/R3KBNR b KQkq -|f8e7 e4d6 e7d6 g5d8|1223|cnaacp|Caro-Kann_Defense_Goldman_Variation|game/gPakeYCP/black#12|1431
+WEREw|r1b2b1r/ppk1pQp1/2q1pn2/2p3B1/3p4/8/PPP1NPPP/3RR1K1 b - -|c6d6 g5f4 e6e5 e2d4|2126|cmabascp|Caro-Kann_Defense_Goldman_Variation|game/u7J9zH4n/black#36|273
+RB3NK|r4rk1/1b3ppp/1qp1pb2/p6P/B3P3/5Q1N/1PP2PP1/1K1R3R w - -|h5h6 b6b2|687|bibjabcoat|Caro-Kann_Defense_Goldman_Variation|game/nisK49DU#35|236
+LAJC1|rnbqkbnr/pp3ppp/4p3/2p5/2BpP3/3P1Q2/PPP1NPPP/R1B1K1NR b KQkq -|e6e5 f3f7|645|akbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/m6Hm9Ebx/black#12|425
+IRlfO|r4k1r/pb2bp2/1p2pn1p/2q1N1p1/8/2PB2BQ/PP3PPP/3RR1K1 b - -|a8d8 e5f7 d8d3 f7h8|2548|cncsctabcp|Caro-Kann_Defense_Goldman_Variation|game/jrjs53Yw/black#36|1571
+yYwvP|r1bqkb1r/pp1npppp/2p2n2/8/4N3/3PQ3/PPP2PPP/R1B1KBNR b KQkq -|g7g6 e4d6|1306|csbibjcoaaascg|Caro-Kann_Defense_Goldman_Variation|game/CQgxCFDx/black#12|3014
+1FZP0|r1b3k1/p1b2ppp/1pp1p3/4B3/2P1PP2/5NP1/P1P3P1/1K1R4 b - -|c7e5 d1d8|1005|bqacbibjco|Caro-Kann_Defense_Goldman_Variation|game/QSlF4Wua/black#36|241
+Jjrw0|rn2kb1r/pp2pppp/2p5/5Q2/2B5/1P6/P1PP1PqP/R1B1K1NR b KQkq -|g2h1 f5c8|1564|bibjabco|Caro-Kann_Defense_Goldman_Variation|game/T43ySDRM/black#18|434
+VJ1G1|r1bq1rk1/pp2bppp/4pn2/2p5/2BP4/5Q2/PPP1NPPP/R1BR2K1 w - -|d4c5 d8d1|420|bqaqbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/ZCOLAPT7#23|419
+x7MK2|2kr3r/pp4pp/1np1pp2/8/1qPP4/1P3Q2/PK2NPPP/3R3R w - -|f3c3 b6a4 b2c2 a4c3|1400|cnabascp|Caro-Kann_Defense_Goldman_Variation|game/vqgQkFj5#35|1529
+z90nn|2rq1rk1/p4p2/5p2/2b1n1p1/3PQ2p/1B6/PPP1bPPP/R1B1K2R w KQ -|d4e5 d8d1|728|bibjabco|Caro-Kann_Defense_Goldman_Variation|game/BYO0rirK#33|489
+WvuuF|r1bqk2r/pp2bpQp/2p1pn2/8/2n1N3/3P4/PPP1NPPP/R1B2RK1 b kq -|h8g8 e4f6 e7f6 g7g8|1062|cnapaacp|Caro-Kann_Defense_Goldman_Variation|game/7yr4LlUC/black#20|532
+qOsqI|rnbqkb1r/pp2pppp/2p2n2/8/4N3/3P1Q2/PPP2PPP/R1B1KBNR b KQkq -|c8g4 e4f6 e7f6 f3g4|1201|cnaacp|Caro-Kann_Defense_Goldman_Variation|game/2Xs9GxQt/black#10|230
+rxy18|r1bq2kr/pp2b1p1/2p1pnBp/3n3N/2P5/5Q2/PP3PPP/R1B2RK1 b - -|f6h5 f3f7|742|bibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/ksf9UxEu/black#34|642
+QAYsR|rn1qkb1r/pp1bpppp/4P3/1B1p4/3p1Q2/8/PPPP1PPP/R1B1K1NR b KQkq -|d7b5 f4f7|934|akbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/jRsRoj8W/black#18|224
+cQZ43|r1bqkb1r/pp2pppp/1np2n2/8/3PN3/1B3Q2/PPP2PPP/R1B1K1NR b KQkq -|c8g4 e4f6 g7f6 f3g4|1187|cnabcp|Caro-Kann_Defense_Goldman_Variation|game/rwEpGM0y/black#14|215
+RpWqc|5rk1/pp1n1p1p/2p4R/3p4/3P4/2NB1q2/PPP1rP2/2K3R1 b - -|g8h8 h6h7|856|arbibjabcocc|Caro-Kann_Defense_Goldman_Variation|game/zNmQ0Dwn/black#34|281
+4btln|r1b2rk1/pp3ppp/2p5/4R3/2B2Q2/8/PPP2PqP/1K4NR b - -|g2h1 f4f7 f8f7 e5e8|1694|arbibkabasaucp|Caro-Kann_Defense_Goldman_Variation|game/2O8wkf7f/black#30|216
+IgRzD|r1bq1rk1/4p1b1/2p3Q1/pp1n3p/3P3P/2P3N1/PP1B1PP1/2KR3R b - -|c8f5 g3f5 f8f5 g6f5|1080|cmcsabcp|Caro-Kann_Defense_Goldman_Variation|game/oqQk008V/black#32|642
+KgBwJ|r1bq1rk1/1p2bppp/p4n2/4n3/3B4/2NB2N1/PPP2PPP/R2Q1RK1 b - -|d8d4 d3h7 f6h7 d1d4|1009|cmamaraacp|Caro-Kann_Defense_Goldman_Variation|game/To2zK1gS/black#26|921
+GJb3R|r1bqkb1r/pp1n1ppp/2p1pn2/6B1/2B1N3/3P1Q2/PPP2PPP/R3K1NR b KQkq -|d7e5 e4f6 d8f6 f3f6 g7f6 g5f6|1917|cmcqaa|Caro-Kann_Defense_Goldman_Variation|game/jOEGHsZm/black#14|439
+dQHPj|r7/ppbq1pkp/2b3pN/4r2Q/4p1P1/2N5/PPPP1P1P/R1B2RK1 w - -|h5h3 e5h5 h6f5 d7f5 h3g2 c7h2|2087|cmarcqab|Caro-Kann_Defense_Goldman_Variation|game/YvKyp5i2#35|863
+393Xt|r1b1k2r/pp2bppp/3qpn2/3p4/N6Q/1PBB1N2/P4PPP/n2K3R b kq -|e8g8 c3f6 h7h6 f6e7|1649|cmabcp|Caro-Kann_Defense_Goldman_Variation|game/9VwqBWTa/black#28|259
+zefJw|r3kb1r/pp1n1p1p/2p1pp2/8/2B2B2/2PP1QPq/PP3P1P/R3K2R b KQkq -|e8c8 f3c6 b7c6 c4a6|1261|btcsbibkabataucp|Caro-Kann_Defense_Goldman_Variation|game/z38QRFek/black#26|1006
+hGn8R|r1b2rk1/p2nBppp/2p1p3/8/2PP4/Pp1B1Q2/1P1q1PPP/1K4NR w - -|e7f8 d2e1 f3d1 e1d1|1168|bibkabatcp|Caro-Kann_Defense_Goldman_Variation|game/Qaq2bBUu#31|751
+YWnfg|r1R1kr2/3n1pQp/4p2B/1B1pP3/8/p7/qPP2PPP/2K4R b q -|a8c8 g7f8|1514|bibjabcoas|Caro-Kann_Defense_Goldman_Variation|game/sDmiBYlo/black#36|447
+Am7gX|r1bqkb1r/pp1n1ppp/2p2n2/4p3/2B1N3/1P3Q2/PBPP1PPP/2KR2NR b kq -|f6e4 f3f7|640|akbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/9nA5nUe8/black#16|370
+Qr64n|r1bqkb1r/pp3ppp/4p3/6B1/2P1n3/1B1n2Q1/PP2NPPP/R4KNR w kq -|g5d8 e4d2|1561|bibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/xgggwu18#25|1755
+PR2yM|rnbqk2r/pp2bp2/2p2p2/4p3/2B1N2p/2P2Q2/PPP2PPP/R1B1K2R w KQkq -|e4f6 e7f6 c1g5 b8d7|1835|cmbbaacp|Caro-Kann_Defense_Goldman_Variation|game/27C8a6AM#21|573
+7W7d8|r1bqkb1r/pp1n1ppp/2p2n2/4p3/2B1N3/5QN1/PPPP1PPP/R1B1K2R b KQkq -|f6e4 f3f7|702|akcsbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/YtuCZKIE/black#14|1038
+L7dN1|r2qr1k1/1pb2ppp/p4p2/1bpP4/8/5Q1P/PPP1NPP1/R1B1R1K1 w - -|e2c3 e8e1|746|aqarbibjabco|Caro-Kann_Defense_Goldman_Variation|game/OnBBTQc2#29|262
+nTbYB|rn1q1b1r/4p1pp/k3Qn2/pp6/4PB2/2P5/1PP2PbP/R3K1NR b KQ -|d8b6 e6c8 b6b7 a1a5 a6a5 c8b7|2055|cnbccqabas|Caro-Kann_Defense_Goldman_Variation|game/wr7Bj7u5/black#34|200
+Myqfq|rn3k1r/3q2pp/2pR1p2/1p4N1/p5Q1/8/PPPB1PPP/2K1R3 b - -|d7g4 d6d8|1028|bibjabco|Caro-Kann_Defense_Goldman_Variation|game/rrxiZ4S1/black#34|598
+Iguqe|r2k3r/1b2b1p1/2pqBnQp/pp6/3P4/5P2/PPPB2PP/2KR3R w - -|g6g7 h8h7 g7g6 d6e6|1769|cmabcp|Caro-Kann_Defense_Goldman_Variation|game/bpNkPJSr#35|1832
+tWRAP|r1bq1r1k/pp3pB1/2p1pb2/3n3N/3P3P/2PB2Q1/PP3PP1/R4RK1 b - -|f6g7 g3g7|683|arbibjabco|Caro-Kann_Defense_Goldman_Variation|game/ialxFyQf/black#34|211
+SsGsq|rn1qkr2/pp3pQp/2p1bp1B/8/1b6/2pP4/PPP2PPP/1K2RBNR b q -|c3b2 e1e6 f7e6 g7b7|2123|cnabcp|Caro-Kann_Defense_Goldman_Variation|game/UvvQFrYG/black#24|420
+x6R0i|r1bqr1k1/p4p2/2pbpn1Q/1p4N1/3P4/2PB4/PP3PPP/R3K2R b KQ -|d6f8 d3h7 f6h7 h6h7|1127|arbibkabcp|Caro-Kann_Defense_Goldman_Variation|game/I5o9QrIQ/black#30|796
+aqtYf|r4k1r/pb1R1p2/1p2pp1p/2b5/2B4N/2P3P1/PP3P1P/2K1R3 b - -|b7c6 d7c7 c6e8 h4g6|2441|cncsabcp|Caro-Kann_Defense_Goldman_Variation|game/hh1xb91V/black#36|770
+A9Niz|r1b1kbnr/1p3ppp/p3p1q1/3pP3/8/2N2Q2/PPP2PPP/R1B1KB1R b KQkq -|g6c2 f1d3 c2d3 f3d3|1372|cncsaacpaw|Caro-Kann_Defense_Goldman_Variation|game/dRwH4lrM/black#20|937
+Vi3l2|r3kb1r/pp3ppp/1np1p3/5q2/3N1B2/2P1Q3/PP3PPP/2KR3R b kq -|f5a5 d4e6 f7e6 e3e6|1474|cncsabcp|Caro-Kann_Defense_Goldman_Variation|game/ggwJ9GL1/black#30|221
+WH1KL|r1bq3r/pp1n2p1/2pb2k1/6Np/3PQp1P/8/PPP2PP1/R1B1K2R b KQ -|g6f6 e4e6|891|bibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/wn1wBUfu/black#26|285
+Iowg5|r2qkb1r/pp1bnppp/2n1p3/1Np5/2B1P3/6Q1/PP1PNPPP/R1B1K2R b KQkq -|a8c8 b5d6|827|bibjcoaacg|Caro-Kann_Defense_Goldman_Variation|game/uMqst0o0/black#20|442
+YU6U1|r1bq1rk1/5ppp/2pbpB2/8/pp1P4/2PQ4/PPB1NPPP/2KR3R b - -|d8f6 d3h7|412|arbibjabco|Caro-Kann_Defense_Goldman_Variation|game/DkDAvxkk/black#30|245
+E2xqN|rnbq1rk1/pp2bppp/2p1pn1B/8/2B1N3/3P2Q1/PPP2PPP/R3K1NR b KQ -|f6e4 g3g7|505|arbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/HjTR8YR4/black#16|223
+mCqdq|r3k2r/p2qb2p/p1p3pQ/3p4/3P4/2N2P2/PPP3PP/2KR3R w kq -|h6g7 e7g5 c1b1 d7g7|906|cmamabcp|Caro-Kann_Defense_Goldman_Variation|game/ADp5IXiF#31|723
+DmGnn|r1bqkb1r/pp3ppp/4p3/8/8/1P6/1PP1QPPP/R1B1K1NR b KQkq -|f8c5 e2b5 c8d7 b5c5|1039|cmapcsabcp|Caro-Kann_Defense_Goldman_Variation|game/lqfXDg84/black#22|227
+KfmtW|r1bq3r/pp3pkp/2p3p1/4p3/2BP4/2P2QP1/PP3PP1/2R1K2R b K -|e5d4 f3f7|589|bibjabco|Caro-Kann_Defense_Goldman_Variation|game/bE2Zgieg/black#34|386
+xy0Ef|rnbqkb1r/pp2pppp/2p2n2/8/4N3/4Q3/PPPP1PPP/R1B1KBNR b KQkq -|b8d7 e4d6|1293|bibjcoaaascg|Caro-Kann_Defense_Goldman_Variation|game/FPVYHOaT/black#10|223
+ALwZg|r1b2rk1/1pq2ppp/p7/4n3/P1B1Nb2/5Q2/1PPP1PP1/R1B2R1K w - -|e4f6 g7f6 f3f4 c7c4 f4c4 e5c4|1429|cmaqcqaa|Caro-Kann_Defense_Goldman_Variation|game/plFKgnUz#31|883
+46GDh|rnb2rk1/p1q2ppp/3b1p2/2p5/B2P4/5Q2/PPP1NPP1/R1B2R1K w - -|f3a8 c8b7 a8b7 c7b7|1281|cmaacp|Caro-Kann_Defense_Goldman_Variation|game/6hNL00Q1#25|763
+iqWY4|r3kr2/ppq1bBQp/2p2p1B/4n3/8/7P/PPP2P1P/2KRR3 b q -|e5f7 g7f8|1470|bibjabcoas|Caro-Kann_Defense_Goldman_Variation|game/jenKswcs/black#30|800
+8KiJZ|1rb1k2r/2qnb1pp/p3p3/2p1P3/5N1P/2B2Q2/PPP2PP1/1K1R3R b k -|d7b6 f3h5 g7g6 f4g6|1460|cmcsabcp|Caro-Kann_Defense_Goldman_Variation|game/itwGLkNK/black#36|565
+KOhr4|r2qr1k1/pp2bp1p/1np2pp1/3b3N/3P4/3B3Q/PPP2PPP/R1B1R1K1 b - -|e7b4 e1e8 d8e8 h5f6|1368|cnaraacp|Caro-Kann_Defense_Goldman_Variation|game/CVF2pBJU/black#28|844
+ddRsl|7r/1p2kppp/1pnb4/4p1q1/3p4/3P1Q2/PPP2PPP/R3KBNR w KQ -|h2h4 d6b4 c2c3 d4c3 h4g5 c3b2|1641|ajcnambacqabau|Caro-Kann_Defense_Goldman_Variation|game/mjgWLzra#29|947
+iag6a|rn1q1rk1/pb3ppp/1p2pb2/2p5/3PN2P/4Q3/PPP1NPP1/2KR1B1R w - -|d4c5 f6b2 c1b2 d8d1|1100|cmbcaaatcp|Caro-Kann_Defense_Goldman_Variation|game/HYJDYs38#23|315
+dxV7g|2kr3r/pp2ppbp/2p5/8/Q7/2P2q2/PPPB1P1P/2KR3R w - -|a4a7 d8d2 a7a8 c8c7|1297|cmcsctabcp|Caro-Kann_Defense_Goldman_Variation|game/MvoUPsee#33|371
+9f5NK|r2qkb1r/pp3ppp/6n1/2p4Q/2BpPN2/3P1P1P/PPP4P/R4RK1 b kq -|g6f4 h5f7|738|akbibjabco|Caro-Kann_Defense_Goldman_Variation|game/grm8w2Ll/black#30|736
+8etYb|rn1q1rk1/pb2bppp/1pp1pn2/8/P1BPNB2/5Q2/1PP1NPPP/R4RK1 b - -|c6c5 e4f6 e7f6 f3b7|1317|cmamabcp|Caro-Kann_Defense_Goldman_Variation|game/wwewlQR2/black#20|261
+j8NiM|r1bqkb1r/pp1npppp/2p2n2/8/2B1N3/3P1Q2/PPP2PPP/R1B1K1NR b KQkq -|f6e4 c4f7|622|akbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/tlc1PGlr/black#12|334
+yN629|r1bqkb1r/pp4pp/4p3/2p1Pp2/2PpnQ2/2P5/PP2NPPP/R1B1K1NR w KQkq f6|f2f3 g7g5 f3e4 g5f4|1683|cmaacpaw|Caro-Kann_Defense_Goldman_Variation|game/7Ao4FcgC#23|517
+O7yyE|r3kb1r/pp2ppp1/1n4b1/3P2Pp/7P/5P2/PP1B4/2KR1BNR b kq -|b6d5 f1b5 e8d8 d2a5 b7b6 d1d5|948|cmamcqcsabas|Caro-Kann_Defense_Goldman_Variation|game/9p6iDQhr/black#34|364
+FbjkM|r1bq1rk1/1p2bpp1/2p1p2p/p2nn3/P1B1N3/2NP2Q1/1PPB1PPP/R4RK1 b - -|e5c4 d2h6 e7f6 d3c4|2314|cnbeabascp|Caro-Kann_Defense_Goldman_Variation|game/v1TgZujU/black#26|285
+SisLM|2kr4/pp2bpr1/2p5/8/2Q3b1/2B5/PqP1NPPP/2R1K2R b K -|g4e2 e1e2 b2c1 h1c1|2178|cnabcp|Caro-Kann_Defense_Goldman_Variation|game/LNmLoCCI/black#36|433
+h7dmB|r3kb2/1p3p2/1p3p2/3pr3/6bp/2NP3P/PPP2PP1/R3KBNR w KQq -|e1d2 f8h6 f2f4 h6f4|1049|csbibkabcp|Caro-Kann_Defense_Goldman_Variation|game/B8FsfHFO#31|679
+16fDw|rn2kb1r/pp2p1pp/2p5/4n3/4P3/4Q3/PPqPNPPP/R1B1K1NR w KQkq -|e2d4 e5d3 e1e2 d3c1|1118|cmcsaacp|Caro-Kann_Defense_Goldman_Variation|game/7PT6TBJp#21|1375
+dzlDz|rnb1kb1r/pp1n1pp1/1qp1p2p/3pP3/3P4/2N3QN/PPP2PPP/R1B1KB1R w KQkq -|c1e3 b6b2 a1b1 b2c3|1264|cnapaacp|Caro-Kann_Defense_Goldman_Variation|game/SmrqMr4f#15|1086
+3YUDx|rn3rk1/ppq2ppp/2p1b3/2b1p3/4P3/P1B3Q1/1PP2PPP/2KR1BNR b - -|b8d7 d1d7 c7d7 g3e5 f7f5 e5c5|2049|alcnbccqab|Caro-Kann_Defense_Goldman_Variation|game/VL2EP7ae/black#22|785
+uFNrZ|rnbqkb1r/pp3ppp/2p2n2/4p3/2B1N3/5Q2/PPPPNPPP/R1B1K2R b KQkq -|f6e4 f3f7|921|akbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/Nwh1OGaE/black#12|221
+PVmpn|rn4nr/6pp/k1p1p3/pPq5/4P3/2P5/1PP1QPPP/R3K1NR b KQ -|c6b5 a1a5 a6a5 b2b4 c5b4 c3b4|2071|cmaxapcqabau|Caro-Kann_Defense_Goldman_Variation|game/InYPvnIg/black#32|544
+TMnGN|r1bq1rk1/pp3ppp/3bpB2/4N3/3p3Q/3B4/PPP2PPP/R3K2R b KQ -|d8f6 h4h7|1069|arbibjabco|Caro-Kann_Defense_Goldman_Variation|game/2klP4XAF/black#26|403
+vJG51|r1bqk2r/pp1nbppp/2p1pn2/8/2BPN3/5Q2/PPP1NPPP/R1B1K2R w KQkq -|c1g5 f6e4 g5e7 d8e7|1762|cmabcp|Caro-Kann_Defense_Goldman_Variation|game/Ro6eq2Qf#15|247
+dF4ra|rnbqkb1r/4pppp/2p2n2/pp6/4N3/1BP2Q2/PP1P1PPP/R1B1K1NR b KQkq -|c8g4 e4f6 e7f6 f3g4|1166|cnaacp|Caro-Kann_Defense_Goldman_Variation|game/lh3blbOQ/black#14|936
+eKBBe|rn2kb1r/pp2pppp/2p5/8/2Bqn1b1/3P2Q1/PPP2PPP/R1B1K1NR w KQkq -|d3e4 d4d1|958|bibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/VqSbu07e#15|652
+UosLt|rnb1k2r/1p2q1pp/2p2p2/p1b1p3/P1B1PPn1/2PP1NQ1/4N1PP/R1B1K2R w KQkq -|f4e5 c5f2 g3f2 g4f2|988|cmakapabcp|Caro-Kann_Defense_Goldman_Variation|game/2V7ZR0ro#25|737
+UQAVk|r1bqkb1r/p3pppp/2p2n2/1p6/2BP4/5Q2/PPP2PPP/R1B1K1NR w KQkq -|c4b5 d8a5 c1d2 a5b5|1327|cmapaacp|Caro-Kann_Defense_Goldman_Variation|game/qa4JGLnt#15|880
+VQYje|r1b2rk1/ppq2ppp/5p2/2b5/2Q5/2N5/PPP2PPP/R1B2RK1 w - -|c3d5 c5f2 f1f2 c7c4|939|cnamabcp|Caro-Kann_Defense_Goldman_Variation|game/qe17qalP#27|595
+zf11l|r1b2k1r/1pq3b1/p3PnQ1/2Bp3p/5P1P/8/PPP3P1/2KR1B1R b - -|c7c5 g6f7|928|bibjabco|Caro-Kann_Defense_Goldman_Variation|game/8r38KECK/black#36|255
+N4v6R|2kr3r/pp3pp1/2p1pqp1/3n4/Pb2Q3/1BPP3P/1P3PP1/R1B1K2R b KQ -|d5c3 e4b4 f6e5 c1e3|1612|cmaqcsabcp|Caro-Kann_Defense_Goldman_Variation|game/FOlZGZls/black#34|644
+dXky6|r1bqkb1r/pp1npppp/2p2n2/8/4N3/1B3Q2/PPPP1PPP/R1B1K1NR b KQkq -|f6e4 b3f7|726|akcsbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/m5wPhkXf/black#12|289
+80ATX|1r2qbnr/pk1Rp1pp/2p1Q3/1p6/4P3/2P5/PPP2PPP/4K1NR b K -|b7a8 e6c6 b8b7 c6b7|989|bibkabatcp|Caro-Kann_Defense_Goldman_Variation|game/riBWSK7A/black#24|711
+YAaOY|2kr3r/b4ppp/b1p1p3/3pP1N1/8/6Q1/PnP2PPP/4R1K1 b - -|d8d7 g3a3 a6b5 a3b2|1518|cmapabcp|Caro-Kann_Defense_Goldman_Variation|game/mwmKyzup/black#36|1213
+NLmvR|rn2kb1r/1p2pp1p/p4p2/5q2/2Q5/2B2P1P/P4P2/R4RK1 b kq -|f5f3 c4c8|832|bibjabco|Caro-Kann_Defense_Goldman_Variation|game/yjS7U7g3/black#36|303
+7oHqA|r1b1kb1r/1pq2ppp/p3p3/8/1n2P3/1P1p1Q2/PB1P1PPP/1RN1K1NR w Kkq -|c1d3 c7c2 e1e2 c2b1|1712|cmaacp|Caro-Kann_Defense_Goldman_Variation|game/xBIKdD4p#27|633
+Hme5N|r2qkb1r/pp1np2p/2p1p1N1/3nP2Q/3p4/8/PPPP1PPP/R1B1K1NR b KQkq -|h7g6 h5g6|725|bibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/PcnzXfBH/black#20|215
+uOq8p|r1bk1br1/1p4p1/pn5p/4P3/5N2/2qBQ3/P1P3PP/3R1RK1 b - -|f8c5 d3c4 d8e8 e3c5|2235|cnambabdabcp|Caro-Kann_Defense_Goldman_Variation|game/lPsdSDgd/black#38|542
+1w4NH|r1b2rk1/p2nbppp/2p1p3/q7/1p2P3/1BP2NQ1/PP1B1PPP/R3K2R b KQ -|b4c3 d2c3 a5c3 b2c3|1281|cmabcp|Caro-Kann_Defense_Goldman_Variation|game/hjeNQ04z/black#26|612
+wi0Xl|r1bq1rk1/pp2bppp/2p2N2/4n3/8/2PB3Q/PP3PPP/R1B1K1NR b KQ -|e7f6 h3h7|636|arbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/K99FmMqr/black#22|564
+xJUgz|r1q1k2r/pb1n1ppp/1p1Bp3/2p4n/3P3Q/1B6/PPP1NPPP/R4RK1 b kq -|c8c6 h4e7|756|bibjabco|Caro-Kann_Defense_Goldman_Variation|game/P3EWxMIH/black#28|234
+N5wH4|r1bqkbnr/pp1n1ppp/2p1p3/4P3/3pN3/6Q1/PPPP1PPP/R1B1KBNR b KQkq -|g8e7 e4d6|1015|csbibjcoaacg|Caro-Kann_Defense_Goldman_Variation|game/DHM5xOgL/black#12|230
+MEj9U|r1b2rk1/pp1n1ppp/2p2p2/7Q/2B5/3P1N2/P4PPP/q1BKR3 b - -|d7b6 h5f7 f8f7 e1e8|1779|arbibkabasaucp|Caro-Kann_Defense_Goldman_Variation|game/icJlXn1J/black#26|200
+BYnzZ|rn1qkb1r/pp2pppp/2p2n2/4P3/2Bp2b1/2NQ4/PPPP1PPP/R1B1K1NR b KQkq -|d4c3 c4f7 e8f7 d3d8|1443|cmakbcaacp|Caro-Kann_Defense_Goldman_Variation|game/pocWs4bH/black#12|1073
+qrKY1|r1b2rk1/ppq2pp1/2p1pb1p/7P/3PQ3/2PB4/PP2NPP1/2KR3R b - -|b7b5 e4h7|448|bibjabco|Caro-Kann_Defense_Goldman_Variation|game/TOM7iSs1/black#30|232
+fhKEw|r1bqkb1r/pp2pppp/2n5/3Nn3/3pQB2/7N/PPP2PPP/R3KB1R b KQkq -|e5g6 d5c7 d8c7 f4c7|1646|cmapaacp|Caro-Kann_Defense_Goldman_Variation|game/Zs7qmqGZ/black#18|285
+Of7UF|r2q1rk1/pp3ppp/2pb1pn1/8/5N2/1PP1B1Q1/1PP2PPP/R2R2K1 b - -|d8c7 d1d6 c7d6 f4g6 d6g3 g6e7|1760|cmarcqabau|Caro-Kann_Defense_Goldman_Variation|game/0PDgAOoY/black#30|447
+08XbZ|rn1k1b1r/pQ2p1pp/2p1BP2/8/8/4B3/PPPK1P1P/3b2q1 b - -|e7f6 b7c8 d8e7 e3c5|1933|bibkabcp|Caro-Kann_Defense_Goldman_Variation|game/kC0w2LA6/black#30|281
+LBZsF|2kr4/pp3ppp/2p3b1/2b1n3/5P2/2P3BP/PPB3P1/2K3NR w - -|f4e5 c5e3 c1b1 d8d1|1521|csbibkabasatcp|Caro-Kann_Defense_Goldman_Variation|game/qvw360A5#35|311
+XaLr8|r3k1nr/pp1nbpp1/2p1q2p/5N2/8/4NPQ1/PP1B2PP/R3K2R b KQkq -|g7g6 f5g7 e8f8 g7e6|849|cnapabcp|Caro-Kann_Defense_Goldman_Variation|game/yeflMMWF/black#38|1627
+gpTWq|4r1k1/pp2rppp/2pqbpn1/8/3P4/1BP2QNP/PP3PP1/R3R1K1 w - -|g3f5 e6f5 e1e7 g6e7|1850|cnabcp|Caro-Kann_Defense_Goldman_Variation|game/7vFp3Lv8#33|455
+HF7gy|r4rk1/p2bbppp/2p1pq2/1p6/3P4/3B3Q/PPP2PPP/1K1RR3 b - -|f8d8 h3h7 g8f8 h7h8|926|arbibkabcp|Caro-Kann_Defense_Goldman_Variation|game/7ZDafrKN/black#38|715
+H5RK7|r4rk1/pp1qnpp1/2p4p/4Q2N/6b1/2PB4/PP3PPP/R4RK1 b - -|d7d3 e5g7|559|arbibjabco|Caro-Kann_Defense_Goldman_Variation|game/iOkHhlmo/black#36|584
+AETZS|rn3rk1/1b2bp1B/pq2p3/1p1pn2N/3p1NQ1/4B3/PPP2PPP/R4RK1 b - -|g8h7 g4g7|956|csbibjabco|Caro-Kann_Defense_Goldman_Variation|game/j6u6rejm/black#32|398
+7bHCp|r1b2rk1/pp3ppp/4pn2/4N3/1q1P4/3B4/PP1Q1PPP/R3K2R b KQ -|b4d4 d3h7 g8h7 d2d4|996|cmamarabcp|Caro-Kann_Defense_Goldman_Variation|game/0AodtvVq/black#30|663
+iVqSB|r1bqk2r/1p3pb1/p3B1pp/2p1n3/3pP3/P2P2Q1/1PP1N1PP/R1B2RK1 w kq -|e6f7 e5f7 g3g6 e8g8|1893|cmchbbcsabcp|Caro-Kann_Defense_Goldman_Variation|game/CohPCMJF#29|656
+9JSDu|rnbq1bnr/pp1kpQpp/2p5/8/2BPp3/8/PPP2PPP/R1B1K1NR b KQ d3|d8e8 c4e6 d7d8 f7e8 d8e8 e6c8|1572|cmcqaa|Caro-Kann_Defense_Goldman_Variation|game/tgx4zJnY/black#14|218
+7Bds3|rnbq1rk1/pp2ppbp/2p2np1/8/2B1N3/5QN1/PPPP1PPP/R1B2RK1 b - -|c8g4 e4f6 e7f6 f3g4|1008|cnaraacp|Caro-Kann_Defense_Goldman_Variation|game/fLnaAvF9/black#16|804
+caAe5|2kr2r1/pp2pp1p/2p2p1b/5b2/1Q6/PP1PqP2/RBP3PP/3K1BNR w - -|b4e1 f5d3 e1e3 d3f1|2184|cmambacsabaucp|Caro-Kann_Defense_Goldman_Variation|game/IZsYr6Xz#35|619
+a3Z19|r1bqk2r/1p3ppp/2p1Nn2/p3n3/2B1P3/P1QP4/1PP2bPP/R1B1K1NR w KQkq -|e1e2 c8e6 c4e6 f2d4|2098|cmabcp|Caro-Kann_Defense_Goldman_Variation|game/DqUIwFbN#21|794
+4xSmH|rnbqkb1r/pp1n1ppp/4p3/2ppP1N1/3P4/2N2Q2/PPP2PPP/R1B1KB1R b KQkq -|b8c6 f3f7|501|akbibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/TPe2Ebbr/black#14|686
+oglDT|r1b1qrk1/3nbppp/1pp1p3/p7/P1B1PB2/5Q1N/1PP2PPP/3R1RK1 w - -|f4d6 e7d6 d1d6 d7e5 f3b3 e5c4 b3c4 c8a6|1738|cnapabcr|Caro-Kann_Defense_Goldman_Variation|game/xdWveP73#25|725
+wm801|r3q1r1/pp2p2p/nkp4p/4Q3/1P2P3/2P5/P1P2PPP/3R1RK1 b - -|e8g6 e5a5|1180|bibjabco|Caro-Kann_Defense_Goldman_Variation|game/VgEqqdCC/black#32|606
+uXyDn|r1q1k2r/pp1bbp1p/2n1pnp1/2p5/P1BpPB2/3P1NQ1/1PP1NPPP/R4RK1 w kq -|f4h6 f6h5 g3h3 e6e5|1410|cnbbcsabcp|Caro-Kann_Defense_Goldman_Variation|game/6sf2wrsP#25|1355
+gYSS7|r4k1r/pp3pb1/2p2qpp/4nb2/5B1P/1BP3Q1/PP2NPP1/3RK2R b K -|e5d3 d1d3 f5d3 g3d3|1423|cmcsabcp|Caro-Kann_Defense_Goldman_Variation|game/zc2yCwFQ/black#30|414
+I0Xq1|r4rk1/1p3pbp/1pp2p2/4p3/4Q3/3P1N2/q1PKBPPP/1R5R w - -|f3h4 g7h6 f2f4 h6f4|1358|cnabcp|Caro-Kann_Defense_Goldman_Variation|game/KIG83Oqu#35|231
+mg97E|r1b1k2r/pp1n1p1p/2nPp1p1/3p2Q1/3p4/8/PqPBNPPP/3RKB1R b Kkq -|c6e5 g5e7|789|bibjcoaa|Caro-Kann_Defense_Goldman_Variation|game/BzZngbXS/black#28|381
+AjcFr|r2qk2r/p4ppp/1pb1p3/2b1P1B1/3p2P1/2N5/PPPQ1P1P/2KR3R b kq -|d4c3 d2d8 a8d8 d1d8|1311|bibkabcccp|Caro-Kann_Defense_Goldman_Variation|game/udhoihid/black#34|344
+ADaqr|rnbq1rk1/pp3ppp/2pbp3/8/3PQB2/2PB4/PP2NPPP/R3K2R b KQ -|d6f4 e4h7|687|arbibjabco|Caro-Kann_Defense_Goldman_Variation|game/VBVd5WUF/black#22|152

@@ -1,0 +1,200 @@
+rSiBl|r2qkb1r/2p3pp/p3p3/2pp3Q/8/8/PPPN1PPP/R1B3K1 b kq -|g7g6 h5e5 d8e7 e5h8 e7g7 h8g7|1135|cmcqab|Ruy_Lopez_Steinitz_Defense|game/twzjNel6/black#28|9300
+f1eox|r2qkbnr/1bp2ppp/p7/1p1p4/3pP3/1B1P1Q2/PPP2PPP/RNB2RK1 b kq -|d5e4 f3f7|1108|akbibjcoaa|Ruy_Lopez_Bird_Variation|game/RY5AtEhG/black#18|4138
+fy68z|r2qk1nr/ppp2p1p/2np2p1/1B1Np3/4P3/3P1P2/PPP2P1P/R1Q2RK1 b kq -|g8e7 d5f6 e8f8 c1h6|1171|bibkabcp|Ruy_Lopez_Steinitz_Defense|game/2WtZ4owm/black#18|25602
+IEvTq|B3k1nr/2p2ppp/p2p2q1/1pbNp3/3nP1b1/5N1P/PPPP1P2/R1BQ1RK1 w k -|h3g4 g6g4 g1h2 d4f3 d1f3 g4f3|1104|cnarcqab|Ruy_Lopez_Classical_Variation|game/F4wu0g3Y#25|1925
+si8Bh|r4rk1/ppp3pp/2p5/5b2/N3p1nq/4P2P/PPPP2P1/R1BQ1RK1 w - -|h3g4 f5g4 d1e1 f8f1 e1f1 a8f8|1189|aycnamarcqab|Ruy_Lopez_Schliemann_Defense|game/uBHiUWvk#27|5099
+CreNH|r3nrk1/1b1Q1ppp/pq6/1pb1P3/8/1PN1B3/1PP2PPP/R3R1K1 b - -|a8d8 e3c5 d8d7 c5b6|1197|cmcsctabcp|Ruy_Lopez_Morphy_Defense|game/g4tiCt7i/black#34|1147
+uenLX|r2q1r1k/2p1npbp/p1np1Bp1/1p1Np3/4P3/1B1P1Q1P/PPP2PP1/R4RK1 b - -|c6d4 f6g7 h8g7 f3f6|1154|cmaxarabcp|Ruy_Lopez_Cozio_Defense|game/TziKrNBr/black#26|7395
+QxFom|1rr3k1/pp3ppp/8/1Q6/2P1q3/2P5/P4PPP/R3R1K1 b - -|e4c4 e1e8 c8e8 b5c4|1176|cmbcaccp|Ruy_Lopez_Steinitz_Defense|game/SJZMHMvW/black#36|2636
+h1dGN|r1b2bkr/3pq2p/n1p3p1/4P3/p1PQ4/P7/1P1N1PPP/R1B2RK1 b - -|c6c5 d4d5 e7e6 d5a8|1101|cnapabcp|Ruy_Lopez_Bird_Variation|game/Z5OTJ0Qf/black#36|1130
+tqrtL|5rk1/2p3pp/p1n1bq2/2R5/2B5/2Q2N2/Pr3PPP/R5K1 b - -|f6c3 c4e6 g8h8 c5c3|1100|cnamaqabcp|Ruy_Lopez_Open|game/YrUdJPZ1/black#38|3767
+hKXW0|r4k2/pp3p1p/1qp2bp1/3p1b2/3P4/2P2N2/PP3PPP/R1B1Q1K1 b - -|a8e8 c1h6 f6g7 h6g7 f8g7 e1e8|1145|cncqab|Ruy_Lopez_Berlin_Defense|game/0lWchb1L/black#38|4471
+VYEaK|r2q1rk1/p1p2ppp/3b2b1/1N1Q4/8/8/PP1R1PPP/R1B3K1 b - -|d6f4 d5d8 f8d8 d2d8 a8d8 c1f4|1162|cncqab|Ruy_Lopez_Steinitz_Defense|game/ga3mFnHz/black#32|2926
+KSXeV|r1b1k2r/ppb1qpp1/2p2n1p/3P4/2Pp4/1P1P2P1/PB3P1P/RN1Q1RK1 b kq -|e7e5 f1e1 e8g8 e1e5|1123|cmaaascp|Ruy_Lopez_Bird_Variation|game/KmODwgif/black#32|7966
+Tsgob|4qk1r/pp2Rpp1/7p/2B5/8/8/PPP2PPP/2KR4 b - -|e8e7 d1d8|1171|acbibjcoas|Ruy_Lopez_Steinitz_Defense|game/EXPpJ8uE/black#36|4515
+Sl0i0|r2qr2k/pppb2p1/2n5/4P1NQ/6n1/8/PP4PP/RNB1b2K b - -|h8g8 h5h7 g8f8 h7h8 f8e7 h8g7|1162|bcarcqbiblaa|Ruy_Lopez_Classical_Variation|game/TobqKFpT/black#36|1478
+kxcig|r1b1R2r/p1pp2pk/2p4p/3P2q1/4Q3/2N5/P4PPP/6K1 b - -|g5g6 e8h8 h7h8 e4g6|1153|cnabcp|Ruy_Lopez_Classical_Variation|game/JXlL1bld/black#36|1052
+Oljgo|r1bq1rk1/2p2p1p/p2b2p1/1p6/3QP1n1/1BN5/PPP2PPP/R1B2RK1 w - -|h2h3 d6h2 g1h1 d8d4|1102|cnamabcp|Ruy_Lopez_Morphy_Defense|game/oPEHjsTI#27|1012
+i3kfw|r1bqkb1r/2p2ppp/p7/1pnpN3/3n4/1B1PQ3/PPP2PPP/RNB2RK1 b kq -|c5b3 e5c6 d4e6 c6d8|1161|cmambaaaascp|Ruy_Lopez_Morphy_Defense|game/nLpfbeMi/black#20|22457
+9Xm5y|r1b1kb1r/1ppp1ppp/p7/8/B2QPn1q/2N5/PPP2PPP/R1B2RK1 w kq -|c3d5 f4e2 g1h1 e2d4|1125|cnapaacp|Ruy_Lopez_Cozio_Defense|game/I4mdQan7#19|1635
+MkJbG|r4rk1/1pp2qpp/1pnp4/4pb2/8/3PNN1P/PPP2PP1/R2Q1RK1 b - -|f5h3 f3g5 f7g6 g5h3|1189|cmapabcp|Ruy_Lopez_Classical_Variation|game/xYSPYzyk/black#28|1546
+KNp0w|r1bq1k1r/b1p2p2/p2p2np/1p1P3Q/4N3/2N5/PP3PPP/n1B1R1K1 b - -|a1c2 c1h6 f8g8 e4f6 d8f6 e1e8|1177|cmaycqabau|Ruy_Lopez_Other_variations|game/oayHNlrI/black#36|1070
+FHh3o|r3kb1r/2p2p2/p1n2n2/1p2P3/6bp/4BN2/PP2BPP1/RN1R2K1 b kq -|g4f3 e2f3 c6e5 f3a8|1179|cnabcp|Ruy_Lopez_Morphy_Defense|game/oHL5cPzu/black#38|2140
+Ecmpj|2kr4/1ppr2p1/p1p4p/6b1/4P3/N1P2P1P/PP2KP2/3R3R w - -|a3c2 d7d2 d1d2 d8d2|1122|cmazacapcp|Ruy_Lopez_Exchange_Variation|game/VR0GFXRE#33|2529
+Qoh8C|2krr3/ppp3pp/2p5/8/4P1n1/2N2Pbq/PPP1Q2P/R1B1R1K1 w - -|h2g3 h3g3 e2g2 g3e1|1181|cnbcarcsabcp|Ruy_Lopez_Schliemann_Defense|game/Iecapu57#33|1593
+glCqh|r3k1nr/pbpp1pp1/1p6/P3P3/1P3q1p/2PB3P/3P1bP1/RNBQ1R1K w kq -|d1e2 b7g2 h1g2 f4g3 g2h1 g3h3|1181|axbcarcqbiblaaau|Ruy_Lopez_Bird_Variation|game/5MnuDHSF#33|1038
+mYkTd|r2q1rk1/p1p3pp/2pbb3/5n2/8/2P2N2/PP3PPP/RNBQR1K1 w - -|e1e6 d6h2 g1h2 d8d1|1167|cmamaraacp|Ruy_Lopez_Steinitz_Defense|game/z5kWxYcQ#25|1702
+eU7ZW|r4rk1/pp3pp1/1pp5/4p2p/4Pqb1/2NP1N2/PPP1QPK1/R6R w - -|h1h4 g4f3 e2f3 f4h4|1172|cnamapabcp|Ruy_Lopez_Berlin_Defense|game/ZICL8rXE#31|7554
+Nz0uH|r3k1nr/5ppp/p1pp4/1pb1p1qb/4P3/1B3P2/PPPPNP1P/R1BQR1K1 w kq -|g1h1 h5f3|1186|arbibjabco|Ruy_Lopez_Morphy_Defense|game/cmnvRFUd#25|1877
+dgyDP|r1b1kb1r/2ppqpp1/p5np/1p6/4P3/1PQ5/1PP2PPP/RNB1R1K1 b kq -|d7d6 c3c6 e7d7 c6a8|1124|cmapaacp|Ruy_Lopez_Cozio_Defense|game/ZIBNfmRl/black#24|6430
+KvJXm|r4rk1/p2q1ppp/1p1p4/2p3bN/3P4/2P3Q1/P4PPP/R4RK1 b - -|g5h6 h5f6 g8h8 f6d7|1191|cnabascp|Ruy_Lopez_Steinitz_Defense|game/u4q0Dxb9/black#36|8561
+h5d9k|r3k2r/ppp2ppp/2n5/1Bbqp3/6b1/2PP1N2/PP3P2/RNBQR1K1 w kq -|e1e5 d5e5 f3e5 g4d1|1191|cmabcp|Ruy_Lopez_Classical_Variation|game/wpyLrJxT#23|7780
+THzIN|r2q1rk1/1pp3p1/p1np3p/3N4/B1P2B2/P2P3n/1P6/R2Q1RK1 w - -|g1g2 h3f4 d5f4 d8g5|1151|cnabcp|Ruy_Lopez_Steinitz_Defense|game/fJoJgjq2#35|6222
+LpSmE|r2q2k1/1b2b1pp/p2p4/1ppP1r2/8/6B1/PPP1QPPP/R3R1K1 b - -|e7f6 e2e6 g8h8 e6f5|1118|cmapabcp|Ruy_Lopez_Steinitz_Defense|game/G4Ah5uDx/black#36|2598
+16r6X|r3kb1r/1ppb3p/p1np1q2/4p1NQ/1PBPp3/2P5/P4PPP/RNB3K1 b kq -|f6g6 c4f7 e8e7 f7g6|1102|cnapabcp|Ruy_Lopez_Berlin_Defense|game/lnUCrldJ/black#24|1741
+HhWoV|r1bqkbnr/2p3pp/p1np4/1p1Qp3/4P3/1B3N2/PPP2PPP/RNB1K2R b KQkq -|c8b7 d5f7|1124|bibjcoaa|Ruy_Lopez_Steinitz_Defense|game/XTZ3Adg2/black#16|1962
+cjIkM|r2q1rk1/1pp3pp/p1pb1pn1/8/3QP3/4BPN1/PPP2P1P/3R1RK1 b - -|d6e5 d4c4 g8h8 d1d8|1155|cnamabcp|Ruy_Lopez_Exchange_Variation|game/cAGQfdmo/black#26|4629
+rs3U8|r4rk1/2p3p1/p1nppq1p/1p6/3PP3/4N2P/PP1Q1PP1/R3R1K1 b - -|c6d4 e3g4 d4f3 g2f3|1147|cmcsabcp|Ruy_Lopez_Closed|game/ZphDhydK/black#36|2578
+gKY8i|3r2k1/2p1n1pp/p1p2p2/4p2b/4P3/2P1PN1P/PP1N1KP1/R7 b - -|e7g6 g2g4 h5g4 h3g4|1186|cmaccpaw|Ruy_Lopez_Steinitz_Defense|game/5kgTwiuV/black#36|3184
+orhcj|r1b2r1k/1pp3pp/p7/2b2p2/2Bnp2q/P2PQ2P/1PP2PP1/RNB1NRK1 w - -|e3f4 d4e2 g1h1 e2f4|1153|cnapaacp|Ruy_Lopez_Cozio_Defense|game/cbHmVmMc#33|10164
+TU5pS|r1b1k2r/ppp2ppp/2p2q2/2b5/4n3/2PN4/PP1PQPPP/RNB1K2R b KQkq -|c5f2 d3f2 f6f2 e2f2 e4f2 e1f2|1117|cmcqaaas|Ruy_Lopez_Berlin_Defense|game/9AJqOgKs/black#16|4190
+otqIk|r1bk1b1r/ppp1nppp/2p5/4P1B1/8/5N2/PPP2PPP/RN1R2K1 b - -|c8d7 e5e6 f7e6 f3e5|1153|cmabascp|Ruy_Lopez_Berlin_Defense|game/wzOTENmm/black#20|1609
+s1VS0|r1bq1b1r/3p1kp1/p4nnp/1pp1PN2/5P2/2N5/PPP3PP/R1BQK2R b KQ -|f6e8 d1d5|1197|bibjabco|Ruy_Lopez_Other_variations|game/GC7RbmHN/black#24|4181
+W47Wo|r1bq1rk1/ppp1bppp/3p4/8/3QP3/1P6/P1P2PPP/RNB2RK1 w - -|c1b2 e7f6 d4e3 f6b2|1181|cnabcpav|Ruy_Lopez_Cozio_Defense|game/q0zbvBBH#19|6852
+1VDeO|r2q2rk/pb3ppp/1p6/2p5/3p1BQ1/2PP3R/P1P2PPP/R5K1 b - -|b7c8 h3h7 h8h7 g4h5|1133|axarbibkabaucp|Ruy_Lopez_Berlin_Defense|game/Lx6HhCSp/black#38|1118
+cOwXv|r2qrbk1/2p2p1p/p1n3p1/1p2P2n/3P4/1BN2Q1P/PP3P2/R1B1R1K1 b - -|c6d4 f3f7 g8h8 f7g8|1127|arbibkabcp|Ruy_Lopez_Closed|game/mrCZU4oc/black#34|7566
+obMWb|r3k2r/1pp2ppp/p1p1N3/2b5/6n1/4B3/PPP2PPP/RN1K3R b kq -|c5e3 e6c7 e8d7 c7a8 g4f2 d1e2|1113|cmapcqab|Ruy_Lopez_Exchange_Variation|game/IBsLYkmg/black#22|1760
+4x2Sw|2kr1b2/1ppq1p2/p2p2p1/P2N3r/2Q1P2p/4B2P/2n2PP1/R3R1K1 b - -|c2e1 d5b6 c8b8 b6d7|1133|cmabasatcp|Ruy_Lopez_Steinitz_Defense|game/asrTsNyf/black#36|1179
+lHshE|r1b2rk1/1pp1bppp/p7/3n4/8/5B1P/PPP2PP1/RNB1R1K1 b - -|c8e6 f3d5 e6d5 e1e7|1115|alcnabcp|Ruy_Lopez_Berlin_Defense|game/7EEuycEg/black#26|2100
+ahUbi|r1b1kb1r/1pp2pp1/p1np1q1p/4p3/4P3/P1NP1N1P/1PP2PP1/R1BQ1RK1 b kq -|f8e7 c3d5 f6g6 d5c7|1124|cmaacp|Ruy_Lopez_Other_variations|game/TLZKSdnc/black#18|8244
+AmF0N|r1bq1r2/bnp1npp1/p2pN2k/1p1PP3/6Q1/1P6/P2B1PPP/RN2K2R b KQ -|h6h7 g4g7|1162|bibjcoaa|Ruy_Lopez_Morphy_Defense|game/ATNKlmF7/black#36|3015
+E2Emz|r1bqkb1r/pp1p1ppp/6n1/1Bp5/3pP3/P7/1PPPNPPP/R1BQK2R w KQkq -|d2d3 d8a5 b2b4 a5b5|1120|cmapaacp|Ruy_Lopez_Cozio_Defense|game/RJHtI9xU#15|5423
+fZJ19|r2q1rk1/1ppnbpp1/p2p3p/4p3/3nP2B/3P1N1P/PPPN1PP1/R2Q1RK1 w - -|c2c3 d4f3 d1f3 e7h4|1116|cmaraacp|Ruy_Lopez_Steinitz_Defense|game/ly8nX4f1#23|1157
+kkGku|r2r2k1/ppp2ppp/4b3/1q6/P2P1R2/8/1P4PP/R1B3QK b - -|b5b4 d4d5 b4d6 d5e6|1166|cmabcp|Ruy_Lopez_Berlin_Defense|game/wNufAHY4/black#36|4160
+KNB8W|3kr3/ppp1b1pp/3p2q1/8/Q5n1/2P2r1P/PP1B1PP1/3RR1K1 w - -|g2f3 g4e3 a4g4 e3g4|1184|cnambaarabcp|Ruy_Lopez_Steinitz_Defense|game/fj5wWf2S#37|6614
+al0kl|5r1k/p1p3pp/1rQb4/4p3/4Nq2/1P1P3P/P1P2PP1/R3K2R w KQ -|c6c3 d6b4 c3b4 b6b4|1186|cmcsabascp|Ruy_Lopez_Schliemann_Defense|game/8yXKtBVs#33|2766
+BtP3U|4k2r/p2r1ppp/2Qb1q2/2p5/2P1p3/2N5/PPP2PPP/R4RK1 w k -|c3e4 d6h2 g1h2 f6c6|1166|cnamabcp|Ruy_Lopez_Berlin_Defense|game/3piqcsIs#33|2205
+mRYJK|r2qkb1r/1ppb1p2/p1np2pp/3Np3/B3P3/3PPN1P/PPPQ2P1/R3K2R b KQkq -|c6e7 d5f6|1126|bibjabcocg|Ruy_Lopez_Morphy_Defense|game/76ewZnRy/black#22|1059
+Eo25I|r2q1rk1/1p1bbpp1/p2p3p/3Pp3/3P4/5N1P/PP2QPP1/R1B1R1K1 b - -|e5d4 e2e7 d8e7 e1e7|1153|cmabcp|Ruy_Lopez_Other_variations|game/g7MIaNWW/black#30|4197
+geLq0|r5k1/ppp2ppp/2p4r/8/2NPnQbq/2P5/PP1N1PP1/R1B2RK1 w - -|d2f3 h4h1|1147|bibjabco|Ruy_Lopez_Berlin_Defense|game/hIxtNgDS#29|1254
+flom6|r2q1r2/1bp1bpk1/p4n1p/1p2N1p1/4P3/1PP3B1/1P1N1PPP/R2QR1K1 w - -|e5g4 f6g4 d1g4 d8d2|1117|cmabcp|Ruy_Lopez_Morphy_Defense|game/ZD8MyHBB#33|4861
+quHeo|1r2r1k1/p1p2pp1/2Q4p/3p4/3Pn2q/B1P5/P4PPP/R3R1K1 w - -|f2f3 h4f2 g1h1 e4g3 h2g3 e8e1 a1e1 f2e1|1140|cnamarabcr|Ruy_Lopez_Steinitz_Defense|game/DXibboJq#35|1573
+83NLE|2kr1b1r/p1p2pp1/2Qp1n1p/2pNq1B1/4P3/8/PPP2PPP/R3R1K1 b - -|h6g5 c6c7|1148|bibjabcoat|Ruy_Lopez_Vinogradov_Variation|game/sJfbXEMg/black#34|1689
+RKAaq|r2qr1k1/1bpp1ppp/p1nb4/1p6/3PR3/2PQ4/PPB2PPP/RNB3K1 b - -|c6b4 e4e8 d8e8 d3h7 g8f8 h7h8|1141|cmamarcqaa|Ruy_Lopez_Morphy_Defense|game/Y9jRNDrR/black#28|2117
+DFvWD|r1bq1rk1/pp1pnp2/1bp5/3nP1N1/2B5/8/PP3PPP/RN1Q1RK1 b - -|e7g6 d1h5 d8g5 h5g5|1140|cnaacp|Ruy_Lopez_Classical_Variation|game/qn7k8QuQ/black#28|10116
+qh8DW|r1b2rk1/p1p1qpp1/2R4p/4N3/3pP1n1/P2P1N2/1P1Q1PPP/5RK1 w - -|f1c1 g4e5 f3e5 e7e5|1144|cmabcp|Ruy_Lopez_Berlin_Defense|game/C8I19Rlr#35|2963
+488kf|2kr1b1r/ppp2ppp/2q5/8/8/1PN1P3/PBbPQ1PP/R3R1K1 b - -|f8b4 e2g4 c6e6 g4b4|1188|cmapabcp|Ruy_Lopez_Cozio_Defense|game/QExLwGZB/black#26|1873
+TkwEz|r5k1/p1pq1pp1/3b1B1p/2p5/8/2N5/PPPQ1PPP/4R1K1 w - -|e1e7 d6h2 g1h2 d7d2|1104|cnamarabcp|Ruy_Lopez_Steinitz_Defense|game/0SqsVh5n#37|10042
+3xKNS|r2q1r1k/pbpp1p1p/1p3b1Q/4p3/4P3/1B1P4/PPP2PPP/RN3RK1 w - -|b1d2 f6g5 h6h5 g5d2|1119|cmbdabcp|Ruy_Lopez_Bird_Variation|game/5lT6bwiy#27|2859
+dg6A5|4rb1r/1pp2Qpp/p1pk1n2/8/6N1/2N5/PPqP1PPP/R1B2K1R w - -|g4f6 c2d3 c3e2 d3e2 f1g1 e2e1|1184|cqbiblab|Ruy_Lopez_Exchange_Variation|game/MNgw83Wl#27|12921
+ijteX|1rb1k2r/2pp3p/p1n2qP1/1p1B2pQ/4P3/8/P2N2PP/b4R1K b k -|f6g6 d5f7 e8d8 f7g6|1164|cmapabcp|Ruy_Lopez_Classical_Variation|game/W6BrYBLS/black#36|4559
+rL2aG|1rbq3k/2p1nQp1/pb1p3p/1p4B1/3nP3/1BN4P/PP3PP1/R4RK1 b - -|h6g5 f7h5|1139|bibjabco|Ruy_Lopez_Morphy_Defense|game/x1BYfiY0/black#32|1041
+RIgdr|r2qr2k/pppn1Q1p/5ppB/2bPp3/4P3/2N5/PP3PPP/R3R1K1 b - -|e8e7 h6g7|1139|bibjabco|Ruy_Lopez_Berlin_Defense|game/VNb0H6O1/black#34|1522
+0sje4|r1b3k1/p1p2p1p/2N2p2/2b5/2N5/2P5/PP2rPPP/R4RK1 w - -|a1e1 c5f2 f1f2 e2e1|1114|cmbcapabcp|Ruy_Lopez_Classical_Variation|game/F6kHhOg6#31|1335
+dcNXB|r1bqn2k/2ppbQ1p/p1n3pB/4P3/Pp6/5R2/1PP2PPP/RN4K1 b - -|c6e5 f7f8 e7f8 f3f8|1130|arbibkabcaaucp|Ruy_Lopez_Closed|game/OK9q5vSd/black#36|17221
+h5Afv|2kr1r2/2pb2p1/2np1q1p/1R1Qp3/4P3/2P2N2/P1P2PPP/1R4K1 b - -|f6f7 b5b8 c6b8 d5b7|1121|bibkabataucp|Ruy_Lopez_Schliemann_Defense|game/XIZTB5iB/black#36|4353
+sPdTQ|r3r1k1/pp2bppp/1qp2n2/4Q3/4N3/1P6/PBP2PPP/3RR1K1 b - -|f6g4 e5g7|1176|arbibjabco|Ruy_Lopez_Berlin_Defense|game/RSjq9rX3/black#32|5041
+S95mQ|r3k3/1p3pp1/p1pp4/8/3pP1Q1/4B2r/PPP1KP1q/R4R2 w q -|f1h1 h3e3 e2d2 h2f2|1124|cnbccsabascp|Ruy_Lopez_Exchange_Variation|game/ObfrkKnt#37|2116
+E99p3|r5nr/1bpk2pp/p1pp4/2N2qB1/8/8/PPP2PPP/RN1QR1K1 b - -|f5c5 d1g4 c5f5 g4f5|1112|bibkabcp|Ruy_Lopez_Exchange_Variation|game/KXLvGpMM/black#28|3025
+PGSxt|r3k2r/2B1n3/p4ppb/1p1P1b2/2p5/2N5/PPP2PPP/1K1RR3 b kq -|a8a7 d5d6 a7c7 d6c7|1156|ajcmabcp|Ruy_Lopez_Exchange_Variation|game/UARS2Y1F/black#34|19853
+OHrFj|1rbq1rk1/2p4p/p1p3p1/2N2p2/3bP3/4P3/P1P3PP/1R1Q1RK1 w - -|e3d4 b8b1 d1b1 d8d4|1171|cnabcp|Ruy_Lopez_Cozio_Defense|game/O59FPtH0#33|16798
+FUcis|r1r3k1/p1p1bppp/2Qp1n2/4q1B1/4P1b1/1P1B4/P2N1PPP/2R2RK1 w - -|f2f4 e5d4 f1f2 d4d3|1108|cmapabcp|Ruy_Lopez_Steinitz_Defense|game/4P5zm8j8#33|2945
+hoPjT|r4r2/ppp1Nppk/6qp/4b2n/3Q4/7P/PPP2PP1/R3R1K1 w - -|e7g6 e5d4 g6f8 a8f8|1141|cmabcp|Ruy_Lopez_Steinitz_Defense|game/QDobcTHY#37|1040
+59JXs|r1bqk2r/pp1pbppp/6n1/1Bp5/3pP3/2PP1N2/PP3PPP/R1BQK2R w KQkq -|c3d4 d8a5 d1d2 a5b5|1124|cmapaacp|Ruy_Lopez_Bird_Variation|game/NJR72Fue#17|2742
+hdGZX|r2qkr2/1ppbbp1p/p7/3NQ3/4P3/8/PPP2PPP/R2R2K1 b q -|a8c8 d5f6|1176|bibjabcocg|Ruy_Lopez_Steinitz_Defense|game/BEQEskVr/black#32|1593
+PD7ki|r1bqk2r/2p1bppp/p1pp1n2/4P3/3P4/5N2/PPQ2PPP/RNB1K2R b KQkq -|f6d5 c2c6 c8d7 c6d5|1159|cmapaacp|Ruy_Lopez_Steinitz_Defense|game/20A7a8TP/black#18|20492
+upIoY|r1bqk2r/1ppnbppp/p1p5/4N1B1/3P4/8/PPP2PPP/RN1QR1K1 b kq -|f7f6 d1h5 g7g6 e5g6|1120|cnaacp|Ruy_Lopez_Open|game/eltRIquX/black#20|8844
+nV1rd|r2qk2r/5ppp/p7/4p3/4P2n/2N2P2/PP3P1P/R2Q1RK1 w kq -|c3d5 d8g5 g1h1 g5g2|1146|arbibkabcp|Ruy_Lopez_Classical_Variation|game/WCTg7nfm#35|3700
+9qYYQ|r4rk1/ppp2ppp/2p1b3/4P2q/3P1nP1/5PK1/PP6/RNB1QR2 b - -|f4d3 g4h5 d3e1 f1e1|1146|cmabcp|Ruy_Lopez_Classical_Variation|game/Yc4AY11i/black#32|10047
+C90px|r4rk1/ppp2ppp/2n2q2/3p2n1/3P4/3QBP1P/PPB2P2/R4RK1 b - -|f6f3 e3g5 f3d3 c2d3|1167|cmaqabcp|Ruy_Lopez_Classical_Variation|game/WFvllvoS/black#30|4483
+YdMGk|r4rk1/2p2ppp/p1Nb4/8/3P1n1q/2P5/PP1N1PQ1/R1B2RK1 w - -|d2f3 f4e2|1102|bibjabco|Ruy_Lopez_Morphy_Defense|game/47amaLhU#35|1239
+jiVys|r2q2k1/5pp1/pbpprn1p/1p6/4PP1B/3Q4/PP2BP1P/3R1RK1 b - -|e6e4 h4f6 d8f6 d3e4|1152|cmalbeabcp|Ruy_Lopez_Classical_Variation|game/5ssxnle4/black#38|15790
+L2ZYs|2kr1bnr/pppb1ppp/2n5/1Bq5/3N4/2N1B3/PPP2PPP/R2QK2R w KQ -|d4e6 d7e6 e3c5 d8d1 a1d1 f8c5|1199|cmamaqcqaa|Ruy_Lopez_Spanish_Countergambit|game/nLJDMdbS#17|3658
+ov76L|2kr3r/1pp2ppp/p1p5/8/3bP1n1/2N2N1q/PP3P2/R1BQR1K1 w - -|f3d4 h3h2 g1f1 h2f2|1149|arbibkabcp|Ruy_Lopez_Berlin_Defense|game/xMCA2hXl#31|3007
+YIxnI|2kq3r/ppp2ppp/2p5/3rP3/4Q1b1/1N6/PP3PPP/R4RK1 b - -|g4h5 e4f5 d8d7 f5h5|1104|cmapabcp|Ruy_Lopez_Classical_Variation|game/Jb5jAAgR/black#34|1032
+Yj4Ud|r1b1kb1r/p1p1qppp/5n2/4N3/3p1B2/2NP4/PPP2PPP/R2QK2R w KQkq -|c3b5 e7b4 c2c3 b4b5|1137|cmapaacp|Ruy_Lopez_Steinitz_Defense|game/6vrEnmAa#19|3172
+v4woS|r3kb1r/ppp1nppp/2p3q1/6B1/3QP1b1/2N2N2/PPP2PPP/2KR3R b kq -|g4f3 d4d7|1102|bibjabco|Ruy_Lopez_Other_variations|game/t34eMcYO/black#18|1924
+HIRZ8|r1b2rk1/pp2qpp1/1bp4p/4N3/3P1n2/2NB3P/PPQ2PP1/4RRK1 b - -|e7g5 d3h7 g8h8 e5f7 f8f7 e1e8 f7f8 e8f8|1198|aybcarbibmabaucr|Ruy_Lopez_Classical_Variation|game/YXzC9Esk/black#36|1019
+WdeOJ|4k2r/1r2bpp1/1q1p3p/1p1QP3/4P3/8/PPP3PP/3R1R1K b k -|d6e5 d5f7|1109|akbibjabco|Ruy_Lopez_Steinitz_Defense|game/mWLQCK4Q/black#38|1889
+X2mUE|r1b1k1nr/1pp2ppp/p1pb2q1/4P1B1/4P3/2P2N2/PP3PPP/RN1Q1RK1 b kq -|d6e5 d1d8|1130|bibjcoaa|Ruy_Lopez_Other_variations|game/8hvsUYBW/black#18|2358
+P4jtm|r2q1r1k/1pp3pp/4Pb2/p2p1N2/2nB2Q1/8/PPP3PP/2KR3R w - -|d4f6 d8f6 g4g7 f6g7 f5g7 h8g7|1164|cmcqab|Ruy_Lopez_Berlin_Defense|game/qM2rX7QR#37|12251
+MyfbK|b1kr3r/p1p3pp/5p2/Npq5/4pn2/3P3P/PPPN1PPK/R2Q1R2 b - -|e4d3 d1g4 c8b8 g4f4|1182|cmapabcp|Ruy_Lopez_Berlin_Defense|game/oom7VjTM/black#36|4033
+khMIZ|r1b3k1/1pp2q1p/p1p2pr1/2b1p2Q/4P3/3P1NNP/PPP2PP1/R4RK1 w - -|g3f5 g6g2 g1g2 f7h5|1105|cnamarabcp|Ruy_Lopez_Exchange_Variation|game/HgiUfyqY#29|1101
+21JIF|2bq1rk1/2ppbppp/2p5/r3PP2/p2Q4/2N5/PPP3PP/R1B2RK1 w - -|f5f6 e7c5 d4c5 a5c5|1147|cnabascp|Ruy_Lopez_Cozio_Defense|game/hnkNekJ6#27|3761
+ocZnv|r3k2r/p1pq4/2pb1p2/4p1p1/QPPpP2p/3P1N1b/P2N1P1B/R3R1K1 w kq -|c4c5 d7g4 h2g3 h4g3|1114|cnarabcp|Ruy_Lopez_Berlin_Defense|game/kR4GVLGo#37|17575
+Auxnj|r2q1k1r/ppp2pbp/2b3p1/4R1B1/3N2n1/2N5/PPP2PPP/R2Q2K1 b - -|d8d6 g5e7 d6e7 e5e7|1173|cmapabcp|Ruy_Lopez_Berlin_Defense|game/MozAtlQ3/black#26|1259
+PzvCH|2q1kb1r/pbp2ppp/1rpp1n2/8/Q2PP3/2N2N2/PP3PPP/R1B1R1K1 w k -|a4a7 b6a6 a7a6 b7a6|1154|cmaacpaw|Ruy_Lopez_Steinitz_Defense|game/0zzwZ8fp#23|1599
+fal1V|r2q2rk/ppp4p/3p1p2/2bbp2Q/7N/3B4/PPP2PPP/R4RK1 b - -|d8e8 h5h7|1158|arbibjabco|Ruy_Lopez_Schliemann_Defense|game/1VY4O6JA/black#32|1133
+ZgiGC|r2q1b1r/1bp3pp/p2k2n1/1p1np3/3P2Q1/1BN5/PPP2PPP/R1B1R1K1 b - -|d5c3 g4e6|1194|bibjabco|Ruy_Lopez_Morphy_Defense|game/oU8usVQJ/black#28|1312
+6bhw0|B1b4r/2p1kppp/p7/1p2P3/8/4bN2/PP4PP/RNBn1K2 w - -|c1e3 d1e3 f1e2 e3c2 a8e4 c2a1|1150|cmcqabaw|Ruy_Lopez_Morphy_Defense|game/q7ECuCcJ#33|9418
+qx5vB|r4rk1/1pp2ppp/p2p4/1n2P3/3P2nb/5NNq/PPB2P2/R1BQR1K1 w - -|g3f5 h4f2|1172|brarbibjabco|Ruy_Lopez_Steinitz_Defense|game/ZvSLRNXE#33|2980
+7eWrg|1r1q1rk1/p3b1pp/2p1Rn2/2pp2B1/N7/1P3Q2/P1P2PPP/R5K1 b - -|f6e4 g5e7 f8f3 e7d8|1108|cmapcsabcp|Ruy_Lopez_Schliemann_Defense|game/sGTch2Vg/black#34|1812
+B7XVj|1r1qr1k1/2p1bppp/p4n1B/5Q2/1p4R1/1B6/PPP2PPP/5RK1 b - -|f6g4 f5f7 g8h8 f7g7|1175|arbibkabcp|Ruy_Lopez_Morphy_Defense|game/RAbefstd/black#38|9291
+h8vwv|r3k1r1/2p2p2/p2p3p/1p2pP2/7q/1B1P1PBb/PPP2b1P/R2QR2K w q -|g3h4 h3g2|1112|bibjabco|Ruy_Lopez_Classical_Variation|game/k6wrK28f#35|2402
+mL1WM|r4rk1/ppp1bppp/4n3/8/2N5/4B3/PPP2PPP/R3R1K1 w - -|c4a5 e7b4 a5c4 b4e1|1188|cnapcsabcp|Ruy_Lopez_Berlin_Defense|game/6KPBqY7L#29|7672
+st7VA|r1b1r1k1/pp3p1p/1qp3pQ/3p4/4n3/3B1P2/PPP3PP/RNB2RK1 w - -|g1h1 e4f2 f1f2 b6f2|1129|cnaraacp|Ruy_Lopez_Berlin_Defense|game/Y83sd2TP#27|4871
+uSivq|r3k3/1pp1qpr1/p1np1b1p/4p1p1/4PB2/1BPP1P2/PP2NQbN/R4RK1 w q -|g1g2 g5f4 g2h1 f6h4 f1g1 h4f2|1126|cmambacqabaw|Ruy_Lopez_Steinitz_Defense|game/RmFMGHxA#35|1247
+qQnqa|r1bqkb1r/2p2ppp/p2p1n2/2p1p3/4P3/2P2N1P/PP1P1PP1/RNBQ1RK1 b kq -|f6e4 d1a4 c8d7 a4e4|1174|cmapaacp|Ruy_Lopez_Morphy_Defense|game/2FCdYasz/black#16|1584
+5HXPh|r4bk1/pppb2pn/8/3q4/3PpBQ1/2P5/PP4PP/RN3RK1 w - -|c3c4 d5d4 g1h1 d7g4|1139|cnarabcp|Ruy_Lopez_Steinitz_Defense|game/0wxCKmzG#37|2420
+yKnbH|r4rk1/ppp2qp1/2b3p1/8/3P2Q1/2P5/P2B1PPP/R3R1K1 w - -|h2h3 f7f2 g1h2 f2d2|1112|cnapabcp|Ruy_Lopez_Classical_Variation|game/QH1a7R51#35|14034
+FjJMF|r4rk1/pppqbpp1/3p1n1p/4P1B1/3Q4/2N4P/PPP2PP1/R4RK1 b - -|d6e5 d4d7 f6d7 g5e7|1195|cmalabcp|Ruy_Lopez_Steinitz_Defense|game/iFcfuOMg/black#24|1447
+Qzu5j|r3kb1r/3b1pp1/p2p3p/Bp2P3/2p5/1B6/PPP2PPP/3RR1K1 b kq -|c4b3 e5d6 d7e6 d6d7|1113|ajcmambaabcp|Ruy_Lopez_Steinitz_Defense|game/MlhAKFj8/black#32|1198
+1tMo4|2kr1b1r/1pp2pp1/p2pq2p/3Nn3/4P3/1PQ4P/P4PP1/R1B1R1K1 b - -|f8e7 c3c7|1146|bibjabcoat|Ruy_Lopez_Steinitz_Defense|game/7DizbDDH/black#34|1268
+2aESF|2k1r2r/1pp2qp1/p1p2n2/2N5/7p/3PNQP1/PP3P1P/R1B1R1K1 w - -|e3f5 e8e1 g1g2 h4h3|1135|aqarbibkabcp|Ruy_Lopez_Classical_Variation|game/haStixPx#35|11013
+Mbarn|r3r1k1/1p3ppp/p1pbb3/3p4/3Pn2q/1B1QRP1P/PPP1N1P1/R1B3K1 w - -|f3e4 h4e1|1116|bibjabco|Ruy_Lopez_Open|game/C05B1dG5#35|1396
+8OUaY|r2q1rk1/1pp1n1pp/p1pbb3/4N3/3Q4/2N5/PPP2PPP/R1B1R1K1 w - -|e5c4 d6h2 g1h2 d8d4|1140|cnamaraacp|Ruy_Lopez_Exchange_Variation|game/rTXqmtFK#23|5929
+qhSWL|r2q1r1k/pppb2pp/2np1n2/3Np1N1/2B5/3Q3P/PPP2PP1/R4RK1 b - -|f6d5 d3h7|1188|arbibjabco|Ruy_Lopez_Schliemann_Defense|game/sdc1AfB5/black#28|2511
+3mmcf|2r5/2B2kpp/p2p4/1pb1p3/4P3/3P4/PP3PPP/nNR3K1 w - -|c7b6 c5f2 g1f2 c8c1|1137|cnamaccp|Ruy_Lopez_Morphy_Defense|game/iofn1Fp1#33|1930
+n9735|r3nrk1/p1p1bppp/2qp4/2B1P3/2P2P2/2N5/PP4PP/R2Q1RK1 w - -|d1d5 c6c5 d5c5 d6c5|1172|cmabcp|Ruy_Lopez_Steinitz_Defense|game/yiXbqbrP#29|4649
+jSdj7|5b1r/Q1pk1ppp/p4q2/2p1p3/2P1P3/3P3n/PP1N1P1P/R1B2R1K w - -|d2b3 f6f3|1153|bibjabco|Ruy_Lopez_Exchange_Variation|game/fUF6JPqf#29|1026
+Txohh|2kr3r/ppp2R2/2p3p1/7p/2P5/N3P2P/PP1n2P1/R5K1 b - -|d8d7 f7d7 c8d7 a1d1 d7c8 d1d2|1108|cmaccqas|Ruy_Lopez_Berlin_Defense|game/w2Sc4jri/black#36|4668
+Aiiz5|r1b2rk1/1pp2ppp/p2p4/8/1PBpP1n1/P1N3qP/2PPQbP1/R1B2R1K w - -|h3g4 g3h4|1165|bibjabco|Ruy_Lopez_Morphy_Defense|game/7PRqvnH4#29|2150
+yjzW7|r2qk2r/2pb3p/p1np1bN1/1p5Q/3Pp3/1BP5/PP3PPP/RN3RK1 b kq -|h7g6 h5g6 e8e7 g6f7|1168|bibkabcp|Ruy_Lopez_Morphy_Defense|game/KASgvcoO/black#28|5815
+keqW3|r1b2b1r/1pp2kpp/p1p2n2/6q1/4P3/3P1Q2/PPP2PPP/RNB1K2R b KQ -|c8g4 c1g5 g4f3 g2f3|1144|cmabcp|Ruy_Lopez_Exchange_Variation|game/jtI5zVXj/black#16|11880
+nxhnp|r3k1nr/pppq1pQ1/3p2n1/2bP2Np/4P3/7P/PP3PP1/RNB2RK1 w kq -|g5f7 d7f7 g7f7 e8f7|1148|cmaacp|Ruy_Lopez_Classical_Variation|game/ZuyP55p6#27|1362
+pMtNF|r1b1kbQ1/p1p5/2pp1pp1/8/4q3/8/PPPP1PPP/RNB1K2R w KQq -|e1d1 c8g4 f2f3 g4f3 g2f3 e4f3 d1e1 f3h1|1187|cnapabcr|Ruy_Lopez_Nurnberg_Variation|game/4N0704qB#19|6309
+C1pPX|3r1rk1/ppp2ppp/2p5/8/4PP2/2NP2Pb/PPP2q1P/R2QR2K w - -|d1e2 h3g2|1161|bibjabco|Ruy_Lopez_Classical_Variation|game/nZeCRGBF#33|3472
+n1Yfr|r4rk1/2p2ppp/1b3q2/1p1Q4/4b3/5N2/PP3PPP/RN2R1K1 w - -|e1e4 f6b2 b1d2 b2a1|1169|cmabcpaw|Ruy_Lopez_Classical_Variation|game/Yj0jrAU8#29|1601
+uSfft|r2q1rk1/2pbbp1p/p1np1np1/1p6/3PP3/3Q1N2/PPBB1PPP/RN2R1K1 w - -|b1c3 c6b4 d3e2 b4c2|1155|cnabcp|Ruy_Lopez_Steinitz_Defense|game/KqWwi4Io#27|9485
+GjOk2|3r1rk1/1pp1q1pp/p1p5/4Pb2/5P2/6N1/PPP3PP/R2Q1RK1 w - -|g3f5 e7c5 g1h1 d8d1|1154|cmcsabcp|Ruy_Lopez_Schliemann_Defense|game/VO5JE52R#29|1177
+Bjs88|r3k2r/1Q2bppp/p2q4/1p6/2pP1n2/5N2/PP3PPP/RN2R1K1 b kq -|a8b8 e1e7 d6e7 b7b8|1144|cnbcabcp|Ruy_Lopez_Morphy_Defense|game/WjpvJwvS/black#34|1383
+oKuUY|r4rk1/p1p2pp1/2Qb1q1p/7b/2N1P3/2P1B2P/PP3PP1/R3K2R w KQ -|e1g1 d6h2 g1h2 f6c6|1115|cmamabcp|Ruy_Lopez_Steinitz_Defense|game/Q52t4hdS#31|1161
+PmbGZ|r2q4/p1p2kpp/2Qbrp2/5b2/3P4/8/PPP2PPP/RNB2RK1 w - -|d4d5 d6h2 g1h2 e6c6|1125|cmamabcp|Ruy_Lopez_Spanish_Countergambit|game/RXayhp2o#27|2181
+ODaXt|r3k2r/pp3p2/2p5/3bP1Qp/3P2n1/2N3qP/PPP3P1/R1B2RK1 w kq -|c1f4 g3g2|1196|arbibjabco|Ruy_Lopez_Berlin_Defense|game/LnPk0Op3#35|1807
+nNhHz|r1bqnrk1/1np1bp1p/p2p2p1/3PP3/1p1N4/2Q5/PPB2PPP/RNB2RK1 w - -|c3b4 d6e5 b4e7 d8e7|1147|cnaacp|Ruy_Lopez_Morphy_Defense|game/Hl1ikWVv#31|6061
+9yiLi|r5k1/p1p2rpp/2p5/2q1pb2/8/2N1RN1P/PPP2KP1/R2Q4 w - -|f3e5 f5c2 e5f7 c2d1|1169|cmambaabcp|Ruy_Lopez_Steinitz_Defense|game/Kyjo7qAb#33|2061
+4qKvG|r1b1kb1r/1pp2ppp/p4n2/2p5/4P3/2N2N2/PPP2PPP/R1B1K2R b KQkq -|f8d6 e4e5 d6e5 f3e5|1121|cnapabcp|Ruy_Lopez_Exchange_Variation|game/z7tz09uN/black#18|3961
+GD2oS|r1bqk2r/ppp2pp1/2p2n2/7p/3bP3/5N2/PPP2PPP/RNBQ1RK1 b kq -|c8g4 d1d4 d8d4 f3d4|1134|cnaacp|Ruy_Lopez_Classical_Variation|game/HbeRw2Zi/black#16|1366
+TpfmN|2kr3r/1pp2p1p/p2bbp2/3N3q/8/5N2/PPP2PPP/R1BQR1K1 w - -|d5f4 d6f4 c1f4 d8d1|1116|cmamabcp|Ruy_Lopez_Morphy_Defense|game/unOmwIcr#31|1051
+pJEVj|1rb1kbnr/2p2ppp/p2p1q2/1p1Q2B1/4P3/1B6/PPP2PPP/RN2K2R b KQk -|f6e5 d5f7|1179|akbibjabco|Ruy_Lopez_Steinitz_Defense|game/4lnls5od/black#20|3513
+efuhz|r2q1rk1/2p1b1pn/p2p3p/3QNp2/b3P3/2P4P/1P3PP1/RNB1R1K1 b - -|g8h8 e5g6|1170|bibjabco|Ruy_Lopez_Closed|game/jFEl0fPd/black#34|1678
+mH6D5|r1bq1rk1/2p3pp/p1pp1n2/2b1pP2/7N/2NP4/PPP2PPP/R1BQ1RK1 w - -|c3e4 f6e4 d3e4 d8h4|1161|cmamcsabcp|Ruy_Lopez_Schliemann_Defense|game/0LQdKLMk#19|9747
+fLsXp|r4rk1/2p2pp1/3q1n1p/1p1Pp2b/p7/P1PP1N2/BP3PPP/R2QR1K1 w - -|e1e5 h5f3 d1f3 d6e5|1117|alcnbeabcp|Ruy_Lopez_Classical_Variation|game/uRMmp7BZ#37|2749
+z9u6B|2q2b1r/2p1k2p/2Bp1p2/3Pp1pb/8/1PP1Br1P/P4PP1/R2QR1K1 w - -|g2f3 c8h3 c6b5 h5f3 d1f3 h3f3|1152|cnbecqab|Ruy_Lopez_Berlin_Defense|game/s2relrWi#37|7677
+MYtuz|r3k2r/1pp3p1/p1p2np1/8/3bP1P1/5Pq1/PPP3R1/RNBQ2K1 w kq -|d1d4 g3e1|1137|bibjabco|Ruy_Lopez_Exchange_Variation|game/jxFKegmm#33|2839
+kfPA1|2r1k2r/3bbpp1/Q1p2n2/4N1pq/4P3/2P5/PP3PPP/RN3RK1 w k -|e5d7 h5h2|1150|arbibjabco|Ruy_Lopez_Other_variations|game/5JvOHvKI#31|4057
+5resY|r1bqk2r/1pp1bppp/p1p1n3/4N3/8/2NP4/PPP2PPP/R1BQR1K1 b kq -|f7f6 d1h5 g7g6 e5g6|1110|cmaacp|Ruy_Lopez_Open|game/AwVOMKp2/black#20|1009
+whHFj|r3k2r/p1p2ppp/1bpPq3/3n4/3P4/2N5/PP3PPP/R1BQ1RK1 b kq -|c7d6 f1e1 e8g8 e1e6|1126|cnabascp|Ruy_Lopez_Classical_Variation|game/DqyJMmWT/black#26|9493
+9uG1K|r3r1k1/1p3pp1/pBp2n1p/8/1q2P1b1/3P1N2/PPP2PPP/R2Q1RK1 w - -|b6d4 g4f3 d1f3 b4d4|1153|cmalabcp|Ruy_Lopez_Morphy_Defense|game/jUWFLeeJ#31|3270
+dVleq|r5k1/1ppq2pp/p1p5/2b1p1p1/3PPr2/P6P/1PP1QPP1/1N1R1RK1 b - -|e5d4 e2c4 g8h8 c4c5|1174|cnapabcp|Ruy_Lopez_Exchange_Variation|game/FgIwfa7m/black#34|3291
+kXEk4|r1q1r1k1/4bp1p/p2p1pnQ/1pp1p2N/4P3/2PP1P1P/PPB2P2/R3R1K1 b - -|e7f8 h5f6 g8h8 h6h7|1111|apbibkabcp|Ruy_Lopez_Berlin_Defense|game/nJP9J4To/black#38|5962
+B3AIh|r1b1kb1N/ppppnppp/8/4q3/2Q5/8/PPPP1P2/RNBK4 b q -|e7c6 c4f7 e8d8 f7f8 e5e8 h8f7|1167|akbccqbiblab|Ruy_Lopez_Other_variations|game/HQM0L561/black#22|8095
+bpXPH|r1b2k1r/p4pp1/2pb1q1p/1p6/3p4/1B1P1Q2/PPP2PPP/R1B1R1K1 w - -|f3c6 d6h2 g1h2 f6c6|1154|cmamabcp|Ruy_Lopez_Bird_Variation|game/87mj8djE#31|2696
+6dY8d|r4rk1/ppp1qpp1/1bp2P1p/8/7B/2PP1b2/PP3PPP/RN1Q1RK1 b - -|f3d1 f6e7 f8e8 f1d1|1117|ajcmaqbeabcp|Ruy_Lopez_Berlin_Defense|game/DhQ2ylko/black#26|7918
+e5nKT|r2q1rk1/pbpn1ppp/3p1b1B/4pN2/P3P1Q1/1P5P/2P2PPN/R3R1K1 b - -|g8h8 h6g7 f6g7 g4g7|1129|apbibkabcp|Ruy_Lopez_Steinitz_Defense|game/wlvxNxK2/black#38|2047
+2H8lD|r1bqr1k1/ppp2ppp/2pn4/8/6N1/2PP4/P1P2PPP/R1BQR1K1 w - -|c1b2 e8e1 d1e1 c8g4|1183|cmarabcp|Ruy_Lopez_Berlin_Defense|game/p1CuXtSb#23|4134
+76qHS|1r1q1rk1/p1pbbppp/2p3n1/6BQ/4N3/3B4/PPP3PP/R4RK1 b - -|e7g5 e4g5 d8g5 h5g5|1155|cmabcp|Ruy_Lopez_Steinitz_Defense|game/MuOrHgqx/black#30|1346
+S5MIS|2kr3r/1pp1bpp1/p1p1qn1p/4p2b/P3P3/2NP1NBP/1PP2PP1/R2Q1RK1 w - -|g3e5 h5f3 d1f3 e6e5|1140|cmalbeabcp|Ruy_Lopez_Exchange_Variation|game/2nhBhvGD#25|2049
+Y6DfH|r4rk1/p1p1n1bp/2p2qp1/2Np4/8/8/PPP1QPPP/R1B1R1K1 w - -|e2e7 f6f2 g1h1 f2f1 e1f1 f8f1|1139|bqcqbiblabau|Ruy_Lopez_Steinitz_Defense|game/GC4Yawuc#31|1417
+WRPrl|r4b1r/pkp2pp1/1pN1b1n1/4P2p/6P1/1PN2P1P/PBP5/3R1RK1 w - -|c6d8 a8d8 d1d8 f8c5|1117|cncsabaucp|Ruy_Lopez_Berlin_Defense|game/eunZrQry#35|7492
+8GgJH|r2q1rk1/p1pn2p1/1bQ4B/4pp2/2R5/2N5/PPP2PPP/R5K1 b - -|g7h6 c6g6 g8h8 g6h6|1144|cnarabcp|Ruy_Lopez_Classical_Variation|game/CbstKBQL/black#32|1105
+P8url|r5kr/p1pbQppp/1b1p4/3P1qN1/8/2N5/PP2RPPP/R5K1 b - -|a8e8 e7e8 d7e8 e2e8|1132|arbibkabcp|Ruy_Lopez_Classical_Variation|game/mhNZpECx/black#36|1343
+quDhF|r2q1r2/2p1bp2/p2p3k/1p4n1/3nPPQ1/7P/PP3P1K/RN1B2R1 b - -|g5f3 d1f3 d4f3 g4f3|1118|cnabcp|Ruy_Lopez_Berlin_Defense|game/UBNIuhvN/black#38|3453
+uhJ1y|2kr3r/ppp3pp/3p4/2b2p2/3Nn2q/2N1B2P/PPP3P1/R2QR1K1 w - -|d4f3 c5e3 e1e3 h4f2|1151|cnarabcp|Ruy_Lopez_Classical_Variation|game/4dHeKHDC#27|7304
+H4Alk|r1b1kbnr/p1p2ppp/5q2/3p4/3Np3/2P5/PP1PQPPP/RNB1K2R b KQkq -|f8c5 e2b5 c8d7 b5c5|1114|cmapaacp|Ruy_Lopez_Spanish_Countergambit|game/jGsm04sz/black#16|3170
+RQhMq|r1bq1bnr/3p1k1p/2p3p1/1p6/p2pPB2/3P1Q2/PPP2PPP/RN2K2R b KQ -|f8e7 f4c7 g8f6 c7d8|1164|cmamaacp|Ruy_Lopez_Bird_Variation|game/MPGvfluR/black#22|2428
+IS24z|r1bq1rk1/pppp1ppp/6n1/bB1Pn3/4P3/P1N2N2/1P3PPP/R1BQ1RK1 w - -|c1g5 e5f3 d1f3 d8g5|1132|cmarabcp|Ruy_Lopez_Other_variations|game/ooI5EVN2#21|2261
+t4TmA|r3k1nr/1pp2pp1/p1pb1q2/4p1N1/4P3/3P2p1/PPP2PP1/RNBQR1K1 w kq -|f2g3 d6c5 c1e3 c5e3|1177|cmarcsaacp|Ruy_Lopez_Exchange_Variation|game/ZwTt0ktH#21|1359
+qWVWF|r1bqk2r/pp1p1pbp/2n3p1/4p3/3nP3/2NB1N2/PPP2PPP/R1BQK2R w KQkq -|c1g5 d4f3 d1f3 d8g5|1170|cmaacp|Ruy_Lopez_Cozio_Defense|game/NUGB2KIm#17|1929
+GAaO8|B3kbnr/2p2ppp/p2p4/1p2n3/3PP3/5q1P/PP2KP2/RNBQ3R w k -|e2d2 f3d3 d2e1 e5f3 d1f3 d3f3|1160|cmaocqab|Ruy_Lopez_Morphy_Defense|game/wnXPVGdg#27|18351
+ghrzB|r3k2r/1pp1b1pp/p1p1Rn2/8/3q4/8/PPP1QPPP/RNB3K1 b kq -|e8c8 e6e7 h8e8 e7e8|1136|cmaqabcp|Ruy_Lopez_Berlin_Defense|game/OyQaMcag/black#24|1792
+9XMKN|r1b2k1r/ppp2ppp/8/1B1pN3/4n2q/8/PPP2bPP/RNBQR2K w - -|e5f3 e4g3|1104|bibjcoaaas|Ruy_Lopez_Berlin_Defense|game/ilkxZDZI#21|1387
+zZrst|r3kb1r/2p2p1p/p1np2p1/1B1Pq1B1/8/8/PP2QPPP/R4RK1 b kq -|e5e2 b5c6|1105|btaqbibjabco|Ruy_Lopez_Morphy_Defense|game/2CCL00qZ/black#32|1811
+2PWdq|r1b1nrk1/pppq3p/5ppQ/4B3/2B5/8/PPP2PPP/RN4K1 b - -|g8h8 h6f8|1155|aqarbibjabco|Ruy_Lopez_Berlin_Defense|game/muSph4E5/black#34|3953
+YL340|3rk2r/4bppp/p4n2/1p2p1Bb/8/1P3N1P/1PP2PP1/RN2K2R w KQk -|f3e5 d8d1|1129|bibjabcocc|Ruy_Lopez_Steinitz_Defense|game/Ps1X3dV2#29|1386
+iMj2R|r1b1k1nr/pppp1ppp/1b3q2/8/1P2P3/2pP4/PB3PPP/RN1QKB1R w KQkq -|b2c3 f6f2|1182|akbibjcoaa|Ruy_Lopez_Bird_Variation|game/LlmQHM5m#19|2856
+lKsUW|r2qkb1r/1pp2ppp/p1np4/4p3/B1P1P1b1/2N2N2/PP1P1P2/R1BQK2R w KQkq -|h1h4 g4f3 d1f3 d8h4|1193|cmalaacp|Ruy_Lopez_Morphy_Defense|game/gYIh8nZq#19|3481
+LLOfu|r1q1r1k1/1ppb1ppp/p1nb4/3n4/3P4/1N3N1P/PPQB1PP1/R3RBK1 b - -|d7f5 e1e8 c8e8 c2f5|1149|cmaraacp|Ruy_Lopez_Steinitz_Defense|game/4HLGNlpk/black#30|1482
+pkcdT|1r2r1k1/1bp2ppp/p4q2/2p1N3/3P2Q1/2P5/PP3PPP/R4RK1 b - -|c5d4 e5d7 f6d6 d7b8|1154|cnapabcp|Ruy_Lopez_Berlin_Defense|game/1aytq9uC/black#36|4139
+XSK81|Q1b1k2r/p1p2ppp/5n2/4N1B1/1b6/8/PPp2PPP/R2q1K1R w k -|a1d1 c2d1q|1159|ajbibjabcocj|Ruy_Lopez_Steinitz_Defense|game/VAwzSzb2#25|2132
+vncUr|r3k2r/1pp1q1p1/2pb3p/p4b2/4P3/1P3N2/P1P1QPPP/1R1N1RK1 b kq -|e7e4 e2e4 f5e4 f1e1 e8c8 e1e4|1139|cmcqabas|Ruy_Lopez_Exchange_Variation|game/3Jepoe8j/black#30|13534
+JMy3p|r2qk1nr/1pp2pp1/p1pb3p/4P3/4P1b1/2N2N2/PPP2PPP/R1BQ1RK1 b kq -|d6e5 d1d8 a8d8 f3e5|1153|cmbeaacp|Ruy_Lopez_Exchange_Variation|game/5DP1nYz5/black#16|1031
+Oqq1S|r4rk1/pppqbpp1/3p3p/7b/3PP3/3B1n2/PP3P1N/R1BQ2RK w - -|h2f3 d7h3 f3h2 h5d1|1175|cmabcp|Ruy_Lopez_Steinitz_Defense|game/aaZG2jC8#35|7391
+UIFOv|r2qk2r/1ppb1p2/p1np1n2/3Np1B1/B3P3/3P4/PPP2bPP/R2Q1K1R b kq -|f2h4 d5f6 d8f6 g5f6|1130|cmaacp|Ruy_Lopez_Morphy_Defense|game/FR3xmX9E/black#24|2733
+arbrv|1k1r3r/bpp2ppq/p1p5/3nP3/2NP2P1/2P1B1Q1/PP1N2P1/R4RK1 w - -|f1f5 h7h1 g1f2 h1a1|1138|cmabcpav|Ruy_Lopez_Classical_Variation|game/91gNToAL#37|6886
+yMxCM|r4rk1/1ppb1ppp/p1pb4/4p3/2N1Pn1q/3PB2P/PPP2PPN/R1Q2RK1 w - -|c4d6 f4e2 g1h1 e2c1|1119|cnapabcp|Ruy_Lopez_Exchange_Variation|game/7jE8TlGE#25|2742
+ZjMrl|r1bq2k1/bpp2r1p/p1np1P1p/8/3P4/3Q1N1P/PPB2PP1/RN2R1K1 b - -|d8f6 e1e8 g8g7 d3h7|1184|arbibkabcp|Ruy_Lopez_Morphy_Defense|game/avRZjX7m/black#30|6250
+JHT4G|r1kq1b1r/pppN1ppp/3P4/3n4/3p2Q1/8/PPP2PPP/RNB1R1K1 b - -|d8d7 e1e8|1139|bibjabcoas|Ruy_Lopez_Steinitz_Defense|game/jUyCfgSg/black#24|1622
+y8oV3|3r1rk1/ppp2ppp/3bq3/3N2Q1/4PP2/8/PPP3PP/R4RK1 b - -|e6e4 d5f6 g8h8 f6e4|1143|cnabascp|Ruy_Lopez_Berlin_Defense|game/CClGHlhZ/black#32|7094
+bqjMj|r1bq1rk1/2p1npbp/p1p3p1/4P1B1/8/5N2/PP3PPP/RN1Q1RK1 b - -|c8e6 d1d8 f8d8 g5e7|1199|cmalaacp|Ruy_Lopez_Cozio_Defense|game/fldXjjLY/black#24|3720
+SSPxJ|r2qkb1r/2p2ppp/p2p2n1/1p6/4P3/1PQ4P/1P3PP1/RNB2RK1 b kq -|d8e7 c3c6 e7d7 c6a8|1128|cnapabcp|Ruy_Lopez_Morphy_Defense|game/h4FUAnLb/black#28|7735

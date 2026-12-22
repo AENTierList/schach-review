@@ -1,0 +1,48 @@
+ryET8|r1b1k2r/ppqnnpp1/2pp4/5PN1/2BbP1pP/2N5/PPPQ4/2KR3R b kq -|d4c3 c4f7 e8f8 g5e6 f8f7 d2c3 d7f6 e6c7|2410|akcnapabcr|Rat_Defense_Small_Center_Defense|game/cLzOxEmR/black#30|2903
+nfNjl|r1bqk2r/pppn1p1p/6p1/4N3/1bP1n3/2N3B1/PP3PPP/R2QKB1R b KQkq -|d7e5 d1d8 e8d8 e1c1 e5d7 c3e4|2450|cmchambacqaa|Rat_Defense_Antal_Defense|game/jP0feVkL/black#18|2947
+MTpvd|r2q1rk1/1bpnn1b1/p3p1p1/1p1p2P1/3PP2Q/2PBpN1R/PP4PP/5RK1 b - -|d5e4 h4h7 g8f7 f3e5 f7e8 h7g7 f8f1 d3f1 d7e5 h3h8 e8d7 h8d8|2406|cmbcbaanaoarabavcr|Rat_Defense_Antal_Defense|game/TDJpRtxs/black#34|3371
+T9dQX|r2qkb1r/pbpn1ppp/1p6/3p1PN1/3Pp3/1BP5/P1P3PP/R1BQ1RK1 b kq -|f8e7 g5e6 f7e6 d1h5 g7g6 f5g6|2401|cmcqcsaaau|Rat_Defense_Antal_Defense|game/CDd2HULt/black#24|6537
+GRPke|r2q1rk1/3n1ppp/b1pp4/p3pP2/P3P2b/1B3N1P/1PPB2Q1/R2K3R b - -|d7c5 h1g1 h4f6 d2h6 g7g6 f5g6|2489|cmcqabasbf|Rat_Defense_Harmonist|game/m0xzFx6I/black#32|1289
+gDKDX|r4rk1/pbqnbppn/2p5/1p2p1P1/4P1P1/2NBBQ2/PPP2P2/2KR3R b - -|e7g5 f3h3 g5e3 f2e3 f8d8 h3h7|2412|cncqab|Rat_Defense_Antal_Defense|game/JfhmPcEl/black#30|326
+OqlBY|rnbq2kr/pp1npNbp/6p1/4P3/3p4/8/PPP3PP/RNBQ1RK1 b - -|d8b6 f7h6 g7h6 c1h6|2450|cmaraacp|Rat_Defense_Harmonist|game/rRaa1VqM/black#22|382
+lIoNX|rn3rk1/2p2ppp/1p2p3/2nPp1N1/5q1P/pPNP4/P3Q1P1/1K3R1R b - -|f4b4 e2h5 h7h6 f1f7 c5b3 f7f8|2463|cnarcqab|Rat_Defense_Small_Center_Defense|game/Dwlf5aqC/black#36|482
+QOBid|rnb1k2r/pp3p1p/1qp2Pp1/5n2/6Q1/3B4/PPP3PP/R1B2R1K b kq -|b6d4 f1e1 c8e6 d3f5 d4g4 f5g4|2427|cmcqaaas|Rat_Defense_Small_Center_Defense|game/o3vb0cRc/black#32|345
+XCgxj|r2q2k1/ppp1p1b1/1n1p2N1/8/8/2P5/P1P3PP/R1B2QK1 b - -|g7c3 c1g5 c3a1 g6e7 d8e7 g5e7|2471|cmaocqabau|Rat_Defense_Balogh_Defense|game/YhAT4bWd/black#34|906
+TLQ22|r4k1r/pp2bp2/1qP2n2/4pR1p/2P1n1p1/8/PP2B1PP/RNB2Q1K w - -|b1d2 e4g3 h2g3 h5h4 e2g4 f6g4|2404|cnarcqabau|Rat_Defense_Small_Center_Defense|game/DxEP3T7C#35|864
+UNU2m|rnbq1r1k/p1p1bppB/1p2p3/4P3/7P/2P2N2/P1P2PP1/R1BQK2R w KQ -|f3g5 d8d1 e1d1 g7g6|2448|cmbbcsaacp|Rat_Defense_Small_Center_Defense|game/wcO6yQ8i#21|872
+wltoI|1k4nr/ppp2ppp/3r4/4q3/Q1PnP3/5BP1/PP3P1K/RNB2R2 w - -|f3g4 h7h5 g4f5 h5h4|2482|cnabcp|Rat_Defense_English_Rat|game/00pDppYH#27|555
+6qg5Y|1k1r3r/ppp1qp2/6p1/2P2b2/2BP2n1/1QN4p/PP3PP1/R1B2RK1 w - -|g2g3 h3h2 g1h1 g4f2 f1f2 e7e1 c4f1 e1f2 c1e3 f2e3|2482|ajcmaxbcapabaucr|Rat_Defense_English_Rat|game/PPUC4Vhn#35|732
+PCLJI|r1b2r2/ppqnbppk/2p4p/4p3/2B1P3/2N1QN2/PPP2PRP/1K1R4 b - -|b7b5 d1g1 e7f6 f3g5|2413|cmabbfcp|Rat_Defense_Antal_Defense|game/ZsOJAqhr/black#28|1456
+OH8nj|2kr4/ppp2pp1/3b1q2/3Pn3/7P/1Q6/PP2bPBP/R1B2RK1 w - -|f1e1 e5f3 g2f3 e2f3 b3d3 d6h2 g1f1 d8d5 c1g5 d5d3 g5f6 g7f6|2489|cmapabcr|Rat_Defense_English_Rat|game/0xnRg7Lv#29|597
+425r1|r3k2r/1ppqb1pb/p2p1p1p/3P4/5Q2/1P1P1N2/PB4PP/4RRK1 w kq -|b2f6 e8g8 e1e7 d7e7 f6e7 f8f4|2404|chcncqab|Rat_Defense_Balogh_Defense|game/2rjKbYO4#33|1407
+VAC2t|1r1qkb1r/pQp2ppp/5n2/4p1B1/1nP5/N4P2/PP3PPP/R3KB1R w KQk -|b7a7 b4c6 a7a4 f8b4|2472|aycncsaacp|Rat_Defense_English_Rat|game/8pz07v0w#19|1383
+AqK2G|r1b1knn1/pp5r/2p1pb2/6Pp/3q3P/3B2Q1/PPP3P1/R1B2R1K b q -|f6e5 c1f4 e5f4 f1f4|2488|cmaacp|Rat_Defense_Small_Center_Defense|game/VU9tKmE4/black#36|525
+HSycj|rnb2rk1/p5pp/2p2n2/q1pp1p2/1b1Pp3/PQN1P2P/1P1N1PP1/R1B1KB1R w KQ -|a3b4 a5a1 b3c2 c5c4|2432|cmbbaqaacp|Rat_Defense_English_Rat|game/FXmKsdGY#25|288
+TDHTN|r3kb1r/p1p3p1/2p4p/3qp3/3p2bB/2P1nN2/PP2Q1PP/RN2R1K1 b kq -|d4d3 e2e3 f8c5 f3d4 g4e2 h4g3|2471|cmaqcqaaas|Rat_Defense_Harmonist|game/zYygdoBz/black#30|804
+TKPYk|r2qkb1r/pBp2ppp/4p3/4N3/8/2N5/PPbP2PP/R1B2RK1 b kq -|a8b8 b7c6 e8e7 f1f7 e7d6 d2d4|2453|cnbbcqaa|Rat_Defense_Harmonist|game/68C9Wzew/black#22|216
+AyRsS|rnb2rk1/ppp2ppp/4p3/4N3/2BP4/4K3/PPP2PqP/R2Q2R1 b - -|g2h2 g1h1 h2h1 d1h1|2427|cnabcp|Rat_Defense_Small_Center_Defense|game/ixqm6WLI/black#24|218
+RZdCw|r2q1rk1/p1pb1ppp/1p6/2bPP3/2N2Qn1/3B4/PP3PPP/R1B2RK1 w - -|e5e6 g4f2 e6f7 f8f7 f4f7 g8f7|2496|cmcqaa|Rat_Defense_Small_Center_Defense|game/uBvdajFn#35|902
+7ucHe|r1b2rk1/pp2q1bp/5np1/2p4P/3p1N2/2PBBQ2/PP3PP1/R3K2R w KQ -|h5g6 h7h6 d3c4 g8h8|2404|cmbbabbfcp|Rat_Defense_Small_Center_Defense|game/l6s9WQ4V#31|161
+dWu9N|r2qk2r/ppp2ppp/2npbb2/2n5/2P1P3/1PNB1P2/P3N1PP/R1BQK2R w KQkq -|e1g1 f6c3 e2c3 d8f6|2478|cmaycsaacp|Rat_Defense_English_Rat|game/WobnPBq7#21|135
+udSle|r4r1k/pp1nppbp/2pp2p1/5P1n/1qBPP3/2NQ3P/P1PB2P1/R4R1K b - -|b7b5 c3b5 b4a4 b5c3|2416|cmabcp|Rat_Defense_Harmonist|game/U8BYSk7q/black#30|181
+VbrKH|r2q1rk1/p2bbppp/4pn2/3pN3/3Q1B2/2N1R3/PPP2PPP/3R2K1 b - -|d8b6 e5d7 b6d4 d1d4 f6d7 c3d5|2415|cmcqab|Rat_Defense_Small_Center_Defense|game/ThT8SOZX/black#28|199
+XSVlH|rnbqr1k1/1p4p1/p1p1p2p/6b1/3P1PQ1/2PBB3/PP4PP/R4RK1 b - -|e6e5 g4h5 e5f4 e3f4|2486|cnabcp|Rat_Defense_Small_Center_Defense|game/Bh1Ylty2/black#36|157
+BKvkx|r1bq1rk1/p4p2/4p1p1/1pp1b1P1/3pP2Q/1B3R2/PPP3PP/R5K1 b - -|d4d3 f3h3 f8e8 a1f1 d8d4 g1h1 e5g7 h4h7|2456|cmbbabcr|Rat_Defense_Harmonist|game/zDWqFkmZ/black#38|82
+Sf73F|r4b1r/1pkn2p1/2p1bpn1/p3p3/N1P1P2p/P3BN1P/1P1RBPP1/2KR4 b - -|g6f4 e3f4 e5f4 f3d4|2438|cncsabcp|Rat_Defense_English_Rat|game/x6x5qRFQ/black#30|479
+tyHWt|rn1q1rk1/pb2b3/1pppp2Q/7P/3PP1p1/2NB4/PPP2PP1/R3K2R b KQ -|e7g5 h6g6 g8h8 e4e5 d8e7 c3e4|2489|cncqab|Rat_Defense_Small_Center_Defense|game/WpSg2dZj/black#28|1122
+guGB0|r1b1k2r/1p3ppp/1qp5/p1n1p1B1/PbB1n3/1PN1QN2/2P2PPP/R4RK1 b kq -|e4c3 c4f7 e8f7 f3e5 f7g8 e5c4 c8e6 c4b6|2436|cmakaxabcr|Rat_Defense_Antal_Defense|game/1KtFQUui/black#26|566
+G5qI7|1r1qk1nr/p1p2ppp/b3p3/2P1P3/1bP5/1QN3P1/PB2NP1P/R3K2R b KQk -|b4c5 b3a4 d8d7 a4a6 b8b2 a1d1 b2b6 d1d7 b6a6 d7c7|2406|cmapabcr|Rat_Defense_Small_Center_Defense|game/ZB0TUkkp/black#28|753
+J3AtL|r3k2r/pbp2pp1/1p6/4b2p/2P3nq/2N1P2P/PPQ1BPP1/R1B2RK1 w kq -|c2f5 g7g6 f5e5 g4e5|2456|cnabcp|Rat_Defense_English_Rat|game/MeRchW2V#25|148
+wR4UQ|r1bq3r/2p1nR1p/p2pp1k1/2n5/2p1P3/2P2Q2/P1P3PP/R1B4K b - -|e7c6 f7f4 e6e5 f3g3 d8g5 f4f6|2411|cnaocqabasbf|Rat_Defense_Antal_Defense|game/INuWsX7C/black#32|278
+G76Zf|r1bq1rk1/3n1pb1/pp2p1pp/2P1P3/2P1N2N/3BQ1P1/PP3R1P/R5K1 b - -|d7c5 e4f6 g7f6 e5f6 g8h7 d3c2|2476|cncqcsab|Rat_Defense_Small_Center_Defense|game/qYCWaN1Q/black#36|72
+LbIV9|rnb2rk1/pp3pp1/2p1pR1p/4q3/4N1Q1/3B2P1/PPP3KP/R7 b - -|g8h8 a1f1 b8d7 f6f7 f8f7 f1f7|2434|cncqabbf|Rat_Defense_Small_Center_Defense|game/VNYzcX6h/black#36|921
+uLUcx|r2q1rk1/pbpnbppp/1p2pn2/6N1/3P1P2/2PB1N2/PP4PP/R1B1QRK1 b - -|h7h6 g5e6 f7e6 e1e6 f8f7 d3c4 b7d5 c4d5|2456|cnaraabfcr|Rat_Defense_Small_Center_Defense|game/Tw7eitaX/black#22|55
+NIEHr|5r1k/p3b1pp/2Qpbn2/q4pB1/2PPp2P/2N1P3/Pr2BPP1/R4RK1 w - -|f1c1 f8c8 c6a4 a5a4 c3a4 b2e2|2478|cncqcsab|Rat_Defense_English_Rat|game/whVO44qf#33|155
+5fITO|r3r1k1/pbpq1p1p/1p2pnpQ/6N1/2BP1n1R/2N5/PPP3PP/R5K1 b - -|f4g2 g5h7 d7e7 a1f1 g2h4 h7f6 e7f6 f1f6|2413|cnapabcr|Rat_Defense_Antal_Defense|game/MNhNSJ4t/black#32|66
+sLiWA|4kb1r/2Bbq1p1/2n1pn1p/1B6/8/5N2/rPPQ1PPP/1K1R3R b k -|c6b4 f3e5 d7b5 d2d8 e7d8 d1d8 e8e7 e5g6 e7f7 g6h8|2466|cmaoapabaucr|Rat_Defense_Small_Center_Defense|game/BxgdYklY/black#30|101
+czhTI|r1b2rk1/ppp3qp/2n2pp1/4pP2/6Q1/P2B2NR/1PP3PP/5R1K b - -|c8d7 g4c4 g8h8 f5g6 d7h3 g3h5|2401|cmcqabau|Rat_Defense_Harmonist|game/AJCcT0H1/black#38|169
+XvSDm|1r1q1rk1/1b2bpp1/pp1pp2p/2pPnP2/2P1P3/1PNBB1QP/P5P1/R4RK1 b - -|e5d3 e3h6 e7f6 h6g7 f6h4 g3g4 d8g5 g4g5 h4g5 g7f8|2452|cmabascr|Rat_Defense_Small_Center_Defense|game/BKwaKEv8/black#38|1392
+aCJHJ|r3kb1r/pp2pp1p/1qb3p1/4n1N1/3P4/4B3/PP4PP/RN1Q1RK1 b kq -|e8c8 d1e2 b6b5 e2b5|2466|cmabbfcp|Rat_Defense_Harmonist|game/tiOSXCjU/black#26|89
+F6YX5|1k1r3r/1Bpq1pp1/2n2n1p/1Q1p4/3P4/BP3b2/P1P2PPP/2R1R1K1 b - -|c6d4 b5a6 c7c5 a6a8 b8c7 a8a7 d4b5 a7c5 c7b7 e1e7|2436|cmabasataucr|Rat_Defense_Small_Center_Defense|game/UWABV27C/black#36|106
+mD17u|r1bq1rk1/1pp1b1pp/p3p3/4n3/8/2NB4/PPPB2PP/R2Q1RK1 w - -|d3h7 g8h7 f1f8 e7f8 d1h5 h7g8 h5e5 d8d2|2405|cnaqaacr|Rat_Defense_Harmonist|game/v1T2408V#27|435
+HVvhF|r2qk2r/1pp2p2/p1npbb1p/8/8/P2BB3/1PQ3PP/3RNRK1 b kq -|c6d4 c2f2 f6h4 g2g3|2433|cmaacp|Rat_Defense_Small_Center_Defense|game/vp2XwwMv/black#36|3771

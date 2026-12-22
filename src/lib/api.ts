@@ -111,6 +111,22 @@ export interface StatsEntry {
   summary: GameStatSummary | null;
 }
 
+export interface Race {
+  id: string;
+  seed: number;
+  isPublic: boolean;
+  isOwner: boolean;
+  startsAt: number | null;
+  nextId: string | null;
+  players: { name: string; score: number; me: boolean }[];
+}
+
+export interface RaceAnswer {
+  race: Race;
+  /** Serverzeit, damit alle gleichzeitig starten */
+  now: number;
+}
+
 export class ApiError extends Error {
   constructor(
     public status: number,
@@ -212,6 +228,25 @@ export const api = {
     request<{ feed: FriendFeedItem[] }>("/api/friends/feed").then(
       (d) => d.feed
     ),
+  puzzleState: () =>
+    request<{ state: unknown }>("/api/puzzles").then((d) => d.state),
+  putPuzzleState: (state: unknown) =>
+    request("/api/puzzles", { method: "PUT", json: state }),
+  newRace: (opts: { public?: boolean; rematchOf?: string }) =>
+    request<RaceAnswer>("/api/races", { method: "POST", json: opts }),
+  race: (id: string) => request<RaceAnswer>(`/api/races/${id}`),
+  joinRace: (id: string) =>
+    request<RaceAnswer>(`/api/races/${id}/join`, { method: "POST", json: {} }),
+  startRace: (id: string) =>
+    request<RaceAnswer>(`/api/races/${id}/start`, {
+      method: "POST",
+      json: {},
+    }),
+  raceScore: (id: string, score: number) =>
+    request<RaceAnswer>(`/api/races/${id}/score`, {
+      method: "POST",
+      json: { score },
+    }),
   analysisSummaries: (ids: string[]) =>
     ids.length
       ? request<{ analyses: AnalysisSummary[] }>(
@@ -268,6 +303,14 @@ const ERROR_TEXTS: Record<string, string> = {
   too_many_friends: tx(
     "Du hast die maximale Anzahl an Freunden erreicht.",
     "You have reached the maximum number of friends."
+  ),
+  race_not_found: tx(
+    "Dieses Rennen gibt es nicht mehr.",
+    "This race no longer exists."
+  ),
+  race_closed: tx(
+    "Dieses Rennen läuft schon oder ist voll.",
+    "This race has already started or is full."
   ),
   invalid_license_code: tx(
     "Dieser Lizenzcode ist ungültig oder wurde schon benutzt.",

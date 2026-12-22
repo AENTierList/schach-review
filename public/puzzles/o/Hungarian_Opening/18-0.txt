@@ -1,0 +1,200 @@
+LbyRC|r2q1rk1/p1p2pbp/1p2pnp1/2p5/4P3/1P1P2P1/PBPN1P1P/R2Q1RK1 b - -|f6e4 b2g7 e4d2 g7f8 d2f1 f8h6|1838|cmbbcqab|Hungarian_Opening_Indian_Defense|game/dECpMlCX/black#24|7645
+zJvir|r1bq1rk1/pp3pp1/2pN1n1p/2n1p3/2Pp4/1Q1P2P1/PP1NPPBP/R1B1K2R w KQ -|d6f7 c5b3 f7d8 b3a1 d8c6 b7c6|1882|cmcqaaaw|Hungarian_Opening_Other_variations|game/BCC04KUh#21|2232
+RBdGG|r3k2r/ppp2ppp/5n2/1P1p4/8/1QPP1Nqb/P3P1BR/R1B2nK1 w kq -|g1f1 f6g4 g2h3 g4h2 f3h2 g3h3|1802|cmcqab|Hungarian_Opening_Reversed_Alekhine|game/GEENtuDF#33|3027
+9WbpA|1r3rk1/p1p1qp1p/6p1/2b1n2Q/3pB3/6PP/PPP2P2/R1B1R1K1 w - -|e4g6 e5f3 h5f3 e7e1|1855|cnamarabcp|Hungarian_Opening_Other_variations|game/y5ecLpRi#33|17942
+QLjlh|r4rk1/p2b2pp/4p3/1pqpn3/1Q1Np3/2P1P1P1/PP3PBP/2R2RK1 b - -|c5c4 b4d6 e5d3 d6d7|1878|cncsabcp|Hungarian_Opening_Catalan_Formation|game/TtIj0hMI/black#32|3945
+wAyhb|5rk1/p1pq3p/bpn3p1/3npr2/3P2PQ/2P2N2/PP1N1RBP/R5K1 b - -|g6g5 f3g5 f5f2 g2d5|1810|cnamarabcp|Hungarian_Opening_Symmetrical_Variation|game/ITZEP7xn/black#38|2237
+qZGDd|r2q1rk1/ppp3pp/2nb1n2/3pp3/5pb1/1P1PPPP1/PBPNN1BP/R2Q1RK1 b - -|f4g3 f3g4 g3h2 g1h1|1826|cmabcp|Hungarian_Opening_Other_variations|game/7cq4KXxl/black#20|2184
+TGJYx|r2q1kr1/1p2npb1/p6p/1B4p1/Q2nP1b1/6P1/PP1N1PNP/R1B1R1K1 w - -|b5f1 b7b5 a4a3 d4c2|1849|cmaacp|Hungarian_Opening_Reversed_Norwegian_Defense|game/PlrLaQ5X#33|7732
+3nXFJ|r3k1nr/pppq1pb1/2np2p1/3Np2p/2P1N3/P2P2Pb/1P2PPBP/R1BQ1RK1 b kq -|h5h4 g2h3 d7h3 d5c7|1824|cmcsaacp|Hungarian_Opening_Symmetrical_Variation|game/OxLXv2Rg/black#22|4050
+3IbWd|rnbqk2r/ppp3pp/3b1n2/8/4B3/2P3P1/PP2P2P/RNBQK1NR w KQkq -|c1g5 d6g3 h2g3 d8d1 e1d1 f6e4|1835|cmamcqab|Hungarian_Opening_Other_variations|game/wi1A1pSo#17|1173
+VffwG|r1b2r2/ppp3kp/2np1qp1/3Q4/4PN1P/2P3P1/P1P3B1/R4RK1 b - -|f6c3 f4h5 g6h5 d5g5 g7h8 f1f8|1839|bccqcsbiblabau|Hungarian_Opening_Other_variations|game/wgNJKM8L/black#32|3691
+2WvnM|rnbqkb1r/pp3ppp/2p2n2/4p3/2p5/N4NP1/PP1PPPBP/R1BQK2R w KQkq -|f3e5 f8a3 b2a3 d8d4|1809|cmaacp|Hungarian_Opening_Slav_Formation|game/fYlmpirN#11|13411
+Ni9Pi|r3kbnr/pppq2pp/2n1bp2/3pp3/8/3PPNP1/PPPN1PBP/R1BQ1RK1 b kq -|e6h3 f3e5 c6e5 d1h5 g7g6 h5h3 d7h3 g2h3|1867|cmayaoaaaucr|Hungarian_Opening_Other_variations|game/SpvvwQXZ/black#14|1093
+twVtx|rn2kb2/pB2ppp1/5n2/2p5/3q1Pb1/3P1QR1/PPP4r/RNB1K1N1 w Qq -|f3e3 d4b4 b1c3 b4b7|1845|cmapcsabcp|Hungarian_Opening_Sicilian_Invitation|game/8mtPKYcA#29|5866
+wt85m|r2qkb1r/ppp3pp/2n1bn2/3p1p2/3N4/1QP1PBP1/PP1P3P/RNB1K2R b KQkq -|d8d7 b3b7 a8b8 b7c6 d7c6 d4c6|1842|cncqaa|Hungarian_Opening_Other_variations|game/ldK24eIO/black#18|1872
+XAdHM|r1b3k1/ppp3p1/7p/2bN1p1q/1P1nP1n1/3P2P1/P1P3BP/R1BQ1RK1 w - -|h2h3 d4e2 g1h1 e2g3|1838|baanarbibkabascp|Hungarian_Opening_Dutch_Defense|game/IJ1JI1AT#31|2035
+OzKCB|2kr3r/pp3ppp/1bn1b2q/P3p3/3p3N/1NP2RP1/1P2P1BP/R2Q3K b - -|e6b3 d1b3 c6a5 a1a5|1861|cmcsabcp|Hungarian_Opening_Other_variations|game/lkiZ7nRl/black#36|2043
+f0Ruv|r3k2r/ppp1qp1p/2n2np1/2b2Q2/4p3/2N1P1PP/PPP2PB1/R1B2RK1 w kq -|f5g5 h7h6 g5f4 c5d6 c3d5 f6d5|1872|cmcqab|Hungarian_Opening_Other_variations|game/K7hJVNQI#23|4773
+JTiyH|r2q1rk1/pp1nppbp/2p1bnpB/3p3P/8/2PP2P1/PP2PPB1/RNQ1K1NR b KQ -|f6h5 h1h5 g7h6 h5h6|1836|cmcsaacp|Hungarian_Opening_Slav_Formation|game/47azfEs0/black#20|11440
+Y17v7|rn4k1/pp1qR1pp/1b1P4/8/6b1/1N1Q2p1/PP1N2rP/R1B4K w - -|h1g2 g4h3 g2g3 d7g4|1844|bibkabcp|Hungarian_Opening_Other_variations|game/NyOF14Wm#37|2543
+9TsYq|r3kr2/pb1p1p1p/1p2pQp1/2b1P1B1/7P/2N3P1/PPP2Pq1/2KR1R2 w q -|d1d4 g2f1 d4d1 f1f2 f6f2 c5f2|1846|cnaqcqab|Hungarian_Opening_Sicilian_Invitation|game/ADv3ZmYf#35|7681
+drkZm|r1bqkb1r/ppp2ppp/2n2n2/4p3/P1Pp4/NQ4P1/1P1PPPBP/R1B1K1NR b KQkq -|c8e6 b3b7 c6b4 b7a8 d8a8 g2a8|1826|cmcqaa|Hungarian_Opening_Indian_Defense|game/oqjqfsKw/black#12|4441
+LPcPE|r4rk1/pppq1ppp/2n2n2/3ppb2/1P1b4/P2P1NP1/2PNPPBP/R1BQR1K1 w - -|a1b1 d4f2 g1f2 f6g4 f2g1 g4e3|1898|axcnarcqabau|Hungarian_Opening_Other_variations|game/winWn5Le#19|10561
+9y1Ab|r3kb1r/1bp3p1/ppp1p3/5P2/4Q3/4P3/PPPP1KBq/R1B2R2 b kq -|e8c8 f1h1 h2h1 g2h1|1867|cmabcp|Hungarian_Opening_Other_variations|game/qbAlLBr7/black#34|1127
+9aBbB|r1b1kb1r/pp3ppp/2n5/8/8/2BQ2P1/Pq2PPBP/R3K1NR b KQkq -|f8b4 g2c6 b7c6 d3e4|1801|cmaacp|Hungarian_Opening_Other_variations|game/X8NZ7agu/black#26|1664
+iRFq1|1r1q1rk1/pppb1ppp/2np1n2/2b1p1B1/4N2P/3P1BP1/PPPQPP2/R3K1NR b KQ -|c5b6 g5f6 g7f6 d2h6|1853|aycnaacp|Hungarian_Opening_Other_variations|game/kbS9fktY/black#18|12989
+8GfIT|r2qkb1r/1b1nnppp/p1pp4/1p6/3Q4/1P2PNP1/PBP2PBP/RN3RK1 w kq -|d4d6 e7d5 d6h6 g7h6|1813|cmaacpaw|Hungarian_Opening_Other_variations|game/HbV2i0lm#19|2234
+0uxrM|4kb1r/pr2p3/2p2p2/3p2p1/3P4/2P2Nnq/1P1NP2P/R2Q1RK1 w k -|h2g3 h3g3|1818|arbibjabco|Hungarian_Opening_Slav_Formation|game/Wmbvd10B#35|1085
+bU2zV|r4rk1/pppqbppp/2np1B2/4p3/4N3/3P1NP1/PPP1PPb1/R1Q2RK1 b - -|g2f1 c1g5 e7f6 e4f6 g8h8 f6d7|1849|cnarcqabas|Hungarian_Opening_Reversed_Alekhine|game/Gd1uUwrC/black#22|1159
+CARNq|rn1qkbnr/ppp2ppp/3p4/4p3/6b1/5NP1/PPPPPPBP/RNBQK2R w KQkq -|f3e5 d6e5 g2b7 b8d7 b7a8 d8a8|1848|cmcqaabf|Hungarian_Opening_Other_variations|game/I5y0OyLr#7|1201
+QBMlz|2bk1b1r/5Qp1/p1B2n2/q1p1p1N1/3p4/3P2P1/PrN1PP1P/R4K1R w - -|c2e1 a5d2 c6f3 d2g5|1898|cnabcp|Hungarian_Opening_Other_variations|game/O6Pl4kaf#31|4680
+UQjJp|r1b1k2r/pp2ppbp/3p1n1p/q1pP4/2P1P3/2NQ1NP1/PP3PBP/R3K2R b KQkq -|f6e4 d3e4 g7c3 b2c3 a5c3 e1e2|1865|cmbbaqcqab|Hungarian_Opening_Indian_Defense|game/XRmJYIEJ/black#22|4472
+2TB0u|r4rk1/pppqbppp/2n2n2/7b/3pP2N/3P2P1/PPP2PBP/RNB1QRK1 w - -|b1d2 c6b4 d2b3 b4c2 e1d2 c2a1|1806|cmapcqab|Hungarian_Opening_Other_variations|game/3uVr4kCe#21|1726
+mrUij|2r2rk1/p2q1pbp/1pn1p1p1/3p4/N2Pn3/1Q2P1P1/PP1BBP1P/2R2RK1 w - -|d2e1 c6d4 e3d4 c8c1|1886|cnamcsabcp|Hungarian_Opening_Slav_Formation|game/WxQmCsiq#31|5748
+lSvV5|2rr2k1/pp2bppp/q3bn2/3p4/N2Q4/5BP1/PP1BPP1P/2R1R1K1 w - -|a2a3 c8c4 c1c4 d5c4 d4d8 e7d8|1843|azcncqcsctab|Hungarian_Opening_Sicilian_Invitation|game/Kie8I2Ax#35|5502
+g4YXf|r2qk2r/ppp1bppp/5n2/3P4/3np1b1/6P1/PP1NPPBP/RNBQ1RK1 w kq -|d2e4 d4e2 g1h1 e2g3 f2g3 g4d1|1840|cmamarcqaa|Hungarian_Opening_Other_variations|game/H5PEaUxJ#17|17549
+U2zoj|r3r1k1/pbq2p1p/1pn2p2/2ppb3/8/PP2PNPP/2P1NPB1/1R1Q1RK1 w - -|d1d5 c6d4 e3d4 b7d5|1811|cmamabcp|Hungarian_Opening_Other_variations|game/WrKZznmP#35|4010
+dL3Ek|r1b1k2r/ppqnbpp1/2pp1n1p/4p1Q1/2PP4/1P3NP1/PB2PPBP/RN2K2R w KQkq -|g5g7 h8h7 g7h7 f6h7|1887|cnaacpaw|Hungarian_Opening_Other_variations|game/gjYzeXhB#19|1275
+rGMPV|r4rk1/ppp1q1pp/2n5/5b2/2PNN1n1/1P4P1/P3PPBP/R2Q1RK1 b - -|c6d4 d1d4 a8d8 d4c5|1818|cmabcp|Hungarian_Opening_Other_variations|game/WlUQZSpF/black#30|1701
+f1z1E|r3k2r/pppq1pp1/2n2P2/3p4/8/P1N1P1p1/1PP1N1K1/R1BQ1R2 w kq -|e2g3 d7h3 g2f3 c6e5 f3e2 h3g3|1815|cnbcaocqab|Hungarian_Opening_Other_variations|game/A0FYHJ0B#33|15107
+fD9zR|r3k2r/pp2bpp1/2p2n1p/3q1b2/3Np3/4BPP1/PPQ1P1BP/3R1RK1 b kq -|e4f3 d4f5 d5f5 c2f5|1884|cnabcp|Hungarian_Opening_Other_variations|game/U62L613E/black#32|2640
+hsVZI|r3r1k1/ppq1p1b1/2pp1nQ1/6N1/6b1/2p3P1/PPP3B1/R1B2RK1 b - -|g4h5 g6g7 g8g7 g5e6 g7f7 e6c7|1824|cmaxaoapcqabau|Hungarian_Opening_Indian_Defense|game/YdHZdXmK/black#36|3916
+reXru|r3r1k1/1pp2ppp/p1n1bq2/3p4/5P2/1PN3P1/P1PP2BP/R2Q1RK1 w - -|c3d5 e6d5 g2d5 f6d4 f1f2 d4d5|1867|cmapcqab|Hungarian_Opening_Other_variations|game/at3og8Qm#25|3572
+jjaY4|4k2r/p3B1pp/n1q5/4p3/3p4/3P1PPb/PPPNN2P/R1Q2nK1 w k -|d2f1 c6f3 e2f4 e5f4 c1d2 e8e7|1853|cncqabaw|Hungarian_Opening_Other_variations|game/CADu7tA9#31|2281
+7Qiy4|1k1r1b1r/pbp1pppp/1pn5/3P4/2P1N3/1P3NP1/P1Q1PP1P/q1B2RK1 b - -|c6d4 f3d4 a1d4 c1b2 d4e4 c2e4|1803|cmcqabaw|Hungarian_Opening_Other_variations|game/Mjkk6hZB/black#26|3734
+NmtiJ|r3k2r/1Pp2ppp/4bn2/8/8/qpN1P1P1/PKPPQ1BP/3R2NR w kq -|b2a1 b3b2 a1b1 e6a2 c3a2 a3a2|1802|ajamcqbiblab|Hungarian_Opening_Other_variations|game/EpMnK8lI#29|4331
+apudL|r2qkb1r/ppp2ppp/5n2/1b1Pp3/3n4/2N3P1/PP1PPPBP/R1BQK1NR w KQkq -|a2a4 b5c4 e2e3 c4b3 e3d4 b3d1|1887|cmcqaaaw|Hungarian_Opening_Other_variations|game/qHEx8kRt#17|3779
+bRk7c|3r1rk1/p1q2pbp/1pnN2p1/2p1p3/7N/1QP1B1P1/PP3PbP/R4RK1 w - -|d6f7 g2d5 f7d8 d5b3|1804|cnabcp|Hungarian_Opening_Reversed_Modern_Defense|game/EjDxt1Ud#35|2266
+KXXTv|1k1r3r/pbp2pbp/1pn3p1/1N1q4/P2n1B2/5NP1/1PQ2PBP/R4RK1 w - -|f3d4 d5g2 g1g2 c6d4 f2f3 d4c2|1870|cmambabearcqabau|Hungarian_Opening_Symmetrical_Variation|game/ghUSL7r7#33|1946
+R9e6B|rn2kb1r/pp3p2/7p/3p2p1/2pPP3/6Pq/PPQ2P1P/R1B2RK1 b kq -|d5e4 c2e4 h3e6 e4b7 e6c6 f1e1 e8d8 b7f7|1860|cmbcabcr|Hungarian_Opening_Other_variations|game/Ypvgqd7q/black#30|1532
+qBNi3|r2qkb1B/1p3p1b/p3p3/2p4p/3n3P/P1Q3P1/1P3PB1/2K1R2R w q -|h8d4 c5d4 g2c6 b7c6 c3c6 e8e7|1839|cncqab|Hungarian_Opening_Other_variations|game/oy3zXCUE#37|2905
+H4i9o|r1b2rk1/pp3ppp/2n1p3/2b5/4BB2/6P1/PPP2P1P/R3K1NR w KQ -|g1h3 e6e5 f4e3 c5e3 f2e3 c8h3|1878|cncqab|Hungarian_Opening_Slav_Formation|game/usRBIv3F#23|2138
+DIArh|r2qk2r/pp1nb1pp/8/4p1B1/QPb1P3/2Pp1NP1/5PBP/R4RK1 w kq -|f3e5 b7b5 a4d1 d7e5|1876|cmabcp|Hungarian_Opening_Other_variations|game/TBtzFtYx#37|12029
+phzzn|1r1qk2r/p4ppp/2pb1nb1/2p1B3/6P1/1P1PP2P/P1PNN3/R2QK2R w KQk -|d2f3 d6e5 f3e5 d8d5|1823|cmayabcp|Hungarian_Opening_Other_variations|game/dqHhf3Fd#27|1400
+Eq1Dg|1rbk3r/pp2ppb1/q2p4/3N1n1p/1BPP2p1/1P4P1/P2Q1PBP/R3K2R w KQ -|d2g5 g7h6 g5h5 h6d2 b4d2 h8h5|1824|cnamcqab|Hungarian_Opening_Myers_Defense|game/uET6Qf3A#37|10309
+PJ0Fd|1nkr3r/pppq2bp/8/1P2pp2/8/P4NP1/1BQPPPKP/R4R2 w - -|f3e5 g7e5 b2e5 d7d5 g2g1 d5e5|1821|cmapcqab|Hungarian_Opening_Other_variations|game/Mgd6RpOY#31|2091
+oI4sV|r3k1nr/ppp2ppp/4p3/1Nbp1b2/8/1P1PP1P1/n1PQNPBP/q1B2RK1 b kq -|e8c8 c1a3 a1f6 a3c5|1872|cmabcp|Hungarian_Opening_Other_variations|game/Q3kvhjcg/black#20|10865
+GDt5u|r4rk1/ppqb1pbp/2np1np1/4p3/1PN5/B1PP1NP1/4PPBP/R2Q1RK1 b - -|a7a6 b4b5 a6b5 a3d6 a8a1 d1a1|1852|cmamapcqab|Hungarian_Opening_Other_variations|game/y3Jx5BdI/black#24|5246
+r6U5W|4rrk1/pQp2p1p/5p2/8/4p3/1P4Pq/P1P1PP2/RN3RK1 w - -|b7c7 e8e5 c7e5 f6e5|1887|cmabbfcp|Hungarian_Opening_Other_variations|game/e2ohtVNO#31|1400
+t9HwM|3rr1k1/ppp2p2/2nq1n1B/4pP1p/3pP3/P2P3P/1PP1Q1B1/R3K2R b KQ -|f6e4 e2h5 d6h6 h5h6|1859|cnabcp|Hungarian_Opening_Other_variations|game/85vqTJFO/black#32|7433
+Tt8LU|r4rk1/pp3p1p/2n1bp2/3Np3/8/1P2bNP1/1PP1P1BP/3R1K1R b - -|a8d8 d5e3 d8d1 e3d1|1879|cmaqabcp|Hungarian_Opening_Other_variations|game/MxjJuDPE/black#28|12514
+XpnAG|r1q2rk1/pp3pp1/2pb1n1p/4nN2/4PB2/P1N3P1/1PQ2PbP/R3R1K1 w - -|f5d6 c8h3 f2f3 e5f3|1830|cnarabcp|Hungarian_Opening_Indian_Defense|game/qvAJX2ZM#35|3802
+eTF8y|3r1rk1/ppq2pbp/2n1pnp1/8/3P2b1/2N1BNP1/PPP1QPBP/R4RK1 b - -|c6d4 e3d4 d8d4 c3b5 d4e4 e2e4 f6e4 b5c7|1894|cmapabcr|Hungarian_Opening_Symmetrical_Variation|game/5fBhB4FW/black#24|12031
+mcGqR|2kr2r1/pp3pp1/2n1p3/3qN2p/Q2PnPb1/P7/4PPBP/1R1R2K1 b - -|c6e5 d4e5 d5d1 b1d1 d8d1 a4d1|1863|cmcqab|Hungarian_Opening_Other_variations|game/oigQfmDd/black#36|2421
+vK69l|4r1k1/Q4ppp/3b1q2/8/3pp3/3n2PN/PP1PPP1P/R1B1K2R w KQ -|e2d3 e4d3 e1f1 f6f3 a7f7 f3f7|1897|cnambacqab|Hungarian_Opening_Other_variations|game/QkvfbJUX#31|1294
+0qr0n|r2q1rk1/ppp3p1/5b1p/3ppb2/5P2/2PP2P1/PP4BP/RN1Q1RK1 b - -|f8e8 f4e5 e8e5 d3d4 e5e6 f1f5|1835|cncqab|Hungarian_Opening_Dutch_Defense|game/myljke57/black#26|6259
+PBMol|rn2r1k1/ppq2pp1/2p5/3p1bNp/3PP1nP/1P4b1/PB1N1PB1/R2Q1RK1 w - -|e4f5 g3f2 f1f2 c7h2 g1f1 g4e3|1866|cmarcqabau|Hungarian_Opening_Other_variations|game/Tg9pHmNX#27|6519
+NE6Kj|r4rk1/1p1qnpp1/p6p/2ppp1b1/4P3/N1PP1QPb/PP1N1PBP/R4RK1 w - -|d2b3 h3g4 b3c5 d7c8 f3g4 c8g4|1892|cmcqabaw|Hungarian_Opening_Other_variations|game/Ov8Ea58U#31|2779
+DM9Qt|r3r1k1/ppp2p1p/2nb4/3p1qpb/4nN2/1P2P1PP/PBP2PB1/RNQ1R1K1 w - -|f4h5 f5f2 g1h1 e4g3 h5g3 f2g3|1842|cnarcqab|Hungarian_Opening_Other_variations|game/xOolFnhr#29|1808
+eHSDD|r3k2r/ppp1n1bp/2nq2p1/1N1p1p2/3Pp3/1P2P1PB/PBP1QP1P/R3K2R b KQkq -|d6b4 b2c3 b4b5 e2b5|1887|cnbbabcpaw|Hungarian_Opening_Other_variations|game/TSYRZMlI/black#22|4602
+Uc2ay|2k4r/ppp2pp1/6q1/2bN3p/1P1rP3/3P1QP1/P5BP/R5K1 b - -|d4d3 b4c5 d3f3 d5e7 c8d7 e7g6|1812|cmapcqabau|Hungarian_Opening_Other_variations|game/17KbHq1R/black#36|1020
+zdl64|r4rk1/pp1n1p2/2pbp1bp/8/8/1PNP1Pq1/PBP1K1B1/R2Q2R1 b - -|d7b6 c3e4 g3f4 e4f6 f4f6 b2f6|1846|cnarcqab|Hungarian_Opening_Slav_Formation|game/OPKbD8Sb/black#36|3899
+kOAby|4rrk1/ppp3p1/2nb1q2/3p3p/3P2bN/2P3P1/PP1NPPB1/R2Q1RK1 w - -|d2f3 g7g5 f3g5 f6g5|1881|cmabcp|Hungarian_Opening_Other_variations|game/0NW9YSTF#29|1857
+IbtYW|5rk1/b1Q1n1pp/p1n2p2/3p4/3P4/2P1BNPq/Pr1N1P2/R3R1K1 w - -|e3f4 a7b8 e1e7 b8c7|1815|cmabcpaw|Hungarian_Opening_Other_variations|game/9cxoCyuh#35|4045
+SnPtw|3q1rk1/1Q1b1pp1/7p/3p4/8/3r2P1/PP3PBP/1R2R1K1 w - -|g2d5 d7c8 d5f7 f8f7|1868|cmabcp|Hungarian_Opening_Catalan_Formation|game/cggpljTa#37|10148
+p2qfA|r1b2rk1/pp3pbp/2n2qpB/4p2P/3pP3/6P1/PP1QPPB1/R3K1NR b KQ -|c8e6 h6g5 f6g5 d2g5|1868|cnabcpaw|Hungarian_Opening_Indian_Defense|game/BOs9QCxt/black#26|7676
+siKhv|rnbqk1nr/p4ppp/1pp1p3/3P4/1b1P4/2N2NP1/PP2PP1P/R1BQKB1R b KQkq -|c6d5 d1a4 b8c6 a4c6 c8d7 c6b7|1825|cnapcqaa|Hungarian_Opening_Other_variations|game/YpCkSKa6/black#12|4443
+dEFK3|rnbqkb1r/pp3ppp/5n2/3Np3/3p4/1Q4P1/PP1PPPBP/R1B1K1NR b KQkq -|c8e6 d5f6 d8f6 b3b7|1826|cnaacp|Hungarian_Opening_Other_variations|game/griDgAJH/black#14|9549
+GmH4t|rn1q1rk1/ppb2pp1/2p2n2/3p1NQ1/3P4/5PP1/PP2P1BP/1R3RK1 b - -|f6e8 f5e7 d8e7 g5e7|1824|cnarabcp|Hungarian_Opening_Slav_Formation|game/Uy9MdgUG/black#28|1899
+iEPLB|r2qr1k1/ppp2pp1/8/3nN2Q/1b1p1P2/3P4/1PP2KBP/R6R b - -|d8f6 g2d5 f6f4 e5f3|1823|cmabcp|Hungarian_Opening_Other_variations|game/mXAql9BK/black#34|2566
+oZM0l|6k1/ppp3p1/2nb3p/5p2/7P/1P3P2/PBP1r2P/RN3RK1 w - -|f1f2 d6c5 b1a3 e2f2|1893|cnabascp|Hungarian_Opening_Other_variations|game/jC58jgZG#35|7418
+LBl27|r1b2rk1/ppq3pp/2pbp3/3p1p2/3Pn3/1NP1B1PP/PPQ1PPB1/R3K2R b KQ -|d6g3 g2e4 f5e4 f2g3 c7g3 e1d2|1847|cmbbbecqab|Hungarian_Opening_Slav_Formation|game/6m211UFo/black#26|3007
+NVO1N|r1b1kb1r/pp6/7q/2pnPpN1/3p3P/3P2P1/PPP1Q1B1/R3K2R b KQkq -|f8e7 g2d5 e7g5 h4g5 h6h1 d5h1 h8h1 e1d2|1863|cnbbaqabcr|Hungarian_Opening_Other_variations|game/lqJfw8MI/black#36|2284
+akgJh|3r1rk1/pbq1bppp/1p2pn2/2p1P3/1nP2N2/1P4P1/PB1N1PBP/R2Q1RK1 b - -|b7g2 e5f6 e7f6 b2f6|1816|cmabcp|Hungarian_Opening_Other_variations|game/Nrt7hZCE/black#28|1788
+GgJwV|r1b2rk1/2p2pbp/3q1np1/1pN1P3/p2p4/P2P2P1/1P1Q1PBP/R1B2RK1 b - -|d6c5 e5f6 g7f6 g2a8|1842|cnaacp|Hungarian_Opening_Other_variations|game/0IBoSf9r/black#30|8624
+jVWpw|r1bqkb1r/pp3pp1/2n5/3P4/3Pn3/6p1/PP2N1BP/RNBQ1RK1 w kq -|g2e4 d8h4 f1f4 h4h2|1896|cmaraacp|Hungarian_Opening_Indian_Defense|game/WPwMNN2M#23|1344
+9cv8a|1r1qr1k1/2pb1ppp/5b2/pp1n4/3n4/1P1P2P1/PBN1PPBP/R2Q1RK1 w - -|g2d5 d4e2 d1e2 e8e2|1834|cnaacp|Hungarian_Opening_Reversed_Norwegian_Defense|game/xyNmxeIk#35|2030
+E1208|r2qk2r/p2b1ppp/3ppn2/8/2QP4/6P1/PP2PP1P/RN2K1NR w KQkq -|g1f3 a8c8 b1d2 c8c4|1863|cnabcp|Hungarian_Opening_Other_variations|game/ADom9Od2#21|4650
+Vd5r9|Q1b4r/p1p1kpp1/7p/4q3/1b4P1/4P2P/PPP2P2/R1B1K1NR w KQ -|c2c3 b4c3 b2c3 e5c3 e1f1 c8a6|1884|cnapcqab|Hungarian_Opening_Other_variations|game/IIS3oFwG#29|7383
+sSSJh|r3r1k1/pp1b1p1p/5qp1/3Q4/8/1P4P1/PKP1PPBP/3R3R w - -|b2b1 d7c6 d5d4 f6d4 d1d4 c6g2|1817|cmcqab|Hungarian_Opening_Other_variations|game/rI7GPhbj#31|4061
+VAzrt|rn2kbn1/pp3pp1/4b3/3p4/3Pp2q/8/PP2PP1P/RNBQ1RKB w q -|d1b3 f8d6 b3g3 d6g3|1873|cncsaacp|Hungarian_Opening_Slav_Formation|game/ya18Fc5F#21|10942
+NqCst|r2qk2r/1bpp1p2/ppnbpn1p/8/1P1P2Q1/B1P1P1PN/P4PBP/RN3RK1 w kq -|g4g7 h8h7 g7h7 f6h7|1882|cmabcpaw|Hungarian_Opening_Other_variations|game/f4yVmLPM#21|10259
+8CCnY|2rq1rk1/pp1nbppp/2pp1n2/3P1N2/8/1P2P1P1/PB3PBP/R2QK2R w KQ -|d5c6 d8a5 b3b4 a5f5|1832|cmapaacp|Hungarian_Opening_Other_variations|game/tyFCe39y#27|2728
+ruyOF|r2qk2r/pbp2ppp/1pnp1n2/2b1p3/8/3P1NP1/PPPNPPBP/R1BQR1K1 w kq -|b2b3 c5f2 g1f2 f6g4 f2g1 g4e3 d2c4 e3d1|1898|axcnaraaauawcr|Hungarian_Opening_Other_variations|game/2HDRcwXG#15|4857
+kKPFx|2rqkbnr/pb3ppp/n1p1p3/4N3/B7/4P1P1/1P1P1P1P/RNBQK2R w KQk -|d1c2 d8d5 e1g1 d5e5|1827|cmapaacp|Hungarian_Opening_Other_variations|game/JJeDBZn1#19|2215
+7cwFw|r1b2rk1/pp1n1ppp/2p5/4q2n/4N3/PQP3P1/1P2P1BP/2KR1R2 b - -|d7c5 b3f7 f8f7 d1d8 e5e8 d8e8 f7f8 f1f8|1821|arbibmabaucr|Hungarian_Opening_Other_variations|game/T6tPVM8o/black#34|3888
+q450Y|r3k2r/p1p1bpp1/2p2n2/3p2Bp/2PP2q1/2NQ2Pb/PP2PPB1/R4RK1 w kq -|d3f3 h3g2 f3g4 f6g4 g1g2 e7g5|1869|alcncqcsctab|Hungarian_Opening_Reversed_Alekhine|game/X3ZDETZZ#29|8637
+CGetq|r2qk3/pppbnr1p/2np2pQ/2b5/4PN2/3P4/PPPN1PBP/R1B2RK1 w q -|f4d5 e7g8 d5c7 d8c7|1888|cmabcp|Hungarian_Opening_Other_variations|game/P99k6YvU#25|1193
+3DIBI|3rk2r/pq1pbpp1/4p3/2p1n3/Pp4p1/1P1P1PP1/1BPN4/RN1Q1RK1 b k -|g4f3 b2e5 f3f2 g1f2 h8h2 f2e1|1824|cnbbaqcqab|Hungarian_Opening_Sicilian_Invitation|game/WDth6Qvh/black#32|4193
+yeGKb|r1bnqr1k/pp4pp/2pp4/4ppQ1/6nN/2NP1BP1/PPP1PP1P/R4RK1 b - -|f5f4 f3g4 d8f7 g5h5 c8g4 h5g4|1878|cncqab|Hungarian_Opening_Other_variations|game/1TAGpvQd/black#28|2771
+317S1|2b1r1k1/p1p2pp1/1p5p/3B4/Q7/2PR2P1/P3qP1P/5RK1 w - -|d3f3 e2f1 g1f1 c8h3 f1g1 e8e1|1899|axarcqbiblabcaau|Hungarian_Opening_Other_variations|game/Kj6oMS0D#37|2798
+szzMH|r2r1bk1/pp2pp1p/n1p3p1/4P3/q4P2/P1B1Q1PP/1PP2K2/R4B1R b - -|e7e6 b2b3 f8c5 b3a4 c5e3 f2e3|1871|cmcqcsctabaw|Hungarian_Opening_Other_variations|game/osubjAtC/black#36|15860
+dqqn8|rn4k1/5pPp/2p5/qp1pb3/4r1P1/1P2P2P/1BPPQ3/1NKR2NR w - -|g1f3 e5b2 c1b2 a5a1 b2c1 a8a2 d2d4 a1b2 c1d2 b2c2 d2e1 c2e2|1877|axaybibnabatcr|Hungarian_Opening_Other_variations|game/R8Of4K2H#35|5009
+JtpTS|2kr3r/pppq1p1p/2np4/5b2/3b1N1p/1PN2P2/PBP3BP/1R1Q1R1K w - -|c3e2 d4b2 b1b2 h4h3 f4h3 f5h3 g2h3 d7h3|1842|cmabcr|Hungarian_Opening_Other_variations|game/txnTuf85#37|1724
+z1ycJ|r1b1k2r/ppppqpp1/2n2n1p/4p3/2P1P3/bPN3P1/PB1P1PBP/R2QK1NR w KQkq -|d1c2 c6b4 c2b1 a3b2|1829|cmaacp|Hungarian_Opening_Other_variations|game/TOpPlwmh#15|3525
+wfuGD|r2qkb2/2p1n3/1p3p1r/pP1p2p1/3Pp1QP/2P1P1PB/1P1B1P2/R4RK1 w q -|h4g5 f6f5 g4e2 h6h3|1827|cmabcp|Hungarian_Opening_Other_variations|game/4pLTwTTw#35|1895
+aALPb|r1b1k2r/pp3pbp/1qn2n2/3pN3/3Pp3/6P1/PP2PPBP/RNBQ1RK1 b kq -|c6d4 c1e3 d4e2 d1e2|1883|cncsaacp|Hungarian_Opening_Myers_Defense|game/Wi1doDIJ/black#22|10767
+qLPwG|r1b1k3/pppp1ppq/4nn2/4p3/1b6/2NPB1Q1/PPP1PPBP/R4RK1 w q -|g3e5 b4d6 e5d6 c7d6|1816|cncsabcp|Hungarian_Opening_Other_variations|game/9gApWWmN#25|2555
+qdxRj|3rkb1r/pp3ppp/4b3/2qp2B1/4n3/2NQ2P1/PP3PBP/2R1R1K1 w k -|g5d8 c5f2 g1h1 f2e1 c1e1 e4f2 h1g1 f2d3|1883|cmapabaucr|Hungarian_Opening_Other_variations|game/ROPvdWkz#33|4636
+EPKOw|rn1qkb1r/pp2pppp/5n2/2p1Nb2/8/3pP1PP/PP3PB1/RNBQK2R b KQkq -|f5e4 g2e4 f6e4 d1a4|1891|cmaacp|Hungarian_Opening_Sicilian_Invitation|game/iIefbw5p/black#16|973
+qQe04|rnb3k1/ppp3pp/3p4/8/2PPB3/P3P1q1/1P1Q4/R3K2R w KQ -|e1d1 g3g4 d1c2 g4e4|1833|cmapcsabcp|Hungarian_Opening_Other_variations|game/uyX18hUm#35|868
+4c3bd|r4rk1/pp1q1ppp/2nbb3/2p1p3/4P3/1P4PP/PBP1NPB1/R2Q1RK1 b - -|e6h3 g2h3 d7h3 d1d6 a8d8 d6c5|1832|cmcqab|Hungarian_Opening_Other_variations|game/2NAAmbV6/black#26|364
+ygT5G|rnbqk2r/pp2bppp/5n2/2p3B1/3p4/2N3P1/PPPQPPBP/R3K1NR w KQkq -|c3e4 f6e4 g5e7 d8e7|1878|cnaacp|Hungarian_Opening_Other_variations|game/M61kVJV6#15|3112
+tVxvO|1r3rk1/p2qbpp1/3ppn1p/8/N2Q4/4B1P1/PPP1PP1P/R4RK1 w - -|d4a7 d7a7 e3a7 b8a8 a4c3 a8a7|1861|cmcqab|Hungarian_Opening_Sicilian_Invitation|game/7Ztbh520#29|421
+2dt26|r5k1/p1p1qppp/2p5/8/5P2/2P1r1Pb/PP2NK1P/R2QR3 w - -|d1d4 a8e8 d4e5 e3e5|1802|cnabbfcp|Hungarian_Opening_Other_variations|game/fB3F2fGC#33|204
+lfjZg|3rr1k1/ppp1qppp/5n2/8/6n1/2P2BP1/PPQ1P2P/RNB2RK1 w - -|c1g5 e7c5 g1h1 c5g5|1858|ab|Hungarian_Opening_Other_variations|game/yOtnPPyd#31|791
+dp2bH|rn1q2rk/p1pp1p1p/1p2p2B/1N5Q/1n1P1P2/1P2P1PB/P1P4P/b4K1b b - -|c7c6 b5d6 g8g6 d6f7 h8g8 f7d8|1896|cnapcqab|Hungarian_Opening_Other_variations|game/1ojvV05p/black#32|1392
+SiDcD|r1bbr1k1/ppp2p1p/3q2pQ/3Np3/4P3/3P2P1/PPP3BP/R4RK1 b - -|c7c6 f1f7 g8f7 h6h7|1802|axcnbcarcsabaucp|Hungarian_Opening_Symmetrical_Variation|game/HcuZ1iAZ/black#30|712
+DCnUL|1r3rk1/pp1q2bp/4Rp2/5np1/3p4/6P1/PPP2PBP/RN1Q2K1 w - -|d1e1 f5e3 e6e3 d4e3|1863|cmabcp|Hungarian_Opening_Symmetrical_Variation|game/E9ZMJ9md#35|571
+bcs4H|r2qr1k1/1pp2pp1/1bn4p/p3pQ2/PnPP3N/6P1/1P3PBP/R1B1R1K1 b - -|b6d4 g2e4 d8f6 f5h7|1897|cmabcp|Hungarian_Opening_Other_variations|game/WMdlTmZV/black#34|388
+a6PMr|rnb1r1k1/p4pbp/2p1p1p1/1p1P2q1/3P4/B1P2QP1/P1P2PBP/R3R1K1 b - -|c6d5 f3d5 g5d5 g2d5 c8d7 d5a8|1896|cmcqabaw|Hungarian_Opening_Slav_Formation|game/EOfduA9q/black#26|927
+fqgzM|2kr3r/ppp2ppp/8/3P1b2/1b1n4/2q4P/PPPN2B1/R2KQ2R w - -|b2c3 f5c2 d1c1 b4a3|1838|bibkabcp|Hungarian_Opening_Other_variations|game/aqus5v7t#37|1762
+gWQDS|1rq2r1k/pbp1n1pp/2p5/2N2p2/2QPp3/6P1/PP2PPBP/2RR2K1 w - -|c5e6 b7a6 c4a4 a6b5|1850|cncsabcp|Hungarian_Opening_Other_variations|game/MfTIBXE4#35|723
+biSyC|r4rk1/pppq2bp/3p2p1/3NpbB1/3n3P/3P2P1/PPP2PB1/R2QR1K1 w - -|c2c3 f5g4 c3d4 g4d1|1808|cmabcp|Hungarian_Opening_Symmetrical_Variation|game/DN9J6gDs#29|652
+hZshh|r2q1rk1/5ppp/2nbpn2/2pP1b2/1p6/P4NP1/1B1NPPBP/R2Q1RK1 b - -|b4a3 b2f6 d8f6 d5c6|1865|cnaacp|Hungarian_Opening_Other_variations|game/IbqdFmrC/black#28|337
+YzfLl|rn2k1nr/pQp2ppp/5q2/2b1p3/4P3/2P2bP1/PP1N1P1P/R1B1KB1R w KQkq -|b7a8 c5f2 e1f2 f3e4 f2e1 e4a8|1851|cmakambacqaa|Hungarian_Opening_Other_variations|game/BiqmgMZS#19|291
+8HAjl|r1b1r1k1/pp3pbp/2pq1np1/4P3/8/1PN5/PBPPQ1BP/2K2R1R b - -|d6e5 c3e4 e5b2 c1b2|1866|cmabcp|Hungarian_Opening_Indian_Defense|game/bs6p95G1/black#30|570
+O2m6X|r1br4/1pR1kppp/p2Npn2/8/7P/4P3/PP4BP/3R2K1 b - -|d8d7 d6c8 a8c8 d1d7 f6d7 c7c8|1808|cmamcqabas|Hungarian_Opening_Catalan_Formation|game/HYBS2MSm/black#36|638
+qvorn|rr4k1/1bqnbppp/2n1p3/2ppP1N1/p4BNP/P2P2P1/2P2PB1/R2QR1K1 b - -|d7f8 g4f6 e7f6 e5f6|1882|cmarcsabcp|Hungarian_Opening_Indian_Defense|game/vVomTvah/black#34|704
+fbzdw|r3k2B/pp3p2/2p5/2nP3p/5qbP/1P1P2b1/P2NPPB1/R2QKR2 w Qq -|f2g3 c5d3 e2d3 f4e3 d1e2 e3e2|1884|cqbiblabau|Hungarian_Opening_Other_variations|game/fLxN7LoB#31|271
+w8UYx|r3k2r/ppp2pp1/2nbq1b1/4p1Pp/3pP2P/3P1N2/PPPB1PBK/R2Q1R2 b kq -|e8c8 g2h3 f7f5 g5f6 e6h3 h2h3|1873|cncicqabas|Hungarian_Opening_Other_variations|game/d8nU8uFQ/black#34|200
+jvUvA|4qrk1/p1pbbppp/1r1p4/8/1n1Pn3/5NP1/PP2PPBP/RNBQ1RK1 w - -|b1c3 e4c3 b2c3 d7a4 c3b4 a4d1|1847|cmcqab|Hungarian_Opening_Other_variations|game/iOgoeyC8#27|686
+0dJpj|r4rk1/1pp1bppp/p2q4/8/3p2n1/PP1P2P1/1BP1PPBP/R2Q1RK1 w - -|g2b7 d6h6 h2h4 e7h4 g1g2 h4g3|1881|cmcqab|Hungarian_Opening_Other_variations|game/osZmWgp5#27|1218
+vE849|3q1rk1/1pp1nppp/rb2bn2/3pN3/8/P1NP2P1/2P1PPBP/R1BQ1RK1 w - -|c1g5 b6d4 d1d2 d4e5 d3d4 e5d6 g5f6 g7f6|1801|cmapabcr|Hungarian_Opening_Other_variations|game/RVi2vHGf#23|785
+iQlbV|2r2rk1/pp1N1pp1/1qnbp3/6P1/3Pp3/4P2P/PP6/R1BQ1R1K b - -|b6d8 d7f6 g7f6 g5f6 d8f6 f1f6|1831|cnarcqcsabau|Hungarian_Opening_Slav_Formation|game/u3J7GYKT/black#38|761
+ckUow|r2q2k1/pp3pb1/2p3p1/3p3p/6rP/1PP1P1P1/PB3PK1/R2Q3R b - -|d8a5 f2f3 g4g3 g2g3|1813|cmabcpaw|Hungarian_Opening_Symmetrical_Variation|game/r1jKOw1z/black#38|1481
+a0PKB|r5k1/pppb1pp1/1b1p3p/3Pr1q1/1PPN1R2/PnNQP1P1/6BP/R5K1 w - -|a1f1 e5e3 d3e3 b6d4 e3d4 b3d4|1873|cncqabas|Hungarian_Opening_Other_variations|game/PpcRUQoZ#37|806
+mpQuR|3q1rk1/p4ppp/4p3/3r4/3NQ3/1PP3P1/P4P1P/bN2K2R b K -|e6e5 d4c6 d5d1 e1e2 d1h1 c6d8|1823|cmcqab|Hungarian_Opening_Sicilian_Invitation|game/BIpEqYVV/black#36|327
+Rgon7|5rk1/p1q2ppp/1p2pb2/n2p4/2rP4/Q1N1P1P1/PP3PBP/R1R3K1 w - -|g2f1 f6e7 c3d5 e6d5|1865|cmcsabcp|Hungarian_Opening_Indian_Defense|game/iPsL48OX#35|315
+P1Qmt|r4rk1/1p3p1p/p2p2pb/2p5/3nPP1q/P1NPn2P/1PPQ2B1/R1B1R1K1 w - -|d2e3 d4c2 e3f2 h4f2 g1f2 c2a1|1807|cmaoapcqab|Hungarian_Opening_Symmetrical_Variation|game/FZKIs4HO#35|12735
+xtgfj|rnb2rk1/pp2bppp/2p1pn2/4N1B1/8/6P1/PPP2PBP/RN1R2K1 b - -|b8d7 e5d7 c8d7 d1d7 f6d7 g5e7|1895|cmcqaa|Hungarian_Opening_Slav_Formation|game/EfnYrAEw/black#22|877
+3wotj|r2q1rk1/p4p2/4b3/2ppn1bQ/8/2N3P1/P1P1PPBP/R4RK1 w - -|g2d5 e6g4 h5g5 d8g5|1812|cnabcpaw|Hungarian_Opening_Other_variations|game/Mpp95bbb#35|265
+IJuzb|rn1qk2r/pp3ppp/2pb1P2/7b/8/5pPP/PPP2PB1/RNBQ1RK1 b kq -|f3g2 f1e1 e8d7 d1h5|1844|cmaacp|Hungarian_Opening_Other_variations|game/AV4voV6k/black#20|247
+phDgL|2k2b1r/ppp2ppp/4bn2/4p3/4P3/3rB1P1/q2N1PBP/R2Q1RK1 b - -|a2b3 d2b3 d3d1 f1d1|1845|cmabcp|Hungarian_Opening_Other_variations|game/BOW4MZu0/black#26|1633
+qwGsz|r4rk1/ppp1bpp1/2b2nq1/2P4p/3Pp2P/1QNnP1P1/PB1N1PB1/R4RK1 w - -|d2e4 f6e4 c3e4 c6e4 g2e4 g6e4|1863|cmcqab|Hungarian_Opening_Other_variations|game/Y1T9IZeZ#35|333
+kuL3L|1r1qk2r/2pbbppp/pp3n2/2nPp1B1/2Q1P3/3P2P1/PP3PBP/RN2K1NR w KQk -|b2b4 d7b5 b4c5 b5c4|1831|cmabcp|Hungarian_Opening_Other_variations|game/jkvX2lXi#23|438
+uhEFd|rnb1k2r/pp3pp1/2p2n2/3Pp3/8/1P1PP1P1/PB2NPBq/R2QRK2 w kq -|b2e5 c8h3 e2f4 h3g2 f4g2 h2h1|1837|cmcqab|Hungarian_Opening_Other_variations|game/vhGt5xqI#33|677
+8oZdb|rn3rk1/pp2bppp/2p1p3/3p4/5Pq1/3PP3/PPP1NK2/RNBQ1R2 w - -|f1g1 e7h4 e2g3 h4g3 f2g2 g4d1|1851|cmcqaa|Hungarian_Opening_Slav_Formation|game/jIDTjjrI#29|458
+BjlPJ|r1bq1rk1/pp2ppbp/2n2npB/3p3P/3p4/5NP1/PPP1PPB1/RNQ1K2R b KQ -|f6h5 h1h5 g7h6 h5h6|1850|cmaacp|Hungarian_Opening_Other_variations|game/oRiSxGiz/black#18|376
+F3xvo|1r1q1rk1/1p3ppp/p2b1n2/2pp4/6b1/1PN4P/PB1PPPB1/R2Q1RK1 w - -|c3d5 f6d5 h3g4 d8h4|1821|aycncsaacp|Hungarian_Opening_Sicilian_Invitation|game/og2meQZq#29|1174
+Je8uZ|r3kb1r/ppp1pppp/5n2/3pnq2/5N2/1PN1P1PP/PBPP1PK1/R2Q1R2 w kq -|c3d5 f6d5 f4d5 f5e4 f2f3 e4d5|1879|cmapcqab|Hungarian_Opening_Other_variations|game/7kQzck0e#23|240
+uJKEM|r4rk1/pp2ppb1/2np1np1/2p4p/5Pq1/1P2P1N1/PBPP2BK/RN1Q1R2 w - -|g2h3 g4d1 f1d1 f6g4 h3g4 g7b2|1831|cmamaocqab|Hungarian_Opening_Sicilian_Invitation|game/3UvqzoZ2#27|293
+z4GCL|rnbqkb1r/pp3ppp/5n2/2p1p3/Q1p5/4P1PP/PP1P1PB1/RNB1K1NR b KQkq -|b7b5 a4b5 c8d7 b5b7 b8c6 g2c6|1830|cmcqaa|Hungarian_Opening_Reversed_Modern_Defense|game/uydbEIVW/black#12|1339
+RlujM|r4rk1/pppq1ppp/2np1n2/2b1p3/4P3/1P1P1PPb/PBP2NBP/RN1Q1RK1 b - -|b7b5 g2h3 d7h3 d3d4 c5d4 b2d4|1828|cncqab|Hungarian_Opening_Other_variations|game/krCDt2iD/black#20|1865
+bsUkV|r1b1k2r/pp3pp1/2p1p3/3P2B1/2P5/5Nq1/PPQ3Bn/R3R1K1 w kq -|c2f2 h2f3 f2f3 g3g5|1816|cmapcsabcp|Hungarian_Opening_Indian_Defense|game/dNq272gx#35|646
+iVLVi|r4rk1/ppbq1ppp/5n2/8/2nNP3/1P1P2P1/PB4KP/R2Q1R2 w - -|b3c4 c7e5 d4f5 e5b2|1845|cmabcp|Hungarian_Opening_Other_variations|game/3fs43Ryd#33|1545
+e0VhM|rnbq1rk1/ppb2ppp/5n2/3p4/8/1QNP2PN/PP3PBP/R1B2RK1 w - -|c3d5 f6d5 b3d5 d8d5 g2d5 c8h3|1825|cmcqaa|Hungarian_Opening_Other_variations|game/DksAPBT4#21|787
+nFaok|r3k2r/p4pp1/1pnqp1p1/2bn4/6P1/2N1PP1P/PP4B1/R1BQ1RK1 b kq -|d5e3 d1d6 e3f1 d6c5|1843|cmabcp|Hungarian_Opening_Sicilian_Invitation|game/Oipk8QtW/black#30|789
+8F5iK|3rk1r1/ppp2pBp/2n1b3/2b5/6n1/1P2P1P1/P1P1P1BP/RN2KN1R w KQ -|g7d4 c6d4 e3d4 c5d4|1888|ab|Hungarian_Opening_Other_variations|game/90R2bWqG#25|659
+ebW5C|rn2k2r/p4pp1/1pp1pq1p/8/3Pb3/P1P2NP1/2P3BP/1R1Q1RK1 b kq -|f6e7 f3e5 e4g2 f1f7 e7f7 e5f7|1853|cmakamcqabau|Hungarian_Opening_Slav_Formation|game/O5GKoEiN/black#28|443
+tz7ev|1r2r1k1/pp1b1pp1/2pbnq1p/P2pp3/1PP4N/3P2P1/1Q1NPPBP/R4RK1 b - -|d5c4 d2e4 f6e7 h4f5|1833|cmapabcp|Hungarian_Opening_Other_variations|game/jlrYRGm8/black#34|1189
+rB8S3|3rk2r/pp2bpp1/2n1pnbp/N7/3P2P1/P3P1NP/1pP2PB1/R2QK2R b KQk -|b2a1q g2c6 b7c6 d1a1|1881|cmbeabcp|Hungarian_Opening_Other_variations|game/XnC9dPIf/black#32|253
+5T2g4|3r1rk1/pp3p2/1b2p2p/4nqpN/4Q3/P1P3P1/1P1N1P1P/3R1RK1 b - -|b6f2 f1f2 f5e4 h5f6 g8g7 f6e4|1817|cmapcqabau|Hungarian_Opening_Other_variations|game/rA6PaKeH/black#36|849
+NXpSw|rn1qkbnr/pb2pppp/1p1p4/1N6/3N1B2/6P1/PPP1QP1P/R3KB2 b Qkq -|e7e6 d4e6 f7e6 e2e6|1805|cnabcp|Hungarian_Opening_Sicilian_Invitation|game/d2YZAtuc/black#18|646
+HC2mS|r4rk1/pppb2pp/6q1/3Pb3/4P3/6PP/PP3PBK/1RBQ1R2 w - -|b2b3 f8f2 f1f2 g6g3 h2g1 g3h2|1802|cmapcqabau|Hungarian_Opening_Other_variations|game/W5IIHych#35|407
+XVLiR|2kr3r/pppq2pp/5n2/2bP1p2/2P1p3/PQ1nB1P1/1P3PBP/R2R1NK1 b - -|f6g4 d1d3 g4e3 d3e3|1866|cmabcp|Hungarian_Opening_Other_variations|game/LZ8EaSfV/black#36|1642
+y7ytx|r4rk1/pp1n1ppp/2pb1n2/5b2/2P1p3/PP1qP1P1/1Q1N1PBP/RNBR2K1 w - -|b1c3 d6e5 d2b1 d3d1 c3d1 e5b2|1825|cncqab|Hungarian_Opening_Other_variations|game/bX9qJ4Nr#29|469
+KwSU7|r2qkb1r/1pp2ppp/p1n1bn2/3pp1B1/8/1QPP2P1/PP2PPBP/RN2K1NR w KQkq -|b3b7 c6a5 g5f6 g7f6 b7a8 d8a8|1872|cmcqaaaw|Hungarian_Opening_Other_variations|game/rVTbqVTB#13|232
+GiYvk|r1q1k2r/ppp1bpp1/2n2n2/4p3/1P6/P2PNNP1/1B2P1KP/2RQ1R2 w kq -|f3e5 c8h3 g2f2 h3h2 f2e1 h2g3|1840|cnbccqab|Hungarian_Opening_Other_variations|game/VlOxAekZ#33|533
+k0O6m|r1b1kb1r/p5p1/2n5/1ppBppq1/2N5/3P2P1/PP2PP1P/R2Q1RK1 b kq -|b5c4 d5c6 c8d7 c6a8 g5h6 h2h4|1831|cmbbapaqcqab|Hungarian_Opening_Reversed_Modern_Defense|game/AAUG1gPc/black#24|206
+zKpIQ|r2qr1k1/pp3ppp/5n2/2P1b3/1P4b1/P2pP1P1/1B1Q1P1P/RN1R1BK1 w - -|d1c1 f6e4 b2e5 e4d2|1854|cnaacp|Hungarian_Opening_Reversed_Modern_Defense|game/9lIPKye5#37|989
+4irPR|r4rk1/ppp1nppp/2npbq2/2b5/2PP4/1Q3NP1/PP3PBP/RNB2RK1 b - -|c5d4 c1g5 f6f5 g5e7|1862|cmabcp|Hungarian_Opening_Other_variations|game/4mjisofk/black#20|206
+uduGc|1r2r1k1/ppp2p2/2n2q1b/1Q2p1pp/3p4/BP1P2P1/P1P1PPBP/R4RK1 w - -|b5c5 h6f8 c5c4 f8a3|1818|cnabcpav|Hungarian_Opening_Indian_Defense|game/41nuw0sy#37|555
+PsJuU|r3k2r/pq3pb1/1pp1p1pn/4P2p/4NP1P/2P3P1/PP2Q2K/R1B2R2 b kq -|h6g4 e2g4 h5g4 e4d6 e8d7 d6b7|1802|cnapcqcsabau|Hungarian_Opening_Symmetrical_Variation|game/BAxKaFyN/black#38|264
+Chv9q|r1br2k1/1p3ppp/p4n2/3Nn3/2NbP3/6P1/PB3PBP/3R1RK1 b - -|d4b2 d5f6 g7f6 d1d8|1820|cnamarabcp|Hungarian_Opening_Indian_Defense|game/2y1p21pX/black#32|293
+i5Dt2|r2q1rk1/ppp1b1pp/8/2nP1p2/2PQn3/P3PNP1/1P3PBP/R1B2RK1 w - -|f3d2 e7f6 d2e4 f6d4 e4c5 d4c5|1826|cmcqabaw|Hungarian_Opening_Other_variations|game/9UqGu0FA#33|333
+FU27b|r1bqk2r/pp3ppp/2nbp3/2p5/4B3/3P2PN/PPP2P1P/R1BQ1RK1 b kq -|e8g8 e4h7 g8h7 d1h5 h7g8 h3g5|1827|axcnarcqaaau|Hungarian_Opening_Catalan_Formation|game/WqhNcOJ7/black#18|311
+EiiVA|r3kbnB/pp5p/5p2/2p1q1p1/3nB1b1/1PN3P1/P1PPPP1P/R2QK2R w KQq -|e4h7 d4f3 e1f1 g4h3|1897|bibkabascp|Hungarian_Opening_Other_variations|game/OgkgOT20#25|212
+tnnYX|r2qk2r/pp1b1pp1/8/2pNn2p/6nb/P2PPQP1/1P1N1PB1/1RB2RK1 w kq -|f3e4 f7f5 d5c7 d8c7 e4b7 c7b7|1826|cmcqab|Hungarian_Opening_Catalan_Formation|game/LrQtt6t0#31|897
+BSeVP|r2qk2r/ppp2ppp/4p1b1/2b1P2n/3n4/3P1NPP/PPPB2B1/RN2QR1K w kq -|g3g4 d4c2 g4h5 c2e1|1843|cnapaacp|Hungarian_Opening_Other_variations|game/9H2oEw0x#27|98
+n3w4T|r2q1rk1/ppb2ppp/2n5/2pbp3/P1N1n3/3P1NP1/1P1BPPBP/R2Q1RK1 w - -|c4e5 e4d2 e5c6 d2f3|1862|cmaraacp|Hungarian_Opening_Indian_Defense|game/hDLly0tR#23|115
+Whbz8|2kr1r2/1p1q1bpp/p1n2b2/1N1p4/3PpN2/2P3P1/PP2Q1BP/3R1RK1 b - -|a6b5 g2h3 d7h3 f4h3|1802|cmabascp|Hungarian_Opening_Other_variations|game/g51SfdWn/black#36|93
+C7DKa|2r2rk1/1p1bbpp1/pq2p2p/n2pN3/3P4/1PN1P1P1/PQ3PBP/2R2RK1 b - -|d7e8 c3d5 e6d5 c1c8|1870|cnamcsabcp|Hungarian_Opening_Indian_Defense|game/HDMIBvRe/black#34|110
+4zU8H|r2qk2r/2p2ppp/pp2p3/8/1PpPn3/2b1BPP1/P3P1KP/2RQ1R2 b kq -|e4g3 h2g3 c3b4 d1a4 b6b5 a4b4|1827|cmapcqab|Hungarian_Opening_Other_variations|game/5DPn8Jk8/black#34|194
+1ITx0|r3k2r/pppn1ppp/2nb2b1/3Bp1q1/8/1P2PN1P/PBPP1P2/RNQ1K2R b KQkq -|g5g2 h1h2 g2f3 d5f3|1859|cmabcpaw|Hungarian_Opening_Other_variations|game/WWtzuE36/black#22|134
+dIKvF|r1br2k1/1p3pB1/p1n3pp/2p5/8/NP2P1P1/P1Pn1PBP/1R2R1K1 w - -|b1d1 g8g7 a3b1 d2b1 d1d8 c6d8|1840|cmaqcqab|Hungarian_Opening_Sicilian_Invitation|game/0dgCJQ32#35|126
+X0bMA|rnbqkb1r/pp3ppp/5n2/2pN4/3p4/1Q4P1/PP1PPPBP/R1B1K1NR b KQkq -|c8e6 d5f6 d8f6 b3b7|1877|cnaacp|Hungarian_Opening_Reversed_Modern_Defense|game/sUhENW9p/black#14|103
+ryVPa|r1bq1rk1/2p3bp/ppn3p1/4pp2/3pP1n1/PP1P2P1/1BP1NPBP/R2QK1NR w KQ -|h2h3 g4f2 e1f2 f5e4|1833|akcnambaaacp|Hungarian_Opening_Other_variations|game/yJikf0pa#29|93
+lsb2t|r3k2r/ppp2ppp/2np4/2q5/2B5/3pP1P1/P1P1Q2P/R1B1KR2 w Qkq -|c4d3 c5c3 e2d2 c3a1 c2c3 c6e5 e1e2 e5d3 c1a3 a1f1|1892|cmapabcr|Hungarian_Opening_Other_variations|game/cqpihtJj#29|89
+QenjY|5rk1/p1p1bpp1/2p4p/3rP3/2N1p3/2P3P1/PP2PP1P/3R1RK1 w - -|c4d2 f8d8 d2c4 d5d1 f1d1 d8d1|1856|cmaccqbf|Hungarian_Opening_Other_variations|game/fcossR30#33|50
+OlD1n|r1bqkb1r/pp2ppp1/2p2n2/3p3p/3P2nP/5NP1/PPPNPPB1/R1BQ1RK1 w kq -|f1e1 g4f2 g1f2 f6g4 f2g1 g4e3|1882|cmaxarcqcsaaau|Hungarian_Opening_Slav_Formation|game/J5f4kxD0#15|186
+Qf4uj|2r3k1/Rpp1qppp/5n2/3P4/1P1P4/1P4P1/1r4BP/3Q1RK1 b - -|e7b4 f1f6 b2d2 d1g4|1867|cmabascp|Hungarian_Opening_Other_variations|game/YAABN56T/black#36|53
+g9Eqs|2kr2nr/1bp4q/1pBbp3/6p1/Q1NP1p2/2P3P1/1P2PP2/R1B1R1K1 b - -|f4g3 a4a8 b7a8 a1a8|1896|csbibkabataucp|Hungarian_Opening_Other_variations|game/0E9fJsii/black#34|78
+M5zVW|r2qk2r/2p3p1/1np1p2p/p1B1p3/P2p4/3P2P1/1PP1PP1P/R2QK2R w KQkq -|e2e3 d8d5 d1h5 e8d8|1810|cmbbapabcp|Hungarian_Opening_Other_variations|game/FRh7hQkh#31|229
+URvws|r2qr1k1/1p3pp1/2p2n1p/2Ppnb2/p7/N1P2PPP/PP1Q1BB1/R3R1K1 b - -|f5h3 e1e5 e8e5 g2h3|1899|cmbecsabcp|Hungarian_Opening_Slav_Formation|game/ofEZseEN/black#38|188
+9eP2Q|r1b2rk1/1pq1npbp/p1n1p1p1/2p5/2PP4/1Q3NP1/PBN1PPBP/R4RK1 w - -|d4c5 c6a5 b3b4 e7c6 b2g7 c6b4|1824|cmcqab|Hungarian_Opening_Symmetrical_Variation|game/h5sUu5Nd#25|108
+drRQF|r3r1k1/pp3pbp/2n2np1/2p5/2P1p1b1/PP1qP1P1/1B1NNPBP/R2QR1K1 w - -|d2e4 d3d1 e4f6 g7f6 a1d1 f6b2|1822|cmcqcsab|Hungarian_Opening_Indian_Defense|game/Jjds5i2C#27|100
+NZcGy|r6r/ppN1kpp1/4p2p/5b2/3b4/P5P1/1qP2PBP/R2QR1K1 w - -|c7a8 b2a1 d1a1 d4a1 e1a1 h8a8|1809|cmcqab|Hungarian_Opening_Other_variations|game/XqqzFFTA#31|127
+aVN8o|2rr2k1/pp2ppbp/2p1bnp1/8/2P1P3/1P4PP/PB1N1PB1/1R1R2K1 b - -|f6e4 g2e4 g7b2 b1b2|1865|cmaqabcp|Hungarian_Opening_Indian_Defense|game/yUrCq3if/black#36|109
+Zhy60|3r2k1/ppp2p1p/5p2/2p2N2/1P6/1P2P1P1/2p2PBP/R2r1RK1 w - -|b4c5 d1a1 f1a1 d8d1 a1d1 c2d1q|1874|ajaycnaccqcj|Hungarian_Opening_Other_variations|game/DvAvz9Bb#35|88
