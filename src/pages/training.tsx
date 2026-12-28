@@ -1,3 +1,4 @@
+import { useUserDataVersion } from "@/hooks/useUserDataSync";
 import { toDisplaySan } from "@/lib/review/chessText";
 /** Training: eigene Fehler aus analysierten Partien nachspielen (Wiederholung nach Lernkurve). */
 import { CLASSIFICATION_COLORS, CLASSIFICATION_LABELS } from "@/constants";
@@ -110,10 +111,11 @@ function MyMistakes() {
   }, [stats.data]);
 
   const [progressVersion, setProgressVersion] = useState(0);
+  const synced = useUserDataVersion();
   const progress = useMemo(
     () => (typeof window === "undefined" ? {} : loadProgress()),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [progressVersion]
+    [progressVersion, synced]
   );
   const overview = trainingStats(items, progress);
 

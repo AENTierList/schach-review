@@ -1,6 +1,7 @@
 /**
  * „Lernen aus deinen Fehlern“: eigene Fehler als Übungsstellungen mit Wiederholung
- * nach Lernkurve (Leitner-Kästen). Fortschritt bleibt auf dem Gerät.
+ * nach Lernkurve (Leitner-Kästen). Fortschritt liegt auf dem Gerät und
+ * wird mit dem Konto abgeglichen (userData.ts).
  */
 import { StatsEntry, TrainingItem } from "./api";
 

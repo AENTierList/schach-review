@@ -1,3 +1,4 @@
+import { useUserDataVersion } from "@/hooks/useUserDataSync";
 import { APP_NAME } from "@/config/app";
 import ProBadge from "@/components/proBadge";
 import { CLASSIFICATION_COLORS, CLASSIFICATION_LABELS } from "@/constants";
@@ -211,10 +212,12 @@ export default function ProfilePage() {
   const hasLichess = !!liName;
 
   const [source, setSourceState] = useState<GameSource>("chesscom");
+  const synced = useUserDataVersion();
   useEffect(() => {
-    if (localStorage.getItem(SOURCE_KEY) === "lichess")
-      setSourceState("lichess");
-  }, []);
+    setSourceState(
+      localStorage.getItem(SOURCE_KEY) === "lichess" ? "lichess" : "chesscom"
+    );
+  }, [synced]);
   const setSource = (s: GameSource) => {
     localStorage.setItem(SOURCE_KEY, s);
     setSourceState(s);

@@ -232,6 +232,10 @@ export const api = {
     request<{ state: unknown }>("/api/puzzles").then((d) => d.state),
   putPuzzleState: (state: unknown) =>
     request("/api/puzzles", { method: "PUT", json: state }),
+  userData: () =>
+    request<{ data: unknown }>("/api/user-data").then((d) => d.data),
+  putUserData: (data: unknown) =>
+    request("/api/user-data", { method: "PUT", json: data }),
   newRace: (opts: { public?: boolean; rematchOf?: string }) =>
     request<RaceAnswer>("/api/races", { method: "POST", json: opts }),
   race: (id: string) => request<RaceAnswer>(`/api/races/${id}`),

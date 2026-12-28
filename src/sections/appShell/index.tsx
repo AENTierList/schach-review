@@ -19,6 +19,7 @@ import AchievementWatcher from "@/sections/profile/achievementWatcher";
 import { AutoAnalysisRunner } from "@/hooks/useAutoAnalysis";
 import BottomNav, { BOTTOM_NAV_HEIGHT } from "./bottomNav";
 import { useAuth } from "@/hooks/useAuth";
+import { useUserDataSync } from "@/hooks/useUserDataSync";
 import { APP_NAME } from "@/config/app";
 import Image from "next/image";
 import { getLang, tx } from "@/lib/i18n";
@@ -72,6 +73,7 @@ export default function AppShell({ children }: PropsWithChildren) {
   const showNav = !NO_NAV_ROUTES.has(route) && !!user;
   const mode = useResolvedMode();
   const { offline } = usePwa();
+  useUserDataSync();
 
   // Die Sprache steht erst im Browser fest (localStorage) – der statisch
   // erzeugte HTML-Code ist immer deutsch. Bis zum Mounten nur den neutralen

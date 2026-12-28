@@ -1,3 +1,4 @@
+import { useUserDataVersion } from "@/hooks/useUserDataSync";
 import { PageTitle } from "@/components/pageTitle";
 import ProBadge from "@/components/proBadge";
 import { useAuth } from "@/hooks/useAuth";
@@ -68,7 +69,8 @@ const useBoardWidth = () => {
 
 const useProgress = () => {
   const [progress, setProgress] = useState<ProgressMap>({});
-  useEffect(() => setProgress(loadCourseProgress()), []);
+  const synced = useUserDataVersion();
+  useEffect(() => setProgress(loadCourseProgress()), [synced]);
   return [progress, setProgress] as const;
 };
 
@@ -432,6 +434,8 @@ function Overview() {
   const [progress] = useProgress();
   const [query, setQuery] = useState("");
   const [level, setLevelState] = useState<CourseLevel>(loadCourseLevel);
+  const synced = useUserDataVersion();
+  useEffect(() => setLevelState(loadCourseLevel()), [synced]);
   const setLevel = (l: CourseLevel) => {
     setLevelState(l);
     saveCourseLevel(l);

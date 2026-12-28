@@ -12,6 +12,7 @@ import {
   verifyPassword,
 } from "./crypto";
 import { handlePuzzles } from "./puzzles";
+import { getUserData, putUserData } from "./userData";
 
 export interface ApiEnv {
   DB: D1Database;
@@ -362,6 +363,7 @@ const deleteAccount = async (env: ApiEnv, request: Request) => {
       "DELETE FROM friendships WHERE requester_id = ? OR addressee_id = ?"
     ).bind(user.id, user.id),
     env.DB.prepare("DELETE FROM puzzle_state WHERE user_id = ?").bind(user.id),
+    env.DB.prepare("DELETE FROM user_data WHERE user_id = ?").bind(user.id),
     env.DB.prepare("DELETE FROM puzzle_race_players WHERE user_id = ?").bind(user.id),
     env.DB.prepare("DELETE FROM sessions WHERE user_id = ?").bind(user.id),
     env.DB.prepare("DELETE FROM users WHERE id = ?").bind(user.id),
@@ -736,6 +738,8 @@ export const handleApi = async (request: Request, env: ApiEnv): Promise<Response
       if (action === "/stats" && method === "GET") return await friendStats(env, request, otherId);
       if (!action && method === "DELETE") return await removeFriend(env, request, otherId);
     }
+    if (path === "/api/user-data" && method === "GET") return await getUserData(env, request);
+    if (path === "/api/user-data" && method === "PUT") return await putUserData(env, request);
     const puzzles = await handlePuzzles(env, request, path);
     if (puzzles) return puzzles;
     const summaryMatch = path.match(/^\/api\/analyses\/([^/]+)\/summary$/);

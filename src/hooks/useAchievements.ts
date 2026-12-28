@@ -1,3 +1,4 @@
+import { useUserDataVersion } from "@/hooks/useUserDataSync";
 import { ACHIEVEMENTS } from "@/lib/achievements";
 import { api } from "@/lib/api";
 import { toAnalyzedGames } from "@/lib/profileStats";
@@ -17,6 +18,7 @@ export const useAchievements = () => {
     queryFn: api.friends,
     staleTime: 60_000,
   });
+  const synced = useUserDataVersion();
   return useMemo(() => {
     if (!stats.data) return null;
     const input = {
@@ -28,5 +30,6 @@ export const useAchievements = () => {
       friends: friends.data?.friends.length ?? 0,
     };
     return ACHIEVEMENTS.map((a) => ({ a, progress: a.progress(input) }));
-  }, [stats.data, friends.data]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stats.data, friends.data, synced]);
 };

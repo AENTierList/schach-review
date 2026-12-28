@@ -282,6 +282,7 @@ export const mockApis = async (
   }[] = [];
   const summaries: Record<string, unknown> = {};
   let puzzleState: unknown = null;
+  let userData: unknown = null;
   const race = {
     id: "abcdefgh",
     seed: 42,
@@ -422,6 +423,13 @@ export const mockApis = async (
           added++;
         }
       return json({ added }, 201);
+    }
+    if (p === "/api/user-data") {
+      if (req.method() === "PUT") {
+        userData = req.postDataJSON();
+        return json({ ok: true });
+      }
+      return json({ data: userData });
     }
     if (p === "/api/puzzles") {
       if (req.method() === "PUT") {
